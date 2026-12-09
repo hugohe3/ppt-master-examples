@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.45
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-masthead": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35
+        },
+        "cover-title-block": {
+          "effect": "entrance_float",
+          "order": 2,
+          "duration": 0.55,
+          "delay": 0.1
+        },
+        "cover-kpi-energy": {
+          "effect": "entrance_float",
+          "order": 3,
+          "duration": 0.45,
+          "delay": 0.15
+        },
+        "cover-kpi-safety": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.3
+        },
+        "cover-kpi-window": {
+          "effect": "entrance_float",
+          "order": 5,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.45
+        }
+      }
+    },
+    "02_energy_density_evolution": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.5
+      },
+      "groups": {
+        "chapter-rail-indicator": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.35
+        },
+        "p02-title-block": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.1
+        },
+        "ssb-energy-density-chart": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.55,
+          "delay": 0.1
+        },
+        "p02-core-leap-card": {
+          "effect": "entrance_float",
+          "order": 4,
+          "duration": 0.5,
+          "delay": 0.1
+        },
+        "p02-mech-anode": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 5,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.25
+        },
+        "p02-mech-cathode": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 6,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.4
+        },
+        "p02-mech-bipolar": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 7,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.55
+        }
+      }
+    },
+    "03_electrolyte_routes_matrix": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "02_energy_density_evolution",
+        "pairs": {
+          "rail-indicator": {
+            "from": "chapter-rail-indicator",
+            "to": "chapter-rail-indicator"
+          }
+        }
+      },
+      "groups": {
+        "p03-title-block": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "electrolyte-routes-table": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.55,
+          "delay": 0.1
+        },
+        "p03-conclusion-sulfide": {
+          "effect": "entrance_float",
+          "order": 3,
+          "duration": 0.45,
+          "delay": 0.15
+        },
+        "p03-conclusion-hybrid": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.3
+        }
+      }
+    },
+    "04_interface_and_dendrites": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "03_electrolyte_routes_matrix",
+        "pairs": {
+          "rail-indicator": {
+            "from": "chapter-rail-indicator",
+            "to": "chapter-rail-indicator"
+          }
+        }
+      },
+      "groups": {
+        "p04-title-block": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "p04-interface-scene": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.55,
+          "delay": 0.1
+        },
+        "p04-interface-metrics": {
+          "effect": "entrance_float",
+          "order": 3,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.25
+        },
+        "morph-sulfide-specimen": {
+          "effect": "entrance_zoom",
+          "order": 4,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.4
+        },
+        "p04-matrix-labels": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.3,
+          "delay": 0.1
+        },
+        "p04-pair-1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 6,
+          "duration": 0.45,
+          "delay": 0.1
+        },
+        "p04-pair-2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 7,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.28
+        },
+        "p04-pair-3": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 8,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.46
+        }
+      }
+    },
+    "05_core_materials_anatomy": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "04_interface_and_dendrites",
+        "pairs": {
+          "rail-indicator": {
+            "from": "chapter-rail-indicator",
+            "to": "chapter-rail-indicator"
+          },
+          "sulfide-specimen": {
+            "from": "morph-sulfide-specimen",
+            "to": "morph-sulfide-specimen"
+          }
+        }
+      },
+      "groups": {
+        "p05-title-block": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "mat-card-1-info": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.4,
+          "delay": 0.1
+        },
+        "mat-spec-oxide": {
+          "effect": "entrance_zoom",
+          "order": 3,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.25
+        },
+        "mat-card-2-info": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.35
+        },
+        "mat-spec-anode": {
+          "effect": "entrance_zoom",
+          "order": 5,
+          "duration": 0.45,
+          "delay": 0.1
+        },
+        "mat-card-3-info": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.2
+        },
+        "morph-module-specimen": {
+          "effect": "entrance_zoom",
+          "order": 7,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.35
+        },
+        "mat-card-4-info": {
+          "effect": "entrance_fade",
+          "order": 8,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.45
+        },
+        "p05-process-shift": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 9,
+          "duration": 0.55,
+          "delay": 0.15
+        }
+      }
+    },
+    "06_safety_and_cost_chart": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "05_core_materials_anatomy",
+        "pairs": {
+          "rail-indicator": {
+            "from": "chapter-rail-indicator",
+            "to": "chapter-rail-indicator"
+          },
+          "module-specimen": {
+            "from": "morph-module-specimen",
+            "to": "morph-module-specimen"
+          }
+        }
+      },
+      "groups": {
+        "p06-title-block": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "p06-safety-thermal": {
+          "effect": "entrance_float",
+          "order": 2,
+          "duration": 0.45,
+          "delay": 0.1
+        },
+        "p06-safety-nail": {
+          "effect": "entrance_float",
+          "order": 3,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.25
+        },
+        "ssb-bom-cost-curve": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.55,
+          "delay": 0.1
+        },
+        "p06-lever-1": {
+          "effect": "entrance_float",
+          "order": 5,
+          "duration": 0.45,
+          "delay": 0.1
+        },
+        "p06-lever-2": {
+          "effect": "entrance_float",
+          "order": 6,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.25
+        },
+        "p06-lever-3": {
+          "effect": "entrance_float",
+          "order": 7,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.4
+        }
+      }
+    },
+    "07_industrialization_roadmap": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.7
+      },
+      "morph": {
+        "from": "06_safety_and_cost_chart",
+        "pairs": {
+          "rail-indicator": {
+            "from": "chapter-rail-indicator",
+            "to": "chapter-rail-indicator"
+          }
+        }
+      },
+      "groups": {
+        "p07-title-block": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "p07-phase-1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "duration": 0.45,
+          "delay": 0.1
+        },
+        "p07-phase-2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.28
+        },
+        "p07-phase-3": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "trigger": "with-previous",
+          "duration": 0.45,
+          "delay": 0.46
+        },
+        "p07-regions-header": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.3,
+          "delay": 0.1
+        },
+        "p07-region-cn": {
+          "effect": "entrance_float",
+          "order": 6,
+          "duration": 0.4,
+          "delay": 0.08
+        },
+        "p07-region-jp": {
+          "effect": "entrance_float",
+          "order": 7,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.2
+        },
+        "p07-region-kr": {
+          "effect": "entrance_float",
+          "order": 8,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.32
+        },
+        "p07-region-us-eu": {
+          "effect": "entrance_float",
+          "order": 9,
+          "trigger": "with-previous",
+          "duration": 0.4,
+          "delay": 0.44
+        },
+        "p07-conclusion-block": {
+          "effect": "entrance_float",
+          "order": 10,
+          "duration": 0.55,
+          "delay": 0.15
+        }
+      }
+    }
+  }
+}
