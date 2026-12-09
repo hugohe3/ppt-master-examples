@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.5
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-kicker": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "cover-lettering": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "trigger": "with-previous",
+          "delay": 0.15,
+          "duration": 0.65
+        },
+        "cover-title": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.35,
+          "duration": 0.55
+        },
+        "cover-caifen-scale": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "trigger": "after-previous",
+          "delay": 0.1,
+          "duration": 0.6
+        },
+        "cover-anchors": {
+          "effect": "entrance_float",
+          "order": 5,
+          "trigger": "after-previous",
+          "delay": 0.1,
+          "duration": 0.6
+        }
+      }
+    },
+    "02_structural_philosophy": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "01_cover",
+        "pairs": {
+          "caifen-scale": {
+            "from": "cover-caifen-scale",
+            "to": "p02-caifen-scale"
+          }
+        }
+      },
+      "groups": {
+        "p02-force-diagram": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.6
+        },
+        "p02-law-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "p02-law-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.12,
+          "duration": 0.45
+        },
+        "p02-law-3": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.12,
+          "duration": 0.45
+        },
+        "p02-kpi-strip": {
+          "effect": "entrance_float",
+          "order": 5,
+          "delay": 0.15,
+          "duration": 0.55
+        }
+      }
+    },
+    "03_four_classic_joints": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "02_structural_philosophy",
+        "pairs": {
+          "caifen-scale": {
+            "from": "p02-caifen-scale",
+            "to": "p03-caifen-scale"
+          }
+        }
+      },
+      "groups": {
+        "p03-specimen-1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "p03-plaque-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "p03-specimen-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "trigger": "after-previous",
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "p03-plaque-2": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "p03-specimen-3": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "trigger": "after-previous",
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "p03-plaque-3": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "p03-dougong-specimen": {
+          "effect": "entrance_fade",
+          "order": 7,
+          "trigger": "after-previous",
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "p03-plaque-4": {
+          "effect": "entrance_fade",
+          "order": 8,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.45
+        }
+      }
+    },
+    "04_dougong_load_transfer": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "03_four_classic_joints",
+        "pairs": {
+          "caifen-scale": {
+            "from": "p03-caifen-scale",
+            "to": "p04-caifen-scale"
+          },
+          "dougong-specimen": {
+            "from": "p03-dougong-specimen",
+            "to": "p04-dougong-specimen"
+          }
+        }
+      },
+      "groups": {
+        "p04-lettering": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.55
+        },
+        "p04-mechanics": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.6
+        },
+        "p04-caifen-box": {
+          "effect": "entrance_float",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "p04-callouts": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.15,
+          "duration": 0.55
+        }
+      }
+    },
+    "05_seismic_damping_chart": {
+      "groups": {
+        "seismic-damping-chart": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.6
+        },
+        "p05-pavilion-plate": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "p05-dissipation-breakdown": {
+          "effect": "entrance_float",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.55
+        }
+      }
+    },
+    "06_timber_systems_matrix": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "05_seismic_damping_chart",
+        "pairs": {
+          "caifen-scale": {
+            "from": "p05-caifen-scale",
+            "to": "p06-caifen-scale"
+          }
+        }
+      },
+      "groups": {
+        "timber-systems-matrix": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.6
+        },
+        "p06-synthesis": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.65
+        }
+      }
+    },
+    "07_modulus_and_craft_workflow": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "06_timber_systems_matrix",
+        "pairs": {
+          "caifen-scale": {
+            "from": "p06-caifen-scale",
+            "to": "p07-caifen-scale"
+          }
+        }
+      },
+      "groups": {
+        "p07-lettering": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.5
+        },
+        "p07-modulus-band": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "p07-step-1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
+          "delay": 0.12,
+          "duration": 0.4
+        },
+        "p07-step-2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "delay": 0.08,
+          "duration": 0.4
+        },
+        "p07-step-3": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 5,
+          "delay": 0.08,
+          "duration": 0.4
+        },
+        "p07-step-4": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 6,
+          "delay": 0.08,
+          "duration": 0.4
+        },
+        "p07-step-5": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 7,
+          "delay": 0.08,
+          "duration": 0.4
+        }
+      }
+    },
+    "08_modern_design_renaissance": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      },
+      "groups": {
+        "p08-pillar-1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.1,
+          "duration": 0.5
+        },
+        "p08-bridge-1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "trigger": "after-previous",
+          "delay": 0.05,
+          "duration": 0.3
+        },
+        "p08-pillar-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.5
+        },
+        "p08-bridge-2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "trigger": "after-previous",
+          "delay": 0.05,
+          "duration": 0.3
+        },
+        "p08-pillar-3": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.5
+        },
+        "p08-manifesto": {
+          "effect": "entrance_float",
+          "order": 6,
+          "trigger": "after-previous",
+          "delay": 0.15,
+          "duration": 0.65
+        }
+      }
+    }
+  }
+}

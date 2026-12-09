@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" data-pptx-page-role="cover" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri, sans-serif">
+  <defs>
+    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090E18" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#090E18" stop-opacity="0.88"/>
+      <stop offset="76%" stop-color="#090E18" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#090E18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="coherenceGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2A84B"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <filter id="coverTitleGlow" x="-20%" y="-25%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+      <feFlood flood-color="#2DD4BF" flood-opacity="0.28" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect id="p01-bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#090E18"/>
+  <image id="p01-hero-image" data-pptx-role="background" href="../images/hero_qec_chandelier.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="p01-hero-scrim" data-pptx-role="decoration" x="0" y="0" width="880" height="720" fill="url(#coverScrim)"/>
+
+  <g id="p01-kicker" data-pptx-bounds="72 92 344 34">
+    <g id="p01-kicker-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="72 92 344 34" data-pptx-av-adj="val 24000" fill="#111A2B" stroke="#E2A84B" stroke-width="1.2">
+      <path d="M 72 92 L 407.84 92 L 416 100.16 L 416 126 L 72 126 Z"/>
+    </g>
+    <text x="88" y="114" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E2A84B" letter-spacing="1.2">QUANTUM COMPUTING · FAULT TOLERANCE</text>
+  </g>
+
+  <g id="p01-title-block" data-pptx-bounds="72 152 630 278">
+    <text x="72" y="216" font-size="52" font-weight="bold" fill="#F1F5F9" filter="url(#coverTitleGlow)">Quantum Error
+      <tspan x="72" dy="60">Correction</tspan>
+    </text>
+    <text x="72" y="328" font-size="25" font-weight="bold" fill="#E2A84B">From Physical Qubits to Fault-Tolerant Computing</text>
+    <text x="72" y="372" font-size="17" fill="#CBD5E1">Closing the nine-order-of-magnitude reliability chasm through planar
+      <tspan x="72" dy="25">surface codes, sub-microsecond decoders, and high-rate qLDPC architectures.</tspan>
+    </text>
+  </g>
+
+  <g id="p01-coherence-beacon" data-pptx-bounds="72 452 588 6">
+    <rect x="72" y="452" width="588" height="6" rx="3" fill="url(#coherenceGrad)"/>
+  </g>
+
+  <g id="p01-anchor-gap" data-pptx-bounds="72 484 202 150">
+    <text x="72" y="522" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#2DD4BF">10<tspan baseline-shift="super" font-size="16">−3</tspan> → 10<tspan baseline-shift="super" font-size="16">−12</tspan></text>
+    <text x="72" y="550" font-size="14" font-weight="bold" fill="#F1F5F9">Reliability Chasm</text>
+    <text x="72" y="574" font-size="13.5" fill="#94A3B8">Physical 2Q gate error vs.
+      <tspan x="72" dy="19">utility-scale fault tolerance</tspan>
+      <tspan x="72" dy="19">(9 orders of magnitude)</tspan>
+    </text>
+  </g>
+
+  <g id="p01-anchor-threshold" data-pptx-bounds="294 484 196 150">
+    <line x1="294" y1="496" x2="294" y2="618" stroke="#23334F" stroke-width="1.2"/>
+    <text x="312" y="522" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#60A5FA">p &lt; p<tspan baseline-shift="sub" font-size="16">th</tspan> ≈ 1%</text>
+    <text x="312" y="550" font-size="14" font-weight="bold" fill="#F1F5F9">Surface-Code Threshold</text>
+    <text x="312" y="574" font-size="13.5" fill="#94A3B8">Circuit-level noise limit
+      <tspan x="312" dy="19">required for exponential</tspan>
+      <tspan x="312" dy="19">error suppression</tspan>
+    </text>
+  </g>
+
+  <g id="p01-anchor-lambda" data-pptx-bounds="510 484 218 150">
+    <line x1="510" y1="496" x2="510" y2="618" stroke="#23334F" stroke-width="1.2"/>
+    <text x="528" y="522" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#E2A84B">Λ = 2.14</text>
+    <text x="528" y="550" font-size="14" font-weight="bold" fill="#F1F5F9">Willow Suppression Factor</text>
+    <text x="528" y="574" font-size="13.5" fill="#94A3B8">Logical error halved per
+      <tspan x="528" dy="19">code-distance step (d=3→7,</tspan>
+      <tspan x="528" dy="19">Google Quantum AI, Nature '25)</tspan>
+    </text>
+  </g>
+
+  <g id="p01-footer" data-pptx-role="footer" data-pptx-bounds="72 666 1136 28">
+    <text x="72" y="685" font-family="Consolas, monospace" font-size="12" fill="#64748B">TECHNICAL BRIEFING · BENCHMARKS: GOOGLE QUANTUM AI (2023/2025) · HARVARD/QUERA (2024) · IBM QUANTUM (2024) · QUANTINUUM (2024)</text>
+  </g>
+</svg>
