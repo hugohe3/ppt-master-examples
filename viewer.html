@@ -292,6 +292,37 @@
             color: #fff;
         }
 
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            padding: 3px;
+            border-radius: 8px;
+            background: var(--darker);
+            border: 1px solid var(--border);
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 3px 9px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: color 0.16s ease, background 0.16s ease;
+        }
+
+        .lang-btn:hover {
+            color: var(--text);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #fff;
+        }
+
         /* SVG object styling */
         .slide-container object {
             width: 100%;
@@ -305,11 +336,11 @@
     <!-- Header -->
     <header class="glass shadow-lg sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 py-4">
-            <div class="flex items-center justify-between">
+            <div class="flex items-center justify-between gap-3 flex-wrap">
                 <div class="flex items-center space-x-4">
                     <a href="index.html" class="text-gray-600 hover:text-brand-600 transition-colors">
                         <i class="fas fa-arrow-left"></i>
-                        <span class="ml-2">Back to Projects</span>
+                        <span id="backToProjectsLabel" class="ml-2">Back to Projects</span>
                     </a>
                 </div>
 
@@ -327,30 +358,36 @@
                     </div>
                 </div>
 
-                <div id="keyboardHints" class="hidden items-center space-x-2 text-sm">
-                    <!-- View Mode Toggle -->
-                    <div class="flex items-center space-x-1 mr-4 bg-gray-100 rounded-lg p-1">
-                        <button onclick="setViewMode('normal')" id="normalModeBtn"
-                            class="view-mode-btn px-3 py-1 rounded-md text-xs font-medium text-gray-600 hover:bg-white"
-                            title="Normal View">
-                            <i class="fas fa-columns"></i>
-                        </button>
-                        <button onclick="setViewMode('theater')" id="theaterModeBtn"
-                            class="view-mode-btn px-3 py-1 rounded-md text-xs font-medium text-gray-600 hover:bg-white"
-                            title="Theater Mode (T)">
-                            <i class="fas fa-tv"></i>
-                        </button>
+                <div class="flex items-center gap-3">
+                    <div id="keyboardHints" class="hidden items-center space-x-2 text-sm">
+                        <!-- View Mode Toggle -->
+                        <div class="flex items-center space-x-1 mr-4 bg-gray-100 rounded-lg p-1">
+                            <button onclick="setViewMode('normal')" id="normalModeBtn"
+                                class="view-mode-btn px-3 py-1 rounded-md text-xs font-medium text-gray-600 hover:bg-white"
+                                title="Normal View">
+                                <i class="fas fa-columns"></i>
+                            </button>
+                            <button onclick="setViewMode('theater')" id="theaterModeBtn"
+                                class="view-mode-btn px-3 py-1 rounded-md text-xs font-medium text-gray-600 hover:bg-white"
+                                title="Theater Mode (T)">
+                                <i class="fas fa-tv"></i>
+                            </button>
+                        </div>
+                        <span id="shortcutsLabel" class="text-gray-500">Shortcuts:</span>
+                        <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border">←</kbd>
+                        <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border">→</kbd>
+                        <span id="shortcutNavLabel" class="text-gray-500">Navigate</span>
+                        <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border ml-2">T</kbd>
+                        <span id="shortcutTheaterLabel" class="text-gray-500">Theater</span>
+                        <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border ml-2">F</kbd>
+                        <span id="shortcutFullLabel" class="text-gray-500">Fullscreen</span>
+                        <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border ml-2">ESC</kbd>
+                        <span id="shortcutBackLabel" class="text-gray-500">Back</span>
                     </div>
-                    <span class="text-gray-500">Shortcuts:</span>
-                    <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border">←</kbd>
-                    <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border">→</kbd>
-                    <span class="text-gray-500">Navigate</span>
-                    <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border ml-2">T</kbd>
-                    <span class="text-gray-500">Theater</span>
-                    <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border ml-2">F</kbd>
-                    <span class="text-gray-500">Fullscreen</span>
-                    <kbd class="px-2 py-1 bg-gray-100 text-gray-600 text-xs rounded border ml-2">ESC</kbd>
-                    <span class="text-gray-500">Back</span>
+                    <div class="lang-switch" role="group" aria-label="Language">
+                        <button type="button" class="lang-btn" data-lang="en">EN</button>
+                        <button type="button" class="lang-btn" data-lang="zh">中文</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -363,10 +400,10 @@
         <!-- Library View (Collection Selection) -->
         <div id="libraryView">
             <div class="text-center mb-12 pt-6">
-                <h1 class="text-4xl font-bold mb-3" style="color: var(--text); letter-spacing: -0.025em;">
+                <h1 id="libraryHeading" class="text-4xl font-bold mb-3" style="color: var(--text); letter-spacing: -0.025em;">
                     Slide Gallery
                 </h1>
-                <p style="color: var(--text-muted);" class="text-lg">
+                <p id="librarySubheading" style="color: var(--text-muted);" class="text-lg">
                     Select a collection to start browsing
                 </p>
             </div>
@@ -378,8 +415,8 @@
 
             <!-- Empty State -->
             <div id="emptyState" class="hidden text-center py-20">
-                <h3 class="text-xl font-medium" style="color: var(--text);">No slide collections found</h3>
-                <p style="color: var(--text-muted);" class="mt-2">Please add slide configurations</p>
+                <h3 id="emptyHeading" class="text-xl font-medium" style="color: var(--text);">No slide collections found</h3>
+                <p id="emptySubheading" style="color: var(--text-muted);" class="mt-2">Please add slide configurations</p>
             </div>
         </div>
 
@@ -393,18 +430,18 @@
                     onmouseover="this.style.color='var(--text)'"
                     onmouseout="this.style.color='var(--text-muted)'">
                     <i class="fas fa-th-large mr-2"></i>
-                    Back to Gallery
+                    <span id="backToGalleryLabel">Back to Gallery</span>
                 </button>
                 <h1 id="viewerTitle" class="text-3xl font-bold mb-2" style="color: var(--text); letter-spacing: -0.02em;">
                     Slide Title
                 </h1>
-                <p id="viewerDescription" style="color: var(--text-muted);">
+                <p id="viewerDescription" class="max-w-4xl mx-auto leading-relaxed" style="color: var(--text-muted);">
                     Slide Description
                 </p>
                 <time id="viewerGeneratedAt" class="inline-block mt-2 text-sm" style="color: var(--text-muted);">
                     Generation date unavailable
                 </time>
-                <div id="viewerDownloads" class="hidden flex flex-wrap gap-3 mt-4">
+                <div id="viewerDownloads" class="hidden flex flex-wrap justify-center gap-3 mt-4">
                     <!-- PPTX download links are generated by JavaScript -->
                 </div>
             </div>
@@ -450,7 +487,7 @@
                     <div class="glass rounded-2xl p-4 shadow-lg">
                         <h3 class="text-sm font-semibold text-gray-600 mb-3 flex items-center">
                             <i class="fas fa-th-large mr-2 text-brand-600"></i>
-                            Slide Index
+                            <span id="slideIndexHeading">Slide Index</span>
                         </h3>
                         <div id="thumbnailContainer" class="space-y-3 max-h-[60vh] overflow-y-auto pr-2">
                             <!-- Thumbnails will be generated by JavaScript -->
@@ -461,7 +498,7 @@
                     <div class="glass rounded-2xl p-4 shadow-lg mt-4">
                         <h3 class="text-sm font-semibold text-gray-600 mb-3 flex items-center">
                             <i class="fas fa-info-circle mr-2 text-brand-600"></i>
-                            Current Slide
+                            <span id="currentSlideHeading">Current Slide</span>
                         </h3>
                         <p id="slideTitle" class="text-gray-800 font-medium">Title</p>
                         <p id="slideDesc" class="text-sm text-gray-500 mt-1">Description</p>
@@ -473,7 +510,7 @@
             <div class="mt-12 slide-enter">
                 <h2 class="text-xl font-bold mb-6 flex items-center" style="color: var(--text); letter-spacing: -0.015em;">
                     <i class="fas fa-list-ul mr-3" style="color: var(--text-muted);"></i>
-                    Overview
+                    <span id="overviewHeading">Overview</span>
                 </h2>
                 <div id="overviewGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
                     <!-- Overview thumbnails will be generated by JavaScript -->
@@ -485,7 +522,7 @@
     <!-- Footer -->
     <footer class="mt-12 py-6" style="border-top: 1px solid var(--border);">
         <div class="max-w-7xl mx-auto px-4 text-center">
-            <p class="text-sm" style="color: var(--text-muted);">
+            <p id="viewerFooterCopy" class="text-sm" style="color: var(--text-muted);">
                 PPT Master © 2025–2026 · Built by <a href="https://www.hehugo.com/" target="_blank" style="color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border);">Hugo He</a>
             </p>
         </div>
@@ -514,6 +551,67 @@
 
     <script>
         const EXAMPLES_DATA_URL = 'examples/examples.json';
+        const LANG_STORAGE_KEY = 'ppt_master_examples_lang';
+        const I18N = {
+            en: {
+                pageTitle: 'Slide Gallery — PPT Master',
+                backToProjects: 'Back to Projects',
+                selectCollection: 'Select Collection',
+                normalViewTitle: 'Normal View',
+                theaterModeTitle: 'Theater Mode (T)',
+                shortcuts: 'Shortcuts:',
+                nav: 'Navigate',
+                theater: 'Theater',
+                fullscreen: 'Fullscreen',
+                back: 'Back',
+                libraryHeading: 'Slide Gallery',
+                librarySubheading: 'Select a collection to start browsing',
+                emptyHeading: 'No slide collections found',
+                emptySubheading: 'Please add slide configurations',
+                loadErrTitle: 'Unable to load slide collections',
+                loadErrDesc: 'Start a local web server or check examples/examples.json.',
+                backToGallery: 'Back to Gallery',
+                slideIndex: 'Slide Index',
+                currentSlide: 'Current Slide',
+                overview: 'Overview',
+                slidesCount: n => `${n} slides`,
+                generated: d => d ? `Generated ${d}` : 'Generation date unavailable',
+                downloadPptx: 'Download PPTX',
+                downloadNative: 'PPTX with native charts & tables',
+                downloadNarrated: 'Narrated PPTX (embedded audio, auto-advance)',
+                downloadSource: 'Original PPTX (before beautify)',
+                footerCopy: 'PPT Master © 2025–2026 · Built by <a href="https://www.hehugo.com/" target="_blank" style="color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border);">Hugo He</a>'
+            },
+            zh: {
+                pageTitle: '示例浏览 — PPT Master',
+                backToProjects: '返回示例首页',
+                selectCollection: '选择示例',
+                normalViewTitle: '标准视图',
+                theaterModeTitle: '剧场模式 (T)',
+                shortcuts: '快捷键：',
+                nav: '翻页',
+                theater: '剧场',
+                fullscreen: '全屏',
+                back: '返回',
+                libraryHeading: '示例画廊',
+                librarySubheading: '选择一套示例开始浏览',
+                emptyHeading: '未找到示例列表',
+                emptySubheading: '请先添加示例配置',
+                loadErrTitle: '无法加载示例列表',
+                loadErrDesc: '请通过本地 Web 服务打开，或检查 examples/examples.json。',
+                backToGallery: '返回全部示例',
+                slideIndex: '页面索引',
+                currentSlide: '当前页',
+                overview: '全页总览',
+                slidesCount: n => `${n} 页`,
+                generated: d => d ? `生成于 ${d}` : '生成日期未知',
+                downloadPptx: '下载 PPTX',
+                downloadNative: '原生可编辑图表与表格版 PPTX',
+                downloadNarrated: '带语音旁白自动播放版 PPTX',
+                downloadSource: '美化前原始 PPTX',
+                footerCopy: 'PPT Master © 2025–2026 · 作者 <a href="https://www.hehugo.com/" target="_blank" style="color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border);">Hugo He</a>'
+            }
+        };
 
         // State
         let collections = [];
@@ -522,9 +620,79 @@
         let isFullscreen = false;
         let dropdownOpen = false;
         let viewMode = 'normal';
+        let currentLang = detectInitialLang();
+
+        function detectInitialLang() {
+            const urlLang = new URLSearchParams(window.location.search).get('lang');
+            if (urlLang === 'zh' || urlLang === 'en') {
+                try { localStorage.setItem(LANG_STORAGE_KEY, urlLang); } catch (_) {}
+                return urlLang;
+            }
+            try {
+                const saved = localStorage.getItem(LANG_STORAGE_KEY);
+                if (saved === 'zh' || saved === 'en') return saved;
+            } catch (_) {}
+            return (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+        }
+
+        function collectionDescription(collection) {
+            return currentLang === 'zh'
+                ? (collection.description || collection.desc || '')
+                : (collection.desc || collection.description || '');
+        }
+
+        function setLang(lang) {
+            if (lang !== 'en' && lang !== 'zh') return;
+            currentLang = lang;
+            try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (_) {}
+            applyLanguage();
+            if (collections.length > 0) {
+                renderCollections();
+                if (currentCollection) {
+                    document.getElementById('viewerDescription').textContent = collectionDescription(currentCollection);
+                    document.getElementById('viewerGeneratedAt').textContent = generationLabel(currentCollection.generatedAt);
+                    renderDownloads(currentCollection);
+                }
+            }
+        }
+
+        function applyLanguage() {
+            const t = I18N[currentLang];
+            document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
+            document.title = currentCollection ? `${currentCollection.title} — ${t.pageTitle}` : t.pageTitle;
+            document.getElementById('backToProjectsLabel').textContent = t.backToProjects;
+            if (!currentCollection) {
+                document.getElementById('currentCollectionName').textContent = t.selectCollection;
+            }
+            document.getElementById('normalModeBtn').title = t.normalViewTitle;
+            document.getElementById('theaterModeBtn').title = t.theaterModeTitle;
+            document.getElementById('shortcutsLabel').textContent = t.shortcuts;
+            document.getElementById('shortcutNavLabel').textContent = t.nav;
+            document.getElementById('shortcutTheaterLabel').textContent = t.theater;
+            document.getElementById('shortcutFullLabel').textContent = t.fullscreen;
+            document.getElementById('shortcutBackLabel').textContent = t.back;
+            document.getElementById('libraryHeading').textContent = t.libraryHeading;
+            document.getElementById('librarySubheading').textContent = t.librarySubheading;
+            document.getElementById('emptyHeading').textContent = t.emptyHeading;
+            document.getElementById('emptySubheading').textContent = t.emptySubheading;
+            document.getElementById('backToGalleryLabel').textContent = t.backToGallery;
+            document.getElementById('slideIndexHeading').textContent = t.slideIndex;
+            document.getElementById('currentSlideHeading').textContent = t.currentSlide;
+            document.getElementById('overviewHeading').textContent = t.overview;
+            document.getElementById('viewerFooterCopy').innerHTML = t.footerCopy;
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === currentLang);
+            });
+        }
 
         // Initialize
-        document.addEventListener('DOMContentLoaded', initViewer);
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.addEventListener('click', () => setLang(btn.dataset.lang));
+            });
+            applyLanguage();
+            initViewer();
+        });
 
         async function initViewer() {
             try {
@@ -560,9 +728,10 @@
 
         function showLoadError(error) {
             console.error(error);
+            const t = I18N[currentLang];
             document.getElementById('emptyState').classList.remove('hidden');
-            document.querySelector('#emptyState h3').textContent = 'Unable to load slide collections';
-            document.querySelector('#emptyState p').textContent = 'Start a local web server or check examples/examples.json.';
+            document.querySelector('#emptyState h3').textContent = t.loadErrTitle;
+            document.querySelector('#emptyState p').textContent = t.loadErrDesc;
         }
 
         function downloadLink(href, label) {
@@ -572,30 +741,32 @@
 
         // Render the PPTX download links for the current collection
         function renderDownloads(collection) {
+            const t = I18N[currentLang];
             const container = document.getElementById('viewerDownloads');
             const links = [];
             if (collection.pptx) {
-                links.push(downloadLink(collection.pptx, 'Download PPTX'));
+                links.push(downloadLink(collection.pptx, t.downloadPptx));
             }
             if (collection.pptxNative) {
-                links.push(downloadLink(collection.pptxNative, 'PPTX with native charts & tables'));
+                links.push(downloadLink(collection.pptxNative, t.downloadNative));
             }
             if (collection.pptxNarrated) {
-                links.push(downloadLink(collection.pptxNarrated, 'Narrated PPTX (embedded audio, auto-advance)'));
+                links.push(downloadLink(collection.pptxNarrated, t.downloadNarrated));
             }
             if (collection.pptxSource) {
-                links.push(downloadLink(collection.pptxSource, 'Original PPTX (before beautify)'));
+                links.push(downloadLink(collection.pptxSource, t.downloadSource));
             }
             container.innerHTML = links.join('');
             container.classList.toggle('hidden', links.length === 0);
         }
 
         function generationLabel(generatedAt) {
-            return generatedAt ? `Generated ${generatedAt}` : 'Generation date unavailable';
+            return I18N[currentLang].generated(generatedAt);
         }
 
         // Render collection cards
         function renderCollections() {
+            const t = I18N[currentLang];
             const grid = document.getElementById('collectionsGrid');
 
             if (collections.length === 0) {
@@ -615,7 +786,7 @@
                         </object>
                         <div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md text-xs font-medium"
                              style="background: rgba(13, 13, 15, 0.85); color: var(--text); border: 1px solid var(--border); backdrop-filter: blur(8px);">
-                            ${collection.slides.length} slides
+                            ${t.slidesCount(collection.slides.length)}
                         </div>
                         <time datetime="${collection.generatedAt || ''}" class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md text-xs font-medium"
                               style="background: rgba(13, 13, 15, 0.85); color: var(--text); border: 1px solid var(--border); backdrop-filter: blur(8px);">
@@ -627,7 +798,7 @@
                             <span class="text-base">${collection.icon}</span>
                             <h3 class="font-semibold text-base" style="color: var(--text); letter-spacing: -0.01em;">${collection.title}</h3>
                         </div>
-                        <p class="text-sm line-clamp-2" style="color: var(--text-muted); line-height: 1.55;">${collection.description}</p>
+                        <p class="text-sm line-clamp-2" style="color: var(--text-muted); line-height: 1.55;">${collectionDescription(collection)}</p>
                     </div>
                 </a>
             `}).join('');
@@ -653,6 +824,7 @@
 
         // Render dropdown menu
         function renderDropdown() {
+            const t = I18N[currentLang];
             const dropdown = document.getElementById('dropdownMenu');
             dropdown.innerHTML = collections.map(collection => `
                 <div class="flex items-center px-4 py-3 hover:bg-gray-50 cursor-pointer transition-colors ${currentCollection?.id === collection.id ? 'bg-brand-50' : ''}"
@@ -660,7 +832,7 @@
                     <span class="text-2xl mr-3">${collection.icon}</span>
                     <div class="flex-1 min-w-0">
                         <p class="font-medium text-gray-800 truncate">${collection.title}</p>
-                        <p class="text-xs text-gray-500">${collection.slides.length} slides · ${generationLabel(collection.generatedAt)}</p>
+                        <p class="text-xs text-gray-500">${t.slidesCount(collection.slides.length)} · ${generationLabel(collection.generatedAt)}</p>
                     </div>
                     ${currentCollection?.id === collection.id ? '<i class="fas fa-check text-brand-500"></i>' : ''}
                 </div>
@@ -706,8 +878,9 @@
             document.getElementById('currentCollectionName').textContent = collection.title;
 
             // Update viewer
+            document.title = `${collection.title} — ${I18N[currentLang].pageTitle}`;
             document.getElementById('viewerTitle').innerHTML = `${collection.icon} ${collection.title}`;
-            document.getElementById('viewerDescription').textContent = collection.description;
+            document.getElementById('viewerDescription').textContent = collectionDescription(collection);
             const generatedAt = document.getElementById('viewerGeneratedAt');
             generatedAt.textContent = generationLabel(collection.generatedAt);
             generatedAt.dateTime = collection.generatedAt || '';
@@ -748,6 +921,7 @@
             document.getElementById('progressBar').style.width = '0%';
             document.getElementById('mainContent').classList.remove('viewer-expanded');
             document.getElementById('slideViewerContainer').classList.remove('theater-mode');
+            document.title = I18N[currentLang].pageTitle;
 
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }

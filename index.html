@@ -81,6 +81,41 @@
             margin: 0 auto;
         }
 
+        .lang-switch {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            z-index: 10;
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            padding: 3px;
+            border-radius: 8px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: color 0.16s ease, background 0.16s ease;
+        }
+
+        .lang-btn:hover {
+            color: var(--text);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #fff;
+        }
+
         .logo {
             display: inline-flex;
             align-items: center;
@@ -497,6 +532,10 @@
 
 <body>
     <header class="header">
+        <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        </div>
         <div class="header-content">
             <div class="logo" aria-hidden="true">
                 <svg viewBox="0 0 48 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -506,25 +545,25 @@
                     <line x1="9" y1="23" x2="26" y2="23"/>
                 </svg>
             </div>
-            <div class="eyebrow">Open source · MIT</div>
+            <div class="eyebrow" id="hero-eyebrow">Open source · MIT</div>
             <h1>PPT Master</h1>
-            <p>AI generates natively editable PPTX from any document — real PowerPoint shapes, not images.</p>
+            <p id="hero-subtitle">AI generates natively editable PPTX from any document — real PowerPoint shapes, not images.</p>
             <div class="header-cta">
-                <a href="https://github.com/hugohe3/ppt-master" class="cta-btn primary" target="_blank">Star on GitHub</a>
-                <a href="https://github.com/hugohe3/ppt-master#quick-start" class="cta-btn secondary" target="_blank">Get Started</a>
+                <a href="https://github.com/hugohe3/ppt-master" class="cta-btn primary" id="cta-star" target="_blank">Star on GitHub</a>
+                <a href="https://github.com/hugohe3/ppt-master#quick-start" class="cta-btn secondary" id="cta-start" target="_blank">Get Started</a>
             </div>
             <div class="stats">
                 <div class="stat">
                     <div class="stat-value" id="examples-count">...</div>
-                    <div class="stat-label">Examples</div>
+                    <div class="stat-label" id="stat-examples-label">Examples</div>
                 </div>
                 <div class="stat">
                     <div class="stat-value" id="pages-count">...</div>
-                    <div class="stat-label">Pages</div>
+                    <div class="stat-label" id="stat-pages-label">Pages</div>
                 </div>
                 <div class="stat">
                     <div class="stat-value" id="templates-count">...</div>
-                    <div class="stat-label">Templates</div>
+                    <div class="stat-label" id="stat-templates-label">Templates</div>
                 </div>
             </div>
         </div>
@@ -552,19 +591,146 @@
     <footer class="footer">
         <div class="footer-links">
             <a href="https://github.com/hugohe3/ppt-master" target="_blank">GitHub</a>
-            <a href="https://github.com/hugohe3/ppt-master#quick-start" target="_blank">Quick Start</a>
-            <a href="https://github.com/hugohe3/ppt-master/blob/main/docs/faq.md" target="_blank">FAQ</a>
-            <a href="https://github.com/hugohe3/ppt-master/discussions" target="_blank">Discussions</a>
+            <a href="https://github.com/hugohe3/ppt-master#quick-start" id="footer-quickstart" target="_blank">Quick Start</a>
+            <a href="https://github.com/hugohe3/ppt-master/blob/main/docs/faq.md" id="footer-faq" target="_blank">FAQ</a>
+            <a href="https://github.com/hugohe3/ppt-master/discussions" id="footer-discussions" target="_blank">Discussions</a>
         </div>
-        <p class="footer-copy">PPT Master © 2025–2026 · Built by <a href="https://www.hehugo.com/" target="_blank">Hugo He</a></p>
+        <p class="footer-copy" id="footer-copy">PPT Master © 2025–2026 · Built by <a href="https://www.hehugo.com/" target="_blank">Hugo He</a></p>
     </footer>
 
     <script>
         const EXAMPLES_DATA_URL = 'examples/examples.json';
+        const LANG_STORAGE_KEY = 'ppt_master_examples_lang';
+        const I18N = {
+            en: {
+                pageTitle: 'PPT Master — AI generates natively editable PPTX from any document',
+                eyebrow: 'Open source · MIT',
+                subtitle: 'AI generates natively editable PPTX from any document — real PowerPoint shapes, not images.',
+                star: 'Star on GitHub',
+                getStarted: 'Get Started',
+                getStartedHref: 'https://github.com/hugohe3/ppt-master#quick-start',
+                examples: 'Examples',
+                pages: 'Pages',
+                templates: 'Templates',
+                filters: {
+                    all: 'All',
+                    business: 'Business',
+                    technology: 'Technology',
+                    education: 'Science & Education',
+                    data: 'Data',
+                    culture: 'Culture',
+                    design: 'Art & Design',
+                    formats: 'Social & Print Formats'
+                },
+                generated: d => `Generated ${d}`,
+                pageCount: n => `${n} pages`,
+                loadErrTitle: 'Unable to load examples',
+                loadErrDesc: 'Start a local web server or check examples/examples.json.',
+                quickStart: 'Quick Start',
+                faq: 'FAQ',
+                faqHref: 'https://github.com/hugohe3/ppt-master/blob/main/docs/faq.md',
+                discussions: 'Discussions',
+                builtBy: 'PPT Master © 2025–2026 · Built by <a href="https://www.hehugo.com/" target="_blank">Hugo He</a>'
+            },
+            zh: {
+                pageTitle: 'PPT Master — AI 从任意文档生成原生可编辑 PPTX',
+                eyebrow: '开源免费 · MIT',
+                subtitle: '从任意文档生成原生可编辑 PPTX — 真实 PowerPoint 形状，而非静态图片。',
+                star: 'GitHub 点星',
+                getStarted: '快速开始',
+                getStartedHref: 'https://github.com/hugohe3/ppt-master/blob/main/README_CN.md#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B',
+                examples: '示例',
+                pages: '总页数',
+                templates: '模板',
+                filters: {
+                    all: '全部',
+                    business: '商业汇报',
+                    technology: '科技工程',
+                    education: '科普教育',
+                    data: '数据简报',
+                    culture: '人文生活',
+                    design: '艺术设计',
+                    formats: '社媒与印刷画幅'
+                },
+                generated: d => `生成于 ${d}`,
+                pageCount: n => `${n} 页`,
+                loadErrTitle: '无法加载示例列表',
+                loadErrDesc: '请通过本地 Web 服务打开，或检查 examples/examples.json。',
+                quickStart: '快速开始',
+                faq: '常见问题',
+                faqHref: 'https://github.com/hugohe3/ppt-master/blob/main/docs/zh/faq.md',
+                discussions: '讨论区',
+                builtBy: 'PPT Master © 2025–2026 · 作者 <a href="https://www.hehugo.com/" target="_blank">Hugo He</a>'
+            }
+        };
+
         let projects = [];
         let activeFilter = 'all';
+        let currentLang = detectInitialLang();
+
+        function detectInitialLang() {
+            const urlLang = new URLSearchParams(window.location.search).get('lang');
+            if (urlLang === 'zh' || urlLang === 'en') {
+                try { localStorage.setItem(LANG_STORAGE_KEY, urlLang); } catch (_) {}
+                return urlLang;
+            }
+            try {
+                const saved = localStorage.getItem(LANG_STORAGE_KEY);
+                if (saved === 'zh' || saved === 'en') return saved;
+            } catch (_) {}
+            return (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+        }
+
+        function setLang(lang) {
+            if (lang !== 'en' && lang !== 'zh') return;
+            currentLang = lang;
+            try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (_) {}
+            applyLanguage();
+            if (projects.length > 0) {
+                updateFilterCounts();
+                renderProjects(activeFilter);
+            }
+        }
+
+        function applyLanguage() {
+            const t = I18N[currentLang];
+            document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
+            document.title = t.pageTitle;
+            document.getElementById('hero-eyebrow').textContent = t.eyebrow;
+            document.getElementById('hero-subtitle').textContent = t.subtitle;
+            document.getElementById('cta-star').textContent = t.star;
+            const ctaStart = document.getElementById('cta-start');
+            ctaStart.textContent = t.getStarted;
+            ctaStart.href = t.getStartedHref;
+            document.getElementById('stat-examples-label').textContent = t.examples;
+            document.getElementById('stat-pages-label').textContent = t.pages;
+            document.getElementById('stat-templates-label').textContent = t.templates;
+            const footerQs = document.getElementById('footer-quickstart');
+            footerQs.textContent = t.quickStart;
+            footerQs.href = t.getStartedHref;
+            const footerFaq = document.getElementById('footer-faq');
+            footerFaq.textContent = t.faq;
+            footerFaq.href = t.faqHref;
+            document.getElementById('footer-discussions').textContent = t.discussions;
+            document.getElementById('footer-copy').innerHTML = t.builtBy;
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.lang === currentLang);
+            });
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                const label = t.filters[btn.dataset.filter] || btn.dataset.filter;
+                btn.dataset.label = label;
+                if (projects.length === 0) btn.textContent = label;
+            });
+        }
+
+        function projectDescription(project) {
+            return currentLang === 'zh'
+                ? (project.description || project.desc || '')
+                : (project.desc || project.description || '');
+        }
 
         async function initProjects() {
+            applyLanguage();
             try {
                 const data = await loadExamplesData();
                 projects = data.projects || [];
@@ -592,8 +758,9 @@
 
         function showLoadError(error) {
             console.error(error);
+            const t = I18N[currentLang];
             const grid = document.getElementById('projects-grid');
-            grid.innerHTML = '<div class="project-card"><div class="card-content"><h3 class="card-title">Unable to load examples</h3><p class="card-desc">Start a local web server or check examples/examples.json.</p></div></div>';
+            grid.innerHTML = `<div class="project-card"><div class="card-content"><h3 class="card-title">${t.loadErrTitle}</h3><p class="card-desc">${t.loadErrDesc}</p></div></div>`;
         }
 
         // Example ids start with their canvas (ppt169_, a4_, story_, ...); every
@@ -613,15 +780,18 @@
         }
 
         function updateFilterCounts() {
+            const t = I18N[currentLang];
             document.querySelectorAll('.nav-btn').forEach(btn => {
-                if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+                const label = t.filters[btn.dataset.filter] || btn.dataset.label || btn.textContent;
+                btn.dataset.label = label;
                 const count = projects.filter(p => matchesFilter(p, btn.dataset.filter)).length;
-                btn.textContent = `${btn.dataset.label} ${count}`;
+                btn.textContent = `${label} ${count}`;
             });
         }
 
         // Render projects
         function renderProjects(filter = 'all') {
+            const t = I18N[currentLang];
             const grid = document.getElementById('projects-grid');
             grid.innerHTML = '';
 
@@ -654,16 +824,16 @@
 
                 card.innerHTML = `
                     <div class="card-preview">
-                        ${project.generatedAt ? `<time class="card-badge" datetime="${project.generatedAt}">Generated ${project.generatedAt}</time>` : ''}
+                        ${project.generatedAt ? `<time class="card-badge" datetime="${project.generatedAt}">${t.generated(project.generatedAt)}</time>` : ''}
                     </div>
                     <div class="card-content">
                         <h3 class="card-title">${project.title}</h3>
                         <div class="card-meta">
-                            <span>${pages} pages</span>
+                            <span>${t.pageCount(pages)}</span>
                             <span>·</span>
                             <span>${project.styleName}</span>
                         </div>
-                        <p class="card-desc">${project.desc}</p>
+                        <p class="card-desc">${projectDescription(project)}</p>
                         <div class="card-tags">
                             <span class="tag category-tag">${project.styleName}</span>
                             ${tags.map(t => `<span class="tag">${t}</span>`).join('')}
@@ -678,6 +848,11 @@
                 grid.appendChild(card);
             });
         }
+
+        // Language switcher
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', () => setLang(btn.dataset.lang));
+        });
 
         // Filter buttons
         document.querySelectorAll('.nav-btn').forEach(btn => {
