@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.5
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-kicker": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "cover-title-group": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "trigger": "with-previous",
+          "delay": 0.12,
+          "duration": 0.7
+        },
+        "cover-mineral-band": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
+          "trigger": "after-previous",
+          "delay": 0.1,
+          "duration": 0.65
+        },
+        "cover-subtitle-group": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.2,
+          "duration": 0.55
+        },
+        "cover-mineral-dots": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "trigger": "with-previous",
+          "delay": 0.55,
+          "duration": 0.35
+        },
+        "cover-metrics-strip": {
+          "effect": "entrance_float",
+          "order": 6,
+          "trigger": "after-previous",
+          "delay": 0.15,
+          "duration": 0.6
+        }
+      }
+    },
+    "02_dynasty_and_digital_milestones": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "01_cover",
+        "pairs": {
+          "mineral-band": {
+            "from": "cover-mineral-band",
+            "to": "p02-mineral-band"
+          }
+        }
+      },
+      "groups": {
+        "p02-dynasty-timeline": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.85
+        },
+        "digital-dunhuang-progress": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.6
+        },
+        "p02-kpi-column": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.2,
+          "duration": 0.55
+        }
+      }
+    },
+    "03_pigment_grinding_craft": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "02_dynasty_and_digital_milestones",
+        "pairs": {
+          "mineral-band": {
+            "from": "p02-mineral-band",
+            "to": "p03-mineral-band"
+          }
+        }
+      },
+      "groups": {
+        "p03-plate-group": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.65
+        },
+        "p03-step-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "p03-step-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.1,
+          "duration": 0.4
+        },
+        "p03-step-3": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.1,
+          "duration": 0.4
+        },
+        "p03-step-4": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.1,
+          "duration": 0.4
+        },
+        "p03-quote-group": {
+          "effect": "entrance_float",
+          "order": 6,
+          "delay": 0.15,
+          "duration": 0.55
+        }
+      }
+    },
+    "04_dunhuang_visual_motifs": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "03_pigment_grinding_craft",
+        "pairs": {
+          "mineral-band": {
+            "from": "p03-mineral-band",
+            "to": "p04-mineral-band"
+          }
+        }
+      },
+      "groups": {
+        "p04-specimen-1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.5
+        },
+        "p04-specimen-2": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.5
+        },
+        "p04-specimen-3": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.5
+        },
+        "p04-specimen-4": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.15,
+          "duration": 0.5
+        }
+      }
+    },
+    "05_mineral_pigments_table": {
+      "groups": {
+        "dunhuang-mineral-pigments": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.55
+        },
+        "p05-bridge-callout": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.65
+        }
+      }
+    },
+    "06_disease_and_multispectral_restoration": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "05_mineral_pigments_table",
+        "pairs": {
+          "mineral-band": {
+            "from": "p05-mineral-band",
+            "to": "p06-mineral-band"
+          }
+        }
+      },
+      "groups": {
+        "p06-scan-plate": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.65
+        },
+        "p06-pathology-panel": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "p06-restoration-chain": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
+          "delay": 0.2,
+          "duration": 0.85
+        }
+      }
+    },
+    "07_digital_exhibition_translation": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "06_disease_and_multispectral_restoration",
+        "pairs": {
+          "mineral-band": {
+            "from": "p06-mineral-band",
+            "to": "p07-mineral-band"
+          }
+        }
+      },
+      "groups": {
+        "p07-gallery-plate": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.65
+        },
+        "p07-pillar-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "p07-pillar-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "p07-pillar-3": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "p07-swatch-tray": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 5,
+          "delay": 0.15,
+          "duration": 0.7
+        }
+      }
+    },
+    "08_cultural_heritage_closing": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      },
+      "groups": {
+        "p08-manifesto-group": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.7
+        },
+        "p08-continuity-ribbon": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.85
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "d2-p01-calligraphy": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.9
+        },
+        "d2-p01-subtitle": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.6
+        }
+      }
+    },
+    "02_spatial_principles": {
+      "groups": {
+        "d2-p02-tag-1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "d2-p02-q1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        },
+        "d2-p02-tag-2": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.45
+        },
+        "d2-p02-q2": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        },
+        "d2-p02-tag-3": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.45
+        },
+        "d2-p02-q3": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        },
+        "d2-p02-tag-4": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.45
+        },
+        "d2-p02-q4": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "03_elements_matrix": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "02_spatial_principles",
+        "pairs": {
+          "header-rule": {
+            "from": "d2-p02-horizon-bar",
+            "to": "d2-p03-horizon-bar"
+          },
+          "partition-rule": {
+            "from": "d2-p02-partition-axis",
+            "to": "d2-p03-partition-axis"
+          }
+        }
+      },
+      "groups": {
+        "d2-p03-elements-table": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.55
+        },
+        "d2-p03-botanical-aside": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.6
+        }
+      }
+    },
+    "04_moving_view": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "03_elements_matrix",
+        "pairs": {
+          "header-rule": {
+            "from": "d2-p03-horizon-bar",
+            "to": "d2-p04-horizon-bar"
+          }
+        }
+      },
+      "groups": {
+        "d2-p04-calligraphy": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.9
+        },
+        "d2-p04-hero-subtitle": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.5
+        },
+        "d2-p04-step-1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
+          "duration": 0.45
+        },
+        "d2-p04-col-1": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        },
+        "d2-p04-step-2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "duration": 0.45
+        },
+        "d2-p04-col-2": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        },
+        "d2-p04-step-3": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 5,
+          "duration": 0.45
+        },
+        "d2-p04-col-3": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.45,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "05_garden_scale_chart": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "04_moving_view",
+        "pairs": {
+          "header-rule": {
+            "from": "d2-p04-horizon-bar",
+            "to": "d2-p05-horizon-bar"
+          }
+        }
+      },
+      "groups": {
+        "d2-p05-scale-chart": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.6
+        },
+        "d2-p05-insight-frame": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.55
+        },
+        "d2-p05-insight-body": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.55,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "06_closing": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.9
+      },
+      "morph": {
+        "from": "05_garden_scale_chart",
+        "pairs": {
+          "header-rule": {
+            "from": "d2-p05-horizon-bar",
+            "to": "d2-p06-horizon-bar"
+          }
+        }
+      },
+      "groups": {
+        "d2-p06-calligraphy": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.95
+        },
+        "d2-p06-motto": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.6
+        },
+        "d2-p06-pillar-1": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.45
+        },
+        "d2-p06-pillar-2": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.45
+        },
+        "d2-p06-pillar-3": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.45
+        }
+      }
+    }
+  }
+}

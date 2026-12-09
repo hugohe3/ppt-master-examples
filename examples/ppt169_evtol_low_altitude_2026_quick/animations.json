@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    },
+    "animation": {
+      "stagger": 0.15
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-kicker": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "cover-title-block": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "trigger": "with-previous",
+          "delay": 0.15,
+          "duration": 0.6
+        },
+        "cover-kpi-1": {
+          "effect": "entrance_float",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "cover-kpi-2": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
+        },
+        "cover-kpi-3": {
+          "effect": "entrance_float",
+          "order": 5,
+          "trigger": "with-previous",
+          "delay": 0.45,
+          "duration": 0.45
+        }
+      }
+    },
+    "02_market_scale": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "01_cover",
+        "pairs": {
+          "accent-beacon": {
+            "from": "accent-beacon",
+            "to": "accent-beacon"
+          }
+        }
+      },
+      "groups": {
+        "evtol-market-scale": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "up"
+          },
+          "order": 1,
+          "duration": 0.7
+        },
+        "p02-driver-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "p02-driver-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.4
+        },
+        "p02-driver-3": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.45,
+          "duration": 0.4
+        }
+      }
+    },
+    "03_propulsion_architecture": {
+      "groups": {
+        "p03-cutaway-figure": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.6
+        },
+        "p03-telemetry-strip": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.1,
+          "duration": 0.55
+        },
+        "p03-pillar-1": {
+          "effect": "entrance_float",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "p03-pillar-2": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
+        },
+        "p03-pillar-3": {
+          "effect": "entrance_float",
+          "order": 5,
+          "trigger": "with-previous",
+          "delay": 0.45,
+          "duration": 0.45
+        }
+      }
+    },
+    "04_core_subsystems": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "03_propulsion_architecture",
+        "pairs": {
+          "subsys-propulsion": {
+            "from": "p03-pillar-1",
+            "to": "p04-bay-1"
+          },
+          "subsys-battery": {
+            "from": "p03-pillar-2",
+            "to": "p04-bay-2"
+          },
+          "subsys-avionics": {
+            "from": "p03-pillar-3",
+            "to": "p04-bay-3"
+          }
+        }
+      },
+      "groups": {
+        "p04-bay-4": {
+          "effect": "entrance_float",
+          "order": 1,
+          "delay": 0.1,
+          "duration": 0.55
+        }
+      }
+    },
+    "05_vertiport_airspace": {
+      "groups": {
+        "p05-vertiport-hub": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.55
+        },
+        "p05-airspace-network": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "p05-bridge-group": {
+          "effect": "entrance_split",
+          "effect_options": {
+            "direction": "vertical_out"
+          },
+          "order": 3,
+          "delay": 0.1,
+          "duration": 0.5
+        }
+      }
+    },
+    "06_certification_matrix": {
+      "groups": {
+        "evtol-cert-matrix": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.5
+        },
+        "p06-note-1": {
+          "effect": "entrance_float",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "p06-note-2": {
+          "effect": "entrance_float",
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
+        },
+        "p06-note-3": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.45,
+          "duration": 0.45
+        }
+      }
+    },
+    "07_unit_economics": {
+      "groups": {
+        "uam-cost-comparison": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.7
+        },
+        "p07-time-card": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.5
+        },
+        "p07-lever-1": {
+          "effect": "entrance_float",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "p07-lever-2": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.4
+        },
+        "p07-lever-3": {
+          "effect": "entrance_float",
+          "order": 5,
+          "trigger": "with-previous",
+          "delay": 0.45,
+          "duration": 0.4
+        }
+      }
+    },
+    "08_roadmap_closing": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "07_unit_economics",
+        "pairs": {
+          "accent-beacon": {
+            "from": "accent-beacon",
+            "to": "accent-beacon"
+          }
+        }
+      },
+      "groups": {
+        "p08-roadmap-ribbon": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 1,
+          "duration": 0.8
+        },
+        "p08-card-1": {
+          "effect": "entrance_float",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "p08-card-2": {
+          "effect": "entrance_float",
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
+        },
+        "p08-card-3": {
+          "effect": "entrance_float",
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.45,
+          "duration": 0.45
+        },
+        "p08-closing-banner": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.15,
+          "duration": 0.6
+        }
+      }
+    }
+  }
+}
