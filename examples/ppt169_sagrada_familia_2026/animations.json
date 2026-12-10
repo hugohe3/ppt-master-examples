@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.4,
+      "stagger": 0.12
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-kicker": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "cover-title-block": {
+          "effects": [
+            {"effect": "entrance_float", "order": 2, "trigger": "with-previous", "duration": 0.55, "delay": 0.12}
+          ]
+        },
+        "monograph-datum-bar": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 3, "trigger": "after-previous", "duration": 0.45, "delay": 0.08}
+          ]
+        }
+      }
+    },
+    "02_chronology_144_years": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {"morph_by": "object"},
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "01_cover",
+        "pairs": {
+          "monograph-datum-bar": {"from": "monograph-datum-bar", "to": "monograph-datum-bar"}
+        }
+      },
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "timeline-ribbon": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 2, "trigger": "after-previous", "duration": 0.55, "delay": 0.05}
+          ]
+        },
+        "epoch-1-founding": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 3, "trigger": "after-previous", "duration": 0.3, "delay": 0.04}
+          ]
+        },
+        "epoch-2-gaudi-turn": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "duration": 0.3, "delay": 0.16}
+          ]
+        },
+        "epoch-3-gaudi-legacy": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 5, "trigger": "with-previous", "duration": 0.3, "delay": 0.28}
+          ]
+        },
+        "epoch-4-civil-war": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 6, "trigger": "with-previous", "duration": 0.3, "delay": 0.40}
+          ]
+        },
+        "epoch-5-consecration": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 7, "trigger": "with-previous", "duration": 0.3, "delay": 0.52}
+          ]
+        },
+        "epoch-6-centenary-crown": {
+          "effects": [
+            {"effect": "entrance_float", "order": 8, "trigger": "with-previous", "duration": 0.4, "delay": 0.64}
+          ]
+        },
+        "scale-ledger": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 9, "trigger": "after-previous", "duration": 0.4, "delay": 0.08}
+          ]
+        }
+      }
+    },
+    "03_catenary_mechanics": {
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "gothic-thrust-panel": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "after-previous", "duration": 0.4, "delay": 0.05}
+          ]
+        },
+        "inversion-transition": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 3, "trigger": "after-previous", "duration": 0.35, "delay": 0.05}
+          ]
+        },
+        "catenary-mechanics-panel": {
+          "effects": [
+            {"effect": "entrance_float", "order": 4, "trigger": "after-previous", "duration": 0.45, "delay": 0.05}
+          ]
+        },
+        "chain-model-plate": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 5, "trigger": "after-previous", "duration": 0.45, "delay": 0.08}
+          ]
+        },
+        "geometry-anchor-card": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 6, "trigger": "after-previous", "duration": 0.35, "delay": 0.06}
+          ]
+        }
+      }
+    },
+    "04_stone_forest_interior": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {"morph_by": "object"},
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "03_catenary_mechanics",
+        "pairs": {
+          "geometry-anchor-card": {"from": "geometry-anchor-card", "to": "geometry-anchor-card"}
+        }
+      },
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "forest-photo-plate": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "duration": 0.55, "delay": 0.10}
+          ]
+        },
+        "vault-progression": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 3, "trigger": "after-previous", "duration": 0.45, "delay": 0.06}
+          ]
+        },
+        "column-evolution": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "after-previous", "duration": 0.4, "delay": 0.06}
+          ]
+        },
+        "interior-axis-pill": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 5, "trigger": "after-previous", "duration": 0.35, "delay": 0.06}
+          ]
+        }
+      }
+    },
+    "05_stained_glass_light": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {"morph_by": "object"},
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "04_stone_forest_interior",
+        "pairs": {
+          "interior-axis-pill": {"from": "interior-axis-pill", "to": "interior-axis-pill"}
+        }
+      },
+      "groups": {
+        "light-title-block": {
+          "effects": [
+            {"effect": "entrance_float", "order": 1, "trigger": "after-previous", "duration": 0.5, "delay": 0.0}
+          ]
+        },
+        "spectrum-east": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "after-previous", "duration": 0.4, "delay": 0.08}
+          ]
+        },
+        "spectrum-zenith": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 3, "trigger": "with-previous", "duration": 0.4, "delay": 0.24}
+          ]
+        },
+        "spectrum-west": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "duration": 0.4, "delay": 0.40}
+          ]
+        }
+      }
+    },
+    "06_three_facades_matrix": {
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "nativity-photo-plate": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "after-previous", "duration": 0.4, "delay": 0.05}
+          ]
+        },
+        "passion-photo-plate": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 3, "trigger": "with-previous", "duration": 0.4, "delay": 0.19}
+          ]
+        },
+        "glory-preview-card": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "duration": 0.4, "delay": 0.33}
+          ]
+        },
+        "p06-facades-table": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 5, "trigger": "after-previous", "duration": 0.5, "delay": 0.08}
+          ]
+        }
+      }
+    },
+    "07_eighteen_towers_chart": {
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "p07-towers-chart": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "up"}, "order": 2, "trigger": "after-previous", "duration": 0.55, "delay": 0.05}
+          ]
+        },
+        "jesus-tower-callout": {
+          "effects": [
+            {"effect": "entrance_float", "order": 3, "trigger": "after-previous", "duration": 0.45, "delay": 0.08}
+          ]
+        },
+        "tower-hierarchy-notes": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "after-previous", "duration": 0.35, "delay": 0.06}
+          ]
+        },
+        "montjuic-philosophy": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 5, "trigger": "after-previous", "duration": 0.35, "delay": 0.06}
+          ]
+        }
+      }
+    },
+    "08_tower_of_jesus_2026": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {"morph_by": "object"},
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "07_eighteen_towers_chart",
+        "pairs": {
+          "jesus-tower-callout": {"from": "jesus-tower-callout", "to": "jesus-tower-callout"}
+        }
+      },
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "star-tower-plate": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "duration": 0.5, "delay": 0.10}
+          ]
+        },
+        "eng-pillar-1": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 3, "trigger": "after-previous", "duration": 0.35, "delay": 0.05}
+          ]
+        },
+        "eng-pillar-2": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "duration": 0.35, "delay": 0.20}
+          ]
+        },
+        "eng-pillar-3": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 5, "trigger": "with-previous", "duration": 0.35, "delay": 0.35}
+          ]
+        },
+        "eng-workflow-strip": {
+          "effects": [
+            {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 6, "trigger": "after-previous", "duration": 0.45, "delay": 0.08}
+          ]
+        }
+      }
+    },
+    "09_centenary_city_tension": {
+      "groups": {
+        "page-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.35, "delay": 0.0}
+          ]
+        },
+        "momenta-header": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "after-previous", "duration": 0.25, "delay": 0.02}
+          ]
+        },
+        "momentum-1": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 3, "trigger": "after-previous", "duration": 0.3, "delay": 0.04}
+          ]
+        },
+        "momentum-2": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "duration": 0.3, "delay": 0.16}
+          ]
+        },
+        "momentum-3": {
+          "effects": [
+            {"effect": "entrance_float", "order": 5, "trigger": "with-previous", "duration": 0.35, "delay": 0.28}
+          ]
+        },
+        "momentum-4": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 6, "trigger": "with-previous", "duration": 0.3, "delay": 0.40}
+          ]
+        },
+        "urban-governance-panel": {
+          "effects": [
+            {"effect": "entrance_float", "order": 7, "trigger": "after-previous", "duration": 0.45, "delay": 0.08}
+          ]
+        },
+        "centenary-seal": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 8, "trigger": "after-previous", "duration": 0.35, "delay": 0.06}
+          ]
+        }
+      }
+    },
+    "10_legacy_epilogue": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {"morph_by": "object"},
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "09_centenary_city_tension",
+        "pairs": {
+          "centenary-seal": {"from": "centenary-seal", "to": "centenary-seal"}
+        }
+      },
+      "groups": {
+        "epilogue-title-quotes": {
+          "effects": [
+            {"effect": "entrance_float", "order": 1, "trigger": "after-previous", "duration": 0.55, "delay": 0.0}
+          ]
+        },
+        "legacy-takeaways": {
+          "effects": [
+            {"effect": "entrance_fade", "order": 2, "trigger": "after-previous", "duration": 0.5, "delay": 0.15}
+          ]
+        }
+      }
+    }
+  }
+}

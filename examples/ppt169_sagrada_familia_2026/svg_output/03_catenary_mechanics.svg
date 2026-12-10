@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22">
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#28598A" />
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#C87D28" />
+    </marker>
+  </defs>
+
+  <!-- Parchment ground -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F2EA" />
+  <line id="decor-header-rule" data-pptx-role="decoration" x1="48" y1="138" x2="1232" y2="138" stroke="#D2C7B7" stroke-width="1" />
+
+  <!-- Page Header -->
+  <g id="page-header" data-pptx-bounds="48 32 1184 100">
+    <use data-icon="tabler-outline/geometry" x="48" y="36" width="20" height="20" fill="#28598A" stroke-width="1.5" />
+    <text x="76" y="52" font-size="16" fill="#28598A" font-weight="bold" letter-spacing="1">02 / STRUCTURAL MECHANICS · 重力算法与直纹几何</text>
+    <text x="48" y="98" font-family="SimSun, Cambria, serif" font-size="40" font-weight="bold" fill="#1A1816">反重力悬链线：让石头摆脱飞扶壁的重力算法</text>
+    <text x="48" y="126" font-size="18" fill="#5A534A">高迪以 1:10 绳链铅袋模型完成「物理参数化计算」，让倾斜石柱沿纯受压轴线直抵大地</text>
+  </g>
+
+  <!-- Left Top Panel: Traditional Gothic Arch with Outward Thrust -->
+  <g id="gothic-thrust-panel" data-pptx-bounds="48 152 684 196">
+    <rect x="48" y="152" width="684" height="196" rx="4" fill="#FAF7F2" stroke="#D2C7B7" stroke-width="1" />
+    <rect x="48" y="152" width="5" height="196" fill="#B84A39" />
+
+    <text x="72" y="176" font-size="18" font-weight="bold" fill="#B84A39">传统哥特式拱券 · 水平外推力</text>
+    <text x="480" y="176" font-size="14" fill="#5A534A">必须依赖外置飞扶壁抵消侧推</text>
+
+    <!-- Vector diagram: Gothic pointed arch + vertical piers + external flying buttresses -->
+    <!-- Ground line -->
+    <line x1="88" y1="324" x2="536" y2="324" stroke="#5A534A" stroke-width="1.5" />
+    <!-- Left & Right heavy buttress piers -->
+    <rect x="104" y="218" width="26" height="106" fill="#D2C7B7" stroke="#5A534A" stroke-width="1" />
+    <rect x="494" y="218" width="26" height="106" fill="#D2C7B7" stroke="#5A534A" stroke-width="1" />
+    <!-- Flying buttress struts -->
+    <path d="M 130 252 Q 178 234 228 244 L 228 260 Q 178 250 130 270 Z" fill="#EDE6D8" stroke="#5A534A" stroke-width="1.2" />
+    <path d="M 494 252 Q 446 234 396 244 L 396 260 Q 446 250 494 270 Z" fill="#EDE6D8" stroke="#5A534A" stroke-width="1.2" />
+    <!-- Main vertical nave walls -->
+    <rect x="228" y="234" width="18" height="90" fill="#8C8378" />
+    <rect x="378" y="234" width="18" height="90" fill="#8C8378" />
+    <!-- Pointed Gothic arch -->
+    <path d="M 237 234 Q 256 206 312 196 Q 368 206 387 234" fill="none" stroke="#1A1816" stroke-width="4" />
+
+    <!-- Helper-authored Office preset thrust arrows -->
+    <g id="p03-thrust-left" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="leftArrow" data-pptx-frame="168 240 56 22" fill="#B84A39" stroke="none">
+      <path d="M 168 251 L 179 240 L 179 245.5 L 224 245.5 L 224 256.5 L 179 256.5 L 179 262 Z" />
+    </g>
+    <g id="p03-thrust-right" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="400 240 56 22" fill="#B84A39" stroke="none">
+      <path d="M 400 245.5 L 445 245.5 L 445 240 L 456 251 L 445 262 L 445 256.5 L 400 256.5 Z" />
+    </g>
+
+    <!-- Diagram labels -->
+    <text x="312" y="236" font-size="14" fill="#5A534A" text-anchor="middle">竖向拱顶荷载</text>
+    <text x="117" y="208" font-size="14" fill="#B84A39" text-anchor="middle">外扶壁</text>
+    <text x="507" y="208" font-size="14" fill="#B84A39" text-anchor="middle">外扶壁</text>
+
+    <!-- Right concise takeaway inside top panel -->
+    <text x="556" y="232" font-size="15" fill="#1A1816">外推力迫使教堂<tspan x="556" dy="24">外挂厚重<tspan font-weight="bold" fill="#B84A39">飞扶壁</tspan>，</tspan><tspan x="556" dy="24">被高迪称为结构的</tspan><tspan x="556" dy="24">「建筑拐杖」。</tspan></text>
+  </g>
+
+  <!-- Inversion Transition Arrow Strip -->
+  <g id="inversion-transition" data-pptx-bounds="48 354 684 38">
+    <g id="p03-invert-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="300 358 24 30" fill="#C87D28" stroke="none">
+      <path d="M 300 376 L 306 376 L 306 358 L 318 358 L 318 376 L 324 376 L 312 388 Z" />
+    </g>
+    <text x="336" y="379" font-size="16" font-weight="bold" fill="#C87D28">180° 镜像翻转：重力受拉悬链 → 建筑纯受压拱形</text>
+  </g>
+
+  <!-- Left Bottom Panel: Gaudi Hanging Chain -> Inverted Catenary Pure Compression -->
+  <g id="catenary-mechanics-panel" data-pptx-bounds="48 398 684 252">
+    <rect x="48" y="398" width="684" height="252" rx="4" fill="#FAF7F2" stroke="#28598A" stroke-width="1.5" />
+    <rect x="48" y="398" width="5" height="252" fill="#28598A" />
+
+    <text x="72" y="428" font-size="18" font-weight="bold" fill="#28598A">高迪倒置悬链体系 · 纯受压斜柱自稳</text>
+    <text x="456" y="428" font-size="14" fill="#5A534A">科洛尼亚·古埃尔实验 → 圣家堂应用</text>
+
+    <!-- Sub-diagram A: Hanging chain with lead shot weights (Pure Tension) -->
+    <line x1="78" y1="454" x2="246" y2="454" stroke="#5A534A" stroke-width="2" />
+    <path d="M 92 454 C 108 588 216 588 232 454" fill="none" stroke="#C87D28" stroke-width="3" stroke-dasharray="6,3" />
+    <!-- Suspended lead-shot bags -->
+    <line x1="122" y1="538" x2="122" y2="564" stroke="#5A534A" stroke-width="1.2" />
+    <circle cx="122" cy="568" r="5" fill="#C87D28" />
+    <line x1="162" y1="556" x2="162" y2="586" stroke="#5A534A" stroke-width="1.2" />
+    <circle cx="162" cy="590" r="6" fill="#C87D28" />
+    <line x1="202" y1="538" x2="202" y2="564" stroke="#5A534A" stroke-width="1.2" />
+    <circle cx="202" cy="568" r="5" fill="#C87D28" />
+    <text x="162" y="616" font-size="14" font-weight="bold" fill="#C87D28" text-anchor="middle">① 倒挂绳链与铅袋</text>
+    <text x="162" y="637" font-size="14" fill="#5A534A" text-anchor="middle">纯受拉 · 重力自动求解</text>
+
+    <!-- Flip indicator arrow between sub-diagrams -->
+    <line x1="256" y1="524" x2="298" y2="524" stroke="#C87D28" stroke-width="2" marker-end="url(#arrowGold)" />
+    <text x="276" y="512" font-size="14" font-weight="bold" fill="#C87D28" text-anchor="middle">镜像</text>
+
+    <!-- Sub-diagram B: Inverted catenary arch + branching inclined stone columns (Pure Compression) -->
+    <line x1="312" y1="596" x2="528" y2="596" stroke="#5A534A" stroke-width="2" />
+    <!-- Pure compression inverted catenary arch -->
+    <path d="M 332 596 C 350 456 490 456 508 596" fill="none" stroke="#28598A" stroke-width="5" />
+    <!-- Branching inner tree struts -->
+    <line x1="378" y1="504" x2="420" y2="466" stroke="#28598A" stroke-width="2.5" />
+    <line x1="462" y1="504" x2="420" y2="466" stroke="#28598A" stroke-width="2.5" />
+    <!-- Axial compression force vectors along inclined legs -->
+    <line x1="366" y1="502" x2="346" y2="578" stroke="#28598A" stroke-width="2" marker-end="url(#arrowBlue)" />
+    <line x1="474" y1="502" x2="494" y2="578" stroke="#28598A" stroke-width="2" marker-end="url(#arrowBlue)" />
+    <text x="420" y="616" font-size="14" font-weight="bold" fill="#28598A" text-anchor="middle">② 倒置悬链拱与斜柱</text>
+    <text x="420" y="637" font-size="14" fill="#5A534A" text-anchor="middle">纯受压传导 · 零飞扶壁</text>
+
+    <!-- Right concise synthesis inside bottom panel -->
+    <text x="548" y="476" font-size="15" fill="#1A1816">重力线与石柱倾斜角<tspan x="548" dy="25"><tspan font-weight="bold" fill="#28598A">完全重合</tspan>，建筑内外</tspan><tspan x="548" dy="25">几乎没有直角与直线；</tspan><tspan x="548" dy="25">调整一枚铅袋，整座</tspan><tspan x="548" dy="25">曲线网即刻重算。</tspan></text>
+  </g>
+
+  <!-- Right Top Museum Photo Plate: Real Gaudi Hanging Chain Model -->
+  <g id="chain-model-plate" data-pptx-bounds="764 152 468 364">
+    <rect x="764" y="152" width="468" height="364" rx="4" fill="#FAF7F2" stroke="#D2C7B7" stroke-width="1" />
+    <image href="../images/hanging_chain_model.jpg" x="772" y="160" width="452" height="300" preserveAspectRatio="xMidYMid slice" />
+    <text x="776" y="484" font-size="14" font-weight="bold" fill="#1A1816">FIG. 02 · 圣家堂博物馆馆藏高迪悬链负重模型（镜面成像）</text>
+    <text x="776" y="505" font-size="14" fill="#5A534A">© Sagrada Família (oficial) / Wikimedia / CC BY-SA 3.0</text>
+  </g>
+
+  <!-- Morph Source to P04: geometry-anchor-card (snip2DiagRect preset) -->
+  <g id="geometry-anchor-card" data-pptx-bounds="764 534 468 92">
+    <g id="p03-badge-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="764 534 468 92" fill="#1A1816" stroke="#C87D28" stroke-width="1.5">
+      <path d="M 764 534 L 1216.67 534 L 1232 549.33 L 1232 626 L 1232 626 L 779.33 626 L 764 610.67 L 764 534 Z" />
+    </g>
+    <text x="788" y="566" font-size="16" font-weight="bold" fill="#E5A854">三大直纹曲面：双曲面 · 抛物面 · 螺旋面</text>
+    <text x="788" y="592" font-size="15" fill="#F6F2EA">均可由直线扫掠生成，既简化石匠放样与采光声学，<tspan x="788" dy="22">更成为后世数字化 CNC 精准重建的数学密码。</tspan></text>
+  </g>
+
+  <!-- Page Footer -->
+  <g id="footer-p03" data-pptx-role="footer" data-pptx-bounds="48 672 1184 28" fill="#5A534A" font-size="14">
+    <text x="48" y="690">结构原理依据：Wikipedia《Sagrada Família》Geometric details · 科洛尼亚·古埃尔 1:10 悬链力学实验</text>
+    <text x="1232" y="690" text-anchor="end">03 / 10</text>
+  </g>
+</svg>
