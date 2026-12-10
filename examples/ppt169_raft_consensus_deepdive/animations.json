@@ -1,78 +1,568 @@
 {
   "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.45,
+      "stagger": 0.12
+    }
+  },
   "slides": {
-    "02_replicated_state_machine": {
+    "01_cover": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.5
+      },
       "groups": {
-        "rsm-diagram": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "after-previous" } ] }
+        "cover-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.55,
+          "delay": 0.1
+        },
+        "cover-meta": {
+          "effect": "entrance_fly",
+          "effect_options": { "direction": "up" },
+          "order": 2,
+          "duration": 0.5,
+          "decelerate": 0.65
+        }
       }
     },
-    "03_why_paxos_is_hard": {
+    "02_rsm_and_paxos_flaws": {
+      "transition": {
+        "effect": "push",
+        "effect_options": { "direction": "right" },
+        "duration": 0.55
+      },
       "groups": {
-        "chubby-quote": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "after-previous", "delay": 0.3 } ] }
+        "rsm-architecture": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "paxos-flaw-1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 2,
+          "duration": 0.45
+        },
+        "paxos-flaw-2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 3,
+          "duration": 0.45
+        },
+        "chubby-quote": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 4, "duration": 0.45 },
+            { "effect": "emphasis_bold_flash", "order": 5, "duration": 0.55, "delay": 0.15 }
+          ]
+        }
       }
     },
-    "04_designing_for_understandability": {
+    "03_raft_decomposition": {
+      "transition": {
+        "effect": "split",
+        "effect_options": { "orientation": "horizontal", "direction": "out" },
+        "duration": 0.55
+      },
       "groups": {
-        "consensus-decomposition": { "effects": [ { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "duration": 0.7, "trigger": "after-previous" } ] }
+        "design-methods": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "pillar-election": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 2,
+          "duration": 0.4
+        },
+        "pillar-replication": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 3,
+          "duration": 0.4
+        },
+        "pillar-safety": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 4,
+          "duration": 0.4
+        },
+        "extensions-strip": {
+          "effect": "entrance_rise_up",
+          "order": 5,
+          "duration": 0.5
+        }
+      }
+    },
+    "04_spec_state_rpc": {
+      "transition": {
+        "effect": "cover",
+        "effect_options": { "direction": "up" },
+        "duration": 0.55
+      },
+      "groups": {
+        "fig2-spec-table": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.5
+        },
+        "minimalism-callout": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.4
+        },
+        "universal-term-rule": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.4
+        }
       }
     },
     "05_states_and_terms": {
+      "transition": {
+        "effect": "wipe",
+        "effect_options": { "direction": "right" },
+        "duration": 0.5
+      },
       "groups": {
-        "state-triad": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "after-previous" } ] },
-        "term-timeline": { "effects": [ { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 2, "duration": 0.7, "trigger": "after-previous" } ] }
+        "state-machine-diagram": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "timeout-trigger-note": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "duration": 0.35 },
+            { "effect": "emphasis_flash_bulb", "order": 3, "duration": 0.55, "delay": 0.1 }
+          ]
+        },
+        "term-timeline": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.65
+        },
+        "stale-leader-exit": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 5, "duration": 0.35 },
+            { "effect": "exit_fade", "order": 6, "duration": 0.45, "delay": 0.5 }
+          ]
+        }
       }
     },
     "06_leader_election": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "05_states_and_terms", "pairs": { "raft-states": { "from": "state-triad", "to": "state-strip" } } },
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "05_states_and_terms",
+        "pairs": {
+          "term-state-hud": {
+            "from": "term-state-hud",
+            "to": "term-state-hud"
+          }
+        }
+      },
       "groups": {
-        "election-steps": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.5, "trigger": "after-previous" } ] },
-        "election-outcomes": { "effects": [ { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous" } ] },
-        "randomized-timeout": { "effects": [ { "effect": "entrance_fade", "order": 3, "duration": 0.5, "trigger": "after-previous" } ] }
+        "timeout-alert-badge": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "duration": 0.35 },
+            { "effect": "emphasis_teeter", "order": 2, "duration": 0.5, "delay": 0.08 }
+          ]
+        },
+        "election-candidate": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "trigger": "with-previous",
+          "duration": 0.4
+        },
+        "rpc-lane-label": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "trigger": "with-previous",
+          "duration": 0.4
+        },
+        "election-followers": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "trigger": "with-previous",
+          "duration": 0.4
+        },
+        "rpc-vote-pkt": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 6, "duration": 0.3 },
+            {
+              "effect": "path_right",
+              "effect_options": { "relative": true },
+              "order": 7,
+              "duration": 0.9,
+              "accelerate": 0.25,
+              "decelerate": 0.6
+            }
+          ]
+        },
+        "quorum-elected-badge": {
+          "effect": "entrance_zoom",
+          "effect_options": { "direction": "in" },
+          "order": 8,
+          "duration": 0.45
+        },
+        "split-vote-panel": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 9,
+          "duration": 0.5
+        },
+        "election-rules": {
+          "effect": "entrance_fade",
+          "order": 10,
+          "duration": 0.45
+        }
       }
     },
     "07_log_replication": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "06_leader_election",
+        "pairs": {
+          "term-state-hud": {
+            "from": "term-state-hud",
+            "to": "term-state-hud"
+          }
+        }
+      },
       "groups": {
-        "log-index-axis": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.4, "trigger": "after-previous" } ] },
-        "log-strip": { "effects": [ { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 2, "duration": 0.6, "trigger": "after-previous" } ] },
-        "follower-logs": { "effects": [ { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "duration": 0.8, "trigger": "after-previous" } ] },
-        "commit-rule": { "effects": [ { "effect": "entrance_fade", "order": 4, "duration": 0.5, "trigger": "after-previous", "delay": 0.2 } ] }
+        "log-matrix": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "replication-sidebar": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "trigger": "with-previous",
+          "duration": 0.45
+        },
+        "rpc-append-pkt": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 3, "duration": 0.3 },
+            {
+              "effect": "path_down",
+              "effect_options": { "relative": true },
+              "order": 4,
+              "duration": 0.9,
+              "accelerate": 0.25,
+              "decelerate": 0.6
+            }
+          ]
+        },
+        "nextindex-rule": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.45
+        },
+        "conflict-uncommitted-tag": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 6, "duration": 0.35 },
+            { "effect": "emphasis_teeter", "order": 7, "duration": 0.45, "delay": 0.15 },
+            { "effect": "exit_dissolve", "order": 8, "duration": 0.55, "delay": 0.45 }
+          ]
+        }
       }
     },
-    "08_log_matching": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "07_log_replication", "pairs": { "leader-log": { "from": "log-strip", "to": "log-strip" } } },
+    "08_safety_figure8": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "07_log_replication",
+        "pairs": {
+          "term-state-hud": {
+            "from": "term-state-hud",
+            "to": "term-state-hud"
+          }
+        }
+      },
       "groups": {
-        "conflict-rows": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.7, "trigger": "after-previous" } ] },
-        "repair-rule": { "effects": [ { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous", "delay": 0.2 } ] }
+        "election-restriction-rule": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "fig8-setup-abc": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.65
+        },
+        "fig8-danger-d": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 3, "duration": 0.4 },
+            {
+              "effect": "emphasis_flash_bulb",
+              "order": 4,
+              "duration": 0.6,
+              "delay": 0.1,
+              "after_effect": { "type": "dim", "color": "#475569" }
+            }
+          ]
+        },
+        "fig8-safe-e": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 5, "duration": 0.45 },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": { "size": 106 },
+              "auto_reverse": true,
+              "order": 6,
+              "duration": 0.55,
+              "delay": 0.1
+            }
+          ]
+        },
+        "fig8-commit-ironlaw": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 7,
+          "duration": 0.45
+        }
       }
     },
-    "10_rpc_contract": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "09_safety", "pairs": { "figure2-panel": { "from": "commit-rule-code", "to": "append-entries-code" } } }
-    },
-    "11_membership_and_snapshots": {
+    "09_safety_invariants_qa": {
+      "transition": {
+        "effect": "wipe",
+        "effect_options": { "direction": "right" },
+        "duration": 0.5
+      },
       "groups": {
-        "config-change": { "effects": [ { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "duration": 0.8, "trigger": "after-previous" } ] }
+        "fig3-safety-table": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.5
+        },
+        "qa-answer-1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "trigger": "on-click",
+          "trigger_shape": "qa-trigger-1",
+          "order": 1,
+          "duration": 0.45
+        },
+        "qa-answer-2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "trigger": "on-click",
+          "trigger_shape": "qa-trigger-2",
+          "order": 1,
+          "duration": 0.45
+        }
       }
     },
-    "12_understandability_study": {
+    "10_membership_joint_consensus": {
+      "transition": {
+        "effect": "push",
+        "effect_options": { "direction": "right" },
+        "duration": 0.55
+      },
       "groups": {
-        "headline-stat": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "after-previous" } ] }
+        "direct-switch-danger": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 1, "duration": 0.4 },
+            { "effect": "emphasis_flash_bulb", "order": 2, "duration": 0.55, "delay": 0.1 }
+          ]
+        },
+        "joint-consensus-timeline": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.65
+        },
+        "old-leader-stepdown": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 4, "duration": 0.35 },
+            { "effect": "exit_dissolve", "order": 5, "duration": 0.55, "delay": 0.5 }
+          ]
+        },
+        "reconfig-edge-1": {
+          "effect": "entrance_rise_up",
+          "order": 6,
+          "duration": 0.4
+        },
+        "reconfig-edge-2": {
+          "effect": "entrance_rise_up",
+          "order": 7,
+          "duration": 0.4
+        },
+        "reconfig-edge-3": {
+          "effect": "entrance_rise_up",
+          "order": 8,
+          "duration": 0.4
+        }
       }
     },
-    "13_election_latency": {
+    "11_snapshots_and_client": {
+      "transition": {
+        "effect": "wipe",
+        "effect_options": { "direction": "right" },
+        "duration": 0.5
+      },
       "groups": {
-        "recommendation": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "after-previous", "delay": 0.3 } ] }
+        "snapshot-compaction": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 1,
+          "duration": 0.55
+        },
+        "snapshot-engineering": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.45
+        },
+        "client-routing": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 3,
+          "duration": 0.4
+        },
+        "client-idempotency": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 4,
+          "duration": 0.4
+        },
+        "client-linearizable-read": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 5,
+          "duration": 0.4
+        }
       }
     },
-    "14_tradeoffs_and_reading": {
+    "12_user_study_evaluation": {
+      "transition": {
+        "effect": "reveal",
+        "effect_options": { "direction": "right", "through_black": false },
+        "duration": 0.55
+      },
       "groups": {
-        "tradeoff-1": { "effects": [ { "effect": "entrance_fade", "order": 1, "duration": 0.4, "trigger": "after-previous" } ] },
-        "tradeoff-2": { "effects": [ { "effect": "entrance_fade", "order": 2, "duration": 0.4, "trigger": "after-previous" } ] },
-        "tradeoff-3": { "effects": [ { "effect": "entrance_fade", "order": 3, "duration": 0.4, "trigger": "after-previous" } ] },
-        "tradeoff-4": { "effects": [ { "effect": "entrance_fade", "order": 4, "duration": 0.4, "trigger": "after-previous" } ] },
-        "further-reading": { "effects": [ { "effect": "entrance_fade", "order": 5, "duration": 0.5, "trigger": "after-previous", "delay": 0.2 } ] }
+        "user-study-survey-chart": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.5
+        },
+        "kpi-higher-ratio": {
+          "effect": "entrance_rise_up",
+          "order": 2,
+          "duration": 0.4
+        },
+        "kpi-score-gap": {
+          "effects": [
+            { "effect": "entrance_rise_up", "order": 3, "duration": 0.4 },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": { "size": 105 },
+              "auto_reverse": true,
+              "order": 4,
+              "duration": 0.5,
+              "delay": 0.1
+            }
+          ]
+        },
+        "table1-bias-control": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.45
+        }
+      }
+    },
+    "13_timing_and_performance": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.5
+      },
+      "groups": {
+        "timing-scale-bar": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "timing-inequality-formula": {
+          "effect": "entrance_zoom",
+          "effect_options": { "direction": "in" },
+          "order": 2,
+          "trigger": "with-previous",
+          "duration": 0.45
+        },
+        "election-downtime-cdf": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.65
+        },
+        "randomization-ablation": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.45
+        },
+        "recommended-timeout": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 5, "duration": 0.4 },
+            { "effect": "emphasis_bold_flash", "order": 6, "duration": 0.5, "delay": 0.1 }
+          ]
+        }
+      }
+    },
+    "14_conclusion_synthesis": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      },
+      "groups": {
+        "related-work-strip": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "takeaway-1": {
+          "effect": "entrance_rise_up",
+          "order": 2,
+          "duration": 0.4
+        },
+        "takeaway-2": {
+          "effect": "entrance_rise_up",
+          "order": 3,
+          "duration": 0.4
+        },
+        "takeaway-3": {
+          "effect": "entrance_rise_up",
+          "order": 4,
+          "duration": 0.4
+        },
+        "closing-thesis": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.65
+        }
       }
     }
   }

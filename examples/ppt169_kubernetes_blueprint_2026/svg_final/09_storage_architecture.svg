@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" data-pptx-page-role="content">
+  <defs>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8" />
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#10B981" />
+    </marker>
+  </defs>
+
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A" />
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#13233D" stroke-width="1" />
+  <path id="blueprint-frame" data-pptx-role="decoration" d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708" fill="none" stroke="#1E3252" stroke-width="1" />
+
+  
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">08 | PERSISTENT STORAGE &amp; CSI ARCHITECTURE</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">09 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">持久存储体系：请求、实体、配方三层解耦</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2" />
+  </g>
+
+  
+  <g id="storage-pvc-pv-chain" data-pptx-bounds="48 142 1184 224">
+    
+    <rect x="48" y="180" width="124" height="120" rx="6" fill="#0D172B" stroke="#38BDF8" stroke-width="1.4" />
+    
+  <g transform="translate(94, 196) scale(1.33333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" />
+    <path d="M12 12l8 -4.5" />
+    <path d="M12 12l0 9" />
+    <path d="M12 12l-8 -4.5" />
+  </g>
+    <text x="110" y="254" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#F1F5F9" text-anchor="middle">Pod</text>
+    <text x="110" y="278" font-size="13" fill="#94A3B8" text-anchor="middle">挂载消费卷</text>
+
+    
+    <line x1="172" y1="240" x2="206" y2="240" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)" />
+
+    
+    <g id="p09-box-pvc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="210 154 218 174" data-pptx-av-adj="val 12000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.6">
+      <path d="M 210 154 L 407.12 154 L 428 174.88 L 428 328 L 210 328 Z" />
+    </g>
+    <text x="228" y="182" font-family="Consolas, monospace" font-size="12" fill="#7DD3FC">NAMESPACED</text>
+    <text x="228" y="210" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#38BDF8">PVC</text>
+    <text x="272" y="210" font-size="16" font-weight="bold" fill="#F1F5F9">· 存储请求</text>
+    <text fill="#CBD5E1" font-size="14" x="228" y="240">PersistentVolumeClaim</text><text fill="#CBD5E1" font-size="14" x="228" y="262">由应用声明所需容量、访问</text><text fill="#CBD5E1" font-size="14" x="228" y="284">模式与卷模式，隶属命名空间</text><line x1="428" y1="240" x2="464" y2="240" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)" />
+    <text x="448" y="226" font-size="12" fill="#7DD3FC" text-anchor="middle">绑定</text>
+
+    
+    <g id="p09-can-pv" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="468 154 206 174" data-pptx-av-adj="val 15000" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.8">
+      <path d="M 468 167.05 A 103 13.05 0 0 0 674 167.05 L 674 314.95 A 103 13.05 0 0 1 468 314.95 Z" stroke="none" />
+      <path d="M 468 167.05 A 103 13.05 0 0 1 674 167.05 A 103 13.05 0 0 1 468 167.05 Z" fill="#767186" stroke="none" />
+      <path d="M 674 167.05 A 103 13.05 0 0 1 468 167.05 A 103 13.05 0 0 1 674 167.05 L 674 314.95 A 103 13.05 0 0 1 468 314.95 L 468 167.05" fill="none" />
+    </g>
+    <text x="571" y="206" font-family="Consolas, monospace" font-size="12" fill="#DDD6FE" text-anchor="middle">CLUSTER-SCOPED</text>
+    <text x="571" y="232" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PV · 存储实体</text>
+    <text x="571" y="262" font-size="13" fill="#EDE9FE" text-anchor="middle">已供给的集群级持久卷</text>
+    <text x="571" y="284" font-size="13" fill="#C4B5FD" text-anchor="middle">拥有独立于 Pod 的生命周期</text>
+
+    
+    <line x1="714" y1="240" x2="678" y2="240" stroke="#10B981" stroke-width="2" marker-end="url(#arrGreen)" />
+    <text x="694" y="226" font-size="12" fill="#34D399" text-anchor="middle">供给</text>
+
+    
+    <g id="p09-box-sc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="714 154 218 174" data-pptx-av-adj="val 12000" fill="#064E3B" stroke="#10B981" stroke-width="1.6">
+      <path d="M 714 154 L 911.12 154 L 932 174.88 L 932 328 L 714 328 Z" />
+    </g>
+    <text x="732" y="182" font-family="Consolas, monospace" font-size="12" fill="#A7F3D0">DYNAMIC RECIPE</text>
+    <text x="732" y="210" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#34D399">StorageClass</text>
+    <text fill="#D1FAE5" font-size="14" x="732" y="238">管理员定义的动态供给配方，</text><text fill="#D1FAE5" font-size="14" x="732" y="260">按 PVC 需求自动按需创建</text><text fill="#D1FAE5" font-size="14" x="732" y="282">底层 PV 存储实体</text><line x1="932" y1="240" x2="968" y2="240" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrCyan)" />
+
+    
+    <g id="p09-box-csi" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="972 154 260 174" data-pptx-av-adj="val 12000" fill="#101E36" stroke="#38BDF8" stroke-width="1.4">
+      <path d="M 972 154 L 1211.12 154 L 1232 174.88 L 1232 328 L 972 328 Z" />
+    </g>
+    
+  <g transform="translate(988, 170)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M7 12l5 5l-1.5 1.5a3.536 3.536 0 1 1 -5 -5l1.5 -1.5" />
+    <path d="M17 12l-5 -5l1.5 -1.5a3.536 3.536 0 1 1 5 5l-1.5 1.5" />
+    <path d="M3 21l2.5 -2.5" />
+    <path d="M18.5 5.5l2.5 -2.5" />
+    <path d="M10 11l-2 2" />
+    <path d="M13 14l-2 2" />
+  </g>
+    <text x="1020" y="188" font-size="16" font-weight="bold" fill="#38BDF8">CSI 驱动标准</text>
+    <text fill="#CBD5E1" font-size="13" x="988" y="216">Container Storage Interface</text><text fill="#CBD5E1" font-size="13" x="988" y="236">统一云块存储 / NFS / Ceph</text><rect x="988" y="256" width="224" height="54" rx="4" fill="#070D1A" stroke="#F59E0B" stroke-width="1" />
+    <text x="1000" y="279" font-size="13" font-weight="bold" fill="#FBBF24">树内（In-Tree）插件已废弃</text>
+    <text x="1000" y="299" font-size="12" fill="#94A3B8">全部新存储后端均以 CSI 接入</text>
+
+    
+    <text x="48" y="356" font-size="14" fill="#94A3B8">解耦价值：业务研发只关心 PVC 诉求，运维团队通过 StorageClass + CSI 统一管理异构存储后端与容量规格。</text>
+  </g>
+
+  
+  <g id="storage-access-modes" data-pptx-bounds="48 384 748 290">
+    <rect x="48" y="386" width="748" height="286" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.4" />
+    <text x="68" y="418" font-size="18" font-weight="bold" fill="#F1F5F9">访问模式（Access Modes）— 注意区分“节点数”与“单 Pod”</text>
+    <line x1="68" y1="432" x2="776" y2="432" stroke="#1E3252" stroke-width="1" />
+
+    
+    <rect x="68" y="446" width="344" height="98" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="84" y="472" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#38BDF8">RWO</text>
+    <text x="132" y="472" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">ReadWriteOnce</text>
+    <text x="84" y="498" font-size="14" fill="#F1F5F9">单节点可读写挂载</text>
+    <text x="84" y="524" font-size="13" fill="#94A3B8">同一节点上的多个 Pod 仍可共享此卷</text>
+
+    
+    <rect x="432" y="446" width="344" height="98" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1.2" />
+    <text x="448" y="472" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#CBD5E1">ROX</text>
+    <text x="496" y="472" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">ReadOnlyMany</text>
+    <text x="448" y="498" font-size="14" fill="#F1F5F9">多节点同时只读挂载</text>
+    <text x="448" y="524" font-size="13" fill="#94A3B8">适合共享只读配置、模型权重或静态资源</text>
+
+    
+    <rect x="68" y="558" width="344" height="98" rx="4" fill="#101E36" stroke="#10B981" stroke-width="1.2" />
+    <text x="84" y="584" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#34D399">RWX</text>
+    <text x="132" y="584" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">ReadWriteMany</text>
+    <text x="84" y="610" font-size="14" fill="#F1F5F9">多节点并发读写挂载</text>
+    <text x="84" y="636" font-size="13" fill="#94A3B8">需底层 NFS / CephFS 等共享文件系统支持</text>
+
+    
+    <rect x="432" y="558" width="344" height="98" rx="4" fill="#1A1336" stroke="#F59E0B" stroke-width="1.5" />
+    
+  <g transform="translate(742, 570) scale(0.833333)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" />
+    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+    <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+  </g>
+    <text x="448" y="584" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#FBBF24">RWOP</text>
+    <text x="504" y="584" font-family="Consolas, monospace" font-size="13" fill="#FDE68A">ReadWriteOncePod</text>
+    <text x="448" y="610" font-size="14" font-weight="bold" fill="#F1F5F9">严格限定单个 Pod 独占读写</text>
+    <text x="448" y="636" font-size="13" fill="#CBD5E1">唯一精确到 Pod 粒度的访问锁定模式</text>
+  </g>
+
+  
+  <g id="storage-policies-modes" data-pptx-bounds="816 384 416 290">
+    <g id="p09-panel-policy" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="816 386 416 286" data-pptx-av-adj="val 9000" fill="#0D172B" stroke="#1E3252" stroke-width="1.4">
+      <path d="M 816 386 L 1206.26 386 L 1232 411.74 L 1232 672 L 816 672 Z" />
+    </g>
+
+    
+    <text x="836" y="418" font-size="17" font-weight="bold" fill="#F1F5F9">回收策略（PVC 删除后处理 PV）</text>
+    <line x1="836" y1="432" x2="1210" y2="432" stroke="#1E3252" stroke-width="1" />
+
+    <rect x="836" y="444" width="114" height="32" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+    <text x="893" y="465" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399" text-anchor="middle">Retain</text>
+    <text x="962" y="465" font-size="14" fill="#CBD5E1">保留 PV 与数据，待人工清理</text>
+
+    <rect x="836" y="484" width="114" height="32" rx="3" fill="#2A121C" stroke="#F43F5E" stroke-width="1" />
+    <text x="893" y="505" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FB7185" text-anchor="middle">Delete</text>
+    <text x="962" y="505" font-size="14" fill="#CBD5E1">同步销毁 PV 及底层存储卷</text>
+
+    <rect x="836" y="524" width="114" height="28" rx="3" fill="#1E1824" stroke="#475569" stroke-width="0.9" stroke-dasharray="3,2" />
+    <text x="893" y="543" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="middle" text-decoration="line-through">Recycle</text>
+    <text x="962" y="543" font-size="13" fill="#94A3B8">旧版擦除复用策略（已废弃）</text>
+
+    
+    <text x="836" y="584" font-size="17" font-weight="bold" fill="#F1F5F9">卷模式（Volume Mode）</text>
+    <line x1="836" y1="596" x2="1210" y2="596" stroke="#1E3252" stroke-width="1" />
+
+    
+  <g transform="translate(836, 610) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 0 1 5 -5" />
+    <path d="M12 17a5 5 0 0 0 5 -5" />
+  </g>
+    <text x="866" y="626" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">Filesystem</text>
+    <text x="964" y="626" font-size="14" fill="#CBD5E1">默认 · 格式化挂载为目录</text>
+
+    
+  <g transform="translate(836, 640) scale(0.916667)" fill="none" stroke="#A78BFA" stroke-width="2">
+    <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+    <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+    <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+  </g>
+    <text x="866" y="656" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#A78BFA">Block</text>
+    <text x="964" y="656" font-size="14" fill="#CBD5E1">直接暴露裸块设备给容器</text>
+  </g>
+</svg>

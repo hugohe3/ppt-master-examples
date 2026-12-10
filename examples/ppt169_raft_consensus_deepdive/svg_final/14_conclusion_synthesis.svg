@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="ending">
+  <defs>
+    <linearGradient id="closingRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623" />
+  <path id="blueprint-corners" data-pptx-role="decoration" d="M36 56 V36 H56 M1244 56 V36 H1224 M36 664 V684 H56 M1244 664 V684 H1224" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.4" />
+
+  
+  <g id="header" data-pptx-bounds="56 36 1168 96">
+    <text x="56" y="58" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#38BDF8" letter-spacing="1.5">§9.2, §10–§11 RELATED WORK &amp; ENGINEERING LEGACY</text>
+    <text x="56" y="96" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34" font-weight="700" fill="#E6EDF5">结语：让“可理解性”成为系统设计的一等公民</text>
+    <text x="56" y="124" font-size="16" fill="#94A3B8">正确性与性能只有在开发者真正看懂协议、能在演进中守住不变量时，才能转化为生产可靠性。</text>
+  </g>
+
+  
+  <g id="related-work-strip" data-pptx-bounds="56 144 1168 156">
+    <rect x="56" y="144" width="444" height="156" rx="4" fill="#10273B" stroke="#38BDF8" stroke-width="1.8" />
+    <text x="76" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">RAFT (LOGCABIN · 2014)</text>
+    <text x="76" y="198" font-size="17" font-weight="700" fill="#E6EDF5">强领导者 · 单向日志流 · 4 种核心消息</text>
+    <text font-size="14" fill="#CBD5E1" x="76" y="226">① 仅 ~2,000 行 C++ 核心实现 + ~400 行 TLA+ 形式化证明；
+      </text><text font-size="14" fill="#CBD5E1" x="76" y="248"><tspan>② 共同一致变更不停服，无须额外双向补日志机制；</tspan>
+      </text><text font-size="14" fill="#CBD5E1" x="76" y="270"><tspan>③ 论文发表时已涌现约 25 个独立第三方开源实现。</tspan>
+    </text><rect x="520" y="144" width="342" height="156" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1" />
+    <text x="540" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F59E0B">PAXOS / EPAXOS</text>
+    <text x="540" y="198" font-size="17" font-weight="700" fill="#E6EDF5">对等架构 · 缺 Multi-Paxos 标准</text>
+    <text font-size="14" fill="#CBD5E1" x="540" y="226">选主与基础共识正交导致两套机制叠加；
+      </text><text font-size="14" fill="#CBD5E1" x="540" y="248"><tspan>EPaxos 借无主可交换性降低 WAN 延迟，</tspan>
+      </text><text font-size="14" fill="#CBD5E1" x="540" y="270"><tspan>但以显著上升的协议复杂度为代价。</tspan>
+    </text><rect x="882" y="144" width="342" height="156" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1" />
+    <text x="902" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#94A3B8">VR / ZOOKEEPER (ZAB)</text>
+    <text x="902" y="198" font-size="17" font-weight="700" fill="#E6EDF5">10 种核心消息 · 双向日志流</text>
+    <text font-size="14" fill="#CBD5E1" x="902" y="226">虽同样采用领导者制，但新主选举需双向
+      </text><text font-size="14" fill="#CBD5E1" x="902" y="248"><tspan>回传缺失日志；VR 集群成员变更期间须</tspan>
+      </text><text font-size="14" fill="#CBD5E1" x="902" y="270"><tspan>暂停常规请求处理，消息面更复杂。</tspan>
+    </text></g>
+
+  
+  <g id="takeaway-1" data-pptx-bounds="56 324 366 196">
+    <line x1="56" y1="326" x2="422" y2="326" stroke="#38BDF8" stroke-width="2.5" />
+    
+  <g transform="translate(56, 346) scale(1.08333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M12 6l4 6l5 -4l-2 10h-14l-2 -10l5 4l4 -6" />
+  </g>
+    <text x="92" y="366" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20" font-weight="700" fill="#E6EDF5">01 · 以约束换确定性</text>
+    <text font-size="15" fill="#CBD5E1" x="56" y="402">强领导者与“禁止日志空洞”主动放弃了极少
+      </text><text font-size="15" fill="#CBD5E1" x="56" y="428"><tspan>数无主优化，却把需要推理的异常组合状态</tspan>
+      </text><text font-size="15" fill="#CBD5E1" x="56" y="454"><tspan>压缩了数个量级，换来极高的工程可维护性。</tspan>
+    </text></g>
+
+  <g id="takeaway-2" data-pptx-bounds="457 324 366 196">
+    <line x1="457" y1="326" x2="823" y2="326" stroke="#34D399" stroke-width="2.5" />
+    
+  <g transform="translate(457, 346) scale(1.08333)" fill="none" stroke="#34D399" stroke-width="2">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+    <path d="M15 19l2 2l4 -4" />
+  </g>
+    <text x="493" y="366" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20" font-weight="700" fill="#E6EDF5">02 · 正交边界支撑形式化</text>
+    <text font-size="15" fill="#CBD5E1" x="457" y="402">选举、复制、安全性、成员变更与快照各司
+      </text><text font-size="15" fill="#CBD5E1" x="457" y="428"><tspan>其职；清晰模块边界不仅让开发者容易上手，</tspan>
+      </text><text font-size="15" fill="#CBD5E1" x="457" y="454"><tspan>也让 400 行 TLA+ 证明直接对应生产代码。</tspan>
+    </text></g>
+
+  <g id="takeaway-3" data-pptx-bounds="858 324 366 196">
+    <line x1="858" y1="326" x2="1224" y2="326" stroke="#F59E0B" stroke-width="2.5" />
+    
+  <g transform="translate(858, 346) scale(1.08333)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M12 7v5l3 3" />
+  </g>
+    <text x="894" y="366" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20" font-weight="700" fill="#E6EDF5">03 · 显明直觉胜过脆弱精巧</text>
+    <text font-size="15" fill="#CBD5E1" x="858" y="402">以 150–300 ms 随机超时替换复杂候选人排
+      </text><text font-size="15" fill="#CBD5E1" x="858" y="428"><tspan>名仲裁，证明在分布式系统中，“显而易见</tspan>
+      </text><text font-size="15" fill="#CBD5E1" x="858" y="454"><tspan>为何正确”远胜过充满微妙边界的精巧设计。</tspan>
+    </text></g>
+
+  
+  <g id="closing-thesis" data-pptx-bounds="56 544 1168 106">
+    <rect x="56" y="544" width="1168" height="106" rx="4" fill="#122136" stroke="#1F354D" stroke-width="1" />
+    <rect x="56" y="544" width="1168" height="3" fill="url(#closingRule)" />
+    <text x="84" y="586" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">“除非开发者真正理解算法并建立起直觉，否则在不可避免的工程扩展与演进中，很难守住其优良特性。”</text>
+    <text x="84" y="624" font-size="14" fill="#94A3B8">Diego Ongaro &amp; John Ousterhout · In Search of an Understandable Consensus Algorithm (Extended Version) · §11 Conclusion</text>
+  </g>
+
+  
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1" />
+    <text x="56" y="694" font-size="13" fill="#94A3B8">Stanford University · USENIX ATC'14 · Raft Consensus Deep-Dive</text>
+    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#38BDF8" text-anchor="end">RAFT / 14 · END</text>
+  </g>
+</svg>

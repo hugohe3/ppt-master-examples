@@ -1,78 +1,192 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
   <defs>
-    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#38BDF8" flood-opacity="0.5"/>
-    </filter>
+    <linearGradient id="cpMiniTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
   </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">01 · TOPOLOGY OVERVIEW</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">02 / 13</text>
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
+
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">01 | TWO-PLANE ARCHITECTURE</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">02 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">双平面架构：决策与执行经由 API 脊柱解耦</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p2-title" data-pptx-bounds="60 84 1160 80">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">两个平面，一条脊柱</text>
-    <text x="60" y="154" font-size="17" fill="#8FA0B8">一个 Kubernetes 集群是两平面系统；所有组件都只通过 kube-apiserver 交流，这是整座架构的脊柱。</text>
+  <!-- Morph Target from P01 cp-prism-hero: Scaled Isometric Control Plane Prism -->
+  <g id="cp-prism-mini" data-pptx-bounds="48 142 204 156">
+    <polygon points="150,148 242,174 242,254 150,282 58,254 58,174"
+             fill="none" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="4,4" stroke-opacity="0.6"/>
+    <polygon points="68,236 150,260 150,278 68,254" fill="#5B21B6" stroke="#A78BFA" stroke-width="1"/>
+    <polygon points="150,260 232,236 232,254 150,278" fill="#4C1D95" stroke="#A78BFA" stroke-width="1"/>
+    <polygon points="150,158 232,182 232,236 150,260 68,236 68,182"
+             fill="url(#cpMiniTop)" stroke="#DDD6FE" stroke-width="1.4"/>
+    <use data-icon="simple-icons/kubernetes" x="132" y="170" width="36" height="36" fill="#FFFFFF"/>
+    <text x="150" y="232" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">CONTROL PLANE</text>
+    <text x="150" y="294" font-size="14" fill="#A78BFA" text-anchor="middle">全局决策层</text>
   </g>
 
-  <g id="p2-control-plane" data-pptx-bounds="60 190 480 290">
-    <rect x="60" y="190" width="480" height="290" fill="#111C30" stroke="#243350" stroke-width="1"/>
-    <rect x="60" y="190" width="6" height="290" fill="#A78BFA"/>
-    <use data-icon="phosphor-duotone/cpu" x="90" y="214" width="36" height="36" fill="#A78BFA"/>
-    <text x="140" y="232" font-size="22" font-weight="bold" fill="#E6EDF7">控制平面</text>
-    <text x="140" y="254" font-family="Consolas" font-size="12" letter-spacing="2" fill="#A78BFA">CONTROL PLANE</text>
-    <text x="90" y="296" font-size="17" fill="#C7D2E3">全局决策者。</text>
-    <text x="90" y="330" font-size="16" fill="#C7D2E3">• 调度工作负载到节点<tspan x="90" dy="28">• 响应集群事件</tspan><tspan x="90" dy="28">• 保存每个 API 对象的期望状态</tspan></text>
-    <text x="90" y="448" font-size="13" fill="#8FA0B8">最小集群：1 台控制平面主机 + 1 个工作节点</text>
-  </g>
-
-  <g id="p2-spine" data-pptx-bounds="548 190 184 290">
-    <rect x="600" y="190" width="80" height="290" rx="6" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5" filter="url(#glowCyan)"/>
-    <text x="640" y="238" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#38BDF8">kube-</text>
-    <text x="640" y="256" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#38BDF8">apiserver</text>
-    <line x1="612" y1="272" x2="668" y2="272" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="640" y="296" text-anchor="middle" font-size="12" fill="#C7D2E3">唯一直接</text>
-    <text x="640" y="314" text-anchor="middle" font-size="12" fill="#C7D2E3">读写 etcd</text>
-    <g id="p2-exchange" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="leftRightArrow" data-pptx-frame="548 330 184 56" fill="#38BDF8" stroke="#38BDF8" fill-opacity="0.18" stroke-width="1.5">
-<path d="M 548 358 L 576 330 L 576 344 L 704 344 L 704 330 L 732 358 L 704 386 L 704 372 L 576 372 L 576 386 Z"/>
-</g>
-    <text x="640" y="412" text-anchor="middle" font-size="12" fill="#C7D2E3">所有状态</text>
-    <text x="640" y="430" text-anchor="middle" font-size="12" fill="#C7D2E3">读写经此</text>
-    <text x="640" y="462" text-anchor="middle" font-family="Consolas" font-size="11" letter-spacing="2" fill="#38BDF8">SPINE</text>
-  </g>
-
-  <g id="p2-data-plane" data-pptx-bounds="740 190 480 290">
-    <rect x="740" y="190" width="480" height="290" fill="#111C30" stroke="#243350" stroke-width="1"/>
-    <rect x="1214" y="190" width="6" height="290" fill="#38BDF8"/>
-    <use data-icon="phosphor-duotone/hard-drives" x="770" y="214" width="36" height="36" fill="#38BDF8"/>
-    <text x="820" y="232" font-size="22" font-weight="bold" fill="#E6EDF7">数据平面</text>
-    <text x="820" y="254" font-family="Consolas" font-size="12" letter-spacing="2" fill="#38BDF8">DATA PLANE · WORKER NODES</text>
-    <text x="770" y="296" font-size="17" fill="#C7D2E3">真正运行应用 Pod 的地方。</text>
-    <text x="770" y="330" font-size="16" fill="#C7D2E3">• 一个或多个工作节点<tspan x="770" dy="28">• 每个节点：kubelet + 容器运行时 + kube-proxy</tspan><tspan x="770" dy="28">• 节点池规模按工作负载确定</tspan></text>
-    <text x="770" y="448" font-size="13" fill="#8FA0B8">生产：控制平面与 etcd 跨 ≥3 台主机、跨可用区分布</text>
-  </g>
-
-  <g id="p2-stats" data-pptx-bounds="60 510 1160 150">
-    <line x1="60" y1="510" x2="1220" y2="510" stroke="#243350" stroke-width="1"/>
-    <g id="p2-stat-1">
-      <text x="60" y="576" font-family="Consolas" font-size="44" font-weight="bold" fill="#E6EDF7">≥3</text>
-      <text x="140" y="560" font-size="16" font-weight="bold" fill="#E6EDF7">台控制平面主机</text>
-      <text x="140" y="584" font-size="13" fill="#8FA0B8">生产环境；kube-apiserver 置于负载均衡之后</text>
+  <!-- Control Plane Details Bay -->
+  <g id="cp-plane-bay" data-pptx-bounds="262 142 630 156">
+    <g id="p02-cp-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="262 144 630 152" data-pptx-av-adj="val 12000" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.4">
+      <path d="M 262 144 L 873.76 144 L 892 162.24 L 892 296 L 262 296 Z"/>
     </g>
-    <line x1="440" y1="536" x2="440" y2="600" stroke="#243350" stroke-width="1"/>
-    <g id="p2-stat-2">
-      <text x="470" y="576" font-family="Consolas" font-size="44" font-weight="bold" fill="#E6EDF7">3/5</text>
-      <text x="560" y="560" font-size="16" font-weight="bold" fill="#E6EDF7">个 etcd 成员（奇数）</text>
-      <text x="560" y="584" font-size="13" fill="#8FA0B8">Raft 共识需要奇数成员形成法定人数</text>
+    <text x="284" y="176" font-weight="bold" fill="#F1F5F9">控制平面（Control Plane）— 保存期望状态与全局调度</text>
+    <text x="284" y="204" font-size="15" fill="#94A3B8">负责调度工作负载、响应集群事件并维护所有 API 对象的声明式期望状态</text>
+
+    <!-- 4 Control Plane Peer Chips -->
+    <rect x="284" y="222" width="112" height="56" rx="4" fill="#101E36" stroke="#8B5CF6" stroke-width="1"/>
+    <use data-icon="simple-icons/etcd" x="294" y="238" width="22" height="22" fill="#A78BFA"/>
+    <text x="322" y="246" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#E0E7FF">etcd</text>
+    <text x="322" y="266" font-size="13" fill="#94A3B8">全量状态</text>
+
+    <rect x="408" y="222" width="144" height="56" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <use data-icon="tabler-outline/target" x="418" y="238" width="22" height="22" fill="#38BDF8"/>
+    <text x="446" y="246" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F1F5F9">scheduler</text>
+    <text x="446" y="266" font-size="13" fill="#94A3B8">过滤与打分</text>
+
+    <rect x="564" y="222" width="154" height="56" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <use data-icon="tabler-outline/refresh" x="574" y="238" width="22" height="22" fill="#38BDF8"/>
+    <text x="602" y="246" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F1F5F9">controller</text>
+    <text x="602" y="266" font-size="13" fill="#94A3B8">调和循环</text>
+
+    <rect x="730" y="222" width="142" height="56" rx="4" fill="#101E36" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+    <use data-icon="tabler-outline/cloud" x="740" y="238" width="22" height="22" fill="#94A3B8"/>
+    <text x="768" y="246" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#CBD5E1">cloud-cm</text>
+    <text x="768" y="266" font-size="13" fill="#94A3B8">可选·云托管</text>
+  </g>
+
+  <!-- Central API Spine Hub (Morph outgoing anchor -> P03 apiserver-center-hex) -->
+  <g id="apiserver-spine-hub" data-pptx-bounds="48 310 844 80">
+    <g id="p02-api-bar" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="48 314 844 72" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 18000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.8">
+      <path d="M 48 314 L 879.04 314 L 892 326.96 L 892 386 L 892 386 L 60.96 386 L 48 373.04 L 48 314 Z"/>
     </g>
-    <line x1="840" y1="536" x2="840" y2="600" stroke="#243350" stroke-width="1"/>
-    <g id="p2-stat-3">
-      <text x="870" y="576" font-family="Consolas" font-size="44" font-weight="bold" fill="#38BDF8">1</text>
-      <text x="910" y="560" font-size="16" font-weight="bold" fill="#E6EDF7">个组件直接对话 etcd</text>
-      <text x="910" y="584" font-size="13" fill="#8FA0B8">其余组件都经由 API server 读写状态</text>
+    <use data-icon="tabler-outline/broadcast" x="74" y="332" width="36" height="36" fill="#38BDF8"/>
+    <text x="126" y="346" font-family="Consolas, monospace" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
+    <text x="308" y="346" font-size="18" font-weight="bold" fill="#F1F5F9">— 集群唯一状态通信脊柱（Architectural Spine）</text>
+    <text x="126" y="372" font-size="15" fill="#CBD5E1">控制平面与工作节点绝不直连；所有状态读写经由 API Server 校验准入，仅它直接通过 gRPC 读写 etcd</text>
+  </g>
+
+  <!-- Data Plane Bay (Worker Nodes Pool) -->
+  <g id="data-plane-bay" data-pptx-bounds="48 402 844 274">
+    <g id="p02-dp-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 404 844 270" data-pptx-av-adj="val 9000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.4">
+      <path d="M 48 404 L 867.7 404 L 892 428.3 L 892 674 L 48 674 Z"/>
     </g>
-    <text x="60" y="640" font-size="14" fill="#8FA0B8">接下来：先拆控制平面的五个组件，再看每个工作节点上的三个组件。</text>
+    <text x="72" y="436" font-weight="bold" fill="#F1F5F9">数据平面（Worker Nodes）— 运行应用 Pod 与本地代理</text>
+    <text x="72" y="462" font-size="15" fill="#94A3B8">每台工作节点标配三类组件，其中仅 kubelet 与 API Server 持续交换调度指令与心跳状态</text>
+
+    <!-- 3 Worker Node Cutaways -->
+    <g>
+      <!-- Worker Node 1 -->
+      <rect x="72" y="480" width="250" height="148" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1.2"/>
+      <rect x="72" y="480" width="250" height="30" rx="4" fill="#0B243E"/>
+      <text x="86" y="500" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">WORKER NODE 01</text>
+      <circle cx="304" cy="495" r="5" fill="#10B981"/>
+      <rect x="84" y="520" width="226" height="28" rx="3" fill="#0D172B" stroke="#38BDF8" stroke-width="0.9"/>
+      <text x="96" y="539" font-family="Consolas, monospace" font-size="13" fill="#F1F5F9">kubelet</text>
+      <text x="300" y="539" font-size="13" fill="#38BDF8" text-anchor="end">Watch / Lease</text>
+      <rect x="84" y="554" width="108" height="28" rx="3" fill="#0D172B" stroke="#1E3252" stroke-width="0.9"/>
+      <text x="138" y="573" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">CRI Runtime</text>
+      <rect x="202" y="554" width="108" height="28" rx="3" fill="#0D172B" stroke="#1E3252" stroke-width="0.9"/>
+      <text x="256" y="573" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">kube-proxy</text>
+      <rect x="84" y="590" width="68" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="118" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod A</text>
+      <rect x="163" y="590" width="68" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="197" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod B</text>
+      <rect x="242" y="590" width="68" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="276" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod C</text>
+
+      <!-- Worker Node 2 -->
+      <rect x="345" y="480" width="250" height="148" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1.2"/>
+      <rect x="345" y="480" width="250" height="30" rx="4" fill="#0B243E"/>
+      <text x="359" y="500" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">WORKER NODE 02</text>
+      <circle cx="577" cy="495" r="5" fill="#10B981"/>
+      <rect x="357" y="520" width="226" height="28" rx="3" fill="#0D172B" stroke="#38BDF8" stroke-width="0.9"/>
+      <text x="369" y="539" font-family="Consolas, monospace" font-size="13" fill="#F1F5F9">kubelet</text>
+      <text x="573" y="539" font-size="13" fill="#38BDF8" text-anchor="end">Watch / Lease</text>
+      <rect x="357" y="554" width="108" height="28" rx="3" fill="#0D172B" stroke="#1E3252" stroke-width="0.9"/>
+      <text x="411" y="573" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">CRI Runtime</text>
+      <rect x="475" y="554" width="108" height="28" rx="3" fill="#0D172B" stroke="#1E3252" stroke-width="0.9"/>
+      <text x="529" y="573" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">kube-proxy</text>
+      <rect x="357" y="590" width="68" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="391" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod D</text>
+      <rect x="436" y="590" width="68" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="470" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod E</text>
+      <rect x="515" y="590" width="68" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="549" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod F</text>
+
+      <!-- Worker Node N -->
+      <rect x="618" y="480" width="250" height="148" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1.2"/>
+      <rect x="618" y="480" width="250" height="30" rx="4" fill="#0B243E"/>
+      <text x="632" y="500" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">WORKER NODE N</text>
+      <circle cx="850" cy="495" r="5" fill="#10B981"/>
+      <rect x="630" y="520" width="226" height="28" rx="3" fill="#0D172B" stroke="#38BDF8" stroke-width="0.9"/>
+      <text x="642" y="539" font-family="Consolas, monospace" font-size="13" fill="#F1F5F9">kubelet</text>
+      <text x="846" y="539" font-size="13" fill="#38BDF8" text-anchor="end">Watch / Lease</text>
+      <rect x="630" y="554" width="108" height="28" rx="3" fill="#0D172B" stroke="#1E3252" stroke-width="0.9"/>
+      <text x="684" y="573" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">CRI Runtime</text>
+      <rect x="748" y="554" width="108" height="28" rx="3" fill="#0D172B" stroke="#1E3252" stroke-width="0.9"/>
+      <text x="802" y="573" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">eBPF / proxy</text>
+      <rect x="630" y="590" width="106" height="26" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+      <text x="683" y="608" font-family="Consolas, monospace" font-size="12" fill="#34D399" text-anchor="middle">Pod G</text>
+      <rect x="748" y="590" width="108" height="26" rx="3" fill="#1E293B" stroke="#475569" stroke-width="1" stroke-dasharray="3,2"/>
+      <text x="802" y="608" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="middle">Free Slot</text>
+    </g>
+    <text x="72" y="656" font-size="14" fill="#94A3B8">按负载弹性扩容工作节点池；所有容器由 CRI 标准接口拉起，服务流量由 kube-proxy 或 eBPF CNI 转发。</text>
+  </g>
+
+  <!-- Right Column Top: Minimal Learning Environment -->
+  <g id="cluster-sizing-minimal" data-pptx-bounds="912 142 320 184">
+    <g id="p02-min-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="912 144 320 180" data-pptx-av-adj="val 12000" fill="#0D172B" stroke="#1E3252" stroke-width="1.4">
+      <path d="M 912 144 L 1210.4 144 L 1232 165.6 L 1232 324 L 912 324 Z"/>
+    </g>
+    <text x="934" y="176" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">MINIMAL TOPOLOGY</text>
+    <text x="934" y="206" font-size="22" font-weight="bold" fill="#F1F5F9">最小学习与验证环境</text>
+    <text x="934" y="256" font-size="36" font-weight="bold" fill="#38BDF8">1 + 1</text>
+    <text x="1038" y="252" font-size="15" fill="#CBD5E1">1 控制主机 + 1 工作节点</text>
+    <text x="934" y="294" font-size="15" fill="#94A3B8">
+      <tspan x="934" dy="0">适合本地开发验证，无控制平面冗余，</tspan>
+      <tspan x="934" dy="22">单机故障即导致集群决策中断。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Column Bottom: Production HA Standard -->
+  <g id="cluster-sizing-ha" data-pptx-bounds="912 340 320 336">
+    <g id="p02-ha-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="912 342 320 332" data-pptx-av-adj="val 10000" fill="#101E36" stroke="#10B981" stroke-width="1.5">
+      <path d="M 912 342 L 1200 342 L 1232 374 L 1232 674 L 912 674 Z"/>
+    </g>
+    <text x="934" y="374" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#10B981">PRODUCTION HA BASELINE</text>
+    <text x="934" y="406" font-size="22" font-weight="bold" fill="#F1F5F9">生产级高可用底线</text>
+
+    <line x1="934" y1="422" x2="1208" y2="422" stroke="#1E3252" stroke-width="1"/>
+
+    <text x="934" y="458" font-size="34" font-weight="bold" fill="#10B981">≥3</text>
+    <text x="992" y="446" font-size="16" font-weight="bold" fill="#F1F5F9">台控制平面主机</text>
+    <text x="992" y="468" font-size="14" fill="#94A3B8">API Server 置于负载均衡后</text>
+
+    <text x="934" y="524" font-size="34" font-weight="bold" fill="#A78BFA">3/5</text>
+    <text x="1006" y="512" font-size="16" font-weight="bold" fill="#F1F5F9">奇数 etcd 成员</text>
+    <text x="1006" y="534" font-size="14" fill="#94A3B8">Raft 共识法定人数防脑裂</text>
+
+    <use data-icon="tabler-outline/server-2" x="934" y="556" width="28" height="28" fill="#38BDF8"/>
+    <text x="974" y="574" font-size="16" font-weight="bold" fill="#F1F5F9">跨可用区（Multi-AZ）</text>
+    <text x="974" y="596" font-size="14" fill="#94A3B8">控制平面与工作节点均跨区分布</text>
+
+    <rect x="934" y="616" width="274" height="44" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
+    <text x="946" y="643" font-size="14" fill="#34D399">单可用区宕机时集群仍可正常调度运行</text>
   </g>
 </svg>

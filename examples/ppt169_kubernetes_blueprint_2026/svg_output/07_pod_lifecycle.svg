@@ -1,103 +1,154 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">06 · POD LIFECYCLE</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">07 / 13</text>
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">06 | POD LIFECYCLE, PROBES &amp; GRACEFUL TERMINATION</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">07 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">Pod 的一生：阶段流转、三类探针与优雅终止</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p7-title" data-pptx-bounds="60 84 1160 60">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">Pod 的一生：阶段、探针与优雅终止</text>
-    <text x="700" y="120" font-size="15" fill="#8FA0B8">Pod = 共享网络命名空间与存储卷的一组容器，最小可部署单元。</text>
+  <!-- Upper Left: Pod Phase State Machine -->
+  <g id="pod-phase-machine" data-pptx-bounds="48 140 946 218">
+    <!-- Pending -->
+    <g id="p07-phase-pending" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="48 166 206 68" data-pptx-av-adj="val 30000" fill="#221D35" stroke="#F59E0B" stroke-width="1.8">
+      <path d="M 48 166 L 233.6 166 L 254 200 L 233.6 234 L 48 234 Z"/>
+    </g>
+    <text x="144" y="206" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#FBBF24" text-anchor="middle">Pending</text>
+    <text x="48" y="258" font-size="13" fill="#CBD5E1"><tspan x="48" dy="0">已被 API 接受，容器尚未全部</tspan><tspan x="48" dy="19">就绪（等待调度、拉取镜像等）</tspan></text>
+
+    <!-- Running -->
+    <g id="p07-phase-running" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="266 166 212 68" data-pptx-av-adj="val 28000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.8">
+      <path d="M 266 166 L 458.96 166 L 478 200 L 458.96 234 L 266 234 L 285.04 200 Z"/>
+    </g>
+    <text x="374" y="206" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#38BDF8" text-anchor="middle">Running</text>
+    <text x="272" y="258" font-size="13" fill="#CBD5E1"><tspan x="272" dy="0">已绑定节点，至少 1 个容器处</tspan><tspan x="272" dy="19">于启动 / 运行 / 重启状态中</tspan></text>
+
+    <!-- Branching Lines from Running to Succeeded / Failed -->
+    <line x1="482" y1="200" x2="536" y2="175" stroke="#10B981" stroke-width="2"/>
+    <line x1="482" y1="200" x2="536" y2="251" stroke="#F43F5E" stroke-width="2"/>
+
+    <!-- Succeeded -->
+    <g id="p07-phase-succeeded" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="538 144 214 62" data-pptx-av-adj="val 26000" fill="#064E3B" stroke="#10B981" stroke-width="1.8">
+      <path d="M 538 144 L 735.88 144 L 752 175 L 735.88 206 L 538 206 L 554.12 175 Z"/>
+    </g>
+    <text x="646" y="181" font-family="Consolas, monospace" font-size="17" font-weight="bold" fill="#34D399" text-anchor="middle">Succeeded</text>
+    <text x="768" y="170" font-size="14" font-weight="bold" fill="#34D399">全部容器退出码 0</text>
+    <text x="768" y="192" font-size="13" fill="#94A3B8">任务完结，不会再重启</text>
+
+    <!-- Failed -->
+    <g id="p07-phase-failed" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="538 220 214 62" data-pptx-av-adj="val 26000" fill="#2A121C" stroke="#F43F5E" stroke-width="1.8">
+      <path d="M 538 220 L 735.88 220 L 752 251 L 735.88 282 L 538 282 L 554.12 251 Z"/>
+    </g>
+    <text x="646" y="257" font-family="Consolas, monospace" font-size="17" font-weight="bold" fill="#FB7185" text-anchor="middle">Failed</text>
+    <text x="768" y="246" font-size="14" font-weight="bold" fill="#FB7185">全部容器已退出</text>
+    <text x="768" y="268" font-size="13" fill="#94A3B8">至少 1 个容器非零退出</text>
+
+    <!-- Container Independent State Strip -->
+    <rect x="48" y="304" width="944" height="44" rx="4" fill="#0D172B" stroke="#1E3252" stroke-width="1.1"/>
+    <text x="64" y="331" font-size="14" fill="#CBD5E1">Pod 阶段由控制平面设置；Pod 内每个容器另行独立追踪自身状态：</text>
+    <rect x="520" y="313" width="114" height="26" rx="3" fill="#101E36" stroke="#F59E0B" stroke-width="1"/>
+    <text x="577" y="331" font-family="Consolas, monospace" font-size="13" fill="#FBBF24" text-anchor="middle">Waiting</text>
+    <rect x="648" y="313" width="114" height="26" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="705" y="331" font-family="Consolas, monospace" font-size="13" fill="#38BDF8" text-anchor="middle">Running</text>
+    <rect x="776" y="313" width="136" height="26" rx="3" fill="#101E36" stroke="#94A3B8" stroke-width="1"/>
+    <text x="844" y="331" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">Terminated</text>
   </g>
 
-  <g id="p7-phases" data-pptx-bounds="60 150 1160 190">
-    <g id="p7-phase-pending" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="60 196 210 64" fill="#1E1B3A" stroke="#FBBF24" stroke-width="1.5">
-<path d="M 60 196 L 238 196 L 270 228 L 238 260 L 60 260 Z"/>
-</g>
-    <g id="p7-phase-running" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="262 196 210 64" data-pptx-av-adj="val 35000" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 262 196 L 449.6 196 L 472 228 L 449.6 260 L 262 260 L 284.4 228 Z"/>
-</g>
-    <g id="p7-phase-succeeded" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="540 150 210 64" data-pptx-av-adj="val 35000" fill="#0F2F26" stroke="#34D399" stroke-width="1.5">
-<path d="M 540 150 L 727.6 150 L 750 182 L 727.6 214 L 540 214 L 562.4 182 Z"/>
-</g>
-    <g id="p7-phase-failed" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="540 242 210 64" data-pptx-av-adj="val 35000" fill="#2A1418" stroke="#F87171" stroke-width="1.5">
-<path d="M 540 242 L 727.6 242 L 750 274 L 727.6 306 L 540 306 L 562.4 274 Z"/>
-</g>
-    <line x1="478" y1="228" x2="536" y2="182" stroke="#34D399" stroke-width="1.5"/>
-    <line x1="478" y1="228" x2="536" y2="274" stroke="#F87171" stroke-width="1.5"/>
-    <rect x="990" y="196" width="200" height="64" rx="4" fill="none" stroke="#8FA0B8" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <text x="150" y="234" text-anchor="middle" font-family="Consolas" font-size="16" font-weight="bold" fill="#FBBF24">Pending</text>
-    <text x="378" y="234" text-anchor="middle" font-family="Consolas" font-size="16" font-weight="bold" fill="#38BDF8">Running</text>
-    <text x="652" y="188" text-anchor="middle" font-family="Consolas" font-size="16" font-weight="bold" fill="#34D399">Succeeded</text>
-    <text x="652" y="280" text-anchor="middle" font-family="Consolas" font-size="16" font-weight="bold" fill="#F87171">Failed</text>
-    <text x="1090" y="234" text-anchor="middle" font-family="Consolas" font-size="16" font-weight="bold" fill="#8FA0B8">Unknown</text>
-    <text x="64" y="282" font-size="12" fill="#C7D2E3">已接受，容器未全部就绪</text>
-    <text x="64" y="300" font-size="12" fill="#8FA0B8">等调度、拉镜像等</text>
-    <text x="270" y="282" font-size="12" fill="#C7D2E3">已绑定节点，≥1 容器在</text>
-    <text x="270" y="300" font-size="12" fill="#8FA0B8">运行 / 启动 / 重启中</text>
-    <text x="762" y="176" font-size="12" fill="#C7D2E3">全部容器退出码 0</text>
-    <text x="762" y="194" font-size="12" fill="#8FA0B8">不会再重启</text>
-    <text x="762" y="268" font-size="12" fill="#C7D2E3">全部容器已退出</text>
-    <text x="762" y="286" font-size="12" fill="#8FA0B8">≥1 个非零退出</text>
-    <text x="990" y="282" font-size="12" fill="#C7D2E3">API server 联系不上</text>
-    <text x="990" y="300" font-size="12" fill="#8FA0B8">持有该 Pod 的节点</text>
-    <text x="60" y="332" font-size="13" fill="#8FA0B8">阶段由控制平面设置；Pod 内每个容器另行追踪自己的状态：<tspan font-family="Consolas" fill="#C7D2E3">Waiting / Running / Terminated</tspan></text>
+  <!-- Upper Right: Isolated Unknown Phase -->
+  <g id="pod-phase-unknown" data-pptx-bounds="1012 140 220 218">
+    <rect x="1012" y="144" width="220" height="86" rx="4" fill="#0D172B" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6,4"/>
+    <text x="1122" y="182" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#94A3B8" text-anchor="middle">Unknown</text>
+    <text x="1122" y="210" font-size="13" fill="#94A3B8" text-anchor="middle">控制平面失联目标节点</text>
+
+    <rect x="1012" y="244" width="220" height="104" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="1026" y="270" font-size="14" font-weight="bold" fill="#38BDF8">Pod 定义与调度不变量</text>
+    <text x="1026" y="294" font-size="13" fill="#CBD5E1"><tspan x="1026" dy="0">共享网络命名空间与存储卷，</tspan><tspan x="1026" dy="20">是最小可部署单元；失败后由</tspan><tspan x="1026" dy="20">控制器以新 UID 替换重建。</tspan></text>
   </g>
 
-  <g id="p7-probes" data-pptx-bounds="60 360 540 300">
-    <text x="60" y="380" font-size="15" font-weight="bold" fill="#E6EDF7">探针 <tspan font-size="12" font-weight="normal" fill="#8FA0B8">· 由 kubelet 执行</tspan></text>
-    <line x1="60" y1="392" x2="600" y2="392" stroke="#243350" stroke-width="1"/>
-    <g id="p7-probe-liveness">
-      <use data-icon="phosphor-duotone/heartbeat" x="60" y="408" width="28" height="28" fill="#F87171"/>
-      <text x="100" y="422" font-family="Consolas" font-size="14" font-weight="bold" fill="#E6EDF7">livenessProbe</text>
-      <text x="100" y="442" font-size="13" fill="#C7D2E3">失败 ⇒ kubelet 重启该容器</text>
-    </g>
-    <g id="p7-probe-readiness">
-      <use data-icon="phosphor-duotone/check-circle" x="60" y="462" width="28" height="28" fill="#34D399"/>
-      <text x="100" y="476" font-family="Consolas" font-size="14" font-weight="bold" fill="#E6EDF7">readinessProbe</text>
-      <text x="100" y="496" font-size="13" fill="#C7D2E3">失败 ⇒ 从 Service 端点移除，不重启</text>
-    </g>
-    <g id="p7-probe-startup">
-      <use data-icon="phosphor-duotone/timer" x="60" y="516" width="28" height="28" fill="#FBBF24"/>
-      <text x="100" y="530" font-family="Consolas" font-size="14" font-weight="bold" fill="#E6EDF7">startupProbe</text>
-      <text x="100" y="550" font-size="13" fill="#C7D2E3">应用初始化完成前，挡住前两种探针</text>
-    </g>
-    <rect x="60" y="580" width="540" height="40" rx="4" fill="#111C30" stroke="#243350" stroke-width="1"/>
-    <text x="76" y="605" font-size="13" fill="#8FA0B8">探测方式 <tspan font-family="Consolas" fill="#38BDF8">exec / httpGet / tcpSocket / grpc</tspan></text>
-    <text x="60" y="648" font-size="12" fill="#8FA0B8">调度只发生一次：失败的 Pod 由控制器用新 UID 替换，而非原地重调度。</text>
+  <!-- Lower Left: Three Kubelet Probes -->
+  <g id="pod-probes-panel" data-pptx-bounds="48 374 568 300">
+    <rect x="48" y="376" width="568" height="296" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.3"/>
+    <text x="68" y="408" font-size="18" font-weight="bold" fill="#F1F5F9">健康探针（由 kubelet 周期执行）</text>
+    <line x1="68" y1="422" x2="596" y2="422" stroke="#1E3252" stroke-width="1"/>
+
+    <!-- startupProbe -->
+    <use data-icon="tabler-outline/rocket" x="68" y="438" width="28" height="28" fill="#F59E0B"/>
+    <text x="108" y="450" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#FBBF24">startupProbe</text>
+    <text x="108" y="472" font-size="14" fill="#CBD5E1">慢启动应用初始化完成前，屏蔽存活与就绪两类探针</text>
+
+    <!-- livenessProbe -->
+    <use data-icon="tabler-outline/heartbeat" x="68" y="498" width="28" height="28" fill="#F43F5E"/>
+    <text x="108" y="510" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#FB7185">livenessProbe</text>
+    <text x="108" y="532" font-size="14" fill="#CBD5E1">探测失败 → kubelet 直接重启该容器，恢复死锁进程</text>
+
+    <!-- readinessProbe -->
+    <use data-icon="tabler-outline/circle-check" x="68" y="558" width="28" height="28" fill="#10B981"/>
+    <text x="108" y="570" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#34D399">readinessProbe</text>
+    <text x="108" y="592" font-size="14" fill="#CBD5E1">探测失败 → 仅从 Service 端点摘除流量，绝不重启容器</text>
+
+    <!-- Probe Methods Bar -->
+    <rect x="68" y="616" width="528" height="40" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="84" y="641" font-size="14" font-weight="bold" fill="#94A3B8">探测方式：</text>
+    <text x="164" y="641" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">exec  |  httpGet  |  tcpSocket  |  grpc</text>
   </g>
 
-  <g id="p7-termination" data-pptx-bounds="640 360 580 300">
-    <text x="640" y="380" font-size="15" font-weight="bold" fill="#E6EDF7">优雅终止 <tspan font-size="12" font-weight="normal" fill="#8FA0B8">· 默认宽限 30s</tspan></text>
-    <line x1="640" y1="392" x2="1220" y2="392" stroke="#243350" stroke-width="1"/>
-    <line x1="660" y1="412" x2="660" y2="600" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
-    <g id="p7-term-1">
-      <circle cx="660" cy="412" r="11" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5"/>
-      <text x="660" y="416" text-anchor="middle" font-family="Consolas" font-size="11" font-weight="bold" fill="#38BDF8">1</text>
-      <text x="690" y="417" font-size="14" fill="#E6EDF7">API server 把 Pod 标记为待删除</text>
-    </g>
-    <g id="p7-term-2">
-      <circle cx="660" cy="459" r="11" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5"/>
-      <text x="660" y="463" text-anchor="middle" font-family="Consolas" font-size="11" font-weight="bold" fill="#38BDF8">2</text>
-      <text x="690" y="464" font-size="14" fill="#E6EDF7"><tspan font-family="Consolas" fill="#38BDF8">preStop</tspan> 钩子（若定义）在容器内运行</text>
-    </g>
-    <g id="p7-term-3">
-      <circle cx="660" cy="506" r="11" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5"/>
-      <text x="660" y="510" text-anchor="middle" font-family="Consolas" font-size="11" font-weight="bold" fill="#38BDF8">3</text>
-      <text x="690" y="511" font-size="14" fill="#E6EDF7">向容器主进程发送 <tspan font-family="Consolas" fill="#38BDF8">SIGTERM</tspan></text>
-    </g>
-    <g id="p7-term-4">
-      <circle cx="660" cy="553" r="11" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5"/>
-      <text x="660" y="557" text-anchor="middle" font-family="Consolas" font-size="11" font-weight="bold" fill="#38BDF8">4</text>
-      <text x="690" y="558" font-size="14" fill="#E6EDF7">最多等待 <tspan font-family="Consolas" font-size="12" fill="#38BDF8">terminationGracePeriodSeconds</tspan> 让它自行退出</text>
-    </g>
-    <g id="p7-term-5">
-      <circle cx="660" cy="600" r="11" fill="#2A1418" stroke="#F87171" stroke-width="1.5"/>
-      <text x="660" y="604" text-anchor="middle" font-family="Consolas" font-size="11" font-weight="bold" fill="#F87171">5</text>
-      <text x="690" y="605" font-size="14" fill="#E6EDF7">仍活着 ⇒ <tspan font-family="Consolas" fill="#F87171">SIGKILL</tspan></text>
-    </g>
-    <text x="640" y="648" font-size="12" fill="#8FA0B8">把清理逻辑放进 preStop 和 SIGTERM 处理，别指望第 5 步。</text>
+  <!-- Lower Middle: 5-Step Graceful Termination -->
+  <g id="pod-termination-flow" data-pptx-bounds="636 374 440 300">
+    <rect x="636" y="376" width="440" height="296" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.3"/>
+    <text x="656" y="408" font-size="18" font-weight="bold" fill="#F1F5F9">优雅终止流水线（默认宽限 30s）</text>
+    <line x1="656" y1="422" x2="1056" y2="422" stroke="#1E3252" stroke-width="1"/>
+
+    <!-- Vertical timeline rail -->
+    <line x1="670" y1="446" x2="670" y2="612" stroke="#38BDF8" stroke-width="1.5"/>
+
+    <!-- Step 1 -->
+    <circle cx="670" cy="448" r="11" fill="#0B243E" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="670" y="453" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#38BDF8" text-anchor="middle">1</text>
+    <text x="692" y="453" font-size="14" fill="#CBD5E1">API Server 将 Pod 标记为待删除（Terminating）</text>
+
+    <!-- Step 2 -->
+    <circle cx="670" cy="488" r="11" fill="#0B243E" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="670" y="493" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#38BDF8" text-anchor="middle">2</text>
+    <text x="692" y="493" font-size="14" fill="#CBD5E1">容器内执行可选 preStop 钩子完成连接摘流</text>
+
+    <!-- Step 3 -->
+    <circle cx="670" cy="528" r="11" fill="#0B243E" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="670" y="533" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#38BDF8" text-anchor="middle">3</text>
+    <text x="692" y="533" font-size="14" fill="#CBD5E1">向容器主进程发送 SIGTERM 优雅退出信号</text>
+
+    <!-- Step 4 -->
+    <circle cx="670" cy="568" r="11" fill="#221D35" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="670" y="573" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FBBF24" text-anchor="middle">4</text>
+    <text x="692" y="573" font-size="14" fill="#CBD5E1">最多等待 terminationGracePeriodSeconds（30s）</text>
+
+    <!-- Step 5 -->
+    <circle cx="670" cy="608" r="11" fill="#2A121C" stroke="#F43F5E" stroke-width="1.5"/>
+    <text x="670" y="613" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FB7185" text-anchor="middle">5</text>
+    <text x="692" y="613" font-size="14" font-weight="bold" fill="#FB7185">仍未退出 → 强制发送 SIGKILL 立即杀死</text>
+
+    <text x="656" y="654" font-size="13" fill="#94A3B8">工程建议：将清理逻辑放入 preStop 与 SIGTERM，勿依赖第 5 步。</text>
+  </g>
+
+  <!-- Lower Right: Animated Terminating Pod Token (exits cleanly at SIGKILL) -->
+  <g id="pod-term-token" data-pptx-bounds="1088 374 144 300">
+    <rect x="1088" y="376" width="144" height="296" rx="6" fill="#1A1220" stroke="#F43F5E" stroke-width="1.4" stroke-dasharray="5,4"/>
+    <text x="1160" y="408" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FB7185" text-anchor="middle">GRACE WINDOW</text>
+    <use data-icon="tabler-outline/clock" x="1142" y="426" width="36" height="36" fill="#F59E0B"/>
+    <text x="1160" y="502" font-size="36" font-weight="bold" fill="#FBBF24" text-anchor="middle">30s</text>
+    <text x="1160" y="528" font-size="13" fill="#CBD5E1" text-anchor="middle">默认宽限窗口</text>
+    <line x1="1106" y1="548" x2="1214" y2="548" stroke="#334155" stroke-width="1"/>
+    <use data-icon="tabler-outline/player-stop" x="1144" y="566" width="32" height="32" fill="#F43F5E"/>
+    <text x="1160" y="622" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FB7185" text-anchor="middle">SIGTERM</text>
+    <text x="1160" y="646" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F43F5E" text-anchor="middle">SIGKILL</text>
   </g>
 </svg>

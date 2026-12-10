@@ -1,72 +1,177 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">03 · SCHEDULING</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">04 / 13</text>
+  <!-- Overhead telemetry rail for physically safe path_right animation (y=161, open lane y=140..186) -->
+  <path id="sched-motion-rail" data-pptx-role="decoration"
+        d="M154 161 H1096 M154 155 V167 M1096 155 V167"
+        fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="6,4" stroke-opacity="0.5"/>
+
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">03 | KUBE-SCHEDULER PIPELINE</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">04 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">调度流水线：先过滤、再打分，只把绑定写回 API</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p4-title" data-pptx-bounds="60 84 1160 74">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">调度：先过滤，再打分</text>
-    <text x="60" y="150" font-size="16" fill="#8FA0B8">kube-scheduler 为每个还没有 nodeName 的 Pod 走一条两阶段流水线，结果只是一条绑定记录。</text>
+  <!-- Animated Pod Binding Packet (moves +320px via path_right in open lane y=142..180, zero collision) -->
+  <g id="sched-pod-packet" data-pptx-bounds="236 142 172 38">
+    <rect x="238" y="144" width="168" height="34" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.6"/>
+    <use data-icon="tabler-outline/box" x="248" y="151" width="20" height="20" fill="#38BDF8"/>
+    <text x="276" y="166" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E0F2FE">PodSpec Watch</text>
   </g>
 
-  <g id="p4-pipeline" data-pptx-bounds="60 176 1160 92">
-    <g id="p4-stage-filter" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="60 180 520 84" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 60 180 L 538 180 L 580 222 L 538 264 L 60 264 Z"/>
-</g>
-    <g id="p4-stage-score" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="596 180 520 84" data-pptx-av-adj="val 30000" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 596 180 L 1090.8 180 L 1116 222 L 1090.8 264 L 596 264 L 621.2 222 Z"/>
-</g>
-    <g id="p4-bind-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1136 196 84 52" fill="#38BDF8" stroke="none">
-<path d="M 1136 209 L 1194 209 L 1194 196 L 1220 222 L 1194 248 L 1194 235 L 1136 235 Z"/>
-</g>
-    <text x="90" y="214" font-family="Consolas" font-size="12" letter-spacing="2" fill="#38BDF8">STAGE 1 · FILTERING</text>
-    <text x="90" y="242" font-size="20" font-weight="bold" fill="#E6EDF7">过滤 —— 哪些节点是可行的？</text>
-    <text x="640" y="214" font-family="Consolas" font-size="12" letter-spacing="2" fill="#A78BFA">STAGE 2 · SCORING</text>
-    <text x="640" y="242" font-size="20" font-weight="bold" fill="#E6EDF7">打分 —— 哪个可行节点最优？</text>
+  <!-- Stage 0: Unscheduled Pod Input -->
+  <g id="sched-input" data-pptx-bounds="48 194 214 348">
+    <g id="p04-hdr-0" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="48 198 212 46" data-pptx-av-adj="val 30000" fill="#1E293B" stroke="#94A3B8" stroke-width="1.2">
+      <path d="M 48 198 L 246.2 198 L 260 221 L 246.2 244 L 48 244 Z"/>
+    </g>
+    <text x="64" y="227" font-size="17" font-weight="bold" fill="#F1F5F9">00 · 待调度 Pod</text>
+    <rect x="48" y="254" width="212" height="286" rx="4" fill="#0D172B" stroke="#1E3252" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/box" x="132" y="274" width="44" height="44" fill="#F59E0B"/>
+    <rect x="66" y="330" width="176" height="32" rx="4" fill="#101E36" stroke="#F59E0B" stroke-width="1"/>
+    <text x="154" y="351" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FBBF24" text-anchor="middle">nodeName: ""</text>
+    <text x="66" y="388" font-size="14" fill="#CBD5E1">
+      <tspan x="66" dy="0">调度器通过 API Server</tspan>
+      <tspan x="66" dy="22">持续 watch 尚未分配</tspan>
+      <tspan x="66" dy="22">节点的 Pending Pod。</tspan>
+    </text>
+    <!-- 4 Candidate Nodes Grid -->
+    <text x="66" y="468" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">CANDIDATE NODES (4)</text>
+    <rect x="66" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="85" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N1</text>
+    <rect x="112" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="131" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N2</text>
+    <rect x="158" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="177" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N3</text>
+    <rect x="204" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="223" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N4</text>
   </g>
 
-  <g id="p4-filter-criteria" data-pptx-bounds="60 290 520 300">
-    <text x="60" y="312" font-size="14" font-weight="bold" fill="#C7D2E3">过滤依据</text>
-    <line x1="60" y1="324" x2="580" y2="324" stroke="#243350" stroke-width="1"/>
-    <g id="p4-crit-1">
-      <use data-icon="phosphor-duotone/cpu" x="60" y="340" width="24" height="24" fill="#38BDF8"/>
-      <text x="96" y="358" font-size="16" fill="#E6EDF7">资源请求 <tspan font-family="Consolas" font-size="13" fill="#8FA0B8">CPU / memory / GPU</tspan></text>
+  <!-- Stage 1: Filtering -->
+  <g id="sched-filter" data-pptx-bounds="282 194 338 348">
+    <g id="p04-hdr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="282 198 336 46" data-pptx-av-adj="val 20000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.5">
+      <path d="M 282 198 L 608.8 198 L 618 221 L 608.8 244 L 282 244 L 291.2 221 Z"/>
     </g>
-    <g id="p4-crit-2">
-      <use data-icon="phosphor-duotone/sliders" x="60" y="384" width="24" height="24" fill="#38BDF8"/>
-      <text x="96" y="402" font-size="16" fill="#E6EDF7">硬件 / 软件 / 策略约束</text>
+    <text x="306" y="227" font-size="17" font-weight="bold" fill="#38BDF8">01 · Filtering（硬条件过滤）</text>
+    <rect x="282" y="254" width="336" height="286" rx="4" fill="#0D172B" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="300" y="282" font-size="15" font-weight="bold" fill="#F1F5F9">筛选可行节点：任一硬条件不满足即淘汰</text>
+
+    <g font-size="14" fill="#CBD5E1">
+      <use data-icon="tabler-outline/cpu" x="300" y="298" width="18" height="18" fill="#38BDF8"/>
+      <text x="326" y="313">资源请求：CPU / 内存 / GPU 容量校验</text>
+      <use data-icon="tabler-outline/shield-check" x="300" y="328" width="18" height="18" fill="#38BDF8"/>
+      <text x="326" y="343">硬件、软件与安全策略约束检查</text>
+      <use data-icon="tabler-outline/adjustments" x="300" y="358" width="18" height="18" fill="#38BDF8"/>
+      <text x="326" y="373">亲和与反亲和（Affinity / Anti-Affinity）</text>
+      <use data-icon="tabler-outline/alert-triangle" x="300" y="388" width="18" height="18" fill="#F59E0B"/>
+      <text x="326" y="403">污点与容忍（Taints &amp; Tolerations）</text>
+      <use data-icon="tabler-outline/topology-star-3" x="300" y="418" width="18" height="18" fill="#38BDF8"/>
+      <text x="326" y="433">拓扑分布、数据局部性与负载干扰</text>
     </g>
-    <g id="p4-crit-3">
-      <use data-icon="phosphor-duotone/link" x="60" y="428" width="24" height="24" fill="#38BDF8"/>
-      <text x="96" y="446" font-size="16" fill="#E6EDF7">亲和与反亲和规则 <tspan font-family="Consolas" font-size="13" fill="#8FA0B8">affinity / anti-affinity</tspan></text>
-    </g>
-    <g id="p4-crit-4">
-      <use data-icon="phosphor-duotone/shield-check" x="60" y="472" width="24" height="24" fill="#38BDF8"/>
-      <text x="96" y="490" font-size="16" fill="#E6EDF7">污点与容忍 <tspan font-family="Consolas" font-size="13" fill="#8FA0B8">taints / tolerations</tspan></text>
-    </g>
-    <g id="p4-crit-5">
-      <use data-icon="phosphor-duotone/tree-structure" x="60" y="516" width="24" height="24" fill="#38BDF8"/>
-      <text x="96" y="534" font-size="16" fill="#E6EDF7">拓扑分布、数据局部性、工作负载间干扰</text>
-    </g>
-    <text x="60" y="576" font-size="13" fill="#8FA0B8">任何一条不满足，节点就被淘汰，不进入打分。</text>
+
+    <!-- Filtering Result Visualization -->
+    <line x1="300" y1="454" x2="600" y2="454" stroke="#1E3252" stroke-width="1"/>
+    <text x="300" y="476" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">FEASIBLE SUBSET</text>
+    <rect x="300" y="488" width="66" height="34" rx="3" fill="#2A121C" stroke="#F43F5E" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="333" y="510" font-family="Consolas, monospace" font-size="13" fill="#FB7185" text-anchor="middle" text-decoration="line-through">N1</text>
+    <rect x="378" y="488" width="66" height="34" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1.3"/>
+    <text x="411" y="510" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399" text-anchor="middle">N2 OK</text>
+    <rect x="456" y="488" width="66" height="34" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1.3"/>
+    <text x="489" y="510" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399" text-anchor="middle">N3 OK</text>
+    <rect x="534" y="488" width="66" height="34" rx="3" fill="#2A121C" stroke="#F43F5E" stroke-width="1" stroke-dasharray="3,2"/>
+    <text x="567" y="510" font-family="Consolas, monospace" font-size="13" fill="#FB7185" text-anchor="middle" text-decoration="line-through">N4</text>
   </g>
 
-  <g id="p4-scoring" data-pptx-bounds="596 290 624 300">
-    <text x="596" y="312" font-size="14" font-weight="bold" fill="#C7D2E3">打分与绑定</text>
-    <line x1="596" y1="324" x2="1220" y2="324" stroke="#243350" stroke-width="1"/>
-    <text x="596" y="358" font-size="16" fill="#E6EDF7">对每个可行节点按同一组规则打分，取最高分者。</text>
-    <text x="596" y="392" font-size="16" fill="#E6EDF7">调度器随后做的只有一件事：把 binding 写回 API server。<tspan x="596" dy="26">真正拉起容器的是那个节点上的 kubelet —— 调度器不直接和节点对话。</tspan></text>
-    <rect x="596" y="450" width="624" height="120" rx="4" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1"/>
-    <use data-icon="phosphor-duotone/warning" x="616" y="470" width="28" height="28" fill="#A78BFA"/>
-    <text x="656" y="478" font-size="16" font-weight="bold" fill="#E6EDF7">一个 Pod 一生只被调度一次</text>
-    <text x="656" y="504" font-size="14" fill="#C7D2E3">失败的 Pod 不会被“重新调度”，而是由它的控制器<tspan x="656" dy="22">（Deployment / StatefulSet / Job）用一个新的 UID 创建替代 Pod，</tspan><tspan x="656" dy="22">再走一遍完整的过滤 → 打分流水线。</tspan></text>
+  <!-- Stage 2: Scoring -->
+  <g id="sched-score" data-pptx-bounds="640 194 302 348">
+    <g id="p04-hdr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="640 198 300 46" data-pptx-av-adj="val 20000" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.5">
+      <path d="M 640 198 L 930.8 198 L 940 221 L 930.8 244 L 640 244 L 649.2 221 Z"/>
+    </g>
+    <text x="664" y="227" font-size="17" font-weight="bold" fill="#A78BFA">02 · Scoring（打分择优）</text>
+    <rect x="640" y="254" width="300" height="286" rx="4" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.2"/>
+    <text x="658" y="282" font-size="15" font-weight="bold" fill="#F1F5F9">对全部可行节点按统一规则排序</text>
+    <text x="658" y="308" font-size="14" fill="#CBD5E1">
+      <tspan x="658" dy="0">综合评估空闲资源余额、镜像本</tspan>
+      <tspan x="658" dy="22">地性、拓扑均衡度与负载干扰，</tspan>
+      <tspan x="658" dy="22">为可行节点计算综合得分并挑出</tspan>
+      <tspan x="658" dy="22">最高分目标节点。</tspan>
+    </text>
+
+    <!-- Qualitative Rank Illustration (no fabricated scores) -->
+    <line x1="658" y1="398" x2="922" y2="398" stroke="#1E3252" stroke-width="1"/>
+    <text x="658" y="422" font-family="Consolas, monospace" font-size="12" fill="#A78BFA">RANKED FEASIBLE NODES</text>
+
+    <text x="658" y="452" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399">N2</text>
+    <rect x="690" y="438" width="184" height="20" rx="3" fill="#10B981"/>
+    <text x="882" y="453" font-size="13" font-weight="bold" fill="#34D399">最高</text>
+
+    <text x="658" y="492" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">N3</text>
+    <rect x="690" y="478" width="124" height="20" rx="3" fill="#475569"/>
+    <text x="822" y="493" font-size="13" fill="#94A3B8">次优</text>
+
+    <text x="658" y="526" font-size="13" fill="#94A3B8">选定胜出节点 N2，进入绑定写回</text>
   </g>
 
-  <g id="p4-signpost" data-pptx-bounds="60 620 1160 40">
-    <line x1="60" y1="620" x2="1220" y2="620" stroke="#243350" stroke-width="1"/>
-    <text x="60" y="648" font-size="14" fill="#8FA0B8">调度器决定“去哪”；接下来看控制器如何持续保证“数量与状态对”。</text>
+  <!-- Stage 3: Binding Write-back -->
+  <g id="sched-bind" data-pptx-bounds="962 194 270 348">
+    <g id="p04-hdr-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="962 198 270 46" data-pptx-av-adj="val 22000" fill="#064E3B" stroke="#10B981" stroke-width="1.5">
+      <path d="M 962 198 L 1221.88 198 L 1232 221 L 1221.88 244 L 962 244 L 972.12 221 Z"/>
+    </g>
+    <text x="986" y="227" font-size="17" font-weight="bold" fill="#34D399">03 · Binding 写回</text>
+    <rect x="962" y="254" width="270" height="286" rx="4" fill="#0D172B" stroke="#10B981" stroke-width="1.4"/>
+
+    <rect x="980" y="274" width="234" height="62" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/broadcast" x="992" y="291" width="26" height="26" fill="#38BDF8"/>
+    <text x="1028" y="300" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
+    <text x="1028" y="322" font-family="Consolas, monospace" font-size="12" fill="#E0F2FE">nodeName: "node-2"</text>
+
+    <line x1="1097" y1="336" x2="1097" y2="372" stroke="#10B981" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <text x="1108" y="359" font-family="Consolas, monospace" font-size="12" fill="#34D399">watch</text>
+
+    <rect x="980" y="374" width="234" height="62" rx="4" fill="#101E36" stroke="#10B981" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/server-2" x="992" y="391" width="26" height="26" fill="#10B981"/>
+    <text x="1028" y="400" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#34D399">kubelet (node-2)</text>
+    <text x="1028" y="422" font-size="13" fill="#CBD5E1">感知绑定 → 拉起容器</text>
+
+    <text x="980" y="462" font-size="14" fill="#CBD5E1">
+      <tspan x="980" dy="0">调度器仅写回 Binding 对象，</tspan>
+      <tspan x="980" dy="22">由目标节点 kubelet 独立</tspan>
+      <tspan x="980" dy="22">拉取镜像并启动容器进程。</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Invariant 1 -->
+  <g id="sched-invariant-1" data-pptx-bounds="48 560 582 114">
+    <g id="p04-inv-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 562 580 110" data-pptx-av-adj="val 14000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.3">
+      <path d="M 48 562 L 612.6 562 L 628 577.4 L 628 672 L 48 672 Z"/>
+    </g>
+    <use data-icon="tabler-outline/plug-connected" x="68" y="594" width="34" height="34" fill="#38BDF8"/>
+    <text x="116" y="596" font-size="18" font-weight="bold" fill="#38BDF8">架构铁律 1 · 调度器绝不直连工作节点</text>
+    <text x="116" y="624" font-size="15" fill="#CBD5E1">
+      <tspan x="116" dy="0">所有决策以 API 对象写入 etcd，再由节点侧 kubelet 异步消费；</tspan>
+      <tspan x="116" dy="24">因此可安全替换或并行运行自定义调度器而不影响数据面。</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Invariant 2 -->
+  <g id="sched-invariant-2" data-pptx-bounds="650 560 584 114">
+    <g id="p04-inv-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="652 562 580 110" data-pptx-av-adj="val 14000" fill="#0D172B" stroke="#F59E0B" stroke-width="1.3">
+      <path d="M 652 562 L 1216.6 562 L 1232 577.4 L 1232 672 L 652 672 Z"/>
+    </g>
+    <use data-icon="tabler-outline/refresh" x="672" y="594" width="34" height="34" fill="#F59E0B"/>
+    <text x="720" y="596" font-size="18" font-weight="bold" fill="#FBBF24">架构铁律 2 · 每个 Pod 一生仅调度一次</text>
+    <text x="720" y="624" font-size="15" fill="#CBD5E1">
+      <tspan x="720" dy="0">失败的 Pod 永不原地重调度；Deployment / StatefulSet / Job</tspan>
+      <tspan x="720" dy="24">会创建带全新 UID 的替代 Pod，重新走完过滤与打分流水线。</tspan>
+    </text>
   </g>
 </svg>

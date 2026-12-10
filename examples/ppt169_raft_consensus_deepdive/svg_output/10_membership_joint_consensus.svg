@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <defs>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <!-- Blueprint Canvas -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
+
+  <!-- Header -->
+  <g id="header" data-pptx-bounds="56 30 1168 96">
+    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700"
+          fill="#38BDF8" letter-spacing="1.5">§6 CLUSTER MEMBERSHIP CHANGES · JOINT CONSENSUS</text>
+    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
+          font-weight="700" fill="#E6EDF5">工程落地 (一)：成员变更与共同一致</text>
+    <text x="56" y="118" font-size="16" fill="#94A3B8">直接切换会撕裂出两个独立多数派；Raft 借过渡配置 C_old,new 重叠新旧多数派，不停服完成扩缩容。</text>
+  </g>
+
+  <!-- Upper Left: Unsafe Direct Switch (Figure 10) -->
+  <g id="direct-switch-danger" data-pptx-bounds="56 142 396 310">
+    <rect x="56" y="142" width="396" height="310" rx="4" fill="#23161E" stroke="#F87171" stroke-width="1.6"/>
+    <rect x="56" y="142" width="396" height="32" fill="#3B1D24"/>
+    <use data-icon="tabler-outline/alert-triangle" x="72" y="148" width="20" height="20" fill="#FCA5A5"/>
+    <text x="100" y="163" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#FCA5A5">FIG. 10 · DIRECT SWITCH SPLIT-BRAIN</text>
+
+    <text x="74" y="200" font-size="17" font-weight="700" fill="#E6EDF5">直接从 3 节点切 5 节点为何危险？</text>
+    <text x="74" y="226" font-size="14" fill="#CBD5E1">各节点无法原子同时切换，存在时刻窗口：</text>
+
+    <!-- Visual Split Brain Diagram -->
+    <rect x="74" y="244" width="168" height="96" rx="3" fill="#2D1B22" stroke="#F87171" stroke-width="1.2" stroke-dasharray="5,3"/>
+    <text x="158" y="268" font-size="13" font-weight="700" fill="#FCA5A5" text-anchor="middle">C_old (3 节点)</text>
+    <text x="158" y="294" font-size="14" font-weight="700" fill="#E6EDF5" text-anchor="middle">S1 + S2 (2/3)</text>
+    <text x="158" y="322" font-size="13" fill="#FCA5A5" text-anchor="middle">选出 Leader A !</text>
+
+    <rect x="262" y="244" width="172" height="96" rx="3" fill="#2D1B22" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="5,3"/>
+    <text x="348" y="268" font-size="13" font-weight="700" fill="#FDE68A" text-anchor="middle">C_new (5 节点)</text>
+    <text x="348" y="294" font-size="14" font-weight="700" fill="#E6EDF5" text-anchor="middle">S3 + S4 + S5 (3/5)</text>
+    <text x="348" y="322" font-size="13" fill="#F59E0B" text-anchor="middle">同任期选出 Leader B !</text>
+
+    <text x="74" y="370" font-size="14" fill="#FCA5A5">两个互不相交的多数派在同一任期同时
+      <tspan x="74" dy="22">合法选主，直接击穿 Election Safety！</tspan>
+      <tspan x="74" dy="24" fill="#94A3B8">因此安全变更必须引入两阶段重叠过渡。</tspan>
+    </text>
+  </g>
+
+  <!-- Upper Right: Figure 11 Two-Phase Joint Consensus Timeline -->
+  <g id="joint-consensus-timeline" data-pptx-bounds="472 142 752 246">
+    <rect x="472" y="142" width="752" height="246" rx="4" fill="#101C2C" stroke="#1F354D" stroke-width="1"/>
+    <rect x="472" y="142" width="752" height="3" fill="#38BDF8"/>
+    <text x="492" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">FIGURE 11 · TWO-PHASE JOINT CONSENSUS TIMELINE (C_old → C_old,new → C_new)</text>
+
+    <!-- Decision Window Brackets at Top -->
+    <line x1="516" y1="202" x2="758" y2="202" stroke="#94A3B8" stroke-width="1.5"/>
+    <line x1="516" y1="196" x2="516" y2="208" stroke="#94A3B8" stroke-width="1.5"/>
+    <line x1="758" y1="196" x2="758" y2="208" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="637" y="194" font-size="13" fill="#CBD5E1" text-anchor="middle">仅 C_old 可独立决策</text>
+
+    <rect x="764" y="184" width="166" height="24" rx="2" fill="#12312E" stroke="#34D399" stroke-width="1"/>
+    <text x="847" y="201" font-size="12" font-weight="700" fill="#34D399" text-anchor="middle">双重多数派保护期</text>
+
+    <line x1="936" y1="202" x2="1192" y2="202" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="936" y1="196" x2="936" y2="208" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="1192" y1="196" x2="1192" y2="208" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="1064" y="194" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">仅 C_new 可独立决策</text>
+
+    <!-- Vertical Commit Milestones -->
+    <line x1="760" y1="214" x2="760" y2="338" stroke="#34D399" stroke-width="1.4" stroke-dasharray="4,3"/>
+    <line x1="934" y1="214" x2="934" y2="338" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="4,3"/>
+
+    <!-- Track 1: C_new -->
+    <text x="492" y="244" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">C_new</text>
+    <circle cx="804" cy="240" r="4" fill="#38BDF8"/>
+    <line x1="808" y1="240" x2="934" y2="240" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <line x1="934" y1="240" x2="1192" y2="240" stroke="#38BDF8" stroke-width="3.5"/>
+
+    <!-- Track 2: C_old,new -->
+    <text x="492" y="280" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#34D399">C_old,new</text>
+    <circle cx="628" cy="276" r="4" fill="#34D399"/>
+    <line x1="632" y1="276" x2="760" y2="276" stroke="#34D399" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <line x1="760" y1="276" x2="934" y2="276" stroke="#34D399" stroke-width="3.5"/>
+
+    <!-- Track 3: C_old -->
+    <text x="492" y="316" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">C_old</text>
+    <line x1="564" y1="312" x2="760" y2="312" stroke="#94A3B8" stroke-width="3"/>
+
+    <!-- Bottom Time Axis & Labels -->
+    <line x1="564" y1="342" x2="1192" y2="342" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
+    <text x="760" y="362" font-size="12" font-weight="700" fill="#34D399" text-anchor="middle">C_old,new 提交</text>
+    <text x="934" y="362" font-size="12" font-weight="700" fill="#38BDF8" text-anchor="middle">C_new 提交</text>
+    <text x="564" y="378" font-size="12" fill="#94A3B8">虚线 = 已写入日志（入日志即生效） · 实线 = 已提交配置 · 全程无双主交叠点</text>
+  </g>
+
+  <!-- Addressable Old Leader Step-Down Bar (Exit: exit_dissolve!) -->
+  <g id="old-leader-stepdown" data-pptx-bounds="472 398 752 54">
+    <rect x="472" y="398" width="752" height="54" rx="4" fill="#231D18" stroke="#F59E0B" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/crown" x="490" y="414" width="22" height="22" fill="#F59E0B"/>
+    <text x="522" y="431" font-size="14" font-weight="700" fill="#FDE68A">旧主退位时机：若原 Leader 不在 C_new，提交 C_new 日志后即刻退回 Follower 并安全下线</text>
+  </g>
+
+  <!-- Lower 3 Operational Edge-Case Safeguards (§6) -->
+  <g id="reconfig-edge-1" data-pptx-bounds="56 470 374 182">
+    <rect x="56" y="470" width="374" height="182" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="56" y="470" width="374" height="3" fill="#38BDF8"/>
+    <text x="76" y="498" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">ISSUE 01 · COLD CATCH-UP</text>
+    <text x="76" y="526" font-size="18" font-weight="700" fill="#E6EDF5">新节点先追日志，不计表决</text>
+    <text x="76" y="556" font-size="14" fill="#CBD5E1">刚加入的新服务器日志为空，直接计入多
+      <tspan x="76" dy="22">数派会造成长时间不可用。Raft 增加前置</tspan>
+      <tspan x="76" dy="22">阶段：新节点先作为 <tspan fill="#38BDF8" font-weight="700">Non-Voting</tspan> 成员追</tspan>
+      <tspan x="76" dy="22">平日志，追平后再正式发起配置变更。</tspan>
+    </text>
+  </g>
+
+  <g id="reconfig-edge-2" data-pptx-bounds="453 470 374 182">
+    <rect x="453" y="470" width="374" height="182" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="453" y="470" width="374" height="3" fill="#F59E0B"/>
+    <text x="473" y="498" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#F59E0B">ISSUE 02 · SELF-REMOVING LEADER</text>
+    <text x="473" y="526" font-size="18" font-weight="700" fill="#E6EDF5">不在 C_new 的 Leader 延后退位</text>
+    <text x="473" y="556" font-size="14" fill="#CBD5E1">提交 C_new 期间，原 Leader 仍负责复制
+      <tspan x="473" dy="22">日志但不把自己计入 C_new 多数派；直</tspan>
+      <tspan x="473" dy="22">至 C_new 正式提交（新集群具备独立选主</tspan>
+      <tspan x="473" dy="22">能力的最早时刻）才退化为 Follower。</tspan>
+    </text>
+  </g>
+
+  <g id="reconfig-edge-3" data-pptx-bounds="850 470 374 182">
+    <rect x="850" y="470" width="374" height="182" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="850" y="470" width="374" height="3" fill="#34D399"/>
+    <text x="870" y="498" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#34D399">ISSUE 03 · REMOVED SERVER DISRUPTION</text>
+    <text x="870" y="526" font-size="18" font-weight="700" fill="#E6EDF5">屏蔽已移除节点的拉票干扰</text>
+    <text x="870" y="556" font-size="14" fill="#CBD5E1">被踢出集群的节点收不到心跳会不断超时
+      <tspan x="870" dy="22">发高任期 RequestVote 迫使现任主退位。</tspan>
+      <tspan x="870" dy="22">解法：节点在收到现主心跳后的<tspan fill="#34D399" font-weight="700">最小选举</tspan></tspan>
+      <tspan x="870" dy="22"><tspan fill="#34D399" font-weight="700">超时内</tspan>直接忽略一切外部 RequestVote。</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
+    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §6 Cluster Membership Changes · Figure 10 &amp; Figure 11</text>
+    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 10</text>
+  </g>
+</svg>

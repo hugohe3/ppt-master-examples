@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+
+  <!-- Blueprint Canvas -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M56 142 V650 M1224 142 V650"
+        fill="none" stroke="#152538" stroke-width="1"/>
+
+  <!-- Header -->
+  <g id="header" data-pptx-bounds="56 30 1168 96">
+    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700"
+          fill="#38BDF8" letter-spacing="1.5">§5.1 RAFT SPECIFICATION · FIGURE 2</text>
+    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
+          font-weight="700" fill="#E6EDF5">算法契约全景：Figure 2 节点状态与核心 RPC</text>
+    <text x="56" y="118" font-size="16" fill="#94A3B8">完整 Raft 协议可浓缩为 3 组状态变量与 2+1 个 RPC 契约，一页规范即可无歧义实现。</text>
+  </g>
+
+  <!-- Native Semantic Table 1: Figure 2 Condensed Specification -->
+  <g id="fig2-spec-table" data-pptx-bounds="56 140 1168 394" data-pptx-replace-with="table" data-pptx-fallback-sha256="56859de96c5ae9e7c0b273af7907a008e77bc7e0b202cf90121b30e9161b726a">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "fig2-spec-table",
+        "x": 56,
+        "y": 140,
+        "width": 1168,
+        "height": 394,
+        "strict_grid": true,
+        "column_widths": [198, 166, 356, 448],
+        "row_heights": [46, 58, 58, 58, 58, 58, 58],
+        "style": {
+          "font_family": "Microsoft YaHei, Arial",
+          "font_size": 14,
+          "header_font_size": 14,
+          "header_fill": "#162A42",
+          "header_text": "#38BDF8",
+          "body_fill": "#101C2C",
+          "body_text": "#E6EDF5",
+          "band_row": true,
+          "band_fill": "#142235",
+          "padding": {"left": 14, "right": 14, "top": 6, "bottom": 6},
+          "valign": "middle"
+        },
+        "defaults": {
+          "cell": {
+            "borders": {
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "top": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#1F354D", "width": 1}
+            }
+          }
+        },
+        "columns": [
+          {"text": "类别 / 契约", "align": "l", "bold": true, "borders": {"top": {"style": "solid", "color": "#38BDF8", "width": 2}, "bottom": {"style": "solid", "color": "#38BDF8", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          {"text": "作用域与持久性", "align": "l", "bold": true, "borders": {"top": {"style": "solid", "color": "#38BDF8", "width": 2}, "bottom": {"style": "solid", "color": "#38BDF8", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          {"text": "核心状态 / RPC 参数", "align": "l", "bold": true, "borders": {"top": {"style": "solid", "color": "#38BDF8", "width": 2}, "bottom": {"style": "solid", "color": "#38BDF8", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}},
+          {"text": "协议语义与关键不变量", "align": "l", "bold": true, "borders": {"top": {"style": "solid", "color": "#38BDF8", "width": 2}, "bottom": {"style": "solid", "color": "#38BDF8", "width": 1.5}, "left": {"style": "none"}, "right": {"style": "none"}}}
+        ],
+        "rows": [
+          [
+            {"text": "全节点持久状态", "align": "l", "bold": true, "color": "#38BDF8"},
+            {"text": "All · 回复前必落盘", "align": "l", "color": "#F59E0B"},
+            {"text": "currentTerm, votedFor, log[]", "align": "l", "color": "#E6EDF5"},
+            {"text": "任期单调递增；每任期至多投 1 票；log[] 存指令与创建任期", "align": "l", "color": "#CBD5E1"}
+          ],
+          [
+            {"text": "全节点易失状态", "align": "l", "bold": true, "color": "#38BDF8"},
+            {"text": "All · 内存维护", "align": "l", "color": "#94A3B8"},
+            {"text": "commitIndex, lastApplied", "align": "l", "color": "#E6EDF5"},
+            {"text": "当 commitIndex &gt; lastApplied 时按序递增并应用至状态机", "align": "l", "color": "#CBD5E1"}
+          ],
+          [
+            {"text": "Leader 易失状态", "align": "l", "bold": true, "color": "#38BDF8"},
+            {"text": "Leader · 选后重置", "align": "l", "color": "#94A3B8"},
+            {"text": "nextIndex[], matchIndex[]", "align": "l", "color": "#E6EDF5"},
+            {"text": "nextIndex 初始为末索引+1；matchIndex 追踪已复制最高索引", "align": "l", "color": "#CBD5E1"}
+          ],
+          [
+            {"text": "RequestVote RPC", "align": "l", "bold": true, "color": "#34D399"},
+            {"text": "Candidate 发起", "align": "l", "color": "#94A3B8"},
+            {"text": "term, candidateId, lastLogIndex/Term", "align": "l", "color": "#E6EDF5"},
+            {"text": "任期过旧拒票；未投票且候选日志至少一样新才授票 (§5.2/5.4)", "align": "l", "color": "#CBD5E1"}
+          ],
+          [
+            {"text": "AppendEntries RPC", "align": "l", "bold": true, "color": "#34D399"},
+            {"text": "Leader 发起", "align": "l", "color": "#94A3B8"},
+            {"text": "term, prevLogIdx/Term, entries[], leaderCommit", "align": "l", "color": "#E6EDF5"},
+            {"text": "空 entries 作心跳；校验前驱匹配，冲突则截断再追加 (§5.3)", "align": "l", "color": "#CBD5E1"}
+          ],
+          [
+            {"text": "InstallSnapshot RPC", "align": "l", "bold": true, "color": "#34D399"},
+            {"text": "Leader 发起 (§7)", "align": "l", "color": "#94A3B8"},
+            {"text": "lastIncludedIndex/Term, offset, data[], done", "align": "l", "color": "#E6EDF5"},
+            {"text": "按序分块同步快照给极度落后节点，每块重置 Follower 计时器", "align": "l", "color": "#CBD5E1"}
+          ]
+        ]
+      }
+    </metadata>
+
+    <!-- Header & Alternating Row Bands -->
+    <rect x="56" y="140" width="1168" height="46" fill="#162A42"/>
+    <rect x="56" y="186" width="1168" height="58" fill="#101C2C"/>
+    <rect x="56" y="244" width="1168" height="58" fill="#142235"/>
+    <rect x="56" y="302" width="1168" height="58" fill="#101C2C"/>
+    <rect x="56" y="360" width="1168" height="58" fill="#142235"/>
+    <rect x="56" y="418" width="1168" height="58" fill="#101C2C"/>
+    <rect x="56" y="476" width="1168" height="58" fill="#142235"/>
+
+    <!-- Horizontal Engineering Rules Only -->
+    <line x1="56" y1="140" x2="1224" y2="140" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="56" y1="186" x2="1224" y2="186" stroke="#38BDF8" stroke-width="1.5"/>
+    <g stroke="#1F354D" stroke-width="1">
+      <line x1="56" y1="244" x2="1224" y2="244"/>
+      <line x1="56" y1="302" x2="1224" y2="302"/>
+      <line x1="56" y1="360" x2="1224" y2="360"/>
+      <line x1="56" y1="418" x2="1224" y2="418"/>
+      <line x1="56" y1="476" x2="1224" y2="476"/>
+      <line x1="56" y1="534" x2="1224" y2="534"/>
+    </g>
+
+    <!-- Header Text -->
+    <g font-size="14" font-weight="700" fill="#38BDF8">
+      <text x="70" y="168">类别 / 契约</text>
+      <text x="268" y="168">作用域与持久性</text>
+      <text x="434" y="168">核心状态 / RPC 参数</text>
+      <text x="790" y="168">协议语义与关键不变量</text>
+    </g>
+
+    <!-- Body Rows -->
+    <g font-size="14" fill="#CBD5E1">
+      <g>
+        <text x="70" y="220" font-weight="700" fill="#38BDF8">全节点持久状态</text>
+        <text x="268" y="220" fill="#F59E0B">All · 回复前必落盘</text>
+        <text x="434" y="220" fill="#E6EDF5">currentTerm, votedFor, log[]</text>
+        <text x="790" y="220">任期单调递增；每任期至多投 1 票；log[] 存指令与创建任期</text>
+      </g>
+      <g>
+        <text x="70" y="278" font-weight="700" fill="#38BDF8">全节点易失状态</text>
+        <text x="268" y="278" fill="#94A3B8">All · 内存维护</text>
+        <text x="434" y="278" fill="#E6EDF5">commitIndex, lastApplied</text>
+        <text x="790" y="278">当 commitIndex &gt; lastApplied 时按序递增并应用至状态机</text>
+      </g>
+      <g>
+        <text x="70" y="336" font-weight="700" fill="#38BDF8">Leader 易失状态</text>
+        <text x="268" y="336" fill="#94A3B8">Leader · 选后重置</text>
+        <text x="434" y="336" fill="#E6EDF5">nextIndex[], matchIndex[]</text>
+        <text x="790" y="336">nextIndex 初始为末索引+1；matchIndex 追踪已复制最高索引</text>
+      </g>
+      <g>
+        <text x="70" y="394" font-weight="700" fill="#34D399">RequestVote RPC</text>
+        <text x="268" y="394" fill="#94A3B8">Candidate 发起</text>
+        <text x="434" y="394" fill="#E6EDF5">term, candidateId, lastLogIndex/Term</text>
+        <text x="790" y="394">任期过旧拒票；未投票且候选日志至少一样新才授票 (§5.2/5.4)</text>
+      </g>
+      <g>
+        <text x="70" y="452" font-weight="700" fill="#34D399">AppendEntries RPC</text>
+        <text x="268" y="452" fill="#94A3B8">Leader 发起</text>
+        <text x="434" y="452" fill="#E6EDF5">term, prevLogIdx/Term, entries[], leaderCommit</text>
+        <text x="790" y="452">空 entries 作心跳；校验前驱匹配，冲突则截断再追加 (§5.3)</text>
+      </g>
+      <g>
+        <text x="70" y="510" font-weight="700" fill="#34D399">InstallSnapshot RPC</text>
+        <text x="268" y="510" fill="#94A3B8">Leader 发起 (§7)</text>
+        <text x="434" y="510" fill="#E6EDF5">lastIncludedIndex/Term, offset, data[], done</text>
+        <text x="790" y="510">按序分块同步快照给极度落后节点，每块重置 Follower 计时器</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Left Callout: Minimal Message Count -->
+  <g id="minimalism-callout" data-pptx-bounds="56 552 572 98">
+    <rect x="56" y="552" width="572" height="98" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="56" y="552" width="4" height="98" fill="#38BDF8"/>
+    <use data-icon="tabler-outline/send" x="76" y="568" width="24" height="24" fill="#38BDF8"/>
+    <text x="110" y="586" font-size="18" font-weight="700" fill="#E6EDF5">极简消息面：基础共识仅需 4 种消息类型 (§10)</text>
+    <text x="76" y="616" font-size="15" fill="#CBD5E1">基本共识与成员变更仅用 RequestVote 与 AppendEntries 两组请求/响应，
+      <tspan x="76" dy="22">而 Viewstamped Replication 与 ZooKeeper 各需定义 <tspan fill="#F59E0B" font-weight="700">10 种</tspan>消息类型。</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Right Callout: Universal Term Guard -->
+  <g id="universal-term-rule" data-pptx-bounds="652 552 572 98">
+    <rect x="652" y="552" width="572" height="98" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="652" y="552" width="4" height="98" fill="#F59E0B"/>
+    <use data-icon="tabler-outline/shield-check" x="672" y="568" width="24" height="24" fill="#F59E0B"/>
+    <text x="706" y="586" font-size="18" font-weight="700" fill="#E6EDF5">全节点通用铁律：发现更高任期即刻退位 (§5.1)</text>
+    <text x="672" y="616" font-size="15" fill="#CBD5E1">任意 RPC 请求或响应包含 <tspan fill="#38BDF8" font-weight="700">term &gt; currentTerm</tspan> 时，节点立刻同步任期并
+      <tspan x="672" dy="22">退化为 Follower；收到过期任期请求则直接拒绝，杜绝陈旧主干扰。</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
+    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) Figure 2 · Figure 13 · §10 Related Work</text>
+    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 04</text>
+  </g>
+</svg>

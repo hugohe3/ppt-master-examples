@@ -1,103 +1,210 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <defs>
-    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#38BDF8" flood-opacity="0.5" />
-    </filter>
-  </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220" />
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A" />
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#13233D" stroke-width="1" />
+  <path id="blueprint-frame" data-pptx-role="decoration" d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708" fill="none" stroke="#1E3252" stroke-width="1" />
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">02 · CONTROL PLANE</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">03 / 13</text>
-  </g>
-
-  <g id="p3-title" data-pptx-bounds="60 84 1160 60">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">控制平面的五个组件</text>
-    <text x="520" y="120" font-size="16" fill="#8FA0B8">四个组件围着 API server 转；etcd 只和它说话。</text>
+  
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#8B5CF6" letter-spacing="1.5">02 | CONTROL PLANE TOPOLOGY</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">03 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">控制平面五组件：围绕 API Server 的中心化拓扑</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2" />
   </g>
 
-  <g id="p3-hex-cluster" data-pptx-bounds="60 150 580 520">
-    <line x1="340" y1="262" x2="340" y2="330" stroke="#A78BFA" stroke-width="1.5" />
-    <line x1="210" y1="400" x2="260" y2="400" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5" />
-    <line x1="420" y1="400" x2="470" y2="400" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5" />
-    <line x1="340" y1="470" x2="340" y2="538" stroke="#8FA0B8" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="4,4" />
-    <g id="p3-hex-apiserver" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="260 330 160 140" fill="#0F2A44" stroke="#38BDF8" stroke-width="2" filter="url(#glowCyan)">
-<path d="M 260 400 L 295 330 L 385 330 L 420 400 L 385 470 L 295 470 Z" />
-</g>
-    <g id="p3-hex-etcd" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="280 158 120 104" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 280 210 L 306 158 L 374 158 L 400 210 L 374 262 L 306 262 Z" />
-</g>
-    <g id="p3-hex-scheduler" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="90 348 120 104" fill="#111C30" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 90 400 L 116 348 L 184 348 L 210 400 L 184 452 L 116 452 Z" />
-</g>
-    <g id="p3-hex-cm" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="470 348 120 104" fill="#111C30" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 470 400 L 496 348 L 564 348 L 590 400 L 564 452 L 496 452 Z" />
-</g>
-    <g id="p3-hex-ccm" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="280 538 120 104" fill="#111C30" stroke="#8FA0B8" stroke-width="1.5" stroke-opacity="0.7">
-<path d="M 280 590 L 306 538 L 374 538 L 400 590 L 374 642 L 306 642 Z" />
-</g>
-    <text x="340" y="395" text-anchor="middle" font-family="Consolas" font-size="15" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
-    <text x="340" y="416" text-anchor="middle" font-size="12" fill="#C7D2E3">集群前端 · 唯一写 etcd</text>
-    <text x="340" y="205" text-anchor="middle" font-family="Consolas" font-size="14" font-weight="bold" fill="#A78BFA">etcd</text>
-    <text x="340" y="224" text-anchor="middle" font-size="11" fill="#C7D2E3">全部集群状态</text>
-    <text x="150" y="396" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#38BDF8">kube-</text>
-    <text x="150" y="412" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#38BDF8">scheduler</text>
-    <text x="530" y="390" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#38BDF8">kube-</text>
-    <text x="530" y="406" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#38BDF8">controller-</text>
-    <text x="530" y="422" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#38BDF8">manager</text>
-    <text x="340" y="582" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#C7D2E3">cloud-controller-</text>
-    <text x="340" y="598" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="bold" fill="#C7D2E3">manager</text>
-    <text x="340" y="614" text-anchor="middle" font-size="11" fill="#8FA0B8">可选 · 仅云托管</text>
-    <text x="352" y="304" font-family="Consolas" font-size="11" fill="#A78BFA">gRPC</text>
-    <text x="215" y="388" font-family="Consolas" font-size="10" fill="#8FA0B8">watch</text>
-    <text x="424" y="388" font-family="Consolas" font-size="10" fill="#8FA0B8">watch</text>
+  
+  <g id="cp-node-etcd" data-pptx-bounds="214 144 144 152">
+    <g id="p03-hex-etcd" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="220 146 132 102" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.8">
+      <path d="M 220 197 L 245.5 146 L 326.5 146 L 352 197 L 326.5 248 L 245.5 248 Z" />
+    </g>
+    
+  <g transform="translate(274, 158)" fill="#A78BFA">
+    <path d="M10.985 10.715A1.565 1.565 0 1 1 9.42 9.151a1.566 1.566 0 0 1 1.565 1.564zm2.023 0a1.565 1.565 0 1 0 1.565-1.564 1.564 1.564 0 0 0-1.565 1.564zm10.653 1.698a4.295 4.295 0 0 1-.346.013 4.517 4.517 0 0 1-1.986-.462 18.448 18.448 0 0 0 .267-3.515 18.184 18.184 0 0 0-2.274-2.695 4.519 4.519 0 0 1 1.603-1.717l.294-.182-.23-.26a11.977 11.977 0 0 0-4.182-3.05l-.319-.138-.08.336a4.506 4.506 0 0 1-1.135 2.058 18.19 18.19 0 0 0-3.277-1.35 18.126 18.126 0 0 0-3.272 1.348A4.495 4.495 0 0 1 7.594.745L7.512.408l-.317.139a12.091 12.091 0 0 0-4.182 3.05l-.23.259.294.182a4.512 4.512 0 0 1 1.599 1.708 18.322 18.322 0 0 0-2.27 2.685 18.435 18.435 0 0 0 .26 3.538 4.505 4.505 0 0 1-1.975.458 4.224 4.224 0 0 1-.346-.013L0 12.386l.032.344a11.904 11.904 0 0 0 1.609 4.924l.175.298.263-.223a4.502 4.502 0 0 1 2.132-.998 18.29 18.29 0 0 0 1.824 2.971 18.473 18.473 0 0 0 3.457.85 4.493 4.493 0 0 1-.287 2.36l-.132.319.338.075a12.048 12.048 0 0 0 2.59.286l2.59-.286.338-.075-.131-.32a4.487 4.487 0 0 1-.287-2.361 18.476 18.476 0 0 0 3.443-.848 18.208 18.208 0 0 0 1.826-2.974 4.51 4.51 0 0 1 2.143.999l.263.223.175-.296a11.877 11.877 0 0 0 1.607-4.924l.032-.343zm-7.958 4.209a13.981 13.981 0 0 1-7.416 0 14.189 14.189 0 0 1-2.256-7.013 14.118 14.118 0 0 1 2.687-2.558 14.333 14.333 0 0 1 3.279-1.784 14.377 14.377 0 0 1 3.27 1.779 14.226 14.226 0 0 1 2.7 2.576 14.293 14.293 0 0 1-.675 3.652 14.365 14.365 0 0 1-1.59 3.348z" />
+  </g>
+    <text x="286" y="204" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#EDE9FE" text-anchor="middle">etcd</text>
+    <text x="286" y="226" font-size="13" fill="#C4B5FD" text-anchor="middle">全部集群状态</text>
+    <line x1="286" y1="248" x2="286" y2="294" stroke="#8B5CF6" stroke-width="2" />
+    <text x="296" y="278" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#A78BFA">gRPC</text>
   </g>
 
-  <g id="p3-descriptions" data-pptx-bounds="660 150 560 520">
-    <g id="p3-desc-apiserver">
-      
-  <g transform="translate(660, 160) scale(0.109375)" fill="#38BDF8">
-    <path d="M160,128a32,32,0,1,1-32-32A32,32,0,0,1,160,128Z" opacity="0.2" />
-    <path d="M128,88a40,40,0,1,0,40,40A40,40,0,0,0,128,88Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,152Zm73.71,7.14a80,80,0,0,1-14.08,22.2,8,8,0,0,1-11.92-10.67,63.95,63.95,0,0,0,0-85.33,8,8,0,1,1,11.92-10.67,80.08,80.08,0,0,1,14.08,84.47ZM69,103.09a64,64,0,0,0,11.26,67.58,8,8,0,0,1-11.92,10.67,79.93,79.93,0,0,1,0-106.67A8,8,0,1,1,80.29,85.34,63.77,63.77,0,0,0,69,103.09ZM248,128a119.58,119.58,0,0,1-34.29,84,8,8,0,1,1-11.42-11.2,103.9,103.9,0,0,0,0-145.56A8,8,0,1,1,213.71,44,119.58,119.58,0,0,1,248,128ZM53.71,200.78A8,8,0,1,1,42.29,212a119.87,119.87,0,0,1,0-168,8,8,0,1,1,11.42,11.2,103.9,103.9,0,0,0,0,145.56Z" />
+  
+  <g id="cp-node-scheduler" data-pptx-bounds="48 308 154 120">
+    <g id="p03-hex-scheduler" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="48 316 114 104" fill="#0D172B" stroke="#38BDF8" stroke-width="1.4">
+      <path d="M 48 368 L 74 316 L 136 316 L 162 368 L 136 420 L 74 420 Z" />
+    </g>
+    
+  <g transform="translate(94, 328) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
   </g>
-      <text x="700" y="181" font-family="Consolas" font-size="16" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
-      <text fill="#C7D2E3" font-size="14" x="700" y="204">集群前端，暴露 Kubernetes HTTP API；校验、准入后再持久化。</text><text fill="#C7D2E3" font-size="14" x="700" y="226">唯一直接读写 etcd 的组件；可水平扩展（多实例 + 负载均衡）。</text></g>
-    <line x1="660" y1="246" x2="1220" y2="246" stroke="#243350" stroke-width="1" />
-    <g id="p3-desc-etcd">
-      
-  <g transform="translate(660, 260) scale(0.109375)" fill="#A78BFA">
-    <path d="M216,80c0,26.51-39.4,48-88,48S40,106.51,40,80s39.4-48,88-48S216,53.49,216,80Z" opacity="0.2" />
-    <path d="M128,24C74.17,24,32,48.6,32,80v96c0,31.4,42.17,56,96,56s96-24.6,96-56V80C224,48.6,181.83,24,128,24Zm80,104c0,9.62-7.88,19.43-21.61,26.92C170.93,163.35,150.19,168,128,168s-42.93-4.65-58.39-13.08C55.88,147.43,48,137.62,48,128V111.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64ZM69.61,53.08C85.07,44.65,105.81,40,128,40s42.93,4.65,58.39,13.08C200.12,60.57,208,70.38,208,80s-7.88,19.43-21.61,26.92C170.93,115.35,150.19,120,128,120s-42.93-4.65-58.39-13.08C55.88,99.43,48,89.62,48,80S55.88,60.57,69.61,53.08ZM186.39,202.92C170.93,211.35,150.19,216,128,216s-42.93-4.65-58.39-13.08C55.88,195.43,48,185.62,48,176V159.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64V176C208,185.62,200.12,195.43,186.39,202.92Z" />
+    <text x="105" y="370" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle">kube-</text>
+    <text x="105" y="388" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F1F5F9" text-anchor="middle">scheduler</text>
+    <line x1="162" y1="368" x2="200" y2="368" stroke="#38BDF8" stroke-width="1.6" />
+    <text x="181" y="358" font-family="Consolas, monospace" font-size="11" fill="#38BDF8" text-anchor="middle">watch</text>
   </g>
-      <text x="700" y="281" font-family="Consolas" font-size="16" font-weight="bold" fill="#A78BFA">etcd</text>
-      <text fill="#C7D2E3" font-size="14" x="700" y="304">分布式、一致、高可用的 KV 存储，保存全部集群状态。</text><text fill="#C7D2E3" font-size="14" x="700" y="326">Raft 共识，奇数成员（3 或 5）；丢 etcd 即丢集群，备份是命脉。</text></g>
-    <line x1="660" y1="346" x2="1220" y2="346" stroke="#243350" stroke-width="1" />
-    <g id="p3-desc-scheduler">
-      
-  <g transform="translate(660, 360) scale(0.109375)" fill="#38BDF8">
-    <path d="M176,128a48,48,0,1,1-48-48A48,48,0,0,1,176,128Z" opacity="0.2" />
-    <path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z" />
+
+  
+  <g id="apiserver-center-hex" data-pptx-bounds="204 300 164 136">
+    <g id="p03-hex-apiserver" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="206 304 160 128" fill="#0B243E" stroke="#38BDF8" stroke-width="2.2">
+      <path d="M 206 368 L 238 304 L 334 304 L 366 368 L 334 432 L 238 432 Z" />
+    </g>
+    
+  <g transform="translate(272, 318) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M18.364 19.364a9 9 0 1 0 -12.728 0" />
+    <path d="M15.536 16.536a5 5 0 1 0 -7.072 0" />
+    <path d="M11 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
   </g>
-      <text x="700" y="381" font-family="Consolas" font-size="16" font-weight="bold" fill="#38BDF8">kube-scheduler</text>
-      <text fill="#C7D2E3" font-size="14" x="700" y="404">监听还没有 nodeName 的 Pod，为它挑一个节点。</text><text fill="#C7D2E3" font-size="14" x="700" y="426">只把绑定决定写回 API server，从不直接和节点对话。</text></g>
-    <line x1="660" y1="446" x2="1220" y2="446" stroke="#243350" stroke-width="1" />
-    <g id="p3-desc-cm">
-      
-  <g transform="translate(660, 460) scale(0.109375)" fill="#38BDF8">
-    <path d="M216,128a88,88,0,1,1-88-88A88,88,0,0,1,216,128Z" opacity="0.2" />
-    <path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z" />
+    <text x="286" y="368" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#38BDF8" text-anchor="middle">kube-apiserver</text>
+    <text x="286" y="392" font-size="13" fill="#E0F2FE" text-anchor="middle">集群唯一前端</text>
+    <text x="286" y="412" font-size="12" fill="#7DD3FC" text-anchor="middle">唯一直接读写 etcd</text>
   </g>
-      <text x="700" y="481" font-family="Consolas" font-size="16" font-weight="bold" fill="#38BDF8">kube-controller-manager</text>
-      <text fill="#C7D2E3" font-size="14" x="700" y="504">一个二进制、多个逻辑控制器，各自跑 watch → diff → act 循环。</text><text fill="#C7D2E3" font-size="14" x="700" y="526">Leader 选举保证高可用：同一时刻只有一个副本活跃。</text></g>
-    <line x1="660" y1="546" x2="1220" y2="546" stroke="#243350" stroke-width="1" />
-    <g id="p3-desc-ccm">
-      
-  <g transform="translate(660, 560) scale(0.109375)" fill="#8FA0B8">
-    <path d="M240,128a80,80,0,0,1-80,80H72A56,56,0,1,1,85.92,97.74l0,.1A80,80,0,0,1,240,128Z" opacity="0.2" />
-    <path d="M160,40A88.09,88.09,0,0,0,81.29,88.67,64,64,0,1,0,72,216h88a88,88,0,0,0,0-176Zm0,160H72a48,48,0,0,1,0-96c1.1,0,2.2,0,3.29.11A88,88,0,0,0,72,128a8,8,0,0,0,16,0,72,72,0,1,1,72,72Z" />
+
+  
+  <g id="cp-node-cm" data-pptx-bounds="370 308 154 120">
+    <g id="p03-hex-cm" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="410 316 114 104" fill="#0D172B" stroke="#38BDF8" stroke-width="1.4">
+      <path d="M 410 368 L 436 316 L 498 316 L 524 368 L 498 420 L 436 420 Z" />
+    </g>
+    
+  <g transform="translate(456, 328) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" />
+    <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" />
   </g>
-      <text x="700" y="581" font-family="Consolas" font-size="16" font-weight="bold" fill="#C7D2E3">cloud-controller-manager <tspan font-size="12" font-weight="normal" fill="#8FA0B8">可选</tspan></text>
-      <text fill="#C7D2E3" font-size="14" x="700" y="604">仅云托管集群有；封装厂商逻辑，让核心二进制保持厂商中立。</text><text fill="#C7D2E3" font-size="14" x="700" y="626">子控制器：Node / Route / Service（云负载均衡）。</text></g>
+    <text x="467" y="370" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle">controller-</text>
+    <text x="467" y="388" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9" text-anchor="middle">manager</text>
+    <line x1="372" y1="368" x2="410" y2="368" stroke="#38BDF8" stroke-width="1.6" />
+    <text x="391" y="358" font-family="Consolas, monospace" font-size="11" fill="#38BDF8" text-anchor="middle">watch</text>
+  </g>
+
+  
+  <g id="cp-node-ccm" data-pptx-bounds="214 440 144 140">
+    <line x1="286" y1="442" x2="286" y2="474" stroke="#64748B" stroke-width="1.6" stroke-dasharray="4,4" />
+    <g id="p03-hex-ccm" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="216 476 140 102" fill="#0D172B" stroke="#64748B" stroke-width="1.4">
+      <path d="M 216 527 L 241.5 476 L 330.5 476 L 356 527 L 330.5 578 L 241.5 578 Z" />
+    </g>
+    
+  <g transform="translate(275, 486) scale(0.916667)" fill="none" stroke="#94A3B8" stroke-width="2">
+    <path d="M6.657 18c-2.572 0 -4.657 -2.007 -4.657 -4.483c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 1.927 -1.551 3.487 -3.465 3.487h-11.878" />
+  </g>
+    <text x="286" y="526" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#CBD5E1" text-anchor="middle">cloud-cm</text>
+    <text x="286" y="548" font-size="12" fill="#94A3B8" text-anchor="middle">可选 · 仅云托管</text>
+  </g>
+
+  
+  <g id="etcd-durability-alert" data-pptx-bounds="48 592 476 82">
+    <rect x="48" y="594" width="476" height="78" rx="6" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.4" />
+    <rect x="48" y="594" width="5" height="78" fill="#F43F5E" />
+    
+  <g transform="translate(66, 618) scale(1.08333)" fill="none" stroke="#F43F5E" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="104" y="618" font-size="14" font-weight="bold" fill="#F1F5F9">运维红线（点击上方 etcd 节点可核验）</text>
+    <text fill="#CBD5E1" font-size="13" x="104" y="640">丢失 etcd 法定人数即丢失整个集群状态，</text><text fill="#CBD5E1" font-size="13" x="104" y="660">持续快照备份是生产级运维不可省略的命脉。</text></g>
+
+  
+  <g id="cp-components-table" data-pptx-bounds="548 144 684 530" data-pptx-replace-with="table" data-pptx-fallback-sha256="4a47f5131286b6f5749ca31c22b0930a8bc4c0f17f56e10b32b74e925dce5eac">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "cp-components-table",
+        "x": 548,
+        "y": 144,
+        "width": 684,
+        "height": 530,
+        "strict_grid": true,
+        "column_widths": [204, 246, 234],
+        "row_heights": [50, 96, 96, 96, 96, 96],
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "font_size": 14,
+          "header_font_size": 14,
+          "header_fill": "#101E36",
+          "header_text": "#38BDF8",
+          "body_fill": "#0D172B",
+          "body_text": "#CBD5E1",
+          "band_row": true,
+          "band_fill": "#101E36",
+          "padding": {"left": 12, "right": 12, "top": 6, "bottom": 6},
+          "valign": "middle"
+        },
+        "defaults": {
+          "cell": {
+            "align": "l",
+            "borders": {
+              "top": {"style": "none"},
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#1E3252", "width": 1}
+            }
+          }
+        },
+        "columns": [
+          {"text": "控制平面组件", "align": "l", "bold": true},
+          {"text": "核心职责", "align": "l", "bold": true},
+          {"text": "通信路径与高可用机制", "align": "l", "bold": true}
+        ],
+        "rows": [
+          [
+            {"text": "kube-apiserver", "bold": true, "color": "#38BDF8"},
+            {"text": "暴露 HTTP API，完成请求校验与准入控制后持久化对象"},
+            {"text": "唯一直接读写 etcd；支持多实例加负载均衡水平扩展"}
+          ],
+          [
+            {"text": "etcd", "bold": true, "color": "#A78BFA"},
+            {"text": "分布式强一致 KV 存储，保存全部集群对象、配置与密钥"},
+            {"text": "Raft 共识需 3 或 5 奇数成员；支持堆叠或外置拓扑"}
+          ],
+          [
+            {"text": "kube-scheduler", "bold": true, "color": "#38BDF8"},
+            {"text": "监听未分配 nodeName 的 Pod，经两阶段挑出最佳节点"},
+            {"text": "只把 Binding 写回 API Server，从不直接联系工作节点"}
+          ],
+          [
+            {"text": "kube-controller-manager", "bold": true, "color": "#38BDF8"},
+            {"text": "单二进制运行多个逻辑控制器，持续执行 watch→diff→act"},
+            {"text": "多副本部署，通过 Leader 选举保证同一时刻仅一副本活跃"}
+          ],
+          [
+            {"text": "cloud-controller-manager", "bold": true, "color": "#94A3B8"},
+            {"text": "仅云托管集群启用，封装云厂商 Node/Route/Service 逻辑"},
+            {"text": "使核心二进制保持厂商中立，本地与裸金属环境无需部署"}
+          ]
+        ]
+      }
+    </metadata>
+
+    
+    <rect x="548" y="144" width="684" height="50" fill="#101E36" />
+    <rect x="548" y="194" width="684" height="96" fill="#0D172B" />
+    <rect x="548" y="290" width="684" height="96" fill="#101E36" />
+    <rect x="548" y="386" width="684" height="96" fill="#0D172B" />
+    <rect x="548" y="482" width="684" height="96" fill="#101E36" />
+    <rect x="548" y="578" width="684" height="96" fill="#0D172B" />
+
+    
+    <g stroke="#1E3252" stroke-width="1">
+      <line x1="548" y1="194" x2="1232" y2="194" />
+      <line x1="548" y1="290" x2="1232" y2="290" />
+      <line x1="548" y1="386" x2="1232" y2="386" />
+      <line x1="548" y1="482" x2="1232" y2="482" />
+      <line x1="548" y1="578" x2="1232" y2="578" />
+      <line x1="548" y1="674" x2="1232" y2="674" />
+    </g>
+
+    
+    <g font-size="14" font-weight="bold" fill="#38BDF8">
+      <text x="560" y="174">控制平面组件</text>
+      <text x="764" y="174">核心职责</text>
+      <text x="1010" y="174">通信路径与高可用机制</text>
+    </g>
+
+    
+    <g font-size="14" fill="#CBD5E1">
+      
+      <text x="560" y="247" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
+      <text x="764" y="226">暴露 HTTP API，完成请求校</text><text x="764" y="247">验与准入控制后持久化对象</text><text x="1010" y="226">唯一直接读写 etcd；支持多实</text><text x="1010" y="247">例加负载均衡水平扩展</text><text x="560" y="343" font-weight="bold" fill="#A78BFA">etcd</text>
+      <text x="764" y="322">分布式强一致 KV 存储，保存</text><text x="764" y="343">全部集群对象、配置与密钥</text><text x="1010" y="322">Raft 共识需 3 或 5 奇数成员；</text><text x="1010" y="343">支持堆叠或外置拓扑</text><text x="560" y="439" font-weight="bold" fill="#38BDF8">kube-scheduler</text>
+      <text x="764" y="418">监听未分配 nodeName 的 Pod，</text><text x="764" y="439">经两阶段挑出最佳节点</text><text x="1010" y="418">只把 Binding 写回 API Server，</text><text x="1010" y="439">从不直接联系工作节点</text><text font-weight="bold" fill="#38BDF8" x="560" y="524">kube-controller-</text><text font-weight="bold" fill="#38BDF8" x="560" y="544">manager</text><text x="764" y="514">单二进制运行多个逻辑控制器，</text><text x="764" y="535">持续执行 watch→diff→act</text><text x="1010" y="514">多副本部署，通过 Leader 选举</text><text x="1010" y="535">保证同一时刻仅一副本活跃</text><text font-weight="bold" fill="#94A3B8" x="560" y="620">cloud-controller-</text><text font-weight="bold" fill="#94A3B8" x="560" y="640">manager</text><text x="764" y="610">仅云托管集群启用，封装云厂</text><text x="764" y="631">商 Node/Route/Service 逻辑</text><text x="1010" y="610">使核心二进制保持厂商中立，</text><text x="1010" y="631">本地与裸金属环境无需部署</text></g>
   </g>
 </svg>

@@ -1,108 +1,203 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
   <defs>
-    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#38BDF8" flood-opacity="0.55"/>
-    </filter>
-    <marker id="arrowCyan" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse">
-      <polygon points="0,0 10,5 0,10" fill="#38BDF8"/>
+    <radialGradient id="spineAura" cx="0.5" cy="0.30" r="0.45">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#070D1A" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
     </marker>
-    <marker id="arrowBoth" orient="auto-start-reverse" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse">
-      <polygon points="0,0 10,5 0,10" fill="#A78BFA"/>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#A78BFA"/>
     </marker>
   </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">11 · COMMUNICATION</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">12 / 13</text>
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <ellipse id="spine-aura" data-pptx-role="decoration" cx="640" cy="210" rx="340" ry="150" fill="url(#spineAura)"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
+
+  <!-- Orthogonal Spine Conduits + Open Left Vertical Telemetry Rail (x=100, y=268..556, zero text inside!) -->
+  <path id="spine-conduits" data-pptx-role="decoration"
+        d="M640 256 V278 H332 V298 M640 278 V298 M640 278 H1060 V298 M640 384 V400 H332 V420 M640 400 V420 M640 400 H1060 V420 M100 268 V548 M92 268 H108 M92 548 H108"
+        fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6,4" stroke-opacity="0.7"/>
+
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">11 | UNIFIED API COMMUNICATION SPINE</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">12 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">全景通信脊柱：零直连、全事件化的架构根基</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p12-title" data-pptx-bounds="60 84 1160 60">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">通信总览：每一条线都经过 API server</text>
+  <!-- Tier 1 Left: Clients & HTTPS -->
+  <g id="spine-clients" data-pptx-bounds="168 152 332 96">
+    <g id="p12-client-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="168 158 252 84" data-pptx-av-adj="val 16000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.4">
+      <path d="M 168 158 L 406.56 158 L 420 171.44 L 420 242 L 168 242 Z"/>
+    </g>
+    <!-- icon: tabler-outline/terminal -->
+  <g transform="translate(184, 186) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M5 7l5 5l-5 5" />
+    <path d="M12 19l7 0" />
+  </g>
+    <text x="224" y="196" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#F1F5F9">kubectl / Clients</text>
+    <text x="224" y="220" font-size="13" fill="#94A3B8">声明式 YAML 与客户端请求</text>
+    <line x1="420" y1="200" x2="496" y2="200" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrSky)"/>
+    <text x="458" y="190" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#38BDF8" text-anchor="middle">HTTPS</text>
   </g>
 
-  <g id="p12-diagram" data-pptx-bounds="60 150 1160 450">
-    <rect x="80" y="170" width="220" height="60" rx="6" fill="#111C30" stroke="#243350" stroke-width="1.5"/>
-    <!-- icon: phosphor-duotone/terminal -->
-  <g transform="translate(96, 186) scale(0.109375)" fill="#C7D2E3">
-    <path d="M216,80V192H40V64H200A16,16,0,0,1,216,80Z" opacity="0.2"/>
-    <path d="M117.31,134l-72,64a8,8,0,1,1-10.63-12L100,128,34.69,70A8,8,0,1,1,45.32,58l72,64a8,8,0,0,1,0,12ZM216,184H120a8,8,0,0,0,0,16h96a8,8,0,0,0,0-16Z"/>
+  <!-- Tier 1 Center: Glowing kube-apiserver Crest (Morph outgoing anchor -> P13 closing-k8s-crest!) -->
+  <g id="spine-k8s-crest" data-pptx-bounds="508 140 264 120">
+    <g id="p12-api-hex" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="514 144 252 112" fill="#0B243E" stroke="#38BDF8" stroke-width="2.2">
+      <path d="M 514 200 L 542 144 L 738 144 L 766 200 L 738 256 L 542 256 Z"/>
+    </g>
+    <!-- icon: simple-icons/kubernetes -->
+  <g transform="translate(622, 152) scale(1.5)" fill="#38BDF8">
+    <path d="M10.204 14.35l.007.01-.999 2.413a5.171 5.171 0 0 1-2.075-2.597l2.578-.437.004.005a.44.44 0 0 1 .484.606zm-.833-2.129a.44.44 0 0 0 .173-.756l.002-.011L7.585 9.7a5.143 5.143 0 0 0-.73 3.255l2.514-.725.002-.009zm1.145-1.98a.44.44 0 0 0 .699-.337l.01-.005.15-2.62a5.144 5.144 0 0 0-3.01 1.442l2.147 1.523.004-.002zm.76 2.75l.723.349.722-.347.18-.78-.5-.623h-.804l-.5.623.179.779zm1.5-3.095a.44.44 0 0 0 .7.336l.008.003 2.134-1.513a5.188 5.188 0 0 0-2.992-1.442l.148 2.615.002.001zm10.876 5.97l-5.773 7.181a1.6 1.6 0 0 1-1.248.594l-9.261.003a1.6 1.6 0 0 1-1.247-.596l-5.776-7.18a1.583 1.583 0 0 1-.307-1.34L2.1 5.573c.108-.47.425-.864.863-1.073L11.305.513a1.606 1.606 0 0 1 1.385 0l8.345 3.985c.438.209.755.604.863 1.073l2.062 8.955c.108.47-.005.963-.308 1.34zm-3.289-2.057c-.042-.01-.103-.026-.145-.034-.174-.033-.315-.025-.479-.038-.35-.037-.638-.067-.895-.148-.105-.04-.18-.165-.216-.216l-.201-.059a6.45 6.45 0 0 0-.105-2.332 6.465 6.465 0 0 0-.936-2.163c.052-.047.15-.133.177-.159.008-.09.001-.183.094-.282.197-.185.444-.338.743-.522.142-.084.273-.137.415-.242.032-.024.076-.062.11-.089.24-.191.295-.52.123-.736-.172-.216-.506-.236-.745-.045-.034.027-.08.062-.111.088-.134.116-.217.23-.33.35-.246.25-.45.458-.673.609-.097.056-.239.037-.303.033l-.19.135a6.545 6.545 0 0 0-4.146-2.003l-.012-.223c-.065-.062-.143-.115-.163-.25-.022-.268.015-.557.057-.905.023-.163.061-.298.068-.475.001-.04-.001-.099-.001-.142 0-.306-.224-.555-.5-.555-.275 0-.499.249-.499.555l.001.014c0 .041-.002.092 0 .128.006.177.044.312.067.475.042.348.078.637.056.906a.545.545 0 0 1-.162.258l-.012.211a6.424 6.424 0 0 0-4.166 2.003 8.373 8.373 0 0 1-.18-.128c-.09.012-.18.04-.297-.029-.223-.15-.427-.358-.673-.608-.113-.12-.195-.234-.329-.349-.03-.026-.077-.062-.111-.088a.594.594 0 0 0-.348-.132.481.481 0 0 0-.398.176c-.172.216-.117.546.123.737l.007.005.104.083c.142.105.272.159.414.242.299.185.546.338.743.522.076.082.09.226.1.288l.16.143a6.462 6.462 0 0 0-1.02 4.506l-.208.06c-.055.072-.133.184-.215.217-.257.081-.546.11-.895.147-.164.014-.305.006-.48.039-.037.007-.09.02-.133.03l-.004.002-.007.002c-.295.071-.484.342-.423.608.061.267.349.429.645.365l.007-.001.01-.003.129-.029c.17-.046.294-.113.448-.172.33-.118.604-.217.87-.256.112-.009.23.069.288.101l.217-.037a6.5 6.5 0 0 0 2.88 3.596l-.09.218c.033.084.069.199.044.282-.097.252-.263.517-.452.813-.091.136-.185.242-.268.399-.02.037-.045.095-.064.134-.128.275-.034.591.213.71.248.12.556-.007.69-.282v-.002c.02-.039.046-.09.062-.127.07-.162.094-.301.144-.458.132-.332.205-.68.387-.897.05-.06.13-.082.215-.105l.113-.205a6.453 6.453 0 0 0 4.609.012l.106.192c.086.028.18.042.256.155.136.232.229.507.342.84.05.156.074.295.145.457.016.037.043.09.062.129.133.276.442.402.69.282.247-.118.341-.435.213-.71-.02-.039-.045-.096-.065-.134-.083-.156-.177-.261-.268-.398-.19-.296-.346-.541-.443-.793-.04-.13.007-.21.038-.294-.018-.022-.059-.144-.083-.202a6.499 6.499 0 0 0 2.88-3.622c.064.01.176.03.213.038.075-.05.144-.114.28-.104.266.039.54.138.87.256.154.06.277.128.448.173.036.01.088.019.13.028l.009.003.007.001c.297.064.584-.098.645-.365.06-.266-.128-.537-.423-.608zM16.4 9.701l-1.95 1.746v.005a.44.44 0 0 0 .173.757l.003.01 2.526.728a5.199 5.199 0 0 0-.108-1.674A5.208 5.208 0 0 0 16.4 9.7zm-4.013 5.325a.437.437 0 0 0-.404-.232.44.44 0 0 0-.372.233h-.002l-1.268 2.292a5.164 5.164 0 0 0 3.326.003l-1.27-2.296h-.01zm1.888-1.293a.44.44 0 0 0-.27.036.44.44 0 0 0-.214.572l-.003.004 1.01 2.438a5.15 5.15 0 0 0 2.081-2.615l-2.6-.44-.004.005z"/>
   </g>
-    <text x="136" y="206" font-family="Consolas" font-size="14" font-weight="bold" fill="#E6EDF7">kubectl / clients</text>
-    <line x1="302" y1="200" x2="508" y2="200" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
-    <text x="405" y="192" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">HTTPS</text>
-
-    <rect x="520" y="160" width="240" height="80" rx="6" fill="#0F2A44" stroke="#38BDF8" stroke-width="2" filter="url(#glowCyan)"/>
-    <text x="640" y="196" text-anchor="middle" font-family="Consolas" font-size="18" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
-    <text x="640" y="220" text-anchor="middle" font-size="12" fill="#C7D2E3">脊柱 · 唯一的状态出入口</text>
-
-    <line x1="772" y1="200" x2="1028" y2="200" stroke="#A78BFA" stroke-width="1.5" marker-start="url(#arrowBoth)" marker-end="url(#arrowBoth)"/>
-    <text x="900" y="192" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">gRPC</text>
-    <g id="p12-etcd" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="1040 160 110 100" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 1040 172.5 A 55 12.5 0 0 0 1150 172.5 L 1150 247.5 A 55 12.5 0 0 1 1040 247.5 Z" stroke="none"/>
-<path d="M 1040 172.5 A 55 12.5 0 0 1 1150 172.5 A 55 12.5 0 0 1 1040 172.5 Z" fill="#787689" stroke="none"/>
-<path d="M 1150 172.5 A 55 12.5 0 0 1 1040 172.5 A 55 12.5 0 0 1 1150 172.5 L 1150 247.5 A 55 12.5 0 0 1 1040 247.5 L 1040 172.5" fill="none"/>
-</g>
-    <text x="1095" y="218" text-anchor="middle" font-family="Consolas" font-size="14" font-weight="bold" fill="#A78BFA">etcd</text>
-    <text x="1095" y="280" text-anchor="middle" font-size="11" fill="#8FA0B8">只有 apiserver 碰它</text>
-
-    <line x1="640" y1="242" x2="640" y2="410" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="210" y1="282" x2="1040" y2="282" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="210" y1="282" x2="210" y2="300" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="480" y1="282" x2="480" y2="300" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="1040" y1="282" x2="1040" y2="300" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="656" y="270" font-family="Consolas" font-size="11" fill="#38BDF8">watch / report</text>
-
-    <g id="p12-ctl-scheduler">
-      <rect x="100" y="300" width="220" height="56" rx="6" fill="#111C30" stroke="#38BDF8" stroke-width="1"/>
-      <text x="210" y="334" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#E6EDF7">kube-scheduler</text>
-    </g>
-    <g id="p12-ctl-cm">
-      <rect x="360" y="300" width="240" height="56" rx="6" fill="#111C30" stroke="#38BDF8" stroke-width="1"/>
-      <text x="480" y="334" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#E6EDF7">kube-controller-manager</text>
-    </g>
-    <g id="p12-ctl-ccm">
-      <rect x="920" y="300" width="240" height="56" rx="6" fill="#111C30" stroke="#8FA0B8" stroke-width="1" stroke-dasharray="4,4"/>
-      <text x="1040" y="334" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#C7D2E3">cloud-controller-manager</text>
-    </g>
-
-    <line x1="250" y1="410" x2="1010" y2="410" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="250" y1="410" x2="250" y2="430" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="1010" y1="410" x2="1010" y2="430" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="640" y1="410" x2="640" y2="430" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="656" y="402" font-family="Consolas" font-size="11" fill="#38BDF8">watch</text>
-
-    <g id="p12-node-1">
-      <rect x="140" y="430" width="220" height="52" rx="6" fill="#111C30" stroke="#38BDF8" stroke-width="1"/>
-      <text x="250" y="462" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#E6EDF7">kubelet · node-1</text>
-      <line x1="250" y1="484" x2="250" y2="512" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
-      <rect x="140" y="516" width="220" height="52" rx="6" fill="#111C30" stroke="#243350" stroke-width="1"/>
-      <text x="250" y="538" text-anchor="middle" font-family="Consolas" font-size="12" fill="#C7D2E3">container runtime</text>
-      <text x="250" y="556" text-anchor="middle" font-family="Consolas" font-size="12" fill="#8FA0B8">+ kube-proxy</text>
-    </g>
-    <g id="p12-node-2">
-      <rect x="530" y="430" width="220" height="52" rx="6" fill="#111C30" stroke="#38BDF8" stroke-width="1"/>
-      <text x="640" y="462" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#E6EDF7">kubelet · node-2</text>
-      <line x1="640" y1="484" x2="640" y2="512" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
-      <rect x="530" y="516" width="220" height="52" rx="6" fill="#111C30" stroke="#243350" stroke-width="1"/>
-      <text x="640" y="538" text-anchor="middle" font-family="Consolas" font-size="12" fill="#C7D2E3">container runtime</text>
-      <text x="640" y="556" text-anchor="middle" font-family="Consolas" font-size="12" fill="#8FA0B8">+ kube-proxy</text>
-    </g>
-    <g id="p12-node-n">
-      <rect x="900" y="430" width="220" height="52" rx="6" fill="#111C30" stroke="#38BDF8" stroke-width="1"/>
-      <text x="1010" y="462" text-anchor="middle" font-family="Consolas" font-size="13" font-weight="bold" fill="#E6EDF7">kubelet · node-N</text>
-      <line x1="1010" y1="484" x2="1010" y2="512" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
-      <rect x="900" y="516" width="220" height="52" rx="6" fill="#111C30" stroke="#243350" stroke-width="1"/>
-      <text x="1010" y="538" text-anchor="middle" font-family="Consolas" font-size="12" fill="#C7D2E3">container runtime</text>
-      <text x="1010" y="556" text-anchor="middle" font-family="Consolas" font-size="12" fill="#8FA0B8">+ kube-proxy</text>
-    </g>
-    <text x="1095" y="256" text-anchor="middle" font-family="Consolas" font-size="10" fill="#8FA0B8">Raft · 3/5 members</text>
+    <text x="640" y="214" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">kube-apiserver</text>
+    <text x="640" y="238" font-size="13" fill="#7DD3FC" text-anchor="middle">唯一集群通信脊柱与准入中枢</text>
   </g>
 
-  <g id="p12-statement" data-pptx-bounds="60 612 1160 70">
-    <line x1="60" y1="612" x2="1220" y2="612" stroke="#243350" stroke-width="1"/>
-    <text x="60" y="642" font-size="17" fill="#E6EDF7">没有任何组件直接对话另一个组件——一切经由 API server；也只有 API server 对话 etcd。</text>
-    <text x="60" y="668" font-size="15" fill="#8FA0B8">于是每一次状态变化都是一个 API 事件：这正是 Kubernetes 可插拔、可观测的根源。</text>
+  <!-- Tier 1 Right: etcd Cluster & gRPC -->
+  <g id="spine-etcd-cluster" data-pptx-bounds="780 152 452 96">
+    <line x1="782" y1="200" x2="858" y2="200" stroke="#A78BFA" stroke-width="2.2" marker-end="url(#arrViolet)"/>
+    <text x="820" y="190" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#A78BFA" text-anchor="middle">gRPC</text>
+    <g id="p12-etcd-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="864 158 368 84" data-pptx-av-adj="val 16000" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.6">
+      <path d="M 864 158 L 1218.56 158 L 1232 171.44 L 1232 242 L 864 242 Z"/>
+    </g>
+    <!-- icon: simple-icons/etcd -->
+  <g transform="translate(884, 184) scale(1.33333)" fill="#A78BFA">
+    <path d="M10.985 10.715A1.565 1.565 0 1 1 9.42 9.151a1.566 1.566 0 0 1 1.565 1.564zm2.023 0a1.565 1.565 0 1 0 1.565-1.564 1.564 1.564 0 0 0-1.565 1.564zm10.653 1.698a4.295 4.295 0 0 1-.346.013 4.517 4.517 0 0 1-1.986-.462 18.448 18.448 0 0 0 .267-3.515 18.184 18.184 0 0 0-2.274-2.695 4.519 4.519 0 0 1 1.603-1.717l.294-.182-.23-.26a11.977 11.977 0 0 0-4.182-3.05l-.319-.138-.08.336a4.506 4.506 0 0 1-1.135 2.058 18.19 18.19 0 0 0-3.277-1.35 18.126 18.126 0 0 0-3.272 1.348A4.495 4.495 0 0 1 7.594.745L7.512.408l-.317.139a12.091 12.091 0 0 0-4.182 3.05l-.23.259.294.182a4.512 4.512 0 0 1 1.599 1.708 18.322 18.322 0 0 0-2.27 2.685 18.435 18.435 0 0 0 .26 3.538 4.505 4.505 0 0 1-1.975.458 4.224 4.224 0 0 1-.346-.013L0 12.386l.032.344a11.904 11.904 0 0 0 1.609 4.924l.175.298.263-.223a4.502 4.502 0 0 1 2.132-.998 18.29 18.29 0 0 0 1.824 2.971 18.473 18.473 0 0 0 3.457.85 4.493 4.493 0 0 1-.287 2.36l-.132.319.338.075a12.048 12.048 0 0 0 2.59.286l2.59-.286.338-.075-.131-.32a4.487 4.487 0 0 1-.287-2.361 18.476 18.476 0 0 0 3.443-.848 18.208 18.208 0 0 0 1.826-2.974 4.51 4.51 0 0 1 2.143.999l.263.223.175-.296a11.877 11.877 0 0 0 1.607-4.924l.032-.343zm-7.958 4.209a13.981 13.981 0 0 1-7.416 0 14.189 14.189 0 0 1-2.256-7.013 14.118 14.118 0 0 1 2.687-2.558 14.333 14.333 0 0 1 3.279-1.784 14.377 14.377 0 0 1 3.27 1.779 14.226 14.226 0 0 1 2.7 2.576 14.293 14.293 0 0 1-.675 3.652 14.365 14.365 0 0 1-1.59 3.348z"/>
+  </g>
+    <text x="928" y="194" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#EDE9FE">etcd (3 / 5 Raft Cluster)</text>
+    <text x="928" y="220" font-size="13" fill="#C4B5FD">仅接受 kube-apiserver 直接双向读写</text>
+  </g>
+
+  <!-- Open Left Telemetry Lane Packet (moves +180px via path_down to y=454..496, zero collision!) -->
+  <g id="spine-event-pulse" data-pptx-bounds="48 274 106 44">
+    <rect x="50" y="276" width="102" height="40" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.6"/>
+    <text x="101" y="301" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8" text-anchor="middle">API Event</text>
+  </g>
+
+  <!-- Tier 2: Control Plane Watchers -->
+  <g id="spine-tier-cp" data-pptx-bounds="168 296 1064 88">
+    <!-- Scheduler -->
+    <rect x="168" y="298" width="328" height="84" rx="5" fill="#0D172B" stroke="#38BDF8" stroke-width="1.3"/>
+    <!-- icon: tabler-outline/target -->
+  <g transform="translate(186, 326) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+    <text x="226" y="334" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#F1F5F9">kube-scheduler</text>
+    <text x="226" y="360" font-size="13" fill="#94A3B8">Watch 未绑定 Pod → 写回 Binding</text>
+
+    <!-- Controller Manager -->
+    <rect x="536" y="298" width="328" height="84" rx="5" fill="#0D172B" stroke="#38BDF8" stroke-width="1.3"/>
+    <!-- icon: tabler-outline/refresh -->
+  <g transform="translate(554, 326) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" />
+    <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" />
+  </g>
+    <text x="594" y="334" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#F1F5F9">kube-controller-manager</text>
+    <text x="594" y="360" font-size="13" fill="#94A3B8">Watch 全部对象 → 持续调和期望状态</text>
+
+    <!-- Cloud Controller Manager -->
+    <rect x="904" y="298" width="328" height="84" rx="5" fill="#0D172B" stroke="#64748B" stroke-width="1.2" stroke-dasharray="5,3"/>
+    <!-- icon: tabler-outline/cloud -->
+  <g transform="translate(922, 326) scale(1.16667)" fill="none" stroke="#94A3B8" stroke-width="2">
+    <path d="M6.657 18c-2.572 0 -4.657 -2.007 -4.657 -4.483c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 1.927 -1.551 3.487 -3.465 3.487h-11.878" />
+  </g>
+    <text x="962" y="334" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#CBD5E1">cloud-controller-manager</text>
+    <text x="962" y="360" font-size="13" fill="#94A3B8">可选 · 对接云路由与外部负载均衡</text>
+  </g>
+
+  <!-- Tier 3 + Tier 4: Worker Nodes (kubelet -> CRI Runtime + kube-proxy) -->
+  <g id="spine-tier-nodes" data-pptx-bounds="168 416 1064 166">
+    <!-- Node 1 -->
+    <rect x="168" y="420" width="328" height="158" rx="5" fill="#0D172B" stroke="#10B981" stroke-width="1.3"/>
+    <rect x="182" y="434" width="300" height="44" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1.1"/>
+    <!-- icon: tabler-outline/server-2 -->
+  <g transform="translate(194, 445) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2" />
+    <path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" />
+    <path d="M7 8l0 .01" />
+    <path d="M7 16l0 .01" />
+    <path d="M11 8h6" />
+    <path d="M11 16h6" />
+  </g>
+    <text x="224" y="461" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">kubelet (Node 1)</text>
+    <text x="470" y="461" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="end">Watch / Report</text>
+    <line x1="332" y1="478" x2="332" y2="498" stroke="#10B981" stroke-width="1.6"/>
+    <rect x="182" y="498" width="144" height="64" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+    <text x="254" y="524" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#D1FAE5" text-anchor="middle">CRI Runtime</text>
+    <text x="254" y="546" font-size="12" fill="#A7F3D0" text-anchor="middle">containerd / CRI-O</text>
+    <rect x="338" y="498" width="144" height="64" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="410" y="524" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E0F2FE" text-anchor="middle">kube-proxy</text>
+    <text x="410" y="546" font-size="12" fill="#94A3B8" text-anchor="middle">iptables / eBPF</text>
+
+    <!-- Node 2 -->
+    <rect x="536" y="420" width="328" height="158" rx="5" fill="#0D172B" stroke="#10B981" stroke-width="1.3"/>
+    <rect x="550" y="434" width="300" height="44" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1.1"/>
+    <!-- icon: tabler-outline/server-2 -->
+  <g transform="translate(562, 445) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2" />
+    <path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" />
+    <path d="M7 8l0 .01" />
+    <path d="M7 16l0 .01" />
+    <path d="M11 8h6" />
+    <path d="M11 16h6" />
+  </g>
+    <text x="592" y="461" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">kubelet (Node 2)</text>
+    <text x="838" y="461" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="end">Watch / Report</text>
+    <line x1="700" y1="478" x2="700" y2="498" stroke="#10B981" stroke-width="1.6"/>
+    <rect x="550" y="498" width="144" height="64" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+    <text x="622" y="524" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#D1FAE5" text-anchor="middle">CRI Runtime</text>
+    <text x="622" y="546" font-size="12" fill="#A7F3D0" text-anchor="middle">containerd / CRI-O</text>
+    <rect x="706" y="498" width="144" height="64" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="778" y="524" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E0F2FE" text-anchor="middle">kube-proxy</text>
+    <text x="778" y="546" font-size="12" fill="#94A3B8" text-anchor="middle">iptables / eBPF</text>
+
+    <!-- Node N -->
+    <rect x="904" y="420" width="328" height="158" rx="5" fill="#0D172B" stroke="#10B981" stroke-width="1.3"/>
+    <rect x="918" y="434" width="300" height="44" rx="4" fill="#101E36" stroke="#38BDF8" stroke-width="1.1"/>
+    <!-- icon: tabler-outline/server-2 -->
+  <g transform="translate(930, 445) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2" />
+    <path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" />
+    <path d="M7 8l0 .01" />
+    <path d="M7 16l0 .01" />
+    <path d="M11 8h6" />
+    <path d="M11 16h6" />
+  </g>
+    <text x="960" y="461" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">kubelet (Node N)</text>
+    <text x="1206" y="461" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="end">Watch / Report</text>
+    <line x1="1068" y1="478" x2="1068" y2="498" stroke="#10B981" stroke-width="1.6"/>
+    <rect x="918" y="498" width="144" height="64" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="1"/>
+    <text x="990" y="524" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#D1FAE5" text-anchor="middle">CRI Runtime</text>
+    <text x="990" y="546" font-size="12" fill="#A7F3D0" text-anchor="middle">containerd / CRI-O</text>
+    <rect x="1074" y="498" width="144" height="64" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="1146" y="524" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E0F2FE" text-anchor="middle">kube-proxy</text>
+    <text x="1146" y="546" font-size="12" fill="#94A3B8" text-anchor="middle">iptables / eBPF</text>
+  </g>
+
+  <!-- Bottom Axiom Bar -->
+  <g id="spine-axiom-bar" data-pptx-bounds="48 602 1184 72">
+    <g id="p12-axiom-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="48 604 1184 68" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 18000" fill="#101E36" stroke="#38BDF8" stroke-width="1.4">
+      <path d="M 48 604 L 1219.76 604 L 1232 616.24 L 1232 672 L 1232 672 L 60.24 672 L 48 659.76 L 48 604 Z"/>
+    </g>
+    <!-- icon: tabler-outline/eye -->
+  <g transform="translate(70, 624) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
+  </g>
+    <text x="110" y="644" font-size="15" fill="#F1F5F9"><tspan font-weight="bold" fill="#38BDF8">可插拔与可观测的根基：</tspan><tspan fill="#CBD5E1">零控制器间直连、零绕过访问 etcd；每次状态跃迁皆沉淀为可审计的 API 事件，CRI / CSI / CNI / CCM 皆可替换。</tspan></text>
   </g>
 </svg>

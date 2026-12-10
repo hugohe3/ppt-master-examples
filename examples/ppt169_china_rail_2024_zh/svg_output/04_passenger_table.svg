@@ -1,117 +1,214 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
-  <defs>
-    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0A1B2E" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0A1B2E" stop-opacity="0.78"/>
-    </linearGradient>
-  </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-  <g id="page-frame" data-pptx-role="header" data-pptx-bounds="72 48 1136 48">
-    <rect x="72" y="56" width="1136" height="3" fill="#0B3A6F"/>
-    <text x="72" y="86" font-size="18" fill="#5A6775">二、客运</text>
-    <text x="1208" y="86" font-size="18" fill="#5A6775" text-anchor="end">04 / 15</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="content"
+     font-family="Microsoft YaHei, Arial, sans-serif">
+  <!-- P04 modules: core, table, native-data, image, web-image, native-shape -->
+  <rect id="p04-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Top railway datum rail -->
+  <g id="p04-datum-bar" data-pptx-role="header" data-pptx-bounds="72 44 1136 8">
+    <rect x="72" y="46" width="1136" height="2" fill="#0B3A6F"/>
+    <rect x="72" y="46" width="112" height="3" fill="#C8102E"/>
   </g>
-  <g id="page-title" data-pptx-bounds="72 104 1136 60">
-    <text x="72" y="150" font-family="SimHei, Arial, sans-serif" font-size="40" font-weight="bold" fill="#0B3A6F">40.85 亿人来自国家铁路</text>
+
+  <!-- Title block -->
+  <g id="p04-header" data-pptx-bounds="72 56 1136 72">
+    <text x="72" y="74" font-size="16" font-weight="bold" fill="#0B3A6F">二、客运 · 公报原表</text>
+    <text x="1208" y="74" font-size="16" fill="#5A6775" text-anchor="end">04 / 14</text>
+    <text x="72" y="114" font-family="SimHei, Arial, sans-serif" font-size="38" font-weight="bold" fill="#0B3A6F">国家铁路承担 40.85 亿人与 99.86% 旅客周转量</text>
   </g>
-  <g id="page-lead" data-pptx-bounds="72 172 1136 44">
-    <text x="72" y="200" font-size="28" fill="#1E2733">其他铁路增速更高,但基数很小——以下为公报原表</text>
+
+  <!-- Top architectural platform photo ribbon -->
+  <g id="p04-station-ribbon" data-pptx-bounds="72 134 1136 122">
+    <image href="../images/beijing_south_station.jpg" x="72" y="134" width="1136" height="122" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="646" y="226" width="562" height="30" fill="#0A1B2E" fill-opacity="0.80"/>
+    <text x="1194" y="246" font-size="14" fill="#E6EBF1" text-anchor="end">北京南站站台 · 摄影：颐园新居 · CC BY-SA 4.0 · Wikimedia Commons</text>
   </g>
-  <g id="p04-station-photo" data-pptx-bounds="72 236 1136 104">
-    <image href="../images/beijing_south_station.jpg" x="72" y="236" width="1136" height="104" preserveAspectRatio="xMidYMid slice"/>
-    <rect x="72" y="296" width="1136" height="44" fill="url(#fadeBottom)"/>
-    <text x="1196" y="330" font-size="15" fill="#FFFFFF" text-anchor="end">北京南站站台 摄影 颐园新居 · CC BY-SA 4.0 · Wikimedia Commons</text>
-  </g>
-  <g id="pax-volume-table" data-pptx-replace-with="table" data-pptx-bounds="72 364 1136 244" data-pptx-fallback-sha256="8bba9c7b4f58ce67e96d27b06bd35a7558772988f45113f614a663d754e052cf">
+
+  <!-- Native Table #1: Official Bulletin Passenger Table -->
+  <g id="pax-volume-table" data-pptx-bounds="72 274 784 368" data-pptx-replace-with="table" data-pptx-fallback-sha256="900d6518b10ea76195cf1270b6c64a807eeff38e5753fb0370f312387a484506">
     <metadata type="application/json">
       {
         "schema": "ppt-master.semantic-table.v2",
-        "x": 72, "y": 364, "width": 1136, "height": 244,
         "name": "pax-volume-table",
-        "column_widths": [400, 200, 280, 256],
-        "row_heights": [40, 34, 34, 34, 34, 34, 34],
+        "x": 72,
+        "y": 274,
+        "width": 784,
+        "height": 368,
+        "strict_grid": true,
+        "column_widths": [304, 144, 176, 160],
+        "row_heights": [52, 56, 50, 50, 56, 50, 54],
         "defaults": {
-          "cell": {"valign": "middle", "font_size": 24, "padding": {"left": 16, "right": 16, "top": 2, "bottom": 2},
-                   "borders": {"left": {"style": "none"}, "right": {"style": "none"}, "top": {"style": "none"},
-                               "bottom": {"style": "solid", "color": "#D8DEE6", "width": 1}}}
+          "cell": {
+            "valign": "middle",
+            "padding": {"left": 16, "right": 16, "top": 6, "bottom": 6},
+            "borders": {
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "top": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#D8DEE6", "width": 1}
+            }
+          }
+        },
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "font_size": 18,
+          "header_font_size": 18,
+          "header_fill": "#0B3A6F",
+          "header_text": "#FFFFFF",
+          "body_fill": "#FFFFFF",
+          "body_text": "#1E2733",
+          "band_row": false,
+          "valign": "middle"
         },
         "columns": [
-          {"text": "指标", "fill": "#0B3A6F", "color": "#FFFFFF", "bold": true, "align": "l"},
-          {"text": "单位", "fill": "#0B3A6F", "color": "#FFFFFF", "bold": true, "align": "ctr"},
-          {"text": "2024 年", "fill": "#0B3A6F", "color": "#FFFFFF", "bold": true, "align": "r"},
-          {"text": "比上年±%", "fill": "#0B3A6F", "color": "#FFFFFF", "bold": true, "align": "r"}
+          {"text": "指标", "align": "l", "bold": true, "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}},
+          {"text": "单位", "align": "ctr", "bold": true, "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}},
+          {"text": "2024 年", "align": "r", "bold": true, "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}},
+          {"text": "比上年±%", "align": "r", "bold": true, "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}}
         ],
         "rows": [
-          [{"text": "旅客发送量", "fill": "#F2F5F9", "bold": true, "color": "#1E2733", "align": "l"},
-           {"text": "万人", "fill": "#F2F5F9", "color": "#1E2733", "align": "ctr"},
-           {"text": "431240", "fill": "#F2F5F9", "bold": true, "color": "#1E2733", "align": "r"},
-           {"text": "11.9", "fill": "#F2F5F9", "bold": true, "color": "#2E7D32", "align": "r"}],
-          [{"text": "　国家铁路", "color": "#1E2733", "align": "l"},
-           {"text": "万人", "color": "#1E2733", "align": "ctr"},
-           {"text": "408516", "color": "#1E2733", "align": "r"},
-           {"text": "10.9", "color": "#2E7D32", "align": "r"}],
-          [{"text": "　其他铁路", "color": "#1E2733", "align": "l"},
-           {"text": "万人", "color": "#1E2733", "align": "ctr"},
-           {"text": "22724", "color": "#1E2733", "align": "r"},
-           {"text": "34.0", "color": "#2E7D32", "align": "r"}],
-          [{"text": "旅客周转量", "fill": "#F2F5F9", "bold": true, "color": "#1E2733", "align": "l"},
-           {"text": "亿人公里", "fill": "#F2F5F9", "color": "#1E2733", "align": "ctr"},
-           {"text": "15799.10", "fill": "#F2F5F9", "bold": true, "color": "#1E2733", "align": "r"},
-           {"text": "7.3", "fill": "#F2F5F9", "bold": true, "color": "#2E7D32", "align": "r"}],
-          [{"text": "　国家铁路", "color": "#1E2733", "align": "l"},
-           {"text": "亿人公里", "color": "#1E2733", "align": "ctr"},
-           {"text": "15776.35", "color": "#1E2733", "align": "r"},
-           {"text": "7.2", "color": "#2E7D32", "align": "r"}],
-          [{"text": "　其他铁路", "color": "#1E2733", "align": "l"},
-           {"text": "亿人公里", "color": "#1E2733", "align": "ctr"},
-           {"text": "22.74", "color": "#1E2733", "align": "r"},
-           {"text": "85.9", "color": "#2E7D32", "align": "r"}]
+          [
+            {"text": "旅客发送量", "align": "l", "bold": true, "fill": "#F2F5F9", "color": "#0B3A6F"},
+            {"text": "万人", "align": "ctr", "fill": "#F2F5F9", "color": "#5A6775"},
+            {"text": "431240", "align": "r", "bold": true, "fill": "#F2F5F9", "color": "#0B3A6F"},
+            {"text": "11.9", "align": "r", "bold": true, "fill": "#F2F5F9", "color": "#C8102E"}
+          ],
+          [
+            {"text": "国家铁路", "align": "l", "color": "#1E2733", "padding": {"left": 38, "right": 16, "top": 6, "bottom": 6}},
+            {"text": "万人", "align": "ctr", "color": "#5A6775"},
+            {"text": "408516", "align": "r", "color": "#1E2733"},
+            {"text": "10.9", "align": "r", "bold": true, "color": "#2E7D32"}
+          ],
+          [
+            {"text": "其他铁路", "align": "l", "color": "#1E2733", "padding": {"left": 38, "right": 16, "top": 6, "bottom": 6}},
+            {"text": "万人", "align": "ctr", "color": "#5A6775"},
+            {"text": "22724", "align": "r", "color": "#1E2733"},
+            {"text": "34.0", "align": "r", "bold": true, "color": "#2E7D32"}
+          ],
+          [
+            {"text": "旅客周转量", "align": "l", "bold": true, "fill": "#F2F5F9", "color": "#0B3A6F"},
+            {"text": "亿人公里", "align": "ctr", "fill": "#F2F5F9", "color": "#5A6775"},
+            {"text": "15799.10", "align": "r", "bold": true, "fill": "#F2F5F9", "color": "#0B3A6F"},
+            {"text": "7.3", "align": "r", "bold": true, "fill": "#F2F5F9", "color": "#C8102E"}
+          ],
+          [
+            {"text": "国家铁路", "align": "l", "color": "#1E2733", "padding": {"left": 38, "right": 16, "top": 6, "bottom": 6}},
+            {"text": "亿人公里", "align": "ctr", "color": "#5A6775"},
+            {"text": "15776.35", "align": "r", "color": "#1E2733"},
+            {"text": "7.2", "align": "r", "bold": true, "color": "#2E7D32"}
+          ],
+          [
+            {"text": "其他铁路", "align": "l", "color": "#1E2733", "padding": {"left": 38, "right": 16, "top": 6, "bottom": 6}, "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}},
+            {"text": "亿人公里", "align": "ctr", "color": "#5A6775", "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}},
+            {"text": "22.74", "align": "r", "color": "#1E2733", "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}},
+            {"text": "85.9", "align": "r", "bold": true, "color": "#2E7D32", "borders": {"bottom": {"style": "solid", "color": "#0B3A6F", "width": 2}}}
+          ]
         ]
       }
     </metadata>
-    <rect x="72" y="364" width="1136" height="40" fill="#0B3A6F"/>
-    <text x="88" y="391" font-size="24" font-weight="bold" fill="#FFFFFF">指标</text>
-    <text x="572" y="391" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">单位</text>
-    <text x="936" y="391" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="end">2024 年</text>
-    <text x="1192" y="391" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="end">比上年±%</text>
-    <rect x="72" y="404" width="1136" height="34" fill="#F2F5F9"/>
-    <rect x="72" y="506" width="1136" height="34" fill="#F2F5F9"/>
-    <text x="88" y="428" font-size="24" font-weight="bold" fill="#1E2733">旅客发送量</text>
-    <text x="572" y="428" font-size="24" fill="#1E2733" text-anchor="middle">万人</text>
-    <text x="936" y="428" font-size="24" font-weight="bold" fill="#1E2733" text-anchor="end">431240</text>
-    <text x="1192" y="428" font-size="24" font-weight="bold" fill="#2E7D32" text-anchor="end">11.9</text>
-    <text x="88" y="462" font-size="24" fill="#1E2733">　国家铁路</text>
-    <text x="572" y="462" font-size="24" fill="#1E2733" text-anchor="middle">万人</text>
-    <text x="936" y="462" font-size="24" fill="#1E2733" text-anchor="end">408516</text>
-    <text x="1192" y="462" font-size="24" fill="#2E7D32" text-anchor="end">10.9</text>
-    <text x="88" y="496" font-size="24" fill="#1E2733">　其他铁路</text>
-    <text x="572" y="496" font-size="24" fill="#1E2733" text-anchor="middle">万人</text>
-    <text x="936" y="496" font-size="24" fill="#1E2733" text-anchor="end">22724</text>
-    <text x="1192" y="496" font-size="24" fill="#2E7D32" text-anchor="end">34.0</text>
-    <text x="88" y="530" font-size="24" font-weight="bold" fill="#1E2733">旅客周转量</text>
-    <text x="572" y="530" font-size="24" fill="#1E2733" text-anchor="middle">亿人公里</text>
-    <text x="936" y="530" font-size="24" font-weight="bold" fill="#1E2733" text-anchor="end">15799.10</text>
-    <text x="1192" y="530" font-size="24" font-weight="bold" fill="#2E7D32" text-anchor="end">7.3</text>
-    <text x="88" y="564" font-size="24" fill="#1E2733">　国家铁路</text>
-    <text x="572" y="564" font-size="24" fill="#1E2733" text-anchor="middle">亿人公里</text>
-    <text x="936" y="564" font-size="24" fill="#1E2733" text-anchor="end">15776.35</text>
-    <text x="1192" y="564" font-size="24" fill="#2E7D32" text-anchor="end">7.2</text>
-    <text x="88" y="598" font-size="24" fill="#1E2733">　其他铁路</text>
-    <text x="572" y="598" font-size="24" fill="#1E2733" text-anchor="middle">亿人公里</text>
-    <text x="936" y="598" font-size="24" fill="#1E2733" text-anchor="end">22.74</text>
-    <text x="1192" y="598" font-size="24" fill="#2E7D32" text-anchor="end">85.9</text>
-    <line x1="72" y1="438" x2="1208" y2="438" stroke="#D8DEE6" stroke-width="1"/>
-    <line x1="72" y1="472" x2="1208" y2="472" stroke="#D8DEE6" stroke-width="1"/>
-    <line x1="72" y1="506" x2="1208" y2="506" stroke="#D8DEE6" stroke-width="1"/>
-    <line x1="72" y1="540" x2="1208" y2="540" stroke="#D8DEE6" stroke-width="1"/>
-    <line x1="72" y1="574" x2="1208" y2="574" stroke="#D8DEE6" stroke-width="1"/>
-    <line x1="72" y1="608" x2="1208" y2="608" stroke="#D8DEE6" stroke-width="1"/>
+
+    <!-- Row background fills -->
+    <rect x="72" y="274" width="784" height="52" fill="#0B3A6F"/>
+    <rect x="72" y="326" width="784" height="56" fill="#F2F5F9"/>
+    <rect x="72" y="482" width="784" height="56" fill="#F2F5F9"/>
+
+    <!-- Horizontal-only publication rules -->
+    <line x1="72" y1="326" x2="856" y2="326" stroke="#0B3A6F" stroke-width="2"/>
+    <g stroke="#D8DEE6" stroke-width="1">
+      <line x1="72" y1="382" x2="856" y2="382"/>
+      <line x1="72" y1="432" x2="856" y2="432"/>
+      <line x1="72" y1="482" x2="856" y2="482"/>
+      <line x1="72" y1="538" x2="856" y2="538"/>
+      <line x1="72" y1="588" x2="856" y2="588"/>
+    </g>
+    <line x1="72" y1="642" x2="856" y2="642" stroke="#0B3A6F" stroke-width="2"/>
+
+    <!-- Header cells -->
+    <g font-size="18" font-weight="bold" fill="#FFFFFF">
+      <text x="88" y="307">指标</text>
+      <text x="448" y="307" text-anchor="middle">单位</text>
+      <text x="680" y="307" text-anchor="end">2024 年</text>
+      <text x="840" y="307" text-anchor="end">比上年±%</text>
+    </g>
+
+    <!-- Row 1: 旅客发送量 -->
+    <g font-size="18">
+      <text x="88" y="361" font-weight="bold" fill="#0B3A6F">旅客发送量</text>
+      <text x="448" y="361" fill="#5A6775" text-anchor="middle">万人</text>
+      <text x="680" y="361" font-weight="bold" fill="#0B3A6F" text-anchor="end">431240</text>
+      <text x="840" y="361" font-weight="bold" fill="#C8102E" text-anchor="end">11.9</text>
+    </g>
+
+    <!-- Row 2: 国家铁路 (sending) -->
+    <g font-size="18" fill="#1E2733">
+      <text x="110" y="414">国家铁路</text>
+      <text x="448" y="414" fill="#5A6775" text-anchor="middle">万人</text>
+      <text x="680" y="414" text-anchor="end">408516</text>
+      <text x="840" y="414" font-weight="bold" fill="#2E7D32" text-anchor="end">10.9</text>
+    </g>
+
+    <!-- Row 3: 其他铁路 (sending) -->
+    <g font-size="18" fill="#1E2733">
+      <text x="110" y="464">其他铁路</text>
+      <text x="448" y="464" fill="#5A6775" text-anchor="middle">万人</text>
+      <text x="680" y="464" text-anchor="end">22724</text>
+      <text x="840" y="464" font-weight="bold" fill="#2E7D32" text-anchor="end">34.0</text>
+    </g>
+
+    <!-- Row 4: 旅客周转量 -->
+    <g font-size="18">
+      <text x="88" y="517" font-weight="bold" fill="#0B3A6F">旅客周转量</text>
+      <text x="448" y="517" fill="#5A6775" text-anchor="middle">亿人公里</text>
+      <text x="680" y="517" font-weight="bold" fill="#0B3A6F" text-anchor="end">15799.10</text>
+      <text x="840" y="517" font-weight="bold" fill="#C8102E" text-anchor="end">7.3</text>
+    </g>
+
+    <!-- Row 5: 国家铁路 (turnover) -->
+    <g font-size="18" fill="#1E2733">
+      <text x="110" y="570">国家铁路</text>
+      <text x="448" y="570" fill="#5A6775" text-anchor="middle">亿人公里</text>
+      <text x="680" y="570" text-anchor="end">15776.35</text>
+      <text x="840" y="570" font-weight="bold" fill="#2E7D32" text-anchor="end">7.2</text>
+    </g>
+
+    <!-- Row 6: 其他铁路 (turnover) -->
+    <g font-size="18" fill="#1E2733">
+      <text x="110" y="622">其他铁路</text>
+      <text x="448" y="622" fill="#5A6775" text-anchor="middle">亿人公里</text>
+      <text x="680" y="622" text-anchor="end">22.74</text>
+      <text x="840" y="622" font-weight="bold" fill="#2E7D32" text-anchor="end">85.9</text>
+    </g>
   </g>
-  <g id="table-note" data-pptx-bounds="72 614 1136 34">
-    <text x="72" y="636" font-size="18" fill="#5A6775">注:其他铁路旅客周转量 22.74 亿人公里,约占全国的 0.14%(整理,由公报两项数值计算)</text>
+
+  <!-- Right top: National rail share summary -->
+  <g id="p04-ratio-summary" data-pptx-bounds="884 274 324 148">
+    <rect x="884" y="274" width="324" height="2" fill="#0B3A6F"/>
+    <text x="884" y="302" font-size="18" font-weight="bold" fill="#0B3A6F">国家铁路主体份额（整理）</text>
+    <text x="884" y="348" font-family="SimHei, Arial, sans-serif" font-size="44" font-weight="bold" fill="#0B3A6F">94.7%<tspan font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="normal" fill="#5A6775"> 发送量</tspan></text>
+    <text x="884" y="398" font-family="SimHei, Arial, sans-serif" font-size="44" font-weight="bold" fill="#C8102E">99.86%<tspan font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="normal" fill="#5A6775"> 周转量</tspan></text>
   </g>
-  <g id="source-bar" data-pptx-role="footer" data-pptx-bounds="72 652 1136 48">
-    <rect x="72" y="656" width="1136" height="1" fill="#D8DEE6"/>
-    <text x="72" y="688" font-size="15" fill="#5A6775">数据来源:国家铁路局《2024年铁道统计公报》表「全国铁路旅客运输量」(公报第 2 页)</text>
+
+  <!-- Right middle: Interactive trigger_shape control (chamfered snip1Rect preset) -->
+  <g id="p04-note-trigger" data-pptx-bounds="884 432 248 40">
+    <g id="p04-trigger-plate" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="884 432 248 40" data-pptx-av-adj="val 18000" fill="#0B3A6F" stroke="none">
+      <path d="M 884 432 L 1124.8 432 L 1132 439.2 L 1132 472 L 884 472 Z"/>
+    </g>
+    <text x="900" y="458" font-size="16" font-weight="bold" fill="#FFFFFF">点击展开：低基数口径注记 →</text>
+  </g>
+
+  <!-- Right bottom: Revealed methodological note (non-overlapping with trigger button) -->
+  <g id="p04-base-effect-note" data-pptx-bounds="884 488 324 154">
+    <rect x="884" y="488" width="324" height="154" fill="#F8FAFC"/>
+    <rect x="884" y="488" width="4" height="154" fill="#C8102E"/>
+    <line x1="884" y1="488" x2="1208" y2="488" stroke="#D8DEE6" stroke-width="1"/>
+    <line x1="884" y1="642" x2="1208" y2="642" stroke="#D8DEE6" stroke-width="1"/>
+    <text x="904" y="518" font-size="18" font-weight="bold" fill="#C8102E">口径提醒（整理）</text>
+    <text x="904" y="550" font-size="18" fill="#1E2733">其他铁路周转量 22.74 亿人公里<tspan x="904" dy="28">仅占全国 0.14%，85.9% 增速</tspan><tspan x="904" dy="28">源于极小基数，不宜直接拉齐。</tspan></text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p04-footer" data-pptx-role="footer" data-pptx-bounds="72 662 1136 38">
+    <line x1="72" y1="666" x2="1208" y2="666" stroke="#D8DEE6" stroke-width="1"/>
+    <text x="72" y="690" font-size="14" fill="#5A6775">数据来源：国家铁路局《2024年铁道统计公报》表「全国铁路旅客运输量」（公报第 2 页）· 份额与基数注记为整理</text>
   </g>
 </svg>

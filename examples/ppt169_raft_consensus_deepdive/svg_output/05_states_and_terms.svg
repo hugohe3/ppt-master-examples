@@ -1,87 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Arial, Microsoft YaHei" font-size="24" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
   <defs>
-    <pattern id="blueprintGrid" data-pptx-pattern="smGrid" data-pptx-fg="#1C3149" data-pptx-bg="#0F1C2B" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="32" height="32" fill="#0F1C2B" />
-      <path d="M32 0H0V32" fill="none" stroke="#1C3149" stroke-width="1" />
-    </pattern>
-    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0 0 L10 5 L0 10" fill="none" stroke="#4FC9E8" stroke-width="1.6" />
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
     </marker>
-    <marker id="arrowSteelP5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0 0 L10 5 L0 10" fill="none" stroke="#4A7BA7" stroke-width="1.6" />
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#F59E0B"/>
     </marker>
-    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M0 0 L10 5 L0 10" fill="none" stroke="#E8A54F" stroke-width="1.6" />
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#94A3B8"/>
     </marker>
   </defs>
 
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0F1C2B" />
-  <rect id="grid-field" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#blueprintGrid)" />
+  <!-- Blueprint Canvas -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M56 142 V652 M446 142 V652 M834 142 V652 M1224 142 V652"
+        fill="none" stroke="#152538" stroke-width="1"/>
 
-  <g id="page-title" data-pptx-bounds="72 64 1136 96">
-    <text x="72" y="92" font-family="Consolas, Microsoft YaHei" font-size="18" letter-spacing="2" fill="#4FC9E8">§5.1 STATES AND TERMS</text>
-    <text x="72" y="140" font-size="40" font-weight="bold" fill="#E6EDF5">三种服务器状态，一条被切成任期的时间轴</text>
+  <!-- Header (Leaves top-right open for deterministic Morph HUD) -->
+  <g id="header" data-pptx-bounds="56 30 792 96">
+    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700"
+          fill="#38BDF8" letter-spacing="1.5">§5.1–§5.2 SERVER STATES &amp; LOGICAL TERMS</text>
+    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
+          font-weight="700" fill="#E6EDF5">节点三态流转与逻辑任期时钟</text>
+    <text x="56" y="118" font-size="16" fill="#94A3B8">三态有限自动机驱动角色切换；单调递增 Term 充当逻辑时钟，无需物理同步即可识别陈旧主。</text>
   </g>
 
-  <g id="page-lead" data-pptx-bounds="72 164 1136 64">
-    <line x1="72" y1="170" x2="1208" y2="170" stroke="#4A7BA7" stroke-width="1" />
-    <text x="72" y="212" font-size="28" fill="#9FB3C8">正常运行时恰好一个领导者，其余都是跟随者；任期号则充当整个集群的逻辑时钟。</text>
+  <!-- Deterministic Morph Anchor: Term/State HUD (Continues across P05 -> P06 -> P07 -> P08) -->
+  <g id="term-state-hud" data-pptx-bounds="872 36 352 78">
+    <rect x="872" y="36" width="352" height="78" rx="4" fill="#142235" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="872" y="36" width="8" height="78" fill="#38BDF8"/>
+    <text x="896" y="64" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">TERM 1  |  STATE MACHINE</text>
+    <text x="896" y="96" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
+          font-weight="700" fill="#E6EDF5">Follower → Candidate</text>
   </g>
 
-  <g id="state-triad" data-pptx-bounds="104 244 472 324">
-    <circle cx="160" cy="300" r="52" fill="#16283C" stroke="#4A7BA7" stroke-width="2" />
-    <text x="160" y="294" font-size="20" fill="#E6EDF5" text-anchor="middle">跟随者</text>
-    <text x="160" y="318" font-family="Consolas, Microsoft YaHei" font-size="14" fill="#7A8FA6" text-anchor="middle">FOLLOWER</text>
-    <circle cx="520" cy="300" r="52" fill="#16283C" stroke="#4FC9E8" stroke-width="2.5" />
-    <text x="520" y="294" font-size="20" fill="#4FC9E8" text-anchor="middle">领导者</text>
-    <text x="520" y="318" font-family="Consolas, Microsoft YaHei" font-size="14" fill="#7A8FA6" text-anchor="middle">LEADER</text>
-    <circle cx="340" cy="460" r="52" fill="#16283C" stroke="#E8A54F" stroke-width="2" />
-    <text x="340" y="454" font-size="20" fill="#E8A54F" text-anchor="middle">候选人</text>
-    <text x="340" y="478" font-family="Consolas, Microsoft YaHei" font-size="14" fill="#7A8FA6" text-anchor="middle">CANDIDATE</text>
+  <!-- Upper Stage: Figure 4 Server State Machine -->
+  <g id="state-machine-diagram" data-pptx-bounds="56 142 1168 258">
+    <rect x="56" y="142" width="1168" height="258" rx="4" fill="#101C2C" stroke="#1F354D" stroke-width="1"/>
+    <text x="76" y="168" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">FIGURE 4 · SERVER STATES &amp; TRANSITIONS</text>
 
-    <line x1="191.6" y1="342.7" x2="293.8" y2="433.7" stroke="#E8A54F" stroke-width="2" marker-end="url(#arrowAmber)" />
-    <text x="232" y="402" font-size="16" fill="#E8A54F" text-anchor="end">超时</text>
-    <line x1="308.4" y1="417.3" x2="206.2" y2="326.3" stroke="#4A7BA7" stroke-width="2" marker-end="url(#arrowSteelP5)" />
-    <text x="268" y="362" font-size="16" fill="#9FB3C8">退位</text>
-    <line x1="378.9" y1="425.5" x2="481.1" y2="334.5" stroke="#4FC9E8" stroke-width="2" marker-end="url(#arrowCyan)" />
-    <text x="444" y="386" font-size="16" fill="#4FC9E8">多数票</text>
-    <line x1="468" y1="300" x2="212" y2="300" stroke="#4A7BA7" stroke-width="2" marker-end="url(#arrowSteelP5)" />
-    <text x="340" y="288" font-size="16" fill="#9FB3C8" text-anchor="middle">发现更高任期</text>
-    <g id="p05-recandidate" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="circularArrow" data-pptx-frame="316 520 48 44" fill="#E8A54F" stroke="none">
-<path d="M 318.75 542 A 21.25 19.25 0 0 1 360.21 536.05 L 362.75 536.05 L 358.5 542 L 351.75 536.05 L 354.2 536.05 A 15.75 13.75 0 0 0 324.25 542 Z" />
-</g>
-    <text x="376" y="552" font-size="16" fill="#E8A54F">再选</text>
+    <!-- Boot Arrow into Follower -->
+    <line x1="74" y1="264" x2="118" y2="264" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+    <text x="96" y="250" font-size="13" fill="#94A3B8" text-anchor="middle">启动</text>
+
+    <!-- Node 1: Follower -->
+    <rect x="124" y="216" width="246" height="96" rx="4" fill="#142235" stroke="#94A3B8" stroke-width="2"/>
+    <use data-icon="tabler-outline/server" x="142" y="232" width="26" height="26" fill="#94A3B8"/>
+    <text x="178" y="252" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="22" font-weight="700" fill="#E6EDF5">Follower</text>
+    <text x="142" y="284" font-size="14" fill="#94A3B8">被动响应 RPC · 重定向客户端</text>
+
+    <!-- Arrow Follower -> Candidate -->
+    <line x1="370" y1="252" x2="508" y2="252" stroke="#F59E0B" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+    <text x="439" y="236" font-size="14" font-weight="700" fill="#F59E0B" text-anchor="middle">选举超时 · 开始选举</text>
+
+    <!-- Node 2: Candidate -->
+    <rect x="514" y="216" width="252" height="96" rx="4" fill="#1B2433" stroke="#F59E0B" stroke-width="2"/>
+    <use data-icon="tabler-outline/clock" x="532" y="232" width="26" height="26" fill="#F59E0B"/>
+    <text x="568" y="252" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="22" font-weight="700" fill="#F59E0B">Candidate</text>
+    <text x="532" y="284" font-size="14" fill="#CBD5E1">自增 Term · 自投 · 发拉票</text>
+
+    <!-- Candidate Self-Loop (Split Vote Timeout) -->
+    <path d="M598 216 C598 168, 682 168, 682 212" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="6,3" marker-end="url(#arrowAmber)"/>
+    <text x="640" y="172" font-size="13" fill="#F59E0B" text-anchor="middle">超时未过半 (Split Vote) · 开启新任期</text>
+
+    <!-- Arrow Candidate -> Leader -->
+    <line x1="766" y1="252" x2="904" y2="252" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowCyan)"/>
+    <text x="835" y="236" font-size="14" font-weight="700" fill="#38BDF8" text-anchor="middle">获多数派选票</text>
+
+    <!-- Node 3: Leader -->
+    <rect x="910" y="216" width="266" height="96" rx="4" fill="#10293E" stroke="#38BDF8" stroke-width="2.2"/>
+    <use data-icon="tabler-outline/crown" x="928" y="232" width="26" height="26" fill="#38BDF8"/>
+    <text x="964" y="252" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="22" font-weight="700" fill="#38BDF8">Leader</text>
+    <text x="928" y="284" font-size="14" fill="#CBD5E1">处理全部写请求 · 周期发心跳</text>
+
+    <!-- Return Path: Candidate -> Follower -->
+    <path d="M560 312 Q452 338, 336 315" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrowSlate)"/>
+    <text x="452" y="340" font-size="13" fill="#CBD5E1" text-anchor="middle">发现当前主或更高任期</text>
+
+    <!-- Return Path: Leader -> Follower -->
+    <path d="M1042 312 Q640 416, 250 316" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arrowSlate)"/>
+    <text x="724" y="391" font-size="13" fill="#CBD5E1" text-anchor="middle">发现更高任期 (RPC.term &gt; currentTerm) → 立即退位为 Follower</text>
   </g>
 
-  <g id="term-timeline" data-pptx-bounds="700 248 508 200">
-    <text x="700" y="284" font-family="Consolas, Microsoft YaHei" font-size="18" letter-spacing="2" fill="#4FC9E8">TERM TIMELINE</text>
-    <text x="776" y="344" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#9FB3C8" text-anchor="middle">TERM 1</text>
-    <text x="911" y="344" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#9FB3C8" text-anchor="middle">TERM 2</text>
-    <text x="1016" y="344" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#E8A54F" text-anchor="middle">TERM 3</text>
-    <text x="1134" y="344" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#9FB3C8" text-anchor="middle">TERM 4</text>
-    <rect x="716" y="352" width="30" height="48" fill="#E8A54F" />
-    <rect x="746" y="352" width="90" height="48" fill="#1E4E63" stroke="#4FC9E8" stroke-width="1" />
-    <rect x="836" y="352" width="30" height="48" fill="#E8A54F" />
-    <rect x="866" y="352" width="120" height="48" fill="#1E4E63" stroke="#4FC9E8" stroke-width="1" />
-    <rect x="986" y="352" width="60" height="48" fill="#E8A54F" fill-opacity="0.45" stroke="#E8A54F" stroke-width="1" stroke-dasharray="4,4" />
-    <rect x="1046" y="352" width="30" height="48" fill="#E8A54F" />
-    <rect x="1076" y="352" width="116" height="48" fill="#1E4E63" stroke="#4FC9E8" stroke-width="1" />
-    <line x1="716" y1="412" x2="1192" y2="412" stroke="#4A7BA7" stroke-width="1" />
-    <text x="716" y="440" font-size="16" fill="#E8A54F">选举</text>
-    <text x="800" y="440" font-size="16" fill="#4FC9E8">领导者在任</text>
-    <text x="1016" y="440" font-size="16" fill="#E8A54F" text-anchor="middle">选举分裂，无领导者</text>
+  <!-- Mid Diagnostic Callout Pair (Addressable Animation Units) -->
+  <g id="timeout-trigger-note" data-pptx-bounds="56 414 570 50">
+    <rect x="56" y="414" width="570" height="50" rx="4" fill="#1C222D" stroke="#F59E0B" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/bolt" x="72" y="427" width="22" height="22" fill="#F59E0B"/>
+    <text x="104" y="445" font-size="15" font-weight="700" fill="#F59E0B">选举超时触发：Follower 未收有效心跳立即发起新任期竞选</text>
   </g>
 
-  <g id="term-explain" data-pptx-bounds="700 470 508 156">
-    <text x="700" y="500" fill="#C7D5E4">任期用连续整数编号，每个任期以一次<tspan x="700" dy="36">选举开始；成功则该领导者管到任期末，</tspan><tspan x="700" dy="36">选举分裂则该任期结束，没有领导者。</tspan><tspan x="700" dy="36">任期号是逻辑时钟，用来发现过期信息。</tspan></text>
+  <g id="stale-leader-exit" data-pptx-bounds="654 414 570 50">
+    <rect x="654" y="414" width="570" height="50" rx="4" fill="#231922" stroke="#F87171" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/alert-triangle" x="670" y="427" width="22" height="22" fill="#F87171"/>
+    <text x="702" y="445" font-size="15" font-weight="700" fill="#F87171">陈旧 Leader 退位：遇更高 Term 立刻交权并拒收过期 RPC</text>
   </g>
 
-  <g id="page-footnote" data-pptx-bounds="72 640 888 48">
-    <line x1="72" y1="646" x2="956" y2="646" stroke="#2A4361" stroke-width="1" />
-    <text x="72" y="678" font-size="16" fill="#7A8FA6">来源：论文 §5.1，图 4（服务器状态转换）与图 5（任期）。</text>
+  <!-- Lower Stage: Figure 5 Term Logical Clock Timeline -->
+  <g id="term-timeline" data-pptx-bounds="56 478 1168 174">
+    <rect x="56" y="478" width="1168" height="174" rx="4" fill="#111E30" stroke="#1F354D" stroke-width="1"/>
+    <text x="76" y="504" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">FIGURE 5 · TERMS AS MONOTONIC LOGICAL CLOCK</text>
+
+    <!-- Term 1 -->
+    <rect x="76" y="520" width="66" height="62" fill="#22354D" stroke="#38BDF8" stroke-width="1"/>
+    <text x="109" y="556" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">选举</text>
+    <rect x="142" y="520" width="206" height="62" fill="#143248" stroke="#38BDF8" stroke-width="1"/>
+    <text x="245" y="546" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#E6EDF5" text-anchor="middle">TERM 1</text>
+    <text x="245" y="568" font-size="13" fill="#CBD5E1" text-anchor="middle">单一 Leader 正常运作</text>
+
+    <!-- Term 2 -->
+    <rect x="358" y="520" width="66" height="62" fill="#22354D" stroke="#38BDF8" stroke-width="1"/>
+    <text x="391" y="556" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">选举</text>
+    <rect x="424" y="520" width="212" height="62" fill="#143248" stroke="#38BDF8" stroke-width="1"/>
+    <text x="530" y="546" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#E6EDF5" text-anchor="middle">TERM 2</text>
+    <text x="530" y="568" font-size="13" fill="#CBD5E1" text-anchor="middle">单一 Leader 正常运作</text>
+
+    <!-- Term 3 (Split Vote: No Leader!) -->
+    <rect x="646" y="520" width="174" height="62" fill="#2B2219" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="6,3"/>
+    <text x="733" y="546" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#F59E0B" text-anchor="middle">TERM 3 · SPLIT VOTE</text>
+    <text x="733" y="568" font-size="13" fill="#FDE68A" text-anchor="middle">选票瓜分 · 本任期无主</text>
+
+    <!-- Term 4 -->
+    <rect x="830" y="520" width="66" height="62" fill="#22354D" stroke="#34D399" stroke-width="1"/>
+    <text x="863" y="556" font-size="13" font-weight="700" fill="#34D399" text-anchor="middle">选举</text>
+    <rect x="896" y="520" width="286" height="62" fill="#12312E" stroke="#34D399" stroke-width="1.2"/>
+    <text x="1039" y="546" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#34D399" text-anchor="middle">TERM 4</text>
+    <text x="1039" y="568" font-size="13" fill="#CBD5E1" text-anchor="middle">随机超时破局 · 新主接管集群</text>
+
+    <!-- Time Axis Arrow -->
+    <line x1="76" y1="598" x2="1196" y2="598" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
+    <text x="1198" y="616" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="end">TIME →</text>
+    <text x="76" y="632" font-size="14" fill="#94A3B8">各节点观察任期切换的物理时刻可以不同，部分节点甚至可能错过整段任期；所有 RPC 通信均携带当前 Term 自动对齐逻辑时钟。</text>
   </g>
 
-  <g id="title-block" data-pptx-role="chrome" data-pptx-bounds="1000 650 208 44">
-    <text x="1208" y="678" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#7A8FA6" text-anchor="end">RAFT / 05</text>
+  <!-- Footer -->
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
+    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §5.1 Raft Basics · Figure 4 &amp; Figure 5</text>
+    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 05</text>
   </g>
 </svg>

@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+
+  
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623" />
+
+  
+  <g id="header" data-pptx-bounds="56 30 1168 94">
+    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#38BDF8" letter-spacing="1.5">§5.6 TIMING REQUIREMENT &amp; §9.3 ELECTION PERFORMANCE</text>
+    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34" font-weight="700" fill="#E6EDF5">实证评估 (二)：时序边界与故障恢复耗时</text>
+    <text x="56" y="116" font-size="16" fill="#94A3B8">安全性零时钟依赖，可用性仅需满足三级量级不等式；加入 5 ms 随机化即可终结 10 秒级活锁。</text>
+  </g>
+
+  
+  <g id="timing-scale-bar" data-pptx-bounds="56 136 530 82">
+    <rect x="56" y="136" width="530" height="82" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1" />
+    <rect x="56" y="136" width="4" height="82" fill="#38BDF8" />
+    <text x="74" y="160" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">§5.6 AVAILABILITY TIMING INEQUALITY</text>
+    <text font-size="14" fill="#CBD5E1" x="74" y="186">典型量级：<tspan fill="#34D399" font-weight="700">broadcastTime 0.5–20 ms</tspan> · <tspan fill="#38BDF8" font-weight="700">electionTimeout 10–500 ms</tspan>
+      </text><text font-size="14" fill="#CBD5E1" x="74" y="208"><tspan>服务器 <tspan fill="#F59E0B" font-weight="700">MTBF 数月以上</tspan>（广播 &lt;&lt; 超时稳心跳，超时 &lt;&lt; MTBF 保可用）</tspan>
+    </text></g>
+
+  
+  <g id="timing-inequality-formula" data-pptx-replace-with="formula" data-pptx-x="602" data-pptx-y="136" data-pptx-width="622" data-pptx-height="82" data-pptx-bounds="602 136 622 82">
+    <metadata type="application/json">
+      {"latex":"\\text{broadcastTime} \\ll \\text{electionTimeout} \\ll \\text{MTBF}","display":"block","font_size":24,"color":"#38BDF8","align":"center"}
+    </metadata>
+    <rect x="602" y="136" width="622" height="82" rx="4" fill="#10253A" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="913" y="186" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="24" font-weight="700" fill="#38BDF8" text-anchor="middle">broadcastTime &lt;&lt; electionTimeout &lt;&lt; MTBF</text>
+  </g>
+
+  
+  <g id="election-downtime-cdf" data-pptx-bounds="56 232 744 420" data-pptx-replace-with="chart" data-pptx-fallback-sha256="219e6958f8b2855a0821a30009a5603d259fea9395f80199331e3a101255718f">
+    <metadata type="application/json">
+      {
+        "name": "election-downtime-cdf",
+        "x": 56,
+        "y": 232,
+        "width": 744,
+        "height": 420,
+        "type": "line",
+        "grouping": "standard",
+        "line_style": "lineMarker",
+        "marker_size": 7,
+        "title": {
+          "text": "Figure 16 (下) · 5 节点集群宕机恢复耗时 CDF（精选 4 组，等距 50ms 刻度）",
+          "font_size": 16,
+          "color": "#E6EDF5"
+        },
+        "categories": ["0", "50", "100", "150", "200", "250", "300", "350", "400"],
+        "series": [
+          {"name": "12-24ms (均值 35ms)", "values": [0, 86.8, 99.4, 99.9, 99.9, 99.9, 99.9, 99.9, 99.9], "line_width": 2.5},
+          {"name": "50-100ms (P50 67ms)", "values": [0, 13.0, 92.0, 98.1, 99.7, 99.9, 99.9, 99.9, 99.9], "line_width": 2.5},
+          {"name": "100-200ms (P50 120ms)", "values": [0, 0, 24.8, 78.0, 97.4, 98.0, 99.4, 99.7, 99.9], "line_width": 2.5},
+          {"name": "150-300ms 推荐 (P50 171ms)", "values": [0, 0, 0.5, 31.0, 70.4, 91.7, 97.6, 98.3, 98.8], "line_width": 3.0}
+        ],
+        "plot_area": {"x": 128, "y": 310, "width": 648, "height": 250},
+        "axes": {
+          "value": {
+            "minimum": 0,
+            "maximum": 100,
+            "major_unit": 20,
+            "major_gridlines": true,
+            "cross_between": "between",
+            "color": "#94A3B8",
+            "font_size": 13
+          },
+          "category": {
+            "color": "#CBD5E1",
+            "font_size": 13
+          }
+        },
+        "value_axis_title": {"text": "累计完成率 (%)", "font_size": 13, "color": "#94A3B8"},
+        "category_axis_title": {"text": "主节点宕机无主耗时 (ms)", "font_size": 13, "color": "#94A3B8"},
+        "show_legend": true,
+        "legend_position": "top",
+        "style": {
+          "colors": ["#F59E0B", "#34D399", "#94A3B8", "#38BDF8"],
+          "chart_area_fill": "#101C2C",
+          "plot_area_fill": "#101C2C",
+          "axis_color": "#475569",
+          "grid_color": "#1F354D",
+          "text_color": "#CBD5E1",
+          "font_family": "Microsoft YaHei, Arial"
+        }
+      }
+    </metadata>
+
+    
+    <rect x="56" y="232" width="744" height="420" rx="4" fill="#101C2C" stroke="#1F354D" stroke-width="1" />
+    <text x="76" y="260" font-size="16" font-weight="700" fill="#E6EDF5">Figure 16 (下) · 5 节点集群宕机恢复耗时 CDF（精选 4 组，等距 50ms 刻度）</text>
+
+    
+    <g id="cdf-legend" font-size="12" fill="#CBD5E1">
+      <line x1="76" y1="278" x2="96" y2="278" stroke="#F59E0B" stroke-width="2.5" />
+      <text x="102" y="282">12-24ms (均值 35ms)</text>
+      <line x1="238" y1="278" x2="258" y2="278" stroke="#34D399" stroke-width="2.5" />
+      <text x="264" y="282">50-100ms (P50 67ms)</text>
+      <line x1="406" y1="278" x2="426" y2="278" stroke="#94A3B8" stroke-width="2.5" />
+      <text x="432" y="282">100-200ms (P50 120ms)</text>
+      <line x1="582" y1="278" x2="602" y2="278" stroke="#38BDF8" stroke-width="3" />
+      <text x="608" y="282">150-300ms 推荐 (P50 171ms)</text>
+    </g>
+
+    <g id="election-downtime-cdf-chartArea">
+      
+      <g id="cdf-grid" stroke="#1F354D" stroke-width="1">
+        <line x1="128" y1="310" x2="776" y2="310" />
+        <line x1="128" y1="360" x2="776" y2="360" />
+        <line x1="128" y1="410" x2="776" y2="410" />
+        <line x1="128" y1="460" x2="776" y2="460" />
+        <line x1="128" y1="510" x2="776" y2="510" />
+      </g>
+
+      
+      <g id="cdf-axis" stroke="#475569" stroke-width="1.5">
+        <line x1="128" y1="310" x2="128" y2="560" />
+        <line x1="128" y1="560" x2="776" y2="560" />
+      </g>
+
+      
+      <g font-size="13" fill="#94A3B8" text-anchor="end">
+        <text x="118" y="565">0</text>
+        <text x="118" y="515">20</text>
+        <text x="118" y="465">40</text>
+        <text x="118" y="415">60</text>
+        <text x="118" y="365">80</text>
+        <text x="118" y="315">100</text>
+      </g>
+      <text x="72" y="299" font-size="13" fill="#94A3B8">累计完成率 (%)</text>
+
+      
+      <g font-size="13" fill="#CBD5E1" text-anchor="middle">
+        <text x="164" y="584">0</text>
+        <text x="236" y="584">50</text>
+        <text x="308" y="584">100</text>
+        <text x="380" y="584">150</text>
+        <text x="452" y="584">200</text>
+        <text x="524" y="584">250</text>
+        <text x="596" y="584">300</text>
+        <text x="668" y="584">350</text>
+        <text x="740" y="584">400</text>
+      </g>
+      <text x="452" y="612" font-size="13" fill="#94A3B8" text-anchor="middle">主节点宕机无主耗时 (ms)</text>
+
+      
+
+      
+      <g id="cdf-s1">
+        <polyline points="164,560 236,343 308,311.5 380,310.25 452,310.25 524,310.25 596,310.25 668,310.25 740,310.25" fill="none" stroke="#F59E0B" stroke-width="2.5" />
+        <g fill="#F59E0B">
+          <circle cx="164" cy="560" r="3.5" /><circle cx="236" cy="343" r="3.5" /><circle cx="308" cy="311.5" r="3.5" /><circle cx="380" cy="310.25" r="3.5" />
+          <circle cx="452" cy="310.25" r="3.5" /><circle cx="524" cy="310.25" r="3.5" /><circle cx="596" cy="310.25" r="3.5" /><circle cx="668" cy="310.25" r="3.5" /><circle cx="740" cy="310.25" r="3.5" />
+        </g>
+      </g>
+
+      
+      <g id="cdf-s2">
+        <polyline points="164,560 236,527.5 308,330 380,314.75 452,310.75 524,310.25 596,310.25 668,310.25 740,310.25" fill="none" stroke="#34D399" stroke-width="2.5" />
+        <g fill="#34D399">
+          <circle cx="164" cy="560" r="3.5" /><circle cx="236" cy="527.5" r="3.5" /><circle cx="308" cy="330" r="3.5" /><circle cx="380" cy="314.75" r="3.5" />
+          <circle cx="452" cy="310.75" r="3.5" /><circle cx="524" cy="310.25" r="3.5" /><circle cx="596" cy="310.25" r="3.5" /><circle cx="668" cy="310.25" r="3.5" /><circle cx="740" cy="310.25" r="3.5" />
+        </g>
+      </g>
+
+      
+      <g id="cdf-s3">
+        <polyline points="164,560 236,560 308,498 380,365 452,316.5 524,315 596,311.5 668,310.75 740,310.25" fill="none" stroke="#94A3B8" stroke-width="2.5" />
+        <g fill="#94A3B8">
+          <circle cx="164" cy="560" r="3.5" /><circle cx="236" cy="560" r="3.5" /><circle cx="308" cy="498" r="3.5" /><circle cx="380" cy="365" r="3.5" />
+          <circle cx="452" cy="316.5" r="3.5" /><circle cx="524" cy="315" r="3.5" /><circle cx="596" cy="311.5" r="3.5" /><circle cx="668" cy="310.75" r="3.5" /><circle cx="740" cy="310.25" r="3.5" />
+        </g>
+      </g>
+
+      
+      <g id="cdf-s4">
+        <polyline points="164,560 236,560 308,558.75 380,482.5 452,384 524,330.75 596,316 668,314.25 740,313" fill="none" stroke="#38BDF8" stroke-width="3" />
+        <g fill="#38BDF8">
+          <circle cx="164" cy="560" r="3.5" /><circle cx="236" cy="560" r="3.5" /><circle cx="308" cy="558.75" r="3.5" /><circle cx="380" cy="482.5" r="3.5" />
+          <circle cx="452" cy="384" r="3.5" /><circle cx="524" cy="330.75" r="3.5" /><circle cx="596" cy="316" r="3.5" /><circle cx="668" cy="314.25" r="3.5" /><circle cx="740" cy="313" r="3.5" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="randomization-ablation" data-pptx-bounds="820 232 404 252">
+    <rect x="820" y="232" width="404" height="252" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1" />
+    <rect x="820" y="232" width="404" height="3" fill="#F59E0B" />
+    <text x="840" y="260" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#F59E0B">FIG. 16 (TOP) · RANDOMIZATION IMPACT</text>
+    <text x="840" y="286" font-size="17" font-weight="700" fill="#E6EDF5">微小随机化即可彻底消除活锁</text>
+
+    
+    <rect x="840" y="302" width="364" height="46" rx="3" fill="#23161E" stroke="#F87171" stroke-width="1" />
+    <text x="854" y="322" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FCA5A5">150-150 ms (0 ms)</text>
+    <text x="1190" y="322" font-size="15" font-weight="700" fill="#F87171" text-anchor="end">&gt; 10,000 ms</text>
+    <text x="854" y="340" font-size="12" fill="#CBD5E1">反复选票瓜分，100 次试验持续超过 10 秒</text>
+
+    <rect x="840" y="358" width="364" height="46" rx="3" fill="#1A2634" stroke="#F59E0B" stroke-width="1" />
+    <text x="854" y="378" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FDE68A">150–155 ms (+5 ms)</text>
+    <text x="1190" y="378" font-size="15" font-weight="700" fill="#F59E0B" text-anchor="end">中位 287 ms</text>
+    <text x="854" y="396" font-size="12" fill="#CBD5E1">仅增加 5 ms 抖动即打破同步，耗时骤降 35×</text>
+
+    <rect x="840" y="414" width="364" height="48" rx="3" fill="#122B2A" stroke="#34D399" stroke-width="1" />
+    <text x="854" y="434" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#34D399">150–200 ms (+50 ms)</text>
+    <text x="1190" y="434" font-size="15" font-weight="700" fill="#34D399" text-anchor="end">最坏 513 ms</text>
+    <text x="854" y="452" font-size="12" fill="#CBD5E1">1,000 次试验极端长尾完全收敛至半秒以内</text>
+  </g>
+
+  <g id="recommended-timeout" data-pptx-bounds="820 498 404 154">
+    <rect x="820" y="498" width="404" height="154" rx="4" fill="#10253A" stroke="#38BDF8" stroke-width="1.5" />
+    
+  <g transform="translate(840, 514) scale(0.916667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+  </g>
+    <text x="870" y="531" font-size="17" font-weight="700" fill="#38BDF8">生产选型推荐：150–300 ms</text>
+    <text font-size="14" fill="#CBD5E1" x="840" y="558">实验环境 5 节点 broadcastTime ≈ 15 ms（9 节点结论
+      </text><text font-size="14" fill="#CBD5E1" x="840" y="580"><tspan>相近）。<tspan fill="#F59E0B" font-weight="700">12–24 ms</tspan> 虽可将均值压至 35 ms（最坏</tspan>
+      </text><text font-size="14" fill="#CBD5E1" x="840" y="602"><tspan>152 ms），但逼近广播延迟易触发无谓主切换；</tspan>
+      </text><text font-size="14" fill="#CBD5E1" x="840" y="624"><tspan><tspan fill="#38BDF8" font-weight="700">150–300 ms</tspan> 兼顾高稳定性与亚秒级故障自愈。</tspan>
+    </text></g>
+
+  
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1" />
+    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §5.6 Timing &amp; Availability · §9.3 Performance · Figure 16</text>
+    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 13</text>
+  </g>
+</svg>

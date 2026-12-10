@@ -7,20 +7,20 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 没有统计学背景、希望在 15 分钟内看懂 2025 年中国经济全貌的普通读者
-- objective: 按读者视角重排统计公报的官方数字，使读者建立总量与结构的坐标系并能自行判断走向，成功标志是能复述五个关键数字与三条主要走向
-- core_message: 2025 年国内生产总值 1401879 亿元、增长 5.0%；人口减少 339 万人、投资下降 3.8% 的同时，消费、外贸与新质生产力支撑了这个增速
+- audience: 关注中国宏观经济、希望在 12–15 分钟内建立 2025 年官方数据坐标系的专业与公众读者
+- objective: 将国家统计局 2025 年统计公报核心指标按宏观坐标、产业与价格、内外需求、创新人口与绿色转型、综合口径五段清晰铺开，使读者能准确复述关键量级与结构张力并独立判断
+- core_message: 2025 年中国国内生产总值 1,401,879 亿元、增长 5.0%；在人口减少 339 万人、物价低位、固投下降 3.8% 的背景下，最终消费、高技术外贸、新质生产力与绿色能源转型共同支撑全年运行
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: briefing
-- mode_behavior: 中性完整可扫读；页标题写主题不写论断，每页 core message 说这一页铺开了什么；同级事实等权，不制造转折与悬念，不替读者下结论；按读者视角分组并给出组标签，顺序可预期。
+- mode_behavior: 中性完整高密度可扫读；标题直述主题与观察维度不作煽动，每页 core_message 概括覆盖范围；同级官方事实等权排布，仅在公报单列的总量或转折点处放大，全篇按五段展开并以客观事实与法定口径收束。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: data-journalism
-- visual_style_behavior: 出版级密度；图表是版面脊椎，版面绕着可视化排而不装进卡片；发丝分隔线与横贯规则线代替重卡片，规则线落进统计带；侧栏切进栅格承载口径；小倍数条带优于单个大图；数字按含义着色，图表用同族色阶；整体平面，无发光与装饰阴影。
+- visual_style_behavior: 暖白出版纸底的中国统计公报与数据新闻栅格；图表与语义数据表作为页面脊椎，采用发丝分隔线、双色强调规则线与浅纸面抬起区，数字按涨跌语义着色，多位数统一千分位分隔符，整体平面克制无发光无装饰阴影。
 
 ## colors
 - background: #F4F1EA
@@ -45,27 +45,27 @@
 - data_family: Arial
 - annotation_family: Microsoft YaHei
 - footnote_family: Microsoft YaHei
-- body: 24
-- title: 42
-- subtitle: 32
-- cover_title: 84
-- display: 72
-- lead: 30
-- data: 20
+- body: 22
+- title: 40
+- subtitle: 28
+- cover_title: 76
+- display: 64
+- lead: 26
+- data: 18
 - annotation: 18
 - footnote: 16
 
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: tabler-outline/chart-bar, tabler-outline/chart-line, tabler-outline/chart-pie, tabler-outline/building-factory-2, tabler-outline/plant-2, tabler-outline/building-store, tabler-outline/users, tabler-outline/home, tabler-outline/briefcase, tabler-outline/coin, tabler-outline/shopping-cart, tabler-outline/building-bridge-2, tabler-outline/ship, tabler-outline/world, tabler-outline/bolt, tabler-outline/leaf, tabler-outline/bulb, tabler-outline/cpu, tabler-outline/school, tabler-outline/heartbeat, tabler-outline/shield-check, tabler-outline/file-text, tabler-outline/link, tabler-outline/trending-up, tabler-outline/trending-down
+- inventory: tabler-outline/chart-line, tabler-outline/chart-pie, tabler-outline/chart-bar, tabler-outline/building-factory-2, tabler-outline/plant-2, tabler-outline/building-store, tabler-outline/receipt, tabler-outline/shopping-cart, tabler-outline/building-bridge-2, tabler-outline/ship, tabler-outline/world, tabler-outline/cpu, tabler-outline/bulb, tabler-outline/users, tabler-outline/home, tabler-outline/briefcase, tabler-outline/coin, tabler-outline/shield-check, tabler-outline/bolt, tabler-outline/leaf, tabler-outline/file-text, tabler-outline/link, tabler-outline/trending-up, tabler-outline/trending-down, tabler-outline/info-circle
 
 ## page_rhythm
 - P01: anchor
 - P02: breathing
 - P03: dense
 - P04: dense
-- P05: breathing
+- P05: dense
 - P06: dense
 - P07: dense
 - P08: dense
@@ -73,26 +73,19 @@
 - P10: dense
 - P11: dense
 - P12: dense
-- P13: dense
-- P14: dense
-- P15: dense
-- P16: breathing
-- P17: anchor
+- P13: anchor
 
 ## page_visualizations
 - P03: chart/line_chart
 - P04: chart/donut_chart
-- P05: chart/waterfall_chart
-- P06: table/hierarchical_table
-- P07: chart/column_chart
-- P08: chart/horizontal_bar_chart
-- P09: chart/stacked_bar_chart
-- P10: chart/horizontal_bar_chart
-- P11: chart/grouped_bar_chart
-- P12: table/metric_table
-- P13: chart/pie_chart
-- P14: chart/column_chart
-- P15: table/metric_table
+- P05: chart/column_chart
+- P06: chart/horizontal_bar_chart
+- P07: chart/grouped_bar_chart
+- P08: table/metric_table
+- P09: chart/column_chart
+- P10: table/hierarchical_table
+- P11: chart/horizontal_bar_chart
+- P12: chart/pie_chart
 
 ## pptx_structure
 - mode: flat
@@ -100,6 +93,7 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- 公报没有的数字不写、不推算（需要标注的写 NO DATA） (user)
-- font-family 写单一具体名不要逗号栈 (user)
-- 音效不配 (user)
+- Zero AI image generation — 100% pure native DrawingML data journalism (user)
+- NEVER nest <tspan> inside a <text> that has (or inherits) text-anchor="end" or text-anchor="middle" (user)
+- NEVER put Chinese/full-width characters inside Consolas, monospace (user)
+- NEVER use tofu-prone Unicode symbols (user)

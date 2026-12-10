@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <defs>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <!-- Blueprint Canvas & Subtle Grid -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M56 144 V656 M296 144 V656 M536 144 V656 M776 144 V656 M1016 144 V656 M1224 144 V656 M56 240 H1224 M56 360 H1224 M56 480 H1224 M56 600 H1224"
+        fill="none" stroke="#152538" stroke-width="1"/>
+
+  <!-- Header -->
+  <g id="header" data-pptx-bounds="56 32 1168 102">
+    <text x="56" y="54" font-family="Consolas, monospace" font-size="14" font-weight="700"
+          fill="#38BDF8" letter-spacing="1.5">§2–§3 REPLICATED STATE MACHINES &amp; PAXOS</text>
+    <text x="56" y="92" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
+          font-weight="700" fill="#E6EDF5">起点与痛点：复制状态机与 Paxos 的双重困境</text>
+    <text x="56" y="122" font-size="16" fill="#94A3B8">工业界以复制日志构建容错状态机，但 Paxos 以 Single-Decree 为底座，既晦涩难懂又背离工程架构。</text>
+    <line x1="56" y1="133" x2="1224" y2="133" stroke="#1F354D" stroke-width="1"/>
+  </g>
+
+  <!-- Left Column: Figure 1 RSM Pipeline + 4 Properties + Isometric Rack -->
+  <g id="rsm-architecture" data-pptx-bounds="56 150 456 502">
+    <rect x="56" y="150" width="456" height="502" rx="4" fill="#111E30" stroke="#1F354D" stroke-width="1"/>
+    <rect x="56" y="150" width="456" height="3" fill="#38BDF8"/>
+
+    <use data-icon="tabler-outline/database" x="76" y="168" width="24" height="24" fill="#38BDF8"/>
+    <text x="110" y="187" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
+          font-weight="700" fill="#E6EDF5">复制状态机模型 (Fig. 1)</text>
+
+    <!-- Compact RSM Flow Schematic -->
+    <g id="rsm-flow-nodes">
+      <rect x="76" y="206" width="84" height="44" rx="3" fill="#142235" stroke="#38BDF8" stroke-width="1.2"/>
+      <text x="118" y="226" font-size="14" font-weight="700" fill="#E6EDF5" text-anchor="middle">Client</text>
+      <text x="118" y="242" font-size="12" fill="#94A3B8" text-anchor="middle">写指令</text>
+
+      <line x1="160" y1="228" x2="180" y2="228" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
+
+      <rect x="184" y="206" width="110" height="44" rx="3" fill="#162B44" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="239" y="226" font-size="14" font-weight="700" fill="#38BDF8" text-anchor="middle">共识模块</text>
+      <text x="239" y="242" font-size="12" fill="#94A3B8" text-anchor="middle">写入多机日志</text>
+
+      <line x1="294" y1="228" x2="314" y2="228" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
+
+      <rect x="318" y="206" width="82" height="44" rx="3" fill="#142235" stroke="#34D399" stroke-width="1.2"/>
+      <text x="359" y="226" font-size="14" font-weight="700" fill="#34D399" text-anchor="middle">复制日志</text>
+      <text x="359" y="242" font-size="12" fill="#94A3B8" text-anchor="middle">严格同序</text>
+
+      <line x1="400" y1="228" x2="416" y2="228" stroke="#38BDF8" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
+
+      <rect x="420" y="206" width="76" height="44" rx="3" fill="#142235" stroke="#34D399" stroke-width="1.2"/>
+      <text x="458" y="226" font-size="14" font-weight="700" fill="#E6EDF5" text-anchor="middle">状态机</text>
+      <text x="458" y="242" font-size="12" fill="#94A3B8" text-anchor="middle">同输出</text>
+    </g>
+
+    <!-- 4 Practical Consensus Properties -->
+    <text x="76" y="280" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">PRACTICAL CONSENSUS PROPERTIES (§2)</text>
+    <g font-size="15" fill="#CBD5E1">
+      <text x="76" y="308"><tspan fill="#34D399" font-weight="700">① 非拜占庭安全</tspan>：延迟/分区/丢包下绝不返回错值
+        <tspan x="76" dy="28"><tspan fill="#34D399" font-weight="700">② 过半即高可用</tspan>：5 节点集群可容忍任意 2 机宕机</tspan>
+        <tspan x="76" dy="28"><tspan fill="#34D399" font-weight="700">③ 不依赖时钟保一致</tspan>：坏时钟至多影响活性</tspan>
+        <tspan x="76" dy="28"><tspan fill="#34D399" font-weight="700">④ 单轮多数派完成</tspan>：少数慢节点不拖慢整体</tspan>
+      </text>
+    </g>
+
+    <!-- Isometric Cluster Rack Specimen (520x433 -> ratio 1.20 -> 216x180) -->
+    <line x1="76" y1="416" x2="492" y2="416" stroke="#1F354D" stroke-width="1"/>
+    <image href="../images/iso_rack_fit.png" x="176" y="428" width="216" height="180" preserveAspectRatio="xMidYMid meet"/>
+    <text x="284" y="634" font-size="13" fill="#94A3B8" text-anchor="middle">代表系统：Chubby · ZooKeeper · GFS / HDFS 元数据</text>
+  </g>
+
+  <!-- Right Top: Paxos Flaw 01 -->
+  <g id="paxos-flaw-1" data-pptx-bounds="536 150 688 164">
+    <rect x="536" y="150" width="688" height="164" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="536" y="150" width="688" height="3" fill="#38BDF8"/>
+    <use data-icon="tabler-outline/alert-triangle" x="558" y="168" width="22" height="22" fill="#38BDF8"/>
+    <text x="588" y="185" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#38BDF8">FLAW 01 · EXCEPTIONALLY DIFFICULT TO UNDERSTAND</text>
+    <text x="558" y="218" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
+          font-weight="700" fill="#E6EDF5">极度晦涩：Single-Decree 底座缺乏直觉分解</text>
+    <text x="558" y="250" font-size="16" fill="#CBD5E1">Single-Decree Paxos 两阶段紧密耦合、无法独立理解，叠加 Multi-Paxos 组合规则
+      <tspan x="558" dy="25">后复杂度陡增。NSDI 2012 非正式调查显示资深研究者普遍倍感吃力，论文作者</tspan>
+      <tspan x="558" dy="25">亦耗时<tspan fill="#38BDF8" font-weight="700">将近一年</tspan>才在多篇简化教程与自行推导后彻底吃透完整协议。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Middle: Paxos Flaw 02 -->
+  <g id="paxos-flaw-2" data-pptx-bounds="536 330 688 164">
+    <rect x="536" y="330" width="688" height="164" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
+    <rect x="536" y="330" width="688" height="3" fill="#F59E0B"/>
+    <use data-icon="tabler-outline/git-branch" x="558" y="348" width="22" height="22" fill="#F59E0B"/>
+    <text x="588" y="365" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#F59E0B">FLAW 02 · POOR FOUNDATION FOR PRACTICAL SYSTEMS</text>
+    <text x="558" y="398" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
+          font-weight="700" fill="#E6EDF5">架构失配：无公认 Multi-Paxos 标准且背离日志模型</text>
+    <text x="558" y="430" font-size="16" fill="#CBD5E1">Lamport 仅勾勒 Multi-Paxos 思路而缺失大量工程细节；其核心对称 P2P 模型适合
+      <tspan x="558" dy="25">单次决议，却与顺序追加日志天然相悖。真实系统落地时不得不大幅重构架构，</tspan>
+      <tspan x="558" dy="25">导致最终代码与原论文相去甚远，理论正确性证明随之失去工程约束力。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Bottom: Chubby Implementers Verbatim Pull-Quote -->
+  <g id="chubby-quote" data-pptx-bounds="536 510 688 142">
+    <rect x="536" y="510" width="688" height="142" rx="4" fill="#19212E" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect x="536" y="510" width="6" height="142" fill="#F59E0B"/>
+    <text x="564" y="556" font-size="19" font-weight="700" fill="#F8FAFC">“Paxos 算法描述与真实世界系统的需求之间存在巨大鸿沟……
+      <tspan x="564" dy="32">最终落地的系统将建立在一个未经证明的协议之上。”</tspan>
+    </text>
+    <text x="1200" y="632" font-size="14" font-weight="700" fill="#F59E0B" text-anchor="end">—— Google Chubby 团队 [4] · 论文 §3 引用</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
+    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
+    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §2 Replicated State Machines · §3 What's Wrong with Paxos?</text>
+    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 02</text>
+  </g>
+</svg>

@@ -1,111 +1,250 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">09 · HIGH AVAILABILITY</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">10 / 13</text>
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#8B5CF6" letter-spacing="1.5">09 | HIGH AVAILABILITY TOPOLOGY &amp; RAFT QUORUM</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">10 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">生产高可用：堆叠式、外置式与 Raft 法定人数</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p10-title" data-pptx-bounds="60 84 1160 60">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">生产高可用：三台起步，奇数 etcd，跨可用区</text>
+  <!-- Left Top: Stacked Topology -->
+  <g id="ha-stacked-topology" data-pptx-bounds="48 142 564 210">
+    <g id="p10-stacked-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 144 564 206" data-pptx-av-adj="val 10000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.5">
+      <path d="M 48 144 L 591.4 144 L 612 164.6 L 612 350 L 48 350 Z"/>
+    </g>
+    <use data-icon="tabler-outline/stack-2" x="66" y="158" width="24" height="24" fill="#38BDF8"/>
+    <text x="100" y="176" font-size="17" font-weight="bold" fill="#38BDF8">方案 A：Stacked 堆叠式控制平面</text>
+    <text x="594" y="176" font-size="13" fill="#94A3B8" text-anchor="end">硬件少 · 运维简</text>
+
+    <!-- Load Balancer bar -->
+    <rect x="68" y="192" width="524" height="26" rx="3" fill="#0B243E" stroke="#38BDF8" stroke-width="1"/>
+    <text x="330" y="210" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#E0F2FE" text-anchor="middle">API Load Balancer (HTTPS)</text>
+
+    <!-- 3 Stacked Hosts -->
+    <rect x="68" y="230" width="164" height="72" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="150" y="248" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="middle">CP-1 (AZ-A)</text>
+    <rect x="78" y="256" width="144" height="18" rx="2" fill="#0B243E"/>
+    <text x="150" y="269" font-family="Consolas, monospace" font-size="11" fill="#38BDF8" text-anchor="middle">apiserver + cm</text>
+    <rect x="78" y="278" width="144" height="18" rx="2" fill="#1A1336"/>
+    <text x="150" y="291" font-family="Consolas, monospace" font-size="11" fill="#A78BFA" text-anchor="middle">etcd-1 (local)</text>
+
+    <rect x="248" y="230" width="164" height="72" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="330" y="248" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="middle">CP-2 (AZ-B)</text>
+    <rect x="258" y="256" width="144" height="18" rx="2" fill="#0B243E"/>
+    <text x="330" y="269" font-family="Consolas, monospace" font-size="11" fill="#38BDF8" text-anchor="middle">apiserver + cm</text>
+    <rect x="258" y="278" width="144" height="18" rx="2" fill="#1A1336"/>
+    <text x="330" y="291" font-family="Consolas, monospace" font-size="11" fill="#A78BFA" text-anchor="middle">etcd-2 (local)</text>
+
+    <rect x="428" y="230" width="164" height="72" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <text x="510" y="248" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="middle">CP-3 (AZ-C)</text>
+    <rect x="438" y="256" width="144" height="18" rx="2" fill="#0B243E"/>
+    <text x="510" y="269" font-family="Consolas, monospace" font-size="11" fill="#38BDF8" text-anchor="middle">apiserver + cm</text>
+    <rect x="438" y="278" width="144" height="18" rx="2" fill="#1A1336"/>
+    <text x="510" y="291" font-family="Consolas, monospace" font-size="11" fill="#A78BFA" text-anchor="middle">etcd-3 (local)</text>
+
+    <text x="68" y="330" font-size="13" fill="#CBD5E1">权衡：每台控制主机同机运行 apiserver 与 etcd，单机故障同时损失两类能力。</text>
   </g>
 
-  <g id="p10-checklist" data-pptx-bounds="60 156 1160 110">
-    <g id="p10-check-1">
-      <use data-icon="phosphor-duotone/check-circle" x="60" y="170" width="24" height="24" fill="#34D399"/>
-      <text x="92" y="188" font-size="14" font-weight="bold" fill="#E6EDF7">≥3 台控制平面主机</text>
-      <text x="92" y="210" font-size="12" fill="#8FA0B8">kube-apiserver 置于负载均衡后</text>
+  <!-- Left Middle: External etcd Topology -->
+  <g id="ha-external-topology" data-pptx-bounds="48 364 564 224">
+    <g id="p10-external-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 366 564 220" data-pptx-av-adj="val 10000" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.5">
+      <path d="M 48 366 L 590 366 L 612 388 L 612 586 L 48 586 Z"/>
     </g>
-    <g id="p10-check-2">
-      <use data-icon="phosphor-duotone/check-circle" x="300" y="170" width="24" height="24" fill="#34D399"/>
-      <text x="332" y="188" font-size="14" font-weight="bold" fill="#E6EDF7">scheduler / cm Leader 选举</text>
-      <text x="332" y="210" font-size="12" fill="#8FA0B8">多副本，同一时刻一个活跃</text>
-    </g>
-    <g id="p10-check-3">
-      <use data-icon="phosphor-duotone/check-circle" x="560" y="170" width="24" height="24" fill="#34D399"/>
-      <text x="592" y="188" font-size="14" font-weight="bold" fill="#E6EDF7">etcd ≥3 成员，取奇数</text>
-      <text x="592" y="210" font-size="12" fill="#8FA0B8">3 或 5，跨主机分布以形成法定人数</text>
-    </g>
-    <g id="p10-check-4">
-      <use data-icon="phosphor-duotone/check-circle" x="840" y="170" width="24" height="24" fill="#34D399"/>
-      <text x="872" y="188" font-size="14" font-weight="bold" fill="#E6EDF7">跨可用区分布</text>
-      <text x="872" y="210" font-size="12" fill="#8FA0B8">控制平面与工作节点都跨 AZ；丢一个区，集群继续跑</text>
-    </g>
-    <line x1="60" y1="240" x2="1220" y2="240" stroke="#243350" stroke-width="1"/>
-    <text x="60" y="260" font-size="13" fill="#8FA0B8">控制平面有两种拓扑可选，差别只在 etcd 放哪。</text>
+    <use data-icon="tabler-outline/database" x="66" y="380" width="24" height="24" fill="#A78BFA"/>
+    <text x="100" y="398" font-size="17" font-weight="bold" fill="#A78BFA">方案 B：External 外置式 etcd 拓扑</text>
+    <text x="594" y="398" font-size="13" fill="#94A3B8" text-anchor="end">故障域完全隔离</text>
+
+    <!-- Control plane row -->
+    <rect x="68" y="416" width="164" height="44" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1"/>
+    <text x="150" y="443" font-family="Consolas, monospace" font-size="12" fill="#E0F2FE" text-anchor="middle">CP-1 (apiserver)</text>
+    <rect x="248" y="416" width="164" height="44" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1"/>
+    <text x="330" y="443" font-family="Consolas, monospace" font-size="12" fill="#E0F2FE" text-anchor="middle">CP-2 (apiserver)</text>
+    <rect x="428" y="416" width="164" height="44" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1"/>
+    <text x="510" y="443" font-family="Consolas, monospace" font-size="12" fill="#E0F2FE" text-anchor="middle">CP-3 (apiserver)</text>
+
+    <!-- Isolation Line + gRPC -->
+    <line x1="68" y1="478" x2="592" y2="478" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="5,4"/>
+    <rect x="246" y="468" width="168" height="20" rx="3" fill="#0D172B"/>
+    <text x="330" y="482" font-family="Consolas, monospace" font-size="11" font-weight="bold" fill="#A78BFA" text-anchor="middle">gRPC | FAULT ISOLATION</text>
+
+    <!-- Dedicated etcd hosts row -->
+    <rect x="68" y="498" width="164" height="44" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
+    <text x="150" y="525" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#EDE9FE" text-anchor="middle">etcd Host 1 (AZ-A)</text>
+    <rect x="248" y="498" width="164" height="44" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
+    <text x="330" y="525" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#EDE9FE" text-anchor="middle">etcd Host 2 (AZ-B)</text>
+    <rect x="428" y="498" width="164" height="44" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
+    <text x="510" y="525" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#EDE9FE" text-anchor="middle">etcd Host 3 (AZ-C)</text>
+
+    <text x="68" y="568" font-size="13" fill="#CBD5E1">权衡：etcd 独享专用主机，与 API Server 独立故障隔离，但需双倍控制面主机。</text>
   </g>
 
-  <g id="p10-stacked" data-pptx-bounds="60 280 560 380">
-    <rect x="60" y="280" width="560" height="380" fill="#111C30" stroke="#243350" stroke-width="1"/>
-    <text x="84" y="310" font-family="Consolas" font-size="12" letter-spacing="3" fill="#38BDF8">TOPOLOGY A</text>
-    <text x="84" y="336" font-size="20" font-weight="bold" fill="#E6EDF7">Stacked · 堆叠式</text>
-    <text x="84" y="358" font-size="13" fill="#8FA0B8">每台控制平面主机同时跑一个 etcd 成员和 kube-apiserver</text>
-    <g id="p10-stacked-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="90 384 120 104" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 90 436 L 116 384 L 184 384 L 210 436 L 184 488 L 116 488 Z"/>
-</g>
-    <g id="p10-stacked-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="240 384 120 104" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 240 436 L 266 384 L 334 384 L 360 436 L 334 488 L 266 488 Z"/>
-</g>
-    <g id="p10-stacked-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="390 384 120 104" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 390 436 L 416 384 L 484 384 L 510 436 L 484 488 L 416 488 Z"/>
-</g>
-    <text x="150" y="430" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">apiserver</text>
-    <text x="150" y="448" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">+ etcd</text>
-    <text x="300" y="430" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">apiserver</text>
-    <text x="300" y="448" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">+ etcd</text>
-    <text x="450" y="430" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">apiserver</text>
-    <text x="450" y="448" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">+ etcd</text>
-    <line x1="210" y1="436" x2="240" y2="436" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="360" y1="436" x2="390" y2="436" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="150" y="514" text-anchor="middle" font-family="Consolas" font-size="11" fill="#8FA0B8">host-1</text>
-    <text x="300" y="514" text-anchor="middle" font-family="Consolas" font-size="11" fill="#8FA0B8">host-2</text>
-    <text x="450" y="514" text-anchor="middle" font-family="Consolas" font-size="11" fill="#8FA0B8">host-3</text>
-    <line x1="84" y1="560" x2="596" y2="560" stroke="#243350" stroke-width="1"/>
-    <text x="84" y="590" font-size="14" fill="#34D399">+ 更简单，硬件更少</text>
-    <text x="84" y="618" font-size="14" fill="#F87171">− 一台主机故障 = 同时损失一个 apiserver 和一个 etcd 成员</text>
+  <!-- Left Bottom: Multi-AZ & Leader Election Strip -->
+  <g id="ha-multiaz-strip" data-pptx-bounds="48 600 564 74">
+    <g id="p10-multiaz-bar" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 602 564 70" data-pptx-av-adj="val 16000" fill="#101E36" stroke="#10B981" stroke-width="1.3">
+      <path d="M 48 602 L 600.8 602 L 612 613.2 L 612 672 L 48 672 Z"/>
+    </g>
+    <use data-icon="tabler-outline/shield-check" x="66" y="623" width="26" height="26" fill="#10B981"/>
+    <text x="102" y="631" font-size="14" font-weight="bold" fill="#34D399">多可用区（Multi-AZ）部署准则</text>
+    <text x="102" y="655" font-size="13" fill="#CBD5E1">控制平面与工作节点均跨 AZ 分布；单可用区中断，集群仍可持续调度。</text>
   </g>
 
-  <g id="p10-external" data-pptx-bounds="660 280 560 380">
-    <rect x="660" y="280" width="560" height="380" fill="#111C30" stroke="#243350" stroke-width="1"/>
-    <text x="684" y="310" font-family="Consolas" font-size="12" letter-spacing="3" fill="#A78BFA">TOPOLOGY B</text>
-    <text x="684" y="336" font-size="20" font-weight="bold" fill="#E6EDF7">External etcd · 外置式</text>
-    <text x="684" y="358" font-size="13" fill="#8FA0B8">etcd 集群跑在专用主机上，控制平面主机只跑 apiserver 等</text>
-    <g id="p10-ext-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="730 372 90 78" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 730 411 L 749.5 372 L 800.5 372 L 820 411 L 800.5 450 L 749.5 450 Z"/>
-</g>
-    <g id="p10-ext-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="870 372 90 78" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 870 411 L 889.5 372 L 940.5 372 L 960 411 L 940.5 450 L 889.5 450 Z"/>
-</g>
-    <g id="p10-ext-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="1010 372 90 78" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 1010 411 L 1029.5 372 L 1080.5 372 L 1100 411 L 1080.5 450 L 1029.5 450 Z"/>
-</g>
-    <g id="p10-etcd-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="742 466 66 62" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 742 473.75 A 33 7.75 0 0 0 808 473.75 L 808 520.25 A 33 7.75 0 0 1 742 520.25 Z" stroke="none"/>
-<path d="M 742 473.75 A 33 7.75 0 0 1 808 473.75 A 33 7.75 0 0 1 742 473.75 Z" fill="#787689" stroke="none"/>
-<path d="M 808 473.75 A 33 7.75 0 0 1 742 473.75 A 33 7.75 0 0 1 808 473.75 L 808 520.25 A 33 7.75 0 0 1 742 520.25 L 742 473.75" fill="none"/>
-</g>
-    <g id="p10-etcd-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="882 466 66 62" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 882 473.75 A 33 7.75 0 0 0 948 473.75 L 948 520.25 A 33 7.75 0 0 1 882 520.25 Z" stroke="none"/>
-<path d="M 882 473.75 A 33 7.75 0 0 1 948 473.75 A 33 7.75 0 0 1 882 473.75 Z" fill="#787689" stroke="none"/>
-<path d="M 948 473.75 A 33 7.75 0 0 1 882 473.75 A 33 7.75 0 0 1 948 473.75 L 948 520.25 A 33 7.75 0 0 1 882 520.25 L 882 473.75" fill="none"/>
-</g>
-    <g id="p10-etcd-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="1022 466 66 62" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 1022 473.75 A 33 7.75 0 0 0 1088 473.75 L 1088 520.25 A 33 7.75 0 0 1 1022 520.25 Z" stroke="none"/>
-<path d="M 1022 473.75 A 33 7.75 0 0 1 1088 473.75 A 33 7.75 0 0 1 1022 473.75 Z" fill="#787689" stroke="none"/>
-<path d="M 1088 473.75 A 33 7.75 0 0 1 1022 473.75 A 33 7.75 0 0 1 1088 473.75 L 1088 520.25 A 33 7.75 0 0 1 1022 520.25 L 1022 473.75" fill="none"/>
-</g>
-    <text x="775" y="415" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">apiserver</text>
-    <text x="915" y="415" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">apiserver</text>
-    <text x="1055" y="415" text-anchor="middle" font-family="Consolas" font-size="11" fill="#38BDF8">apiserver</text>
-    <line x1="775" y1="450" x2="775" y2="466" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="915" y1="450" x2="915" y2="466" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.5"/>
-    <line x1="1055" y1="450" x2="1055" y2="466" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="775" y="548" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">etcd-1</text>
-    <text x="915" y="548" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">etcd-2</text>
-    <text x="1055" y="548" text-anchor="middle" font-family="Consolas" font-size="11" fill="#A78BFA">etcd-3</text>
-    <line x1="684" y1="560" x2="1196" y2="560" stroke="#243350" stroke-width="1"/>
-    <text x="684" y="590" font-size="14" fill="#34D399">+ 更好的故障隔离：apiserver 与 etcd 各自独立倒下</text>
-    <text x="684" y="618" font-size="14" fill="#F87171">− 需要更多硬件</text>
+  <!-- Right Top: Native Grouped Bar Chart (etcd Raft Quorum vs Fault Tolerance, 0.0 px calibrated) -->
+  <g id="raft-quorum-chart" data-pptx-bounds="634 142 598 446" data-pptx-replace-with="chart" data-pptx-fallback-sha256="588fc012654978d1a6390574184ba19b64401643f4d179f5d36f241288610e4e">
+    <metadata type="application/json">
+      {
+        "name": "raft-quorum-chart",
+        "x": 634,
+        "y": 144,
+        "width": 598,
+        "height": 442,
+        "type": "column",
+        "grouping": "clustered",
+        "title": {
+          "text": "etcd Raft 成员数 vs 法定人数与最大容错节点",
+          "font_size": 16,
+          "color": "#F1F5F9"
+        },
+        "categories": ["1 成员", "3 成员", "4 成员(偶)", "5 成员"],
+        "series": [
+          {
+            "name": "法定人数 Quorum",
+            "values": [1, 2, 3, 3]
+          },
+          {
+            "name": "最大容错节点",
+            "values": [0, 1, 1, 2],
+            "point_colors": ["#10B981", "#10B981", "#F59E0B", "#10B981"]
+          }
+        ],
+        "gap_width": 100,
+        "overlap": -20,
+        "plot_area": {
+          "x": 696,
+          "y": 244,
+          "width": 512,
+          "height": 272
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "bottom",
+            "visible": true
+          },
+          "value": {
+            "kind": "value",
+            "position": "left",
+            "visible": true,
+            "minimum": 0,
+            "maximum": 4,
+            "major_unit": 1,
+            "major_gridlines": true,
+            "cross_between": "between"
+          }
+        },
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0",
+          "font_size": 14,
+          "bold": true,
+          "color": "#F1F5F9"
+        },
+        "show_legend": true,
+        "legend_position": "top",
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "colors": ["#8B5CF6", "#10B981"],
+          "chart_area_fill": "#0D172B",
+          "plot_area_fill": "#0D172B",
+          "text_color": "#F1F5F9",
+          "axis_color": "#94A3B8",
+          "grid_color": "#1E3252",
+          "title_font_size": 16,
+          "axis_font_size": 13,
+          "legend_font_size": 13
+        }
+      }
+    </metadata>
+
+    <!-- Chart Frame Backdrop -->
+    <rect x="634" y="144" width="598" height="442" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.4"/>
+
+    <!-- Chart Title -->
+    <text x="656" y="176" font-size="16" font-weight="bold" fill="#F1F5F9">etcd Raft 成员数 vs 法定人数与最大容错节点</text>
+
+    <!-- Chart Legend -->
+    <rect x="656" y="196" width="14" height="14" rx="2" fill="#8B5CF6"/>
+    <text x="678" y="208" font-size="13" fill="#CBD5E1">法定人数 Quorum</text>
+    <rect x="816" y="196" width="14" height="14" rx="2" fill="#10B981"/>
+    <text x="838" y="208" font-size="13" fill="#CBD5E1">最大容错节点</text>
+
+    <!-- Plot Area -->
+    <g id="raft-quorum-chart-chartArea">
+      <!-- Horizontal Gridlines (y = 244, 312, 380, 448) -->
+      <line id="raft-quorum-chart-grid-4" x1="696" y1="244" x2="1208" y2="244" stroke="#1E3252" stroke-width="1"/>
+      <line id="raft-quorum-chart-grid-3" x1="696" y1="312" x2="1208" y2="312" stroke="#1E3252" stroke-width="1"/>
+      <line id="raft-quorum-chart-grid-2" x1="696" y1="380" x2="1208" y2="380" stroke="#1E3252" stroke-width="1"/>
+      <line id="raft-quorum-chart-grid-1" x1="696" y1="448" x2="1208" y2="448" stroke="#1E3252" stroke-width="1"/>
+
+      <!-- Y-Axis Tick Labels (0..4) -->
+      <text x="684" y="521" font-size="13" fill="#94A3B8" text-anchor="end">0</text>
+      <text x="684" y="453" font-size="13" fill="#94A3B8" text-anchor="end">1</text>
+      <text x="684" y="385" font-size="13" fill="#94A3B8" text-anchor="end">2</text>
+      <text x="684" y="317" font-size="13" fill="#94A3B8" text-anchor="end">3</text>
+      <text x="684" y="249" font-size="13" fill="#94A3B8" text-anchor="end">4</text>
+
+      <!-- Axes -->
+      <line id="raft-quorum-chart-axis-y" x1="696" y1="244" x2="696" y2="516" stroke="#94A3B8" stroke-width="1.5"/>
+      <line id="raft-quorum-chart-axis-x" x1="696" y1="516" x2="1208" y2="516" stroke="#94A3B8" stroke-width="1.5"/>
+
+      <!-- chart-plot-area: object=raft-quorum-chart | 696,244,1208,516 -->
+
+      <!-- Slot 0: 1 成员 (Quorum=1, FaultTol=0) -->
+      <rect x="716" y="448" width="40" height="68" fill="#8B5CF6"/>
+      <text x="736" y="438" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">1</text>
+      <text x="784" y="506" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">0</text>
+      <text x="760" y="544" font-size="13" fill="#CBD5E1" text-anchor="middle">1 成员</text>
+
+      <!-- Slot 1: 3 成员 (Quorum=2, FaultTol=1) -->
+      <rect x="844" y="380" width="40" height="136" fill="#8B5CF6"/>
+      <text x="864" y="370" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">2</text>
+      <rect x="892" y="448" width="40" height="68" fill="#10B981"/>
+      <text x="912" y="438" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">1</text>
+      <text x="888" y="544" font-size="13" fill="#CBD5E1" text-anchor="middle">3 成员</text>
+
+      <!-- Slot 2: 4 成员(偶) (Quorum=3, FaultTol=1 amber warning!) -->
+      <rect x="972" y="312" width="40" height="204" fill="#8B5CF6"/>
+      <text x="992" y="302" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">3</text>
+      <rect x="1020" y="448" width="40" height="68" fill="#F59E0B"/>
+      <text x="1040" y="438" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">1</text>
+      <text x="1016" y="544" font-size="13" fill="#CBD5E1" text-anchor="middle">4 成员(偶)</text>
+
+      <!-- Slot 3: 5 成员 (Quorum=3, FaultTol=2) -->
+      <rect x="1100" y="312" width="40" height="204" fill="#8B5CF6"/>
+      <text x="1120" y="302" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">3</text>
+      <rect x="1148" y="380" width="40" height="136" fill="#10B981"/>
+      <text x="1168" y="370" font-size="14" font-weight="bold" fill="#F1F5F9" text-anchor="middle">2</text>
+      <text x="1144" y="544" font-size="13" fill="#CBD5E1" text-anchor="middle">5 成员</text>
+    </g>
+  </g>
+
+  <!-- Right Bottom: Odd-Number Quorum Engineering Takeaway -->
+  <g id="raft-odd-takeaway" data-pptx-bounds="634 600 598 74">
+    <g id="p10-odd-bar" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="634 602 598 70" data-pptx-av-adj="val 16000" fill="#1E1829" stroke="#F59E0B" stroke-width="1.4">
+      <path d="M 634 602 L 1220.8 602 L 1232 613.2 L 1232 672 L 634 672 Z"/>
+    </g>
+    <use data-icon="tabler-outline/scale" x="652" y="623" width="26" height="26" fill="#F59E0B"/>
+    <text x="688" y="631" font-size="14" font-weight="bold" fill="#FBBF24">为何生产严守奇数（3 或 5）？</text>
+    <text x="688" y="655" font-size="13" fill="#CBD5E1">4 成员与 3 成员最大容错同为 1 台，却需 3 台法定确认，白增运维与写入成本。</text>
   </g>
 </svg>

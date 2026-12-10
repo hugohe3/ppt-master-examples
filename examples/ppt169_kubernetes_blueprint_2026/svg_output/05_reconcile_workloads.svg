@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
+
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">04 | DECLARATIVE RECONCILIATION &amp; WORKLOAD CONTROLLERS</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">05 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">声明式调和循环与工作负载控制器矩阵</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
+  </g>
+
+  <!-- Left 38%: Precision 3-Arc Reconciliation Loop -->
+  <g id="reconcile-loop-ring" data-pptx-bounds="48 144 448 408">
+    <!-- Subtle outer blueprint calibration ring -->
+    <circle cx="272" cy="336" r="154" fill="none" stroke="#1E3252" stroke-width="1" stroke-dasharray="4,4"/>
+
+    <!-- Three native blockArc segments -->
+    <g id="p05-arc-watch" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="136 200 272 272" data-pptx-av-adj1="val 16500000" data-pptx-av-adj2="val 1500000" data-pptx-av-adj3="val 24000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.8">
+      <path d="M 283.85 200.52 A 136 136 0 0 1 395.26 393.48 L 336.09 365.89 A 70.72 70.72 0 0 0 278.16 265.55 Z"/>
+    </g>
+    <g id="p05-arc-diff" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="136 200 272 272" data-pptx-av-adj1="val 2100000" data-pptx-av-adj2="val 8700000" data-pptx-av-adj3="val 24000" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.8">
+      <path d="M 383.4 414.01 A 136 136 0 0 1 160.6 414.01 L 214.07 376.56 A 70.72 70.72 0 0 0 329.93 376.56 Z"/>
+    </g>
+    <g id="p05-arc-act" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="136 200 272 272" data-pptx-av-adj1="val 9300000" data-pptx-av-adj2="val 15900000" data-pptx-av-adj3="val 24000" fill="#064E3B" stroke="#10B981" stroke-width="1.8">
+      <path d="M 148.74 393.48 A 136 136 0 0 1 260.15 200.52 L 265.84 265.55 A 70.72 70.72 0 0 0 207.91 365.89 Z"/>
+    </g>
+
+    <!-- Arc interior labels -->
+    <text x="368" y="286" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">WATCH</text>
+    <text x="368" y="306" font-size="12" fill="#E0F2FE" text-anchor="middle">监听事件</text>
+
+    <text x="272" y="438" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#A78BFA" text-anchor="middle">DIFF</text>
+    <text x="272" y="458" font-size="12" fill="#EDE9FE" text-anchor="middle">比对偏差</text>
+
+    <text x="176" y="286" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#34D399" text-anchor="middle">ACT</text>
+    <text x="176" y="306" font-size="12" fill="#D1FAE5" text-anchor="middle">驱动收敛</text>
+
+    <!-- Clockwise directional chevrons in the 3 arc gaps -->
+    <polygon points="398,402 387,399 392,410" fill="#38BDF8"/>
+    <polygon points="146,402 152,410 157,399" fill="#8B5CF6"/>
+    <polygon points="278,200 267,195 267,205" fill="#10B981"/>
+
+    <!-- Center Differential Gauge -->
+    <circle cx="272" cy="336" r="58" fill="#0D172B" stroke="#38BDF8" stroke-width="1.4"/>
+    <text x="272" y="324" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8" text-anchor="middle">spec</text>
+    <text x="272" y="344" font-size="14" font-weight="bold" fill="#F59E0B" text-anchor="middle">vs</text>
+    <text x="272" y="364" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#A78BFA" text-anchor="middle">status</text>
+
+    <!-- Outer Engineering Annotations -->
+    <text x="48" y="166" font-size="14" font-weight="bold" fill="#34D399">03 · 采取动作</text>
+    <text x="48" y="186" font-size="13" fill="#94A3B8">建 Pod / 改端点 / 标节点</text>
+
+    <text x="494" y="166" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="end">01 · 持续监听</text>
+    <text x="494" y="186" font-size="13" fill="#94A3B8" text-anchor="end">经 API Server 订阅对象流</text>
+
+    <text x="272" y="514" font-size="14" font-weight="bold" fill="#A78BFA" text-anchor="middle">02 · 持续比对期望状态（spec）与实际状态（status）</text>
+    <text x="272" y="536" font-size="13" fill="#94A3B8" text-anchor="middle">每轮动作结束后立刻重返 Watch，构成自愈闭环</text>
+  </g>
+
+  <!-- Left Bottom: Leader Election HA Guard -->
+  <g id="leader-election-guard" data-pptx-bounds="48 562 448 114">
+    <g id="p05-leader-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 564 448 110" data-pptx-av-adj="val 14000" fill="#0D172B" stroke="#10B981" stroke-width="1.4">
+      <path d="M 48 564 L 480.6 564 L 496 579.4 L 496 674 L 48 674 Z"/>
+    </g>
+    <use data-icon="tabler-outline/shield-check" x="66" y="596" width="32" height="32" fill="#10B981"/>
+    <text x="110" y="596" font-size="17" font-weight="bold" fill="#34D399">高可用守卫：Leader 选举单活</text>
+    <text x="110" y="624" font-size="14" fill="#CBD5E1">
+      <tspan x="110" dy="0">controller-manager 可部署多副本容灾，但通过</tspan>
+      <tspan x="110" dy="22">Leader 选举保证同一时刻仅 1 个活跃实例执行写操作。</tspan>
+    </text>
+  </g>
+
+  <!-- Right 60%: Native Semantic Comparison Table (Workload & Core Controllers) -->
+  <g id="workload-controllers-table" data-pptx-bounds="518 144 714 530" data-pptx-replace-with="table" data-pptx-fallback-sha256="0921b59593677a81c8389092128de53c5e3651745475e1c3a2e5adbdb297a346">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "workload-controllers-table",
+        "x": 518,
+        "y": 144,
+        "width": 714,
+        "height": 530,
+        "strict_grid": true,
+        "column_widths": [164, 186, 214, 150],
+        "row_heights": [50, 96, 96, 96, 96, 96],
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "font_size": 14,
+          "header_font_size": 14,
+          "header_fill": "#101E36",
+          "header_text": "#38BDF8",
+          "body_fill": "#0D172B",
+          "body_text": "#CBD5E1",
+          "band_row": true,
+          "band_fill": "#101E36",
+          "padding": {"left": 10, "right": 10, "top": 6, "bottom": 6},
+          "valign": "middle"
+        },
+        "defaults": {
+          "cell": {
+            "align": "l",
+            "borders": {
+              "top": {"style": "none"},
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#1E3252", "width": 1}
+            }
+          }
+        },
+        "columns": [
+          {"text": "控制器类型", "align": "l", "bold": true},
+          {"text": "核心管控目标", "align": "l", "bold": true},
+          {"text": "Pod 身份与替换语义", "align": "l", "bold": true},
+          {"text": "典型适用场景", "align": "l", "bold": true}
+        ],
+        "rows": [
+          [
+            {"text": "Deployment / ReplicaSet", "bold": true, "color": "#38BDF8"},
+            {"text": "维持无状态副本数并编排声明式滚动升级"},
+            {"text": "Pod 无固定身份，故障或升级均以新 UID 替换重建"},
+            {"text": "Web 前端、无状态 API 服务"}
+          ],
+          [
+            {"text": "StatefulSet", "bold": true, "color": "#A78BFA"},
+            {"text": "管理有状态副本拓扑、有序启停与持久卷"},
+            {"text": "配合 Headless Service 与独立 PVC 保留稳定域名"},
+            {"text": "数据库、分布式存储、队列"}
+          ],
+          [
+            {"text": "DaemonSet", "bold": true, "color": "#34D399"},
+            {"text": "确保每个匹配节点运行且仅运行一个 Pod"},
+            {"text": "随工作节点加入自动调度，节点移除自动清理"},
+            {"text": "日志采集、监控与 CNI 代理"}
+          ],
+          [
+            {"text": "Job", "bold": true, "color": "#FBBF24"},
+            {"text": "创建 Pod 驱动有限任务直至全部退出码 0"},
+            {"text": "执行失败按策略新建 Pod 重试，完成后不再重启"},
+            {"text": "离线批处理、数据迁移任务"}
+          ],
+          [
+            {"text": "Node / EndpointSlice / SA", "bold": true, "color": "#94A3B8"},
+            {"text": "处理节点故障、维护服务映射与默认凭证"},
+            {"text": "不直接创建业务 Pod，维系集群基础拓扑与权限"},
+            {"text": "节点自愈、服务发现与身份"}
+          ]
+        ]
+      }
+    </metadata>
+
+    <!-- Header & alternating bands -->
+    <rect x="518" y="144" width="714" height="50" fill="#101E36"/>
+    <rect x="518" y="194" width="714" height="96" fill="#0D172B"/>
+    <rect x="518" y="290" width="714" height="96" fill="#101E36"/>
+    <rect x="518" y="386" width="714" height="96" fill="#0D172B"/>
+    <rect x="518" y="482" width="714" height="96" fill="#101E36"/>
+    <rect x="518" y="578" width="714" height="96" fill="#0D172B"/>
+
+    <!-- Horizontal borders only -->
+    <g stroke="#1E3252" stroke-width="1">
+      <line x1="518" y1="194" x2="1232" y2="194"/>
+      <line x1="518" y1="290" x2="1232" y2="290"/>
+      <line x1="518" y1="386" x2="1232" y2="386"/>
+      <line x1="518" y1="482" x2="1232" y2="482"/>
+      <line x1="518" y1="578" x2="1232" y2="578"/>
+      <line x1="518" y1="674" x2="1232" y2="674"/>
+    </g>
+
+    <!-- Header text -->
+    <g font-size="14" font-weight="bold" fill="#38BDF8">
+      <text x="528" y="174">控制器类型</text>
+      <text x="692" y="174">核心管控目标</text>
+      <text x="878" y="174">Pod 身份与替换语义</text>
+      <text x="1092" y="174">典型适用场景</text>
+    </g>
+
+    <!-- Body text -->
+    <g font-size="14" fill="#CBD5E1">
+      <!-- Row 1 -->
+      <text x="528" y="236" font-weight="bold" fill="#38BDF8"><tspan x="528" dy="0">Deployment / </tspan><tspan x="528" dy="20">ReplicaSet</tspan></text>
+      <text x="692" y="236"><tspan x="692" dy="0">维持无状态副本数并</tspan><tspan x="692" dy="21">编排声明式滚动升级</tspan></text>
+      <text x="878" y="236"><tspan x="878" dy="0">Pod 无固定身份，故障或</tspan><tspan x="878" dy="21">升级均以新 UID 替换重建</tspan></text>
+      <text x="1092" y="236"><tspan x="1092" dy="0">Web 前端、无</tspan><tspan x="1092" dy="21">状态 API 服务</tspan></text>
+
+      <!-- Row 2 -->
+      <text x="528" y="343" font-weight="bold" fill="#A78BFA">StatefulSet</text>
+      <text x="692" y="332"><tspan x="692" dy="0">管理有状态副本拓扑、</tspan><tspan x="692" dy="21">有序启停与持久卷</tspan></text>
+      <text x="878" y="332"><tspan x="878" dy="0">配合 Headless Service 与</tspan><tspan x="878" dy="21">独立 PVC 保留稳定域名</tspan></text>
+      <text x="1092" y="332"><tspan x="1092" dy="0">数据库、分布</tspan><tspan x="1092" dy="21">式存储、队列</tspan></text>
+
+      <!-- Row 3 -->
+      <text x="528" y="439" font-weight="bold" fill="#34D399">DaemonSet</text>
+      <text x="692" y="428"><tspan x="692" dy="0">确保每个匹配节点运</tspan><tspan x="692" dy="21">行且仅运行一个 Pod</tspan></text>
+      <text x="878" y="428"><tspan x="878" dy="0">随工作节点加入自动调</tspan><tspan x="878" dy="21">度，节点移除自动清理</tspan></text>
+      <text x="1092" y="428"><tspan x="1092" dy="0">日志采集、监</tspan><tspan x="1092" dy="21">控与 CNI 代理</tspan></text>
+
+      <!-- Row 4 -->
+      <text x="528" y="535" font-weight="bold" fill="#FBBF24">Job</text>
+      <text x="692" y="524"><tspan x="692" dy="0">创建 Pod 驱动有限任</tspan><tspan x="692" dy="21">务直至全部退出码 0</tspan></text>
+      <text x="878" y="524"><tspan x="878" dy="0">执行失败按策略新建 Pod </tspan><tspan x="878" dy="21">重试，完成后不再重启</tspan></text>
+      <text x="1092" y="524"><tspan x="1092" dy="0">离线批处理、</tspan><tspan x="1092" dy="21">数据迁移任务</tspan></text>
+
+      <!-- Row 5 -->
+      <text x="528" y="618" font-weight="bold" fill="#94A3B8"><tspan x="528" dy="0">Node / </tspan><tspan x="528" dy="20">EndpointSlice / SA</tspan></text>
+      <text x="692" y="620"><tspan x="692" dy="0">处理节点故障、维护</tspan><tspan x="692" dy="21">服务映射与默认凭证</tspan></text>
+      <text x="878" y="620"><tspan x="878" dy="0">不直接创建业务 Pod，维</tspan><tspan x="878" dy="21">系集群基础拓扑与权限</tspan></text>
+      <text x="1092" y="620"><tspan x="1092" dy="0">节点自愈、服</tspan><tspan x="1092" dy="21">务发现与身份</tspan></text>
+    </g>
+  </g>
+</svg>

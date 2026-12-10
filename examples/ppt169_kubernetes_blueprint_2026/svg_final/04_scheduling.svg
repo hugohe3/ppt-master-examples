@@ -1,94 +1,245 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220" />
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A" />
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#13233D" stroke-width="1" />
+  <path id="blueprint-frame" data-pptx-role="decoration" d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708" fill="none" stroke="#1E3252" stroke-width="1" />
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">03 · SCHEDULING</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">04 / 13</text>
-  </g>
+  
+  <path id="sched-motion-rail" data-pptx-role="decoration" d="M154 161 H1096 M154 155 V167 M1096 155 V167" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="6,4" stroke-opacity="0.5" />
 
-  <g id="p4-title" data-pptx-bounds="60 84 1160 74">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">调度：先过滤，再打分</text>
-    <text x="60" y="150" font-size="16" fill="#8FA0B8">kube-scheduler 为每个还没有 nodeName 的 Pod 走一条两阶段流水线，结果只是一条绑定记录。</text>
-  </g>
-
-  <g id="p4-pipeline" data-pptx-bounds="60 176 1160 92">
-    <g id="p4-stage-filter" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="60 180 520 84" fill="#0F2A44" stroke="#38BDF8" stroke-width="1.5">
-<path d="M 60 180 L 538 180 L 580 222 L 538 264 L 60 264 Z" />
-</g>
-    <g id="p4-stage-score" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="596 180 520 84" data-pptx-av-adj="val 30000" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1.5">
-<path d="M 596 180 L 1090.8 180 L 1116 222 L 1090.8 264 L 596 264 L 621.2 222 Z" />
-</g>
-    <g id="p4-bind-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1136 196 84 52" fill="#38BDF8" stroke="none">
-<path d="M 1136 209 L 1194 209 L 1194 196 L 1220 222 L 1194 248 L 1194 235 L 1136 235 Z" />
-</g>
-    <text x="90" y="214" font-family="Consolas" font-size="12" letter-spacing="2" fill="#38BDF8">STAGE 1 · FILTERING</text>
-    <text x="90" y="242" font-size="20" font-weight="bold" fill="#E6EDF7">过滤 —— 哪些节点是可行的？</text>
-    <text x="640" y="214" font-family="Consolas" font-size="12" letter-spacing="2" fill="#A78BFA">STAGE 2 · SCORING</text>
-    <text x="640" y="242" font-size="20" font-weight="bold" fill="#E6EDF7">打分 —— 哪个可行节点最优？</text>
+  
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">03 | KUBE-SCHEDULER PIPELINE</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">04 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">调度流水线：先过滤、再打分，只把绑定写回 API</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2" />
   </g>
 
-  <g id="p4-filter-criteria" data-pptx-bounds="60 290 520 300">
-    <text x="60" y="312" font-size="14" font-weight="bold" fill="#C7D2E3">过滤依据</text>
-    <line x1="60" y1="324" x2="580" y2="324" stroke="#243350" stroke-width="1" />
-    <g id="p4-crit-1">
-      
-  <g transform="translate(60, 340) scale(0.09375)" fill="#38BDF8">
-    <path d="M200,48H56a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H200a8,8,0,0,0,8-8V56A8,8,0,0,0,200,48ZM152,152H104V104h48Z" opacity="0.2" />
-    <path d="M152,96H104a8,8,0,0,0-8,8v48a8,8,0,0,0,8,8h48a8,8,0,0,0,8-8V104A8,8,0,0,0,152,96Zm-8,48H112V112h32Zm88,0H216V112h16a8,8,0,0,0,0-16H216V56a16,16,0,0,0-16-16H160V24a8,8,0,0,0-16,0V40H112V24a8,8,0,0,0-16,0V40H56A16,16,0,0,0,40,56V96H24a8,8,0,0,0,0,16H40v32H24a8,8,0,0,0,0,16H40v40a16,16,0,0,0,16,16H96v16a8,8,0,0,0,16,0V216h32v16a8,8,0,0,0,16,0V216h40a16,16,0,0,0,16-16V160h16a8,8,0,0,0,0-16Zm-32,56H56V56H200v95.87s0,.09,0,.13,0,.09,0,.13V200Z" />
-  </g>
-      <text x="96" y="358" font-size="16" fill="#E6EDF7">资源请求 <tspan font-family="Consolas" font-size="13" fill="#8FA0B8">CPU / memory / GPU</tspan></text>
-    </g>
-    <g id="p4-crit-2">
-      
-  <g transform="translate(60, 384) scale(0.09375)" fill="#38BDF8">
-    <path d="M80,136a24,24,0,1,1-24-24A24,24,0,0,1,80,136Zm48-72a24,24,0,1,0,24,24A24,24,0,0,0,128,64Zm72,80a24,24,0,1,0,24,24A24,24,0,0,0,200,144Z" opacity="0.2" />
-    <path d="M64,105V40a8,8,0,0,0-16,0v65a32,32,0,0,0,0,62v49a8,8,0,0,0,16,0V167a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,56,152Zm80-95V40a8,8,0,0,0-16,0V57a32,32,0,0,0,0,62v97a8,8,0,0,0,16,0V119a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,128,104Zm104,64a32.06,32.06,0,0,0-24-31V40a8,8,0,0,0-16,0v97a32,32,0,0,0,0,62v17a8,8,0,0,0,16,0V199A32.06,32.06,0,0,0,232,168Zm-32,16a16,16,0,1,1,16-16A16,16,0,0,1,200,184Z" />
-  </g>
-      <text x="96" y="402" font-size="16" fill="#E6EDF7">硬件 / 软件 / 策略约束</text>
-    </g>
-    <g id="p4-crit-3">
-      
-  <g transform="translate(60, 428) scale(0.09375)" fill="#38BDF8">
-    <path d="M218.34,119.6,183.6,154.34a46.58,46.58,0,0,1-44.31,12.26c-.31.34-.62.67-.95,1L103.6,202.34A46.63,46.63,0,1,1,37.66,136.4L72.4,101.66A46.6,46.6,0,0,1,116.71,89.4c.31-.34.62-.67,1-1L152.4,53.66a46.63,46.63,0,0,1,65.94,65.94Z" opacity="0.2" />
-    <path d="M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,7.78,8.22H152a8,8,0,0,0,8-7.78A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z" />
-  </g>
-      <text x="96" y="446" font-size="16" fill="#E6EDF7">亲和与反亲和规则 <tspan font-family="Consolas" font-size="13" fill="#8FA0B8">affinity / anti-affinity</tspan></text>
-    </g>
-    <g id="p4-crit-4">
-      
-  <g transform="translate(60, 472) scale(0.09375)" fill="#38BDF8">
-    <path d="M216,56v56c0,96-88,120-88,120S40,208,40,112V56a8,8,0,0,1,8-8H208A8,8,0,0,1,216,56Z" opacity="0.2" />
-    <path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z" />
-  </g>
-      <text x="96" y="490" font-size="16" fill="#E6EDF7">污点与容忍 <tspan font-family="Consolas" font-size="13" fill="#8FA0B8">taints / tolerations</tspan></text>
-    </g>
-    <g id="p4-crit-5">
-      
-  <g transform="translate(60, 516) scale(0.09375)" fill="#38BDF8">
-    <path d="M64,112v32a8,8,0,0,1-8,8H24a8,8,0,0,1-8-8V112a8,8,0,0,1,8-8H56A8,8,0,0,1,64,112ZM208,40H160a8,8,0,0,0-8,8V96a8,8,0,0,0,8,8h48a8,8,0,0,0,8-8V48A8,8,0,0,0,208,40Zm0,112H160a8,8,0,0,0-8,8v48a8,8,0,0,0,8,8h48a8,8,0,0,0,8-8V160A8,8,0,0,0,208,152Z" opacity="0.2" />
-    <path d="M160,112h48a16,16,0,0,0,16-16V48a16,16,0,0,0-16-16H160a16,16,0,0,0-16,16V64H128a24,24,0,0,0-24,24v32H72v-8A16,16,0,0,0,56,96H24A16,16,0,0,0,8,112v32a16,16,0,0,0,16,16H56a16,16,0,0,0,16-16v-8h32v32a24,24,0,0,0,24,24h16v16a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V160a16,16,0,0,0-16-16H160a16,16,0,0,0-16,16v16H128a8,8,0,0,1-8-8V88a8,8,0,0,1,8-8h16V96A16,16,0,0,0,160,112ZM56,144H24V112H56v32Zm104,16h48v48H160Zm0-112h48V96H160Z" />
-  </g>
-      <text x="96" y="534" font-size="16" fill="#E6EDF7">拓扑分布、数据局部性、工作负载间干扰</text>
-    </g>
-    <text x="60" y="576" font-size="13" fill="#8FA0B8">任何一条不满足，节点就被淘汰，不进入打分。</text>
-  </g>
-
-  <g id="p4-scoring" data-pptx-bounds="596 290 624 300">
-    <text x="596" y="312" font-size="14" font-weight="bold" fill="#C7D2E3">打分与绑定</text>
-    <line x1="596" y1="324" x2="1220" y2="324" stroke="#243350" stroke-width="1" />
-    <text x="596" y="358" font-size="16" fill="#E6EDF7">对每个可行节点按同一组规则打分，取最高分者。</text>
-    <text fill="#E6EDF7" font-size="16" x="596" y="392">调度器随后做的只有一件事：把 binding 写回 API server。</text><text fill="#E6EDF7" font-size="16" x="596" y="418">真正拉起容器的是那个节点上的 kubelet —— 调度器不直接和节点对话。</text><rect x="596" y="450" width="624" height="120" rx="4" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1" />
+  
+  <g id="sched-pod-packet" data-pptx-bounds="236 142 172 38">
+    <rect x="238" y="144" width="168" height="34" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.6" />
     
-  <g transform="translate(616, 470) scale(0.109375)" fill="#A78BFA">
-    <path d="M215.46,216H40.54C27.92,216,20,202.79,26.13,192.09L113.59,40.22c6.3-11,22.52-11,28.82,0l87.46,151.87C236,202.79,228.08,216,215.46,216Z" opacity="0.2" />
-    <path d="M236.8,188.09,149.35,36.22h0a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM222.93,203.8a8.5,8.5,0,0,1-7.48,4.2H40.55a8.5,8.5,0,0,1-7.48-4.2,7.59,7.59,0,0,1,0-7.72L120.52,44.21a8.75,8.75,0,0,1,15,0l87.45,151.87A7.59,7.59,0,0,1,222.93,203.8ZM120,144V104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,180Z" />
+  <g transform="translate(248, 151) scale(0.833333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" />
+    <path d="M12 12l8 -4.5" />
+    <path d="M12 12l0 9" />
+    <path d="M12 12l-8 -4.5" />
   </g>
-    <text x="656" y="478" font-size="16" font-weight="bold" fill="#E6EDF7">一个 Pod 一生只被调度一次</text>
-    <text fill="#C7D2E3" font-size="14" x="656" y="504">失败的 Pod 不会被“重新调度”，而是由它的控制器</text><text fill="#C7D2E3" font-size="14" x="656" y="526">（Deployment / StatefulSet / Job）用一个新的 UID 创建替代 Pod，</text><text fill="#C7D2E3" font-size="14" x="656" y="548">再走一遍完整的过滤 → 打分流水线。</text></g>
+    <text x="276" y="166" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E0F2FE">PodSpec Watch</text>
+  </g>
 
-  <g id="p4-signpost" data-pptx-bounds="60 620 1160 40">
-    <line x1="60" y1="620" x2="1220" y2="620" stroke="#243350" stroke-width="1" />
-    <text x="60" y="648" font-size="14" fill="#8FA0B8">调度器决定“去哪”；接下来看控制器如何持续保证“数量与状态对”。</text>
+  
+  <g id="sched-input" data-pptx-bounds="48 194 214 348">
+    <g id="p04-hdr-0" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="48 198 212 46" data-pptx-av-adj="val 30000" fill="#1E293B" stroke="#94A3B8" stroke-width="1.2">
+      <path d="M 48 198 L 246.2 198 L 260 221 L 246.2 244 L 48 244 Z" />
+    </g>
+    <text x="64" y="227" font-size="17" font-weight="bold" fill="#F1F5F9">00 · 待调度 Pod</text>
+    <rect x="48" y="254" width="212" height="286" rx="4" fill="#0D172B" stroke="#1E3252" stroke-width="1.2" />
+    
+  <g transform="translate(132, 274) scale(1.83333)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" />
+    <path d="M12 12l8 -4.5" />
+    <path d="M12 12l0 9" />
+    <path d="M12 12l-8 -4.5" />
   </g>
+    <rect x="66" y="330" width="176" height="32" rx="4" fill="#101E36" stroke="#F59E0B" stroke-width="1" />
+    <text x="154" y="351" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FBBF24" text-anchor="middle">nodeName: ""</text>
+    <text fill="#CBD5E1" font-size="14" x="66" y="388">
+      <tspan>调度器通过 API Server</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="66" y="410"><tspan>持续 watch 尚未分配</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="66" y="432"><tspan>节点的 Pending Pod。</tspan>
+    </text><text x="66" y="468" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">CANDIDATE NODES (4)</text>
+    <rect x="66" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1" />
+    <text x="85" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N1</text>
+    <rect x="112" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1" />
+    <text x="131" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N2</text>
+    <rect x="158" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1" />
+    <text x="177" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N3</text>
+    <rect x="204" y="480" width="38" height="38" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1" />
+    <text x="223" y="504" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">N4</text>
+  </g>
+
+  
+  <g id="sched-filter" data-pptx-bounds="282 194 338 348">
+    <g id="p04-hdr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="282 198 336 46" data-pptx-av-adj="val 20000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.5">
+      <path d="M 282 198 L 608.8 198 L 618 221 L 608.8 244 L 282 244 L 291.2 221 Z" />
+    </g>
+    <text x="306" y="227" font-size="17" font-weight="bold" fill="#38BDF8">01 · Filtering（硬条件过滤）</text>
+    <rect x="282" y="254" width="336" height="286" rx="4" fill="#0D172B" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="300" y="282" font-size="15" font-weight="bold" fill="#F1F5F9">筛选可行节点：任一硬条件不满足即淘汰</text>
+
+    <g font-size="14" fill="#CBD5E1">
+      
+  <g transform="translate(300, 298) scale(0.75)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12" />
+    <path d="M9 9h6v6h-6l0 -6" />
+    <path d="M3 10h2" />
+    <path d="M3 14h2" />
+    <path d="M10 3v2" />
+    <path d="M14 3v2" />
+    <path d="M21 10h-2" />
+    <path d="M21 14h-2" />
+    <path d="M14 21v-2" />
+    <path d="M10 21v-2" />
+  </g>
+      <text x="326" y="313">资源请求：CPU / 内存 / GPU 容量校验</text>
+      
+  <g transform="translate(300, 328) scale(0.75)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+    <path d="M15 19l2 2l4 -4" />
+  </g>
+      <text x="326" y="343">硬件、软件与安全策略约束检查</text>
+      
+  <g transform="translate(300, 358) scale(0.75)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M6 4v4" />
+    <path d="M6 12v8" />
+    <path d="M10 16a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M12 4v10" />
+    <path d="M12 18v2" />
+    <path d="M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M18 4v1" />
+    <path d="M18 9v11" />
+  </g>
+      <text x="326" y="373">亲和与反亲和（Affinity / Anti-Affinity）</text>
+      
+  <g transform="translate(300, 388) scale(0.75)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+      <text x="326" y="403">污点与容忍（Taints &amp; Tolerations）</text>
+      
+  <g transform="translate(300, 418) scale(0.75)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M10 19a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M18 5a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M10 5a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M6 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M18 19a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M14 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M22 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0" />
+    <path d="M6 12h4" />
+    <path d="M14 12h4" />
+    <path d="M15 7l-2 3" />
+    <path d="M9 7l2 3" />
+    <path d="M11 14l-2 3" />
+    <path d="M13 14l2 3" />
+  </g>
+      <text x="326" y="433">拓扑分布、数据局部性与负载干扰</text>
+    </g>
+
+    
+    <line x1="300" y1="454" x2="600" y2="454" stroke="#1E3252" stroke-width="1" />
+    <text x="300" y="476" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">FEASIBLE SUBSET</text>
+    <rect x="300" y="488" width="66" height="34" rx="3" fill="#2A121C" stroke="#F43F5E" stroke-width="1" stroke-dasharray="3,2" />
+    <text x="333" y="510" font-family="Consolas, monospace" font-size="13" fill="#FB7185" text-anchor="middle" text-decoration="line-through">N1</text>
+    <rect x="378" y="488" width="66" height="34" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1.3" />
+    <text x="411" y="510" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399" text-anchor="middle">N2 OK</text>
+    <rect x="456" y="488" width="66" height="34" rx="3" fill="#064E3B" stroke="#10B981" stroke-width="1.3" />
+    <text x="489" y="510" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399" text-anchor="middle">N3 OK</text>
+    <rect x="534" y="488" width="66" height="34" rx="3" fill="#2A121C" stroke="#F43F5E" stroke-width="1" stroke-dasharray="3,2" />
+    <text x="567" y="510" font-family="Consolas, monospace" font-size="13" fill="#FB7185" text-anchor="middle" text-decoration="line-through">N4</text>
+  </g>
+
+  
+  <g id="sched-score" data-pptx-bounds="640 194 302 348">
+    <g id="p04-hdr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="640 198 300 46" data-pptx-av-adj="val 20000" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.5">
+      <path d="M 640 198 L 930.8 198 L 940 221 L 930.8 244 L 640 244 L 649.2 221 Z" />
+    </g>
+    <text x="664" y="227" font-size="17" font-weight="bold" fill="#A78BFA">02 · Scoring（打分择优）</text>
+    <rect x="640" y="254" width="300" height="286" rx="4" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.2" />
+    <text x="658" y="282" font-size="15" font-weight="bold" fill="#F1F5F9">对全部可行节点按统一规则排序</text>
+    <text fill="#CBD5E1" font-size="14" x="658" y="308">
+      <tspan>综合评估空闲资源余额、镜像本</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="658" y="330"><tspan>地性、拓扑均衡度与负载干扰，</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="658" y="352"><tspan>为可行节点计算综合得分并挑出</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="658" y="374"><tspan>最高分目标节点。</tspan>
+    </text><line x1="658" y1="398" x2="922" y2="398" stroke="#1E3252" stroke-width="1" />
+    <text x="658" y="422" font-family="Consolas, monospace" font-size="12" fill="#A78BFA">RANKED FEASIBLE NODES</text>
+
+    <text x="658" y="452" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399">N2</text>
+    <rect x="690" y="438" width="184" height="20" rx="3" fill="#10B981" />
+    <text x="882" y="453" font-size="13" font-weight="bold" fill="#34D399">最高</text>
+
+    <text x="658" y="492" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1">N3</text>
+    <rect x="690" y="478" width="124" height="20" rx="3" fill="#475569" />
+    <text x="822" y="493" font-size="13" fill="#94A3B8">次优</text>
+
+    <text x="658" y="526" font-size="13" fill="#94A3B8">选定胜出节点 N2，进入绑定写回</text>
+  </g>
+
+  
+  <g id="sched-bind" data-pptx-bounds="962 194 270 348">
+    <g id="p04-hdr-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="962 198 270 46" data-pptx-av-adj="val 22000" fill="#064E3B" stroke="#10B981" stroke-width="1.5">
+      <path d="M 962 198 L 1221.88 198 L 1232 221 L 1221.88 244 L 962 244 L 972.12 221 Z" />
+    </g>
+    <text x="986" y="227" font-size="17" font-weight="bold" fill="#34D399">03 · Binding 写回</text>
+    <rect x="962" y="254" width="270" height="286" rx="4" fill="#0D172B" stroke="#10B981" stroke-width="1.4" />
+
+    <rect x="980" y="274" width="234" height="62" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.2" />
+    
+  <g transform="translate(992, 291) scale(1.08333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M18.364 19.364a9 9 0 1 0 -12.728 0" />
+    <path d="M15.536 16.536a5 5 0 1 0 -7.072 0" />
+    <path d="M11 13a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  </g>
+    <text x="1028" y="300" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
+    <text x="1028" y="322" font-family="Consolas, monospace" font-size="12" fill="#E0F2FE">nodeName: "node-2"</text>
+
+    <line x1="1097" y1="336" x2="1097" y2="372" stroke="#10B981" stroke-width="1.8" stroke-dasharray="4,3" />
+    <text x="1108" y="359" font-family="Consolas, monospace" font-size="12" fill="#34D399">watch</text>
+
+    <rect x="980" y="374" width="234" height="62" rx="4" fill="#101E36" stroke="#10B981" stroke-width="1.2" />
+    
+  <g transform="translate(992, 391) scale(1.08333)" fill="none" stroke="#10B981" stroke-width="2">
+    <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2" />
+    <path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" />
+    <path d="M7 8l0 .01" />
+    <path d="M7 16l0 .01" />
+    <path d="M11 8h6" />
+    <path d="M11 16h6" />
+  </g>
+    <text x="1028" y="400" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#34D399">kubelet (node-2)</text>
+    <text x="1028" y="422" font-size="13" fill="#CBD5E1">感知绑定 → 拉起容器</text>
+
+    <text fill="#CBD5E1" font-size="14" x="980" y="462">
+      <tspan>调度器仅写回 Binding 对象，</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="980" y="484"><tspan>由目标节点 kubelet 独立</tspan>
+      </text><text fill="#CBD5E1" font-size="14" x="980" y="506"><tspan>拉取镜像并启动容器进程。</tspan>
+    </text></g>
+
+  
+  <g id="sched-invariant-1" data-pptx-bounds="48 560 582 114">
+    <g id="p04-inv-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 562 580 110" data-pptx-av-adj="val 14000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.3">
+      <path d="M 48 562 L 612.6 562 L 628 577.4 L 628 672 L 48 672 Z" />
+    </g>
+    
+  <g transform="translate(68, 594) scale(1.41667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M7 12l5 5l-1.5 1.5a3.536 3.536 0 1 1 -5 -5l1.5 -1.5" />
+    <path d="M17 12l-5 -5l1.5 -1.5a3.536 3.536 0 1 1 5 5l-1.5 1.5" />
+    <path d="M3 21l2.5 -2.5" />
+    <path d="M18.5 5.5l2.5 -2.5" />
+    <path d="M10 11l-2 2" />
+    <path d="M13 14l-2 2" />
+  </g>
+    <text x="116" y="596" font-size="18" font-weight="bold" fill="#38BDF8">架构铁律 1 · 调度器绝不直连工作节点</text>
+    <text fill="#CBD5E1" font-size="15" x="116" y="624">
+      <tspan>所有决策以 API 对象写入 etcd，再由节点侧 kubelet 异步消费；</tspan>
+      </text><text fill="#CBD5E1" font-size="15" x="116" y="648"><tspan>因此可安全替换或并行运行自定义调度器而不影响数据面。</tspan>
+    </text></g>
+
+  
+  <g id="sched-invariant-2" data-pptx-bounds="650 560 584 114">
+    <g id="p04-inv-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="652 562 580 110" data-pptx-av-adj="val 14000" fill="#0D172B" stroke="#F59E0B" stroke-width="1.3">
+      <path d="M 652 562 L 1216.6 562 L 1232 577.4 L 1232 672 L 652 672 Z" />
+    </g>
+    
+  <g transform="translate(672, 594) scale(1.41667)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" />
+    <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" />
+  </g>
+    <text x="720" y="596" font-size="18" font-weight="bold" fill="#FBBF24">架构铁律 2 · 每个 Pod 一生仅调度一次</text>
+    <text fill="#CBD5E1" font-size="15" x="720" y="624">
+      <tspan>失败的 Pod 永不原地重调度；Deployment / StatefulSet / Job</tspan>
+      </text><text fill="#CBD5E1" font-size="15" x="720" y="648"><tspan>会创建带全新 UID 的替代 Pod，重新走完过滤与打分流水线。</tspan>
+    </text></g>
 </svg>

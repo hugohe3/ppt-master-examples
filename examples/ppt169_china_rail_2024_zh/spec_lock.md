@@ -7,20 +7,20 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 来访的省交通运输部门代表团,熟悉交通运输统计口径,未系统读过《2024年铁道统计公报》
-- objective: 完整汇报 2024 年全国铁路的运输生产、建设、装备、路网与节能减排数据,使来访方能复述关键数值及其同比方向并说出每个数字的出处
-- core_message: 2024 年全国铁路客运创历史高位(43.12 亿人,+11.9%),货运总量稳中有升而周转量小幅回落,路网与装备继续扩张,能耗强度微升而主要污染物持续下降
+- audience: 来访的省交通运输部门代表团（处级与业务骨干），熟悉交通运输统计口径，尚未系统通读《2024年铁道统计公报》
+- objective: 完整准确汇报 2024 年全国铁路运输生产、投资建设、装备、路网、国际对照、绿色减排与科技安全监管数据，使来访方能复述核心数值及同比方向并清晰核对公报与世界银行口径出处
+- core_message: 2024 年全国铁路客运量跃升至 43.12 亿人（+11.9%）创历史新高，货运总量连涨六年（51.75 亿吨，+2.8%）而周转量小幅回落（-1.6%）且集装箱领涨，8,506 亿元投资托举营业里程扩至 16.2 万公里（高铁 4.8 万公里、电化率 76.2%），主要污染物六年大幅下降而单位能耗微升 1.3%
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: pyramid, briefing
-- mode_behavior: 开篇用 pyramid 把全年判断提到第二页,主体按 briefing 的等权板块推进,每个板块标题写成一句可复述的判断句,板块内先给数字再给结构,末页回到三条判断收束。
+- mode_behavior: 开篇采用 pyramid 将全年核心结论前置至封面与第 2 页总览，主体按 briefing 等权推进客运、货运、周转与班列、装备、路网、国际对照、绿色减排与科技安全监管各板块，每页标题写成可复述的判断句，板块内先总量后结构，末页回到三条可核对判断收束。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: data-journalism, swiss-minimal, photo-editorial
-- visual_style_behavior: 数据页由 data-journalism 负责多栏证据密度、边注与页底来源条,由 swiss-minimal 负责左对齐栅格、直角容器、发丝分隔线与大留白(容器一律直角,不用圆角卡片堆叠);现场页由 photo-editorial 负责整幅出血照片、压暗安静区承接文字、极小字号的边缘署名。白底高密度的数据页与深色低密度的现场页交替出现。
+- visual_style_behavior: 由 data-journalism 统领白底数据页的多栏证据密度、精准图表、边注与页底来源条；由 swiss-minimal 确立严谨左对齐建筑栅格、0px 直角边界、2px 铁轨基准线与 1px 发丝分隔线，全程禁用圆角卡片堆叠与装饰性投影；由 photo-editorial 统领纪实摄影页，采用干净锋利的画幅切分或整幅出血影调底板（杜绝生硬白边羽化），文字落于压暗安静区，并严格保留 CC 摄影师与协议署名。白底高密度数据版面与深色纪实影像版面交替形成清晰呼吸节奏。
 
 ## colors
 - background: #FFFFFF
@@ -42,16 +42,18 @@
 - title_family: SimHei, Arial, sans-serif
 - body_family: Microsoft YaHei, Arial, sans-serif
 - display_family: SimHei, Arial, sans-serif
+- kpi_family: SimHei, Arial, sans-serif
 - annotation_family: Microsoft YaHei, Arial, sans-serif
 - footnote_family: Microsoft YaHei, Arial, sans-serif
-- body: 24
-- title: 40
-- subtitle: 32
-- cover_title: 76
-- lead: 28
-- display: 64
+- body: 22
+- title: 38
+- subtitle: 28
+- lead: 24
+- cover_title: 68
+- display: 56
+- kpi: 44
 - annotation: 18
-- footnote: 15
+- footnote: 14
 
 ## icons
 - library: chunk-filled
@@ -60,11 +62,11 @@
 ## images
 - p01: images/fuxing_train.jpg | source=user | crop=adaptive
 - p04: images/beijing_south_station.jpg | source=user | crop=adaptive
-- p05: images/shanghai_hongqiao.jpg | source=user | crop=adaptive
+- p05: images/shanghai_hongqiao_plate.jpg | source=user | crop=adaptive
 - p09: images/fuxing_interior.jpg | source=user | crop=adaptive
-- p10: images/danyang_kunshan_bridge.jpg | source=user | crop=adaptive
-- p13: images/qinghai_tibet_railway.jpg | source=user | crop=adaptive
-- p15: images/fuxing_train_wash.jpg | source=user | crop=adaptive
+- p10: images/danyang_kunshan_bridge_plate.jpg | source=user | crop=adaptive
+- p12: images/qinghai_tibet_railway.jpg | source=user | crop=adaptive
+- p14: images/fuxing_train_closing.jpg | source=user | crop=adaptive
 
 ## page_visualizations
 - P03: chart/column_chart
@@ -74,7 +76,7 @@
 - P08: chart/area_chart
 - P09: table/record_table
 - P11: chart/line_chart
-- P13: chart/line_chart
+- P12: chart/line_chart
 
 ## page_rhythm
 - P01: anchor
@@ -90,8 +92,7 @@
 - P11: dense
 - P12: dense
 - P13: dense
-- P14: breathing
-- P15: anchor
+- P14: anchor
 
 ## pptx_structure
 - mode: flat
@@ -99,5 +100,5 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- 数字只用附件里的 (user)
-- 不要用 AI 生图代替真实照片 (user)
+- Zero AI image generation — use these authentic CC documentary photographs + image_treat.py semantic plates (user)
+- zero rounded SaaS card clutter (user)

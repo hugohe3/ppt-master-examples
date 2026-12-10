@@ -1,68 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">05 · WORKER NODE</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">06 / 13</text>
+  <!-- Worker Node dashed outer schematic envelope + CRI horizontal link -->
+  <path id="worker-node-envelope" data-pptx-role="decoration"
+        d="M36 204 H1244 V684 H36 Z M237 190 V216 M426 376 H450"
+        fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="6,4" stroke-opacity="0.6"/>
+
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#38BDF8" letter-spacing="1.5">05 | WORKER NODE INTERNALS</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">06 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">工作节点内部解剖：三大组件与标准接口契约</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p6-title" data-pptx-bounds="60 84 1160 74">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">每个工作节点上的三个组件</text>
-    <text x="60" y="150" font-size="16" fill="#8FA0B8">节点代理、Service 实现、容器运行时——三者并列，kubelet 是唯一和 API server 对话的那个。</text>
+  <!-- External Upstream Control Plane Link Bar -->
+  <g id="node-apiserver-bar" data-pptx-bounds="48 138 1184 54">
+    <rect x="48" y="140" width="1184" height="50" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.4"/>
+    <use data-icon="tabler-outline/broadcast" x="66" y="152" width="26" height="26" fill="#38BDF8"/>
+    <text x="104" y="171" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
+    <text x="252" y="171" font-size="15" fill="#E0F2FE">（控制平面唯一对接通道：节点内仅 kubelet 持续通过 HTTPS Watch PodSpec 并上报心跳与状态）</text>
   </g>
 
-  <g id="p6-node-outline" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="60 176 1160 470" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 6000" fill="none" stroke="#243350" stroke-width="1.5">
-<path d="M 60 176 L 1191.8 176 L 1220 204.2 L 1220 646 L 1220 646 L 88.2 646 L 60 617.8 L 60 176 Z"/>
-</g>
-  <g id="p6-node-label" data-pptx-bounds="80 186 400 30">
-    <use data-icon="phosphor-duotone/hard-drives" x="84" y="190" width="22" height="22" fill="#38BDF8"/>
-    <text x="114" y="207" font-family="Consolas" font-size="12" letter-spacing="3" fill="#38BDF8">WORKER NODE · ×N</text>
+  <!-- Pillar 1: kubelet -->
+  <g id="node-kubelet-bay" data-pptx-bounds="48 214 378 352">
+    <g id="p06-bay-kubelet" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 216 378 348" data-pptx-av-adj="val 8000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.6">
+      <path d="M 48 216 L 398.16 216 L 426 243.84 L 426 564 L 48 564 Z"/>
+    </g>
+    <use data-icon="tabler-outline/server-2" x="68" y="236" width="30" height="30" fill="#38BDF8"/>
+    <text x="110" y="252" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#38BDF8">01 | kubelet</text>
+    <text x="110" y="274" font-size="14" fill="#94A3B8">节点级常驻代理 · 唯一与 API Server 通信</text>
+    <line x1="68" y1="290" x2="404" y2="290" stroke="#1E3252" stroke-width="1"/>
+
+    <text x="68" y="318" font-size="15" fill="#CBD5E1"><tspan x="68" dy="0">• Watch 分配至本节点的 PodSpec，指挥</tspan><tspan x="80" dy="22">容器运行时拉起容器并持续回报状态</tspan><tspan x="68" dy="28">• 周期执行存活 / 就绪 / 启动健康探针</tspan></text>
+
+    <!-- restartPolicy Chips -->
+    <text x="68" y="406" font-family="Consolas, monospace" font-size="12" fill="#38BDF8">RESTART POLICY</text>
+    <rect x="68" y="416" width="96" height="30" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
+    <text x="116" y="436" font-family="Consolas, monospace" font-size="13" fill="#E0F2FE" text-anchor="middle">Always</text>
+    <rect x="174" y="416" width="112" height="30" rx="3" fill="#101E36" stroke="#F59E0B" stroke-width="1"/>
+    <text x="230" y="436" font-family="Consolas, monospace" font-size="13" fill="#FBBF24" text-anchor="middle">OnFailure</text>
+    <rect x="296" y="416" width="96" height="30" rx="3" fill="#101E36" stroke="#64748B" stroke-width="1"/>
+    <text x="344" y="436" font-family="Consolas, monospace" font-size="13" fill="#CBD5E1" text-anchor="middle">Never</text>
+
+    <!-- Lease Heartbeat Box -->
+    <rect x="68" y="468" width="336" height="76" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+    <use data-icon="tabler-outline/heartbeat" x="82" y="492" width="26" height="26" fill="#10B981"/>
+    <text x="118" y="498" font-size="15" font-weight="bold" fill="#34D399">Lease 轻量节点心跳</text>
+    <text x="118" y="522" font-size="13" fill="#CBD5E1"><tspan x="118" dy="0">在 kube-node-lease 命名空间更新</tspan><tspan x="118" dy="18">Lease 对象，低开销汇报节点存活</tspan></text>
   </g>
 
-  <g id="p6-kubelet" data-pptx-bounds="100 236 346 380">
-    <g id="p6-panel-kubelet" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="100 236 346 380" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 9000" fill="#111C30" stroke="#38BDF8" stroke-width="1">
-<path d="M 100 236 L 414.86 236 L 446 267.14 L 446 616 L 446 616 L 131.14 616 L 100 584.86 L 100 236 Z"/>
-</g>
-    <use data-icon="phosphor-duotone/heartbeat" x="124" y="256" width="36" height="36" fill="#38BDF8"/>
-    <text x="172" y="276" font-family="Consolas" font-size="18" font-weight="bold" fill="#E6EDF7">kubelet</text>
-    <text x="172" y="296" font-size="13" fill="#8FA0B8">节点级代理</text>
-    <line x1="124" y1="314" x2="422" y2="314" stroke="#243350" stroke-width="1"/>
-    <text x="124" y="342" font-size="14" fill="#C7D2E3">• 监听 API server 上调度到本节点的 Pod<tspan x="124" dy="26">• 拿到 PodSpec，指挥运行时起容器</tspan><tspan x="124" dy="26">• 用探针监督健康，回报节点与 Pod 状态</tspan><tspan x="124" dy="26">• 容器死了按 restartPolicy 重启：</tspan><tspan x="124" dy="22" font-family="Consolas" font-size="12" fill="#38BDF8">   Always / OnFailure / Never</tspan><tspan x="124" dy="26">• 通过 kube-node-lease 里的 Lease 心跳</tspan></text>
-    <text x="124" y="592" font-size="12" fill="#8FA0B8">持续调和：只要和期望不一致就动手</text>
+  <!-- Pillar 2: Container Runtime (CRI) -->
+  <g id="node-runtime-bay" data-pptx-bounds="450 214 380 352">
+    <g id="p06-bay-runtime" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="450 216 380 348" data-pptx-av-adj="val 8000" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.4">
+      <path d="M 450 216 L 802.16 216 L 830 243.84 L 830 564 L 450 564 Z"/>
+    </g>
+    <use data-icon="tabler-outline/plug-connected" x="470" y="236" width="30" height="30" fill="#A78BFA"/>
+    <text x="512" y="252" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#A78BFA">02 | Container Runtime</text>
+    <text x="512" y="274" font-size="14" fill="#94A3B8">容器运行时 · 经由 CRI 标准契约解耦</text>
+    <line x1="470" y1="290" x2="808" y2="290" stroke="#1E3252" stroke-width="1"/>
+
+    <text x="470" y="318" font-size="15" fill="#CBD5E1"><tspan x="470" dy="0">• 负责真正拉取镜像并运行容器进程</tspan><tspan x="470" dy="26">• CRI（Container Runtime Interface）</tspan><tspan x="482" dy="22">统一定义 kubelet 与运行时间的接口</tspan></text>
+
+    <!-- Supported Runtimes -->
+    <text x="470" y="406" font-family="Consolas, monospace" font-size="12" fill="#A78BFA">CRI-CONFORMANT RUNTIMES</text>
+    <rect x="470" y="416" width="164" height="40" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
+    <use data-icon="simple-icons/containerd" x="482" y="425" width="22" height="22" fill="#EDE9FE"/>
+    <text x="514" y="441" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#EDE9FE">containerd</text>
+
+    <rect x="646" y="416" width="162" height="40" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/box" x="668" y="425" width="22" height="22" fill="#A78BFA"/>
+    <text x="702" y="441" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#EDE9FE">CRI-O</text>
+
+    <!-- Docker v1.24 Boundary Note -->
+    <rect x="470" y="472" width="338" height="72" rx="4" fill="#1E1829" stroke="#F59E0B" stroke-width="1"/>
+    <use data-icon="simple-icons/docker" x="484" y="494" width="26" height="26" fill="#F59E0B"/>
+    <text x="520" y="498" font-size="14" font-weight="bold" fill="#FBBF24">v1.24 重要演进：移除 Docker 内置支持</text>
+    <text x="520" y="520" font-size="13" fill="#CBD5E1"><tspan x="520" dy="0">kubelet 面向 CRI 标准契约而非特定产品，</tspan><tspan x="520" dy="18">Docker Engine 不再作为内置运行时。</tspan></text>
   </g>
 
-  <g id="p6-proxy" data-pptx-bounds="467 236 346 380">
-    <g id="p6-panel-proxy" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="467 236 346 380" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 9000" fill="#111C30" stroke="#38BDF8" stroke-width="1">
-<path d="M 467 236 L 781.86 236 L 813 267.14 L 813 616 L 813 616 L 498.14 616 L 467 584.86 L 467 236 Z"/>
-</g>
-    <use data-icon="phosphor-duotone/network" x="491" y="256" width="36" height="36" fill="#38BDF8"/>
-    <text x="539" y="276" font-family="Consolas" font-size="18" font-weight="bold" fill="#E6EDF7">kube-proxy</text>
-    <text x="539" y="296" font-size="13" fill="#8FA0B8">节点级 Service 实现 · 可选</text>
-    <line x1="491" y1="314" x2="789" y2="314" stroke="#243350" stroke-width="1"/>
-    <text x="491" y="342" font-size="14" fill="#C7D2E3">• 维护网络规则：Service 虚拟 IP → Pod IP<tspan x="491" dy="26">• 四种后端：</tspan></text>
-    <text x="507" y="396" font-family="Consolas" font-size="12" fill="#38BDF8">iptables<tspan font-family="Microsoft YaHei" fill="#C7D2E3"> 默认，netfilter，CPU 开销低</tspan><tspan x="507" dy="22">IPVS</tspan><tspan font-family="Microsoft YaHei" fill="#C7D2E3"> 内核 L4 负载均衡，海量 Service 更佳</tspan><tspan x="507" dy="22">nftables</tspan><tspan font-family="Microsoft YaHei" fill="#C7D2E3"> 现代 netfilter，较新集群</tspan><tspan x="507" dy="22">userspace</tspan><tspan font-family="Microsoft YaHei" fill="#8FA0B8"> 旧实现，慢，已废弃</tspan></text>
-    <text x="491" y="500" font-size="14" fill="#C7D2E3">• Cilium、Calico-eBPF 等 CNI 插件<tspan x="491" dy="24">  可以整体替代 kube-proxy</tspan></text>
-    <text x="491" y="592" font-size="12" fill="#8FA0B8">它实现的是抽象，不是转发本身</text>
+  <!-- Pillar 3: kube-proxy & eBPF -->
+  <g id="node-proxy-bay" data-pptx-bounds="854 214 378 352">
+    <g id="p06-bay-proxy" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="854 216 378 348" data-pptx-av-adj="val 8000" fill="#0D172B" stroke="#10B981" stroke-width="1.4">
+      <path d="M 854 216 L 1204.16 216 L 1232 243.84 L 1232 564 L 854 564 Z"/>
+    </g>
+    <use data-icon="tabler-outline/route" x="874" y="236" width="30" height="30" fill="#10B981"/>
+    <text x="916" y="252" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#34D399">03 | kube-proxy</text>
+    <text x="916" y="274" font-size="14" fill="#94A3B8">可选 · 节点级 Service 虚拟 IP 转发</text>
+    <line x1="874" y1="290" x2="1210" y2="290" stroke="#1E3252" stroke-width="1"/>
+
+    <!-- Backends List -->
+    <text x="874" y="314" font-family="Consolas, monospace" font-size="12" fill="#34D399">DATA-PLANE BACKENDS</text>
+    <g font-size="14">
+      <rect x="874" y="324" width="336" height="30" rx="3" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+      <text x="886" y="344" font-family="Consolas, monospace" font-weight="bold" fill="#38BDF8">iptables</text>
+      <text x="984" y="344" fill="#CBD5E1">默认 · netfilter 规则，低 CPU</text>
+
+      <rect x="874" y="360" width="336" height="30" rx="3" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+      <text x="886" y="380" font-family="Consolas, monospace" font-weight="bold" fill="#34D399">IPVS</text>
+      <text x="984" y="380" fill="#CBD5E1">内核 L4 均衡，适合海量 Service</text>
+
+      <rect x="874" y="396" width="336" height="30" rx="3" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
+      <text x="886" y="416" font-family="Consolas, monospace" font-weight="bold" fill="#A78BFA">nftables</text>
+      <text x="984" y="416" fill="#CBD5E1">现代 netfilter 新一代框架</text>
+
+      <rect x="874" y="432" width="336" height="28" rx="3" fill="#1E1824" stroke="#475569" stroke-width="0.9" stroke-dasharray="3,2"/>
+      <text x="886" y="451" font-family="Consolas, monospace" fill="#94A3B8" text-decoration="line-through">userspace</text>
+      <text x="984" y="451" font-size="13" fill="#94A3B8">旧版用户态转发（性能慢，已废弃）</text>
+    </g>
+
+    <!-- eBPF Replacement Callout -->
+    <rect x="874" y="472" width="336" height="72" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+    <use data-icon="simple-icons/cilium" x="888" y="494" width="26" height="26" fill="#34D399"/>
+    <text x="924" y="498" font-size="14" font-weight="bold" fill="#D1FAE5">eBPF CNI 可完全替代 kube-proxy</text>
+    <text x="924" y="520" font-size="13" fill="#A7F3D0"><tspan x="924" dy="0">Cilium / Calico-eBPF 直接在内核挂载</tspan><tspan x="924" dy="18">eBPF 数据面完成 Service 路由转发。</tspan></text>
   </g>
 
-  <g id="p6-runtime" data-pptx-bounds="834 236 346 380">
-    <g id="p6-panel-runtime" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="834 236 346 380" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 9000" fill="#111C30" stroke="#38BDF8" stroke-width="1">
-<path d="M 834 236 L 1148.86 236 L 1180 267.14 L 1180 616 L 1180 616 L 865.14 616 L 834 584.86 L 834 236 Z"/>
-</g>
-    <use data-icon="phosphor-duotone/package" x="858" y="256" width="36" height="36" fill="#38BDF8"/>
-    <text x="906" y="276" font-family="Consolas" font-size="18" font-weight="bold" fill="#E6EDF7">container runtime</text>
-    <text x="906" y="296" font-size="13" fill="#8FA0B8">真正跑容器的组件</text>
-    <line x1="858" y1="314" x2="1156" y2="314" stroke="#243350" stroke-width="1"/>
-    <text x="858" y="342" font-size="14" fill="#C7D2E3">• CRI（Container Runtime Interface）<tspan x="858" dy="24">  标准化 kubelet 与运行时的契约</tspan><tspan x="858" dy="30">• 支持的运行时：</tspan></text>
-    <text x="874" y="426" font-family="Consolas" font-size="12" fill="#38BDF8">containerd<tspan x="874" dy="22">CRI-O</tspan><tspan x="874" dy="22" fill="#C7D2E3" font-family="Microsoft YaHei">任何 CRI 兼容实现</tspan></text>
-    <rect x="858" y="500" width="298" height="56" rx="4" fill="#1E1B3A" stroke="#A78BFA" stroke-width="1"/>
-    <text x="874" y="524" font-size="13" fill="#E6EDF7">Docker Engine 自 <tspan font-family="Consolas" fill="#A78BFA">v1.24</tspan> 起</text>
-    <text x="874" y="544" font-size="13" fill="#E6EDF7">不再作为内置运行时</text>
-    <text x="858" y="592" font-size="12" fill="#8FA0B8">kubelet 只认 CRI，不认具体实现</text>
-  </g>
+  <!-- Bottom Pod Sandbox Execution Strip -->
+  <g id="node-pod-strip" data-pptx-bounds="48 580 1184 94">
+    <g id="p06-pod-floor" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="48 582 1184 90" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 14000" fill="#101E36" stroke="#1E3252" stroke-width="1.4">
+      <path d="M 48 582 L 1219.4 582 L 1232 594.6 L 1232 672 L 1232 672 L 60.6 672 L 48 659.4 L 48 582 Z"/>
+    </g>
+    <text x="72" y="612" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">LOCAL POD SANDBOX LAYER</text>
+    <text x="72" y="646" font-size="15" fill="#CBD5E1">共享网络命名空间与存储卷的应用容器在此运行</text>
 
-  <g id="p6-signpost" data-pptx-bounds="60 660 1160 40">
-    <text x="60" y="686" font-size="14" fill="#8FA0B8">有了节点上的三件套，就可以看 Pod 在节点上从生到死的完整过程。</text>
+    <!-- 3 Running Pod Boxes -->
+    <rect x="468" y="598" width="236" height="58" rx="4" fill="#070D1A" stroke="#10B981" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/packages" x="480" y="614" width="24" height="24" fill="#10B981"/>
+    <text x="514" y="622" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399">Pod-A (Multi-Container)</text>
+    <text x="514" y="642" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">app + sidecar | netns</text>
+
+    <rect x="722" y="598" width="236" height="58" rx="4" fill="#070D1A" stroke="#38BDF8" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/box" x="734" y="614" width="24" height="24" fill="#38BDF8"/>
+    <text x="768" y="622" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E0F2FE">Pod-B (Web Replica)</text>
+    <text x="768" y="642" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">nginx | Service Endpoint</text>
+
+    <rect x="976" y="598" width="236" height="58" rx="4" fill="#070D1A" stroke="#8B5CF6" stroke-width="1.2"/>
+    <use data-icon="tabler-outline/activity" x="988" y="614" width="24" height="24" fill="#A78BFA"/>
+    <text x="1022" y="622" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#EDE9FE">Pod-C (Daemon Agent)</text>
+    <text x="1022" y="642" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">fluent-bit / node-exporter</text>
   </g>
 </svg>

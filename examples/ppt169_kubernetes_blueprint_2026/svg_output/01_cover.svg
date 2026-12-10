@@ -1,75 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="cover">
   <defs>
-    <radialGradient id="coverGlow" cx="0.72" cy="0.45" r="0.5">
-      <stop offset="0" stop-color="#1D4ED8" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#0B1220" stop-opacity="0"/>
+    <radialGradient id="coverAura" cx="0.5" cy="0.48" r="0.52">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#312E81" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070D1A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="plateTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#C4B5FD"/>
-      <stop offset="0.5" stop-color="#8B5CF6"/>
-      <stop offset="1" stop-color="#C4B5FD"/>
+    <linearGradient id="accentRuleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="65%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
-    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7DD3FC"/>
-      <stop offset="0.5" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#7DD3FC"/>
+    <linearGradient id="cpTopGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
     </linearGradient>
-    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#38BDF8" flood-opacity="0.5"/>
-    </filter>
-    <filter id="glowViolet" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#A78BFA" flood-opacity="0.45"/>
+    <linearGradient id="nodeTopGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <filter id="titleGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+      <feFlood flood-color="#38BDF8" flood-opacity="0.35" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
-  <rect id="cover-glow" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#coverGlow)"/>
 
-  <g id="cover-kicker" data-pptx-bounds="80 80 620 30">
-    <line x1="80" y1="95" x2="120" y2="95" stroke="#38BDF8" stroke-width="2"/>
-    <text x="132" y="100" font-family="Consolas" font-size="13" letter-spacing="3" fill="#8FA0B8">CLUSTER ARCHITECTURE · KUBERNETES.IO DOCS · 2026</text>
+  <!-- Native promoted background -->
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+
+  <!-- Subtle blueprint ambient aura behind isometric cluster -->
+  <ellipse id="cover-aura" data-pptx-role="decoration" cx="935" cy="360" rx="370" ry="290" fill="url(#coverAura)"/>
+
+  <!-- 40px precision engineering drafting grid -->
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+
+  <!-- Blueprint outer drafting border & corner registration crosshairs -->
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
+
+  <!-- Top-left blueprint drawing kicker -->
+  <g id="cover-kicker" data-pptx-bounds="56 44 620 40">
+    <line x1="56" y1="64" x2="96" y2="64" stroke="#38BDF8" stroke-width="2.5"/>
+    <circle cx="96" cy="64" r="3" fill="#38BDF8"/>
+    <text x="110" y="69" font-family="Consolas, monospace" font-size="15" fill="#38BDF8" letter-spacing="1.5">DWG-01 | CLUSTER ARCHITECTURE | KUBERNETES.IO</text>
   </g>
 
-  <g id="cover-title" data-pptx-bounds="80 200 600 300">
-    <text x="80" y="290" font-size="64" font-weight="bold" fill="#E6EDF7" filter="url(#glowCyan)">Kubernetes</text>
-    <text x="80" y="356" font-size="48" font-weight="bold" fill="#E6EDF7">集群架构拆解</text>
-    <line x1="80" y1="392" x2="360" y2="392" stroke="#38BDF8" stroke-width="2"/>
-    <text x="80" y="436" font-size="22" fill="#C7D2E3">两个平面、一条脊柱：<tspan x="80" dy="34">从控制平面到 Pod 的每一层组件与它们如何对话</tspan></text>
+  <!-- Main Title Block -->
+  <g id="cover-title-block" data-pptx-bounds="56 170 590 296">
+    <text x="56" y="246" font-size="56" font-weight="bold" fill="#F1F5F9" filter="url(#titleGlow)"><tspan x="56" dy="0">Kubernetes</tspan><tspan x="56" dy="72">集群架构蓝图</tspan></text>
+    <rect x="56" y="346" width="248" height="3" fill="url(#accentRuleGrad)"/>
+    <line x1="56" y1="340" x2="56" y2="355" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="304" y1="340" x2="304" y2="355" stroke="#10B981" stroke-width="1.5"/>
+    <text x="56" y="398" font-size="24" fill="#CBD5E1">
+      <tspan x="56" dy="0">两个平面、一条脊柱：</tspan>
+      <tspan x="56" dy="38">从控制平面到 Pod 的每一层组件与协作路径</tspan>
+    </text>
   </g>
 
-  <g id="cover-cluster" data-pptx-bounds="760 110 460 500">
-    <path d="M990 140 L1140 172 L1140 238 L990 270 L840 238 L840 172 Z" fill="url(#plateTop)" filter="url(#glowViolet)"/>
-    <polygon points="840,238 990,270 990,300 840,268" fill="#5B3FA8"/>
-    <polygon points="990,270 1140,238 1140,268 990,300" fill="#6D4CC7"/>
-    <text x="990" y="200" text-anchor="middle" font-family="Consolas" font-size="14" letter-spacing="2" fill="#0B1220" font-weight="bold">CONTROL PLANE</text>
-    <text x="990" y="222" text-anchor="middle" font-family="Consolas" font-size="12" fill="#1E1B3A">kube-apiserver · etcd · scheduler · cm</text>
+  <!-- Architectural Specification Badges (using snip1Rect Office presets) -->
+  <g id="cover-spec-badges" data-pptx-bounds="56 496 566 84">
+    <g id="p01-badge-cp" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="56 502 174 72" data-pptx-av-adj="val 18000" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.2">
+      <path d="M 56 502 L 217.04 502 L 230 514.96 L 230 574 L 56 574 Z"/>
+    </g>
+    <text x="72" y="528" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#A78BFA">CONTROL PLANE</text>
+    <text x="72" y="556" font-size="18" font-weight="bold" fill="#F1F5F9">5 大控制组件</text>
 
-    <line x1="990" y1="300" x2="870" y2="430" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5"/>
-    <line x1="990" y1="300" x2="990" y2="475" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5"/>
-    <line x1="990" y1="300" x2="1110" y2="430" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.5"/>
+    <g id="p01-badge-node" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="244 502 174 72" data-pptx-av-adj="val 18000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.2">
+      <path d="M 244 502 L 405.04 502 L 418 514.96 L 418 574 L 244 574 Z"/>
+    </g>
+    <text x="260" y="528" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">DATA PLANE</text>
+    <text x="260" y="556" font-size="18" font-weight="bold" fill="#F1F5F9">3 类节点组件</text>
 
-    <g id="cover-node-1">
-      <polygon points="870,430 925,457 870,484 815,457" fill="url(#cubeTop)"/>
-      <polygon points="815,457 870,484 870,554 815,527" fill="#0E6BA8"/>
-      <polygon points="870,484 925,457 925,527 870,554" fill="#1B8FD0"/>
-      <text x="870" y="588" text-anchor="middle" font-family="Consolas" font-size="12" fill="#8FA0B8">node-1</text>
+    <g id="p01-badge-spine" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="432 502 184 72" data-pptx-av-adj="val 18000" fill="#0D172B" stroke="#10B981" stroke-width="1.2">
+      <path d="M 432 502 L 603.04 502 L 616 514.96 L 616 574 L 432 574 Z"/>
     </g>
-    <g id="cover-node-2">
-      <polygon points="990,475 1045,502 990,529 935,502" fill="url(#cubeTop)"/>
-      <polygon points="935,502 990,529 990,599 935,572" fill="#0E6BA8"/>
-      <polygon points="990,529 1045,502 1045,572 990,599" fill="#1B8FD0"/>
-      <text x="990" y="606" text-anchor="middle" font-family="Consolas" font-size="12" fill="#8FA0B8">node-2</text>
-    </g>
-    <g id="cover-node-3">
-      <polygon points="1110,430 1165,457 1110,484 1055,457" fill="url(#cubeTop)"/>
-      <polygon points="1055,457 1110,484 1110,554 1055,527" fill="#0E6BA8"/>
-      <polygon points="1110,484 1165,457 1165,527 1110,554" fill="#1B8FD0"/>
-      <text x="1110" y="588" text-anchor="middle" font-family="Consolas" font-size="12" fill="#8FA0B8">node-3</text>
-    </g>
-    <text x="990" y="330" text-anchor="middle" font-family="Consolas" font-size="11" letter-spacing="2" fill="#38BDF8">WATCH / REPORT</text>
+    <text x="448" y="528" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399">API SPINE</text>
+    <text x="448" y="556" font-size="18" font-weight="bold" fill="#F1F5F9">唯一读写 etcd</text>
   </g>
 
-  <g id="cover-source" data-pptx-bounds="80 650 1140 30">
-    <text x="80" y="670" font-size="13" fill="#8FA0B8">资料来源：kubernetes.io 官方文档（Cluster Architecture / Components / Service / Pod Lifecycle / Persistent Volumes），2026-05 整理</text>
+  <!-- Right Isometric Control Plane Hexagonal Prism (Morph outgoing anchor -> P02) -->
+  <g id="cp-prism-hero" data-pptx-bounds="700 84 516 228">
+    <!-- Outer architectural reference hex wireframe -->
+    <polygon points="945,90 1136,144 1136,246 945,302 754,246 754,144"
+             fill="none" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="6,4" stroke-opacity="0.55"/>
+    <!-- Left front isometric skirt -->
+    <polygon points="776,222 945,268 945,302 776,256" fill="#5B21B6" stroke="#A78BFA" stroke-width="1"/>
+    <!-- Right front isometric skirt -->
+    <polygon points="945,268 1114,222 1114,256 945,302" fill="#4C1D95" stroke="#A78BFA" stroke-width="1"/>
+    <!-- Top hexagonal deck -->
+    <polygon points="945,104 1114,150 1114,222 945,268 776,222 776,150"
+             fill="url(#cpTopGrad)" stroke="#DDD6FE" stroke-width="1.5"/>
+    <!-- Inner subtle drafting inset line -->
+    <polygon points="945,114 1102,157 1102,215 945,258 788,215 788,157"
+             fill="none" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.28"/>
+    <!-- Kubernetes Brand Emblem -->
+    <use data-icon="simple-icons/kubernetes" x="923" y="122" width="44" height="44" fill="#FFFFFF"/>
+    <text x="945" y="196" font-family="Consolas, monospace" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">CONTROL PLANE</text>
+    <text x="945" y="222" font-family="Consolas, monospace" font-size="13" fill="#EDE9FE" text-anchor="middle">apiserver | etcd | scheduler | cm</text>
+    <!-- Blueprint side dimension ticks -->
+    <line x1="712" y1="150" x2="750" y2="150" stroke="#8B5CF6" stroke-width="1"/>
+    <line x1="712" y1="256" x2="750" y2="256" stroke="#8B5CF6" stroke-width="1"/>
+    <line x1="722" y1="150" x2="722" y2="256" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="1152" y="182" font-family="Consolas, monospace" font-size="12" fill="#A78BFA">L1</text>
+    <text x="1152" y="200" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">DECIDE</text>
+  </g>
+
+  <!-- Central API Spine Watch / Report Channels -->
+  <g id="cover-spine-beams" data-pptx-bounds="700 314 490 108">
+    <!-- Vertical trunk from Control Plane base -->
+    <line x1="945" y1="316" x2="945" y2="418" stroke="#38BDF8" stroke-width="2.2"/>
+    <!-- Diagonal fan-out to node-1 and node-3 -->
+    <line x1="945" y1="348" x2="770" y2="418" stroke="#38BDF8" stroke-width="1.6"/>
+    <line x1="945" y1="348" x2="1120" y2="418" stroke="#38BDF8" stroke-width="1.6"/>
+    <!-- Junction diamond -->
+    <polygon points="945,340 953,348 945,356 937,348" fill="#070D1A" stroke="#38BDF8" stroke-width="2"/>
+    <!-- Watch / Report label pill -->
+    <rect x="838" y="366" width="214" height="28" rx="4" fill="#0D172B" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="945" y="385" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8" text-anchor="middle" letter-spacing="1">WATCH / REPORT (HTTPS)</text>
+  </g>
+
+  <!-- Three Isometric Worker Node Cubes -->
+  <g id="cover-worker-nodes" data-pptx-bounds="680 426 530 202">
+    <!-- node-1 (left) -->
+    <polygon points="770,434 832,464 770,494 708,464" fill="url(#nodeTopGrad)" stroke="#7DD3FC" stroke-width="1.2"/>
+    <polygon points="708,464 770,494 770,554 708,524" fill="#0369A1" stroke="#38BDF8" stroke-width="1"/>
+    <polygon points="770,494 832,464 832,524 770,554" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <circle cx="758" cy="464" r="5" fill="#10B981"/>
+    <circle cx="782" cy="464" r="5" fill="#10B981"/>
+    <text x="770" y="578" font-family="Consolas, monospace" font-size="14" fill="#CBD5E1" text-anchor="middle">node-1</text>
+
+    <!-- node-2 (center-front, slightly lower for isometric depth) -->
+    <polygon points="945,464 1012,496 945,528 878,496" fill="url(#nodeTopGrad)" stroke="#BAE6FD" stroke-width="1.4"/>
+    <polygon points="878,496 945,528 945,592 878,560" fill="#0284C7" stroke="#38BDF8" stroke-width="1"/>
+    <polygon points="945,528 1012,496 1012,560 945,592" fill="#075985" stroke="#38BDF8" stroke-width="1"/>
+    <circle cx="930" cy="496" r="5.5" fill="#10B981"/>
+    <circle cx="945" cy="486" r="5.5" fill="#34D399"/>
+    <circle cx="960" cy="496" r="5.5" fill="#10B981"/>
+    <text x="945" y="616" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8" text-anchor="middle">node-2</text>
+
+    <!-- node-3 (right) -->
+    <polygon points="1120,434 1182,464 1120,494 1058,464" fill="url(#nodeTopGrad)" stroke="#7DD3FC" stroke-width="1.2"/>
+    <polygon points="1058,464 1120,494 1120,554 1058,524" fill="#0369A1" stroke="#38BDF8" stroke-width="1"/>
+    <polygon points="1120,494 1182,464 1182,524 1120,554" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1"/>
+    <circle cx="1108" cy="464" r="5" fill="#10B981"/>
+    <circle cx="1132" cy="464" r="5" fill="#F59E0B"/>
+    <text x="1120" y="578" font-family="Consolas, monospace" font-size="14" fill="#CBD5E1" text-anchor="middle">node-3</text>
+
+    <!-- Right-side blueprint layer code -->
+    <text x="1152" y="596" font-family="Consolas, monospace" font-size="12" fill="#38BDF8">L2</text>
+    <text x="1152" y="614" font-family="Consolas, monospace" font-size="12" fill="#94A3B8">EXEC</text>
+  </g>
+
+  <!-- Bottom Provenance Footer -->
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="56 646 1168 38">
+    <line x1="56" y1="648" x2="1224" y2="648" stroke="#1E3252" stroke-width="1"/>
+    <text x="56" y="672" font-size="13" fill="#94A3B8">资料来源：kubernetes.io 官方文档（Cluster Architecture / Components / Service / Pod Lifecycle / Persistent Volumes）</text>
+    <text x="1224" y="672" font-family="Consolas, monospace" font-size="13" fill="#38BDF8" text-anchor="end">SHEET 01 / 13 | REV 2.0</text>
   </g>
 </svg>

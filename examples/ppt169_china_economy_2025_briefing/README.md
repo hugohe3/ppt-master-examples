@@ -1,29 +1,17 @@
-# china_economy_2025_briefing
+# ppt169_china_economy_2025_briefing
 
-- Canvas format: ppt169 (1280×720)
-- Created: 20260904
-- Runtime: Default Generate (Strategist → Image_Generator → Executor), source-driven — the input is the National Bureau of Statistics communiqué on 2025 national economic and social development (official web page, converted with `source_to_md.py`); no topic research
-- Mode / visual style: briefing / data-journalism (a reader-led data briefing: GDP and growth, industry structure, demand contribution, population, employment and income, consumption, investment, foreign trade, energy, innovation, livelihood, key takeaways, sources)
-- Native objects: 10 native-ready charts in six types (column ×3, bar ×3, line, doughnut, pie, waterfall) and 3 native-ready tables, all activated in the second export; 7 preset shapes; 16 tabler-outline icons; hero numbers and progress bars in native geometry; no images by design (`image_usage: none`, reason recorded in the receipt)
-- Facts: every number on the slides is quoted from the communiqué in its written form; three fields the communiqué does not give show NO DATA; `notes/fidelity_check.md` traces ten randomly chosen numbers back to their source sentences
-- Typography: SimSun titles, Microsoft YaHei body, Times New Roman hero numbers, Arial data labels and table cells (lining figures; the first pass used Georgia, whose old-style figures were hard to read)
-- Speaker notes on every slide; 61 entrance animations across eight families and four Morph transitions (1→2, 2→3, 6→7, 16→17), none of them paired to a native chart or table
+- Canvas format: ppt169 (1280×720, 13 slides, Simplified Chinese `zh-CN`, `data`)
+- Updated: 2026-12-10
+- Source document: National Bureau of Statistics of China, *Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development* (released 2026-02-28), archived in `sources/`
+- Workflow: Default 3-stage pipeline (Strategist → Executor → Post-process & Export); zero AI image generation (100% native DrawingML vectors, charts, and tables)
+- Visual style: Warm-Parchment Statistical Communiqué (`#F4F1EA` warm paper ground, SimSun serif display headers, `#123B57` ink navy, `#C0392B` vermilion highlights, `#2E6F4E` positive pine accent, tabular lining numerals with thousand separators)
+- Native craft:
+  - 8 native PowerPoint charts (`data-pptx-replace-with="chart"`) + 2 native semantic tables (`P08` trade partners, `P10` demographic census)
+  - 30 synced `tabler-outline` vector icons
+  - Full-spectrum native PowerPoint motion (`animations.json`): 7 transition types (including 3 deterministic Morph transitions and 3 `page_curl` transitions), 5 entrance families, 4 emphasis types, 2 zero-collision `path_right` sweeps, 3 after-effect dims, and a Slide 13 interactive `trigger_shape` verification scope drawer
+  - Complete 13-slide Simplified Chinese speaker notes (`notes/total.md` + per-slide `.md`)
 
-## Directories
+## Exports
 
-- `svg_output/`: authored SVG slides (native-export source, with the chart/table markers and JSON payloads)
-- `svg_final/`: self-contained preview SVGs (rendered by the gallery viewer)
-- `icons/`: the tabler-outline icons the plan selected
-- `notes/`: speaker notes, plus `fidelity_check.md` (number-to-source audit)
-- `sources/`: the converted communiqué the deck was built from
-- `design_spec.md` / `spec_lock.md`: the confirmed plan and its lock
-- `animations.json`: transitions, Morph pairs, and per-object entrance choreography
-- `exports/`: exported PPTX — default shape-based export, plus a `_native_charts_tables` variant where the ten charts and three tables are PowerPoint chart and table objects
-
-## Regenerate the PPTX
-
-```bash
-python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --json
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --with-notes
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --with-notes --native-charts-and-tables
-```
+- `exports/ppt169_china_economy_2025_briefing.pptx` — shape-based native DrawingML export
+- `exports/ppt169_china_economy_2025_briefing_native_charts_tables.pptx` — editable native PowerPoint charts and tables export

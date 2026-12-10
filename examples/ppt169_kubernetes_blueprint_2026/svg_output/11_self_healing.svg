@@ -1,81 +1,216 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#13233D" stroke-width="1"/>
+  <path id="blueprint-frame" data-pptx-role="decoration"
+        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
+        fill="none" stroke="#1E3252" stroke-width="1"/>
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">10 · SELF-HEALING &amp; OBSERVABILITY</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">11 / 13</text>
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#10B981" letter-spacing="1.5">10 | SELF-HEALING THRESHOLDS, BOUNDARIES &amp; OBSERVABILITY</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">11 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">自愈机制、默认时限与不可恢复红线</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
-  <g id="p11-title" data-pptx-bounds="60 84 1160 60">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">自愈的边界：什么会自动恢复，什么不会</text>
+  <!-- Left Top: Native Horizontal Bar Chart (Documented Default Timing Thresholds, 0.0 px calibrated) -->
+  <g id="recovery-timers-chart" data-pptx-bounds="48 142 586 356" data-pptx-replace-with="chart" data-pptx-fallback-sha256="849d8ed8ea5409f9fd7c93ad365be43e2d151de217b6171870e977c021cbbe08">
+    <metadata type="application/json">
+      {
+        "name": "recovery-timers-chart",
+        "x": 48,
+        "y": 144,
+        "width": 586,
+        "height": 352,
+        "type": "bar",
+        "grouping": "clustered",
+        "title": {
+          "text": "Kubernetes 默认终止与自愈关键时限（单位：秒）",
+          "font_size": 16,
+          "color": "#F1F5F9"
+        },
+        "categories": ["优雅终止宽限", "崩溃退避上限", "节点驱逐超时", "退避健康重置"],
+        "series": [
+          {
+            "name": "默认时长（秒）",
+            "values": [30, 300, 300, 600],
+            "point_colors": ["#38BDF8", "#F59E0B", "#F43F5E", "#10B981"]
+          }
+        ],
+        "gap_width": 100,
+        "plot_area": {
+          "x": 216,
+          "y": 204,
+          "width": 360,
+          "height": 240
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "left",
+            "visible": true
+          },
+          "value": {
+            "kind": "value",
+            "position": "bottom",
+            "visible": true,
+            "minimum": 0,
+            "maximum": 600,
+            "major_unit": 150,
+            "major_gridlines": true,
+            "cross_between": "between"
+          }
+        },
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0\"s\"",
+          "font_size": 13,
+          "bold": true,
+          "color": "#F1F5F9"
+        },
+        "show_legend": false,
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "colors": ["#38BDF8"],
+          "chart_area_fill": "#0D172B",
+          "plot_area_fill": "#0D172B",
+          "text_color": "#F1F5F9",
+          "axis_color": "#94A3B8",
+          "grid_color": "#1E3252",
+          "title_font_size": 16,
+          "axis_font_size": 13
+        }
+      }
+    </metadata>
+
+    <!-- Chart Frame Backdrop -->
+    <rect x="48" y="144" width="586" height="352" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.4"/>
+    <text x="68" y="176" font-size="16" font-weight="bold" fill="#F1F5F9">Kubernetes 默认终止与自愈关键时限（单位：秒）</text>
+
+    <!-- Plot Area -->
+    <g id="recovery-timers-chart-chartArea">
+      <!-- Vertical Gridlines (x = 306, 396, 486, 576) -->
+      <line id="recovery-timers-chart-grid-150" x1="306" y1="204" x2="306" y2="444" stroke="#1E3252" stroke-width="1"/>
+      <line id="recovery-timers-chart-grid-300" x1="396" y1="204" x2="396" y2="444" stroke="#1E3252" stroke-width="1"/>
+      <line id="recovery-timers-chart-grid-450" x1="486" y1="204" x2="486" y2="444" stroke="#1E3252" stroke-width="1"/>
+      <line id="recovery-timers-chart-grid-600" x1="576" y1="204" x2="576" y2="444" stroke="#1E3252" stroke-width="1"/>
+
+      <!-- X-Axis Tick Labels (0..600) -->
+      <text x="216" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">0</text>
+      <text x="306" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">150</text>
+      <text x="396" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">300</text>
+      <text x="486" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">450</text>
+      <text x="576" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">600</text>
+
+      <!-- Axes -->
+      <line id="recovery-timers-chart-axis-y" x1="216" y1="204" x2="216" y2="444" stroke="#94A3B8" stroke-width="1.5"/>
+      <line id="recovery-timers-chart-axis-x" x1="216" y1="444" x2="576" y2="444" stroke="#94A3B8" stroke-width="1.5"/>
+
+      <!-- chart-plot-area: object=recovery-timers-chart | 216,204,576,444 -->
+
+      <!-- Bar 0: 优雅终止宽限 = 30s (w = 18) -->
+      <text x="204" y="239" font-size="13" fill="#CBD5E1" text-anchor="end">优雅终止宽限</text>
+      <rect x="216" y="219" width="18" height="30" fill="#38BDF8"/>
+      <text x="242" y="239" font-size="13" font-weight="bold" fill="#F1F5F9">30s</text>
+
+      <!-- Bar 1: 崩溃退避上限 = 300s (w = 180) -->
+      <text x="204" y="299" font-size="13" fill="#CBD5E1" text-anchor="end">崩溃退避上限</text>
+      <rect x="216" y="279" width="180" height="30" fill="#F59E0B"/>
+      <text x="404" y="299" font-size="13" font-weight="bold" fill="#F1F5F9">300s</text>
+
+      <!-- Bar 2: 节点驱逐超时 = 300s (w = 180) -->
+      <text x="204" y="359" font-size="13" fill="#CBD5E1" text-anchor="end">节点驱逐超时</text>
+      <rect x="216" y="339" width="180" height="30" fill="#F43F5E"/>
+      <text x="404" y="359" font-size="13" font-weight="bold" fill="#F1F5F9">300s</text>
+
+      <!-- Bar 3: 退避健康重置 = 600s (w = 360) -->
+      <text x="204" y="419" font-size="13" fill="#CBD5E1" text-anchor="end">退避健康重置</text>
+      <rect x="216" y="399" width="360" height="30" fill="#10B981"/>
+      <text x="584" y="419" font-size="13" font-weight="bold" fill="#F1F5F9">600s</text>
+    </g>
   </g>
 
-  <g id="p11-recovers" data-pptx-bounds="60 160 640 400">
-    <rect x="60" y="160" width="640" height="400" fill="#0F2F26" fill-opacity="0.55" stroke="#34D399" stroke-width="1"/>
-    <use data-icon="phosphor-duotone/first-aid" x="84" y="180" width="30" height="30" fill="#34D399"/>
-    <text x="126" y="202" font-size="20" font-weight="bold" fill="#E6EDF7">会自动恢复</text>
-    <line x1="84" y1="224" x2="676" y2="224" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
-    <g id="p11-rec-container">
-      <text x="84" y="256" font-size="15" font-weight="bold" fill="#E6EDF7">容器崩溃</text>
-      <text x="200" y="256" font-size="14" fill="#C7D2E3">→ kubelet 按 restartPolicy 重启，指数退避</text>
-      <text x="200" y="278" font-family="Consolas" font-size="12" fill="#34D399">100ms → 5min 上限，健康运行 10min 后重置</text>
-    </g>
-    <g id="p11-rec-pod">
-      <text x="84" y="326" font-size="15" font-weight="bold" fill="#E6EDF7">Pod 失败</text>
-      <text x="200" y="326" font-size="14" fill="#C7D2E3">→ 所属控制器（Deployment / ReplicaSet / StatefulSet）创建新 Pod</text>
-    </g>
-    <g id="p11-rec-node">
-      <text x="84" y="384" font-size="15" font-weight="bold" fill="#E6EDF7">节点失败</text>
-      <text x="200" y="384" font-size="14" fill="#C7D2E3">→ 节点控制器标记 NotReady；超过 pod-eviction-timeout</text>
-      <text x="200" y="406" font-size="14" fill="#C7D2E3">（默认 <tspan font-family="Consolas" fill="#34D399">5min</tspan>）后其上 Pod 被标记删除，控制器在其他节点重建</text>
-    </g>
-    <g id="p11-rec-balance">
-      <text x="84" y="456" font-size="15" font-weight="bold" fill="#E6EDF7">负载不均</text>
-      <text x="200" y="456" font-size="14" fill="#C7D2E3">→ kube-scheduler 把新 Pod 放到负载更低的节点</text>
-    </g>
-    <text x="84" y="528" font-size="13" fill="#8FA0B8">共同点：都有一个控制器在盯着，差距一出现就动手。</text>
+  <!-- Left Bottom: Signature Self-Healing Pod Replacement Trio (3 disjoint root groups for exit -> entrance motion!) -->
+  <g id="heal-pod-crashed" data-pptx-bounds="48 510 184 164">
+    <rect x="48" y="512" width="184" height="160" rx="6" fill="#2A121C" stroke="#F43F5E" stroke-width="1.6"/>
+    <text x="140" y="538" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FB7185" text-anchor="middle">FAILED POD (OLD)</text>
+    <use data-icon="tabler-outline/alert-triangle" x="122" y="550" width="36" height="36" fill="#F43F5E"/>
+    <text x="140" y="610" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: a19f</text>
+    <text x="140" y="634" font-size="13" fill="#FDA4AF" text-anchor="middle">节点故障 / 崩溃失败</text>
+    <text x="140" y="656" font-size="12" fill="#FB7185" text-anchor="middle">标记终止并摘除</text>
   </g>
 
-  <g id="p11-does-not" data-pptx-bounds="740 160 480 400">
-    <rect x="740" y="160" width="480" height="400" fill="#2A1418" fill-opacity="0.55" stroke="#F87171" stroke-width="1"/>
-    <use data-icon="phosphor-duotone/warning" x="764" y="180" width="30" height="30" fill="#F87171"/>
-    <text x="806" y="202" font-size="20" font-weight="bold" fill="#E6EDF7">不会自动恢复</text>
-    <line x1="764" y1="224" x2="1196" y2="224" stroke="#F87171" stroke-opacity="0.4" stroke-width="1"/>
-    <g id="p11-nr-etcd">
-      <use data-icon="phosphor-duotone/database" x="764" y="246" width="24" height="24" fill="#F87171"/>
-      <text x="800" y="264" font-size="15" font-weight="bold" fill="#E6EDF7">etcd 失去法定人数</text>
-      <text x="764" y="294" font-size="14" fill="#C7D2E3">集群状态随之丢失；只能从备份<tspan x="764" dy="22">手动恢复——这就是为什么备份是命脉。</tspan></text>
-    </g>
-    <g id="p11-nr-apiserver">
-      <use data-icon="phosphor-duotone/broadcast" x="764" y="366" width="24" height="24" fill="#F87171"/>
-      <text x="800" y="384" font-size="15" font-weight="bold" fill="#E6EDF7">API server 失联</text>
-      <text x="764" y="414" font-size="14" fill="#C7D2E3">无法再做任何新决策；已有工作负载<tspan x="764" dy="22">继续在各节点运行，直到 kubelet 的</tspan><tspan x="764" dy="22">watch 超时为止。</tspan></text>
-    </g>
-    <text x="764" y="528" font-size="13" fill="#8FA0B8">脊柱断了，循环就停了。</text>
+  <g id="heal-controller-bridge" data-pptx-bounds="242 510 198 164">
+    <rect x="242" y="512" width="198" height="160" rx="6" fill="#0B243E" stroke="#38BDF8" stroke-width="1.4"/>
+    <use data-icon="tabler-outline/refresh" x="325" y="530" width="32" height="32" fill="#38BDF8"/>
+    <text x="341" y="586" font-size="15" font-weight="bold" fill="#38BDF8" text-anchor="middle">控制器调和替换</text>
+    <text x="341" y="612" font-size="13" fill="#CBD5E1" text-anchor="middle">检测副本缺口 →</text>
+    <text x="341" y="634" font-size="13" fill="#CBD5E1" text-anchor="middle">新建 Pod 重新调度</text>
+    <text x="341" y="656" font-family="Consolas, monospace" font-size="11" fill="#7DD3FC" text-anchor="middle">watch | diff | act</text>
   </g>
 
-  <g id="p11-addons" data-pptx-bounds="60 580 1160 90">
-    <text x="60" y="598" font-size="13" font-weight="bold" fill="#C7D2E3">生产必备的可观测插件</text>
-    <g id="p11-addon-dns">
-      <use data-icon="phosphor-duotone/globe" x="60" y="616" width="24" height="24" fill="#38BDF8"/>
-      <text x="92" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">DNS <tspan font-size="12" font-weight="normal" fill="#F87171">必需</tspan></text>
-      <text x="92" y="648" font-family="Consolas" font-size="12" fill="#8FA0B8">CoreDNS</text>
+  <g id="heal-pod-replaced" data-pptx-bounds="450 510 184 164">
+    <rect x="450" y="512" width="184" height="160" rx="6" fill="#064E3B" stroke="#10B981" stroke-width="1.6"/>
+    <text x="542" y="538" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#34D399" text-anchor="middle">REPLACED POD (NEW)</text>
+    <use data-icon="tabler-outline/circle-check" x="524" y="550" width="36" height="36" fill="#10B981"/>
+    <text x="542" y="610" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: b74c</text>
+    <text x="542" y="634" font-size="13" fill="#A7F3D0" text-anchor="middle">全新 UID 健康上线</text>
+    <text x="542" y="656" font-size="12" fill="#34D399" text-anchor="middle">探针通过恢复服务</text>
+  </g>
+
+  <!-- Right Top: Auto-Recovery Domain -->
+  <g id="heal-auto-domain" data-pptx-bounds="654 142 578 228">
+    <g id="p11-auto-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="654 144 578 224" data-pptx-av-adj="val 9000" fill="#0D172B" stroke="#10B981" stroke-width="1.5">
+      <path d="M 654 144 L 1211.84 144 L 1232 164.16 L 1232 368 L 654 368 Z"/>
     </g>
-    <g id="p11-addon-metrics">
-      <use data-icon="phosphor-duotone/gauge" x="350" y="616" width="24" height="24" fill="#38BDF8"/>
-      <text x="382" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">指标</text>
-      <text x="382" y="648" font-family="Consolas" font-size="12" fill="#8FA0B8">metrics-server + Prometheus</text>
+    <use data-icon="tabler-outline/shield-check" x="672" y="160" width="24" height="24" fill="#10B981"/>
+    <text x="706" y="178" font-size="17" font-weight="bold" fill="#34D399">自动恢复域：控制器在线时的四类自愈动作</text>
+    <line x1="672" y1="194" x2="1212" y2="194" stroke="#1E3252" stroke-width="1"/>
+    <text x="672" y="220" font-size="14" fill="#CBD5E1"><tspan x="672" dy="0">• 容器崩溃 → kubelet 指数退避重启（10s → 5min，健康 10min 重置）</tspan><tspan x="672" dy="36">• Pod 失败 → Deployment / ReplicaSet / StatefulSet 创建新 UID 替代</tspan><tspan x="672" dy="36">• 节点宕机 → Node 控制器标为 NotReady，5min 超时后驱逐至他节点</tspan><tspan x="672" dy="36">• 负载不均 → kube-scheduler 将后续新建 Pod 优先调度到低负载节点</tspan></text>
+  </g>
+
+  <!-- Right Middle: Manual Recovery Redline -->
+  <g id="heal-manual-redline" data-pptx-bounds="654 382 578 168">
+    <g id="p11-redline-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="654 384 578 164" data-pptx-av-adj="val 11000" fill="#22111B" stroke="#F43F5E" stroke-width="1.6">
+      <path d="M 654 384 L 1213.96 384 L 1232 402.04 L 1232 548 L 654 548 Z"/>
     </g>
-    <g id="p11-addon-logs">
-      <use data-icon="phosphor-duotone/stack" x="640" y="616" width="24" height="24" fill="#38BDF8"/>
-      <text x="672" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">日志</text>
-      <text x="672" y="648" font-family="Consolas" font-size="12" fill="#8FA0B8">Fluent Bit / Fluentd → Loki · Elasticsearch · 云日志</text>
+    <use data-icon="tabler-outline/alert-triangle" x="672" y="400" width="24" height="24" fill="#F43F5E"/>
+    <text x="706" y="418" font-size="17" font-weight="bold" fill="#FB7185">非自愈红线：无法自动恢复的两类核心故障</text>
+    <line x1="672" y1="432" x2="1212" y2="432" stroke="#4C1D2E" stroke-width="1"/>
+    <text x="672" y="460" font-size="14" fill="#F1F5F9"><tspan font-weight="bold" fill="#FB7185">• etcd 丧失法定人数：</tspan>全量集群状态不可恢复，必须从快照备份手动还原</text>
+    <text x="672" y="494" font-size="14" fill="#F1F5F9"><tspan x="672" dy="0"><tspan font-weight="bold" fill="#FB7185">• API Server 失联：</tspan>无法作出任何新决策，存量负载暂续运行直至</tspan><tspan x="672" dy="22" fill="#FECDD3">  kubelet watch 超时——能否自愈取决于 API 观测闭环是否健在</tspan></text>
+  </g>
+
+  <!-- Right Bottom: Production Observability Stack -->
+  <g id="heal-observability-bar" data-pptx-bounds="654 562 578 112">
+    <g id="p11-obs-bar" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="654 564 578 108" data-pptx-av-adj="val 14000" fill="#101E36" stroke="#38BDF8" stroke-width="1.3">
+      <path d="M 654 564 L 1216.88 564 L 1232 579.12 L 1232 672 L 654 672 Z"/>
     </g>
-    <g id="p11-addon-dashboard">
-      <use data-icon="phosphor-duotone/eye" x="1000" y="616" width="24" height="24" fill="#8FA0B8"/>
-      <text x="1032" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">Dashboard <tspan font-size="12" font-weight="normal" fill="#8FA0B8">可选</tspan></text>
-      <text x="1032" y="648" font-size="12" fill="#8FA0B8">Web UI</text>
-    </g>
+    <text x="672" y="592" font-size="15" font-weight="bold" fill="#38BDF8">生产必备可观测性插件栈（Observability Addons）</text>
+
+    <rect x="672" y="608" width="126" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
+    <use data-icon="tabler-outline/network" x="682" y="621" width="20" height="20" fill="#38BDF8"/>
+    <text x="708" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">CoreDNS</text>
+    <text x="708" y="646" font-size="11" fill="#94A3B8">必选 DNS</text>
+
+    <rect x="808" y="608" width="142" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
+    <use data-icon="simple-icons/prometheus" x="818" y="621" width="20" height="20" fill="#F59E0B"/>
+    <text x="844" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">Prometheus</text>
+    <text x="844" y="646" font-size="11" fill="#94A3B8">+ metrics-server</text>
+
+    <rect x="960" y="608" width="132" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
+    <use data-icon="simple-icons/fluentbit" x="970" y="621" width="20" height="20" fill="#34D399"/>
+    <text x="996" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">Fluent Bit</text>
+    <text x="996" y="646" font-size="11" fill="#94A3B8">日志汇聚中心</text>
+
+    <rect x="1102" y="608" width="110" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
+    <use data-icon="tabler-outline/activity" x="1112" y="621" width="20" height="20" fill="#A78BFA"/>
+    <text x="1138" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">UI</text>
+    <text x="1138" y="646" font-size="11" fill="#94A3B8">可选面板</text>
   </g>
 </svg>

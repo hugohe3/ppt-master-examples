@@ -1,111 +1,249 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220" />
-  <path id="page-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" data-pptx-page-role="content">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A" />
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#13233D" stroke-width="1" />
+  <path id="blueprint-frame" data-pptx-role="decoration" d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708" fill="none" stroke="#1E3252" stroke-width="1" />
 
-  <g id="page-header" data-pptx-role="header" data-pptx-bounds="60 40 1160 26" font-family="Consolas" font-size="12" fill="#8FA0B8">
-    <text x="60" y="58" letter-spacing="3">10 · SELF-HEALING &amp; OBSERVABILITY</text>
-    <text x="1220" y="58" text-anchor="end" letter-spacing="2">11 / 13</text>
+  
+  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
+    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#10B981" letter-spacing="1.5">10 | SELF-HEALING THRESHOLDS, BOUNDARIES &amp; OBSERVABILITY</text>
+    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">11 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">自愈机制、默认时限与不可恢复红线</text>
+    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2" />
   </g>
 
-  <g id="p11-title" data-pptx-bounds="60 84 1160 60">
-    <text x="60" y="122" font-size="36" font-weight="bold" fill="#E6EDF7">自愈的边界：什么会自动恢复，什么不会</text>
-  </g>
+  
+  <g id="recovery-timers-chart" data-pptx-bounds="48 142 586 356" data-pptx-replace-with="chart" data-pptx-fallback-sha256="849d8ed8ea5409f9fd7c93ad365be43e2d151de217b6171870e977c021cbbe08">
+    <metadata type="application/json">
+      {
+        "name": "recovery-timers-chart",
+        "x": 48,
+        "y": 144,
+        "width": 586,
+        "height": 352,
+        "type": "bar",
+        "grouping": "clustered",
+        "title": {
+          "text": "Kubernetes 默认终止与自愈关键时限（单位：秒）",
+          "font_size": 16,
+          "color": "#F1F5F9"
+        },
+        "categories": ["优雅终止宽限", "崩溃退避上限", "节点驱逐超时", "退避健康重置"],
+        "series": [
+          {
+            "name": "默认时长（秒）",
+            "values": [30, 300, 300, 600],
+            "point_colors": ["#38BDF8", "#F59E0B", "#F43F5E", "#10B981"]
+          }
+        ],
+        "gap_width": 100,
+        "plot_area": {
+          "x": 216,
+          "y": 204,
+          "width": 360,
+          "height": 240
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "left",
+            "visible": true
+          },
+          "value": {
+            "kind": "value",
+            "position": "bottom",
+            "visible": true,
+            "minimum": 0,
+            "maximum": 600,
+            "major_unit": 150,
+            "major_gridlines": true,
+            "cross_between": "between"
+          }
+        },
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0\"s\"",
+          "font_size": 13,
+          "bold": true,
+          "color": "#F1F5F9"
+        },
+        "show_legend": false,
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "colors": ["#38BDF8"],
+          "chart_area_fill": "#0D172B",
+          "plot_area_fill": "#0D172B",
+          "text_color": "#F1F5F9",
+          "axis_color": "#94A3B8",
+          "grid_color": "#1E3252",
+          "title_font_size": 16,
+          "axis_font_size": 13
+        }
+      }
+    </metadata>
 
-  <g id="p11-recovers" data-pptx-bounds="60 160 640 400">
-    <rect x="60" y="160" width="640" height="400" fill="#0F2F26" fill-opacity="0.55" stroke="#34D399" stroke-width="1" />
     
-  <g transform="translate(84, 180) scale(0.117188)" fill="#34D399">
-    <path d="M224,104v48a8,8,0,0,1-8,8H160v56a8,8,0,0,1-8,8H104a8,8,0,0,1-8-8V160H40a8,8,0,0,1-8-8V104a8,8,0,0,1,8-8H96V40a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8V96h56A8,8,0,0,1,224,104Z" opacity="0.2" />
-    <path d="M216,88H168V40a16,16,0,0,0-16-16H104A16,16,0,0,0,88,40V88H40a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16H88v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V168h48a16,16,0,0,0,16-16V104A16,16,0,0,0,216,88Zm0,64H160a8,8,0,0,0-8,8v56H104V160a8,8,0,0,0-8-8H40V104H96a8,8,0,0,0,8-8V40h48V96a8,8,0,0,0,8,8h56Z" />
-  </g>
-    <text x="126" y="202" font-size="20" font-weight="bold" fill="#E6EDF7">会自动恢复</text>
-    <line x1="84" y1="224" x2="676" y2="224" stroke="#34D399" stroke-opacity="0.4" stroke-width="1" />
-    <g id="p11-rec-container">
-      <text x="84" y="256" font-size="15" font-weight="bold" fill="#E6EDF7">容器崩溃</text>
-      <text x="200" y="256" font-size="14" fill="#C7D2E3">→ kubelet 按 restartPolicy 重启，指数退避</text>
-      <text x="200" y="278" font-family="Consolas" font-size="12" fill="#34D399">100ms → 5min 上限，健康运行 10min 后重置</text>
-    </g>
-    <g id="p11-rec-pod">
-      <text x="84" y="326" font-size="15" font-weight="bold" fill="#E6EDF7">Pod 失败</text>
-      <text x="200" y="326" font-size="14" fill="#C7D2E3">→ 所属控制器（Deployment / ReplicaSet / StatefulSet）创建新 Pod</text>
-    </g>
-    <g id="p11-rec-node">
-      <text x="84" y="384" font-size="15" font-weight="bold" fill="#E6EDF7">节点失败</text>
-      <text x="200" y="384" font-size="14" fill="#C7D2E3">→ 节点控制器标记 NotReady；超过 pod-eviction-timeout</text>
-      <text x="200" y="406" font-size="14" fill="#C7D2E3">（默认 <tspan font-family="Consolas" fill="#34D399">5min</tspan>）后其上 Pod 被标记删除，控制器在其他节点重建</text>
-    </g>
-    <g id="p11-rec-balance">
-      <text x="84" y="456" font-size="15" font-weight="bold" fill="#E6EDF7">负载不均</text>
-      <text x="200" y="456" font-size="14" fill="#C7D2E3">→ kube-scheduler 把新 Pod 放到负载更低的节点</text>
-    </g>
-    <text x="84" y="528" font-size="13" fill="#8FA0B8">共同点：都有一个控制器在盯着，差距一出现就动手。</text>
-  </g>
+    <rect x="48" y="144" width="586" height="352" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.4" />
+    <text x="68" y="176" font-size="16" font-weight="bold" fill="#F1F5F9">Kubernetes 默认终止与自愈关键时限（单位：秒）</text>
 
-  <g id="p11-does-not" data-pptx-bounds="740 160 480 400">
-    <rect x="740" y="160" width="480" height="400" fill="#2A1418" fill-opacity="0.55" stroke="#F87171" stroke-width="1" />
     
-  <g transform="translate(764, 180) scale(0.117188)" fill="#F87171">
-    <path d="M215.46,216H40.54C27.92,216,20,202.79,26.13,192.09L113.59,40.22c6.3-11,22.52-11,28.82,0l87.46,151.87C236,202.79,228.08,216,215.46,216Z" opacity="0.2" />
-    <path d="M236.8,188.09,149.35,36.22h0a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM222.93,203.8a8.5,8.5,0,0,1-7.48,4.2H40.55a8.5,8.5,0,0,1-7.48-4.2,7.59,7.59,0,0,1,0-7.72L120.52,44.21a8.75,8.75,0,0,1,15,0l87.45,151.87A7.59,7.59,0,0,1,222.93,203.8ZM120,144V104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,180Z" />
-  </g>
-    <text x="806" y="202" font-size="20" font-weight="bold" fill="#E6EDF7">不会自动恢复</text>
-    <line x1="764" y1="224" x2="1196" y2="224" stroke="#F87171" stroke-opacity="0.4" stroke-width="1" />
-    <g id="p11-nr-etcd">
+    <g id="recovery-timers-chart-chartArea">
       
-  <g transform="translate(764, 246) scale(0.09375)" fill="#F87171">
-    <path d="M216,80c0,26.51-39.4,48-88,48S40,106.51,40,80s39.4-48,88-48S216,53.49,216,80Z" opacity="0.2" />
-    <path d="M128,24C74.17,24,32,48.6,32,80v96c0,31.4,42.17,56,96,56s96-24.6,96-56V80C224,48.6,181.83,24,128,24Zm80,104c0,9.62-7.88,19.43-21.61,26.92C170.93,163.35,150.19,168,128,168s-42.93-4.65-58.39-13.08C55.88,147.43,48,137.62,48,128V111.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64ZM69.61,53.08C85.07,44.65,105.81,40,128,40s42.93,4.65,58.39,13.08C200.12,60.57,208,70.38,208,80s-7.88,19.43-21.61,26.92C170.93,115.35,150.19,120,128,120s-42.93-4.65-58.39-13.08C55.88,99.43,48,89.62,48,80S55.88,60.57,69.61,53.08ZM186.39,202.92C170.93,211.35,150.19,216,128,216s-42.93-4.65-58.39-13.08C55.88,195.43,48,185.62,48,176V159.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64V176C208,185.62,200.12,195.43,186.39,202.92Z" />
-  </g>
-      <text x="800" y="264" font-size="15" font-weight="bold" fill="#E6EDF7">etcd 失去法定人数</text>
-      <text fill="#C7D2E3" font-size="14" x="764" y="294">集群状态随之丢失；只能从备份</text><text fill="#C7D2E3" font-size="14" x="764" y="316">手动恢复——这就是为什么备份是命脉。</text></g>
-    <g id="p11-nr-apiserver">
+      <line id="recovery-timers-chart-grid-150" x1="306" y1="204" x2="306" y2="444" stroke="#1E3252" stroke-width="1" />
+      <line id="recovery-timers-chart-grid-300" x1="396" y1="204" x2="396" y2="444" stroke="#1E3252" stroke-width="1" />
+      <line id="recovery-timers-chart-grid-450" x1="486" y1="204" x2="486" y2="444" stroke="#1E3252" stroke-width="1" />
+      <line id="recovery-timers-chart-grid-600" x1="576" y1="204" x2="576" y2="444" stroke="#1E3252" stroke-width="1" />
+
       
-  <g transform="translate(764, 366) scale(0.09375)" fill="#F87171">
-    <path d="M160,128a32,32,0,1,1-32-32A32,32,0,0,1,160,128Z" opacity="0.2" />
-    <path d="M128,88a40,40,0,1,0,40,40A40,40,0,0,0,128,88Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,152Zm73.71,7.14a80,80,0,0,1-14.08,22.2,8,8,0,0,1-11.92-10.67,63.95,63.95,0,0,0,0-85.33,8,8,0,1,1,11.92-10.67,80.08,80.08,0,0,1,14.08,84.47ZM69,103.09a64,64,0,0,0,11.26,67.58,8,8,0,0,1-11.92,10.67,79.93,79.93,0,0,1,0-106.67A8,8,0,1,1,80.29,85.34,63.77,63.77,0,0,0,69,103.09ZM248,128a119.58,119.58,0,0,1-34.29,84,8,8,0,1,1-11.42-11.2,103.9,103.9,0,0,0,0-145.56A8,8,0,1,1,213.71,44,119.58,119.58,0,0,1,248,128ZM53.71,200.78A8,8,0,1,1,42.29,212a119.87,119.87,0,0,1,0-168,8,8,0,1,1,11.42,11.2,103.9,103.9,0,0,0,0,145.56Z" />
-  </g>
-      <text x="800" y="384" font-size="15" font-weight="bold" fill="#E6EDF7">API server 失联</text>
-      <text fill="#C7D2E3" font-size="14" x="764" y="414">无法再做任何新决策；已有工作负载</text><text fill="#C7D2E3" font-size="14" x="764" y="436">继续在各节点运行，直到 kubelet 的</text><text fill="#C7D2E3" font-size="14" x="764" y="458">watch 超时为止。</text></g>
-    <text x="764" y="528" font-size="13" fill="#8FA0B8">脊柱断了，循环就停了。</text>
+      <text x="216" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">0</text>
+      <text x="306" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">150</text>
+      <text x="396" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">300</text>
+      <text x="486" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">450</text>
+      <text x="576" y="468" font-size="13" fill="#94A3B8" text-anchor="middle">600</text>
+
+      
+      <line id="recovery-timers-chart-axis-y" x1="216" y1="204" x2="216" y2="444" stroke="#94A3B8" stroke-width="1.5" />
+      <line id="recovery-timers-chart-axis-x" x1="216" y1="444" x2="576" y2="444" stroke="#94A3B8" stroke-width="1.5" />
+
+      
+
+      
+      <text x="204" y="239" font-size="13" fill="#CBD5E1" text-anchor="end">优雅终止宽限</text>
+      <rect x="216" y="219" width="18" height="30" fill="#38BDF8" />
+      <text x="242" y="239" font-size="13" font-weight="bold" fill="#F1F5F9">30s</text>
+
+      
+      <text x="204" y="299" font-size="13" fill="#CBD5E1" text-anchor="end">崩溃退避上限</text>
+      <rect x="216" y="279" width="180" height="30" fill="#F59E0B" />
+      <text x="404" y="299" font-size="13" font-weight="bold" fill="#F1F5F9">300s</text>
+
+      
+      <text x="204" y="359" font-size="13" fill="#CBD5E1" text-anchor="end">节点驱逐超时</text>
+      <rect x="216" y="339" width="180" height="30" fill="#F43F5E" />
+      <text x="404" y="359" font-size="13" font-weight="bold" fill="#F1F5F9">300s</text>
+
+      
+      <text x="204" y="419" font-size="13" fill="#CBD5E1" text-anchor="end">退避健康重置</text>
+      <rect x="216" y="399" width="360" height="30" fill="#10B981" />
+      <text x="584" y="419" font-size="13" font-weight="bold" fill="#F1F5F9">600s</text>
+    </g>
   </g>
 
-  <g id="p11-addons" data-pptx-bounds="60 580 1160 90">
-    <text x="60" y="598" font-size="13" font-weight="bold" fill="#C7D2E3">生产必备的可观测插件</text>
-    <g id="p11-addon-dns">
-      
-  <g transform="translate(60, 616) scale(0.09375)" fill="#38BDF8">
-    <path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2" />
-    <path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z" />
+  
+  <g id="heal-pod-crashed" data-pptx-bounds="48 510 184 164">
+    <rect x="48" y="512" width="184" height="160" rx="6" fill="#2A121C" stroke="#F43F5E" stroke-width="1.6" />
+    <text x="140" y="538" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FB7185" text-anchor="middle">FAILED POD (OLD)</text>
+    
+  <g transform="translate(122, 550) scale(1.5)" fill="none" stroke="#F43F5E" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
   </g>
-      <text x="92" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">DNS <tspan font-size="12" font-weight="normal" fill="#F87171">必需</tspan></text>
-      <text x="92" y="648" font-family="Consolas" font-size="12" fill="#8FA0B8">CoreDNS</text>
-    </g>
-    <g id="p11-addon-metrics">
-      
-  <g transform="translate(350, 616) scale(0.09375)" fill="#38BDF8">
-    <path d="M232,152v24a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V153.13C24,95.65,70.15,48.2,127.63,48A104,104,0,0,1,232,152Z" opacity="0.2" />
-    <path d="M207.06,72.67A111.24,111.24,0,0,0,128,40h-.4C66.07,40.21,16,91,16,153.13V176a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V152A111.25,111.25,0,0,0,207.06,72.67ZM224,176H119.71l54.76-75.3a8,8,0,0,0-12.94-9.42L99.92,176H32V153.13c0-3.08.15-6.12.43-9.13H56a8,8,0,0,0,0-16H35.27c10.32-38.86,44-68.24,84.73-71.66V80a8,8,0,0,0,16,0V56.33A96.14,96.14,0,0,1,221,128H200a8,8,0,0,0,0,16h23.67c.21,2.65.33,5.31.33,8Z" />
+    <text x="140" y="610" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: a19f</text>
+    <text x="140" y="634" font-size="13" fill="#FDA4AF" text-anchor="middle">节点故障 / 崩溃失败</text>
+    <text x="140" y="656" font-size="12" fill="#FB7185" text-anchor="middle">标记终止并摘除</text>
   </g>
-      <text x="382" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">指标</text>
-      <text x="382" y="648" font-family="Consolas" font-size="12" fill="#8FA0B8">metrics-server + Prometheus</text>
-    </g>
-    <g id="p11-addon-logs">
-      
-  <g transform="translate(640, 616) scale(0.09375)" fill="#38BDF8">
-    <path d="M224,80l-96,56L32,80l96-56Z" opacity="0.2" />
-    <path d="M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z" />
+
+  <g id="heal-controller-bridge" data-pptx-bounds="242 510 198 164">
+    <rect x="242" y="512" width="198" height="160" rx="6" fill="#0B243E" stroke="#38BDF8" stroke-width="1.4" />
+    
+  <g transform="translate(325, 530) scale(1.33333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" />
+    <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" />
   </g>
-      <text x="672" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">日志</text>
-      <text x="672" y="648" font-family="Consolas" font-size="12" fill="#8FA0B8">Fluent Bit / Fluentd → Loki · Elasticsearch · 云日志</text>
-    </g>
-    <g id="p11-addon-dashboard">
-      
-  <g transform="translate(1000, 616) scale(0.09375)" fill="#8FA0B8">
-    <path d="M128,56C48,56,16,128,16,128s32,72,112,72,112-72,112-72S208,56,128,56Zm0,112a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z" opacity="0.2" />
-    <path d="M247.31,124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57,61.26,162.88,48,128,48S61.43,61.26,36.34,86.35C17.51,105.18,9,124,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208s66.57-13.26,91.66-38.34c18.83-18.83,27.3-37.61,27.65-38.4A8,8,0,0,0,247.31,124.76ZM128,192c-30.78,0-57.67-11.19-79.93-33.25A133.47,133.47,0,0,1,25,128,133.33,133.33,0,0,1,48.07,97.25C70.33,75.19,97.22,64,128,64s57.67,11.19,79.93,33.25A133.46,133.46,0,0,1,231.05,128C223.84,141.46,192.43,192,128,192Zm0-112a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Z" />
+    <text x="341" y="586" font-size="15" font-weight="bold" fill="#38BDF8" text-anchor="middle">控制器调和替换</text>
+    <text x="341" y="612" font-size="13" fill="#CBD5E1" text-anchor="middle">检测副本缺口 →</text>
+    <text x="341" y="634" font-size="13" fill="#CBD5E1" text-anchor="middle">新建 Pod 重新调度</text>
+    <text x="341" y="656" font-family="Consolas, monospace" font-size="11" fill="#7DD3FC" text-anchor="middle">watch | diff | act</text>
   </g>
-      <text x="1032" y="628" font-size="14" font-weight="bold" fill="#E6EDF7">Dashboard <tspan font-size="12" font-weight="normal" fill="#8FA0B8">可选</tspan></text>
-      <text x="1032" y="648" font-size="12" fill="#8FA0B8">Web UI</text>
+
+  <g id="heal-pod-replaced" data-pptx-bounds="450 510 184 164">
+    <rect x="450" y="512" width="184" height="160" rx="6" fill="#064E3B" stroke="#10B981" stroke-width="1.6" />
+    <text x="542" y="538" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#34D399" text-anchor="middle">REPLACED POD (NEW)</text>
+    
+  <g transform="translate(524, 550) scale(1.5)" fill="none" stroke="#10B981" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+    <path d="M9 12l2 2l4 -4" />
+  </g>
+    <text x="542" y="610" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: b74c</text>
+    <text x="542" y="634" font-size="13" fill="#A7F3D0" text-anchor="middle">全新 UID 健康上线</text>
+    <text x="542" y="656" font-size="12" fill="#34D399" text-anchor="middle">探针通过恢复服务</text>
+  </g>
+
+  
+  <g id="heal-auto-domain" data-pptx-bounds="654 142 578 228">
+    <g id="p11-auto-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="654 144 578 224" data-pptx-av-adj="val 9000" fill="#0D172B" stroke="#10B981" stroke-width="1.5">
+      <path d="M 654 144 L 1211.84 144 L 1232 164.16 L 1232 368 L 654 368 Z" />
     </g>
+    
+  <g transform="translate(672, 160)" fill="none" stroke="#10B981" stroke-width="2">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+    <path d="M15 19l2 2l4 -4" />
+  </g>
+    <text x="706" y="178" font-size="17" font-weight="bold" fill="#34D399">自动恢复域：控制器在线时的四类自愈动作</text>
+    <line x1="672" y1="194" x2="1212" y2="194" stroke="#1E3252" stroke-width="1" />
+    <text fill="#CBD5E1" font-size="14" x="672" y="220">• 容器崩溃 → kubelet 指数退避重启（10s → 5min，健康 10min 重置）</text><text fill="#CBD5E1" font-size="14" x="672" y="256">• Pod 失败 → Deployment / ReplicaSet / StatefulSet 创建新 UID 替代</text><text fill="#CBD5E1" font-size="14" x="672" y="292">• 节点宕机 → Node 控制器标为 NotReady，5min 超时后驱逐至他节点</text><text fill="#CBD5E1" font-size="14" x="672" y="328">• 负载不均 → kube-scheduler 将后续新建 Pod 优先调度到低负载节点</text></g>
+
+  
+  <g id="heal-manual-redline" data-pptx-bounds="654 382 578 168">
+    <g id="p11-redline-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="654 384 578 164" data-pptx-av-adj="val 11000" fill="#22111B" stroke="#F43F5E" stroke-width="1.6">
+      <path d="M 654 384 L 1213.96 384 L 1232 402.04 L 1232 548 L 654 548 Z" />
+    </g>
+    
+  <g transform="translate(672, 400)" fill="none" stroke="#F43F5E" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="706" y="418" font-size="17" font-weight="bold" fill="#FB7185">非自愈红线：无法自动恢复的两类核心故障</text>
+    <line x1="672" y1="432" x2="1212" y2="432" stroke="#4C1D2E" stroke-width="1" />
+    <text x="672" y="460" font-size="14" fill="#F1F5F9"><tspan font-weight="bold" fill="#FB7185">• etcd 丧失法定人数：</tspan>全量集群状态不可恢复，必须从快照备份手动还原</text>
+    <text fill="#F1F5F9" font-size="14" x="672" y="494"><tspan><tspan font-weight="bold" fill="#FB7185">• API Server 失联：</tspan>无法作出任何新决策，存量负载暂续运行直至</tspan></text><text fill="#FECDD3" font-size="14" x="672" y="516">  kubelet watch 超时——能否自愈取决于 API 观测闭环是否健在</text></g>
+
+  
+  <g id="heal-observability-bar" data-pptx-bounds="654 562 578 112">
+    <g id="p11-obs-bar" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="654 564 578 108" data-pptx-av-adj="val 14000" fill="#101E36" stroke="#38BDF8" stroke-width="1.3">
+      <path d="M 654 564 L 1216.88 564 L 1232 579.12 L 1232 672 L 654 672 Z" />
+    </g>
+    <text x="672" y="592" font-size="15" font-weight="bold" fill="#38BDF8">生产必备可观测性插件栈（Observability Addons）</text>
+
+    <rect x="672" y="608" width="126" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1" />
+    
+  <g transform="translate(682, 621) scale(0.833333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0" />
+    <path d="M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6" />
+    <path d="M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6" />
+    <path d="M6 9h12" />
+    <path d="M3 20h7" />
+    <path d="M14 20h7" />
+    <path d="M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M12 15v3" />
+  </g>
+    <text x="708" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">CoreDNS</text>
+    <text x="708" y="646" font-size="11" fill="#94A3B8">必选 DNS</text>
+
+    <rect x="808" y="608" width="142" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1" />
+    
+  <g transform="translate(818, 621) scale(0.833333)" fill="#F59E0B">
+    <path d="M12 0C5.373 0 0 5.372 0 12c0 6.627 5.373 12 12 12s12-5.373 12-12c0-6.628-5.373-12-12-12zm0 22.46c-1.885 0-3.414-1.26-3.414-2.814h6.828c0 1.553-1.528 2.813-3.414 2.813zm5.64-3.745H6.36v-2.046h11.28v2.046zm-.04-3.098H6.391c-.037-.043-.075-.086-.111-.13-1.155-1.401-1.427-2.133-1.69-2.879-.005-.025 1.4.287 2.395.511 0 0 .513.119 1.262.255-.72-.843-1.147-1.915-1.147-3.01 0-2.406 1.845-4.508 1.18-6.207.648.053 1.34 1.367 1.387 3.422.689-.951.977-2.69.977-3.755 0-1.103.727-2.385 1.454-2.429-.648 1.069.168 1.984.894 4.256.272.854.237 2.29.447 3.201.07-1.892.395-4.652 1.595-5.605-.529 1.2.079 2.702.494 3.424.671 1.164 1.078 2.047 1.078 3.716a4.642 4.642 0 01-1.11 2.996c.792-.149 1.34-.283 1.34-.283l2.573-.502s-.374 1.538-1.81 3.019z" />
+  </g>
+    <text x="844" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">Prometheus</text>
+    <text x="844" y="646" font-size="11" fill="#94A3B8">+ metrics-server</text>
+
+    <rect x="960" y="608" width="132" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1" />
+    
+  <g transform="translate(970, 621) scale(0.833333)" fill="#34D399">
+    <path d="M0 4.02Zm.412-.503c-.038 0-.072 0-.102.01a.336.336 0 0 0-.087.035H.215a.325.325 0 0 0-.113.113.416.416 0 0 0-.053.1c-.008.021-.019.036-.023.067a.423.423 0 0 0-.015.071v-.01H.004v.018L0 3.936l.007-.023v.046L0 4.004v.015h.004l.003-.004v-.003a1.323 1.323 0 0 0 .095.472l.019.046v.007l.06.144.023.06.064.163a19.736 19.736 0 0 0 1.724 3.254L2 8.173l.023.038c.922 1.44 2.037 2.885 3.202 4.095l.037.04c.832.859 1.686 1.6 2.514 2.129a4 4 0 0 0 .37.216l.038.019-.026.019c-1.127 1.64-2.42 2.834-3.742 3.704C2.51 19.763.91 20.172.91 20.172s4.237 1.164 8.887-1.013c3.534-1.664 5.368-4.903 5.787-5.621l2.124-3.61c.333-.458.522-.647.54-.68.065-.065.538-.614 1.524-.946 1.46-.488 3.667-.783 4.188-.832a.113.113 0 0 0 .03-.132.076.076 0 0 0-.056-.05 4.177 4.177 0 0 0-.544-.037 9.234 9.234 0 0 0-1.399.068 18.39 18.39 0 0 0-1.383.204 29.78 29.78 0 0 0-1.066.204l-.053.012h-.023a3.493 3.493 0 0 1-.574.037 2.737 2.737 0 0 1-.473-.075 7.3 7.3 0 0 1-.465-.129 6.79 6.79 0 0 0-.484-.143 4.645 4.645 0 0 0-1.463-.152 2.797 2.797 0 0 0-.657.133l-.167.06a2.767 2.767 0 0 0-1.22.972c-.401.536-1.233 2.178-2.374 2.613l-.023-.023h.01a77.214 77.214 0 0 0-.9-.829l-.021-.015-.2-.189-.053-.042a60.73 60.73 0 0 0-2.307-2.014 28.411 28.411 0 0 0-1.504-1.13l-.227-.163a30.725 30.725 0 0 0-3.93-2.332c-.114-.064-.23-.102-.36-.166-.038-.016-.076-.038-.102-.038l.196.11-.079-.038h-.01V4.18a1.013 1.013 0 0 0-.054-.023l-.023-.015-.03-.015a1.01 1.01 0 0 1-.102-.05l-.072-.033a1.512 1.512 0 0 1-.098-.046c-.03-.01-.057-.022-.076-.022a1.296 1.296 0 0 0-.22-.08l-.007-.004-.015-.007h-.007l-.012-.004v-.004h-.022a.37.37 0 0 1-.038-.019l-.038-.018a.113.113 0 0 0-.034-.012h-.004l-.234-.094a2.854 2.854 0 0 0-.242-.087.601.601 0 0 0-.151-.03ZM0 3.891Zm.094.593.012.027Zm.012.03c.022.06.041.118.068.17zm.068.174.003.012zM16.757 8.3a.386.386 0 0 1 .113.015.386.386 0 0 1 .269.473.386.386 0 0 1-.473.264.386.386 0 0 1-.264-.468.386.386 0 0 1 .355-.284z" />
+  </g>
+    <text x="996" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">Fluent Bit</text>
+    <text x="996" y="646" font-size="11" fill="#94A3B8">日志汇聚中心</text>
+
+    <rect x="1102" y="608" width="110" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1" />
+    
+  <g transform="translate(1112, 621) scale(0.833333)" fill="none" stroke="#A78BFA" stroke-width="2">
+    <path d="M3 12h4l3 8l4 -16l3 8h4" />
+  </g>
+    <text x="1138" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">UI</text>
+    <text x="1138" y="646" font-size="11" fill="#94A3B8">可选面板</text>
   </g>
 </svg>
