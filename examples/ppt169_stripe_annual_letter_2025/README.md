@@ -2,23 +2,24 @@
 
 - Canvas format: ppt169 (1280×720, 10 slides, English `en-US`, `business`)
 - Created: 2026-12-10
-- Source document: [Stripe 2025 Annual Letter](https://stripe.com/annual-updates/2025) (published February 24, 2026; desktop PDF & web text converted via `source_to_md.py`)
-- Agent & models: authored by Antigravity (Claude Opus 5.5 High + Gemini 4 Neon XHigh); Default 3-stage route; zero AI image generation (pure native vector, charts & tables)
-- Mode / visual style: `pyramid` + `editorial` / `data-journalism` — alabaster paper field (`#F8F9FB`), deep slate ink (`#0A2540`), Stripe indigo (`#635BFF`), emerald growth (`#00A878`), hairline grids, Cambria serif headlines and hero numerals paired with Arial body copy, and two deep-navy anchor slides (cover and close)
+- Source document: [Stripe 2025 Annual Letter](https://stripe.com/annual-updates/2025) (published February 24, 2026; desktop PDF & web text converted via `source_to_md.py`, with official PDF chart figures verified directly from pages 2, 6, 7, and 10)
+- Agent & models: authored by Antigravity (Gemini 4 Neon XHigh); Default 3-stage route; zero AI image generation (100% pure native DrawingML vector craft, charts & tables)
+- Mode / visual style: `pyramid` + `modern-fintech-editorial` — crisp cool ice-mist paper (`#F6F9FC`) alternating with 3 deep midnight-navy dark architectural anchors (`#0A2540`: Cover P01, Stablecoin/Tempo Blueprint P06, Event Horizon Finale P10), Stripe indigo (`#635BFF`), vibrant cyan (`#00B8D9`), emerald (`#00A67E`), signal coral (`#E5484D`), clean sans-serif & monospace (`Arial` + `Consolas`) data typography, and architectural micro-grids
 - Native craft:
-  - 6 native PowerPoint charts (`data-pptx-replace-with="chart"`, verified 0.0 px error via `svg_position_calculator.py`): horizontal bar ×3 (market tier reach, 2025 acceleration signals, years to first international step), column ×2 (US retail bifurcation, US business loan divergence), and doughnut ×1 (~$400B stablecoin volume B2B share)
-  - 1 native semantic comparison table (`ppt-master.semantic-table.v2` on Slide 08: payments-optimization evidence across Gatwick Airport, FICO, Ro, Microsoft, BLIK, and Pix)
-  - 10 Office preset shapes (`parallelogram` ×3, `rightArrow` ×1, `round2SameRect` ×5, `wedgeRectCallout` ×1) and 23 `tabler-outline` icons (24-icon synced pool)
+  - 5 native PowerPoint charts (`data-pptx-replace-with="chart"`, verified at 0.0 px error via `svg_position_calculator.py`): horizontal bar ×4 (Stripe market penetration 90%/80%/25%; macro profit concentration & 46% AI GDP share; 2025 startup & developer acceleration signals vs. 12% prior norm; 8-benchmark multi-era international expansion lag from 27 yrs down to 4 yrs cascading to Day-1 Financial Accounts) and signed 10-decile column chart ×1 (exact Stripe Capital 2-year RCT deciles `-30` to `+211` pp with `+27 pp` average-effect reference line)
+  - 1 native semantic comparison table (`ppt-master.semantic-table.v2` on Slide 08: verified payments AI ROI across Gatwick Airport, FICO, Ro, Microsoft, BLIK, and Pix)
+  - 3 custom architectural diagrams: 3-tier Stablecoin & Tempo payment infrastructure blueprint (`P06`), 4-chevron AI-native build-to-revenue sandbox pipeline (`P04`), and 5-level Agentic Commerce autonomy spectrum with verbatim prompts & Open Protocol Highways stack (`P09`)
+  - 37 Office preset shapes across 9 families and 53 placements from 46 synced vector icons (`tabler-outline` + `simple-icons` real brand marks)
   - Full 10-slide English speaker notes (`notes/total.md` + per-slide `.md`)
-  - Custom `animations.json`: choreographed entrance groups across all 10 slides (chrome/backgrounds static; strict `with-previous` beat timing) + 9 deterministic cross-slide Morph pairs (`hero-volume` P01→P02, `stablecoin-handoff` P05→P06, and the advancing `chapter-indicator` across P03→P10)
+  - Custom `animations.json`: choreographed reading-path `with-previous` animations across all 10 slides (backgrounds/chrome static) + 7 deterministic cross-slide Morph pairs across 6 Morph transitions
 
 ## Directories
 
-- `svg_output/`: authored SVG slides (native-export source with chart/table markers and JSON payloads)
+- `svg_output/`: hand-authored SVG slides (native-export source with chart/table markers and JSON payloads)
 - `svg_final/`: self-contained preview SVGs (icons embedded; rendered by the gallery viewer)
-- `icons/`: project-local `tabler-outline` icons synced via `icon_sync.py`
-- `notes/`: full 10-slide speaker notes (`total.md` and per-slide split files)
-- `sources/`: authentic converted Markdown and conversion profiles from Stripe's 2025 Annual Letter
+- `icons/`: project-local synced icons (`tabler-outline` and `simple-icons`)
+- `notes/`: full 10-slide English speaker notes (`total.md` and per-slide split files)
+- `sources/`: converted Markdown and conversion profile from Stripe's 2025 Annual Letter
 - `design_spec.md` / `spec_lock.md`: confirmed Default-route design specification and execution lock
 - `animations.json`: page transitions, deterministic Morph pairs, and per-object animation choreography
 - `exports/`: dual native DrawingML PPTX deliverables:

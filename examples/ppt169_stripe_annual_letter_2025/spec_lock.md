@@ -2,65 +2,63 @@
 # Execution Lock
 
 ## canvas
-- viewBox: 0 0 1280 720
 - format: PPT 16:9
+- viewBox: 0 0 1280 720
 
 ## communication
 - primary_language: en-US
-- audience: Business leaders, founders, investors, and payments/fintech operators following the internet economy
-- objective: Recap the 2025 internet economy through Stripe's letter — scale first, then each force the letter names, closing on its permission argument — so the audience can cite the headline figures, explain each force with one piece of evidence, and restate the closing argument
-- core_message: In 2025 the sorting machine went into high gear: businesses on Stripe generated $1.9 trillion (+34%), new companies move faster and sell globally from day one, and the next gains come from better financial infrastructure — provided permission lets it be adopted
-- consumption_mode: balanced
+- audience: Technology executives, fintech founders, institutional investors, and payments/product leaders evaluating AI-era economic shifts and programmable financial infrastructure
+- objective: Translate Stripe's official 2025 Annual Letter into an authoritative executive data-journalism briefing so leaders recall Stripe's 2025 empirical signals and apply them to global checkout, embedded capital, AI payment optimization, and agentic readiness.
+- core_message: The market's sorting machine shifted into high gear in 2025: AI-native businesses launch global on day one, real-world stablecoin rails and AI payment engines deliver measurable growth, and open agentic protocols plus institutional reform will define the next decade.
+- consumption_mode: text
 
 ## mode
 - mode: custom
-- mode_references: pyramid
-- mode_behavior: Conclusion-first briefing in the letter's chapter order — every title states the finding, a one-line standfirst carries its strongest number, the body shows the letter's own evidence; open with scale, walk the chapters as one argument about acceleration, resolve on the permission claim; contextualize figures only with comparisons the letter makes.
+- mode_references: pyramid, narrative
+- mode_behavior: Open every analytical slide conclusion-first with assertion headlines, contextualized empirical evidence, and explicit source attribution, while guiding the ten-slide deck across an escalating macro-to-frontier narrative arc from 2025 platform scale and concentration through startup velocity, global-by-default speed, stablecoins/Tempo, embedded capital, AI payment ROI, and agentic protocols to the Event Horizon finale.
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: editorial, data-journalism
-- visual_style_behavior: Economist-meets-Stripe financial long-read — alabaster paper field and deep-slate ink; a running chapter rail across the top of chapter pages with an indigo indicator that advances chapter by chapter; Cambria serif assertion headlines and hero numerals against a clean Arial body; charts as the page spine on hairline grids with direct labels; KPI stacks separated by hairline rules, white panels only where a group must own its content; indigo for focus, emerald for growth, red only for decline; deep-navy anchor fields for cover and close; flat, no glow, no decorative shadow; muted source line on every data page.
+- visual_style_references: data-journalism, dark-tech
+- visual_style_behavior: Stripe modern financial editorial system combining cool ice-mist publication spreads, architectural hairline micro-grids, pure-white elevated data panels, and meaning-coded charts and tables on light pages with three deep Midnight Navy architectural anchor slides (P01, P06, P10) defined by subtle diagonal sorting-rail geometry and luminous indigo-to-cyan technical lines. Favor hairline framing and spatial precision over heavy drop-shadowed cards, encoding meaning strictly through color roles.
 
 ## colors
-- background: #F8F9FB
-- secondary_bg: #FFFFFF
-- primary: #0A2540
-- accent: #635BFF
-- secondary_accent: #00A878
+- background: #F6F9FC
+- secondary_bg: #0A2540
+- surface: #FFFFFF
+- dark_surface: #112F4E
+- primary: #635BFF
+- accent: #00B8D9
+- secondary_accent: #00A67E
+- warning: #F59E0B
+- negative: #E5484D
 - body_text: #0A2540
 - secondary_text: #425466
-- divider: #CBD5E1
-- grid: #E2E8F0
-- negative: #DF1B41
-- series_alt: #B9B5FF
-- navy_text_muted: #ADBDCC
-- positive_text: #007A5A
+- on_dark_text: #F0F5FA
+- on_dark_muted: #9FB3C8
+- divider: #D8E2EC
+- grid: #E8EEF5
 
 ## typography
 - font_family: Arial, sans-serif
-- title_family: Cambria, serif
+- title_family: Arial, sans-serif
 - body_family: Arial, sans-serif
-- display_family: Cambria, serif
-- hero_number_family: Cambria, serif
-- kpi_hero_family: Cambria, serif
-- cover_title_family: Cambria, serif
-- body: 22
-- title: 38
-- subtitle: 28
-- annotation: 18
-- lead: 24
-- footnote: 14
-- kicker: 16
-- kpi_hero: 44
-- hero_number: 72
-- cover_title: 54
-- display: 150
+- display_family: Arial, sans-serif
+- data_family: Consolas, monospace
+- display: 56
+- kpi: 42
+- title: 32
+- subtitle: 24
+- lead: 22
+- body: 20
+- annotation: 15
+- data: 14
+- footnote: 12
 
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: tabler-outline/world, tabler-outline/rocket, tabler-outline/robot, tabler-outline/coin, tabler-outline/trending-up, tabler-outline/building-bank, tabler-outline/credit-card, tabler-outline/wallet, tabler-outline/shield-check, tabler-outline/device-mobile, tabler-outline/code, tabler-outline/users, tabler-outline/bolt, tabler-outline/shopping-cart, tabler-outline/scale, tabler-outline/building-store, tabler-outline/receipt, tabler-outline/git-commit, tabler-outline/chart-line, tabler-outline/world-dollar, tabler-outline/pig-money, tabler-outline/cash-banknote, tabler-outline/clock-hour-3, tabler-outline/gavel
+- inventory: tabler-outline/world, tabler-outline/bolt, tabler-outline/rocket, tabler-outline/cpu, tabler-outline/shield-check, tabler-outline/building-bank, tabler-outline/credit-card, tabler-outline/wallet, tabler-outline/code, tabler-outline/chart-line, tabler-outline/trending-up, tabler-outline/scale, tabler-outline/atom, tabler-outline/robot, tabler-outline/network, tabler-outline/lock, tabler-outline/arrows-split, tabler-outline/plane, tabler-outline/heartbeat, tabler-outline/shopping-cart, tabler-outline/truck, tabler-outline/dna, tabler-outline/book, tabler-outline/sparkles, tabler-outline/nfc, tabler-outline/coins, tabler-outline/server, tabler-outline/currency-dollar, tabler-outline/alert-triangle, tabler-outline/layers-linked, tabler-outline/api, tabler-outline/drone, simple-icons/stripe, simple-icons/openai, simple-icons/anthropic, simple-icons/visa, simple-icons/github, simple-icons/shopify, simple-icons/nvidia, simple-icons/microsoft, simple-icons/klarna, simple-icons/vercel, simple-icons/replit, simple-icons/doordash, simple-icons/google, simple-icons/bitcoin
 
 ## page_rhythm
 - P01: anchor
@@ -76,12 +74,11 @@
 
 ## page_visualizations
 - P02: chart/horizontal_bar_chart
-- P03: chart/column_chart
+- P03: chart/horizontal_bar_chart
 - P04: chart/horizontal_bar_chart
 - P05: chart/horizontal_bar_chart
-- P06: chart/donut_chart
 - P07: chart/column_chart
-- P08: table/record_table
+- P08: table/metric_table
 
 ## pptx_structure
 - mode: flat
@@ -89,5 +86,5 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- ZERO AI image generation (user)
-- never invent figures (user)
+- NO Cambria serif + Arial pairing (user)
+- Zero AI images & zero web photos (user)

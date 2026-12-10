@@ -1,40 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Arial, sans-serif" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Arial, sans-serif" font-size="20" data-pptx-page-role="cover">
   <defs>
-    <linearGradient id="coverField" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A2540"/>
-      <stop offset="100%" stop-color="#11335E"/>
+    <linearGradient id="coverBgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071B30" />
+      <stop offset="55%" stop-color="#0A2540" />
+      <stop offset="100%" stop-color="#0E2E52" />
     </linearGradient>
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#635BFF" />
+      <stop offset="100%" stop-color="#00B8D9" />
+    </linearGradient>
+    <linearGradient id="heroTextGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9B94FF" />
+      <stop offset="55%" stop-color="#38D4F5" />
+      <stop offset="100%" stop-color="#00E5B8" />
+    </linearGradient>
+    <linearGradient id="beamStreak" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#635BFF" stop-opacity="0" />
+      <stop offset="35%" stop-color="#635BFF" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#00B8D9" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#00E5B8" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="coverAura" cx="0.78" cy="0.38" r="0.45" fx="0.78" fy="0.38">
+      <stop offset="0%" stop-color="#635BFF" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#00B8D9" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0A2540" stop-opacity="0" />
+    </radialGradient>
+    <filter id="cyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b" />
+      <feFlood flood-color="#00B8D9" flood-opacity="0.40" result="c" />
+      <feComposite in="c" in2="b" operator="in" result="g" />
+      <feMerge><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
   </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#coverField)"/>
 
-  <g id="cover-stripe-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="parallelogram" data-pptx-frame="820 64 460 30" data-pptx-av-adj="val 100000" fill="#635BFF" stroke="none">
-<path d="M 820 94 L 850 64 L 1280 64 L 1250 94 Z"/>
-</g>
-  <g id="cover-stripe-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="parallelogram" data-pptx-frame="940 106 340 30" data-pptx-av-adj="val 100000" fill="#00A878" stroke="none">
-<path d="M 940 136 L 970 106 L 1280 106 L 1250 136 Z"/>
-</g>
-  <g id="cover-stripe-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="parallelogram" data-pptx-frame="1050 148 230 30" data-pptx-av-adj="val 100000" fill="#B9B5FF" stroke="none">
-<path d="M 1050 178 L 1080 148 L 1280 148 L 1250 178 Z"/>
-</g>
+  <!-- Native slide background -->
+  <rect id="bg-cover" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#coverBgGrad)" />
+  <rect id="cover-aura-wash" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#coverAura)" />
+  <!-- Architectural hairline coordinate micro-grid -->
+  <path id="cover-grid" data-pptx-role="decoration" d="M48 0V720 M364 0V720 M680 0V720 M996 0V720 M1232 0V720 M0 120H1280 M0 280H1280 M0 440H1280 M0 556H1280" fill="none" stroke="#24486E" stroke-width="0.75" stroke-opacity="0.36" />
+  <rect id="cover-top-stripe" data-pptx-role="decoration" x="0" y="0" width="1280" height="8" fill="url(#accentRule)" />
 
-  <g id="cover-kicker" data-pptx-bounds="64 66 600 44">
-    <rect x="64" y="70" width="40" height="4" fill="#635BFF"/>
-    <text x="64" y="100" font-size="16" font-weight="bold" fill="#ADBDCC">STRIPE · 2025 ANNUAL LETTER</text>
+  <!-- Top-left editorial eyebrow badge -->
+  <g id="cover-eyebrow" data-pptx-bounds="48 44 430 82">
+    <g id="p01-corner-tl" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="48 44 34 34" data-pptx-av-adj1="val 11000" data-pptx-av-adj2="val 11000" fill="#00B8D9" stroke="none" fill-opacity="0.85">
+      <path d="M 48 44 L 82 44 L 78.26 47.74 L 51.74 47.74 L 51.74 74.26 L 48 78 Z" />
+    </g>
+    <g id="p01-badge-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="74 84 392 34" data-pptx-av-adj="val 24000" fill="#112F4E" stroke="#2E5B88" stroke-width="1">
+      <path d="M 74 84 L 457.84 84 L 466 92.16 L 466 118 L 74 118 Z" />
+    </g>
+    <use data-icon="simple-icons/stripe" x="90" y="92" width="18" height="18" fill="#00B8D9" />
+    <text x="118" y="106" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#E2EEF9" letter-spacing="1.2">STRIPE · 2025 ANNUAL LETTER</text>
   </g>
 
-  <g id="hero-volume" data-pptx-bounds="64 196 1120 206">
-    <text x="64" y="330" font-family="Cambria, serif" font-size="150" font-weight="bold" fill="#FFFFFF">$1.9 <tspan fill="#B9B5FF">trillion</tspan></text>
-    <text x="64" y="388" font-size="24" fill="#ADBDCC">in total volume on Stripe in 2025  ·  <tspan fill="#00A878" font-weight="bold">up 34% from 2024</tspan>  ·  ≈1.6% of global GDP</text>
+  <!-- Main editorial title & thesis -->
+  <g id="cover-title-block" data-pptx-bounds="74 150 672 346">
+    <text x="74" y="218" font-size="56" font-weight="700" fill="#FFFFFF" letter-spacing="-0.8">
+      <tspan x="74" dy="0">The Sorting Machine</tspan>
+      <tspan x="74" dy="68">Went Into <tspan fill="url(#heroTextGrad)">High Gear</tspan></tspan>
+    </text>
+    <rect x="74" y="312" width="156" height="4" rx="2" fill="url(#accentRule)" />
+    <text x="74" y="356" fill="#CBD8E6">
+      <tspan x="74" dy="0">AI-native startups, borderless stablecoin rails, embedded</tspan>
+      <tspan x="74" dy="30">capital, and open agentic protocols are compressing a</tspan>
+      <tspan x="74" dy="30">decade of internet-economy change into months.</tspan>
+    </text>
+    <line x1="74" y1="446" x2="540" y2="446" stroke="#284F78" stroke-width="1" />
+    <text x="74" y="476" font-family="Consolas, monospace" font-size="13" fill="#8EA7C2" letter-spacing="0.8">PUBLISHED FEB 24, 2026  ·  PATRICK &amp; JOHN COLLISON</text>
   </g>
 
-  <g id="cover-title" data-pptx-bounds="64 448 1152 110">
-    <text x="64" y="500" font-family="Cambria, serif" font-size="54" font-weight="bold" fill="#FFFFFF">The sorting machine went into high gear</text>
-    <text x="64" y="546" font-size="22" fill="#ADBDCC">A recap of the global internet economy in 2025, through Stripe’s data and perspective</text>
+  <!-- Right architectural sorting-beam composition (Morph candidate to P02) -->
+  <g id="morph-stripe-beam" data-pptx-bounds="772 56 468 496">
+    <!-- Precision layered sorting rails -->
+    <g id="p01-rail-deep" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="parallelogram" data-pptx-frame="845 72 165 420" data-pptx-av-adj="val 32000" fill="#173A5E" stroke="#2B5B84" fill-opacity="0.65" stroke-width="1">
+      <path d="M 845 492 L 897.8 72 L 1010 72 L 957.2 492 Z" />
+    </g>
+    <g id="p01-rail-indigo" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="parallelogram" data-pptx-frame="950 96 155 420" data-pptx-av-adj="val 32000" fill="#635BFF" stroke="#635BFF" fill-opacity="0.28" stroke-width="1.2" stroke-opacity="0.65">
+      <path d="M 950 516 L 999.6 96 L 1105 96 L 1055.4 516 Z" />
+    </g>
+    <g id="p01-rail-cyan" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="parallelogram" data-pptx-frame="1050 120 145 420" data-pptx-av-adj="val 32000" fill="#00B8D9" stroke="#00B8D9" fill-opacity="0.16" stroke-width="1.2" stroke-opacity="0.6">
+      <path d="M 1050 540 L 1096.4 120 L 1195 120 L 1148.6 540 Z" />
+    </g>
+    <!-- Diagonal luminous sorting beam -->
+    <line x1="802" y1="510" x2="1208" y2="104" stroke="url(#beamStreak)" stroke-width="3" />
+    <line x1="836" y1="528" x2="1220" y2="144" stroke="#00B8D9" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="4,4" />
+
+    <!-- Stepped architectural signal nodes -->
+    <g id="p01-signal-nodes" font-family="Consolas, monospace">
+      <rect x="786" y="132" width="234" height="54" rx="4" fill="#0C2A47" fill-opacity="0.92" stroke="#635BFF" stroke-width="1.2" />
+      <circle cx="804" cy="159" r="4" fill="#635BFF" />
+      <text x="818" y="154" font-size="12" fill="#9FB3C8">AI COMPUTE GDP SHARE</text>
+      <text x="818" y="174" font-size="15" font-weight="700" fill="#FFFFFF">46% OF 2025 US GROWTH</text>
+
+      <rect x="854" y="218" width="248" height="54" rx="4" fill="#0C2A47" fill-opacity="0.92" stroke="#00B8D9" stroke-width="1.2" />
+      <circle cx="872" cy="245" r="4" fill="#00B8D9" />
+      <text x="886" y="240" font-size="12" fill="#9FB3C8">STABLECOIN SUMMER</text>
+      <text x="886" y="260" font-size="15" font-weight="700" fill="#FFFFFF">2× VOLUME (~$400B)</text>
+
+      <rect x="916" y="304" width="260" height="54" rx="4" fill="#0C2A47" fill-opacity="0.92" stroke="#00A67E" stroke-width="1.2" />
+      <circle cx="934" cy="331" r="4" fill="#00A67E" />
+      <text x="948" y="326" font-size="12" fill="#9FB3C8">STRIPE CAPITAL RCT</text>
+      <text x="948" y="346" font-size="15" font-weight="700" fill="#FFFFFF">+27 PP ANNUAL LIFT</text>
+
+      <rect x="974" y="390" width="254" height="54" rx="4" fill="#0C2A47" fill-opacity="0.92" stroke="#9B94FF" stroke-width="1.2" />
+      <circle cx="992" cy="417" r="4" fill="#9B94FF" />
+      <text x="1006" y="412" font-size="12" fill="#9FB3C8">AGENTIC PROTOCOLS</text>
+      <text x="1006" y="432" font-size="15" font-weight="700" fill="#FFFFFF">L1–L5 · ACP &amp; UCP</text>
+    </g>
+    <text x="1226" y="84" font-family="Consolas, monospace" font-size="12" fill="#6F8AA8" text-anchor="end">EXECUTIVE DATA BRIEFING · 10 SLIDES</text>
   </g>
 
-  <g id="cover-footer" data-pptx-bounds="64 604 1152 52">
-    <line x1="64" y1="612" x2="1216" y2="612" stroke="#2A4A70" stroke-width="1"/>
-    <text x="64" y="646" font-size="18" fill="#FFFFFF">Letter from Patrick and John  ·  February 24, 2026</text>
-    <text x="1216" y="646" font-size="14" fill="#ADBDCC" text-anchor="end">Source: Stripe 2025 Annual Letter (stripe.com/annual-updates/2025)</text>
+  <!-- Bottom Telemetry Anchor (Morph candidate to P02 $1.9T monument KPI) -->
+  <g id="morph-volume-anchor" data-pptx-bounds="48 564 316 116">
+    <rect x="48" y="564" width="316" height="116" rx="6" fill="#112F4E" stroke="#2B5580" stroke-width="1" />
+    <rect x="48" y="564" width="316" height="3" fill="url(#accentRule)" />
+    <text x="68" y="592" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#00B8D9" letter-spacing="0.8">2025 TOTAL VOLUME</text>
+    <text x="68" y="644" font-size="44" font-weight="700" fill="#FFFFFF" filter="url(#cyanGlow)">$1.9T</text>
+    <text x="206" y="636" font-size="15" font-weight="700" fill="#00E5B8">+34% YoY</text>
+    <text x="206" y="656" font-size="14" fill="#9FB3C8">from 2024</text>
+  </g>
+
+  <!-- Bottom Telemetry Peer Metrics -->
+  <g id="cover-telemetry-peers" data-pptx-bounds="384 564 848 116">
+    <rect x="384" y="564" width="268" height="116" rx="6" fill="#0E2945" stroke="#224568" stroke-width="1" />
+    <text x="404" y="592" font-family="Consolas, monospace" font-size="12" fill="#8EA7C2" letter-spacing="0.8">GLOBAL ECONOMIC SHARE</text>
+    <text x="404" y="640" font-size="40" font-weight="700" fill="#FFFFFF">~1.6%</text>
+    <text x="404" y="664" font-size="14" fill="#9FB3C8">Equivalent of global GDP</text>
+
+    <rect x="672" y="564" width="270" height="116" rx="6" fill="#0E2945" stroke="#224568" stroke-width="1" />
+    <text x="692" y="592" font-family="Consolas, monospace" font-size="12" fill="#8EA7C2" letter-spacing="0.8">BUSINESSES POWERED</text>
+    <text x="692" y="640" font-size="40" font-weight="700" fill="#FFFFFF">5M+</text>
+    <text x="692" y="664" font-size="14" fill="#9FB3C8">90% Dow Jones · 80% Nasdaq 100</text>
+
+    <rect x="962" y="564" width="270" height="116" rx="6" fill="#0E2945" stroke="#224568" stroke-width="1" />
+    <text x="982" y="592" font-family="Consolas, monospace" font-size="12" fill="#8EA7C2" letter-spacing="0.8">REVENUE SUITE RUN RATE</text>
+    <text x="982" y="640" font-size="40" font-weight="700" fill="#00D4FF">$1B</text>
+    <text x="982" y="664" font-size="14" fill="#9FB3C8">350+ updates · Metronome &amp; Privy</text>
   </g>
 </svg>
