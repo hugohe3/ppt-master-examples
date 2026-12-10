@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22">
+  <defs>
+    <linearGradient id="pepGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect id="bg-p06" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F7FB" />
+
+  
+  <path id="bg-grid-p06" data-pptx-role="decoration" d="M64 0V720 M128 0V720 M192 0V720 M256 0V720 M320 0V720 M384 0V720 M448 0V720 M512 0V720 M576 0V720 M640 0V720 M704 0V720 M768 0V720 M832 0V720 M896 0V720 M960 0V720 M1024 0V720 M1088 0V720 M1152 0V720 M1216 0V720 M0 64H1280 M0 128H1280 M0 192H1280 M0 256H1280 M0 320H1280 M0 384H1280 M0 448H1280 M0 512H1280 M0 576H1280 M0 640H1280" fill="none" stroke="#E2E8F0" stroke-width="0.8" stroke-opacity="0.55" />
+
+  
+  <g id="p06-header" data-pptx-bounds="56 30 1168 86">
+    <text x="56" y="52" font-size="14" font-weight="700" fill="#7C3AED" letter-spacing="0.8"><tspan font-family="Consolas, monospace">05 / SCRIPTS &amp; CLI TOOLS</tspan> · PEP 723 内联依赖与工具隔离</text>
+    <text x="56" y="96" font-size="36" font-weight="700" fill="#111827">脚本自带依赖，工具即用即走：告别污染全局环境</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+
+  
+  <g id="p06-pep723-pipeline" data-pptx-bounds="56 130 572 518">
+    <rect x="56" y="130" width="572" height="518" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="56" y="130" width="572" height="40" rx="10" fill="#17122E" />
+    <rect x="56" y="158" width="572" height="12" fill="#17122E" />
+    
+  <g transform="translate(74, 139) scale(0.0859375)" fill="#06B6D4">
+    <path d="M208,88H152V32Z" opacity="0.2" />
+    <path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v72a8,8,0,0,0,16,0V40h88V88a8,8,0,0,0,8,8h48V216H168a8,8,0,0,0,0,16h32a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM64,144H48a8,8,0,0,0-8,8v56a8,8,0,0,0,16,0v-8h8a28,28,0,0,0,0-56Zm0,40H56V160h8a12,12,0,0,1,0,24Zm90.78-27.76-18.78,30V208a8,8,0,0,1-16,0V186.29l-18.78-30a8,8,0,1,1,13.56-8.48L128,168.91l13.22-21.15a8,8,0,1,1,13.56,8.48Z" />
+  </g>
+    <text x="104" y="155" font-size="15" font-weight="700" fill="#F3F4F6"><tspan font-family="Consolas, monospace">PEP 723</tspan> 单文件脚本执行流水线（零手工建环境）</text>
+
+    
+    <g id="p06-script-doc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="foldedCorner" data-pptx-frame="78 184 528 128" data-pptx-av-adj="val 16000" fill="#F8FAFC" stroke="#7C3AED" stroke-width="1.5">
+      <path d="M 78 184 L 606 184 L 606 291.52 L 585.52 312 L 78 312 Z" stroke="none" />
+      <path d="M 585.52 312 L 589.62 295.62 L 606 291.52 Z" fill="#CBCDCF" stroke="none" />
+      <path d="M 585.52 312 L 589.62 295.62 L 606 291.52 L 585.52 312 L 78 312 L 78 184 L 606 184 L 606 291.52" fill="none" />
+    </g>
+    <rect x="92" y="196" width="112" height="24" rx="4" fill="#7C3AED" />
+    <text x="148" y="213" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">example.py</text>
+    <text x="216" y="213" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#7C3AED">$ uv add --script example.py requests</text>
+
+    <text fill="#111827" font-family="Consolas, monospace" font-size="14" x="94" y="242">
+      <tspan fill="#64748B"># /// script  (PEP 723 inline metadata)</tspan>
+      </text><text fill="#111827" font-family="Consolas, monospace" font-size="14" x="94" y="264"><tspan fill="#7C3AED" font-weight="700"># dependencies = ["requests"]</tspan>
+      </text><text fill="#111827" font-family="Consolas, monospace" font-size="14" x="94" y="286"><tspan>import requests; print(requests.get("https://astral.sh"))</tspan>
+    </text><g id="p06-flow-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="326 320 32 34" fill="#7C3AED" stroke="none">
+      <path d="M 326 338 L 334 338 L 334 320 L 350 320 L 350 338 L 358 338 L 342 354 Z" />
+    </g>
+    <text x="372" y="343" font-size="14" font-weight="700" fill="#7C3AED">读取内联声明并建隔离环境</text>
+
+    
+    <rect x="78" y="362" width="528" height="142" rx="8" fill="#130F26" stroke="#06B6D4" stroke-width="1.5" />
+    <text fill="#F3F4F6" font-family="Consolas, monospace" font-size="15" x="96" y="392">
+      <tspan><tspan fill="#10B981" font-weight="700">$</tspan> <tspan fill="#06B6D4" font-weight="700">uv run example.py</tspan></tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="15" x="96" y="418"><tspan fill="#A5A3C2">Reading inline script metadata from: example.py</tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="15" x="96" y="444"><tspan>Installed 5 packages in <tspan fill="#10B981" font-weight="700">12ms</tspan></tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="15" x="96" y="470"><tspan fill="#9D5CFF" font-weight="700">&lt;Response [200]&gt;</tspan>
+    </text><g id="p06-flow-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="326 514 32 34" fill="#10B981" stroke="none">
+      <path d="M 326 532 L 334 532 L 334 514 L 350 514 L 350 532 L 358 532 L 342 548 Z" />
+    </g>
+
+    
+    <rect x="78" y="556" width="528" height="72" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2" />
+    
+  <g transform="translate(96, 578) scale(0.109375)" fill="#059669">
+    <path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2" />
+    <path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z" />
+  </g>
+    <text x="134" y="586" font-size="16" font-weight="700" fill="#065F46">单文件即完整可复现单元 · 12ms 装 5 包</text>
+    <text x="134" y="611" font-size="14" fill="#047857">无需 requirements.txt 或手动 venv，发给同事即可 uv run 直接跑通</text>
+  </g>
+
+  
+  <line id="p06-vertical-track" data-pptx-role="decoration" x1="654" y1="146" x2="654" y2="634" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5,5" />
+  <g id="p06-script-packet" data-pptx-bounds="639 156 30 92">
+    <rect x="645" y="160" width="18" height="84" rx="9" fill="url(#pepGrad)" />
+    <circle cx="654" cy="234" r="5" fill="#FFFFFF" />
+  </g>
+
+  
+  <g id="p06-tool-uvx" data-pptx-bounds="684 130 540 206">
+    <rect x="684" y="130" width="540" height="206" rx="10" fill="#FFFFFF" stroke="#06B6D4" stroke-width="1.5" />
+    <rect x="684" y="130" width="540" height="5" rx="2.5" fill="#06B6D4" />
+    
+  <g transform="translate(704, 150) scale(0.109375)" fill="#0891B2">
+    <path d="M96,240l16-80L48,136,160,16,144,96l64,24Z" opacity="0.2" />
+    <path d="M215.79,118.17a8,8,0,0,0-5-5.66L153.18,90.9l14.66-73.33a8,8,0,0,0-13.69-7l-112,120a8,8,0,0,0,3,13l57.63,21.61L88.16,238.43a8,8,0,0,0,13.69,7l112-120A8,8,0,0,0,215.79,118.17ZM109.37,214l10.47-52.38a8,8,0,0,0-5-9.06L62,132.71l84.62-90.66L136.16,94.43a8,8,0,0,0,5,9.06l52.8,19.8Z" />
+  </g>
+    <text x="740" y="169" font-size="20" font-weight="700" fill="#111827"><tspan font-family="Consolas, monospace" fill="#0891B2">uvx</tspan> 临时隔离执行（对标 pipx run）</text>
+    <rect x="1084" y="148" width="122" height="26" rx="13" fill="#ECFEFF" stroke="#06B6D4" stroke-width="1" />
+    <text x="1145" y="166" font-size="13" font-weight="700" fill="#0891B2" text-anchor="middle">临时一次 · 零残留</text>
+
+    <rect x="704" y="190" width="500" height="92" rx="6" fill="#130F26" />
+    <text fill="#F3F4F6" font-family="Consolas, monospace" font-size="14" x="720" y="216">
+      <tspan><tspan fill="#10B981" font-weight="700">$</tspan> <tspan fill="#06B6D4" font-weight="700">uvx pycowsay 'hello world!'</tspan></tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="14" x="720" y="238"><tspan fill="#A5A3C2">Resolved 1 package in 167ms · Installed in <tspan fill="#10B981" font-weight="700">9ms</tspan></tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="14" x="720" y="260"><tspan fill="#9D5CFF">+ pycowsay==0.0.0.2  →  &lt; hello world! &gt;</tspan>
+    </text><text x="704" y="312" font-size="15" fill="#4B5563"><tspan font-family="Consolas, monospace" font-weight="700" fill="#111827">uvx</tspan> 是 <tspan font-family="Consolas, monospace">uv tool run</tspan> 别名：在临时缓存环境运行即走，不写全局 PATH。</text>
+  </g>
+
+  
+  <g id="p06-tool-install" data-pptx-bounds="684 352 540 206">
+    <rect x="684" y="352" width="540" height="206" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" />
+    <rect x="684" y="352" width="540" height="5" rx="2.5" fill="#7C3AED" />
+    
+  <g transform="translate(704, 372) scale(0.109375)" fill="#7C3AED">
+    <path d="M224,96a64,64,0,0,1-94.94,56L73,217A24,24,0,0,1,39,183L104,126.94a64,64,0,0,1,80-90.29L144,80l5.66,26.34L176,112l43.35-40A63.8,63.8,0,0,1,224,96Z" opacity="0.2" />
+    <path d="M226.76,69a8,8,0,0,0-12.84-2.88l-40.3,37.19-17.23-3.7-3.7-17.23,37.19-40.3A8,8,0,0,0,187,29.24,72,72,0,0,0,88,96,72.34,72.34,0,0,0,94,124.94L33.79,177c-.15.12-.29.26-.43.39a32,32,0,0,0,45.26,45.26c.13-.13.27-.28.39-.42L131.06,162A72,72,0,0,0,232,96,71.56,71.56,0,0,0,226.76,69ZM160,152a56.14,56.14,0,0,1-27.07-7,8,8,0,0,0-9.92,1.77L67.11,211.51a16,16,0,0,1-22.62-22.62L109.18,133a8,8,0,0,0,1.77-9.93,56,56,0,0,1,58.36-82.31l-31.2,33.81a8,8,0,0,0-1.94,7.1L141.83,108a8,8,0,0,0,6.14,6.14l26.35,5.66a8,8,0,0,0,7.1-1.94l33.81-31.2A56.06,56.06,0,0,1,160,152Z" />
+  </g>
+    <text x="740" y="391" font-size="20" font-weight="700" fill="#111827"><tspan font-family="Consolas, monospace" fill="#7C3AED">uv tool install</tspan> 常驻用户级安装</text>
+    <rect x="1054" y="370" width="152" height="26" rx="13" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1" />
+    <text x="1130" y="388" font-size="13" font-weight="700" fill="#7C3AED" text-anchor="middle">日常高频 · 直达 PATH</text>
+
+    <rect x="704" y="412" width="500" height="92" rx="6" fill="#130F26" />
+    <text fill="#F3F4F6" font-family="Consolas, monospace" font-size="14" x="720" y="438">
+      <tspan><tspan fill="#10B981" font-weight="700">$</tspan> <tspan fill="#9D5CFF" font-weight="700">uv tool install ruff</tspan></tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="14" x="720" y="460"><tspan fill="#A5A3C2">Resolved 1 package in <tspan fill="#10B981" font-weight="700">6ms</tspan> · Installed in <tspan fill="#10B981" font-weight="700">2ms</tspan></tspan>
+      </text><text fill="#F3F4F6" font-family="Consolas, monospace" font-size="14" x="720" y="482"><tspan fill="#10B981">Installed 1 executable: ruff  (ruff 0.5.4)</tspan>
+    </text><text x="704" y="534" font-size="15" fill="#4B5563">选型口诀：<tspan font-weight="700" fill="#0891B2">偶发用 uvx</tspan>，<tspan font-weight="700" fill="#7C3AED">高频用 tool install</tspan>，依赖彻底隔离。</text>
+  </g>
+
+  
+  <g id="p06-modular-chip" data-pptx-bounds="684 574 540 74">
+    <rect x="684" y="574" width="540" height="74" rx="10" fill="#17122E" stroke="#9D5CFF" stroke-width="1.5" />
+    
+  <g transform="translate(704, 597) scale(1.16667)" fill="#06B6D4">
+    <path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z" />
+  </g>
+    <text x="744" y="605" font-size="16" font-weight="700" fill="#F3F4F6">更进一步：连 Python 解释器与旧 pip 流也一并接管</text>
+    <text x="744" y="630" font-size="14" fill="#A5A3C2">脚本 / 工具 / 项目 / 版本管理完全解耦，可按团队需求逐块独立启用 →</text>
+  </g>
+
+  
+  <g id="p06-footer" data-pptx-role="footer" data-pptx-bounds="56 664 1168 38" font-size="14">
+    <text x="56" y="688" fill="#4B5563">出处：docs.astral.sh/uv（Scripts / Tools 官方示例） · Features | uv</text>
+    <text x="1224" y="688" font-family="Consolas, monospace" font-weight="700" fill="#7C3AED" text-anchor="end">06 / 12</text>
+  </g>
+</svg>

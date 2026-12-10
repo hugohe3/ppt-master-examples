@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22">
+  <defs>
+    <linearGradient id="p09RailGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#17122E" />
+      <stop offset="100%" stop-color="#1E163D" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect id="bg-p09" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F7FB" />
+
+  
+  <path id="bg-grid-p09" data-pptx-role="decoration" d="M64 0V720 M128 0V720 M192 0V720 M256 0V720 M320 0V720 M384 0V720 M448 0V720 M512 0V720 M576 0V720 M640 0V720 M704 0V720 M768 0V720 M832 0V720 M896 0V720 M960 0V720 M1024 0V720 M1088 0V720 M1152 0V720 M1216 0V720 M0 64H1280 M0 128H1280 M0 192H1280 M0 256H1280 M0 320H1280 M0 384H1280 M0 448H1280 M0 512H1280 M0 576H1280 M0 640H1280" fill="none" stroke="#E2E8F0" stroke-width="0.8" stroke-opacity="0.55" />
+
+  
+  <g id="p09-header" data-pptx-bounds="56 26 1168 82">
+    <text x="56" y="48" font-size="14" font-weight="700" fill="#7C3AED" letter-spacing="0.8"><tspan font-family="Consolas, monospace">08 / VENV BENCHMARKS &amp; CAVEATS</tspan> · 毫秒级建环境与基准边界</text>
+    <text x="56" y="90" font-size="36" font-weight="700" fill="#111827">毫秒级重建 <tspan font-family="Consolas, monospace" fill="#7C3AED">.venv</tspan>，并看清基准测试的真实边界</text>
+    <line x1="56" y1="104" x2="1224" y2="104" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+
+  
+  <g id="p09-provenance-rail" data-pptx-bounds="56 116 1168 48">
+    <rect x="56" y="116" width="1168" height="48" rx="8" fill="url(#p09RailGrad)" stroke="#7C3AED" stroke-width="1.2" />
+    
+  <g transform="translate(74, 129) scale(0.0859375)" fill="#10B981">
+    <path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2" />
+    <path d="M232,136.66A104.12,104.12,0,1,1,119.34,24,8,8,0,0,1,120.66,40,88.12,88.12,0,1,0,216,135.34,8,8,0,0,1,232,136.66ZM120,72v56a8,8,0,0,0,8,8h56a8,8,0,0,0,0-16H136V72a8,8,0,0,0-16,0Zm40-24a12,12,0,1,0-12-12A12,12,0,0,0,160,48Zm36,24a12,12,0,1,0-12-12A12,12,0,0,0,196,72Zm24,36a12,12,0,1,0-12-12A12,12,0,0,0,220,108Z" />
+  </g>
+    <text x="106" y="146" font-size="15" fill="#F3F4F6">
+      Astral <tspan font-family="Consolas, monospace" fill="#06B6D4">venv.sh</tspan> 实测（macOS）：<tspan font-family="Consolas, monospace" fill="#10B981" font-weight="700">uv venv</tspan> 较 <tspan font-family="Consolas, monospace">python -m venv</tspan> 快约 <tspan font-family="Consolas, monospace" fill="#10B981" font-weight="700">80×</tspan>、较 <tspan font-family="Consolas, monospace">virtualenv</tspan> 快约 <tspan font-family="Consolas, monospace" fill="#9D5CFF" font-weight="700">7×</tspan>，且无需 Python 依赖
+    </text>
+  </g>
+
+  
+  <g id="p09-noseed-header" data-pptx-bounds="56 178 364 44">
+    <text x="56" y="206" font-size="18" font-weight="700" fill="#111827">不含 Seed 包（ms）</text>
+    <g id="p09-badge-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="290 184 130 32" data-pptx-av-adj="val 25000" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2">
+      <path d="M 290 184 L 412 184 L 420 192 L 420 216 L 290 216 Z" />
+    </g>
+    <text x="353" y="205" font-size="14" font-weight="700" fill="#059669" text-anchor="middle">快 18× vs venv</text>
+  </g>
+
+  
+  <g id="venv-no-seed-latency" data-pptx-replace-with="chart" data-pptx-bounds="56 228 364 420" data-pptx-fallback-sha256="659a6ffb9d7e440ca1719ba985687d12ab2b7c5f77e84190df9dfeb3daaa1e7f">
+    <metadata type="application/json">
+      {
+        "name": "venv-no-seed-latency",
+        "x": 56,
+        "y": 228,
+        "width": 364,
+        "height": 420,
+        "type": "column",
+        "grouping": "clustered",
+        "gap_width": 100,
+        "show_legend": false,
+        "plot_area": {"x": 122, "y": 270, "width": 276, "height": 300},
+        "categories": ["uv venv", "virtualenv", "venv"],
+        "series": [
+          {
+            "name": "No Seed (ms)",
+            "values": [4.1, 24.1, 74.4],
+            "point_colors": ["#10B981", "#7C3AED", "#64748B"]
+          }
+        ],
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0.0",
+          "font_family": "Consolas",
+          "font_size": 15,
+          "bold": true,
+          "color": "#111827",
+          "points": [{"idx": 0, "color": "#059669"}]
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "bottom",
+            "visible": true,
+            "label_position": "next_to",
+            "color": "#111827",
+            "font_family": "Consolas",
+            "font_size": 14
+          },
+          "value": {
+            "kind": "value",
+            "position": "left",
+            "visible": true,
+            "label_position": "next_to",
+            "minimum": 0,
+            "maximum": 80,
+            "major_unit": 20,
+            "major_gridlines": true,
+            "number_format": "0",
+            "color": "#4B5563",
+            "font_family": "Consolas",
+            "font_size": 13,
+            "cross_between": "between"
+          }
+        },
+        "style": {
+          "colors": ["#10B981"],
+          "chart_area_fill": "#FFFFFF",
+          "plot_area_fill": "none",
+          "text_color": "#4B5563",
+          "axis_color": "#94A3B8",
+          "grid_color": "#E2E8F0",
+          "font_family": "Consolas"
+        }
+      }
+    </metadata>
+    <rect x="56" y="228" width="364" height="420" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <g id="venv-no-seed-latency-chartArea" font-family="Consolas, monospace">
+      
+      <g id="noseed-grid" stroke="#E2E8F0" stroke-width="1">
+        <line id="noseed-grid-1" x1="122" y1="270" x2="398" y2="270" />
+        <line id="noseed-grid-2" x1="122" y1="345" x2="398" y2="345" />
+        <line id="noseed-grid-3" x1="122" y1="420" x2="398" y2="420" />
+        <line id="noseed-grid-4" x1="122" y1="495" x2="398" y2="495" />
+      </g>
+      
+      <line id="noseed-axis-y" x1="122" y1="270" x2="122" y2="570" stroke="#94A3B8" stroke-width="1.5" />
+      <line id="noseed-axis-x" x1="122" y1="570" x2="398" y2="570" stroke="#94A3B8" stroke-width="1.5" />
+      
+      <g font-size="13" fill="#4B5563" text-anchor="end">
+        <text x="112" y="574">0</text>
+        <text x="112" y="499">20</text>
+        <text x="112" y="424">40</text>
+        <text x="112" y="349">60</text>
+        <text x="112" y="274">80</text>
+      </g>
+      
+      
+      <rect x="145" y="554.62" width="46" height="15.38" rx="3" fill="#10B981" />
+      <rect x="237" y="479.62" width="46" height="90.38" rx="4" fill="#7C3AED" />
+      <rect x="329" y="291" width="46" height="279" rx="4" fill="#64748B" />
+      
+      <g font-size="15" font-weight="700" fill="#111827" text-anchor="middle">
+        <text x="168" y="544" fill="#059669">4.1</text>
+        <text x="260" y="469">24.1</text>
+        <text x="352" y="281">74.4</text>
+      </g>
+      
+      <g font-size="14" fill="#111827" text-anchor="middle">
+        <text x="168" y="602" font-weight="700" fill="#059669">uv venv</text>
+        <text x="260" y="602">virtualenv</text>
+        <text x="352" y="602">venv</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="p09-seed-header" data-pptx-bounds="438 178 364 44">
+    <text x="438" y="206" font-size="18" font-weight="700" fill="#111827">含 pip Seed 包（ms）</text>
+    <g id="p09-badge-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="672 184 130 32" data-pptx-av-adj="val 25000" fill="#17122E" stroke="#10B981" stroke-width="1.5">
+      <path d="M 672 184 L 794 184 L 802 192 L 802 216 L 672 216 Z" />
+    </g>
+    <text x="735" y="205" font-size="14" font-weight="700" fill="#10B981" text-anchor="middle">快 ~80× vs venv</text>
+  </g>
+
+  
+  <g id="venv-with-seed-latency" data-pptx-replace-with="chart" data-pptx-bounds="438 228 364 420" data-pptx-fallback-sha256="6adc05194253bc975e608afc8674ef0fdf81462b3b16ec2d728947805aed0663">
+    <metadata type="application/json">
+      {
+        "name": "venv-with-seed-latency",
+        "x": 438,
+        "y": 228,
+        "width": 364,
+        "height": 420,
+        "type": "column",
+        "grouping": "clustered",
+        "gap_width": 100,
+        "show_legend": false,
+        "plot_area": {"x": 516, "y": 270, "width": 264, "height": 300},
+        "categories": ["uv venv", "virtualenv", "venv"],
+        "series": [
+          {
+            "name": "With Seed (ms)",
+            "values": [18.2, 141.4, 1540.0],
+            "point_colors": ["#10B981", "#7C3AED", "#F59E0B"]
+          }
+        ],
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0.0",
+          "font_family": "Consolas",
+          "font_size": 15,
+          "bold": true,
+          "color": "#111827",
+          "points": [{"idx": 0, "color": "#059669"}, {"idx": 2, "color": "#B45309"}]
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "bottom",
+            "visible": true,
+            "label_position": "next_to",
+            "color": "#111827",
+            "font_family": "Consolas",
+            "font_size": 14
+          },
+          "value": {
+            "kind": "value",
+            "position": "left",
+            "visible": true,
+            "label_position": "next_to",
+            "minimum": 0,
+            "maximum": 1600,
+            "major_unit": 400,
+            "major_gridlines": true,
+            "number_format": "0",
+            "color": "#4B5563",
+            "font_family": "Consolas",
+            "font_size": 13,
+            "cross_between": "between"
+          }
+        },
+        "style": {
+          "colors": ["#10B981"],
+          "chart_area_fill": "#FFFFFF",
+          "plot_area_fill": "none",
+          "text_color": "#4B5563",
+          "axis_color": "#94A3B8",
+          "grid_color": "#E2E8F0",
+          "font_family": "Consolas"
+        }
+      }
+    </metadata>
+    <rect x="438" y="228" width="364" height="420" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <g id="venv-with-seed-latency-chartArea" font-family="Consolas, monospace">
+      
+      <g id="seed-grid" stroke="#E2E8F0" stroke-width="1">
+        <line id="seed-grid-1" x1="516" y1="270" x2="780" y2="270" />
+        <line id="seed-grid-2" x1="516" y1="345" x2="780" y2="345" />
+        <line id="seed-grid-3" x1="516" y1="420" x2="780" y2="420" />
+        <line id="seed-grid-4" x1="516" y1="495" x2="780" y2="495" />
+      </g>
+      
+      <line id="seed-axis-y" x1="516" y1="270" x2="516" y2="570" stroke="#94A3B8" stroke-width="1.5" />
+      <line id="seed-axis-x" x1="516" y1="570" x2="780" y2="570" stroke="#94A3B8" stroke-width="1.5" />
+      
+      <g font-size="13" fill="#4B5563" text-anchor="end">
+        <text x="506" y="574">0</text>
+        <text x="506" y="499">400</text>
+        <text x="506" y="424">800</text>
+        <text x="506" y="349">1200</text>
+        <text x="506" y="274">1600</text>
+      </g>
+      
+      
+      <rect x="538" y="566.59" width="44" height="3.41" rx="1" fill="#10B981" />
+      <rect x="626" y="543.49" width="44" height="26.51" rx="3" fill="#7C3AED" />
+      <rect x="714" y="281.25" width="44" height="288.75" rx="4" fill="#F59E0B" />
+      
+      <g font-size="15" font-weight="700" fill="#111827" text-anchor="middle">
+        <text x="560" y="556" fill="#059669">18.2</text>
+        <text x="648" y="533">141.4</text>
+        <text x="736" y="269" fill="#B45309">1540.0</text>
+      </g>
+      
+      <g font-size="14" fill="#111827" text-anchor="middle">
+        <text x="560" y="602" font-weight="700" fill="#059669">uv venv</text>
+        <text x="648" y="602">virtualenv</text>
+        <text x="736" y="602">venv</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g id="p09-caveat-1" data-pptx-bounds="822 178 402 146">
+    <rect x="822" y="178" width="402" height="146" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5" />
+    <rect x="822" y="178" width="5" height="146" rx="2.5" fill="#F59E0B" />
+    
+  <g transform="translate(840, 194) scale(0.0859375)" fill="#D97706">
+    <path d="M215.46,216H40.54C27.92,216,20,202.79,26.13,192.09L113.59,40.22c6.3-11,22.52-11,28.82,0l87.46,151.87C236,202.79,228.08,216,215.46,216Z" opacity="0.2" />
+    <path d="M236.8,188.09,149.35,36.22h0a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM222.93,203.8a8.5,8.5,0,0,1-7.48,4.2H40.55a8.5,8.5,0,0,1-7.48-4.2,7.59,7.59,0,0,1,0-7.72L120.52,44.21a8.75,8.75,0,0,1,15,0l87.45,151.87A7.59,7.59,0,0,1,222.93,203.8ZM120,144V104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,180Z" />
+  </g>
+    <text x="870" y="211" font-size="17" font-weight="700" fill="#111827">01 冷缓存与源码构建瓶颈</text>
+    <text fill="#4B5563" font-size="14" x="840" y="242">
+      <tspan>无缓存（新机/CI）加速为 <tspan font-family="Consolas, monospace" font-weight="700" fill="#0891B2">8–10×</tspan>；若依</tspan>
+      </text><text fill="#4B5563" font-size="14" x="840" y="266"><tspan>赖包含重型源码包（sdist）编译，瓶颈转向</tspan>
+      </text><text fill="#4B5563" font-size="14" x="840" y="290"><tspan>编译器本身，不同工具耗时将显著趋近。</tspan>
+    </text></g>
+
+  <g id="p09-caveat-2" data-pptx-bounds="822 338 402 146">
+    <rect x="822" y="338" width="402" height="146" rx="8" fill="#FFFFFF" stroke="#06B6D4" stroke-width="1.5" />
+    <rect x="822" y="338" width="5" height="146" rx="2.5" fill="#06B6D4" />
+    
+  <g transform="translate(840, 354) scale(0.0859375)" fill="#0891B2">
+    <path d="M216,152v48a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8H208A8,8,0,0,1,216,152ZM208,48H48a8,8,0,0,0-8,8v48a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V56A8,8,0,0,0,208,48Z" opacity="0.2" />
+    <path d="M208,136H48a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V152A16,16,0,0,0,208,136Zm0,64H48V152H208v48Zm0-160H48A16,16,0,0,0,32,56v48a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V56A16,16,0,0,0,208,40Zm0,64H48V56H208v48ZM192,80a12,12,0,1,1-12-12A12,12,0,0,1,192,80Zm0,96a12,12,0,1,1-12-12A12,12,0,0,1,192,176Z" />
+  </g>
+    <text x="870" y="371" font-size="17" font-weight="700" fill="#111827">02 OS 与文件系统策略差异</text>
+    <text fill="#4B5563" font-size="14" x="840" y="402">
+      <tspan>uv 依据文件系统自适应安装策略：macOS</tspan>
+      </text><text fill="#4B5563" font-size="14" x="840" y="426"><tspan>采用 <tspan font-family="Consolas, monospace" font-weight="700" fill="#0891B2">reflink</tspan>（写时复制），Linux 采用</tspan>
+      </text><text fill="#4B5563" font-size="14" x="840" y="450"><tspan><tspan font-family="Consolas, monospace" font-weight="700" fill="#0891B2">hardlink</tspan>，跨平台表现差异显著。</tspan>
+    </text></g>
+
+  <g id="p09-caveat-3" data-pptx-bounds="822 498 402 150">
+    <rect x="822" y="498" width="402" height="150" rx="8" fill="#17122E" stroke="#9D5CFF" stroke-width="1.5" />
+    <rect x="822" y="498" width="5" height="150" rx="2.5" fill="#9D5CFF" />
+    
+  <g transform="translate(840, 514) scale(0.0859375)" fill="#9D5CFF">
+    <path d="M200,48H56a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H200a8,8,0,0,0,8-8V56A8,8,0,0,0,200,48ZM152,152H104V104h48Z" opacity="0.2" />
+    <path d="M152,96H104a8,8,0,0,0-8,8v48a8,8,0,0,0,8,8h48a8,8,0,0,0,8-8V104A8,8,0,0,0,152,96Zm-8,48H112V112h32Zm88,0H216V112h16a8,8,0,0,0,0-16H216V56a16,16,0,0,0-16-16H160V24a8,8,0,0,0-16,0V40H112V24a8,8,0,0,0-16,0V40H56A16,16,0,0,0,40,56V96H24a8,8,0,0,0,0,16H40v32H24a8,8,0,0,0,0,16H40v40a16,16,0,0,0,16,16H96v16a8,8,0,0,0,16,0V216h32v16a8,8,0,0,0,16,0V216h40a16,16,0,0,0,16-16V160h16a8,8,0,0,0,0-16Zm-32,56H56V56H200v95.87s0,.09,0,.13,0,.09,0,.13V200Z" />
+  </g>
+    <text x="870" y="531" font-size="17" font-weight="700" fill="#F3F4F6">03 0.12.x 持续系统级提速</text>
+    <text fill="#A5A3C2" font-size="14" x="840" y="562">
+      <tspan>· <tspan font-family="Consolas, monospace" fill="#10B981" font-weight="700">0.12.6</tspan>：Linux/Win/macOS 全平台 PGO</tspan>
+      </text><text fill="#A5A3C2" font-size="14" x="840" y="586"><tspan>· <tspan font-family="Consolas, monospace" fill="#06B6D4" font-weight="700">0.12.8</tspan>：防并发重复解压与大锁索引遍历</tspan>
+      </text><text fill="#A5A3C2" font-size="14" x="840" y="610"><tspan>· <tspan font-family="Consolas, monospace" fill="#9D5CFF" font-weight="700">0.12.9</tspan>：流式 ZIP 单任务复用缓冲加速</tspan>
+    </text></g>
+
+  
+  <g id="p09-footer" data-pptx-role="footer" data-pptx-bounds="56 664 1168 38" font-size="14">
+    <text x="56" y="688" fill="#4B5563">出处：astral.sh/blog/uv（venv.sh 实测） · BENCHMARKS.md · CHANGELOG 0.12.6–0.12.9（未做本机复测）</text>
+    <text x="1224" y="688" font-family="Consolas, monospace" font-weight="700" fill="#7C3AED" text-anchor="end">09 / 12</text>
+  </g>
+</svg>

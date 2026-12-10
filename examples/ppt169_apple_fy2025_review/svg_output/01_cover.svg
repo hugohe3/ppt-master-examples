@@ -1,37 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="cover">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="cover"
+     font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <radialGradient id="titaniumGlow" cx="25%" cy="35%" r="65%" fx="22%" fy="32%">
+      <stop offset="0%" stop-color="#0071E3" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#171B24" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0E1015" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topRailGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0071E3"/>
+      <stop offset="65%" stop-color="#2997FF"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+    <linearGradient id="heroCardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C2230"/>
+      <stop offset="100%" stop-color="#141821"/>
+    </linearGradient>
+    <filter id="heroNumGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feFlood flood-color="#2997FF" flood-opacity="0.38" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
-  <g id="cover-headline" data-pptx-bounds="64 110 800 296">
-    <text x="64" y="140" font-size="18" fill="#64748B" letter-spacing="2">APPLE INC. · 财年 2025 经营复盘</text>
-    <text x="64" y="252" font-size="72" font-weight="bold" fill="#1E293B">FY2025:收入创新高<tspan x="64" dy="90">增长的一半来自服务</tspan></text>
-    <line x1="64" y1="400" x2="864" y2="400" stroke="#1E293B" stroke-width="3"/>
+  <!-- Native Slide Background -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0E1015"/>
+  <rect id="bg-ambient" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#titaniumGlow)"/>
+  <!-- Subtle architectural precision micro-grid -->
+  <path id="bg-grid" data-pptx-role="decoration"
+        d="M64 0V720 M256 0V720 M448 0V720 M640 0V720 M832 0V720 M1024 0V720 M1216 0V720 M0 120H1280 M0 240H1280 M0 360H1280 M0 480H1280 M0 600H1280"
+        fill="none" stroke="#2A3140" stroke-width="1" stroke-opacity="0.35"/>
+
+  <!-- Morph Source 1: Titanium Top Rail -->
+  <g id="morph-top-rail" data-pptx-bounds="64 38 1152 36">
+    <rect x="64" y="38" width="1152" height="3" fill="url(#topRailGrad)"/>
+    <use data-icon="simple-icons/apple" x="64" y="50" width="20" height="20" fill="#F5F5F7"/>
+    <text x="94" y="66" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#A1A1A6" letter-spacing="1.5">APPLE INC. · FY2025 EXECUTIVE OPERATING REVIEW</text>
+    <text x="1216" y="66" font-family="Consolas, monospace" font-size="14" fill="#A1A1A6" text-anchor="end">FISCAL YEAR ENDED 2025-09-27</text>
   </g>
 
-  <g id="metric-net-sales" data-pptx-bounds="64 440 300 160">
-    <text x="64" y="470" font-size="18" fill="#64748B">净销售额合计(百万美元)</text>
-    <text x="64" y="546" font-size="64" font-weight="bold" font-family="Consolas" fill="#1E293B">416,161</text>
-    <text x="64" y="584" font-size="24" fill="#2E7D5B">▲ 同比 <tspan font-family="Consolas" font-weight="bold">+6.43%</tspan></text>
+  <!-- Standalone Architectural Corner Frame Preset -->
+  <g id="p01-corner-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="64 96 42 42" fill="#0071E3" stroke="none">
+<path d="M 64 96 L 106 96 L 92 110 L 78 110 L 78 124 L 64 138 Z"/>
+</g>
+
+  <!-- Left Hero Title Block -->
+  <g id="cover-title-block" data-pptx-bounds="64 148 656 168">
+    <text x="64" y="202" font-size="54" font-weight="bold" fill="#F5F5F7">Apple FY2025 经营复盘</text>
+    <text x="64" y="264" font-size="34" font-weight="bold" fill="#F5F5F7">收入创新高，<tspan fill="#34D399">增量过半来自服务</tspan></text>
+    <text x="64" y="302" font-size="18" fill="#A1A1A6">总量健康与毛利抬升背后的结构集中度、税项基数还原及两处风险定位</text>
   </g>
 
-  <g id="metric-increment" data-pptx-bounds="404 440 300 160">
-    <text x="404" y="470" font-size="18" fill="#64748B">收入增量(百万美元)</text>
-    <text x="404" y="546" font-size="64" font-weight="bold" font-family="Consolas" fill="#1E293B">25,126</text>
-    <text x="404" y="584" font-size="24" fill="#64748B">FY2024 为 <tspan font-family="Consolas">391,035</tspan></text>
+  <!-- Morph Source 2: Hero Revenue Monolith -->
+  <g id="morph-rev-hero" data-pptx-bounds="64 334 656 144">
+    <rect x="64" y="334" width="656" height="144" rx="8" fill="url(#heroCardGrad)" stroke="#2A3140" stroke-width="1.5"/>
+    <rect x="64" y="334" width="6" height="144" rx="3" fill="#0071E3"/>
+    <text x="92" y="368" font-size="16" font-weight="bold" fill="#A1A1A6">FY2025 全年净销售额（百万美元）</text>
+    <text x="92" y="434" font-family="Consolas, monospace" font-size="56" font-weight="bold" fill="#F5F5F7" filter="url(#heroNumGlow)">$416,161M</text>
+    <rect x="442" y="392" width="136" height="36" rx="6" fill="#16A34A" fill-opacity="0.20" stroke="#16A34A" stroke-width="1"/>
+    <text x="510" y="416" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#34D399" text-anchor="middle">+6.43% YoY</text>
+    <text x="92" y="464" font-size="16" fill="#A1A1A6">较 FY2024 ($391,035M) 净增 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#F5F5F7">+$25,126M</tspan> · 四个季度同比全部为正</text>
   </g>
 
-  <g id="metric-services-share" data-pptx-bounds="744 440 320 160">
-    <text x="744" y="470" font-size="18" fill="#64748B">服务在增量中的贡献</text>
-    <text x="744" y="546" font-size="64" font-weight="bold" font-family="Consolas" fill="#2B6CB0">51.7%</text>
-    <text x="744" y="584" font-size="24" fill="#1E293B">高于全部产品之和</text>
+  <!-- Left Executive Radar Ribbon -->
+  <g id="cover-risk-ribbon" data-pptx-bounds="64 498 656 76">
+    <rect x="64" y="498" width="206" height="76" rx="8" fill="#171B24" stroke="#2A3140" stroke-width="1"/>
+    <text x="82" y="524" font-size="14" fill="#A1A1A6">综合毛利率 · 结构抬升</text>
+    <text x="82" y="558" font-family="Consolas, monospace" font-size="24" font-weight="bold" fill="#FBBF24">46.91% <tspan font-size="14" fill="#A1A1A6">+70bps</tspan></text>
+
+    <rect x="288" y="498" width="206" height="76" rx="8" fill="#171B24" stroke="#2A3140" stroke-width="1"/>
+    <text x="306" y="524" font-size="14" fill="#A1A1A6">可比口径净利润增速</text>
+    <text x="306" y="558" font-size="14" fill="#A1A1A6"><tspan font-family="Consolas, monospace" font-size="24" font-weight="bold" fill="#2997FF">+7.72%</tspan> 非+19.5%</text>
+
+    <rect x="512" y="498" width="208" height="76" rx="8" fill="#171B24" stroke="#DC2626" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="524" y="524" font-size="14" fill="#F87171">两处集中收缩序列</text>
+    <text x="524" y="556" font-size="13" font-weight="bold" fill="#F87171">大中华<tspan font-family="Consolas, monospace">−3.85%</tspan> / 穿戴<tspan font-family="Consolas, monospace">−3.56%</tspan></text>
   </g>
 
-  <g id="cover-meta" data-pptx-bounds="1020 104 196 112">
-    <use data-icon="simple-icons/apple" x="1168" y="110" width="48" height="48" fill="#1E293B"/>
-    <text x="1216" y="196" font-size="18" fill="#64748B" text-anchor="end">财年截止 2025-09-27</text>
+  <!-- Right Machined Titanium Incremental Growth Monolith -->
+  <g id="cover-split-monolith" data-pptx-bounds="756 148 460 424">
+    <g id="p01-split-housing" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="756 148 460 424" data-pptx-av-adj2="val 5500" fill="#171B24" stroke="#2A3140" stroke-width="1.5">
+<path d="M 756 148 L 1192.68 148 L 1216 171.32 L 1216 572 L 1216 572 L 779.32 572 L 756 548.68 L 756 148 Z"/>
+</g>
+    <text x="792" y="188" font-size="16" font-weight="bold" fill="#A1A1A6">年度净增量核心归因</text>
+    <text x="1180" y="188" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#2997FF" text-anchor="end">+$25,126M</text>
+    <line x1="792" y1="204" x2="1180" y2="204" stroke="#2A3140" stroke-width="1"/>
+
+    <!-- Services 51.7% dominant block -->
+    <g id="p01-growth-chevron" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="792 234 24 18" fill="#16A34A" stroke="none">
+<path d="M 792 234 L 807 234 L 816 243 L 807 252 L 792 252 L 801 243 Z"/>
+</g>
+    <text x="828" y="250" font-size="20" font-weight="bold" fill="#34D399">服务业务（Services）</text>
+    <text x="792" y="318" font-family="Consolas, monospace" font-size="56" font-weight="bold" fill="#34D399">51.7%</text>
+    <text x="992" y="294" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#F5F5F7">+$12,989M</text>
+    <text x="992" y="320" font-size="14" fill="#A1A1A6">同比 +13.51% · 八季零回落</text>
+
+    <!-- Exact 51.7% vs 48.3% split rail (total width 388px: 200.6px vs 187.4px) -->
+    <rect x="792" y="346" width="201" height="14" rx="3" fill="#16A34A"/>
+    <rect x="997" y="346" width="183" height="14" rx="3" fill="#0071E3"/>
+    <text x="792" y="380" font-size="14" font-weight="bold" fill="#34D399">51.7% 服务</text>
+    <text x="1180" y="380" font-size="14" font-weight="bold" fill="#2997FF" text-anchor="end">48.3% 全部产品</text>
+
+    <line x1="792" y1="398" x2="1180" y2="398" stroke="#2A3140" stroke-width="1"/>
+
+    <!-- Products 48.3% block -->
+    <text x="792" y="428" font-size="18" font-weight="bold" fill="#F5F5F7">全部硬件产品合计（Products）</text>
+    <text x="792" y="482" font-family="Consolas, monospace" font-size="38" font-weight="bold" fill="#F5F5F7">48.3%</text>
+    <text x="960" y="462" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#F5F5F7">+$12,137M</text>
+    <text x="960" y="486" font-size="14" fill="#A1A1A6">同比 +4.12% · 内部冷热分化</text>
+
+    <!-- Bottom audit badge -->
+    <rect x="792" y="510" width="388" height="42" rx="6" fill="#0E1015" stroke="#2A3140" stroke-width="1"/>
+    <use data-icon="tabler-outline/shield-check" x="806" y="520" width="22" height="22" fill="#34D399" stroke-width="2"/>
+    <text x="838" y="537" font-size="14" fill="#F5F5F7">服务以 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#34D399">26.23%</tspan> 收入体量，贡献 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#34D399">77.6%</tspan> 毛利增量</text>
   </g>
 
-  <g id="cover-source" data-pptx-bounds="64 640 1152 54">
-    <line x1="64" y1="648" x2="1216" y2="648" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="64" y="684" font-size="16" fill="#64748B">数据来源:Apple Inc. 各季度 Condensed Consolidated Financial Statements(Unaudited),Apple Newsroom 公开 PDF</text>
+  <!-- Cover Footer -->
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="64 646 1152 36">
+    <line x1="64" y1="646" x2="1216" y2="646" stroke="#2A3140" stroke-width="1"/>
+    <text x="64" y="672" font-size="14" fill="#A1A1A6">数据来源：Apple Newsroom FY2025 Q1–Q4 Condensed Consolidated Financial Statements (Unaudited) · 金额单位：百万美元</text>
+    <text x="1216" y="672" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#A1A1A6" text-anchor="end">01 / 12</text>
   </g>
 </svg>

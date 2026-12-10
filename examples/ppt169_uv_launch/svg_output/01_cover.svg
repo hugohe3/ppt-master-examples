@@ -1,63 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="cover"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="22">
   <defs>
-    <filter id="winGlow" x="-8%" y="-14%" width="116%" height="128%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b" />
-      <feFlood flood-color="#4CC9F0" flood-opacity="0.30" result="c" />
-      <feComposite in="c" in2="b" operator="in" result="g" />
-      <feMerge><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4CC9F0" />
-      <stop offset="100%" stop-color="#FF8A3D" />
+    <linearGradient id="coverBgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0A1A"/>
+      <stop offset="55%" stop-color="#130E28"/>
+      <stop offset="100%" stop-color="#0B0F1F"/>
     </linearGradient>
+    <radialGradient id="coreHaloGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0D0A1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentRuleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9D5CFF"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="violetGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/>
+      <feFlood flood-color="#9D5CFF" flood-opacity="0.50" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="mintGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feFlood flood-color="#10B981" flood-opacity="0.45" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220" />
+  <!-- Native Slide Background -->
+  <rect id="bg-cover" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#coverBgGrad)"/>
 
-  <g id="p01-grid" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" stroke="#1E2A3D" stroke-width="1">
-    <line x1="140" y1="0" x2="140" y2="720" />
-    <line x1="1140" y1="0" x2="1140" y2="720" />
-    <line x1="0" y1="140" x2="1280" y2="140" />
-    <line x1="0" y1="556" x2="1280" y2="556" />
+  <!-- Subtle Dark-Lab Engineering Coordinate Grid -->
+  <path id="bg-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#2E2554" stroke-width="1" stroke-opacity="0.32"/>
+
+  <!-- Subtle Ambient Telemetry Rail (animated via slow path_right) -->
+  <g id="cover-ambient-orbit" data-pptx-bounds="792 56 424 38">
+    <line x1="796" y1="75" x2="1208" y2="75" stroke="#2E2554" stroke-width="1.5"/>
+    <rect x="810" y="72" width="112" height="6" rx="3" fill="url(#accentRuleGrad)"/>
+    <circle cx="934" cy="75" r="4" fill="#06B6D4"/>
+    <text x="1208" y="69" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="end">RUST STATIC BINARY · PUBGRUB</text>
   </g>
 
-  <g id="p01-hero" data-pptx-bounds="140 176 1000 316">
-    <rect x="140" y="176" width="1000" height="316" rx="4" fill="#131C2E" stroke="#4CC9F0" stroke-width="1" filter="url(#winGlow)" />
-    <line x1="140" y1="214" x2="1140" y2="214" stroke="#243349" stroke-width="1" />
-    <circle cx="164" cy="195" r="5" fill="#FF8A3D" />
-    <circle cx="184" cy="195" r="5" fill="#243349" />
-    <circle cx="204" cy="195" r="5" fill="#243349" />
-    <text x="228" y="202" font-family="Consolas, monospace" font-size="18" fill="#9BA9BC">~/dev — uv</text>
-    <text x="176" y="300" font-size="64" font-weight="bold" fill="#E6EDF3"><tspan x="176" dy="0">一个二进制,</tspan><tspan x="176" dy="80">收干净 <tspan fill="#4CC9F0">Python</tspan> 装包那一摊</tspan></text>
-    <text x="176" y="440" font-size="32" fill="#E6EDF3">极快的 Python 包与项目管理器,用 Rust 写成</text>
-    <text x="176" y="472" font-size="18" fill="#9BA9BC">An extremely fast Python package and project manager, written in Rust.</text>
+  <!-- Hero Title & Launch Proposition -->
+  <g id="cover-hero" data-pptx-bounds="56 56 710 326">
+    <g id="p01-kicker-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="64 62 468 36" data-pptx-av-adj="val 25000" fill="#17122E" stroke="#7C3AED" stroke-width="1.5">
+      <path d="M 64 62 L 523 62 L 532 71 L 532 98 L 64 98 Z"/>
+    </g>
+    <use data-icon="simple-icons/astral" x="78" y="70" width="20" height="20" fill="#9D5CFF"/>
+    <text x="110" y="86" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#06B6D4" letter-spacing="0.8">ASTRAL KEYNOTE · UV 0.12.10 · 2026-09-04</text>
+
+    <text x="64" y="180" font-size="54" font-weight="700" fill="#F3F4F6">
+      <tspan x="64" dy="0">一个 <tspan fill="#9D5CFF">Rust</tspan> 二进制，</tspan>
+      <tspan x="64" dy="74">终结 Python 工具碎片化</tspan>
+    </text>
+
+    <rect x="64" y="282" width="160" height="4" rx="2" fill="url(#accentRuleGrad)"/>
+
+    <text x="64" y="324" font-family="Consolas, monospace" font-size="18" fill="#A5A3C2">
+      <tspan x="64" dy="0">“An extremely fast Python package and project manager,</tspan>
+      <tspan x="64" dy="28">written in Rust.” — Astral (Creators of Ruff)</tspan>
+    </text>
   </g>
 
-  <g id="p01-identity" data-pptx-bounds="140 508 1000 48" fill="#9BA9BC">
-    <text x="140" y="540" font-family="Consolas, monospace" font-size="20">uv <tspan fill="#FF8A3D">0.12.10</tspan> · released 2026-09-04 · docs.astral.sh/uv</text>
-    <use data-icon="simple-icons/rust" x="1052" y="516" width="32" height="32" />
-    <use data-icon="simple-icons/python" x="1100" y="516" width="32" height="32" />
+  <!-- KPI Card 1: 7 to 1 Consolidation -->
+  <g id="cover-kpi-consolidate" data-pptx-bounds="56 404 218 156">
+    <rect x="64" y="408" width="206" height="148" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.5"/>
+    <rect x="64" y="408" width="206" height="4" rx="2" fill="#9D5CFF"/>
+    <use data-icon="phosphor-duotone/arrows-merge" x="82" y="426" width="24" height="24" fill="#9D5CFF"/>
+    <text x="114" y="444" font-size="16" font-weight="700" fill="#A5A3C2">统一入口</text>
+    <text x="82" y="502" font-family="Consolas, monospace" font-size="46" font-weight="700" fill="#F3F4F6">7 → 1</text>
+    <text x="82" y="538" font-size="16" fill="#A5A3C2">收编七类传统工具</text>
   </g>
 
-  <g id="p01-tool-cluster" data-pptx-bounds="264 580 752 48">
-    <rect x="264" y="584" width="76" height="44" rx="4" fill="#131C2E" stroke="#243349" stroke-width="1" />
-    <text x="302" y="613" font-family="Consolas, monospace" font-size="20" fill="#9BA9BC" text-anchor="middle">pip</text>
-    <rect x="356" y="584" width="148" height="44" rx="4" fill="#131C2E" stroke="#243349" stroke-width="1" />
-    <text x="430" y="613" font-family="Consolas, monospace" font-size="20" fill="#9BA9BC" text-anchor="middle">pip-tools</text>
-    <rect x="520" y="584" width="88" height="44" rx="4" fill="#131C2E" stroke="#243349" stroke-width="1" />
-    <text x="564" y="613" font-family="Consolas, monospace" font-size="20" fill="#9BA9BC" text-anchor="middle">pipx</text>
-    <rect x="624" y="584" width="100" height="44" rx="4" fill="#131C2E" stroke="#243349" stroke-width="1" />
-    <text x="674" y="613" font-family="Consolas, monospace" font-size="20" fill="#9BA9BC" text-anchor="middle">pyenv</text>
-    <rect x="740" y="584" width="160" height="44" rx="4" fill="#131C2E" stroke="#243349" stroke-width="1" />
-    <text x="820" y="613" font-family="Consolas, monospace" font-size="20" fill="#9BA9BC" text-anchor="middle">virtualenv</text>
-    <rect x="916" y="584" width="100" height="44" rx="4" fill="#131C2E" stroke="#243349" stroke-width="1" />
-    <text x="966" y="613" font-family="Consolas, monospace" font-size="20" fill="#9BA9BC" text-anchor="middle">twine</text>
+  <!-- KPI Card 2: 10-100x Speedup (Emphasis Target) -->
+  <g id="cover-kpi-speed" data-pptx-bounds="286 404 250 156">
+    <rect x="290" y="408" width="242" height="148" rx="8" fill="#17122E" stroke="#10B981" stroke-width="1.5"/>
+    <rect x="290" y="408" width="242" height="4" rx="2" fill="#10B981"/>
+    <use data-icon="phosphor-duotone/lightning" x="308" y="426" width="24" height="24" fill="#10B981"/>
+    <text x="340" y="444" font-size="16" font-weight="700" fill="#10B981">官方实测提速</text>
+    <text x="308" y="502" font-family="Consolas, monospace" font-size="46" font-weight="700" fill="#10B981" filter="url(#mintGlow)">10–100×</text>
+    <text x="308" y="538" font-size="16" fill="#A5A3C2">较 pip 加速 · Astral macOS</text>
   </g>
 
-  <g id="p01-footer" data-pptx-bounds="72 646 1136 40">
-    <line x1="72" y1="652" x2="1208" y2="652" stroke="#243349" stroke-width="1" />
-    <text x="72" y="676" font-size="16" fill="#9BA9BC">来源:uv 官方文档首页(docs.astral.sh/uv)· 版本与发布日期取自 uv CHANGELOG</text>
-    <rect x="1140" y="662" width="24" height="3" fill="url(#accentRule)" />
-    <text x="1208" y="676" font-family="Consolas, monospace" font-size="16" fill="#9BA9BC" text-anchor="end">01 / 14</text>
+  <!-- KPI Card 3: Zero Prerequisites -->
+  <g id="cover-kpi-zero" data-pptx-bounds="548 404 218 156">
+    <rect x="552" y="408" width="206" height="148" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.5"/>
+    <rect x="552" y="408" width="206" height="4" rx="2" fill="#06B6D4"/>
+    <use data-icon="phosphor-duotone/cpu" x="570" y="426" width="24" height="24" fill="#06B6D4"/>
+    <text x="602" y="444" font-size="16" font-weight="700" fill="#A5A3C2">零前置依赖</text>
+    <text x="570" y="502" font-size="44" font-weight="700" fill="#06B6D4"><tspan font-family="Consolas, monospace">0</tspan> 依赖</text>
+    <text x="570" y="538" font-size="16" fill="#A5A3C2">无需预装 Python / Rust</text>
+  </g>
+
+  <!-- Right Focal Centerpiece: Glowing uv Core Emblem -->
+  <g id="cover-core-emblem" data-pptx-bounds="808 112 400 376">
+    <circle cx="1008" cy="300" r="184" fill="url(#coreHaloGrad)"/>
+    <circle cx="1008" cy="300" r="168" fill="none" stroke="#2E2554" stroke-width="1.5" stroke-dasharray="6,6"/>
+    <g id="p01-orbit-ring" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="donut" data-pptx-frame="858 150 300 300" data-pptx-av-adj="val 3500" fill="#2E2554" stroke="#7C3AED" fill-opacity="0.45" stroke-width="1.5" stroke-opacity="0.55">
+      <path d="M 858 300 A 150 150 0 0 1 1008 150 A 150 150 0 0 1 1158 300 A 150 150 0 0 1 1008 450 A 150 150 0 0 1 858 300 Z M 868.5 300 A 139.5 139.5 0 0 0 1008 439.5 A 139.5 139.5 0 0 0 1147.5 300 A 139.5 139.5 0 0 0 1008 160.5 A 139.5 139.5 0 0 0 868.5 300 Z"/>
+    </g>
+    <g id="p01-uv-hex" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="918 210 180 180" fill="#17122E" stroke="#9D5CFF" stroke-width="3" filter="url(#violetGlow)">
+      <path d="M 918 300 L 963 210 L 1053 210 L 1098 300 L 1053 390 L 963 390 Z"/>
+    </g>
+    <text x="1008" y="308" font-family="Consolas, monospace" font-size="58" font-weight="700" fill="#F3F4F6" text-anchor="middle">uv</text>
+    <text x="1008" y="340" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#06B6D4" text-anchor="middle" letter-spacing="1.5">SINGLE BINARY</text>
+
+    <!-- Ecosystem Brand Badges on Orbit Cardinal Points -->
+    <rect x="932" y="122" width="152" height="32" rx="16" fill="#17122E" stroke="#7C3AED" stroke-width="1.2"/>
+    <use data-icon="simple-icons/rust" x="948" y="129" width="18" height="18" fill="#F59E0B"/>
+    <text x="974" y="143" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#F3F4F6">Rust Powered</text>
+
+    <rect x="820" y="446" width="176" height="32" rx="16" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <use data-icon="simple-icons/python" x="836" y="453" width="18" height="18" fill="#06B6D4"/>
+    <text x="862" y="467" font-family="Consolas, monospace" font-size="14" fill="#F3F4F6">Python 3.8–3.15</text>
+
+    <rect x="1012" y="446" width="184" height="32" rx="16" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <use data-icon="simple-icons/pypi" x="1028" y="453" width="18" height="18" fill="#10B981"/>
+    <text x="1054" y="467" font-family="Consolas, monospace" font-size="14" fill="#F3F4F6">uv.lock Universal</text>
+  </g>
+
+  <!-- Replaced 7 Legacy Tools Telemetry Strip -->
+  <g id="cover-legacy-strip" data-pptx-bounds="792 504 432 104">
+    <text x="798" y="524" font-size="14" font-weight="700" fill="#F59E0B">取代 7 类传统工具入口（docs.astral.sh/uv Highlights）</text>
+    <!-- Row 1: 4 chips -->
+    <rect x="798" y="536" width="76" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="836" y="556" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">pip</text>
+
+    <rect x="884" y="536" width="114" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="941" y="556" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">pip-tools</text>
+
+    <rect x="1008" y="536" width="84" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="1050" y="556" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">pipx</text>
+
+    <rect x="1102" y="536" width="112" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="1158" y="556" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">poetry</text>
+
+    <!-- Row 2: 3 chips -->
+    <rect x="798" y="574" width="106" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="851" y="594" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">pyenv</text>
+
+    <rect x="914" y="574" width="142" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="985" y="594" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">virtualenv</text>
+
+    <rect x="1066" y="574" width="148" height="30" rx="6" fill="#17122E" stroke="#473B75" stroke-width="1"/>
+    <text x="1140" y="594" font-family="Consolas, monospace" font-size="14" fill="#A5A3C2" text-anchor="middle">twine + more</text>
+  </g>
+
+  <!-- Footer Discipline Line -->
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="56 640 1168 44">
+    <line x1="64" y1="644" x2="1216" y2="644" stroke="#2E2554" stroke-width="1"/>
+    <text x="64" y="672" font-size="14" fill="#A5A3C2">版本依据：uv 0.12.10（2026-09-04, CHANGELOG.md） · 口径纪律：全卷所有性能倍率均标明 Astral macOS 实测条件，未做本机复测</text>
+    <text x="1216" y="672" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#9D5CFF" text-anchor="end">01 / 12</text>
   </g>
 </svg>

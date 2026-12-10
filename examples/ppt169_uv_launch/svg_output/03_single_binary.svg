@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="section"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="22">
+  <defs>
+    <linearGradient id="darkLabBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0A1A"/>
+      <stop offset="60%" stop-color="#140E2B"/>
+      <stop offset="100%" stop-color="#0A1020"/>
+    </linearGradient>
+    <linearGradient id="uvVaultGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A1238"/>
+      <stop offset="100%" stop-color="#121B33"/>
+    </linearGradient>
+    <linearGradient id="topAccentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9D5CFF"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="violetGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/>
+      <feFlood flood-color="#9D5CFF" flood-opacity="0.50" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Native Dark Anchor Background -->
+  <rect id="bg-p03" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#darkLabBg)"/>
+
+  <!-- Dark Engineering Grid -->
+  <path id="bg-grid-p03" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#2E2554" stroke-width="1" stroke-opacity="0.30"/>
+
+  <!-- Page Header -->
+  <g id="p03-header" data-pptx-bounds="56 30 1168 88">
+    <text x="56" y="52" font-size="14" font-weight="700" fill="#06B6D4" letter-spacing="0.8"><tspan font-family="Consolas, monospace">02 / UNIFIED ARCHITECTURE</tspan> · 单一二进制收编全局</text>
+    <text x="56" y="96" font-size="36" font-weight="700" fill="#F3F4F6">单个 <tspan fill="#9D5CFF">Rust</tspan> 静态二进制，收编全链路入口</text>
+    <rect x="56" y="110" width="1168" height="2" fill="url(#topAccentBar)"/>
+  </g>
+
+  <!-- 6 Independent Retiring Legacy Tool Chips (Animated Exit Sequence) -->
+  <g id="legacy-pip" data-pptx-bounds="56 132 198 48">
+    <rect x="56" y="132" width="198" height="48" rx="6" fill="#17122E" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="72" y="162" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#F59E0B" text-decoration="line-through">pip</text>
+    <text x="238" y="162" font-size="14" fill="#A5A3C2" text-anchor="end">依赖安装</text>
+  </g>
+
+  <g id="legacy-piptools" data-pptx-bounds="270 132 198 48">
+    <rect x="270" y="132" width="198" height="48" rx="6" fill="#17122E" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="286" y="162" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#F59E0B" text-decoration="line-through">pip-tools</text>
+    <text x="452" y="162" font-size="14" fill="#A5A3C2" text-anchor="end">锁版本</text>
+  </g>
+
+  <g id="legacy-pipx" data-pptx-bounds="484 132 198 48">
+    <rect x="484" y="132" width="198" height="48" rx="6" fill="#17122E" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="500" y="162" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#F59E0B" text-decoration="line-through">pipx</text>
+    <text x="666" y="162" font-size="14" fill="#A5A3C2" text-anchor="end">CLI 沙箱</text>
+  </g>
+
+  <g id="legacy-pyenv" data-pptx-bounds="56 194 198 48">
+    <rect x="56" y="194" width="198" height="48" rx="6" fill="#17122E" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="72" y="224" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#F59E0B" text-decoration="line-through">pyenv</text>
+    <text x="238" y="224" font-size="14" fill="#A5A3C2" text-anchor="end">解释器</text>
+  </g>
+
+  <g id="legacy-virtualenv" data-pptx-bounds="270 194 198 48">
+    <rect x="270" y="194" width="198" height="48" rx="6" fill="#17122E" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="286" y="224" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#F59E0B" text-decoration="line-through">virtualenv</text>
+    <text x="452" y="224" font-size="14" fill="#A5A3C2" text-anchor="end">建环境</text>
+  </g>
+
+  <g id="legacy-twine" data-pptx-bounds="484 194 198 48">
+    <rect x="484" y="194" width="198" height="48" rx="6" fill="#17122E" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <text x="500" y="224" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#F59E0B" text-decoration="line-through">twine</text>
+    <text x="666" y="224" font-size="14" fill="#A5A3C2" text-anchor="end">项目 / 发包</text>
+  </g>
+
+  <!-- Converging Native Preset Down Arrows -->
+  <g id="p03-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="140 252 30 34" fill="#F59E0B" stroke="none" fill-opacity="0.75">
+    <path d="M 140 271 L 147.5 271 L 147.5 252 L 162.5 252 L 162.5 271 L 170 271 L 155 286 Z"/>
+  </g>
+  <g id="p03-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="354 252 30 34" fill="#9D5CFF" stroke="none" fill-opacity="0.9">
+    <path d="M 354 271 L 361.5 271 L 361.5 252 L 376.5 252 L 376.5 271 L 384 271 L 369 286 Z"/>
+  </g>
+  <g id="p03-arrow-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="568 252 30 34" fill="#06B6D4" stroke="none" fill-opacity="0.75">
+    <path d="M 568 271 L 575.5 271 L 575.5 252 L 590.5 252 L 590.5 271 L 598 271 L 583 286 Z"/>
+  </g>
+
+  <!-- Unified uv Single-Binary Core Vault (Morph Pair 1 Source -> P04 uv-core-badge) -->
+  <g id="uv-hub-anchor" data-pptx-bounds="56 296 626 254">
+    <rect x="56" y="296" width="626" height="254" rx="10" fill="url(#uvVaultGrad)" stroke="#9D5CFF" stroke-width="2"/>
+    <g id="p03-uv-hex" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="84 344 152 152" fill="#1E163D" stroke="#9D5CFF" stroke-width="3" filter="url(#violetGlow)">
+      <path d="M 84 420 L 122 344 L 198 344 L 236 420 L 198 496 L 122 496 Z"/>
+    </g>
+    <text x="160" y="426" font-family="Consolas, monospace" font-size="48" font-weight="700" fill="#F3F4F6" text-anchor="middle">uv</text>
+    <text x="160" y="454" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#10B981" text-anchor="middle">RUST CORE</text>
+
+    <use data-icon="simple-icons/rust" x="260" y="318" width="22" height="22" fill="#F59E0B"/>
+    <text x="290" y="336" font-size="16" font-weight="700" fill="#06B6D4">官方文档 Highlights #1 定位原话</text>
+    <text x="260" y="370" font-family="Consolas, monospace" font-size="16" fill="#F3F4F6">
+      <tspan x="260" dy="0">“A single tool to replace pip, pip-tools,</tspan>
+      <tspan x="260" dy="25">pipx, poetry, pyenv, twine, virtualenv,</tspan>
+      <tspan x="260" dy="25">and more.”</tspan>
+    </text>
+
+    <!-- Core Engine Spec Chips -->
+    <rect x="260" y="446" width="124" height="32" rx="6" fill="#0D0A1A" stroke="#7C3AED" stroke-width="1"/>
+    <text x="322" y="467" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#9D5CFF" text-anchor="middle">pubgrub-rs</text>
+
+    <rect x="396" y="446" width="134" height="32" rx="6" fill="#0D0A1A" stroke="#10B981" stroke-width="1"/>
+    <text x="463" y="467" font-size="14" font-weight="700" fill="#10B981" text-anchor="middle">零 Python 依赖</text>
+
+    <rect x="542" y="446" width="118" height="32" rx="6" fill="#0D0A1A" stroke="#06B6D4" stroke-width="1"/>
+    <text x="601" y="467" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#06B6D4" text-anchor="middle">uv.lock</text>
+
+    <text x="260" y="510" font-size="15" fill="#A5A3C2">
+      <tspan x="260" dy="0">统一且模块化：既可整套接管项目，</tspan>
+      <tspan x="260" dy="22">也可单独作为解析或装包引擎切入。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Column: 4 Core Architectural Pillars -->
+  <g id="p03-pillar-1" data-pptx-bounds="714 132 510 94">
+    <rect x="714" y="132" width="510" height="94" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <rect x="714" y="132" width="4" height="94" rx="2" fill="#9D5CFF"/>
+    <use data-icon="phosphor-duotone/cpu" x="734" y="152" width="32" height="32" fill="#9D5CFF"/>
+    <text x="778" y="164" font-size="20" font-weight="700" fill="#F3F4F6">01 单静态二进制 + PubGrub 求解</text>
+    <text x="778" y="192" font-size="15" fill="#A5A3C2">
+      <tspan x="778" dy="0">Rust 原生编译并集成 <tspan font-family="Consolas, monospace" fill="#06B6D4">pubgrub-rs</tspan> 求解器，</tspan>
+      <tspan x="778" dy="22">独立于 Python 存在，彻底摆脱环境自举死锁。</tspan>
+    </text>
+  </g>
+
+  <g id="p03-pillar-2" data-pptx-bounds="714 240 510 94">
+    <rect x="714" y="240" width="510" height="94" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <rect x="714" y="240" width="4" height="94" rx="2" fill="#06B6D4"/>
+    <use data-icon="phosphor-duotone/lock-key" x="734" y="260" width="32" height="32" fill="#06B6D4"/>
+    <text x="778" y="272" font-size="20" font-weight="700" fill="#F3F4F6">02 跨平台通用锁文件 uv.lock</text>
+    <text x="778" y="300" font-size="15" fill="#A5A3C2">
+      <tspan x="778" dy="0">单份人类可读 TOML 锁文件记录完整解析树，</tspan>
+      <tspan x="778" dy="22">跨 macOS / Linux / Windows 确定性一致复现。</tspan>
+    </text>
+  </g>
+
+  <g id="p03-pillar-3" data-pptx-bounds="714 348 510 94">
+    <rect x="714" y="348" width="510" height="94" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <rect x="714" y="348" width="4" height="94" rx="2" fill="#10B981"/>
+    <use data-icon="phosphor-duotone/hard-drives" x="734" y="368" width="32" height="32" fill="#10B981"/>
+    <text x="778" y="380" font-size="20" font-weight="700" fill="#F3F4F6">03 全局缓存 + 零拷贝磁盘去重</text>
+    <text x="778" y="408" font-size="15" fill="#A5A3C2">
+      <tspan x="778" dy="0">全局模块缓存避免重复下载构建，macOS 用</tspan>
+      <tspan x="778" dy="22"><tspan font-family="Consolas, monospace" fill="#10B981">reflink</tspan>、Linux 用 <tspan font-family="Consolas, monospace" fill="#10B981">hardlink</tspan> 极致省盘。</tspan>
+    </text>
+  </g>
+
+  <g id="p03-pillar-4" data-pptx-bounds="714 456 510 94">
+    <rect x="714" y="456" width="510" height="94" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <rect x="714" y="456" width="4" height="94" rx="2" fill="#F59E0B"/>
+    <use data-icon="phosphor-duotone/shield-check" x="734" y="476" width="32" height="32" fill="#F59E0B"/>
+    <text x="778" y="488" font-size="20" font-weight="700" fill="#F3F4F6">04 原生标准协议栈，零厂商锁定</text>
+    <text x="778" y="516" font-size="15" fill="#A5A3C2">
+      <tspan x="778" dy="0">Rust 从零实现 PEP 440 / 508 / 517 / 405 /</tspan>
+      <tspan x="778" dy="22">621 / 723 / 735，生成的 .venv 与原工具互换。</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Command Rail (Morph Pair 1b Source -> P04 demo-terminal-frame) -->
+  <g id="cli-command-bar" data-pptx-bounds="56 570 818 68">
+    <rect x="56" y="570" width="818" height="68" rx="8" fill="#130F26" stroke="#7C3AED" stroke-width="1.5"/>
+    <use data-icon="phosphor-duotone/terminal-window" x="74" y="592" width="24" height="24" fill="#06B6D4"/>
+    <text x="110" y="610" font-family="Consolas, monospace" font-size="16" fill="#F3F4F6">
+      <tspan fill="#10B981" font-weight="700">$</tspan> uv init  <tspan fill="#9D5CFF">→</tspan>  uv add  <tspan fill="#9D5CFF">→</tspan>  uv lock  <tspan fill="#9D5CFF">→</tspan>  uv sync / run  <tspan fill="#64748B">|</tspan>  <tspan fill="#06B6D4">uv pip</tspan>
+    </text>
+  </g>
+
+  <!-- Clickable Official Docs Native Hyperlink -->
+  <a href="https://docs.astral.sh/uv/">
+    <g id="p03-docs-link" data-pptx-bounds="892 570 332 68">
+      <rect x="892" y="570" width="332" height="68" rx="8" fill="#1E163D" stroke="#06B6D4" stroke-width="1.5"/>
+      <use data-icon="phosphor-duotone/book-open" x="912" y="592" width="24" height="24" fill="#06B6D4"/>
+      <text x="946" y="600" font-size="14" fill="#A5A3C2">官方入口（点击访问）</text>
+      <text x="946" y="624" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#06B6D4" text-decoration="underline">docs.astral.sh/uv →</text>
+    </g>
+  </a>
+
+  <!-- Footer -->
+  <g id="p03-footer" data-pptx-role="footer" data-pptx-bounds="56 654 1168 42" font-size="14">
+    <line x1="56" y1="658" x2="1224" y2="658" stroke="#2E2554" stroke-width="1"/>
+    <text x="56" y="684" fill="#A5A3C2">出处：docs.astral.sh/uv（Highlights） · astral.sh/blog/uv（2024-02-15） · BENCHMARKS.md</text>
+    <text x="1224" y="684" font-family="Consolas, monospace" font-weight="700" fill="#9D5CFF" text-anchor="end">03 / 12</text>
+  </g>
+</svg>

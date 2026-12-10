@@ -1,60 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
-  <line id="header-rule" data-pptx-role="decoration" x1="64" y1="180" x2="1216" y2="180" stroke="#1E293B" stroke-width="2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <linearGradient id="topRailLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0071E3" />
+      <stop offset="65%" stop-color="#2997FF" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+  </defs>
 
-  <g id="page-header" data-pptx-bounds="64 52 1152 116">
-    <text x="64" y="100" font-size="44" font-weight="bold" fill="#1E293B">25,126 百万美元增量里,服务贡献 51.7%</text>
-    <text x="64" y="146" font-size="28" fill="#64748B">收入增量的过半来自服务,产品四个品类合计只贡献 48.3%</text>
+  
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F5F7" />
+
+  
+  <g id="top-rail" data-pptx-role="header" data-pptx-bounds="64 32 1152 28">
+    <rect x="64" y="32" width="1152" height="3" fill="url(#topRailLight)" />
+    <text x="64" y="54" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0071E3" letter-spacing="1">PART 01 · INCREMENTAL REVENUE BRIDGE</text>
+    <text x="1216" y="54" font-size="14" fill="#6E6E73" text-anchor="end">零残差桥接校验：391,035 + 12,137 + 12,989 = 416,161（百万美元）</text>
   </g>
 
-  <g id="revenue-bridge" data-pptx-replace-with="chart" data-pptx-bounds="64 268 760 340" data-pptx-fallback-sha256="694f5901f101c1bfa1ec1494642a1f1f254ae710cd80afa0a99795fd13109936">
+  
+  <g id="page-header" data-pptx-bounds="64 68 852 74">
+    <text x="64" y="104" font-size="34" font-weight="bold" fill="#1D1D1F">$25,126M 增量拆解：服务独揽 51.7%</text>
+    <text x="64" y="132" font-size="18" fill="#6E6E73">服务以 26.23% 收入基盘贡献过半增量，首次超越四大硬件产品线增量之和</text>
+  </g>
+
+  <g id="morph-rev-hero" data-pptx-bounds="936 70 280 62">
+    <rect x="936" y="70" width="280" height="62" rx="8" fill="#0E1015" />
+    <rect x="936" y="70" width="5" height="62" rx="2" fill="#0071E3" />
+    <text x="954" y="94" font-size="14" fill="#A1A1A6">年度净增量（+6.43%）</text>
+    <text x="954" y="122" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#34D399">+$25,126M <tspan font-size="14" fill="#F5F5F7">→ $416.2B</tspan></text>
+  </g>
+
+  
+  <g id="revenue-bridge" data-pptx-bounds="64 148 1152 332" data-pptx-replace-with="chart" data-pptx-fallback-sha256="6cc14f52b19af4f9ffe400323e9b275df97a0b67f501d368184a0a7152890e27">
     <metadata type="application/json">
-{
-  "schema": "ppt-master.native-chart.v1",
-  "name": "revenue-bridge",
-  "type": "waterfall",
-  "x": 64, "y": 268, "width": 760, "height": 340,
-  "categories": ["产品贡献", "服务贡献", "增量合计"],
-  "series": [{"name": "收入增量", "values": [12137, 12989, 25126]}],
-  "subtotal_indices": [2],
-  "style": {
-    "colors": ["#7BA7D4", "#2B6CB0", "#1E293B"],
-    "font_family": "Microsoft YaHei",
-    "axis_font_size": 18,
-    "text_color": "#1E293B"
-  },
-  "notes": ["+12,137", "+12,989", "25,126"]
-}
+      {
+        "name": "revenue-bridge",
+        "x": 64,
+        "y": 148,
+        "width": 1152,
+        "height": 332,
+        "type": "waterfall",
+        "categories": ["FY2024 合计", "产品增量", "服务增量", "FY2025 合计"],
+        "values": [391035, 12137, 12989, 416161],
+        "subtotals": [0, 3],
+        "notes": [
+          {"text": "391,035", "width": 120},
+          {"text": "+12,137", "width": 120},
+          {"text": "+12,989", "width": 120},
+          {"text": "416,161", "width": 120}
+        ],
+        "style": {
+          "colors": ["#1D1D1F", "#16A34A", "#DC2626"],
+          "chart_area_fill": "#FFFFFF",
+          "plot_area_fill": "none",
+          "text_color": "#1D1D1F",
+          "axis_color": "#9CA3AF",
+          "grid_color": "#E5E7EB",
+          "font_family": "Microsoft YaHei, Arial, sans-serif",
+          "axis_font_size": 16,
+          "note_font_size": 18
+        }
+      }
     </metadata>
+
+    <rect x="64" y="148" width="1152" height="332" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
     <g id="revenue-bridge-chartArea">
-      <line id="revenue-bridge-axis" x1="120" y1="560" x2="800" y2="560" stroke="#1E293B" stroke-width="2" />
       
-      <rect x="163" y="438.6" width="140" height="121.4" fill="#7BA7D4" />
-      <rect x="390" y="308.7" width="140" height="129.9" fill="#2B6CB0" />
-      <rect x="617" y="308.7" width="140" height="251.3" fill="#1E293B" />
-      <line x1="303" y1="438.6" x2="390" y2="438.6" stroke="#64748B" stroke-width="1" stroke-dasharray="4,4" />
-      <line x1="530" y1="308.7" x2="617" y2="308.7" stroke="#64748B" stroke-width="1" stroke-dasharray="4,4" />
+      <g id="grid" stroke="#E5E7EB" stroke-width="1">
+        <line x1="112" y1="366.5" x2="1168" y2="366.5" />
+        <line x1="112" y1="299" x2="1168" y2="299" />
+        <line x1="112" y1="231.5" x2="1168" y2="231.5" />
+        <line x1="112" y1="164" x2="1168" y2="164" />
+      </g>
+      <line id="axis-x" x1="112" y1="434" x2="1168" y2="434" stroke="#9CA3AF" stroke-width="1.5" />
+      
+
+      
+      <g stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4,4">
+        <line x1="314" y1="194.05" x2="438" y2="194.05" />
+        <line x1="578" y1="186.6" x2="702" y2="186.6" />
+        <line x1="842" y1="178.63" x2="966" y2="178.63" />
+      </g>
+
+      
+      <rect x="174" y="194.05" width="140" height="239.95" rx="3" fill="#1D1D1F" />
+      <text x="244" y="182" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#1D1D1F" text-anchor="middle">391,035</text>
+      <text x="244" y="460" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">FY2024 合计</text>
+
+      
+      <rect x="438" y="186.6" width="140" height="7.45" rx="2" fill="#16A34A" />
+      <text x="508" y="176" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#15803D" text-anchor="middle">+12,137</text>
+      <text x="508" y="460" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">产品增量</text>
+
+      
+      <rect x="702" y="178.63" width="140" height="7.97" rx="2" fill="#16A34A" />
+      <text x="772" y="168" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#15803D" text-anchor="middle">+12,989</text>
+      <text x="772" y="460" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">服务增量</text>
+
+      
+      <rect x="966" y="178.63" width="140" height="255.37" rx="3" fill="#1D1D1F" />
+      <text x="1036" y="168" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#1D1D1F" text-anchor="middle">416,161</text>
+      <text x="1036" y="460" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">FY2025 合计</text>
     </g>
-    <text x="233" y="426.6" font-size="24" font-family="Consolas" font-weight="bold" fill="#1E293B" text-anchor="middle">+12,137</text>
-    <text x="460" y="296.7" font-size="24" font-family="Consolas" font-weight="bold" fill="#2B6CB0" text-anchor="middle">+12,989</text>
-    <text x="687" y="296.7" font-size="24" font-family="Consolas" font-weight="bold" fill="#1E293B" text-anchor="middle">25,126</text>
-    <text x="233" y="592" font-size="18" fill="#1E293B" text-anchor="middle">产品贡献</text>
-    <text x="460" y="592" font-size="18" fill="#1E293B" text-anchor="middle">服务贡献</text>
-    <text x="687" y="592" font-size="18" fill="#1E293B" text-anchor="middle">增量合计</text>
   </g>
 
-  <g id="bridge-note" data-pptx-bounds="864 282 352 300">
-    <text x="864" y="300" font-size="18" fill="#64748B">收入增量拆分(百万美元)</text>
-    <text x="864" y="352" font-size="24" fill="#1E293B">FY2024 <tspan font-family="Consolas">391,035</tspan></text>
-    <text x="864" y="392" font-size="24" fill="#1E293B">+ 产品 <tspan font-family="Consolas">12,137</tspan></text>
-    <text x="864" y="432" font-size="24" fill="#2B6CB0">+ 服务 <tspan font-family="Consolas" font-weight="bold">12,989</tspan></text>
-    <line x1="864" y1="454" x2="1216" y2="454" stroke="#1E293B" stroke-width="1" />
-    <text x="864" y="492" font-size="24" font-weight="bold" fill="#1E293B">FY2025 <tspan font-family="Consolas">416,161</tspan></text>
-    <text fill="#64748B" font-size="18" x="864" y="548">服务在增量中的贡献 51.7%,</text><text fill="#64748B" font-size="18" x="864" y="574">超过全部产品之和(48.3%)</text></g>
+  
+  
+  <g id="increment-ratio-bar" data-pptx-bounds="64 498 416 136">
+    <rect x="64" y="498" width="416" height="136" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <text x="86" y="528" font-size="16" font-weight="bold" fill="#1D1D1F">+$25,126M 年度增量 100% 构成放大条</text>
+    <text x="86" y="550" font-size="14" fill="#6E6E73">零基线瀑布图中增量仅占总盘 6.4%，此处等比放大构成</text>
+    
+    <rect x="86" y="566" width="192" height="28" rx="4" fill="#16A34A" />
+    <text x="182" y="586" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">服务 <tspan font-family="Consolas, monospace">51.7%</tspan></text>
+    <rect x="282" y="566" width="176" height="28" rx="4" fill="#0071E3" />
+    <text x="370" y="586" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">产品 <tspan font-family="Consolas, monospace">48.3%</tspan></text>
+    <text x="86" y="618" font-family="Consolas, monospace" font-size="14" fill="#15803D">+$12,989M (+13.51%)</text>
+    <text x="458" y="618" font-family="Consolas, monospace" font-size="14" fill="#0071E3" text-anchor="end">+$12,137M (+4.12%)</text>
+  </g>
 
-  <g id="page-footer" data-pptx-bounds="64 644 1152 50">
-    <line x1="64" y1="652" x2="1216" y2="652" stroke="#D8DEE6" stroke-width="1" />
-    <text x="64" y="684" font-size="16" fill="#64748B">来源:「年度汇总」sheet 产品/服务净销售额两行;产品内部并非齐涨,细节见 P06</text>
-    <text x="1216" y="684" font-size="16" fill="#64748B" text-anchor="end">03</text>
+  
+  <g id="p03-bridge-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="496 554 42 24" fill="#0071E3" stroke="none">
+<path d="M 496 560 L 526 560 L 526 554 L 538 566 L 526 578 L 526 572 L 496 572 Z" />
+</g>
+
+  
+  <g id="morph-services-517" data-pptx-bounds="556 498 344 136">
+    <g id="p03-driver-plaque" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="556 498 344 136" fill="#0E1015" stroke="#16A34A" stroke-width="1.5">
+<path d="M 556 498 L 877.33 498 L 900 520.67 L 900 634 L 556 634 Z" />
+</g>
+    
+  <g transform="translate(576, 514)" fill="none" stroke="#34D399" stroke-width="2">
+    <path d="M6.657 18c-2.572 0 -4.657 -2.007 -4.657 -4.483c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 1.927 -1.551 3.487 -3.465 3.487h-11.878" />
+  </g>
+    <text x="610" y="532" font-size="16" font-weight="bold" fill="#34D399">主增长引擎确立</text>
+    <text x="576" y="586" font-family="Consolas, monospace" font-size="38" font-weight="bold" fill="#F5F5F7">51.7%</text>
+    <text x="722" y="568" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#34D399">+$12,989M</text>
+    <text x="722" y="592" font-size="14" fill="#A1A1A6">收入占比升至 26.23%</text>
+    <text x="576" y="618" font-size="14" fill="#A1A1A6">12,989 ÷ 25,126 · 超过四类硬件总和</text>
+  </g>
+
+  
+  <g id="products-caveat-card" data-pptx-bounds="918 498 298 136">
+    <rect x="918" y="498" width="298" height="136" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    
+  <g transform="translate(938, 514) scale(0.916667)" fill="none" stroke="#D97706" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="970" y="532" font-size="16" font-weight="bold" fill="#1D1D1F">产品端增量并非普涨</text>
+    <text font-size="15" fill="#1D1D1F" x="938" y="564"><tspan>产品净增 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#0071E3">+$12,137M</tspan>（48.3%）</tspan></text><text font-size="15" fill="#1D1D1F" x="938" y="588">掩盖了内部冷热分化：可穿戴逆势</text><text font-size="15" fill="#1D1D1F" x="938" y="612">收缩 −3.56%（拆解见 P06）</text></g>
+
+  
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="64 662 1152 32">
+    <line x1="64" y1="662" x2="1216" y2="662" stroke="#D2D2D7" stroke-width="1" />
+    <text x="64" y="684" font-size="14" fill="#6E6E73">来源：apple_fy2025_quarterly.xlsx「年度汇总」· 零基线瀑布呈现真实规模，下栏等比放大增量构成</text>
+    <text x="1216" y="684" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#6E6E73" text-anchor="end">03 / 12</text>
   </g>
 </svg>

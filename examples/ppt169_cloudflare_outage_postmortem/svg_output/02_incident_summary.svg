@@ -1,54 +1,270 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Arial" data-pptx-page-role="content">
-  <rect id="page-field" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
-  <g id="page-header" data-pptx-bounds="64 60 1152 100">
-    <text x="64" y="92" font-size="36" font-weight="bold" fill="#1F2933">One feature file doubled in size and a fixed 200-feature<tspan x="64" dy="43">limit turned it into a global 5xx event</tspan></text>
-    <line x1="64" y1="158" x2="1216" y2="158" stroke="#D7DDE3" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="20">
+  <defs>
+    <linearGradient id="signalGradLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F38020" />
+      <stop offset="55%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Native Slide Background -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6FA" />
+
+  <!-- Morph Carrier 1: Left Fault Signal Bar (from P01) -->
+  <g id="fault-signal" data-pptx-bounds="0 0 10 720">
+    <rect x="0" y="0" width="8" height="720" fill="url(#signalGradLight)" />
   </g>
-  <g id="summary-lead" data-pptx-bounds="64 166 1152 70">
-    <text x="64" y="190" font-size="26" fill="#1F2933">The failure was in the ingestion of Cloudflare’s own generated<tspan x="64" dy="36">configuration, not in the traffic that configuration governs.</tspan></text>
+
+  <!-- Morph Carrier 2: Compact Top UTC Severity Rail (from P01) -->
+  <g id="severity-rail" data-pptx-bounds="48 16 1184 34">
+    <rect x="48" y="18" width="1184" height="30" rx="6" fill="#0B1220" />
+    <text x="64" y="38" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#94A3B8">UTC WINDOW</text>
+    <rect x="166" y="29" width="52" height="8" rx="2" fill="#475569" />
+    <rect x="222" y="29" width="218" height="8" rx="2" fill="#E11D48" />
+    <rect x="444" y="29" width="190" height="8" rx="2" fill="#D97706" />
+    <rect x="638" y="29" width="330" height="8" rx="2" fill="#10B981" />
+    <text x="1216" y="38" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F8FAFC" text-anchor="end">11:05 → 17:06 UTC · BRIEF</text>
   </g>
-  <g id="moment-change-deployed" data-pptx-bounds="64 246 264 122">
-    <use data-icon="chunk-filled/circle-minus" x="64" y="248" width="12" height="12" fill="#4A5568" />
-    <text x="82" y="258" font-size="12" font-weight="bold" fill="#5A6673">NORMAL · CHANGE DEPLOYED</text>
-    <text x="64" y="316" font-family="Consolas" font-size="56" font-weight="bold" fill="#4A5568">11:05</text>
-    <text x="64" y="342" font-size="16" fill="#5A6673">Database access control<tspan x="64" dy="20">change deployed</tspan></text>
+
+  <!-- Page Header -->
+  <g id="page-header" data-pptx-bounds="48 56 1184 72">
+    <text x="48" y="90" font-size="32" font-weight="bold" fill="#0F172A">
+      One Doubled Feature File Breached a 200-Limit for 5h 38m
+    </text>
+    <text x="48" y="118" font-size="18" fill="#475569">
+      The failure lived inside ingestion of <tspan fill="#0F172A" font-weight="bold">Cloudflare’s own generated configuration</tspan> — not in customer traffic.
+    </text>
   </g>
-  <g id="moment-impact-starts" data-pptx-bounds="360 246 264 122">
-    <use data-icon="chunk-filled/circle-x" x="360" y="248" width="12" height="12" fill="#B4342C" />
-    <text x="378" y="258" font-size="12" font-weight="bold" fill="#5A6673">CRITICAL · IMPACT STARTS</text>
-    <text x="360" y="316" font-family="Consolas" font-size="56" font-weight="bold" fill="#B4342C">11:28</text>
-    <text x="360" y="342" font-size="16" fill="#5A6673">First errors observed on<tspan x="360" dy="20">customer HTTP traffic</tspan></text>
+
+  <!-- 4-Stage Horizontal Causal Chain (Native Office Presets: homePlate + 3 chevrons) -->
+  <g id="causal-chain" data-pptx-bounds="48 136 1184 82">
+    <g id="p02-stage-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="48 138 290 76" data-pptx-av-adj="val 20000" fill="#0F172A" stroke="none">
+      <path d="M 48 138 L 322.8 138 L 338 176 L 322.8 214 L 48 214 Z" />
+    </g>
+    <g id="p02-stage-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="332 138 304 76" data-pptx-av-adj="val 20000" fill="#1E293B" stroke="none">
+      <path d="M 332 138 L 620.8 138 L 636 176 L 620.8 214 L 332 214 L 347.2 176 Z" />
+    </g>
+    <g id="p02-stage-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="630 138 304 76" data-pptx-av-adj="val 20000" fill="#F38020" stroke="none">
+      <path d="M 630 138 L 918.8 138 L 934 176 L 918.8 214 L 630 214 L 645.2 176 Z" />
+    </g>
+    <g id="p02-stage-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="928 138 304 76" data-pptx-av-adj="val 20000" fill="#E11D48" stroke="none">
+      <path d="M 928 138 L 1216.8 138 L 1232 176 L 1216.8 214 L 928 214 L 943.2 176 Z" />
+    </g>
+
+    <!-- Stage 1 Copy -->
+    <use data-icon="chunk-filled/lock-closed" x="64" y="158" width="22" height="22" fill="#0EA5E9" />
+    <text x="94" y="166" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0EA5E9">1. 11:05 DB GRANTS</text>
+    <text x="94" y="192" font-size="14" fill="#E2E8F0">ClickHouse r0 access explicit</text>
+
+    <!-- Stage 2 Copy -->
+    <use data-icon="chunk-filled/files" x="358" y="158" width="22" height="22" fill="#FCD34D" />
+    <text x="388" y="166" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FCD34D">2. 2× FEATURE FILE</text>
+    <text x="388" y="192" font-size="14" fill="#E2E8F0">Unfiltered SQL doubled rows</text>
+
+    <!-- Stage 3 Copy -->
+    <use data-icon="chunk-filled/triangle-exclamation" x="656" y="158" width="22" height="22" fill="#FFFFFF" />
+    <text x="686" y="166" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF">3. &gt;200 LIMIT HIT</text>
+    <text x="686" y="192" font-size="14" fill="#FFF7ED">Preallocation cap breached</text>
+
+    <!-- Stage 4 Copy -->
+    <use data-icon="chunk-filled/octagon-exclamation" x="954" y="158" width="22" height="22" fill="#FFFFFF" />
+    <text x="984" y="166" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF">4. GLOBAL HTTP 5xx</text>
+    <text x="984" y="192" font-size="14" fill="#FFF1F2">FL2 panic · 6 surfaces hit</text>
   </g>
-  <g id="moment-main-resolved" data-pptx-bounds="656 246 264 122">
-    <use data-icon="chunk-filled/triangle-exclamation" x="656" y="248" width="12" height="12" fill="#B7791F" />
-    <text x="674" y="258" font-size="12" font-weight="bold" fill="#5A6673">DEGRADED · MAIN IMPACT ENDS</text>
-    <text x="656" y="316" font-family="Consolas" font-size="56" font-weight="bold" fill="#B7791F">14:30</text>
-    <text x="656" y="342" font-size="16" fill="#5A6673">Correct configuration file<tspan x="656" dy="20">deployed globally</tspan></text>
+
+  <!-- Native Chart #1: Elapsed Minutes From Impact Start (11:28 UTC) -->
+  <g id="incident-milestones" data-pptx-bounds="48 232 804 434" data-pptx-replace-with="chart" data-pptx-fallback-sha256="815003a66349c81e13fad6db4c56b71cc46d459671340c48e32ae3bb7c8779a6">
+    <metadata type="application/json">
+      {
+        "name": "incident-milestones",
+        "x": 48,
+        "y": 232,
+        "width": 804,
+        "height": 434,
+        "type": "bar",
+        "grouping": "clustered",
+        "gap_width": 85,
+        "title": {
+          "text": "Elapsed Minutes From Impact Start (11:28 UTC · Derived)",
+          "font_size": 16,
+          "font_family": "Arial",
+          "color": "#0F172A"
+        },
+        "plot_area": {"x": 262, "y": 282, "width": 540, "height": 336},
+        "categories": [
+          "11:31 Auto-detection",
+          "11:35 Incident call",
+          "13:05 KV/Access bypass",
+          "13:37 Rollback focus",
+          "14:24 Bad push halted",
+          "14:30 Core restored",
+          "17:06 All clear"
+        ],
+        "series": [
+          {
+            "name": "Elapsed minutes",
+            "values": [3, 7, 97, 129, 176, 182, 338],
+            "point_colors": ["#0EA5E9", "#0EA5E9", "#D97706", "#F38020", "#E11D48", "#10B981", "#0F172A"]
+          }
+        ],
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0\"m\"",
+          "font_size": 14,
+          "font_family": "Consolas",
+          "bold": true,
+          "color": "#0F172A"
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "left",
+            "reverse": true,
+            "color": "#1E293B",
+            "font_size": 14,
+            "font_family": "Consolas"
+          },
+          "value": {
+            "kind": "value",
+            "position": "bottom",
+            "minimum": 0,
+            "maximum": 360,
+            "major_unit": 60,
+            "major_gridlines": true,
+            "color": "#475569",
+            "font_size": 14,
+            "font_family": "Consolas"
+          }
+        },
+        "show_legend": false,
+        "style": {
+          "chart_area_fill": "#FFFFFF",
+          "plot_area_fill": "none",
+          "text_color": "#0F172A",
+          "axis_color": "#64748B",
+          "grid_color": "#E2E8F0",
+          "font_family": "Consolas",
+          "colors": ["#0F172A"]
+        }
+      }
+    </metadata>
+
+    <!-- Chart Panel Frame -->
+    <rect x="48" y="232" width="804" height="434" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="68" y="262" font-size="16" font-weight="bold" fill="#0F172A">
+      Elapsed Minutes From Impact Start (11:28 UTC · Derived)
+    </text>
+
+    <g id="incident-milestones-chartArea" font-family="Consolas, monospace">
+      <!-- Vertical Gridlines (0 to 360 in steps of 60 -> 90px per 60m) -->
+      <line id="incident-milestones-grid-60" x1="352" y1="282" x2="352" y2="618" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4" />
+      <line id="incident-milestones-grid-120" x1="442" y1="282" x2="442" y2="618" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4" />
+      <line id="incident-milestones-grid-180" x1="532" y1="282" x2="532" y2="618" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4" />
+      <line id="incident-milestones-grid-240" x1="622" y1="282" x2="622" y2="618" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4" />
+      <line id="incident-milestones-grid-300" x1="712" y1="282" x2="712" y2="618" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4" />
+      <line id="incident-milestones-grid-360" x1="802" y1="282" x2="802" y2="618" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4" />
+
+      <!-- Axes -->
+      <line id="incident-milestones-axis-y" x1="262" y1="282" x2="262" y2="618" stroke="#64748B" stroke-width="1.5" />
+      <line id="incident-milestones-axis-x" x1="262" y1="618" x2="802" y2="618" stroke="#64748B" stroke-width="1.5" />
+
+      <!-- X-Axis Ticks -->
+      <g font-size="14" fill="#475569" text-anchor="middle">
+        <text x="262" y="644">0</text>
+        <text x="352" y="644">60</text>
+        <text x="442" y="644">120</text>
+        <text x="532" y="644">180</text>
+        <text x="622" y="644">240</text>
+        <text x="712" y="644">300</text>
+        <text x="802" y="644">360</text>
+      </g>
+
+      <!-- chart-plot-area: object=incident-milestones | 262,282,802,618 -->
+      <!-- Exact Scale: 540px / 360 min = 1.500 px/min -->
+      <!-- Row 1: 3m -> 4.5px -->
+      <text x="252" y="311" font-size="14" fill="#1E293B" text-anchor="end">11:31 Auto-detection</text>
+      <rect x="262" y="293" width="4.5" height="26" rx="3" fill="#0EA5E9" />
+      <text x="274" y="311" font-size="14" font-weight="bold" fill="#0F172A">3m</text>
+
+      <!-- Row 2: 7m -> 10.5px -->
+      <text x="252" y="359" font-size="14" fill="#1E293B" text-anchor="end">11:35 Incident call</text>
+      <rect x="262" y="341" width="10.5" height="26" rx="3" fill="#0EA5E9" />
+      <text x="280" y="359" font-size="14" font-weight="bold" fill="#0F172A">7m</text>
+
+      <!-- Row 3: 97m -> 145.5px -->
+      <text x="252" y="407" font-size="14" fill="#1E293B" text-anchor="end">13:05 KV/Access bypass</text>
+      <rect x="262" y="389" width="145.5" height="26" rx="3" fill="#D97706" />
+      <text x="416" y="407" font-size="14" font-weight="bold" fill="#0F172A">97m</text>
+
+      <!-- Row 4: 129m -> 193.5px -->
+      <text x="252" y="455" font-size="14" fill="#1E293B" text-anchor="end">13:37 Rollback focus</text>
+      <rect x="262" y="437" width="193.5" height="26" rx="3" fill="#F38020" />
+      <text x="464" y="455" font-size="14" font-weight="bold" fill="#0F172A">129m</text>
+
+      <!-- Row 5: 176m -> 264.0px -->
+      <text x="252" y="503" font-size="14" fill="#1E293B" text-anchor="end">14:24 Bad push halted</text>
+      <rect x="262" y="485" width="264" height="26" rx="3" fill="#E11D48" />
+      <text x="534" y="503" font-size="14" font-weight="bold" fill="#0F172A">176m</text>
+
+      <!-- Row 6: 182m -> 273.0px -->
+      <text x="252" y="551" font-size="14" fill="#1E293B" text-anchor="end">14:30 Core restored</text>
+      <rect x="262" y="533" width="273" height="26" rx="3" fill="#10B981" />
+      <text x="543" y="551" font-size="14" font-weight="bold" fill="#0F172A">182m</text>
+
+      <!-- Row 7: 338m -> 507.0px -->
+      <text x="252" y="599" font-size="14" fill="#1E293B" text-anchor="end">17:06 All clear</text>
+      <rect x="262" y="581" width="507" height="26" rx="3" fill="#0F172A" />
+      <text x="777" y="599" font-size="14" font-weight="bold" fill="#0F172A">338m</text>
+    </g>
   </g>
-  <g id="moment-all-resolved" data-pptx-bounds="952 246 264 122">
-    <use data-icon="chunk-filled/circle-checkmark" x="952" y="248" width="12" height="12" fill="#2E7D5B" />
-    <text x="970" y="258" font-size="12" font-weight="bold" fill="#5A6673">RECOVERED · ALL RESOLVED</text>
-    <text x="952" y="316" font-family="Consolas" font-size="56" font-weight="bold" fill="#2E7D5B">17:06</text>
-    <text x="952" y="342" font-size="16" fill="#5A6673">All downstream services<tspan x="952" dy="20">restarted and restored</tspan></text>
+
+  <!-- Right Column KPI 1: Total Outage Hero (emphasis_grow_shrink target) -->
+  <g id="kpi-total-duration" data-pptx-bounds="872 232 360 132">
+    <rect x="872" y="232" width="360" height="132" rx="8" fill="#0B1220" filter="url(#cardShadow)" />
+    <rect x="872" y="232" width="360" height="4" rx="2" fill="#F38020" />
+    <use data-icon="chunk-filled/clock" x="1188" y="252" width="28" height="28" fill="#F38020" />
+    <text x="892" y="260" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#94A3B8">TOTAL IMPACT WINDOW</text>
+    <text x="892" y="318" font-family="Consolas, monospace" font-size="48" font-weight="bold" fill="#F8FAFC">5h 38m</text>
+    <text x="892" y="346" font-family="Consolas, monospace" font-size="14" fill="#F38020">11:28 → 17:06 UTC (338 min derived)</text>
   </g>
-  <g id="fact-trigger" data-pptx-bounds="64 400 552 112">
-    <text x="64" y="412" font-size="12" font-weight="bold" fill="#B4342C">TRIGGER</text>
-    <text x="64" y="442" font-size="20" fill="#1F2933">A change to one of Cloudflare’s database<tspan x="64" dy="30">systems’ permissions made the query output</tspan><tspan x="64" dy="30">duplicate entries into the feature file.</tspan></text>
+
+  <!-- Right Column KPI 2: Recovery Split -->
+  <g id="kpi-recovery-split" data-pptx-bounds="872 378 360 132">
+    <rect x="872" y="378" width="360" height="132" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="872" y="378" width="5" height="132" rx="2" fill="#10B981" />
+    <text x="894" y="406" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#10B981">TWO-STAGE RECOVERY</text>
+    <text x="894" y="438" font-size="22" font-weight="bold" fill="#0F172A">
+      <tspan font-family="Consolas, monospace" fill="#10B981">6 min</tspan> global deploy
+    </text>
+    <text x="894" y="468" font-size="16" fill="#1E293B">
+      <tspan x="894" dy="0">Core routing stabilized at 14:30 UTC;</tspan>
+      <tspan x="894" dy="22">downstream restarts took <tspan font-weight="bold">156 min</tspan>.</tspan>
+    </text>
   </g>
-  <g id="fact-mechanism" data-pptx-bounds="664 400 552 112">
-    <text x="664" y="412" font-size="12" font-weight="bold" fill="#B4342C">MECHANISM</text>
-    <text x="664" y="442" font-size="20" fill="#1F2933">The file doubled in size and passed the<tspan x="664" dy="30">bots module’s preallocated limit of 200</tspan><tspan x="664" dy="30">features, against roughly 60 then in use.</tspan></text>
+
+  <!-- Right Column KPI 3: Memory Preallocation Ceiling -->
+  <g id="kpi-limit-ratio" data-pptx-bounds="872 524 360 142">
+    <rect x="872" y="524" width="360" height="142" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="872" y="524" width="5" height="142" rx="2" fill="#E11D48" />
+    <text x="894" y="552" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#E11D48">PREALLOCATION BREACH</text>
+    <text x="894" y="584" font-family="Consolas, monospace" font-size="24" font-weight="bold" fill="#0F172A">
+      ~60 → <tspan fill="#E11D48">&gt;200</tspan> / 200 cap
+    </text>
+    <text x="894" y="614" font-size="16" fill="#1E293B">
+      <tspan x="894" dy="0">Duplicate r0 schema rows pushed the</tspan>
+      <tspan x="894" dy="22">ML feature file past its fixed limit.</tspan>
+    </text>
   </g>
-  <g id="fact-scope" data-pptx-bounds="64 548 552 112">
-    <text x="64" y="560" font-size="12" font-weight="bold" fill="#B4342C">SCOPE</text>
-    <text x="64" y="590" font-size="20" fill="#1F2933">Core CDN and security services, Turnstile,<tspan x="64" dy="30">Workers KV, Dashboard, Email Security and</tspan><tspan x="64" dy="30">Access were affected, in different ways.</tspan></text>
-  </g>
-  <g id="fact-recovery" data-pptx-bounds="664 548 552 112">
-    <text x="664" y="560" font-size="12" font-weight="bold" fill="#B4342C">RECOVERY</text>
-    <text x="664" y="590" font-size="20" fill="#1F2933">Core traffic was largely flowing as normal<tspan x="664" dy="30">by 14:30, and all remaining services were</tspan><tspan x="664" dy="30">restored at 17:06.</tspan></text>
-  </g>
-  <g id="page-footer" data-pptx-bounds="64 680 1152 22" fill="#5A6673" font-size="12">
-    <text x="64" y="692">Cloudflare, “Cloudflare outage on November 18, 2025”. All times UTC.</text>
-    <text x="1216" y="692" text-anchor="end">02</text>
+
+  <!-- Footer -->
+  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 678 1184 32" fill="#475569" font-size="12">
+    <text x="48" y="698">
+      Source: Cloudflare Blog (18 Nov 2025) · All elapsed minutes derived arithmetically from published 11:28 UTC impact start.
+    </text>
+    <text x="1232" y="698" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">02 / 12</text>
   </g>
 </svg>

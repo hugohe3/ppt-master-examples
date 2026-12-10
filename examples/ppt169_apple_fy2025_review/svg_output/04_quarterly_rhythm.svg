@@ -1,92 +1,210 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-  <line id="header-rule" data-pptx-role="decoration" x1="64" y1="180" x2="1216" y2="180" stroke="#1E293B" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <linearGradient id="topRailLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0071E3" />
+      <stop offset="65%" stop-color="#2997FF" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+  </defs>
 
-  <g id="page-header" data-pptx-bounds="64 52 1152 116">
-    <text x="64" y="100" font-size="44" font-weight="bold" fill="#1E293B">四个季度同比全部为正,Q1 峰值节奏保持不变</text>
-    <text x="64" y="146" font-size="28" fill="#64748B">增长不是靠某一个季度拉起来的:同比区间 +3.95% 到 +9.63%</text>
+  <!-- Native Slide Background -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F5F7" />
+
+  <!-- Top Rail -->
+  <g id="top-rail" data-pptx-role="header" data-pptx-bounds="64 32 1152 28">
+    <rect x="64" y="32" width="1152" height="3" fill="url(#topRailLight)" />
+    <text x="64" y="54" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0071E3" letter-spacing="1">PART 02 · QUARTERLY SEASONAL RHYTHM</text>
+    <text x="1216" y="54" font-size="14" fill="#6E6E73" text-anchor="end">零基线八季对比 · 单位：百万美元</text>
   </g>
 
-  <g id="quarterly-revenue" data-pptx-replace-with="chart" data-pptx-bounds="64 230 1152 330" data-pptx-fallback-sha256="f5a726fd82593bb304885306ed7d78bdd780f39dfdd43ab39d084a23d54514c5">
+  <!-- Page Header -->
+  <g id="page-header" data-pptx-bounds="64 68 1152 74">
+    <text x="64" y="104" font-size="34" font-weight="bold" fill="#1D1D1F">FY25 四季收入同比全正，Q1 假日峰值节奏高度稳定</text>
+    <text x="64" y="132" font-size="18" fill="#6E6E73">增长并非单一季度偶发拉动，下半财年 Q3/Q4 显著提速并贡献全年 62.9% 净增量</text>
+  </g>
+
+  <!-- Native Grouped Column Chart: quarterly-revenue (Q1..Q4, FY24 vs FY25) -->
+  <g id="quarterly-revenue" data-pptx-bounds="64 150 808 416" data-pptx-replace-with="chart" data-pptx-fallback-sha256="eb4f584dea25fd8f84ebc4c84fa05b06414058e3adbfdce674e910dfa58c4d15">
     <metadata type="application/json">
-{
-  "schema": "ppt-master.native-chart.v1",
-  "name": "quarterly-revenue",
-  "type": "column",
-  "grouping": "clustered",
-  "x": 64, "y": 230, "width": 1152, "height": 330,
-  "plot_area": {"x": 150, "y": 250, "width": 1050, "height": 270},
-  "gap_width": 56,
-  "categories": ["FY24 Q1", "FY24 Q2", "FY24 Q3", "FY24 Q4", "FY25 Q1", "FY25 Q2", "FY25 Q3", "FY25 Q4"],
-  "series": [
-    {
-      "name": "净销售额合计",
-      "values": [119575, 90753, 85777, 94930, 124300, 95359, 94036, 102466],
-      "point_colors": ["#7BA7D4", "#7BA7D4", "#7BA7D4", "#7BA7D4", "#2B6CB0", "#2B6CB0", "#2B6CB0", "#2B6CB0"]
-    }
-  ],
-  "data_labels": {
-    "show_value": true,
-    "position": "outside_end",
-    "number_format": "#,##0",
-    "font_size": 18,
-    "font_family": "Consolas",
-    "color": "#1E293B"
-  },
-  "axes": {
-    "category": {"kind": "text", "tick_marks": "none", "color": "#64748B", "font_size": 18, "font_family": "Microsoft YaHei"},
-    "value": {"kind": "value", "visible": false, "major_gridlines": false}
-  },
-  "style": {
-    "font_family": "Microsoft YaHei",
-    "axis_font_size": 18,
-    "axis_color": "#1E293B",
-    "text_color": "#1E293B"
-  }
-}
+      {
+        "name": "quarterly-revenue",
+        "x": 64,
+        "y": 150,
+        "width": 808,
+        "height": 416,
+        "type": "column",
+        "grouping": "clustered",
+        "gap_width": 130,
+        "overlap": -20,
+        "plot_area": {"x": 144, "y": 204, "width": 700, "height": 310},
+        "categories": ["Q1 (假日季)", "Q2", "Q3", "Q4"],
+        "series": [
+          {"name": "FY2024", "values": [119575, 90753, 85777, 94930]},
+          {"name": "FY2025", "values": [124300, 95359, 94036, 102466]}
+        ],
+        "show_legend": true,
+        "legend_position": "top",
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "#,##0",
+          "font_size": 14,
+          "bold": true,
+          "color": "#1D1D1F"
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "bottom",
+            "visible": true,
+            "label_position": "next_to",
+            "font_size": 16,
+            "color": "#1D1D1F"
+          },
+          "value": {
+            "kind": "value",
+            "position": "left",
+            "visible": true,
+            "minimum": 0,
+            "maximum": 140000,
+            "major_unit": 35000,
+            "number_format": "#,##0",
+            "major_gridlines": true,
+            "cross_between": "between",
+            "font_size": 14,
+            "color": "#6E6E73"
+          }
+        },
+        "style": {
+          "colors": ["#94A3B8", "#0071E3"],
+          "chart_area_fill": "#FFFFFF",
+          "plot_area_fill": "none",
+          "text_color": "#1D1D1F",
+          "axis_color": "#9CA3AF",
+          "grid_color": "#E5E7EB",
+          "font_family": "Microsoft YaHei, Arial, sans-serif",
+          "axis_font_size": 14,
+          "legend_font_size": 14
+        }
+      }
     </metadata>
-    <g id="quarterly-revenue-chartArea">
-      <line id="quarterly-revenue-axis" x1="150" y1="520" x2="1200" y2="520" stroke="#1E293B" stroke-width="2"/>
-      <!-- chart-plot-area: object=quarterly-revenue | 150,250,1200,520 -->
-      <rect x="173.6" y="271.7" width="84" height="248.3" fill="#7BA7D4"/>
-      <rect x="304.9" y="331.5" width="84" height="188.5" fill="#7BA7D4"/>
-      <rect x="436.1" y="341.9" width="84" height="178.1" fill="#7BA7D4"/>
-      <rect x="567.4" y="322.8" width="84" height="197.2" fill="#7BA7D4"/>
-      <rect x="698.6" y="261.8" width="84" height="258.2" fill="#2B6CB0"/>
-      <rect x="829.9" y="322.0" width="84" height="198.0" fill="#2B6CB0"/>
-      <rect x="961.1" y="324.7" width="84" height="195.3" fill="#2B6CB0"/>
-      <rect x="1092.4" y="307.2" width="84" height="212.8" fill="#2B6CB0"/>
+
+    <rect x="64" y="150" width="808" height="416" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <!-- Inline Legend inside marker matching show_legend: true -->
+    <g id="legend" font-size="14" font-weight="bold" fill="#1D1D1F">
+      <rect x="608" y="168" width="14" height="14" rx="2" fill="#94A3B8" />
+      <text x="630" y="180">FY2024</text>
+      <rect x="722" y="168" width="14" height="14" rx="2" fill="#0071E3" />
+      <text x="744" y="180">FY2025</text>
     </g>
-    <text x="215.6" y="261.7" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">119,575</text>
-    <text x="346.9" y="321.5" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">90,753</text>
-    <text x="478.1" y="331.9" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">85,777</text>
-    <text x="609.4" y="312.8" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">94,930</text>
-    <text x="740.6" y="251.8" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">124,300</text>
-    <text x="871.9" y="312.0" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">95,359</text>
-    <text x="1003.1" y="314.7" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">94,036</text>
-    <text x="1134.4" y="297.2" font-size="18" font-family="Consolas" fill="#1E293B" text-anchor="middle">102,466</text>
-    <text x="215.6" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q1</text>
-    <text x="346.9" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q2</text>
-    <text x="478.1" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q3</text>
-    <text x="609.4" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q4</text>
-    <text x="740.6" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q1</text>
-    <text x="871.9" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q2</text>
-    <text x="1003.1" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q3</text>
-    <text x="1134.4" y="548" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q4</text>
+
+    <g id="quarterly-revenue-chartArea">
+      <!-- Y Gridlines (0..140,000, step 35,000 -> 77.5px each) -->
+      <g id="grid" stroke="#E5E7EB" stroke-width="1">
+        <line x1="144" y1="436.5" x2="844" y2="436.5" />
+        <line x1="144" y1="359" x2="844" y2="359" />
+        <line x1="144" y1="281.5" x2="844" y2="281.5" />
+        <line x1="144" y1="204" x2="844" y2="204" />
+      </g>
+      <g id="axes" stroke="#9CA3AF" stroke-width="1.5">
+        <line id="axis-y" x1="144" y1="204" x2="144" y2="514" />
+        <line id="axis-x" x1="144" y1="514" x2="844" y2="514" />
+      </g>
+      <!-- Y-axis labels -->
+      <g font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="end">
+        <text x="134" y="519">0</text>
+        <text x="134" y="441.5">35,000</text>
+        <text x="134" y="364">70,000</text>
+        <text x="134" y="286.5">105,000</text>
+        <text x="134" y="209">140,000</text>
+      </g>
+      <!-- chart-plot-area: object=quarterly-revenue | 144,204,844,514 -->
+
+      <!-- Q1 (slot 144..319, center 231.5; bars x=176.5 & 236.5, w=50) -->
+      <rect x="176.5" y="249.23" width="50" height="264.77" rx="3" fill="#94A3B8" />
+      <text x="201.5" y="241" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">119,575</text>
+      <rect x="236.5" y="238.76" width="50" height="275.24" rx="3" fill="#0071E3" />
+      <text x="261.5" y="229" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">124,300</text>
+      <text x="231.5" y="542" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">Q1 (假日季)</text>
+
+      <!-- Q2 (slot 319..494, center 406.5; bars x=351.5 & 411.5, w=50) -->
+      <rect x="351.5" y="313.05" width="50" height="200.95" rx="3" fill="#94A3B8" />
+      <text x="376.5" y="305" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">90,753</text>
+      <rect x="411.5" y="302.85" width="50" height="211.15" rx="3" fill="#0071E3" />
+      <text x="436.5" y="294" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">95,359</text>
+      <text x="406.5" y="542" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">Q2</text>
+
+      <!-- Q3 (slot 494..669, center 581.5; bars x=526.5 & 586.5, w=50) -->
+      <rect x="526.5" y="324.07" width="50" height="189.93" rx="3" fill="#94A3B8" />
+      <text x="551.5" y="316" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">85,777</text>
+      <rect x="586.5" y="305.78" width="50" height="208.22" rx="3" fill="#0071E3" />
+      <text x="611.5" y="297" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">94,036</text>
+      <text x="581.5" y="542" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">Q3</text>
+
+      <!-- Q4 (slot 669..844, center 756.5; bars x=701.5 & 761.5, w=50) -->
+      <rect x="701.5" y="303.8" width="50" height="210.2" rx="3" fill="#94A3B8" />
+      <text x="726.5" y="296" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">94,930</text>
+      <rect x="761.5" y="287.11" width="50" height="226.89" rx="3" fill="#0071E3" />
+      <text x="786.5" y="278" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">102,466</text>
+      <text x="756.5" y="542" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">Q4</text>
+    </g>
   </g>
 
-  <g id="yoy-strip" data-pptx-bounds="64 578 1152 60">
-    <line x1="64" y1="584" x2="1216" y2="584" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="64" y="616" font-size="24" fill="#1E293B">FY25 四个季度同比全部为正:</text>
-    <text x="740.6" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#2E7D5B" text-anchor="middle">+3.95%</text>
-    <text x="871.9" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#2E7D5B" text-anchor="middle">+5.08%</text>
-    <text x="1003.1" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#2E7D5B" text-anchor="middle">+9.63%</text>
-    <text x="1134.4" y="616" font-size="24" font-family="Consolas" font-weight="bold" fill="#2E7D5B" text-anchor="middle">+7.94%</text>
+  <!-- Bottom 4-Quarter YoY Delta Verification Strip -->
+  <g id="yoy-verification-strip" data-pptx-bounds="64 582 808 64">
+    <rect x="64" y="582" width="190" height="64" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <text x="80" y="606" font-size="14" fill="#6E6E73">Q1 同比增量</text>
+    <text x="80" y="632" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#15803D">+3.95% <tspan font-size="14" fill="#6E6E73">+4,725</tspan></text>
+
+    <rect x="270" y="582" width="190" height="64" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <text x="286" y="606" font-size="14" fill="#6E6E73">Q2 同比增量</text>
+    <text x="286" y="632" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#15803D">+5.08% <tspan font-size="14" fill="#6E6E73">+4,606</tspan></text>
+
+    <rect x="476" y="582" width="190" height="64" rx="8" fill="#EFF6FF" stroke="#0071E3" stroke-width="1.5" />
+    <text x="492" y="606" font-size="14" font-weight="bold" fill="#0071E3">Q3 全年领涨</text>
+    <text x="492" y="632" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#0071E3">+9.63% <tspan font-size="14" fill="#1D1D1F">+8,259</tspan></text>
+
+    <rect x="682" y="582" width="190" height="64" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <text x="698" y="606" font-size="14" fill="#6E6E73">Q4 同比增量</text>
+    <text x="698" y="632" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#15803D">+7.94% <tspan font-size="14" fill="#6E6E73">+7,536</tspan></text>
   </g>
 
-  <g id="page-footer" data-pptx-bounds="64 644 1152 50">
-    <line x1="64" y1="652" x2="1216" y2="652" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="64" y="684" font-size="16" fill="#64748B">来源:「季度损益」sheet 净销售额合计行;FY25 Q1 占全年 29.87%,FY24 Q1 占 30.58%</text>
-    <text x="1216" y="684" font-size="16" fill="#64748B" text-anchor="end">04</text>
+  <!-- Right Column Top: Q1 Holiday Peak Stability Module -->
+  <g id="seasonality-stability" data-pptx-bounds="896 150 320 188">
+    <rect x="896" y="150" width="320" height="188" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <use data-icon="tabler-outline/calendar-stats" x="916" y="168" width="22" height="22" fill="#0071E3" stroke-width="2" />
+    <text x="948" y="186" font-size="18" font-weight="bold" fill="#1D1D1F">Q1 旺季占比稳定</text>
+    <line x1="916" y1="202" x2="1196" y2="202" stroke="#E5E7EB" stroke-width="1" />
+    <text x="916" y="246" font-family="Consolas, monospace" font-size="38" font-weight="bold" fill="#1D1D1F">29.87%</text>
+    <text x="1084" y="232" font-size="14" fill="#6E6E73">FY24 同期</text>
+    <text x="1084" y="252" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#6E6E73">30.58%</text>
+    <text x="916" y="286" font-size="15" fill="#1D1D1F"><tspan x="916" dy="0">两年旺季权重仅差 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#0071E3">−0.71pp</tspan>，</tspan><tspan x="916" dy="24">全年未发生结构性季节漂移</tspan></text>
+  </g>
+
+  <!-- Right Column Middle: H2 Acceleration Dark Spotlight -->
+  <g id="h2-acceleration-card" data-pptx-bounds="896 356 320 128">
+    <g id="p04-q3-peak-callout" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="896 356 320 128" fill="#0E1015" stroke="#0071E3" stroke-width="1.5">
+<path d="M 896 356 L 1194.67 356 L 1216 377.33 L 1216 484 L 896 484 Z" />
+</g>
+    <g id="p04-trend-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="upArrow" data-pptx-frame="918 380 20 26" fill="#16A34A" stroke="none">
+<path d="M 918 390 L 928 380 L 938 390 L 933 390 L 933 406 L 923 406 L 923 390 Z" />
+</g>
+    <text x="948" y="400" font-size="18" font-weight="bold" fill="#F5F5F7">下半财年显著提速</text>
+    <text x="916" y="438" font-size="15" fill="#A1A1A6"><tspan x="916" dy="0">H2 (Q3+Q4) 净增 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#34D399">+$15,795M</tspan>，</tspan><tspan x="916" dy="24">独揽全年增量 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#F5F5F7">62.9%</tspan>（Q3 +9.63%）</tspan></text>
+  </g>
+
+  <!-- Right Column Bottom: Next-Slide Teaser -->
+  <g id="quarterly-insight-card" data-pptx-bounds="896 502 320 144">
+    <rect x="896" y="502" width="320" height="144" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <use data-icon="tabler-outline/target" x="916" y="520" width="22" height="22" fill="#16A34A" stroke-width="2" />
+    <text x="948" y="538" font-size="16" font-weight="bold" fill="#1D1D1F">跨季韧性检验结论</text>
+    <text x="916" y="570" font-size="15" fill="#1D1D1F"><tspan x="916" dy="0">四季增速均落在 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#15803D">+3.95%~+9.63%</tspan></tspan><tspan x="916" dy="24">健康区间；拆入业务线后，服务更是</tspan><tspan x="916" dy="24">唯一连续八季单调上行的序列→P05</tspan></text>
+  </g>
+
+  <!-- Page Footer -->
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="64 662 1152 32">
+    <line x1="64" y1="662" x2="1216" y2="662" stroke="#D2D2D7" stroke-width="1" />
+    <text x="64" y="684" font-size="14" fill="#6E6E73">来源：apple_fy2025_quarterly.xlsx「季度损益」· 季度截止日 FY25 Q1 (2024-12-28) 至 FY25 Q4 (2025-09-27)</text>
+    <text x="1216" y="684" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#6E6E73" text-anchor="end">04 / 12</text>
   </g>
 </svg>

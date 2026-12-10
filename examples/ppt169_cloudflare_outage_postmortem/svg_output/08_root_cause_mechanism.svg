@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="content"
+     font-family="Arial, sans-serif" font-size="20">
+
+  <!-- Native Slide Background (Dark Anchor #3) -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
+  <path id="bg-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.5"/>
+  <rect id="left-rule" data-pptx-role="decoration" x="0" y="0" width="8" height="720" fill="#E11D48"/>
+
+  <!-- Page Header -->
+  <g id="page-header" data-pptx-bounds="48 24 1184 92">
+    <text x="48" y="44" font-family="Consolas, monospace" font-size="14" font-weight="bold"
+          letter-spacing="1.2" fill="#E11D48">PART 3 · ROOT-CAUSE CODE &amp; MEMORY MECHANISM</text>
+    <text x="48" y="80" font-size="32" font-weight="bold" fill="#F8FAFC">
+      Missing SQL Filter Doubled Features Into a Rust Panic
+    </text>
+    <text x="48" y="108" font-size="18" fill="#CBD5E1">
+      Every stage executed strictly as coded — catastrophe came from unverified assumptions connecting them.
+    </text>
+  </g>
+
+  <!-- 5-Stage Horizontal Causal Pipeline -->
+  <g id="mechanism-pipeline" data-pptx-bounds="48 128 1184 152">
+    <!-- Directional Connectors -->
+    <g id="p08-arr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="264 194 20 18" fill="#0EA5E9" stroke="none">
+      <path d="M 264 198.5 L 275 198.5 L 275 194 L 284 203 L 275 212 L 275 207.5 L 264 207.5 Z"/>
+    </g>
+    <g id="p08-arr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="506 194 20 18" fill="#F38020" stroke="none">
+      <path d="M 506 198.5 L 517 198.5 L 517 194 L 526 203 L 517 212 L 517 207.5 L 506 207.5 Z"/>
+    </g>
+    <g id="p08-arr-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="748 194 20 18" fill="#F38020" stroke="none">
+      <path d="M 748 198.5 L 759 198.5 L 759 194 L 768 203 L 759 212 L 759 207.5 L 748 207.5 Z"/>
+    </g>
+    <g id="p08-arr-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="990 194 20 18" fill="#E11D48" stroke="none">
+      <path d="M 990 198.5 L 1001 198.5 L 1001 194 L 1010 203 L 1001 212 L 1001 207.5 L 990 207.5 Z"/>
+    </g>
+
+    <!-- Stage 1: Explicit r0 Permissions -->
+    <rect x="48" y="130" width="210" height="148" rx="8" fill="#131E32" stroke="#0EA5E9" stroke-width="1.5"/>
+    <g id="p08-db-can" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="62 144 34 40" fill="#0EA5E9" stroke="#38BDF8" stroke-width="1.2">
+      <path d="M 62 148.25 A 17 4.25 0 0 0 96 148.25 L 96 179.75 A 17 4.25 0 0 1 62 179.75 Z" stroke="none"/>
+      <path d="M 62 148.25 A 17 4.25 0 0 1 96 148.25 A 17 4.25 0 0 1 62 148.25 Z" fill="#6EC9F2" stroke="none"/>
+      <path d="M 96 148.25 A 17 4.25 0 0 1 62 148.25 A 17 4.25 0 0 1 96 148.25 L 96 179.75 A 17 4.25 0 0 1 62 179.75 L 62 148.25" fill="none"/>
+    </g>
+    <text x="108" y="160" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">01 · 11:05 UTC</text>
+    <text x="108" y="180" font-size="14" font-weight="bold" fill="#F8FAFC">Explicit r0 Grants</text>
+    <text x="62" y="210" font-size="14" fill="#CBD5E1">
+      <tspan x="62" dy="0">Users gained metadata</tspan>
+      <tspan x="62" dy="20">visibility on underlying</tspan>
+      <tspan x="62" dy="20">r0 shard tables too.</tspan>
+    </text>
+
+    <!-- Stage 2: Unfiltered SQL -->
+    <rect x="290" y="130" width="210" height="148" rx="8" fill="#131E32" stroke="#F38020" stroke-width="1.5"/>
+    <use data-icon="chunk-filled/code" x="304" y="146" width="34" height="34" fill="#F38020"/>
+    <text x="348" y="160" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F38020">02 · SQL QUERY</text>
+    <text x="348" y="180" font-size="14" font-weight="bold" fill="#F8FAFC">No DB Predicate</text>
+    <text x="304" y="210" font-size="14" fill="#CBD5E1">
+      <tspan x="304" dy="0">system.columns query</tspan>
+      <tspan x="304" dy="20">filtered table name</tspan>
+      <tspan x="304" dy="20">without database filter.</tspan>
+    </text>
+
+    <!-- Stage 3: >2x Feature File -->
+    <rect x="532" y="130" width="210" height="148" rx="8" fill="#131E32" stroke="#F38020" stroke-width="1.5"/>
+    <g id="p08-file-doc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="flowChartDocument" data-pptx-frame="546 144 36 40" fill="#F38020" stroke="#FDBA74" stroke-width="1.2">
+      <path d="M 546 144 L 582 144 L 582 176.08 C 564 176.08 564 188.3 546 181.36 Z"/>
+    </g>
+    <text x="592" y="160" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDBA74">03 · CONFIG GEN</text>
+    <text x="592" y="180" font-size="14" font-weight="bold" fill="#F8FAFC">2× Feature File</text>
+    <text x="546" y="210" font-size="14" fill="#CBD5E1">
+      <tspan x="546" dy="0">Duplicate default + r0</tspan>
+      <tspan x="546" dy="20">columns more than</tspan>
+      <tspan x="546" dy="20">doubled file row count.</tspan>
+    </text>
+
+    <!-- Stage 4: 200-Limit Breach -->
+    <rect x="774" y="130" width="210" height="148" rx="8" fill="#1F1219" stroke="#E11D48" stroke-width="1.5"/>
+    <g id="p08-cap-oct" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="octagon" data-pptx-frame="788 144 38 38" fill="#E11D48" stroke="#FDA4AF" stroke-width="1.2">
+      <path d="M 788 155.13 L 799.13 144 L 814.87 144 L 826 155.13 L 826 170.87 L 814.87 182 L 799.13 182 L 788 170.87 Z"/>
+    </g>
+    <text x="836" y="160" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">04 · RUNTIME</text>
+    <text x="836" y="180" font-size="14" font-weight="bold" fill="#F8FAFC">200-Item Ceiling</text>
+    <text x="788" y="210" font-size="14" fill="#CBD5E1">
+      <tspan x="788" dy="0">Fixed preallocation cap</tspan>
+      <tspan x="788" dy="20">(200 vs ~60 active)</tspan>
+      <tspan x="788" dy="20">returned an Err value.</tspan>
+    </text>
+
+    <!-- Stage 5: FL2 Rust Panic -->
+    <rect x="1016" y="130" width="216" height="148" rx="8" fill="#2A121D" stroke="#E11D48" stroke-width="2"/>
+    <use data-icon="simple-icons/rust" x="1030" y="146" width="34" height="34" fill="#FDA4AF"/>
+    <text x="1074" y="160" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">05 · EDGE 5xx</text>
+    <text x="1074" y="180" font-size="14" font-weight="bold" fill="#F8FAFC">FL2 Rust Panic</text>
+    <text x="1030" y="210" font-size="14" fill="#F8FAFC">
+      <tspan x="1030" dy="0">Result::unwrap() crashed</tspan>
+      <tspan x="1030" dy="20">worker threads, returning</tspan>
+      <tspan x="1030" dy="20">HTTP 5xx worldwide.</tspan>
+    </text>
+  </g>
+
+  <!-- Fault Propagation Token (path_down target) -->
+  <g id="sql-to-rust-token" data-pptx-bounds="490 286 300 34">
+    <rect x="490" y="288" width="300" height="30" rx="15" fill="#3B0D1B" stroke="#E11D48" stroke-width="1.5"/>
+    <text x="640" y="308" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF" text-anchor="middle">
+      ▼ DUPLICATE r0 ROWS PROPAGATED ▼
+    </text>
+  </g>
+
+  <!-- Left Bottom: Verbatim ClickHouse SQL Terminal -->
+  <g id="sql-terminal-card" data-pptx-bounds="48 328 572 284">
+    <rect x="48" y="328" width="572" height="284" rx="8" fill="#101A2C" stroke="#0EA5E9" stroke-width="1.5"/>
+    <rect x="48" y="328" width="572" height="36" rx="6" fill="#131E32"/>
+    <use data-icon="simple-icons/clickhouse" x="64" y="336" width="20" height="20" fill="#FCD34D"/>
+    <text x="94" y="351" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">
+      PUBLISHED CLICKHOUSE METADATA QUERY (VERBATIM)
+    </text>
+
+    <!-- SQL Code Listing -->
+    <text x="72" y="392" font-family="Consolas, monospace" font-size="15" fill="#E2E8F0">
+      <tspan x="72" dy="0" fill="#38BDF8" font-weight="bold">SELECT</tspan>
+      <tspan x="72" dy="22">  name, type</tspan>
+      <tspan x="72" dy="22"><tspan fill="#38BDF8" font-weight="bold">FROM</tspan> system.columns</tspan>
+      <tspan x="72" dy="22" fill="#38BDF8" font-weight="bold">WHERE</tspan>
+      <tspan x="72" dy="22">  table = <tspan fill="#FCD34D">'http_requests_features'</tspan></tspan>
+      <tspan x="72" dy="22"><tspan fill="#38BDF8" font-weight="bold">order by</tspan> name;</tspan>
+    </text>
+
+    <!-- Missing Predicate Callout Bar -->
+    <rect x="68" y="520" width="532" height="74" rx="6" fill="#2A121D" stroke="#E11D48" stroke-width="1.5"/>
+    <text x="84" y="544" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">
+      OMITTED FILTER:  AND database = 'default'
+    </text>
+    <text x="84" y="568" font-size="14" fill="#F8FAFC">
+      <tspan x="84" dy="0">Distributed tables in <tspan font-family="Consolas, monospace" font-weight="bold" fill="#38BDF8">default</tspan> query shard tables in <tspan font-family="Consolas, monospace" font-weight="bold" fill="#FDA4AF">r0</tspan> — explicit r0</tspan>
+      <tspan x="84" dy="19">grants made this query return duplicate column sets across schemas.</tspan>
+    </text>
+  </g>
+
+  <!-- Right Bottom Top: Preallocation Limit Breach Meter (emphasis_grow_shrink size:115 target) -->
+  <g id="limit-breach-meter" data-pptx-bounds="644 328 588 134">
+    <rect x="644" y="328" width="588" height="134" rx="8" fill="#131E32" stroke="#F38020" stroke-width="1.5"/>
+    <text x="664" y="354" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F38020">
+      PREALLOCATED ML FEATURE CAPACITY VS BAD FILE
+    </text>
+    <text x="1212" y="354" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF" text-anchor="end">
+      LIMIT EXCEEDED
+    </text>
+
+    <!-- Scale Track (x=664..1212 = 548px; 0..240 scale -> 200 cap at x=664 + 440 = 1104) -->
+    <rect x="664" y="372" width="548" height="32" rx="4" fill="#0B1220" stroke="#334155" stroke-width="1"/>
+    <!-- Normal ~60 features (width=132px) -->
+    <rect x="664" y="372" width="132" height="32" rx="4" fill="#0EA5E9"/>
+    <text x="730" y="393" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#0B1220" text-anchor="middle">~60 ACTIVE</text>
+    <!-- Headroom up to 200 cap -->
+    <rect x="796" y="372" width="308" height="32" fill="#F38020" fill-opacity="0.22"/>
+    <!-- Overflow past 200 cap (>200 doubled file) -->
+    <rect x="1104" y="372" width="108" height="32" rx="3" fill="#E11D48"/>
+    <text x="1158" y="393" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&gt;200 HIT</text>
+    <!-- Hard 200 Cap Vertical Dashed Marker -->
+    <line x1="1104" y1="364" x2="1104" y2="414" stroke="#F8FAFC" stroke-width="2.5" stroke-dasharray="4,2"/>
+    <text x="1096" y="426" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F8FAFC" text-anchor="end">200 HARDCODED CAP</text>
+    <text x="664" y="446" font-size="14" fill="#CBD5E1">
+      Memory preallocated for max 200 features; no graceful fallback path existed.
+    </text>
+  </g>
+
+  <!-- Right Bottom Bottom: Verbatim Rust Panic Terminal (emphasis_teeter target) -->
+  <g id="rust-panic-card" data-pptx-bounds="644 476 588 136">
+    <rect x="644" y="476" width="588" height="136" rx="8" fill="#240E18" stroke="#E11D48" stroke-width="2"/>
+    <use data-icon="chunk-filled/terminal" x="662" y="489" width="20" height="20" fill="#FDA4AF"/>
+    <text x="692" y="504" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">
+      VERBATIM FL2 RUST PANIC TRACE
+    </text>
+
+    <!-- Native Office Left & Right Brackets Framing Panic Line -->
+    <g id="p08-panic-lb" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="leftBracket" data-pptx-frame="658 514 10 56" fill="none" stroke="#E11D48" stroke-width="2.5">
+      <path d="M 668 570 A 10 0.83 0 0 1 658 569.17 L 658 514.83 A 10 0.83 0 0 1 668 514 Z" stroke="none"/>
+      <path d="M 668 570 A 10 0.83 0 0 1 658 569.17 L 658 514.83 A 10 0.83 0 0 1 668 514"/>
+    </g>
+    <g id="p08-panic-rb" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightBracket" data-pptx-frame="1208 514 10 56" fill="none" stroke="#E11D48" stroke-width="2.5">
+      <path d="M 1208 514 A 10 0.83 0 0 1 1218 514.83 L 1218 569.17 A 10 0.83 0 0 1 1208 570 Z" stroke="none"/>
+      <path d="M 1208 514 A 10 0.83 0 0 1 1218 514.83 L 1218 569.17 A 10 0.83 0 0 1 1208 570"/>
+    </g>
+
+    <text x="680" y="537" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#F8FAFC">
+      <tspan x="680" dy="0">thread fl2_worker_thread panicked:</tspan>
+      <tspan x="680" dy="24" fill="#FDA4AF">called Result::unwrap() on an Err value</tspan>
+    </text>
+    <text x="664" y="596" font-size="14" fill="#CBD5E1">
+      Every request hitting the Bot Management module failed immediately with HTTP 5xx.
+    </text>
+  </g>
+
+  <!-- Left Provenance Tag -->
+  <g id="claim-class-badge" data-pptx-bounds="48 624 644 40">
+    <rect x="48" y="626" width="644" height="36" rx="6" fill="#131E32" stroke="#334155" stroke-width="1"/>
+    <text x="64" y="649" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">
+      PROVENANCE · Stages 1–5 are published facts; order is Cloudflare’s sequence.
+    </text>
+  </g>
+
+  <!-- Morph Carrier: Factor Bridge Chip (carries directly into P09!) -->
+  <g id="factor-bridge-chip" data-pptx-bounds="716 624 516 40">
+    <rect x="716" y="626" width="516" height="36" rx="6" fill="#2A1809" stroke="#F38020" stroke-width="1.5"/>
+    <text x="974" y="649" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F38020" text-anchor="middle">
+      4 CONVERGING CONDITIONS → NO SINGLE ROOT CAUSE
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 676 1184 32" font-size="12" fill="#94A3B8">
+    <text x="48" y="696">
+      Source: Cloudflare Blog (18 Nov 2025), “The query behaviour change” &amp; “Memory preallocation” sections · Verbatim SQL and Rust panic trace.
+    </text>
+    <text x="1232" y="696" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">08 / 12</text>
+  </g>
+</svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="ending"
+     font-family="Microsoft YaHei, Arial, sans-serif" font-size="22">
+  <defs>
+    <linearGradient id="finaleBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0A1A"/>
+      <stop offset="55%" stop-color="#140E2C"/>
+      <stop offset="100%" stop-color="#081222"/>
+    </linearGradient>
+    <linearGradient id="mottoBorderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9D5CFF"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="mintGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+      <feFlood flood-color="#10B981" flood-opacity="0.38" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="violetGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+      <feFlood flood-color="#9D5CFF" flood-opacity="0.42" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Native Dark Finale Background -->
+  <rect id="bg-p12" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#finaleBg)"/>
+
+  <!-- Subtle Dark Engineering Grid -->
+  <path id="bg-grid-p12" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#2E2554" stroke-width="1" stroke-opacity="0.30"/>
+
+  <!-- Page Header -->
+  <g id="p12-header" data-pptx-bounds="56 28 840 84">
+    <text x="56" y="48" font-size="14" font-weight="700" fill="#10B981" letter-spacing="0.8"><tspan font-family="Consolas, monospace">11 / ZERO-FRICTION LAUNCH</tspan> · 跨平台独立安装与行动闭环</text>
+    <text x="56" y="92" font-size="36" font-weight="700" fill="#F3F4F6">跨平台零依赖安装：<tspan fill="#10B981">今天先换一条命令</tspan></text>
+    <rect x="56" y="106" width="836" height="2" fill="url(#mottoBorderGrad)"/>
+  </g>
+
+  <!-- Platform Identity Chips -->
+  <g id="p12-platform-chips" data-pptx-bounds="910 32 314 76">
+    <rect x="910" y="32" width="314" height="76" rx="10" fill="#17122E" stroke="#2E2554" stroke-width="1.5"/>
+    <use data-icon="simple-icons/apple" x="934" y="46" width="22" height="22" fill="#F3F4F6"/>
+    <use data-icon="simple-icons/linux" x="972" y="46" width="22" height="22" fill="#06B6D4"/>
+    <use data-icon="simple-icons/windows" x="1010" y="46" width="22" height="22" fill="#9D5CFF"/>
+    <text x="1050" y="62" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#10B981">ALL 3 PLATFORMS</text>
+    <text x="934" y="92" font-size="14" fill="#A5A3C2">macOS · Linux · Windows 零 Python 安装</text>
+  </g>
+
+  <!-- Morph Pair 6 Target: Dual-Platform Glowing Standalone Install Console (from P11 install-launch-bar) -->
+  <g id="p12-install-console" data-pptx-bounds="56 126 834 220">
+    <rect x="56" y="126" width="834" height="220" rx="10" fill="#130F26" stroke="#10B981" stroke-width="1.8" filter="url(#mintGlow)"/>
+    <rect x="56" y="126" width="834" height="36" rx="10" fill="#1E163D"/>
+    <rect x="56" y="152" width="834" height="10" fill="#1E163D"/>
+    <use data-icon="phosphor-duotone/download-simple" x="74" y="134" width="20" height="20" fill="#10B981"/>
+    <text x="102" y="149" font-size="14" font-weight="700" fill="#F3F4F6"><tspan font-family="Consolas, monospace">OFFICIAL STANDALONE INSTALLERS</tspan> · 官方独立二进制安装（无需 Rust / Python）</text>
+
+    <!-- macOS & Linux Command Box -->
+    <rect x="74" y="176" width="798" height="58" rx="6" fill="#0D0A1A" stroke="#2E2554" stroke-width="1"/>
+    <text x="90" y="197" font-size="13" font-weight="700" fill="#06B6D4">macOS &amp; Linux (sh / bash / zsh)</text>
+    <text x="90" y="222" font-family="Consolas, monospace" font-size="16" font-weight="700" fill="#10B981">$ curl -LsSf https://astral.sh/uv/install.sh | sh</text>
+
+    <!-- Windows Command Box -->
+    <rect x="74" y="246" width="798" height="58" rx="6" fill="#0D0A1A" stroke="#2E2554" stroke-width="1"/>
+    <text x="90" y="267" font-size="13" font-weight="700" fill="#9D5CFF">Windows (PowerShell)</text>
+    <text x="90" y="292" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#F3F4F6">PS&gt; powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"</text>
+
+    <text x="74" y="330" font-size="14" fill="#A5A3C2">● 官方高亮特性：Installable without Rust or Python via curl or pip（后续可执行 <tspan font-family="Consolas, monospace" fill="#06B6D4">uv self update</tspan> 自更新）</text>
+  </g>
+
+  <!-- Right Panel: Alternative Channels -->
+  <g id="p12-alt-channels" data-pptx-bounds="910 126 314 220">
+    <rect x="910" y="126" width="314" height="220" rx="10" fill="#17122E" stroke="#2E2554" stroke-width="1.5"/>
+    <use data-icon="phosphor-duotone/package" x="928" y="142" width="22" height="22" fill="#9D5CFF"/>
+    <text x="958" y="159" font-size="17" font-weight="700" fill="#F3F4F6">其余官方分发渠道</text>
+    <line x1="928" y1="174" x2="1206" y2="174" stroke="#2E2554" stroke-width="1"/>
+
+    <use data-icon="simple-icons/pypi" x="928" y="188" width="18" height="18" fill="#06B6D4"/>
+    <text x="956" y="202" font-family="Consolas, monospace" font-size="15" fill="#F3F4F6">pip install uv</text>
+
+    <use data-icon="phosphor-duotone/terminal" x="928" y="224" width="18" height="18" fill="#9D5CFF"/>
+    <text x="956" y="238" font-family="Consolas, monospace" font-size="15" fill="#F3F4F6">pipx install uv</text>
+
+    <use data-icon="simple-icons/homebrew" x="928" y="260" width="18" height="18" fill="#F59E0B"/>
+    <text x="956" y="274" font-family="Consolas, monospace" font-size="15" fill="#F3F4F6">brew install uv</text>
+
+    <rect x="928" y="294" width="278" height="36" rx="6" fill="#0D0A1A" stroke="#7C3AED" stroke-width="1"/>
+    <text x="1067" y="317" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#10B981" text-anchor="middle">uv 0.12.10 · 2026-09-04</text>
+  </g>
+
+  <!-- 3-Step Zero-Risk Pilot Track -->
+  <g id="p12-pilot-1" data-pptx-bounds="56 366 372 132">
+    <g id="p12-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="56 366 372 42" data-pptx-av-adj="val 20000" fill="#7C3AED" stroke="none">
+      <path d="M 56 366 L 419.6 366 L 428 387 L 419.6 408 L 56 408 Z"/>
+    </g>
+    <text x="74" y="393" font-size="16" font-weight="700" fill="#FFFFFF"><tspan font-family="Consolas, monospace">STEP 01</tspan> · 一行独立安装就绪</text>
+    <rect x="56" y="412" width="372" height="86" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <text x="72" y="440" font-size="15" fill="#F3F4F6">
+      <tspan x="72" dy="0">直接落地单个静态二进制，无需先装 Python，</tspan>
+      <tspan x="72" dy="26" fill="#A5A3C2">绝不修改系统现有解释器与全局包目录。</tspan>
+    </text>
+  </g>
+
+  <g id="p12-pilot-2" data-pptx-bounds="454 366 372 132">
+    <g id="p12-step-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="454 366 372 42" data-pptx-av-adj="val 20000" fill="#06B6D4" stroke="none">
+      <path d="M 454 366 L 817.6 366 L 826 387 L 817.6 408 L 454 408 L 462.4 387 Z"/>
+    </g>
+    <text x="478" y="393" font-size="16" font-weight="700" fill="#0D0A1A"><tspan font-family="Consolas, monospace">STEP 02</tspan> · 现有项目跑两条命令</text>
+    <rect x="454" y="412" width="372" height="86" rx="8" fill="#17122E" stroke="#06B6D4" stroke-width="1.2"/>
+    <text x="470" y="440" font-family="Consolas, monospace" font-size="14" fill="#06B6D4">
+      <tspan x="470" dy="0">$ uv venv &amp;&amp; uv pip install -r req.txt</tspan>
+      <tspan x="470" dy="26" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#A5A3C2">标准 PEP 405 环境可随时退回，零迁移锁定。</tspan>
+    </text>
+  </g>
+
+  <g id="p12-pilot-3" data-pptx-bounds="852 366 372 132">
+    <g id="p12-step-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="852 366 372 42" data-pptx-av-adj="val 20000" fill="#10B981" stroke="none">
+      <path d="M 852 366 L 1215.6 366 L 1224 387 L 1215.6 408 L 852 408 L 860.4 387 Z"/>
+    </g>
+    <text x="876" y="393" font-size="16" font-weight="700" fill="#0D0A1A"><tspan font-family="Consolas, monospace">STEP 03</tspan> · 择机升级全项目流</text>
+    <rect x="852" y="412" width="372" height="86" rx="8" fill="#17122E" stroke="#2E2554" stroke-width="1.2"/>
+    <text x="868" y="440" font-size="15" fill="#F3F4F6">
+      <tspan x="868" dy="0">团队验证收益后，再逐步迁入 <tspan font-family="Consolas, monospace" fill="#10B981">uv init / add</tspan></tspan>
+      <tspan x="868" dy="26" fill="#A5A3C2">与跨平台 <tspan font-family="Consolas, monospace">uv.lock</tspan> / Workspaces。</tspan>
+    </text>
+  </g>
+
+  <!-- Moving Launch Rail Pulse (path_right target) -->
+  <line id="p12-launch-track" data-pptx-role="decoration" x1="56" y1="521" x2="1224" y2="521" stroke="#2E2554" stroke-width="2" stroke-dasharray="6,4"/>
+  <g id="p12-launch-pulse" data-pptx-bounds="56 508 264 26">
+    <rect x="56" y="509" width="264" height="24" rx="12" fill="url(#mottoBorderGrad)"/>
+    <text x="188" y="526" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#0D0A1A" text-anchor="middle">ZERO LOCK-IN · DROP-IN READY →</text>
+  </g>
+
+  <!-- Closing Motto Hero Slab (Emphasis Target) -->
+  <g id="p12-closing-motto" data-pptx-bounds="56 546 1168 94">
+    <rect x="56" y="546" width="1168" height="94" rx="10" fill="#17122E" stroke="url(#mottoBorderGrad)" stroke-width="2" filter="url(#violetGlow)"/>
+    <use data-icon="phosphor-duotone/rocket-launch" x="82" y="575" width="36" height="36" fill="#10B981"/>
+    <text x="136" y="592" font-size="30" font-weight="700" fill="#F3F4F6">「先换一条命令，再谈换一套流程。」</text>
+    <text x="136" y="624" font-size="15" fill="#A5A3C2">uv 0.12.10 · 单一静态二进制 · 全卷基准均为 Astral macOS 官方实测，未做本机复测</text>
+    <text x="1196" y="602" font-family="Consolas, monospace" font-size="28" font-weight="700" fill="#9D5CFF" text-anchor="end">uv.astral.sh</text>
+  </g>
+
+  <!-- Footer with 4 Clickable Native Hyperlinks -->
+  <g id="p12-footer" data-pptx-role="footer" data-pptx-bounds="56 654 1168 42" font-size="14">
+    <text x="56" y="682" fill="#A5A3C2">
+      <tspan x="56" dy="0">核验链接：<a href="https://docs.astral.sh/uv/"><tspan font-family="Consolas, monospace" fill="#06B6D4" text-decoration="underline">docs.astral.sh/uv</tspan></a> · <a href="https://astral.sh/blog/uv"><tspan font-family="Consolas, monospace" fill="#06B6D4" text-decoration="underline">astral.sh/blog/uv</tspan></a> · <a href="https://raw.githubusercontent.com/astral-sh/uv/main/CHANGELOG.md"><tspan font-family="Consolas, monospace" fill="#06B6D4" text-decoration="underline">CHANGELOG.md</tspan></a> · <a href="https://raw.githubusercontent.com/astral-sh/uv/main/BENCHMARKS.md"><tspan font-family="Consolas, monospace" fill="#06B6D4" text-decoration="underline">BENCHMARKS.md</tspan></a></tspan>
+    </text>
+    <text x="1224" y="682" font-family="Consolas, monospace" font-weight="700" fill="#9D5CFF" text-anchor="end">12 / 12</text>
+  </g>
+</svg>

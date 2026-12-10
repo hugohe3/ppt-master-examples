@@ -1,141 +1,228 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei" data-pptx-page-role="content">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
-  <line id="header-rule" data-pptx-role="decoration" x1="64" y1="180" x2="1216" y2="180" stroke="#1E293B" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <linearGradient id="topRailGC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0071E3" />
+      <stop offset="70%" stop-color="#6E6E73" />
+      <stop offset="100%" stop-color="#DC2626" />
+    </linearGradient>
+  </defs>
 
-  <g id="page-header" data-pptx-bounds="64 52 1152 116">
-    <text x="64" y="100" font-size="44" font-weight="bold" fill="#1E293B">四个地区增长,大中华区是唯一下滑地区</text>
-    <text x="64" y="146" font-size="28" fill="#64748B">日本 +14.57%、欧洲 +9.58%、美洲 +6.77%,只有大中华区为负</text>
+  
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F5F7" />
+
+  
+  <g id="morph-gc-rail" data-pptx-bounds="64 32 1152 28">
+    <rect x="64" y="32" width="1152" height="3" fill="url(#topRailGC)" />
+    <text x="64" y="54" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0071E3" letter-spacing="1">PART 02 · GEOGRAPHIC SEGMENT DIVERGENCE</text>
+    <text x="1216" y="54" font-size="14" fill="#6E6E73" text-anchor="end">五地区合计 = $416,161M（零误差校验）</text>
   </g>
 
-  <g id="region-stack" data-pptx-replace-with="chart" data-pptx-bounds="40 256 844 378" data-pptx-fallback-sha256="f7ff5cdf10c6ba5d89030a3595afb4ac6120fb0acf6a061259eb385026b331f6">
+  
+  <g id="page-header" data-pptx-bounds="64 68 1152 74">
+    <text x="64" y="104" font-size="34" font-weight="bold" fill="#1D1D1F">全球四大区域稳健扩张，大中华区 −3.85% 唯一下滑</text>
+    <text x="64" y="132" font-size="18" fill="#6E6E73">日本（+14.57%）与亚太其他（+9.91%）领跑全球，证明压力集中于大中华区而非整个亚太板块</text>
+  </g>
+
+  
+  <g id="region-yoy" data-pptx-bounds="64 150 712 488" data-pptx-replace-with="chart" data-pptx-fallback-sha256="58bfbc2bdc9c8e8538574284e7538e81db5ec167e004a27b27fe4720b68721a1">
     <metadata type="application/json">
-{
-  "schema": "ppt-master.native-chart.v1",
-  "name": "region-stack",
-  "type": "column",
-  "grouping": "stacked",
-  "x": 40, "y": 256, "width": 844, "height": 378,
-  "plot_area": {"x": 130, "y": 260, "width": 730, "height": 300},
-  "gap_width": 63,
-  "categories": ["FY24 Q1", "FY24 Q2", "FY24 Q3", "FY24 Q4", "FY25 Q1", "FY25 Q2", "FY25 Q3", "FY25 Q4"],
-  "series": [
-    {"name": "美洲", "values": [50430, 37273, 37678, 41664, 52648, 40315, 41198, 44192]},
-    {"name": "欧洲", "values": [30397, 24123, 21884, 24924, 33861, 24454, 24014, 28703]},
-    {"name": "大中华区", "values": [20819, 16372, 14728, 15033, 18513, 16002, 15369, 14493]},
-    {"name": "日本", "values": [7767, 6262, 5097, 5926, 8987, 7298, 5782, 6636]},
-    {"name": "亚太其他地区", "values": [10162, 6723, 6390, 7383, 10291, 7290, 7673, 8442]}
-  ],
-  "show_legend": true,
-  "legend_position": "bottom",
-  "axes": {
-    "category": {"kind": "text", "tick_marks": "none", "color": "#64748B", "font_size": 18, "font_family": "Microsoft YaHei"},
-    "value": {"kind": "value", "minimum": 0, "maximum": 130000, "major_unit": 40000, "number_format": "#,##0", "major_gridlines": true, "tick_marks": "none", "color": "#64748B", "font_size": 18, "font_family": "Consolas"}
-  },
-  "style": {
-    "colors": ["#1E293B", "#2B6CB0", "#B4342C", "#7BA7D4", "#94A3B8"],
-    "font_family": "Microsoft YaHei",
-    "axis_font_size": 18,
-    "axis_color": "#1E293B",
-    "grid_color": "#E8EDF2",
-    "text_color": "#64748B",
-    "legend_font_size": 18
-  }
-}
+      {
+        "name": "region-yoy",
+        "x": 64,
+        "y": 150,
+        "width": 712,
+        "height": 488,
+        "type": "column",
+        "grouping": "clustered",
+        "gap_width": 100,
+        "plot_area": {"x": 134, "y": 204, "width": 610, "height": 360},
+        "categories": ["日本", "亚太其他", "欧洲", "美洲", "大中华区"],
+        "series": [
+          {
+            "name": "FY2025 区域同比增速",
+            "values": [0.1457, 0.0991, 0.0958, 0.0677, -0.0385],
+            "point_colors": ["#16A34A", "#0071E3", "#0071E3", "#64748B", "#DC2626"]
+          }
+        ],
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0.00%",
+          "font_size": 14,
+          "bold": true,
+          "color": "#1D1D1F"
+        },
+        "axes": {
+          "category": {
+            "kind": "text",
+            "position": "bottom",
+            "visible": true,
+            "label_position": "low",
+            "font_size": 15,
+            "color": "#1D1D1F"
+          },
+          "value": {
+            "kind": "value",
+            "position": "left",
+            "visible": true,
+            "minimum": -0.05,
+            "maximum": 0.15,
+            "major_unit": 0.05,
+            "number_format": "0%",
+            "major_gridlines": true,
+            "cross_between": "between",
+            "font_size": 14,
+            "color": "#6E6E73"
+          }
+        },
+        "notes": [
+          {"text": "FY2025 全球五大地区同比增速（YoY %，零轴分化）", "width": 400}
+        ],
+        "style": {
+          "colors": ["#0071E3"],
+          "chart_area_fill": "#FFFFFF",
+          "plot_area_fill": "none",
+          "text_color": "#1D1D1F",
+          "axis_color": "#9CA3AF",
+          "grid_color": "#E5E7EB",
+          "font_family": "Microsoft YaHei, Arial, sans-serif",
+          "axis_font_size": 14
+        }
+      }
     </metadata>
-    <g id="region-stack-chartArea">
-      <line id="region-stack-grid-120000" x1="130" y1="283.1" x2="860" y2="283.1" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="region-stack-grid-80000" x1="130" y1="375.4" x2="860" y2="375.4" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="region-stack-grid-40000" x1="130" y1="467.7" x2="860" y2="467.7" stroke="#E8EDF2" stroke-width="1"/>
-      <line id="region-stack-axis" x1="130" y1="560" x2="860" y2="560" stroke="#1E293B" stroke-width="2"/>
-      <!-- chart-plot-area: object=region-stack | 130,260,860,560 -->
-      <rect x="147.6" y="443.6" width="56" height="116.4" fill="#1E293B"/>
-      <rect x="147.6" y="373.5" width="56" height="70.1" fill="#2B6CB0"/>
-      <rect x="147.6" y="325.5" width="56" height="48.0" fill="#B4342C"/>
-      <rect x="147.6" y="307.6" width="56" height="17.9" fill="#7BA7D4"/>
-      <rect x="147.6" y="284.1" width="56" height="23.5" fill="#94A3B8"/>
-      <rect x="238.9" y="474.0" width="56" height="86.0" fill="#1E293B"/>
-      <rect x="238.9" y="418.3" width="56" height="55.7" fill="#2B6CB0"/>
-      <rect x="238.9" y="380.5" width="56" height="37.8" fill="#B4342C"/>
-      <rect x="238.9" y="366.0" width="56" height="14.5" fill="#7BA7D4"/>
-      <rect x="238.9" y="350.5" width="56" height="15.5" fill="#94A3B8"/>
-      <rect x="330.1" y="473.1" width="56" height="86.9" fill="#1E293B"/>
-      <rect x="330.1" y="422.6" width="56" height="50.5" fill="#2B6CB0"/>
-      <rect x="330.1" y="388.6" width="56" height="34.0" fill="#B4342C"/>
-      <rect x="330.1" y="376.8" width="56" height="11.8" fill="#7BA7D4"/>
-      <rect x="330.1" y="362.1" width="56" height="14.7" fill="#94A3B8"/>
-      <rect x="421.4" y="463.9" width="56" height="96.1" fill="#1E293B"/>
-      <rect x="421.4" y="406.4" width="56" height="57.5" fill="#2B6CB0"/>
-      <rect x="421.4" y="371.7" width="56" height="34.7" fill="#B4342C"/>
-      <rect x="421.4" y="358.0" width="56" height="13.7" fill="#7BA7D4"/>
-      <rect x="421.4" y="341.0" width="56" height="17.0" fill="#94A3B8"/>
-      <rect x="512.6" y="438.5" width="56" height="121.5" fill="#1E293B"/>
-      <rect x="512.6" y="360.4" width="56" height="78.1" fill="#2B6CB0"/>
-      <rect x="512.6" y="317.7" width="56" height="42.7" fill="#B4342C"/>
-      <rect x="512.6" y="297.0" width="56" height="20.7" fill="#7BA7D4"/>
-      <rect x="512.6" y="273.3" width="56" height="23.7" fill="#94A3B8"/>
-      <rect x="603.9" y="467.0" width="56" height="93.0" fill="#1E293B"/>
-      <rect x="603.9" y="410.6" width="56" height="56.4" fill="#2B6CB0"/>
-      <rect x="603.9" y="373.7" width="56" height="36.9" fill="#B4342C"/>
-      <rect x="603.9" y="356.9" width="56" height="16.8" fill="#7BA7D4"/>
-      <rect x="603.9" y="340.1" width="56" height="16.8" fill="#94A3B8"/>
-      <rect x="695.1" y="464.9" width="56" height="95.1" fill="#1E293B"/>
-      <rect x="695.1" y="409.5" width="56" height="55.4" fill="#2B6CB0"/>
-      <rect x="695.1" y="374.0" width="56" height="35.5" fill="#B4342C"/>
-      <rect x="695.1" y="360.7" width="56" height="13.3" fill="#7BA7D4"/>
-      <rect x="695.1" y="343.0" width="56" height="17.7" fill="#94A3B8"/>
-      <rect x="786.4" y="458.0" width="56" height="102.0" fill="#1E293B"/>
-      <rect x="786.4" y="391.8" width="56" height="66.2" fill="#2B6CB0"/>
-      <rect x="786.4" y="358.4" width="56" height="33.4" fill="#B4342C"/>
-      <rect x="786.4" y="343.1" width="56" height="15.3" fill="#7BA7D4"/>
-      <rect x="786.4" y="323.6" width="56" height="19.5" fill="#94A3B8"/>
+
+    <rect x="64" y="150" width="712" height="488" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    <text x="86" y="182" font-size="16" font-weight="bold" fill="#1D1D1F">FY2025 全球五大地区同比增速（YoY %，零轴分化）</text>
+
+    <g id="region-yoy-chartArea">
+      
+      <g id="grid" stroke="#E5E7EB" stroke-width="1">
+        <line id="grid-1" x1="134" y1="204" x2="744" y2="204" />
+        <line id="grid-2" x1="134" y1="294" x2="744" y2="294" />
+        <line id="grid-3" x1="134" y1="384" x2="744" y2="384" />
+        <line id="grid-4" x1="134" y1="564" x2="744" y2="564" />
+      </g>
+      
+      <g id="axes" stroke="#9CA3AF" stroke-width="1.5">
+        <line id="axis-y" x1="134" y1="204" x2="134" y2="564" />
+        <line id="axis-x" x1="134" y1="474" x2="744" y2="474" />
+      </g>
+      
+      <g font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="end">
+        <text x="124" y="209">15%</text>
+        <text x="124" y="299">10%</text>
+        <text x="124" y="389">5%</text>
+        <text x="124" y="479">0%</text>
+        <text x="124" y="569">-5%</text>
+      </g>
+      
+
+      
+      
+      <rect x="164.5" y="211.74" width="61" height="262.26" rx="3" fill="#16A34A" />
+      <text x="195" y="202" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">14.57%</text>
+      <text x="195" y="596" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">日本</text>
+
+      
+      <rect x="286.5" y="295.62" width="61" height="178.38" rx="3" fill="#0071E3" />
+      <text x="317" y="286" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">9.91%</text>
+      <text x="317" y="596" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">亚太其他</text>
+
+      
+      <rect x="408.5" y="301.56" width="61" height="172.44" rx="3" fill="#0071E3" />
+      <text x="439" y="292" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">9.58%</text>
+      <text x="439" y="596" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">欧洲</text>
+
+      
+      <rect x="530.5" y="352.14" width="61" height="121.86" rx="3" fill="#64748B" />
+      <text x="561" y="343" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">6.77%</text>
+      <text x="561" y="596" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">美洲</text>
+
+      
+      <rect x="652.5" y="474" width="61" height="69.3" rx="3" fill="#DC2626" />
+      <text x="683" y="560" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">-3.85%</text>
+      <text x="683" y="596" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">大中华区</text>
     </g>
-    <text x="120" y="289.1" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">120,000</text>
-    <text x="120" y="381.4" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">80,000</text>
-    <text x="120" y="473.7" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">40,000</text>
-    <text x="120" y="566" font-size="18" font-family="Consolas" fill="#64748B" text-anchor="end">0</text>
-    <text x="175.6" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q1</text>
-    <text x="266.9" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q2</text>
-    <text x="358.1" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q3</text>
-    <text x="449.4" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY24 Q4</text>
-    <text x="540.6" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q1</text>
-    <text x="631.9" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q2</text>
-    <text x="723.1" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q3</text>
-    <text x="814.4" y="588" font-size="18" fill="#64748B" text-anchor="middle">FY25 Q4</text>
-    <rect x="130" y="612" width="14" height="14" fill="#1E293B"/>
-    <text x="152" y="624" font-size="18" fill="#64748B">美洲</text>
-    <rect x="250" y="612" width="14" height="14" fill="#2B6CB0"/>
-    <text x="272" y="624" font-size="18" fill="#64748B">欧洲</text>
-    <rect x="370" y="612" width="14" height="14" fill="#B4342C"/>
-    <text x="392" y="624" font-size="18" fill="#64748B">大中华区</text>
-    <rect x="530" y="612" width="14" height="14" fill="#7BA7D4"/>
-    <text x="552" y="624" font-size="18" fill="#64748B">日本</text>
-    <rect x="650" y="612" width="14" height="14" fill="#94A3B8"/>
-    <text x="672" y="624" font-size="18" fill="#64748B">亚太其他地区</text>
   </g>
 
-  <g id="metric-greater-china" data-pptx-bounds="908 256 308 200">
-    <text x="908" y="278" font-size="18" fill="#64748B">大中华区 FY2025 同比</text>
-    <text x="908" y="352" font-size="64" font-weight="bold" font-family="Consolas" fill="#B4342C">−3.85%</text>
-    <text x="908" y="392" font-size="24" fill="#1E293B">▼ 唯一下滑的地区</text>
-    <text x="908" y="428" font-size="18" fill="#64748B">占收入比 17.12% → 15.47%</text>
+  
+  <g id="region-ledger-card" data-pptx-bounds="800 150 416 306">
+    <rect x="800" y="150" width="416" height="306" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1" />
+    
+  <g transform="translate(820, 168) scale(0.916667)" fill="none" stroke="#0071E3" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+    <path d="M3.6 9h16.8" />
+    <path d="M3.6 15h16.8" />
+    <path d="M11.5 3a17 17 0 0 0 0 18" />
+    <path d="M12.5 3a17 17 0 0 1 0 18" />
+  </g>
+    <text x="850" y="185" font-size="18" font-weight="bold" fill="#1D1D1F">五地区全年体量与份额账单</text>
+    <line x1="820" y1="200" x2="1196" y2="200" stroke="#E5E7EB" stroke-width="1" />
+
+    <g font-size="13" font-weight="bold" fill="#6E6E73">
+      <text x="820" y="222">地区分部</text>
+      <text x="996" y="222" text-anchor="end">FY25 ($M)</text>
+      <text x="1102" y="222" text-anchor="end">增减 ($M)</text>
+      <text x="1196" y="222" text-anchor="end">占比</text>
+    </g>
+
+    <g font-size="15" fill="#1D1D1F">
+      <text x="820" y="256" font-weight="bold">美洲</text>
+      <text x="996" y="256" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">178,353</text>
+      <text x="1102" y="256" font-family="Consolas, monospace" fill="#15803D" text-anchor="end">+11,308</text>
+      <text x="1196" y="256" font-family="Consolas, monospace" text-anchor="end">42.86%</text>
+
+      <line x1="820" y1="268" x2="1196" y2="268" stroke="#F1F5F9" stroke-width="1" />
+      <text x="820" y="294" font-weight="bold">欧洲</text>
+      <text x="996" y="294" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">111,032</text>
+      <text x="1102" y="294" font-family="Consolas, monospace" fill="#15803D" text-anchor="end">+9,704</text>
+      <text x="1196" y="294" font-family="Consolas, monospace" text-anchor="end">26.68%</text>
+
+      <line x1="820" y1="306" x2="1196" y2="306" stroke="#F1F5F9" stroke-width="1" />
+      <text x="820" y="332" font-weight="bold" fill="#DC2626">大中华区</text>
+      <text x="996" y="332" font-family="Consolas, monospace" font-weight="bold" fill="#DC2626" text-anchor="end">64,377</text>
+      <text x="1102" y="332" font-family="Consolas, monospace" font-weight="bold" fill="#DC2626" text-anchor="end">−2,575</text>
+      <text x="1196" y="332" font-family="Consolas, monospace" font-weight="bold" fill="#DC2626" text-anchor="end">15.47%</text>
+
+      <line x1="820" y1="344" x2="1196" y2="344" stroke="#F1F5F9" stroke-width="1" />
+      <text x="820" y="370">亚太其他</text>
+      <text x="996" y="370" font-family="Consolas, monospace" text-anchor="end">33,696</text>
+      <text x="1102" y="370" font-family="Consolas, monospace" fill="#15803D" text-anchor="end">+3,038</text>
+      <text x="1196" y="370" font-family="Consolas, monospace" text-anchor="end">8.10%</text>
+
+      <line x1="820" y1="382" x2="1196" y2="382" stroke="#F1F5F9" stroke-width="1" />
+      <text x="820" y="408" font-weight="bold">日本（增速第一）</text>
+      <text x="996" y="408" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">28,703</text>
+      <text x="1102" y="408" font-family="Consolas, monospace" font-weight="bold" fill="#15803D" text-anchor="end">+3,651</text>
+      <text x="1196" y="408" font-family="Consolas, monospace" text-anchor="end">6.90%</text>
+    </g>
+
+    <line x1="820" y1="422" x2="1196" y2="422" stroke="#D2D2D7" stroke-width="1" />
+    <text x="820" y="444" font-size="13" font-weight="bold" fill="#6E6E73">五区逐季核平合计 = <tspan font-family="Consolas, monospace" fill="#1D1D1F">$416,161M</tspan>（无残差）</text>
   </g>
 
-  <g id="region-yoy" data-pptx-bounds="908 472 308 166">
-    <line x1="908" y1="478" x2="1216" y2="478" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="908" y="510" font-size="18" fill="#64748B">其余地区 FY2025 同比</text>
-    <text x="908" y="540" font-size="18" fill="#1E293B">美洲</text>
-    <text x="1216" y="540" font-size="18" font-family="Consolas" fill="#2E7D5B" text-anchor="end">+6.77%</text>
-    <text x="908" y="568" font-size="18" fill="#1E293B">欧洲</text>
-    <text x="1216" y="568" font-size="18" font-family="Consolas" fill="#2E7D5B" text-anchor="end">+9.58%</text>
-    <text x="908" y="596" font-size="18" fill="#1E293B">日本</text>
-    <text x="1216" y="596" font-size="18" font-family="Consolas" fill="#2E7D5B" text-anchor="end">+14.57%</text>
-    <text x="908" y="624" font-size="18" fill="#1E293B">亚太其他地区</text>
-    <text x="1216" y="624" font-size="18" font-family="Consolas" fill="#2E7D5B" text-anchor="end">+9.91%</text>
+  
+  <g id="morph-gc-alert" data-pptx-bounds="800 472 416 166">
+    <g id="p07-gc-alert-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="800 472 416 166" data-pptx-av-adj="val 10000" fill="#0E1015" stroke="#DC2626" stroke-width="1.5">
+<path d="M 800 472 L 1199.4 472 L 1216 488.6 L 1216 638 L 800 638 Z" />
+</g>
+    
+  <g transform="translate(820, 490) scale(0.916667)" fill="none" stroke="#F87171" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+    <text x="850" y="508" font-size="18" font-weight="bold" fill="#F87171">大中华区唯一收缩 · 份额降 1.65pp</text>
+    <text x="820" y="546" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#F5F5F7">17.12% → <tspan fill="#F87171">15.47%</tspan></text>
+    <text font-size="14" fill="#A1A1A6" x="820" y="578">FY24 $66,952M 降至 FY25 $64,377M (−3.85%)，</text><text font-size="14" fill="#A1A1A6" x="820" y="600">进入 P08 逐季拆解趋势与归因边界</text><g id="p07-drill-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1166 594 28 16" fill="#F87171" stroke="none">
+<path d="M 1166 598 L 1186 598 L 1186 594 L 1194 602 L 1186 610 L 1186 606 L 1166 606 Z" />
+</g>
   </g>
 
-  <g id="page-footer" data-pptx-bounds="64 644 1152 50">
-    <line x1="64" y1="652" x2="1216" y2="652" stroke="#D8DEE6" stroke-width="1"/>
-    <text x="64" y="684" font-size="16" fill="#64748B">来源:「地区分部」sheet;五个地区合计等于净销售额合计,已逐季校验</text>
-    <text x="1216" y="684" font-size="16" fill="#64748B" text-anchor="end">07</text>
+  
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="64 662 1152 32">
+    <line x1="64" y1="662" x2="1216" y2="662" stroke="#D2D2D7" stroke-width="1" />
+    <text x="64" y="684" font-size="14" fill="#6E6E73">来源：apple_fy2025_quarterly.xlsx「地区分部」「年度汇总」· 金额单位：百万美元</text>
+    <text x="1216" y="684" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#6E6E73" text-anchor="end">07 / 12</text>
   </g>
 </svg>

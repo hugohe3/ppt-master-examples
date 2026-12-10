@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="ending"
+     font-family="Arial, sans-serif" font-size="20">
+  <defs>
+    <linearGradient id="closeSignalGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F38020"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Native Slide Background (Dark Anchor #4 — Bookends P01) -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220"/>
+  <path id="bg-grid" data-pptx-role="decoration"
+        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
+        fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.5"/>
+
+  <!-- Morph Carrier 1: Fault Signal Bar (from P11) -->
+  <g id="fault-signal" data-pptx-bounds="0 0 12 720">
+    <rect x="0" y="0" width="10" height="720" fill="url(#closeSignalGrad)"/>
+  </g>
+
+  <!-- Morph Carrier 2: Closing UTC Severity Rail (from P11) -->
+  <g id="severity-rail" data-pptx-bounds="48 16 1184 36">
+    <rect x="48" y="18" width="1184" height="32" rx="6" fill="#131E32" stroke="#10B981" stroke-width="1.2"/>
+    <text x="64" y="39" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#34D399">AUDIT CLOSED</text>
+    <rect x="174" y="30" width="52" height="8" rx="2" fill="#475569"/>
+    <rect x="230" y="30" width="218" height="8" rx="2" fill="#E11D48"/>
+    <rect x="452" y="30" width="190" height="8" rx="2" fill="#D97706"/>
+    <rect x="646" y="30" width="320" height="8" rx="2" fill="#10B981"/>
+    <text x="1216" y="39" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F8FAFC" text-anchor="end">11:05 → 17:06 UTC · ALL NORMAL</text>
+  </g>
+
+  <!-- Page Header -->
+  <g id="page-header" data-pptx-bounds="48 60 1184 70">
+    <text x="48" y="92" font-size="32" font-weight="bold" fill="#F8FAFC">
+      Five Questions Stay Open — Every Figure Is Verifiable
+    </text>
+    <text x="48" y="120" font-size="18" fill="#CBD5E1">
+      A rigorous postmortem keeps record gaps explicit while linking every verified figure one click away.
+    </text>
+  </g>
+
+  <!-- Left Column: Five Unsettled Open Questions (entrance_rise_up target) -->
+  <g id="open-questions-list" data-pptx-bounds="48 140 656 520">
+    <rect x="48" y="140" width="656" height="518" rx="8" fill="#101A2C" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="48" y="140" width="656" height="38" rx="6" fill="#131E32"/>
+    <use data-icon="chunk-filled/circle-question" x="64" y="149" width="20" height="20" fill="#FCD34D"/>
+    <text x="94" y="164" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#F8FAFC">
+      FIVE UNSETTLED ITEMS (2 TIMESTAMP CONFLICTS · 3 ABSENCES)
+    </text>
+
+    <!-- Q1 -->
+    <rect x="64" y="190" width="624" height="84" rx="6" fill="#131E32" stroke="#D97706" stroke-width="1"/>
+    <text x="80" y="212" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FCD34D">
+      01 · CONFLICT · IMPACT START: 11:20 vs 11:28 UTC
+    </text>
+    <text x="80" y="236" font-size="14" fill="#E2E8F0">
+      <tspan x="80" dy="0">Opening prose states failures began at 11:20; official timeline logs 11:28.</tspan>
+      <tspan x="80" dy="20" fill="#94A3B8">Evidence needed: reconciled start log. This dossier derives durations from 11:28.</tspan>
+    </text>
+
+    <!-- Q2 -->
+    <rect x="64" y="284" width="624" height="84" rx="6" fill="#131E32" stroke="#D97706" stroke-width="1"/>
+    <text x="80" y="306" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FCD34D">
+      02 · CONFLICT · WORKERS KV BYPASS: 13:04 / 13:05 / 13:10
+    </text>
+    <text x="80" y="330" font-size="14" fill="#E2E8F0">
+      <tspan x="80" dy="0">Narrative cites 13:04 patch &amp; 13:10 restore; timeline cites 13:05 bypass.</tspan>
+      <tspan x="80" dy="20" fill="#94A3B8">Evidence needed: single change ticket separating deploy from traffic effect.</tspan>
+    </text>
+
+    <!-- Q3 -->
+    <rect x="64" y="378" width="624" height="84" rx="6" fill="#131E32" stroke="#E11D48" stroke-width="1"/>
+    <text x="80" y="400" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">
+      03 · ABSENCE · BLAST RADIUS &amp; COST (NO DATA)
+    </text>
+    <text x="80" y="424" font-size="14" fill="#E2E8F0">
+      <tspan x="80" dy="0">Zero error counts, request volumes, affected-customer totals, or cost published.</tspan>
+      <tspan x="80" dy="20" fill="#94A3B8">Evidence needed: duration-weighted availability &amp; HTTP 5xx request metrics.</tspan>
+    </text>
+
+    <!-- Q4 -->
+    <rect x="64" y="472" width="624" height="82" rx="6" fill="#131E32" stroke="#E11D48" stroke-width="1"/>
+    <text x="80" y="494" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">
+      04 · ABSENCE · CORRECTIVE ACTION OWNERS &amp; DATES (NO DATA)
+    </text>
+    <text x="80" y="518" font-size="14" fill="#E2E8F0">
+      <tspan x="80" dy="0">Four commitments carry no named owners, target dates, or verification checks.</tspan>
+      <tspan x="80" dy="20" fill="#94A3B8">Evidence needed: published follow-up milestones &amp; verification criteria.</tspan>
+    </text>
+
+    <!-- Q5 -->
+    <rect x="64" y="564" width="624" height="82" rx="6" fill="#131E32" stroke="#0EA5E9" stroke-width="1"/>
+    <text x="80" y="586" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">
+      05 · ABSENCE · SIBLING CORE PROXY MODULES (UNCONFIRMED)
+    </text>
+    <text x="80" y="610" font-size="14" fill="#E2E8F0">
+      <tspan x="80" dy="0">Failure-mode review promised across all proxy modules — scope unconfirmed.</tspan>
+      <tspan x="80" dy="20" fill="#94A3B8">Evidence needed: audit confirming whether other modules share unwrap() caps.</tspan>
+    </text>
+  </g>
+
+  <!-- Right Top: Primary Source Verification Dossier (3 Live Clickable Hyperlinks) -->
+  <g id="verified-sources-card" data-pptx-bounds="724 140 508 308">
+    <rect x="724" y="140" width="508" height="306" rx="8" fill="#131E32" stroke="#0EA5E9" stroke-width="1.5"/>
+    <g id="p12-sources-corner" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="724 140 38 38" fill="#0EA5E9" stroke="none" fill-opacity="0.7">
+      <path d="M 724 140 L 762 140 L 749.33 152.67 L 736.67 152.67 L 736.67 165.33 L 724 178 Z"/>
+    </g>
+    <use data-icon="chunk-filled/link" x="752" y="156" width="20" height="20" fill="#38BDF8"/>
+    <text x="782" y="171" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">
+      VERIFIED PRIMARY SOURCES (CLICK TO OPEN)
+    </text>
+
+    <!-- Link 1: 2025 Primary Post -->
+    <text x="748" y="204" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F38020">PRIMARY · SLIDES 01–09, 11–12</text>
+    <text x="748" y="226" font-size="15" fill="#F8FAFC">
+      <tspan x="748" dy="0"><a href="https://blog.cloudflare.com/18-november-2025-outage/"><tspan fill="#38BDF8" text-decoration="underline" font-weight="bold">Cloudflare outage on November 18, 2025</tspan></a></tspan>
+      <tspan x="748" dy="20" font-size="13" fill="#94A3B8">Matthew Prince · Cloudflare Blog (18 Nov 2025)</tspan>
+    </text>
+
+    <line x1="748" y1="262" x2="1208" y2="262" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Link 2: 2019 Comparison Post -->
+    <text x="748" y="284" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#0EA5E9">COMPARISON · SLIDE 10</text>
+    <text x="748" y="306" font-size="15" fill="#F8FAFC">
+      <tspan x="748" dy="0"><a href="https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"><tspan fill="#38BDF8" text-decoration="underline" font-weight="bold">Details of the Cloudflare outage on July 2, 2019</tspan></a></tspan>
+      <tspan x="748" dy="20" font-size="13" fill="#94A3B8">John Graham-Cumming · Cloudflare Blog (12 Jul 2019)</tspan>
+    </text>
+
+    <line x1="748" y1="342" x2="1208" y2="342" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Link 3: Status Page Policy -->
+    <text x="748" y="364" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#94A3B8">OPERATOR RECORD · EXCLUDED BY POLICY</text>
+    <text x="748" y="386" font-size="15" fill="#F8FAFC">
+      <tspan x="748" dy="0"><a href="https://www.cloudflarestatus.com/"><tspan fill="#38BDF8" text-decoration="underline" font-weight="bold">Cloudflare System Status</tspan></a></tspan>
+      <tspan x="748" dy="20" font-size="13" fill="#94A3B8">Listed for completeness; not cited for any figure (offline during event).</tspan>
+    </text>
+
+    <text x="748" y="432" font-family="Consolas, monospace" font-size="12" fill="#CBD5E1">
+      Policy: UTC to minute · derived math &amp; scenario tagged.
+    </text>
+  </g>
+
+  <!-- Right Middle: Verified Audit Seal (entrance_grow_and_turn target) -->
+  <g id="audit-seal-badge" data-pptx-bounds="724 460 508 58">
+    <rect x="724" y="462" width="508" height="54" rx="8" fill="#0F2922" stroke="#10B981" stroke-width="1.5"/>
+    <g id="p12-audit-seal" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="star8" data-pptx-frame="738 471 36 36" fill="#10B981" stroke="none">
+      <path d="M 738 489 L 743.53 483.83 L 743.27 476.27 L 750.83 476.53 L 756 471 L 761.17 476.53 L 768.73 476.27 L 768.47 483.83 L 774 489 L 768.47 494.17 L 768.73 501.73 L 761.17 501.47 L 756 507 L 750.83 501.47 L 743.27 501.73 L 743.53 494.17 Z"/>
+    </g>
+    <text x="788" y="486" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399">
+      100% PRIMARY-SOURCE AUDIT TRAIL
+    </text>
+    <text x="788" y="505" font-size="13" fill="#CBD5E1">
+      Zero fabricated metrics · every claim traceable to published text
+    </text>
+    <use data-icon="simple-icons/cloudflare" x="1182" y="473" width="32" height="32" fill="#F38020"/>
+  </g>
+
+  <!-- Right Bottom: Closing Hardening Imperative (emphasis_shimmer target) -->
+  <g id="hardening-imperative" data-pptx-bounds="724 530 508 130">
+    <g id="p12-imperative-bg" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="724 532 508 126" fill="#1F140B" stroke="#F38020" stroke-width="2">
+      <path d="M 724 532 L 1211 532 L 1232 553 L 1232 658 L 1232 658 L 745 658 L 724 637 L 724 532 Z"/>
+    </g>
+    <text x="748" y="558" font-family="Consolas, monospace" font-size="13" font-weight="bold" letter-spacing="0.8" fill="#F38020">
+      CLOSING ENGINEERING IMPERATIVE
+    </text>
+    <text x="748" y="586" font-size="15" fill="#F8FAFC">
+      <tspan x="748" dy="0">• Validate self-generated config like untrusted external input.</tspan>
+      <tspan x="748" dy="24">• Replace panicking unwrap() limits with bounded fallbacks.</tspan>
+      <tspan x="748" dy="24">• Ship out-of-band kill switches before global config push.</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 676 1184 32" font-size="12" fill="#94A3B8">
+    <text x="48" y="696">
+      Cloudflare Outage Postmortem (18 Nov 2025) · Blameless SRE Forensic Dossier · All timestamps UTC.
+    </text>
+    <text x="1232" y="696" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">12 / 12</text>
+  </g>
+</svg>

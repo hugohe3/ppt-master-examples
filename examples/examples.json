@@ -3,10 +3,296 @@
   "updated": "2026-12-10",
   "stats": {
     "examples": 66,
-    "pages": 878,
+    "pages": 871,
     "templates": 66
   },
   "projects": [
+    {
+      "id": "ppt169_cloudflare_outage_postmortem",
+      "title": "Cloudflare Outage Postmortem, 18 November 2025",
+      "description": "Cloudflare 2025 年 11 月 18 日全球故障英文复盘 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表与全谱系原生动效）— 严格取材于 Cloudflare 官方博客两份原刊复盘（2025-11-18 与 2019-07-02 对照记录），完整还原 5h 38m（11:28–17:06 UTC）故障时间窗、6 大受损产品面（4 Critical + 2 Degraded）、FL2 Rust 代理显式 panic 与 FL1 静默 bot_score=0 双代分裂、ClickHouse 5 分钟分片轮询震荡伪装 DDoS 陷阱、3 分钟检测 vs 2h 53m 诊断落差、缺失 database=\"default\" 条件引发的 200 上限击穿机制、四重瑞士奶酪防御失效、2019 vs 2025 系统性复现对比，以及 4 项公开发布但显式标明 NO DATA 的整改责任追踪与 5 项未决开放问题；SRE 事故作战室 × 法证工程档案视觉体系（4 页深曜石暗场锚点交替 8 页冷灰法证展开页，Arial + Consolas），含 4 组 0.0 px 精校原生 PowerPoint 图表、2 组原生语义表、61 枚 Office 预设形状、36 处矢量与真实品牌图标、3 处原始出处超链接，以及全谱系原生动效（8 种页面转场、8 对确定性 Morph、11 种入场、5 类强调与多步 effects[]、4 处因果路径动画、2 处退场状态替换与 3 组 P07 点击触发器揭晓真相）、全 12 页英文讲稿及双版 PPTX",
+      "icon": "🟠",
+      "color": "#F38020",
+      "style": "business",
+      "styleName": "SRE Incident War Room",
+      "desc": "A twelve-page English forensic incident postmortem of the 18 November 2025 Cloudflare global edge outage, grounded strictly in Matthew Prince's published postmortem (18 Nov 2025) and John Graham-Cumming's 2 July 2019 comparison record — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It reconstructs the 5h 38m (11:28–17:06 UTC) impact window, all 6 affected product surfaces (4 Critical, 2 Degraded), the FL2 Rust unwrap() panic versus FL1 silent bot_score=0 dual-proxy split, the 5-minute ClickHouse shard rollout oscillation that mimicked a DDoS attack, the 3-minute detection versus 2h 53m diagnosis gap, the missing SQL database predicate that doubled the ML feature file past its hardcoded 200-item preallocation cap, four-layer Swiss-Cheese defense alignment, a 2019 versus 2025 systemic blast-radius comparison, three controls that held alongside four corrective actions explicitly marking Owner/Due Date/Verification as NO DATA, and five open questions with live primary-source hyperlinks. Styled in an SRE Incident War Room × Forensic Engineering Dossier visual system (4 deep obsidian-slate anchors alternating with 8 cool-grey forensic spreads, Arial + Consolas), featuring 4 native PowerPoint charts verified at 0.0 px error, 2 native semantic tables, 61 Office preset shapes across 19 types, 36 synced icons, full-spectrum native PowerPoint animations (8 transitions, 8 deterministic Morph pairs, 11 entrances, 5 emphasis families across multi-step chains, 4 causal path_* motions, 2 exit-replacement state transitions, and 3 interactive trigger_shape click-to-reveal forensic panels), English speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Incident Review",
+        "English",
+        "SRE",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem.pptx",
+      "pptxNative": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem_native_charts_tables.pptx",
+      "sourceUrl": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "sourceTitle": "Cloudflare Outage on November 18, 2025",
+      "sourceTitleZh": "Cloudflare 2025 年 11 月 18 日故障官方复盘",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "Cloudflare Outage Postmortem · 18 Nov 2025 (11:28–17:06 UTC, 5h 38m, verbatim non-attack verdict)"
+        },
+        {
+          "file": "02_incident_summary.svg",
+          "title": "incident summary",
+          "desc": "One doubled feature file breached a 200-limit for 5h 38m (4-chevron causal chain + elapsed milestones bar chart)"
+        },
+        {
+          "file": "03_impact_by_surface.svg",
+          "title": "impact by surface",
+          "desc": "Six surfaces: 4 failed, 2 degraded (native semantic impact matrix + secondary observability CPU latency effect)"
+        },
+        {
+          "file": "04_dual_proxy_split.svg",
+          "title": "dual proxy split",
+          "desc": "One bad file split customers into loud FL2 HTTP 5xx panics and silent FL1 bot_score=0 false positives"
+        },
+        {
+          "file": "05_five_minute_oscillation.svg",
+          "title": "five-minute oscillation",
+          "desc": "A 5-minute ClickHouse shard rollout mimicked a live attack (explicitly tagged schematic oscillation chart)"
+        },
+        {
+          "file": "06_forensic_timeline.svg",
+          "title": "forensic timeline",
+          "desc": "Chronology: 97 min wrong-layer triage, 6 min global fix (all 9 published UTC timestamps across two acts)"
+        },
+        {
+          "file": "07_detection_vs_diagnosis.svg",
+          "title": "detection vs diagnosis",
+          "desc": "3 min to detect, 2h 53m to diagnose: 338-min phase breakdown chart + 3 interactive click-to-reveal symptom truths"
+        },
+        {
+          "file": "08_root_cause_mechanism.svg",
+          "title": "root cause mechanism",
+          "desc": "Missing SQL database filter doubled features past the hardcoded 200-item cap into an unhandled Rust panic"
+        },
+        {
+          "file": "09_contributing_factors.svg",
+          "title": "contributing factors",
+          "desc": "Four defenses failed together: Swiss-Cheese alignment across 2 code assumptions and 2 process gaps"
+        },
+        {
+          "file": "10_systemic_2019_vs_2025.svg",
+          "title": "systemic 2019 vs 2025",
+          "desc": "2019 vs 2025: same unstaged global push mechanism, 6 years on (11.5x diagnosis, 6.7x main fix without kill switch)"
+        },
+        {
+          "file": "11_controls_and_actions.svg",
+          "title": "controls and actions",
+          "desc": "3 controls held; 4 published corrective actions lack owners, due dates, and verification (explicit NO DATA audit)"
+        },
+        {
+          "file": "12_open_questions_sources.svg",
+          "title": "open questions & sources",
+          "desc": "Five questions stay open — every figure traces to clickable primary Cloudflare records"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_uv_launch",
+      "title": "uv：一个 Rust 二进制，终结 Python 工具碎片化",
+      "description": "Astral uv 开源开发者发布会旗舰演示 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表与全谱系原生动效）— 严格取材于 Astral 官方文档、发布博文、CHANGELOG（至 0.12.10）与 BENCHMARKS.md，完整覆盖 7 大旧工具碎片化胶水痛点、单个 Rust 静态二进制 + PubGrub 求解器 + 跨平台 uv.lock 收编架构、init/add/lock/sync 四步项目全生命周期、官方原样五命令毫秒级终端实录、PEP 723 单文件内联脚本与 uvx/tool 隔离工具、Managed Python 解释器接管与 pip 平滑迁移、Trio 真实依赖集热缓存解析/安装与 .venv 毫秒级基准竞技场（全程严谨标注 Astral macOS 实测条件，零本机虚构数据）、6 大模块 38 条命令全景图谱、0.12.0 稳定与 --preview-features 试验边界矩阵及三平台零依赖安装闭环；Astral 开发者大会暗黑紫青双极视觉美学（4 页星际靛黑暗场锚点交替 8 页工程浅色展开页，Microsoft YaHei + Consolas），含 5 组 0.0 px 精校原生 PowerPoint 图表、2 组原生语义表、36 枚 Office 预设形状、60 处矢量与真实品牌图标、13 处官方可点击超链接，以及全谱系原生动效（7 种页面转场、7 对跨页确定性 Morph 含三页链式终端 Morph、9 种入场、5 类强调与差速竞速编排、3 条专属轨道路径脉冲、P03 六大旧工具退场替换与 P07 三组点击揭示迁移收益）、全 12 页中文讲稿及双版 PPTX",
+      "icon": "⚡",
+      "color": "#7C3AED",
+      "style": "technology",
+      "styleName": "Astral Developer Keynote",
+      "desc": "A twelve-page Simplified Chinese developer launch keynote for uv — Astral's single-binary Rust Python package and project manager — built strictly from the official documentation, launch blog, CHANGELOG (through 0.12.10), and BENCHMARKS.md, authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It covers the 7-tool glue-layer fragmentation diagnosis, single Rust binary consolidation with pubgrub-rs and cross-platform uv.lock, the init/add/lock/sync project lifecycle, the verbatim millisecond-level official demo session, PEP 723 inline-metadata scripts and uvx/uv tool isolation, Managed Python runtime and drop-in pip migration, Trio warm-cache resolution/installation and .venv creation benchmarks (consistently citing Astral macOS test conditions with zero fabricated local measurements), the 6-module 38-subcommand CLI landscape, the 0.12.0 stabilized versus --preview-features governance boundary, and zero-dependency three-platform installation. Styled in an Astral Developer Keynote dual-polarity visual system (4 deep obsidian-indigo anchors alternating with 8 studio-light engineering spreads, electric violet/cyan/emerald accents, Microsoft YaHei + Consolas), featuring 5 native PowerPoint charts verified at 0.0 px error, 2 native semantic tables, 36 Office preset shapes, 60 synced icons, 13 clickable official hyperlinks, full-spectrum native PowerPoint animations (7 transitions including doors/pan/fly_through/uncover, 7 deterministic Morph pairs with a 3-slide chained terminal Morph, 9 entrances, 5 emphasis families with differential-speed benchmark racing, 3 dedicated-runway path_* pulses, 3 exit animations retiring 6 legacy tools on Slide 03, and 3 interactive trigger_shape migration reveals on Slide 07), Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Developer Tools",
+        "Product Launch",
+        "Python",
+        "Rust",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_uv_launch/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_uv_launch/exports/ppt169_uv_launch.pptx",
+      "pptxNative": "examples/ppt169_uv_launch/exports/ppt169_uv_launch_native_charts_tables.pptx",
+      "sourceUrl": "https://docs.astral.sh/uv/",
+      "sourceTitle": "Astral uv Documentation & Launch Blog",
+      "sourceTitleZh": "Astral uv 官方文档与发布博文",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "一个 Rust 二进制，终结 Python 工具碎片化（7→1、10–100×、0 前置依赖）"
+        },
+        {
+          "file": "02_toolchain_fissures.svg",
+          "title": "toolchain fissures",
+          "desc": "你每天在修的不是包，是 7 件工具之间的脆弱胶水缝"
+        },
+        {
+          "file": "03_single_binary.svg",
+          "title": "single binary",
+          "desc": "单个 Rust 静态二进制收编全链路入口（6 大旧工具退场 + uv 核心接管）"
+        },
+        {
+          "file": "04_project_lifecycle.svg",
+          "title": "project lifecycle",
+          "desc": "从零到锁版本：uv init / add / lock / sync 四条命令与三元产物树"
+        },
+        {
+          "file": "05_live_demo.svg",
+          "title": "live demo",
+          "desc": "官方实录：五条命令的毫秒级完整会话（170ms / 1ms / 0.33ms / 0.02ms）"
+        },
+        {
+          "file": "06_scripts_and_tools.svg",
+          "title": "scripts & tools",
+          "desc": "PEP 723 单文件脚本内联依赖与 uvx / uv tool install 隔离执行"
+        },
+        {
+          "file": "07_python_and_pip_migration.svg",
+          "title": "python & pip migration",
+          "desc": "Managed Python 接管解释器、原生迁移对照表与 3 组交互点击收益卡片"
+        },
+        {
+          "file": "08_benchmark_arena.svg",
+          "title": "benchmark arena",
+          "desc": "速度竞技场：Trio 真实依赖集热缓存解析与安装双原生柱图实测"
+        },
+        {
+          "file": "09_venv_and_caveats.svg",
+          "title": "venv & caveats",
+          "desc": "毫秒级重建 .venv（含/不含 Seed 双原生柱图）与冷缓存/文件系统边界"
+        },
+        {
+          "file": "10_capability_landscape.svg",
+          "title": "capability landscape",
+          "desc": "6 大解耦模块 38 条子命令全景分布：可单项切入，亦可整套合用"
+        },
+        {
+          "file": "11_stability_and_sources.svg",
+          "title": "stability & sources",
+          "desc": "生产边界：0.12.0 转正稳定项与 --preview-features 试验项对照及官方出处"
+        },
+        {
+          "file": "12_install_and_next_step.svg",
+          "title": "install & next step",
+          "desc": "跨平台零依赖安装闭环：今天先换一条命令，零迁移锁定"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_apple_fy2025_review",
+      "title": "Apple FY2025 经营复盘：收入创新高，增量过半来自服务",
+      "description": "Apple FY2025 经营复盘旗舰财经演示 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表与全谱系原生动效）— 以整理自 Apple Newsroom 官方四季合并财务报表的 XLSX + CSV 为唯一数据源，100% 核平 $416,161M（+6.43%）全年总盘、+$25,126M 增量中服务独揽 51.7%（+$12,989M）的零残差瀑布桥接、四季同比全正与 Q1 29.87% 稳态占比、服务八季零回落单边走高与 75.41% vs 36.77% 毛利率鸿沟、iPhone 50.36% 与可穿戴 -3.56% 唯一品类收缩、五地区分化与大中华区 -3.85% 环比三连跌及 Q4 $14,493M 八季新低、毛利率 46.91%（+70bps）结构杠杆与研发 +10.14% / 销管 +5.76% 费用纪律、剔除 FY24 Q4 欧盟 $10,246M 一次性税项（ETR 50.23% 孤立尖峰）还原可比净利 +7.72%（非报告口径 +19.50%）、三大未决战略追问（严守不虚构责任人/到期日纪律）与四份官方 PDF 原始溯源超链接；Apple Titanium Dark × 库比蒂诺瓷白精算视觉体系（4 页深空钛黑暗场锚点交替 8 页瓷白财务展开页，Microsoft YaHei + Consolas），含 7 组 0.0 px 精校原生 PowerPoint 图表（含 ChartEx 瀑布图）、1 组九项指标原生语义表、38 枚 Office 预设形状、30 处矢量图标、全谱系原生动效（7 种页面转场、7 对确定性 Morph 含三页链式营收锚点、6 种入场、4 类财务焦点强调、3 处零碰撞路径扫描、P10 失真口径退场替换为可比真值与 P11 三组董事会点击透镜）、全 12 页中文讲稿及双版 PPTX",
+      "icon": "🍎",
+      "color": "#0071E3",
+      "style": "business",
+      "styleName": "Apple Titanium Dark Finance",
+      "desc": "A twelve-page Simplified Chinese executive operating review of Apple's fiscal 2025, grounded strictly in an XLSX workbook and CSV compiled from Apple Newsroom's four quarterly Condensed Consolidated Financial Statements — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It reconciles the $416,161M (+6.43% YoY) annual scorecard, the zero-residual +$25,126M revenue bridge crediting Services with 51.7% (+$12,989M), four-quarter positive growth and Q1's 29.87% holiday-share stability, Services' monotonic 8-quarter climb and 75.41% vs 36.77% gross-margin chasm, iPhone's 50.36% share and Wearables' sole -3.56% category contraction, geographic divergence and Greater China's -3.85% decline to an 8-quarter trough of $14,493M in Q4, the 46.91% (+70 bps) gross-margin mix lever alongside R&D (+10.14%) vs SG&A (+5.76%) discipline, removal of the FY24 Q4 $10,246M EU State Aid one-off tax spike (50.23% ETR) restoring like-for-like net income growth to +7.72% rather than headline +19.50%, three board-level open questions without fabricated owners or due dates, and four direct Apple Newsroom PDF hyperlinks. Styled in an Apple Titanium Dark × Cupertino Editorial Finance visual system (4 titanium-black anchors alternating with 8 porcelain-white spreads, Microsoft YaHei + Consolas), featuring 7 native PowerPoint charts verified at 0.0 px error (including a native ChartEx waterfall), 1 native 9-KPI semantic table, 38 Office preset shapes, 30 synced icons, full-spectrum native PowerPoint animations (7 transitions, 7 deterministic Morph pairs including a 3-slide chained revenue anchor, 6 entrances, 4 emphasis types, 3 non-colliding path_* directional sweeps, an exit-replacement distortion reveal on Slide 10, and 3 interactive trigger_shape board-lens drawers on Slide 11), Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "tags": [
+        "Finance",
+        "Operating Review",
+        "XLSX Source",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_apple_fy2025_review/svg_final",
+      "generatedAt": "2026-12-10",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review.pptx",
+      "pptxNative": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review_native_charts_tables.pptx",
+      "sourceUrl": "https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf",
+      "sourceTitle": "Apple FY2025 Condensed Consolidated Financial Statements (Q1–Q4)",
+      "sourceTitleZh": "Apple FY2025 Q1–Q4 官方合并财务报表",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "cover",
+          "desc": "Apple FY2025 经营复盘：收入 $416,161M 创新高，增量 51.7% 来自服务"
+        },
+        {
+          "file": "02_scorecard.svg",
+          "title": "scorecard",
+          "desc": "全年九项核心指标全面改善，议题不在总量而在结构（原生语义表）"
+        },
+        {
+          "file": "03_revenue_bridge.svg",
+          "title": "revenue bridge",
+          "desc": "$25,126M 增量拆解：服务以 26.23% 收入体量独揽 51.7% 增量（ChartEx 瀑布图）"
+        },
+        {
+          "file": "04_quarterly_rhythm.svg",
+          "title": "quarterly rhythm",
+          "desc": "FY25 四季收入同比全正，Q1 假日峰值占比 29.87% 高度稳定"
+        },
+        {
+          "file": "05_services_engine.svg",
+          "title": "services engine",
+          "desc": "服务八季零回落单边走高，以 75.41% 毛利率贡献 77.6% 毛利增量"
+        },
+        {
+          "file": "06_category_mix.svg",
+          "title": "category mix",
+          "desc": "iPhone 依赖度降至 50.36%，可穿戴 -3.56% 成唯一收缩品类"
+        },
+        {
+          "file": "07_region_mix.svg",
+          "title": "region mix",
+          "desc": "全球四大区域稳健扩张，大中华区 -3.85% 唯一下滑"
+        },
+        {
+          "file": "08_greater_china.svg",
+          "title": "greater china",
+          "desc": "大中华区环比三连跌，Q4 $14,493M 创八季新低与严谨口径边界"
+        },
+        {
+          "file": "09_margin_leverage.svg",
+          "title": "margin leverage",
+          "desc": "毛利率 46.91% 全靠服务结构拉动，研发 +10.14% 主动加码而销管收敛"
+        },
+        {
+          "file": "10_one_off_tax.svg",
+          "title": "one-off tax",
+          "desc": "剔除欧盟 $10,246M 税项（ETR 50.23% 尖峰），可比净利增速为 +7.72%"
+        },
+        {
+          "file": "11_open_questions.svg",
+          "title": "open questions",
+          "desc": "三大未决战略追问与交互点击展开缺失数据口径透镜"
+        },
+        {
+          "file": "12_verdict_sources.svg",
+          "title": "verdict & sources",
+          "desc": "终局裁决（总量健康、质量抬升、风险聚焦两处）与四份官方财报 PDF 溯源"
+        }
+      ]
+    },
     {
       "id": "ppt169_stripe_annual_letter_2025",
       "title": "Stripe 2025 Annual Letter — The Sorting Machine",
@@ -15,7 +301,7 @@
       "color": "#635BFF",
       "style": "business",
       "styleName": "Modern Fintech Data Editorial",
-      "desc": "A ten-page English executive data briefing grounded strictly in Stripe's 2025 Annual Letter (https://stripe.com/annual-updates/2025) and its verified PDF chart figures — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It traces Stripe's .9T volume (+34% YoY, ~1.6% of global GDP) and B Revenue suite ARR, 60-year-high profit concentration with AI/software driving 46% of 2025 US potential GDP growth, the 2025 AI-native startup acceleration cohort and 100,000+ claimable sandboxes pipeline, an 8-benchmark multi-era international expansion compression chart down to Day-1 Financial Accounts, ~00B stablecoin payment volume and the 3-tier Tempo/Bridge/Privy technical architecture, the exact 10-decile Stripe Capital 2-year RCT growth lift (-30 to +211 pp, +27 pp average), an enterprise payments-AI ROI evidence matrix, the five-level Agentic Commerce autonomy spectrum with verbatim prompts and open protocol highways, and Nobel laureate Joel Mokyr's closing Republic of Permissions and Event Horizon thesis. Styled in modern fintech data-journalism aesthetics (cool ice-mist spreads alternating with 3 deep midnight-navy architectural anchors, Stripe indigo, cyan, and emerald signals, clean sans/monospace typography), featuring 5 native PowerPoint charts verified at 0.0 px error, 1 native semantic comparison table, 3 custom vector architectural diagrams, 37 Office preset shapes, 53 vector & real brand icon placements, 10-slide choreographed animations with 7 deterministic cross-slide Morph pairs, English speaker notes, and dual standard and native-chart/table PPTX exports.",
+      "desc": "A ten-page English executive data briefing grounded strictly in Stripe's 2025 Annual Letter (https://stripe.com/annual-updates/2025) and its verified PDF chart figures — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It traces Stripe's $1.9T volume (+34% YoY, ~1.6% of global GDP) and $1B Revenue suite ARR, 60-year-high profit concentration with AI/software driving 46% of 2025 US potential GDP growth, the 2025 AI-native startup acceleration cohort and 100,000+ claimable sandboxes pipeline, an 8-benchmark multi-era international expansion compression chart down to Day-1 Financial Accounts, ~$400B stablecoin payment volume and the 3-tier Tempo/Bridge/Privy technical architecture, the exact 10-decile Stripe Capital 2-year RCT growth lift (-30 to +211 pp, +27 pp average), an enterprise payments-AI ROI evidence matrix, the five-level Agentic Commerce autonomy spectrum with verbatim prompts and open protocol highways, and Nobel laureate Joel Mokyr's closing Republic of Permissions and Event Horizon thesis. Styled in modern fintech data-journalism aesthetics (cool ice-mist spreads alternating with 3 deep midnight-navy architectural anchors, Stripe indigo, cyan, and emerald signals, clean sans/monospace typography), featuring 5 native PowerPoint charts verified at 0.0 px error, 1 native semantic comparison table, 3 custom vector architectural diagrams, 37 Office preset shapes, 53 vector & real brand icon placements, 10-slide choreographed animations with 7 deterministic cross-slide Morph pairs, English speaker notes, and dual standard and native-chart/table PPTX exports.",
       "tags": [
         "Business",
         "English",
@@ -42,12 +328,12 @@
         {
           "file": "01_cover.svg",
           "title": "cover",
-          "desc": "The Sorting Machine Went Into High Gear (.9T volume, +34% YoY, ~1.6% global GDP, 5M+ businesses, B Revenue suite)"
+          "desc": "The Sorting Machine Went Into High Gear ($1.9T volume, +34% YoY, ~1.6% global GDP, 5M+ businesses, $1B Revenue suite)"
         },
         {
           "file": "02_economic_footprint.svg",
           "title": "economic footprint",
-          "desc": "Stripe scales to .9T volume and B Revenue suite ARR (90% DJIA, 80% Nasdaq 100, 25% New DE Corps; 350+ updates, Metronome & Privy)"
+          "desc": "Stripe scales to $1.9T volume and $1B Revenue suite ARR (90% DJIA, 80% Nasdaq 100, 25% New DE Corps; 350+ updates, Metronome & Privy)"
         },
         {
           "file": "03_sorting_machine.svg",
@@ -67,7 +353,7 @@
         {
           "file": "06_stablecoin_tempo.svg",
           "title": "stablecoin & tempo",
-          "desc": "Stablecoin payments doubled to ~00B, driving Stripe's Tempo stack (3-tier Tempo/Bridge/Privy architecture, KlarnaUSD, Visa/Nubank/Shopify pilots)"
+          "desc": "Stablecoin payments doubled to ~$400B, driving Stripe's Tempo stack (3-tier Tempo/Bridge/Privy architecture, KlarnaUSD, Visa/Nubank/Shopify pilots)"
         },
         {
           "file": "07_stripe_capital_rct.svg",
@@ -4263,294 +4549,6 @@
           "file": "14_appendix.svg",
           "title": "appendix",
           "desc": "附录:本报告全部数字来自 IEA Global EV Outlook 2025 数据浏览器,口径为乘用车 BEV + PHEV"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_apple_fy2025_review",
-      "title": "Apple FY2025 经营复盘:收入创新高,增长的一半来自服务",
-      "description": "经营复盘 14 页 — 以从 Apple 四份季度财报整理的 XLSX + CSV 为唯一源(首个表格数据源示例),挂载 operating-review 方法模板,账页式数据复盘风格,9 张原生图表 + 2 张原生表,每个比率在备注里写明公式,Default 路线源文件驱动生成",
-      "icon": "🍎",
-      "color": "#2B6CB0",
-      "style": "business",
-      "styleName": "Operating Review",
-      "desc": "A fourteen-page Chinese operating review of Apple's fiscal 2025, built from one workbook and one CSV compiled from the four quarterly condensed consolidated statements (quarterly P&L, geographic segments, annual summary, product categories) — the first example driven by spreadsheet sources. It follows the bundled operating-review Style: a nine-metric scorecard, the revenue bridge that credits services with 51.7% of the increment, quarterly rhythm, the services engine as three panels (eight-quarter columns with year-over-year labels, services-versus-products gross-margin lines, and services' share of the revenue and gross-profit increments), category and region mix, Greater China's three-quarter decline, margin quality, the one-off tax base effect that turns +19.5% net income into +7.72% like-for-like, opex discipline, three open questions, the verdict, and sources with hyperlinks. Ledger-page composition: paper-white field, hairline grid, Consolas figures, state colours only for state. Nine native-ready charts and two native-ready tables become real PowerPoint objects in the second export; four Morph pairs and fifty-seven entrance animations; every ratio is derived in the speaker notes with its formula. Generated on the Default runtime from the source files.",
-      "tags": [
-        "Finance",
-        "Operating Review",
-        "XLSX Source",
-        "Style Template",
-        "Native Charts"
-      ],
-      "isNew": true,
-      "folder": "ppt169_apple_fy2025_review/svg_final",
-      "generatedAt": "2026-09-05",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review.pptx",
-      "pptxNative": "examples/ppt169_apple_fy2025_review/exports/ppt169_apple_fy2025_review_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · FY2025:收入创新高,增长的一半来自服务"
-        },
-        {
-          "file": "02_scorecard.svg",
-          "title": "scorecard",
-          "desc": "九项核心指标全部改善问题不在总量而在结构"
-        },
-        {
-          "file": "03_revenue_bridge.svg",
-          "title": "revenue bridge",
-          "desc": "25,126 百万美元增量里,服务贡献 51.7%"
-        },
-        {
-          "file": "04_quarterly_rhythm.svg",
-          "title": "quarterly rhythm",
-          "desc": "四个季度同比全部为正,Q1 峰值节奏保持不变"
-        },
-        {
-          "file": "05_services_engine.svg",
-          "title": "services engine",
-          "desc": "服务是唯一八个季度连续增长的业务"
-        },
-        {
-          "file": "06_category_mix.svg",
-          "title": "category mix",
-          "desc": "iPhone 依赖度降至 50.36%,可穿戴唯一收缩"
-        },
-        {
-          "file": "07_region_mix.svg",
-          "title": "region mix",
-          "desc": "四个地区增长,大中华区是唯一下滑地区"
-        },
-        {
-          "file": "08_greater_china.svg",
-          "title": "greater china",
-          "desc": "大中华区连降三个季度,Q4 是八季最低点"
-        },
-        {
-          "file": "09_margin_quality.svg",
-          "title": "margin quality",
-          "desc": "毛利率升至 46.91%,提升全部来自服务占比"
-        },
-        {
-          "file": "10_one_off_tax.svg",
-          "title": "one off tax",
-          "desc": "净利润 +19.50% 有基数效应,可比口径 +7.72%"
-        },
-        {
-          "file": "11_opex_discipline.svg",
-          "title": "opex discipline",
-          "desc": "研发增速快于收入,销售及管理占比反而下降"
-        },
-        {
-          "file": "12_open_questions.svg",
-          "title": "open questions",
-          "desc": "三个必须回答的问题,每一个都缺一项数据"
-        },
-        {
-          "file": "13_verdict.svg",
-          "title": "verdict",
-          "desc": "总量健康,质量提升,风险集中在两处"
-        },
-        {
-          "file": "14_sources.svg",
-          "title": "sources",
-          "desc": "数据来源与口径"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_uv_launch",
-      "title": "uv:一个二进制,收干净 Python 装包那一摊",
-      "description": "开源产品发布 deck 14 页 — 以 uv 官方文档、CHANGELOG、Astral 发布博文为源,显式挂载 product-launch 方法模板,showcase × dark-tech,终端窗口当主角、前后对照原生表、Astral 冷/热缓存倍数原生柱图、已发布/preview 分栏,Default 路线源文件驱动生成",
-      "icon": "⚡",
-      "color": "#4CC9F0",
-      "style": "technology",
-      "styleName": "Dark-Tech Launch",
-      "desc": "A fourteen-page Chinese launch deck for uv, Astral's Python package and project manager, built from the official docs, the CHANGELOG (0.12.10, 4 September 2026) and the Astral launch post — nothing was installed or measured locally. It follows the bundled product-launch Style: the tension of six separate tools, the positioning claim in Astral's own words, four capability reveals (project flow, a full-page demonstration quoting the docs' session line by line, scripts and tools, Python versions), a before-and-after command table, the proof point as a native column chart of Astral's cold- and warm-cache speedups with their macOS basis and date, a capability landscape, a shipped-versus-preview matrix with the version each feature first appeared in, three-platform availability, a sources page with live hyperlinks, and one next step. Dark-tech composition: near-black blue canvas, terminal windows in Consolas as the lead carrier, a single cyan and orange accent pair, chevrons for the four-step flow. Two native-ready tables and one native chart, five Morph pairs on two carried objects (six tool badges converging into the uv block; a terminal window growing across four pages), thirty-one entrance animations, speaker notes throughout. Generated on the Default runtime from source pages with the new apply_template installer and --no-images conversion; the second export turns the tables and chart into native PowerPoint objects.",
-      "tags": [
-        "Developer Tools",
-        "Product Launch",
-        "Style Template",
-        "Native Charts"
-      ],
-      "isNew": true,
-      "folder": "ppt169_uv_launch/svg_final",
-      "generatedAt": "2026-09-05",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_uv_launch/exports/ppt169_uv_launch.pptx",
-      "pptxNative": "examples/ppt169_uv_launch/exports/ppt169_uv_launch_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "一个二进制,收干净 Python 装包那一摊"
-        },
-        {
-          "file": "02_tension.svg",
-          "title": "tension",
-          "desc": "你每天在修的,不是包,是工具之间的缝"
-        },
-        {
-          "file": "03_positioning.svg",
-          "title": "positioning",
-          "desc": "一个入口,替掉一整排命令"
-        },
-        {
-          "file": "04_project_flow.svg",
-          "title": "project flow",
-          "desc": "从零到能跑,你只需要记住四个动作"
-        },
-        {
-          "file": "05_demo_moment.svg",
-          "title": "demo moment",
-          "desc": "看它跑一遍:五条命令,一次装完"
-        },
-        {
-          "file": "06_scripts_tools.svg",
-          "title": "scripts and tools",
-          "desc": "一个脚本也能有自己的依赖,不用先建环境"
-        },
-        {
-          "file": "07_python_versions.svg",
-          "title": "python versions",
-          "desc": "连 Python 版本也归它管,不用再装一个 pyenv"
-        },
-        {
-          "file": "08_before_after.svg",
-          "title": "before and after",
-          "desc": "同一件事,你只是换了一条命令"
-        },
-        {
-          "file": "09_proof_point.svg",
-          "title": "proof point",
-          "desc": "快多少,取决于缓存是冷是热"
-        },
-        {
-          "file": "10_capability_landscape.svg",
-          "title": "capability landscape",
-          "desc": "你可以只用其中一块,也可以整套换过来"
-        },
-        {
-          "file": "11_shipped_vs_preview.svg",
-          "title": "shipped vs preview",
-          "desc": "分清哪些能拿来用,哪些要显式开启"
-        },
-        {
-          "file": "12_availability.svg",
-          "title": "availability",
-          "desc": "三个平台都能装,而且不用先有 Python"
-        },
-        {
-          "file": "13_sources.svg",
-          "title": "sources",
-          "desc": "本卷每一句的出处都在这四个地方"
-        },
-        {
-          "file": "14_next_step.svg",
-          "title": "next step",
-          "desc": "今天先做一件事:在一个项目上跑通 uv pip install"
-        }
-      ]
-    },
-    {
-      "id": "ppt169_cloudflare_outage_postmortem",
-      "title": "Cloudflare Outage Postmortem, 18 November 2025",
-      "description": "英文事故复盘 15 页 — 以 Cloudflare 官方博客复盘为唯一事实源,显式挂载 incident-postmortem 方法模板,briefing × swiss-minimal,严重度四色时间条贯穿全卷,4 张原生表 + 1 张示意折线图 + 原生超链接,Default 路线源文件驱动生成,首份方法模板示例",
-      "icon": "🟠",
-      "color": "#B4342C",
-      "style": "business",
-      "styleName": "Blameless Postmortem",
-      "desc": "A fifteen-page English incident review of the 18 November 2025 Cloudflare outage, built solely from Cloudflare's published account (with the July 2019 postmortem as a comparison record): the summary that can be forwarded alone, the impact table by product surface, the two proxy generations, the five-minute oscillation of the error rate, two timeline tables with a UTC clock, the three-minute detection against the two-hour-fifty-three diagnosis, the query-to-panic mechanism, four contributing factors, the systemic condition shared with 2019, what went well, four corrective actions with owner, date and verification recorded as NO DATA, five open questions, and a sources page with live hyperlinks. The first example to install a bundled Style workspace: the incident-postmortem method (blameless, observed versus inferred versus unconfirmed, roles not people) seeded briefing mode, swiss-minimal composition, Arial with Consolas for timestamps and code, and a fixed severity palette (normal, degraded, critical, recovered) that runs as a segmented strip across the deck. Four native-ready tables, one schematic chart labelled as a reconstruction, three Morph pairs (a time cursor walking the severity strip across three pages, a factor band becoming the next page's headline), forty-four entrance animations, speaker notes throughout. Generated on the Default runtime from the source pages; the second export turns the tables and chart into native PowerPoint objects.",
-      "tags": [
-        "Incident Review",
-        "English",
-        "Style Template",
-        "Native Tables"
-      ],
-      "isNew": true,
-      "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
-      "generatedAt": "2026-09-05",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem.pptx",
-      "pptxNative": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem_native_charts_tables.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "A database permissions change, not an attack, stopped Cloudflare's core traffic on 18 November 2025"
-        },
-        {
-          "file": "02_incident_summary.svg",
-          "title": "incident summary",
-          "desc": "One feature file doubled in size and a fixed 200-feature limit turned it into a global 5xx event"
-        },
-        {
-          "file": "03_impact_by_surface.svg",
-          "title": "impact by surface",
-          "desc": "Six product surfaces failed, and two of them degraded rather than stopped"
-        },
-        {
-          "file": "04_two_proxy_generations.svg",
-          "title": "two proxy generations",
-          "desc": "The same bad file produced errors on the new proxy and silent false positives on the old one"
-        },
-        {
-          "file": "05_five_minute_cycle.svg",
-          "title": "five-minute cycle",
-          "desc": "The error rate rose and fell every five minutes until every database node produced the bad file"
-        },
-        {
-          "file": "06_timeline_1105_1305.svg",
-          "title": "timeline 11:05–13:05",
-          "desc": "From the 11:05 access-control change to the first bypass at 13:05"
-        },
-        {
-          "file": "07_timeline_1337_1706.svg",
-          "title": "timeline 13:37–17:06",
-          "desc": "From confidence in the trigger at 13:37 to full restoration at 17:06"
-        },
-        {
-          "file": "08_detection_and_diagnosis.svg",
-          "title": "detection and diagnosis",
-          "desc": "Detection took three minutes; identifying the failing module took two hours and fifty-three"
-        },
-        {
-          "file": "09_mechanism.svg",
-          "title": "mechanism",
-          "desc": "A query that filtered on table name but not database name became an unhandled panic in the core proxy"
-        },
-        {
-          "file": "10_contributing_factors.svg",
-          "title": "contributing factors",
-          "desc": "Four conditions had to hold at once, and no single one of them is the cause"
-        },
-        {
-          "file": "11_systemic_condition.svg",
-          "title": "systemic condition",
-          "desc": "Rapid global propagation of internally generated configuration is the condition both 2019 and 2025 share"
-        },
-        {
-          "file": "12_what_went_well.svg",
-          "title": "what went well",
-          "desc": "Three controls limited the damage and are the ones to protect"
-        },
-        {
-          "file": "13_corrective_actions.svg",
-          "title": "corrective actions",
-          "desc": "Four corrective actions are published, and none of them carries an owner, a date, or a verification method"
-        },
-        {
-          "file": "14_open_questions.svg",
-          "title": "open questions",
-          "desc": "Five questions the published account does not settle"
-        },
-        {
-          "file": "15_sources.svg",
-          "title": "sources",
-          "desc": "Every figure in this deck traces to one of three published records"
         }
       ]
     },

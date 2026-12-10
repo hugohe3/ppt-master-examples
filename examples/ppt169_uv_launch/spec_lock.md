@@ -3,64 +3,67 @@
 
 ## canvas
 - viewBox: 0 0 1280 720
-- format: PPT 16:9
+- format: ppt169
 
 ## communication
 - primary_language: zh-CN
-- audience: 中文 Python 开发者与技术负责人,日常靠 pip + venv + requirements.txt 干活,关心迁移成本与能否立即上手
-- objective: 讲清 uv 替掉了哪些日常摩擦并用官方与 Astral 公布的口径建立可信度,使听众能复述 uv 的四条项目命令、分清已发布与 preview 能力,并愿意在自己的一个项目上跑通第一条命令
-- core_message: uv 是一个 Rust 写的单二进制,把 pip / pip-tools / pipx / pyenv / virtualenv / twine 那一摊收进一套命令并给出跨平台 lockfile;所有性能倍数均为 Astral 在 macOS 上的测量
+- audience: 中文 Python 开发者、基础架构工程师与技术负责人
+- objective: 说明 uv 单一 Rust 静态二进制如何收编 7 件传统 Python 工具并贯通项目/脚本/工具/解释器生命周期，用 Astral 官方 macOS 基准实测与 0.12.x 稳定/Preview 边界建立可核验的工程可信度，推动听众今日在现有项目中执行 uv venv 与 uv pip install
+- core_message: uv 0.12.10 以单一零依赖 Rust 静态二进制整合 pip/pip-tools/pipx/poetry/pyenv/twine/virtualenv，提供跨平台 uv.lock 与 10–100× 级提速（Astral macOS 实测），支持零锁定渐进式迁移
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: showcase
-- mode_behavior: 按发布会节奏推进,每页只放一个能力、一个收益或一个时刻,先让终端跑出来的东西占住画面再用标题给它命名;张力页只讲听众每天在经历的麻烦,定位页把主张单独给整页,能力页让终端窗口与命令序列主导而说明退到从属,证据页只留一个主数字。绝不把两个 reveal 塞进一页,也不用图标阵列冒充能力清单。
+- mode_behavior: 采用开发者主题发布会的强揭示节奏：以 4 页暗场锚点锁定核心主张与性能峰值，穿插 8 页浅色工程规范与实测图表页展开架构、实时终端、交互映射与生产边界，先呈现真实证据与机制再收束零风险行动口径。
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: dark-tech
-- visual_style_behavior: 深色画布上做几何精确的分区,页面由近黑蓝底加若干抬起一档的面板构成,面板用 1px 细线勾边而非投影堆叠。终端块是主角载体:等宽字、左侧提示符列、深一档窗口底、顶部一条极细窗口条,窗口边缘用主色一层很淡的辉光标记正在运行。强调色只用在 reveal 的那一件事、改善的那一侧、结尾的那一个动作。数字用等宽字放到很大,靠字号而非装饰建立层级。装饰只有细线、细网格与 4px 微圆角面板。
+- visual_style_references: dark-tech, data-journalism
+- visual_style_behavior: 深浅双极工程美学：暗场锚点页采用深邃星际靛黑（#0D0A1A）、精密工程微网格与电光紫/赛博青发光几何容器；浅色展开页采用超净研发工作室底面（#F5F7FB）、纯白卡片、1px 发丝规则、出版级原生数据图表、语义表格与高对比等宽终端控制台；薄荷绿专司性能胜出与已稳定状态，锈迹琥珀专司旧工具裂缝与 Preview 边界。
 
 ## colors
-- background: #0B1220
-- secondary_bg: #131C2E
-- primary: #4CC9F0
-- accent: #FF8A3D
-- secondary_accent: #A78BFA
-- body_text: #E6EDF3
-- secondary_text: #9BA9BC
-- divider: #243349
-- surface: #131C2E
-- grid: #1E2A3D
-- scrim: #04080F
-- positive: #4ADE80
-- warning: #FBBF24
-- negative: #F87171
+- background: #F5F7FB
+- secondary_bg: #FFFFFF
+- dark_bg: #0D0A1A
+- dark_surface: #17122E
+- primary: #7C3AED
+- primary_bright: #9D5CFF
+- accent: #06B6D4
+- secondary_accent: #10B981
+- warning: #F59E0B
+- body_text: #111827
+- secondary_text: #4B5563
+- dark_text: #F3F4F6
+- dark_muted: #A5A3C2
+- divider: #CBD5E1
+- dark_divider: #2E2554
+- grid: #E2E8F0
 
 ## typography
 - font_family: Microsoft YaHei, Arial, sans-serif
 - title_family: Microsoft YaHei, Arial, sans-serif
-- display_family: Microsoft YaHei, Arial, sans-serif
 - body_family: Microsoft YaHei, Arial, sans-serif
+- display_family: Microsoft YaHei, Arial, sans-serif
+- subtitle_family: Microsoft YaHei, Arial, sans-serif
+- lead_family: Microsoft YaHei, Arial, sans-serif
+- data_family: Consolas, monospace
+- code_family: Consolas, monospace
 - annotation_family: Microsoft YaHei, Arial, sans-serif
 - footnote_family: Microsoft YaHei, Arial, sans-serif
-- code_family: Consolas, monospace
-- data_family: Consolas, monospace
-- body: 24
-- display: 64
-- title: 42
-- subtitle: 32
-- lead: 30
-- data: 88
-- code: 20
-- annotation: 18
-- footnote: 16
+- display: 56
+- data: 48
+- title: 36
+- subtitle: 26
+- lead: 24
+- body: 22
+- code: 16
+- annotation: 16
+- footnote: 14
 
 ## icons
-- library: tabler-outline
-- stroke_width: 2
-- inventory: tabler-outline/terminal-2, tabler-outline/package, tabler-outline/bolt, tabler-outline/lock, tabler-outline/versions, tabler-outline/rocket, tabler-outline/download, tabler-outline/tool, tabler-outline/file-code, tabler-outline/box, tabler-outline/clock-bolt, tabler-outline/check, tabler-outline/arrow-right, tabler-outline/alert-triangle, tabler-outline/world, tabler-outline/stack-2, tabler-outline/refresh, tabler-outline/route, simple-icons/python, simple-icons/pypi, simple-icons/github, simple-icons/rust, simple-icons/astral, simple-icons/linux, simple-icons/apple, simple-icons/windows
+- library: phosphor-duotone
+- inventory: phosphor-duotone/terminal-window, phosphor-duotone/terminal, phosphor-duotone/package, phosphor-duotone/lightning, phosphor-duotone/lock-key, phosphor-duotone/rocket-launch, phosphor-duotone/file-py, phosphor-duotone/wrench, phosphor-duotone/cube, phosphor-duotone/stack, phosphor-duotone/gauge, phosphor-duotone/shield-check, phosphor-duotone/flask, phosphor-duotone/warning, phosphor-duotone/arrows-merge, phosphor-duotone/link-simple-break, phosphor-duotone/cursor-click, phosphor-duotone/download-simple, phosphor-duotone/hard-drives, phosphor-duotone/globe, phosphor-duotone/check-circle, phosphor-duotone/cpu, phosphor-duotone/folder-open, phosphor-duotone/arrow-right, phosphor-duotone/clock-countdown, phosphor-duotone/book-open, simple-icons/rust, simple-icons/python, simple-icons/astral, simple-icons/pypi, simple-icons/github, simple-icons/apple, simple-icons/linux, simple-icons/windows, simple-icons/poetry, simple-icons/homebrew
 
 ## page_rhythm
 - P01: anchor
@@ -70,26 +73,24 @@
 - P05: dense
 - P06: dense
 - P07: dense
-- P08: dense
-- P09: anchor
+- P08: anchor
+- P09: dense
 - P10: dense
 - P11: dense
-- P12: dense
-- P13: breathing
-- P14: anchor
+- P12: anchor
 
 ## page_visualizations
-- P08: table/comparison_matrix
+- P07: table/comparison_matrix
+- P08: chart/horizontal_bar_chart
 - P09: chart/column_chart
+- P10: chart/horizontal_bar_chart
 - P11: table/feature_matrix
 
 ## pptx_structure
 - mode: flat
-- template_reuse_scope: style
 
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- 不做 AI 生图、不搜网图 (user)
-- 不配音效、不做路径动画 (user)
-- 不为"原生可编辑"降级视觉 (user)
+- NO Cambria (user)
+- Zero AI image generation (user)
