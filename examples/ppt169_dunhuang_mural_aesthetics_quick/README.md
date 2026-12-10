@@ -9,7 +9,7 @@
 - Sources: public statistics and pigment-conservation findings from the Dunhuang Academy (`dha.ac.cn`) and Digital Dunhuang, summarized in `sources/brief.md`
 - Images (generated with Gemini `gemini-nano-banana-3`): four style-anchored gongbi mineral-pigment editorial plates (JPEG q82 at 1920×1080) and four native-transparent RGBA gongbi motif specimens sliced from a 2×2 sheet (scaled to 2× display size, max 432 px), recorded in `images/image_prompts.json`
 - Native objects: one clustered horizontal bar chart (`02_dynasty_and_digital_milestones.svg`) and one six-column mineral-pigment table (`05_mineral_pigments_table.svg`); `exports/` carries both the standard DrawingML deck and the `_native_charts_tables` version
-- Object animations (31 groups across 8 pages using calm `entrance_fade`, `entrance_wipe`, and `entrance_float`) and five deterministic Morph pairs carrying the four-color mineral gradient band (`mineral-band`) across `01→02→03→04` and `05→06→07`; Chinese speaker notes
+- Motion choreography (`animations.json`): 4 canonical page transitions — `reveal`, `pan`, `drape`, plus 5 deterministic `morph` transitions / 5 pairs carrying the four-color mineral gradient band (`mineral-band`) across `01→02→03→04` and `05→06→07` — paired with 33 animated groups (55 rows) across 11 `entrance_*` presets, 5 `emphasis_*` families, 2 auto-reversed `path_*` glides (`path_arc_down` and `path_right`), `exit_wipe`, `after_effect` dim cues, and 10 interactive `trigger_shape` click-to-spotlight rows; Chinese speaker notes
 
 ## Directories
 

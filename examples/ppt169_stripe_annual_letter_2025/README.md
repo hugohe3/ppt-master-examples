@@ -11,7 +11,7 @@
   - 3 custom architectural diagrams: 3-tier Stablecoin & Tempo payment infrastructure blueprint (`P06`), 4-chevron AI-native build-to-revenue sandbox pipeline (`P04`), and 5-level Agentic Commerce autonomy spectrum with verbatim prompts & Open Protocol Highways stack (`P09`)
   - 37 Office preset shapes across 9 families and 53 placements from 46 synced vector icons (`tabler-outline` + `simple-icons` real brand marks)
   - Full 10-slide English speaker notes (`notes/total.md` + per-slide `.md`)
-  - Custom `animations.json`: choreographed reading-path `with-previous` animations across all 10 slides (backgrounds/chrome static) + 7 deterministic cross-slide Morph pairs across 6 Morph transitions
+  - Custom `animations.json`: full-lifecycle native PowerPoint choreography across all 10 slides (backgrounds/chrome static) — 5 distinct slide transitions (`reveal`, `morph`, `push`, `uncover`, `split`; `fade` default), 7 deterministic cross-slide Morph pairs across 6 Morph transitions, 9 distinct reading-path `entrance_*` presets, 5 distinct `emphasis_*` presets across 13 focal beats, 3 zero-collision `path_right` (`auto_reverse: true`) sweeps (`P05` Day-1 banner & `P06` inter-tier bus connectors), 2 `after_effect: dim` contrast panels (`P07` credit squeeze & `P08` speculative ads), and 10 interactive `trigger_shape` Q&A spotlight bindings
 
 ## Directories
 

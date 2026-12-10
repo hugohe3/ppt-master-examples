@@ -14,56 +14,123 @@
   },
   "slides": {
     "01_cover": {
+      "transition": {
+        "effect": "reveal",
+        "effect_options": {
+          "direction": "right",
+          "through_black": true
+        },
+        "duration": 0.6
+      },
       "groups": {
         "p01-kicker": {
-          "effect": "entrance_fade",
+          "effect": "entrance_peek",
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 1,
           "trigger": "after-previous",
           "delay": 0.0,
           "duration": 0.35
         },
         "p01-title-block": {
-          "effect": "entrance_float",
+          "effect": "entrance_rise_up",
           "order": 2,
           "trigger": "with-previous",
           "delay": 0.12,
-          "duration": 0.5
+          "duration": 0.55
         },
         "p01-coherence-beacon": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 3,
-          "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.45
+          "effects": [
+            {
+              "effect": "entrance_stretch",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 3,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.45
+            },
+            {
+              "effect": "path_right",
+              "effect_options": {
+                "relative": true
+              },
+              "order": 4,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.9,
+              "auto_reverse": true,
+              "accelerate": 0.3,
+              "decelerate": 0.3
+            }
+          ]
         },
         "p01-anchor-gap": {
-          "effect": "entrance_fade",
-          "order": 4,
+          "effect": "entrance_split",
+          "effect_options": {
+            "direction": "horizontal_out"
+          },
+          "order": 5,
           "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.35
+          "delay": 0.05,
+          "duration": 0.4,
+          "after_effect": {
+            "type": "dim",
+            "color": "#5C6F8C"
+          }
         },
         "p01-anchor-threshold": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "trigger": "with-previous",
-          "delay": 0.12,
-          "duration": 0.35
-        },
-        "p01-anchor-lambda": {
-          "effect": "entrance_fade",
+          "effect": "entrance_split",
+          "effect_options": {
+            "direction": "horizontal_out"
+          },
           "order": 6,
           "trigger": "with-previous",
-          "delay": 0.24,
-          "duration": 0.35
+          "delay": 0.16,
+          "duration": 0.4
+        },
+        "p01-anchor-lambda": {
+          "effects": [
+            {
+              "effect": "entrance_split",
+              "effect_options": {
+                "direction": "horizontal_out"
+              },
+              "order": 7,
+              "trigger": "with-previous",
+              "delay": 0.32,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 108
+              },
+              "order": 8,
+              "trigger": "after-previous",
+              "delay": 0.12,
+              "duration": 0.55,
+              "auto_reverse": true
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "trigger": "on-click",
+              "trigger_shape": "p01-anchor-threshold",
+              "delay": 0.0,
+              "duration": 0.65
+            }
+          ]
         }
       }
     },
     "02_error_gap_and_challenge": {
       "transition": {
         "effect": "morph",
-        "effect_options": { "morph_by": "object" },
+        "effect_options": {
+          "morph_by": "object"
+        },
         "duration": 0.75
       },
       "morph": {
@@ -77,80 +144,193 @@
       },
       "groups": {
         "p02-error-ladder": {
-          "effect": "entrance_fade",
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 1,
-          "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.45
-        },
-        "p02-physics-barriers": {
-          "effect": "entrance_float",
-          "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.15,
-          "duration": 0.45
-        },
-        "p02-discretization-diagram": {
-          "effect": "entrance_fade",
-          "order": 3,
           "trigger": "after-previous",
           "delay": 0.05,
           "duration": 0.5
         },
-        "p02-syndrome-insight": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 4,
+        "p02-physics-barriers": {
+          "effects": [
+            {
+              "effect": "entrance_peek",
+              "effect_options": {
+                "direction": "up"
+              },
+              "order": 2,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_teeter",
+              "order": 3,
+              "trigger": "after-previous",
+              "delay": 0.08,
+              "duration": 0.5,
+              "after_effect": {
+                "type": "dim",
+                "color": "#5C6F8C"
+              }
+            }
+          ]
+        },
+        "p02-coherence-beacon": {
+          "effects": [
+            {
+              "effect": "exit_dissolve",
+              "order": 4,
+              "trigger": "with-previous",
+              "delay": 0.08,
+              "duration": 0.35
+            },
+            {
+              "effect": "entrance_stretch",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 7,
+              "trigger": "with-previous",
+              "delay": 0.1,
+              "duration": 0.45
+            }
+          ]
+        },
+        "p02-discretization-diagram": {
+          "effect": "entrance_expand",
+          "order": 5,
           "trigger": "after-previous",
-          "delay": 0.05,
-          "duration": 0.45
+          "delay": 0.08,
+          "duration": 0.5
+        },
+        "p02-syndrome-insight": {
+          "effects": [
+            {
+              "effect": "entrance_stretch",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 6,
+              "trigger": "after-previous",
+              "delay": 0.08,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "order": 8,
+              "trigger": "after-previous",
+              "delay": 0.1,
+              "duration": 0.6
+            },
+            {
+              "effect": "emphasis_flash_bulb",
+              "trigger": "on-click",
+              "trigger_shape": "p02-error-ladder",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
         }
       }
     },
     "03_surface_code_threshold": {
-      "groups": {
-        "p03-lattice-visual": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in_slightly" },
-          "order": 1,
-          "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.5
+      "transition": {
+        "effect": "split",
+        "effect_options": {
+          "orientation": "vertical",
+          "direction": "out"
         },
+        "duration": 0.6
+      },
+      "groups": {
         "p03-threshold-formula": {
-          "effect": "entrance_fade",
+          "effects": [
+            {
+              "effect": "entrance_expand",
+              "order": 1,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.5
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 106
+              },
+              "order": 6,
+              "trigger": "after-previous",
+              "delay": 0.12,
+              "duration": 0.6,
+              "auto_reverse": true
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "trigger": "on-click",
+              "trigger_shape": "p03-params-bot",
+              "delay": 0.0,
+              "duration": 0.65
+            }
+          ]
+        },
+        "p03-params-top": {
+          "effect": "entrance_peek",
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 2,
           "trigger": "after-previous",
           "delay": 0.05,
-          "duration": 0.45
-        },
-        "p03-params-top": {
-          "effect": "entrance_float",
-          "order": 3,
-          "trigger": "after-previous",
-          "delay": 0.0,
           "duration": 0.4
         },
         "p03-params-bot": {
-          "effect": "entrance_float",
-          "order": 4,
+          "effect": "entrance_peek",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
           "trigger": "with-previous",
-          "delay": 0.14,
+          "delay": 0.16,
           "duration": 0.4
         },
+        "p03-lattice-visual": {
+          "effect": "entrance_zoom",
+          "effect_options": {
+            "direction": "in_slightly"
+          },
+          "order": 4,
+          "trigger": "after-previous",
+          "delay": 0.08,
+          "duration": 0.55
+        },
         "p03-stabilizer-legend": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "trigger": "with-previous",
-          "delay": 0.24,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_dissolve",
+              "order": 5,
+              "trigger": "with-previous",
+              "delay": 0.2,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_bold_flash",
+              "trigger": "on-click",
+              "trigger_shape": "p03-lattice-visual",
+              "delay": 0.0,
+              "duration": 0.65
+            }
+          ]
         }
       }
     },
     "04_error_suppression_chart": {
       "transition": {
         "effect": "morph",
-        "effect_options": { "morph_by": "object" },
+        "effect_options": {
+          "morph_by": "object"
+        },
         "duration": 0.8
       },
       "morph": {
@@ -167,93 +347,213 @@
           "effect": "entrance_fade",
           "order": 1,
           "trigger": "after-previous",
-          "delay": 0.0,
+          "delay": 0.05,
           "duration": 0.5
         },
         "p04-callout-lifetime": {
-          "effect": "entrance_float",
-          "order": 2,
-          "trigger": "after-previous",
-          "delay": 0.05,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_rise_up",
+              "order": 2,
+              "trigger": "after-previous",
+              "delay": 0.08,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 110
+              },
+              "order": 4,
+              "trigger": "after-previous",
+              "delay": 0.12,
+              "duration": 0.6,
+              "auto_reverse": true
+            },
+            {
+              "effect": "emphasis_flash_bulb",
+              "trigger": "on-click",
+              "trigger_shape": "p04-lattice-visual",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
         },
         "p04-callout-overhead": {
-          "effect": "entrance_float",
-          "order": 3,
-          "trigger": "with-previous",
-          "delay": 0.18,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_rise_up",
+              "order": 3,
+              "trigger": "with-previous",
+              "delay": 0.18,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_bold_flash",
+              "order": 5,
+              "trigger": "after-previous",
+              "delay": 0.1,
+              "duration": 0.55
+            }
+          ]
         }
       }
     },
     "05_hardware_platforms": {
+      "transition": {
+        "effect": "fly_through",
+        "effect_options": {
+          "direction": "in",
+          "bounce": false
+        },
+        "duration": 0.75
+      },
       "groups": {
         "p05-stage-dilution": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in_slightly" },
+          "effect": "entrance_faded_zoom",
+          "effect_options": {
+            "direction": "in"
+          },
           "order": 1,
           "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p05-card-dilution": {
-          "effect": "entrance_float",
-          "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.08,
+          "delay": 0.05,
           "duration": 0.4
         },
         "p05-transmon-specimen": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in_slightly" },
-          "order": 3,
+          "effect": "entrance_faded_zoom",
+          "effect_options": {
+            "direction": "in"
+          },
+          "order": 2,
           "trigger": "with-previous",
-          "delay": 0.14,
-          "duration": 0.4
-        },
-        "p05-card-transmon": {
-          "effect": "entrance_float",
-          "order": 4,
-          "trigger": "with-previous",
-          "delay": 0.22,
+          "delay": 0.12,
           "duration": 0.4
         },
         "p05-stage-ion": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in_slightly" },
-          "order": 5,
+          "effect": "entrance_faded_zoom",
+          "effect_options": {
+            "direction": "in"
+          },
+          "order": 3,
           "trigger": "with-previous",
-          "delay": 0.28,
-          "duration": 0.4
-        },
-        "p05-card-ion": {
-          "effect": "entrance_float",
-          "order": 6,
-          "trigger": "with-previous",
-          "delay": 0.36,
+          "delay": 0.24,
           "duration": 0.4
         },
         "p05-stage-atom": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in_slightly" },
-          "order": 7,
-          "trigger": "with-previous",
-          "delay": 0.42,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_faded_zoom",
+              "effect_options": {
+                "direction": "in"
+              },
+              "order": 4,
+              "trigger": "with-previous",
+              "delay": 0.36,
+              "duration": 0.4
+            },
+            {
+              "effect": "path_down",
+              "effect_options": {
+                "relative": true
+              },
+              "order": 5,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.85,
+              "auto_reverse": true,
+              "accelerate": 0.25,
+              "decelerate": 0.25
+            }
+          ]
+        },
+        "p05-card-dilution": {
+          "effects": [
+            {
+              "effect": "entrance_float",
+              "order": 6,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "trigger": "on-click",
+              "trigger_shape": "p05-stage-dilution",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
+        },
+        "p05-card-transmon": {
+          "effects": [
+            {
+              "effect": "entrance_float",
+              "order": 7,
+              "trigger": "with-previous",
+              "delay": 0.14,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 106
+              },
+              "trigger": "on-click",
+              "trigger_shape": "p05-transmon-specimen",
+              "delay": 0.0,
+              "duration": 0.55,
+              "auto_reverse": true
+            }
+          ]
+        },
+        "p05-card-ion": {
+          "effects": [
+            {
+              "effect": "entrance_float",
+              "order": 8,
+              "trigger": "with-previous",
+              "delay": 0.28,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "trigger": "on-click",
+              "trigger_shape": "p05-stage-ion",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
         },
         "p05-card-atom": {
-          "effect": "entrance_float",
-          "order": 8,
-          "trigger": "with-previous",
-          "delay": 0.5,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_float",
+              "order": 9,
+              "trigger": "with-previous",
+              "delay": 0.42,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 106
+              },
+              "trigger": "on-click",
+              "trigger_shape": "p05-stage-atom",
+              "delay": 0.0,
+              "duration": 0.55,
+              "auto_reverse": true
+            }
+          ]
         }
       }
     },
     "06_decoder_and_ldpc_codes": {
       "transition": {
         "effect": "morph",
-        "effect_options": { "morph_by": "object" },
+        "effect_options": {
+          "morph_by": "object"
+        },
         "duration": 0.8
       },
       "morph": {
@@ -268,15 +568,19 @@
       "groups": {
         "p06-step1": {
           "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 1,
           "trigger": "after-previous",
-          "delay": 0.0,
+          "delay": 0.05,
           "duration": 0.35
         },
         "p06-step2": {
           "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 2,
           "trigger": "with-previous",
           "delay": 0.16,
@@ -284,66 +588,152 @@
         },
         "p06-step3": {
           "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 3,
           "trigger": "with-previous",
           "delay": 0.32,
           "duration": 0.35
         },
         "p06-latency-bar": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.35
+          "effects": [
+            {
+              "effect": "entrance_stretch",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 4,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_flash_bulb",
+              "order": 5,
+              "trigger": "after-previous",
+              "delay": 0.08,
+              "duration": 0.55
+            }
+          ]
         },
         "p06-chip-feature": {
-          "effect": "entrance_fade",
-          "order": 5,
+          "effect": "entrance_zoom",
+          "effect_options": {
+            "direction": "in_slightly"
+          },
+          "order": 6,
           "trigger": "after-previous",
-          "delay": 0.05,
+          "delay": 0.06,
           "duration": 0.45
         },
         "p06-qldpc-panel": {
-          "effect": "entrance_float",
-          "order": 6,
-          "trigger": "with-previous",
-          "delay": 0.15,
-          "duration": 0.45
+          "effects": [
+            {
+              "effect": "entrance_expand",
+              "order": 7,
+              "trigger": "with-previous",
+              "delay": 0.18,
+              "duration": 0.5
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 106
+              },
+              "order": 8,
+              "trigger": "after-previous",
+              "delay": 0.12,
+              "duration": 0.6,
+              "auto_reverse": true
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "trigger": "on-click",
+              "trigger_shape": "p06-transmon-specimen",
+              "delay": 0.0,
+              "duration": 0.65
+            }
+          ]
         }
       }
     },
     "07_platform_comparison_matrix": {
+      "transition": {
+        "effect": "uncover",
+        "effect_options": {
+          "direction": "left"
+        },
+        "duration": 0.6
+      },
       "groups": {
         "p07-cryo-specimen": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in_slightly" },
-          "order": 1,
-          "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_grow_and_turn",
+              "order": 1,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.45
+            },
+            {
+              "effect": "path_down",
+              "effect_options": {
+                "relative": true
+              },
+              "order": 2,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.85,
+              "auto_reverse": true,
+              "accelerate": 0.25,
+              "decelerate": 0.25
+            }
+          ]
         },
         "p07-platform-matrix": {
           "effect": "entrance_fade",
-          "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.1,
-          "duration": 0.5
-        },
-        "p07-synthesis-band": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
           "order": 3,
           "trigger": "after-previous",
           "delay": 0.05,
-          "duration": 0.45
+          "duration": 0.5
+        },
+        "p07-synthesis-band": {
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 4,
+              "trigger": "after-previous",
+              "delay": 0.08,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_bold_flash",
+              "order": 5,
+              "trigger": "after-previous",
+              "delay": 0.1,
+              "duration": 0.55
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "trigger": "on-click",
+              "trigger_shape": "p07-cryo-specimen",
+              "delay": 0.0,
+              "duration": 0.65
+            }
+          ]
         }
       }
     },
     "08_fault_tolerant_roadmap": {
       "transition": {
         "effect": "morph",
-        "effect_options": { "morph_by": "object" },
+        "effect_options": {
+          "morph_by": "object"
+        },
         "duration": 0.85
       },
       "morph": {
@@ -358,55 +748,119 @@
       "groups": {
         "p08-stage1": {
           "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 1,
           "trigger": "after-previous",
-          "delay": 0.0,
+          "delay": 0.05,
           "duration": 0.4
         },
         "p08-stage2": {
           "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 2,
           "trigger": "with-previous",
           "delay": 0.18,
           "duration": 0.4
         },
         "p08-stage3": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 3,
-          "trigger": "with-previous",
-          "delay": 0.36,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 3,
+              "trigger": "with-previous",
+              "delay": 0.36,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": {
+                "size": 107
+              },
+              "order": 4,
+              "trigger": "after-previous",
+              "delay": 0.1,
+              "duration": 0.6,
+              "auto_reverse": true
+            }
+          ]
         },
         "p08-takeaway-label": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "trigger": "after-previous",
-          "delay": 0.05,
-          "duration": 0.3
-        },
-        "p08-takeaway1": {
-          "effect": "entrance_float",
+          "effect": "entrance_stretch",
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 5,
           "trigger": "after-previous",
-          "delay": 0.0,
-          "duration": 0.4
+          "delay": 0.05,
+          "duration": 0.35
+        },
+        "p08-takeaway1": {
+          "effects": [
+            {
+              "effect": "entrance_rise_up",
+              "order": 6,
+              "trigger": "after-previous",
+              "delay": 0.05,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_flash_bulb",
+              "trigger": "on-click",
+              "trigger_shape": "p08-stage1",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
         },
         "p08-takeaway2": {
-          "effect": "entrance_float",
-          "order": 6,
-          "trigger": "with-previous",
-          "delay": 0.14,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_rise_up",
+              "order": 7,
+              "trigger": "with-previous",
+              "delay": 0.14,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_flash_bulb",
+              "trigger": "on-click",
+              "trigger_shape": "p08-stage2",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
         },
         "p08-takeaway3": {
-          "effect": "entrance_float",
-          "order": 7,
-          "trigger": "with-previous",
-          "delay": 0.28,
-          "duration": 0.4
+          "effects": [
+            {
+              "effect": "entrance_rise_up",
+              "order": 8,
+              "trigger": "with-previous",
+              "delay": 0.28,
+              "duration": 0.4
+            },
+            {
+              "effect": "emphasis_shimmer",
+              "order": 9,
+              "trigger": "after-previous",
+              "delay": 0.12,
+              "duration": 0.6
+            },
+            {
+              "effect": "emphasis_flash_bulb",
+              "trigger": "on-click",
+              "trigger_shape": "p08-stage3",
+              "delay": 0.0,
+              "duration": 0.6
+            }
+          ]
         }
       }
     }

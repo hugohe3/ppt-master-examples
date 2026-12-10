@@ -11,7 +11,7 @@
   - Two reference-chained (`reference_image: hero_qec_chandelier.jpg`) cryogenic scenes: `scene_surface_code_lattice.jpg` (1280×720) and `scene_superconducting_chip.jpg` (1120×630)
   - Four native-transparent RGBA 3D hardware slices cut via `--trim --alpha --strict-alpha` from a 2×2 sprite sheet and scaled to 2× max slide render size: `hw_dilution_stage.png`, `hw_transmon_chip.png`, `hw_ion_trap.png`, and `hw_neutral_atom_array.png`
 - Native objects: one editable native OMML threshold equation (`03_surface_code_threshold`), one editable clustered column chart verified to 0.0 px (`04_error_suppression_chart`), one editable 6-column `semantic-table.v2` cross-platform comparison matrix (`07_platform_comparison_matrix`), and 11 native Office preset shapes (`homePlate`, `chevron`, `snip1Rect`, `rightArrow`)
-- Motion & Morph (`animations.json`): 42 click-free animated semantic groups across all 8 slides (headers, footers, backgrounds, and decorations static; strict `with-previous` beat-relative delays) plus 4 deterministic cross-slide Morph pairs (`coherence-beacon` P01→P02, `lattice-visual` P03→P04, `transmon-specimen` P05→P06, `cryo-specimen` P07→P08)
+- Motion & Morph (`animations.json`): 5 canonical transitions (`reveal`, `morph`, `split`, `fly_through`, `uncover`, plus `fade` default) with all 4 deterministic cross-slide Morph pairs (`coherence-beacon` P01→P02, `lattice-visual` P03→P04, `transmon-specimen` P05→P06, `cryo-specimen` P07→P08); 43 animated semantic groups (58 click-free main-sequence rows + 14 interactive `trigger_shape` click-to-spotlight rows; headers, footers, backgrounds, and decorations static) featuring 12 distinct `entrance_*` keys, 5 `emphasis_*` keys across 11 breakthrough focal moments, 3 collision-free `auto_reverse` `path_*` motions (`p01-coherence-beacon`, `p05-stage-atom`, `p07-cryo-specimen`), and noise-vs-corrected contrast via `exit_dissolve` (decoherence break & syndrome restoration on `p02-coherence-beacon`) + `after_effect: dim` (`p01-anchor-gap`, `p02-physics-barriers`)
 - Language: English throughout (slides and speaker notes)
 
 ## Directories
@@ -23,7 +23,7 @@
 - `notes/`: per-slide English speaker notes and `total.md`
 - `sources/`: published benchmark source summary (`brief.md`)
 - `analysis/`: `image_analysis.csv`
-- `animations.json`: click-free per-object animations and deterministic Morph pairing sidecar
+- `animations.json`: full-spectrum per-object animations (entrances, emphases, `path_*`, `exit_*`/`after_effect: dim`, interactive `trigger_shape` spotlights), domain transitions, and deterministic Morph pairing sidecar
 - `exports/`: final native DrawingML PPTX deliverables (standard and `_native_charts_tables`)
 
 ## Regenerate the PPTX

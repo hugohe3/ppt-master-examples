@@ -6,7 +6,7 @@
 - Canvas: PPT 16:9 (`1280×720`, `flat` structure)
 - Agent & models: authored by Antigravity; image generation by Google Gemini `gemini-nano-banana-3` (via `image_gen.py --backend gemini --model gemini-nano-banana-3`, including native `background="transparent"` RGBA sheets sliced with `slice_images.py --trim --alpha --strict-alpha` and `reference_image` style chaining)
 - Created: 20261209
-- Regenerate: `python3 skills/ppt-master/scripts/svg_quality_checker.py <this dir> --quick-generate --canonical-authoring --stage final --json`, then `python3 skills/ppt-master/scripts/svg_to_pptx.py <this dir> --quick-generate --with-notes` (the sidecar `animations.json` defines 33 animated groups across 8 slides and 3 deterministic adjacent-slide Morph transitions / 4 pairs); append `--native-charts-and-tables` for the editable PowerPoint grouped column chart and comparison matrix table
+- Regenerate: `python3 skills/ppt-master/scripts/svg_quality_checker.py <this dir> --quick-generate --canonical-authoring --stage final --json`, then `python3 skills/ppt-master/scripts/svg_to_pptx.py <this dir> --quick-generate --with-notes` (the sidecar `animations.json` defines 6 canonical page transitions — `reveal`, `doors`, `push`, `clock`, `split`, plus 3 deterministic adjacent-slide `morph` transitions / 4 pairs — and 38 animated groups with 62 rows spanning 10 `entrance_*` presets, 6 `emphasis_*` spotlight families, 2 auto-reversed `path_right` glides, `exit_dissolve`, `after_effect` dim cues, and 10 interactive `trigger_shape` click-to-spotlight rows); append `--native-charts-and-tables` for the editable PowerPoint grouped column chart and comparison matrix table
 
 ## Directories
 

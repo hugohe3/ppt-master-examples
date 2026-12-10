@@ -11,7 +11,7 @@
   - Three native-transparent 3D Chinese glacial-ice sculptural display titles sliced via strict native alpha (`title_icy_ocean.png`, `title_tidal_heat.png`, `title_life_search.png`), scaled to 2× max slide render size
   - Four native-transparent 3D deep-space scientific specimen models sliced via strict native alpha (`spec_europa_cutaway.png`, `spec_clipper_probe.png`, `spec_ice_plume_crystal.png`, `spec_hydrothermal_chimney.png`), scaled to 2× max slide render size
 - Native objects: one editable clustered horizontal bar chart (`02_ocean_volume_chart`, verified to 0.0px coordinate error), one native OMML astrophysical tidal-dissipation formula (`03_tidal_heating_physics`), one editable 6-column `semantic-table.v2` comparative matrix (`07_ocean_worlds_matrix`), and 10 native Office preset shapes (`homePlate` ×2, `chevron` ×5, `snip1Rect` ×3)
-- Motion & Morph (`animations.json`): 37 click-free animated semantic content groups across all 8 slides (`after-previous` / `with-previous`, titles/chrome/backgrounds static) plus 4 deterministic Morph pairs — `europa-orb` chained across Slides 2 → 3 → 4, `ice-crystal` across Slides 4 → 5, and `clipper-probe` across Slides 7 → 8
+- Motion & Morph (`animations.json`): 5 canonical transitions (`reveal`, `zoom`, `morph`, `pan`, `orbit`, plus `fade` default) with all 4 deterministic Morph pairs (`europa-orb` chained across Slides 2 → 3 → 4, `ice-crystal` across Slides 4 → 5, and `clipper-probe` across Slides 7 → 8); 40 animated semantic content groups (54 click-free main-sequence rows + 13 interactive `trigger_shape` click-to-spotlight rows; headers, footers, and backgrounds static) featuring 13 distinct `entrance_*` keys, 5 `emphasis_*` keys across 11 focal moments (including tidal libration `emphasis_spin` on `europa-orb-p03`), 3 collision-free `auto_reverse` `path_*` orbital/flyby/plume motions (`europa-orb-p02` `path_arc_right`, `pillar-probe-specimen` `path_down`, `ice-crystal-p05` `path_down`), and `exit_dissolve` + `after_effect: dim` (`ice-crystal-p05` mass-spec vaporization & re-condensation, `p03-formula-label`, `p05-sampling-lead`)
 - Language: Simplified Chinese (`zh-CN`) throughout (slides and speaker notes)
 
 ## Directories
@@ -23,7 +23,7 @@
 - `notes/`: per-slide Simplified Chinese speaker notes (`01_cover.md`–`08_exploration_roadmap.md`) and `total.md`
 - `sources/`: public scientific data brief (`brief.md`)
 - `analysis/`: `image_analysis.csv`
-- `animations.json`: click-free per-object animations and deterministic Morph pairing sidecar
+- `animations.json`: full-spectrum per-object animations (entrances, emphases, orbital/flyby `path_*`, `exit_*`/`after_effect: dim`, interactive `trigger_shape` spotlights), deep-space transitions, and deterministic Morph pairing sidecar
 - `exports/`: final native DrawingML PPTX deliverables (standard and `_native_charts_tables`)
 
 ## Regenerate the PPTX
