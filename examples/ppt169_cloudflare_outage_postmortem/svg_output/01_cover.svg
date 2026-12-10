@@ -1,165 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="cover" font-family="Arial, sans-serif" font-size="20">
-  <defs>
-    <linearGradient id="signalGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#F38020" />
-      <stop offset="55%" stop-color="#E11D48" />
-      <stop offset="100%" stop-color="#10B981" />
-    </linearGradient>
-    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
-      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.32" />
-      <stop offset="55%" stop-color="#F38020" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#0B1220" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F38020" />
-      <stop offset="100%" stop-color="#0EA5E9" />
-    </linearGradient>
-    <filter id="orangeGlow" x="-20%" y="-25%" width="140%" height="150%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b" />
-      <feFlood flood-color="#F38020" flood-opacity="0.45" result="c" />
-      <feComposite in="c" in2="b" operator="in" result="g" />
-      <feMerge><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="cover" font-family="Arial, sans-serif" font-size="18">
 
-  <!-- Native Slide Background -->
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220" />
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
 
-  <!-- Subtle Obsidian Architectural Micro-Grid -->
-  <path id="bg-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
-
-  <!-- Morph Carrier 1: Left Fault Signal Bar -->
-  <g id="fault-signal" data-pptx-bounds="0 0 12 720">
-    <rect x="0" y="0" width="10" height="720" fill="url(#signalGrad)" />
+  <g id="cover-spine" data-pptx-bounds="0 0 104 720">
+    <rect x="0" y="0" width="104" height="720" fill="#1C2630" />
+    <use data-icon="simple-icons/cloudflare" x="28" y="48" width="48" height="48" fill="#FFFFFF" />
+    <rect x="28" y="612" width="48" height="4" fill="#B4342C" />
+    <text x="52" y="646" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#CBD5E1" text-anchor="middle">UTC</text>
   </g>
 
-  <!-- Top-Left Classification Kicker -->
-  <g id="cover-kicker" data-pptx-bounds="48 40 686 44">
-    <use data-icon="simple-icons/cloudflare" x="48" y="45" width="32" height="32" fill="#F38020" />
-    <text x="92" y="67" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="1.4" fill="#F38020">INCIDENT POSTMORTEM DOSSIER · P0 GLOBAL EDGE OUTAGE</text>
+  <g id="cover-kicker" data-pptx-bounds="160 56 1040 42">
+    <rect x="160" y="66" width="8" height="8" fill="#B4342C" />
+    <text x="178" y="75" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#52606D" letter-spacing="1">BLAMELESS ENGINEERING POSTMORTEM  ·  INCIDENT DOSSIER  ·  ALL TIMES UTC</text>
+    <line x1="160" y1="94" x2="1200" y2="94" stroke="#D7DDE3" stroke-width="1" />
   </g>
 
-  <!-- Subtle Ambient Telemetry Ticker (path_right target) -->
-  <g id="radar-scanline" data-pptx-bounds="764 40 214 36">
-    <rect x="764" y="44" width="186" height="28" rx="4" fill="#131E32" stroke="#1E293B" stroke-width="1" />
-    <circle cx="780" cy="58" r="4" fill="#0EA5E9" />
-    <text x="794" y="63" font-family="Consolas, monospace" font-size="14" fill="#94A3B8">ALL TIMES UTC</text>
+  <g id="cover-title" data-pptx-bounds="160 116 1040 198">
+    <text x="160" y="162" font-size="48" font-weight="bold" fill="#1C2630">A database permissions change,<tspan x="160" dy="60">not an attack, stopped Cloudflare’s</tspan><tspan x="160" dy="60">core traffic on 18 November 2025</tspan></text>
   </g>
 
-  <!-- Top-Right Critical Alert Badge (emphasis_flash_bulb target) -->
-  <g id="http-5xx-badge" data-pptx-bounds="992 40 240 36">
-    <rect x="992" y="42" width="240" height="32" rx="4" fill="#3B0D1B" stroke="#E11D48" stroke-width="1.5" />
-    <use data-icon="chunk-filled/octagon-exclamation" x="1004" y="48" width="20" height="20" fill="#E11D48" />
-    <text x="1032" y="63" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="0.8" fill="#FDA4AF">HTTP 5xx · CORE PROXY</text>
+  <g id="cover-verdict" data-pptx-bounds="160 330 1040 80">
+    <rect x="160" y="336" width="3" height="66" fill="#1C2630" />
+    <text x="180" y="362" font-size="20" fill="#52606D"><tspan x="180" dy="0">“The issue was not caused, directly or indirectly, by a cyber attack</tspan><tspan x="180" dy="30">or malicious activity of any kind.” — <tspan font-weight="bold" fill="#1F2933">Cloudflare, 18 November 2025</tspan></tspan></text>
   </g>
 
-  <!-- Hero Title & Framing Subtitle -->
-  <g id="cover-title" data-pptx-bounds="48 100 686 170">
-    <text x="48" y="148" font-size="48" font-weight="bold" fill="#F8FAFC">
-      <tspan x="48" dy="0">Cloudflare Outage</tspan>
-      <tspan x="48" dy="54">Postmortem · <tspan fill="#F38020">18 Nov 2025</tspan></tspan>
-    </text>
-    <rect x="48" y="220" width="140" height="3" fill="url(#accentRule)" />
-    <text x="48" y="252" font-size="22" fill="#CBD5E1">
-      Forensic reconstruction of a <tspan fill="#F8FAFC" font-weight="bold">5h 38m</tspan> global edge failure
-    </text>
-  </g>
-
-  <!-- Hero UTC Window Display Card (Native snip2DiagRect Preset) -->
-  <g id="cover-hero-window" data-pptx-bounds="48 284 686 140">
-    <g id="p01-hero-window-bg" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="48 286 686 136" fill="#131E32" stroke="#F38020" stroke-width="1.5">
-      <path d="M 48 286 L 711.33 286 L 734 308.67 L 734 422 L 734 422 L 70.67 422 L 48 399.33 L 48 286 Z" />
+  <g id="cover-utc-hero" data-pptx-bounds="160 432 1040 112">
+    <rect x="160" y="432" width="1040" height="108" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="160" y="432" width="5" height="108" fill="#B4342C" />
+    <text x="186" y="488" font-family="Consolas, monospace" font-size="44" font-weight="bold" fill="#B4342C">11:28 → 17:06 UTC</text>
+    <text x="186" y="518" font-size="14" fill="#52606D">5 h 38 min from first customer errors to full restoration (derived from published timeline)</text>
+    <line x1="744" y1="450" x2="744" y2="522" stroke="#D7DDE3" stroke-width="1" />
+    <g>
+      <text x="766" y="478" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#1C2630">3h 02m</text>
+      <text x="766" y="502" font-size="14" fill="#1F2933">Core traffic fix</text>
+      <text x="766" y="520" font-family="Consolas, monospace" font-size="12" fill="#52606D">14:30 UTC</text>
     </g>
-    <text x="72" y="314" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="1.2" fill="#94A3B8">PUBLISHED CUSTOMER IMPACT WINDOW</text>
-    <text x="72" y="368" font-family="Consolas, monospace" font-size="48" font-weight="bold" fill="#F8FAFC" filter="url(#orangeGlow)">11:28 → 17:06 UTC</text>
-    <line x1="72" y1="382" x2="704" y2="382" stroke="#1E293B" stroke-width="1" />
-    <text x="72" y="406" font-family="Consolas, monospace" font-size="16" fill="#94A3B8">
-      <tspan fill="#F38020" font-weight="bold">5h 38m</tspan> total (derived) · <tspan fill="#10B981" font-weight="bold">3h 02m</tspan> core fix · <tspan fill="#0EA5E9" font-weight="bold">3m</tspan> detect
-    </text>
-  </g>
-
-  <!-- Verbatim Non-Attack Verdict Banner (Native snip1Rect Preset) -->
-  <g id="cover-verdict" data-pptx-bounds="48 442 686 90">
-    <g id="p01-verdict-bg" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 444 686 86" fill="#162033" stroke="#334155" stroke-width="1">
-      <path d="M 48 444 L 719.67 444 L 734 458.33 L 734 530 L 48 530 Z" />
+    <line x1="904" y1="450" x2="904" y2="522" stroke="#D7DDE3" stroke-width="1" />
+    <g>
+      <text x="926" y="478" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#2E7D5B">3 min</text>
+      <text x="926" y="502" font-size="14" fill="#1F2933">Auto-detection</text>
+      <text x="926" y="520" font-family="Consolas, monospace" font-size="12" fill="#52606D">11:31 UTC</text>
     </g>
-    <rect x="48" y="444" width="5" height="86" fill="#0EA5E9" />
-    <text x="68" y="472" font-size="18" font-style="italic" fill="#F8FAFC">
-      <tspan x="68" dy="0">“The issue was not caused, directly or indirectly, by a cyber attack</tspan>
-      <tspan x="68" dy="26">or malicious activity of any kind.”</tspan>
-    </text>
-    <text x="68" y="519" font-family="Consolas, monospace" font-size="14" fill="#94A3B8">
-      VERBATIM VERDICT · Cloudflare Blog, Matthew Prince (18 Nov 2025)
-    </text>
-  </g>
-
-  <!-- Right Architectural War-Room Telemetry Radar Panel -->
-  <g id="cover-radar-visual" data-pptx-bounds="764 84 468 448">
-    <rect x="764" y="86" width="468" height="444" rx="8" fill="#101A2C" stroke="#1E293B" stroke-width="1.5" />
-    <g id="p01-radar-corner-tl" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="764 86 44 44" fill="#0EA5E9" stroke="none" fill-opacity="0.65">
-      <path d="M 764 86 L 808 86 L 793.33 100.67 L 778.67 100.67 L 778.67 115.33 L 764 130 Z" />
+    <line x1="1054" y1="450" x2="1054" y2="522" stroke="#D7DDE3" stroke-width="1" />
+    <g>
+      <text x="1076" y="478" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#B4342C">6</text>
+      <text x="1076" y="502" font-size="14" fill="#1F2933">Surfaces hit</text>
+      <text x="1076" y="520" font-family="Consolas, monospace" font-size="12" fill="#52606D">4 Crit · 2 Deg</text>
     </g>
-
-    <!-- Radar Concentric Rings & Crosshairs -->
-    <circle cx="998" cy="272" r="144" fill="url(#radarGlow)" />
-    <circle cx="998" cy="272" r="138" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="4,4" />
-    <circle cx="998" cy="272" r="96" fill="none" stroke="#334155" stroke-width="1.2" />
-    <circle cx="998" cy="272" r="54" fill="#131E32" stroke="#E11D48" stroke-width="2" />
-    <line x1="846" y1="272" x2="1150" y2="272" stroke="#1E293B" stroke-width="1" />
-    <line x1="998" y1="120" x2="998" y2="424" stroke="#1E293B" stroke-width="1" />
-
-    <!-- Center Fault Core -->
-    <use data-icon="chunk-filled/server" x="981" y="236" width="34" height="34" fill="#E11D48" />
-    <text x="998" y="290" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#F8FAFC" text-anchor="middle">FL2 PANIC</text>
-    <text x="998" y="308" font-family="Consolas, monospace" font-size="13" fill="#FDA4AF" text-anchor="middle">&gt;200 FEAT</text>
-
-    <!-- Four Telemetry Node Readouts Around Radar -->
-    <rect x="782" y="106" width="174" height="54" rx="6" fill="#131E32" stroke="#F38020" stroke-width="1" />
-    <text x="794" y="128" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#F38020">11:05 TRIGGER</text>
-    <text x="794" y="148" font-size="14" fill="#CBD5E1">ClickHouse r0 grants</text>
-
-    <rect x="1040" y="106" width="174" height="54" rx="6" fill="#131E32" stroke="#0EA5E9" stroke-width="1" />
-    <text x="1052" y="128" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0EA5E9">5-MIN CYCLE</text>
-    <text x="1052" y="148" font-size="14" fill="#CBD5E1">Mimicked DDoS wave</text>
-
-    <rect x="782" y="446" width="204" height="66" rx="6" fill="#131E32" stroke="#E11D48" stroke-width="1" />
-    <text x="794" y="470" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FDA4AF">6 SURFACES HIT</text>
-    <text x="794" y="494" font-size="14" fill="#CBD5E1">4 Critical · 2 Degraded</text>
-
-    <rect x="1004" y="446" width="210" height="66" rx="6" fill="#131E32" stroke="#10B981" stroke-width="1" />
-    <text x="1016" y="470" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#34D399">DIAGNOSIS GAP</text>
-    <text x="1016" y="494" font-size="14" fill="#CBD5E1">3m detect vs 2h 53m</text>
   </g>
 
-  <!-- Morph Carrier 2: Persistent UTC Severity Rail -->
-  <g id="severity-rail" data-pptx-bounds="48 550 1184 96">
-    <rect x="48" y="552" width="1184" height="90" rx="8" fill="#131E32" stroke="#1E293B" stroke-width="1.5" />
-    <text x="68" y="578" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="1" fill="#94A3B8">UTC SEVERITY RAIL · INCIDENT LIFECYCLE</text>
-    <g id="p01-rail-chevron" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="718 566 26 22" fill="#E11D48" stroke="none">
-      <path d="M 718 566 L 733 566 L 744 577 L 733 588 L 718 588 L 729 577 Z" />
-    </g>
-    <text x="756" y="582" font-family="Consolas, monospace" font-size="14" fill="#CBD5E1">WORST CORE OUTAGE SINCE 2 JULY 2019</text>
-
-    <!-- Proportional Segmented Timeline Bar (11:05 to 17:06 = 361 min across 1144px) -->
-    <!-- Normal 11:05-11:28 (23m -> 73px), Critical 11:28-13:05 (97m -> 308px), Bypass/Diag 13:05-14:30 (85m -> 269px), Tail 14:30-17:06 (156m -> 494px) -->
-    <rect x="68" y="596" width="73" height="14" rx="2" fill="#475569" />
-    <rect x="145" y="596" width="304" height="14" rx="2" fill="#E11D48" />
-    <rect x="453" y="596" width="265" height="14" rx="2" fill="#D97706" />
-    <rect x="722" y="596" width="490" height="14" rx="2" fill="#10B981" />
-
-    <!-- Rail Timestamps -->
-    <text x="68" y="630" font-family="Consolas, monospace" font-size="14" fill="#94A3B8">11:05 DB Change</text>
-    <text x="204" y="630" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FDA4AF">11:28 Impact Starts</text>
-    <text x="453" y="630" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FCD34D">13:05 KV/Access Bypass</text>
-    <text x="722" y="630" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#34D399">14:30 Core Traffic Restored</text>
-    <text x="1212" y="630" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#F8FAFC" text-anchor="end">17:06 All Clear</text>
+  <g id="morph-rail" data-pptx-bounds="160 564 1040 68">
+    <text x="160" y="582" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#4A5568">11:05</text>
+    <text x="304" y="582" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#B4342C">11:28</text>
+    <text x="588" y="582" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#8E5B10">13:05</text>
+    <text x="848" y="582" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#2E7D5B">14:30</text>
+    <text x="1200" y="582" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#2E7D5B" text-anchor="end">17:06 UTC</text>
+    <rect x="160" y="592" width="140" height="8" fill="#4A5568" />
+    <rect x="304" y="592" width="280" height="8" fill="#B4342C" />
+    <rect x="588" y="592" width="256" height="8" fill="#B7791F" />
+    <rect x="848" y="592" width="352" height="8" fill="#2E7D5B" />
+    <text x="160" y="620" font-family="Consolas, monospace" font-size="12" fill="#52606D">NORMAL · CHANGE</text>
+    <text x="304" y="620" font-family="Consolas, monospace" font-size="12" fill="#B4342C">CRITICAL · 5XX IMPACT</text>
+    <text x="588" y="620" font-family="Consolas, monospace" font-size="12" fill="#8E5B10">DEGRADED · KV BYPASS</text>
+    <text x="848" y="620" font-family="Consolas, monospace" font-size="12" fill="#2E7D5B">MAIN FIX · RESTART TAIL</text>
+    <text x="1200" y="620" font-family="Consolas, monospace" font-size="12" fill="#2E7D5B" text-anchor="end">RECOVERED</text>
   </g>
 
-  <!-- Footer -->
-  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 662 1184 34" fill="#94A3B8" font-size="12">
-    <text x="48" y="684">
-      Sources: Cloudflare Blog — 18 Nov 2025 Postmortem (Matthew Prince) &amp; 2 Jul 2019 Comparison Postmortem · Zero fabricated metrics
-    </text>
-    <text x="1232" y="684" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">01 / 12</text>
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="160 656 1040 30" fill="#52606D" font-size="12">
+    <text x="160" y="676">Sources: Cloudflare, “Cloudflare outage on November 18, 2025” (Matthew Prince) &amp; “Details of the Cloudflare outage on July 2, 2019” (John Graham-Cumming).</text>
+    <text x="1200" y="676" font-family="Consolas, monospace" text-anchor="end">01 / 12</text>
   </g>
 </svg>

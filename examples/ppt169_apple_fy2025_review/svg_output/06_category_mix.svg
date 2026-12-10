@@ -1,238 +1,206 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
      data-pptx-page-role="content"
-     font-family="Microsoft YaHei, Arial, sans-serif">
-  <defs>
-    <linearGradient id="topRailLight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0071E3"/>
-      <stop offset="65%" stop-color="#2997FF"/>
-      <stop offset="100%" stop-color="#16A34A"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Native Slide Background -->
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F5F7"/>
-
-  <!-- Top Rail -->
-  <g id="top-rail" data-pptx-role="header" data-pptx-bounds="64 32 1152 28">
-    <rect x="64" y="32" width="1152" height="3" fill="url(#topRailLight)"/>
-    <text x="64" y="54" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0071E3" letter-spacing="1">PART 02 · PRODUCT CATEGORY DIVERGENCE</text>
-    <text x="1216" y="54" font-size="14" fill="#6E6E73" text-anchor="end">五大品类合计 = $416,161M · 单位：百万美元</text>
-  </g>
+     font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
 
   <!-- Page Header -->
-  <g id="page-header" data-pptx-bounds="64 68 1152 74">
-    <text x="64" y="104" font-size="34" font-weight="bold" fill="#1D1D1F">iPhone 依赖度降至 50.36%，可穿戴成唯一收缩品类</text>
-    <text x="64" y="132" font-size="18" fill="#6E6E73">硬件内部并非普涨：Mac 以 +12.42% 领跑硬件增速，可穿戴、家居及配件全年逆势下滑 −3.56%</text>
+  <g id="cat-header" data-pptx-bounds="60 44 1160 98">
+    <text x="60" y="80" font-size="34" font-weight="bold" fill="#14213D">iPhone 稳守半壁江山，可穿戴是唯一负增长品类</text>
+    <text x="60" y="118" font-size="22" fill="#5B6B7F">服务（<tspan font-family="Consolas, monospace" font-weight="bold" fill="#1D569C">+13.51%</tspan>）与 Mac（<tspan font-family="Consolas, monospace" font-weight="bold" fill="#1D569C">+12.42%</tspan>）领涨，可穿戴收缩 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">-3.56%</tspan> 为硬件唯一拖累</text>
+    <rect x="60" y="136" width="1160" height="2" fill="#14213D"/>
   </g>
 
-  <!-- Native Horizontal Diverging Bar Chart: category-yoy (-5%..+15%, zero at x=315, 23px per 1%) -->
-  <g id="category-yoy" data-pptx-bounds="64 150 632 488" data-pptx-replace-with="chart" data-pptx-fallback-sha256="ce9c414bd6a59087c2ab64b260c6eff12273fb827d72b40cf0bd68cb6d253b2b">
+  <!-- Left Chart Header -->
+  <g id="cat-chart-header" data-pptx-bounds="60 156 676 42">
+    <text x="60" y="182" font-size="20" font-weight="bold" fill="#14213D">五大品类 FY25 同比增速排序（零轴分化）</text>
+    <text x="736" y="182" font-size="15" fill="#5B6B7F" text-anchor="end">单位：%</text>
+  </g>
+
+  <!-- Native Diverging Horizontal Bar Chart -->
+  <g id="category-yoy-bar" data-pptx-bounds="60 206 676 416" data-pptx-replace-with="chart" data-pptx-fallback-sha256="2d96c9dcbe175e1f678eb27c780bfc9c091e986a3be959e9dff9830b152eb6b8">
     <metadata type="application/json">
       {
-        "name": "category-yoy",
-        "x": 64,
-        "y": 150,
-        "width": 632,
-        "height": 488,
+        "name": "category-yoy-bar",
+        "x": 60,
+        "y": 206,
+        "width": 676,
+        "height": 416,
         "type": "bar",
         "grouping": "clustered",
-        "gap_width": 80,
-        "plot_area": {"x": 200, "y": 206, "width": 460, "height": 360},
-        "categories": ["服务", "Mac", "iPad", "iPhone", "可穿戴及配件"],
+        "plot_area": {"x": 236, "y": 218, "width": 450, "height": 360},
+        "categories": ["服务", "Mac", "iPad", "iPhone", "可穿戴、家居及配件"],
         "series": [
           {
-            "name": "FY2025 同比增速",
-            "values": [0.1351, 0.1242, 0.0498, 0.0418, -0.0356],
-            "point_colors": ["#16A34A", "#0071E3", "#64748B", "#1D1D1F", "#DC2626"]
+            "name": "FY25 同比增速",
+            "values": [13.51, 12.42, 4.98, 4.18, -3.56],
+            "point_colors": ["#1D569C", "#1D569C", "#7AA3CF", "#7AA3CF", "#B4342C"]
           }
         ],
         "data_labels": {
           "show_value": true,
           "position": "outside_end",
-          "number_format": "0.00%",
-          "font_size": 14,
-          "bold": true,
-          "color": "#1D1D1F"
+          "number_format": "0.00\"%\"",
+          "font_size": 15,
+          "bold": true
         },
         "axes": {
-          "category": {
-            "kind": "text",
-            "position": "left",
-            "visible": true,
-            "label_position": "low",
-            "font_size": 15,
-            "color": "#1D1D1F"
-          },
+          "category": {"visible": true, "position": "left", "label_position": "low", "tick_marks": "none"},
           "value": {
-            "kind": "value",
-            "position": "bottom",
             "visible": true,
-            "minimum": -0.1,
-            "maximum": 0.15,
-            "major_unit": 0.05,
-            "number_format": "0%",
+            "position": "bottom",
+            "minimum": -10,
+            "maximum": 15,
+            "major_unit": 5,
+            "number_format": "0\"%\"",
             "major_gridlines": true,
-            "cross_between": "between",
-            "font_size": 14,
-            "color": "#6E6E73"
+            "tick_marks": "none"
           }
         },
-        "notes": [
-          {"text": "FY2025 五大品类同比增速（YoY %，零轴分化）", "width": 360}
-        ],
         "style": {
-          "colors": ["#0071E3"],
-          "chart_area_fill": "#FFFFFF",
+          "colors": ["#1D569C"],
+          "chart_area_fill": "none",
           "plot_area_fill": "none",
-          "text_color": "#1D1D1F",
-          "axis_color": "#9CA3AF",
-          "grid_color": "#E5E7EB",
-          "font_family": "Microsoft YaHei, Arial, sans-serif",
+          "axis_color": "#14213D",
+          "grid_color": "#E8EDF3",
+          "text_color": "#1E293B",
           "axis_font_size": 14
         }
       }
     </metadata>
-
-    <rect x="64" y="150" width="632" height="488" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <text x="86" y="182" font-size="16" font-weight="bold" fill="#1D1D1F">FY2025 五大品类同比增速（YoY %，零轴分化）</text>
-
-    <g id="category-yoy-chartArea">
-      <!-- X Gridlines (-10%, -5%, 0%, 5%, 10%, 15% -> x=200, 292, 384, 476, 568, 660) -->
-      <g id="grid" stroke="#E5E7EB" stroke-width="1">
-        <line id="grid-1" x1="200" y1="206" x2="200" y2="566"/>
-        <line id="grid-2" x1="292" y1="206" x2="292" y2="566"/>
-        <line id="grid-3" x1="476" y1="206" x2="476" y2="566"/>
-        <line id="grid-4" x1="568" y1="206" x2="568" y2="566"/>
-        <line id="grid-5" x1="660" y1="206" x2="660" y2="566"/>
+    <g id="category-yoy-bar-chartArea">
+      <!-- Vertical Gridlines (-10 to +15 -> 450px -> 18 px/pct; 0% at x=416) -->
+      <g id="category-yoy-bar-grid" stroke="#E8EDF3" stroke-width="1">
+        <line x1="236" y1="218" x2="236" y2="578"/>
+        <line x1="326" y1="218" x2="326" y2="578"/>
+        <line x1="506" y1="218" x2="506" y2="578"/>
+        <line x1="596" y1="218" x2="596" y2="578"/>
+        <line x1="686" y1="218" x2="686" y2="578"/>
       </g>
-      <!-- Zero Axis & Bottom Axis -->
-      <g id="axes" stroke="#9CA3AF" stroke-width="1.5">
-        <line id="axis-y" x1="384" y1="206" x2="384" y2="566"/>
-        <line id="axis-x" x1="200" y1="566" x2="660" y2="566"/>
+      <!-- Zero Axis & Bottom Baseline -->
+      <g id="category-yoy-bar-axis" stroke="#14213D" stroke-width="1.5">
+        <line x1="416" y1="218" x2="416" y2="578"/>
+        <line x1="236" y1="578" x2="686" y2="578"/>
       </g>
-      <!-- X-axis ticks -->
-      <g font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">
-        <text x="200" y="594">-10%</text>
-        <text x="292" y="594">-5%</text>
-        <text x="384" y="594">0%</text>
-        <text x="476" y="594">5%</text>
-        <text x="568" y="594">10%</text>
-        <text x="660" y="594">15%</text>
+      <!-- X-Axis Value Ticks -->
+      <g font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">
+        <text x="236" y="604">-10%</text>
+        <text x="326" y="604">-5%</text>
+        <text x="416" y="604" font-weight="bold" fill="#14213D">0%</text>
+        <text x="506" y="604">5%</text>
+        <text x="596" y="604">10%</text>
+        <text x="686" y="604">15%</text>
       </g>
-      <!-- chart-plot-area: object=category-yoy | 200,206,660,566 -->
+      <!-- Category Labels (Left Edge) -->
+      <g font-size="15" fill="#1E293B" text-anchor="end">
+        <text x="220" y="259" font-weight="bold" fill="#1D569C">服务</text>
+        <text x="220" y="331" font-weight="bold">Mac</text>
+        <text x="220" y="403">iPad</text>
+        <text x="220" y="475">iPhone</text>
+        <text x="220" y="547" font-weight="bold" fill="#B4342C">可穿戴、家居及配件</text>
+      </g>
+      <!-- chart-plot-area: object=category-yoy-bar | 236,218,686,578 -->
+      <!-- 5 Horizontal Bars (bar height 38px; 5 slots of 72px) -->
+      <rect x="416" y="235" width="243.18" height="38" fill="#1D569C"/>
+      <text x="667" y="260" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#1D569C">13.51%</text>
 
-      <!-- Category 1: Services +13.51% (slot 206..278, bar y=222 h=40, w=248.58) -->
-      <text x="188" y="247" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="end">服务</text>
-      <rect x="384" y="222" width="248.58" height="40" rx="3" fill="#16A34A"/>
-      <text x="640" y="247" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F">13.51%</text>
+      <rect x="416" y="307" width="223.56" height="38" fill="#1D569C"/>
+      <text x="648" y="332" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#1E293B">12.42%</text>
 
-      <!-- Category 2: Mac +12.42% (slot 278..350, bar y=294 h=40, w=228.53) -->
-      <text x="188" y="319" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="end">Mac</text>
-      <rect x="384" y="294" width="228.53" height="40" rx="3" fill="#0071E3"/>
-      <text x="620" y="319" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F">12.42%</text>
+      <rect x="416" y="379" width="89.64" height="38" fill="#7AA3CF"/>
+      <text x="514" y="404" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#1E293B">4.98%</text>
 
-      <!-- Category 3: iPad +4.98% (slot 350..422, bar y=366 h=40, w=91.63) -->
-      <text x="188" y="391" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="end">iPad</text>
-      <rect x="384" y="366" width="91.63" height="40" rx="3" fill="#64748B"/>
-      <text x="483" y="391" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F">4.98%</text>
+      <rect x="416" y="451" width="75.24" height="38" fill="#7AA3CF"/>
+      <text x="500" y="476" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#1E293B">4.18%</text>
 
-      <!-- Category 4: iPhone +4.18% (slot 422..494, bar y=438 h=40, w=76.91) -->
-      <text x="188" y="463" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="end">iPhone</text>
-      <rect x="384" y="438" width="76.91" height="40" rx="3" fill="#1D1D1F"/>
-      <text x="468" y="463" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F">4.18%</text>
-
-      <!-- Category 5: Wearables -3.56% (slot 494..566, bar y=510 h=40, w=65.50, x=318.50) -->
-      <text x="188" y="535" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="end">可穿戴及配件</text>
-      <rect x="318.5" y="510" width="65.5" height="40" rx="3" fill="#DC2626"/>
-      <text x="311" y="535" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="end">-3.56%</text>
+      <rect x="351.92" y="523" width="64.08" height="38" fill="#B4342C"/>
+      <text x="344" y="548" font-size="15" font-weight="bold" font-family="Consolas, monospace" fill="#B4342C" text-anchor="end">-3.56%</text>
     </g>
   </g>
 
-  <!-- Right Top: 5-Category Scale & Mix Dossier -->
-  <g id="category-scale-dossier" data-pptx-bounds="720 150 496 266">
-    <rect x="720" y="150" width="496" height="266" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <use data-icon="tabler-outline/device-mobile" x="742" y="168" width="22" height="22" fill="#0071E3" stroke-width="2"/>
-    <text x="772" y="185" font-size="18" font-weight="bold" fill="#1D1D1F">全年营收规模与占比结构（降序）</text>
-    <line x1="742" y1="200" x2="1194" y2="200" stroke="#E5E7EB" stroke-width="1"/>
-
-    <!-- Column subheaders -->
-    <g font-size="14" font-weight="bold" fill="#6E6E73">
-      <text x="742" y="222">品类</text>
-      <text x="960" y="222" text-anchor="end">FY2025 ($M)</text>
-      <text x="1084" y="222" text-anchor="end">FY2024 ($M)</text>
-      <text x="1194" y="222" text-anchor="end">收入占比</text>
+  <!-- Right Upper: Category Revenue Scale & Share Ledger -->
+  <g id="cat-scale-ledger" data-pptx-bounds="760 156 460 256">
+    <circle cx="771" cy="171" r="11" fill="#14213D"/>
+    <text x="771" y="176" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">A</text>
+    <text x="790" y="177" font-size="20" font-weight="bold" fill="#14213D">品类规模与收入占比台账</text>
+    <text x="1220" y="177" font-size="15" fill="#5B6B7F" text-anchor="end">百万美元</text>
+    <!-- Ledger Column Headers -->
+    <line x1="760" y1="194" x2="1220" y2="194" stroke="#14213D" stroke-width="1.2"/>
+    <g font-size="14" font-weight="bold" fill="#5B6B7F">
+      <text x="760" y="214">品类</text>
+      <text x="1012" y="214" text-anchor="end">FY25 收入</text>
+      <text x="1112" y="214" text-anchor="end">占比</text>
+      <text x="1220" y="214" text-anchor="end">同比增减</text>
     </g>
+    <line x1="760" y1="224" x2="1220" y2="224" stroke="#D8DEE6" stroke-width="1"/>
+    <!-- 5 Compact Rows -->
+    <g font-size="15" fill="#1E293B">
+      <text x="760" y="248" font-weight="bold" fill="#14213D">iPhone</text>
+      <text x="1012" y="248" font-family="Consolas, monospace" font-weight="bold" fill="#14213D" text-anchor="end">209,586</text>
+      <text x="1112" y="248" font-family="Consolas, monospace" font-weight="bold" fill="#14213D" text-anchor="end">50.36%</text>
+      <text x="1220" y="248" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+8,403</text>
+      <line x1="760" y1="258" x2="1220" y2="258" stroke="#E8EDF3" stroke-width="1"/>
 
-    <!-- 5 rows -->
-    <g font-size="15" fill="#1D1D1F">
-      <text x="742" y="248" font-weight="bold">iPhone</text>
-      <text x="960" y="248" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">209,586</text>
-      <text x="1084" y="248" font-family="Consolas, monospace" fill="#6E6E73" text-anchor="end">201,183</text>
-      <text x="1194" y="248" font-family="Consolas, monospace" font-weight="bold" fill="#0071E3" text-anchor="end">50.36%</text>
+      <text x="760" y="280" font-weight="bold" fill="#1D569C">服务</text>
+      <text x="1012" y="280" font-family="Consolas, monospace" font-weight="bold" fill="#1D569C" text-anchor="end">109,158</text>
+      <text x="1112" y="280" font-family="Consolas, monospace" font-weight="bold" fill="#1D569C" text-anchor="end">26.23%</text>
+      <text x="1220" y="280" font-family="Consolas, monospace" font-weight="bold" fill="#1D569C" text-anchor="end">+12,989</text>
+      <line x1="760" y1="290" x2="1220" y2="290" stroke="#E8EDF3" stroke-width="1"/>
 
-      <line x1="742" y1="260" x2="1194" y2="260" stroke="#F1F5F9" stroke-width="1"/>
-      <text x="742" y="281" font-weight="bold">服务</text>
-      <text x="960" y="281" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">109,158</text>
-      <text x="1084" y="281" font-family="Consolas, monospace" fill="#6E6E73" text-anchor="end">96,169</text>
-      <text x="1194" y="281" font-family="Consolas, monospace" font-weight="bold" fill="#15803D" text-anchor="end">26.23%</text>
+      <text x="760" y="312" font-weight="bold" fill="#B4342C">可穿戴及配件</text>
+      <text x="1012" y="312" font-family="Consolas, monospace" text-anchor="end">35,686</text>
+      <text x="1112" y="312" font-family="Consolas, monospace" text-anchor="end">8.58%</text>
+      <text x="1220" y="312" font-family="Consolas, monospace" font-weight="bold" fill="#B4342C" text-anchor="end">-1,319</text>
+      <line x1="760" y1="322" x2="1220" y2="322" stroke="#E8EDF3" stroke-width="1"/>
 
-      <line x1="742" y1="293" x2="1194" y2="293" stroke="#F1F5F9" stroke-width="1"/>
-      <text x="742" y="314" font-weight="bold" fill="#DC2626">可穿戴、家居及配件</text>
-      <text x="960" y="314" font-family="Consolas, monospace" font-weight="bold" fill="#DC2626" text-anchor="end">35,686</text>
-      <text x="1084" y="314" font-family="Consolas, monospace" fill="#6E6E73" text-anchor="end">37,005</text>
-      <text x="1194" y="314" font-family="Consolas, monospace" font-weight="bold" fill="#DC2626" text-anchor="end">8.58%</text>
+      <text x="760" y="344">Mac</text>
+      <text x="1012" y="344" font-family="Consolas, monospace" text-anchor="end">33,708</text>
+      <text x="1112" y="344" font-family="Consolas, monospace" text-anchor="end">8.10%</text>
+      <text x="1220" y="344" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+3,724</text>
+      <line x1="760" y1="354" x2="1220" y2="354" stroke="#E8EDF3" stroke-width="1"/>
 
-      <line x1="742" y1="326" x2="1194" y2="326" stroke="#F1F5F9" stroke-width="1"/>
-      <text x="742" y="347">Mac</text>
-      <text x="960" y="347" font-family="Consolas, monospace" text-anchor="end">33,708</text>
-      <text x="1084" y="347" font-family="Consolas, monospace" fill="#6E6E73" text-anchor="end">29,984</text>
-      <text x="1194" y="347" font-family="Consolas, monospace" text-anchor="end">8.10%</text>
-
-      <line x1="742" y1="359" x2="1194" y2="359" stroke="#F1F5F9" stroke-width="1"/>
-      <text x="742" y="380">iPad</text>
-      <text x="960" y="380" font-family="Consolas, monospace" text-anchor="end">28,023</text>
-      <text x="1084" y="380" font-family="Consolas, monospace" fill="#6E6E73" text-anchor="end">26,694</text>
-      <text x="1194" y="380" font-family="Consolas, monospace" text-anchor="end">6.73%</text>
+      <text x="760" y="376">iPad</text>
+      <text x="1012" y="376" font-family="Consolas, monospace" text-anchor="end">28,023</text>
+      <text x="1112" y="376" font-family="Consolas, monospace" text-anchor="end">6.73%</text>
+      <text x="1220" y="376" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+1,329</text>
+      <line x1="760" y1="386" x2="1220" y2="386" stroke="#14213D" stroke-width="1"/>
     </g>
-    <line x1="742" y1="391" x2="1194" y2="391" stroke="#E5E7EB" stroke-width="1"/>
-    <text x="742" y="408" font-size="13" fill="#6E6E73">iPhone 依赖度较 FY24 (51.45%) 微降 −1.09pp，仍占半壁江山</text>
+    <text x="760" y="404" font-size="14" fill="#5B6B7F">iPhone 份额较 FY24（<tspan font-family="Consolas, monospace">51.45%</tspan>）微降 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#14213D">1.09 pct</tspan>，仍占总收入半壁</text>
   </g>
 
-  <!-- Right Bottom: Wearables Risk Alert Card (emphasis_teeter target) -->
-  <g id="wearables-risk-card" data-pptx-bounds="720 434 496 204">
-    <g id="p06-wearables-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="720 434 496 204" data-pptx-av-adj="val 10000" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5">
-<path d="M 720 434 L 1195.6 434 L 1216 454.4 L 1216 638 L 720 638 Z"/>
-</g>
-    <g id="p06-decline-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="742 456 22 26" fill="#DC2626" stroke="none">
-<path d="M 742 471 L 747.5 471 L 747.5 456 L 758.5 456 L 758.5 471 L 764 471 L 753 482 Z"/>
-</g>
-    <text x="774" y="476" font-size="18" font-weight="bold" fill="#DC2626">唯一收缩预警：可穿戴全年 −3.56% (−$1,319M)</text>
-    <text x="742" y="508" font-size="14" fill="#1D1D1F">FY25 四季同比全负，呈「Q3 探底 −8.56% → Q4 收窄近持平」走势：</text>
+  <!-- Right Lower: Wearables 4-Quarter YoY Trajectory Micro-Diagram -->
+  <g id="cat-wearables-card" data-pptx-bounds="760 422 460 206">
+    <rect x="760" y="422" width="460" height="206" rx="4" fill="#FDF6F5"/>
+    <rect x="760" y="422" width="3.5" height="206" fill="#B4342C"/>
+    <circle cx="784" cy="448" r="11" fill="#B4342C"/>
+    <text x="784" y="453" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">B</text>
+    <text x="804" y="454" font-size="17" font-weight="bold" fill="#B4342C">可穿戴四季同比：Q3 探底后 Q4 急收窄</text>
+    <use data-icon="tabler-outline/device-watch" x="1182" y="434" width="24" height="24" fill="#B4342C" stroke-width="2"/>
+    <!-- Zero Baseline & 4 Negative Hanging Bars (6 px per pct) -->
+    <line x1="784" y1="486" x2="1196" y2="486" stroke="#14213D" stroke-width="1.2"/>
+    <g font-size="14" font-family="Consolas, monospace" text-anchor="middle">
+      <text x="836" y="478" fill="#5B6B7F">FY25 Q1</text>
+      <rect x="812" y="486" width="48" height="10.3" fill="#D9827C"/>
+      <text x="836" y="514" font-weight="bold" fill="#B4342C">-1.72%</text>
 
-    <!-- 4 quarterly YoY telemetry pills -->
-    <rect x="742" y="524" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
-    <text x="794" y="544" font-family="Consolas, monospace" font-size="13" fill="#6E6E73" text-anchor="middle">FY25 Q1</text>
-    <text x="794" y="568" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#DC2626" text-anchor="middle">−1.72%</text>
+      <text x="940" y="478" fill="#5B6B7F">FY25 Q2</text>
+      <rect x="916" y="486" width="48" height="29.6" fill="#C95952"/>
+      <text x="940" y="534" font-weight="bold" fill="#B4342C">-4.94%</text>
 
-    <rect x="858" y="524" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
-    <text x="910" y="544" font-family="Consolas, monospace" font-size="13" fill="#6E6E73" text-anchor="middle">FY25 Q2</text>
-    <text x="910" y="568" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#DC2626" text-anchor="middle">−4.94%</text>
+      <text x="1044" y="478" font-weight="bold" fill="#B4342C">FY25 Q3</text>
+      <rect x="1020" y="486" width="48" height="51.4" fill="#B4342C"/>
+      <text x="1044" y="556" font-weight="bold" fill="#B4342C">-8.56%</text>
 
-    <rect x="974" y="524" width="104" height="54" rx="6" fill="#DC2626"/>
-    <text x="1026" y="544" font-size="13" fill="#FEE2E2" text-anchor="middle">FY25 Q3 (谷)</text>
-    <text x="1026" y="568" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">−8.56%</text>
-
-    <rect x="1090" y="524" width="104" height="54" rx="6" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <text x="1142" y="544" font-family="Consolas, monospace" font-size="13" fill="#6E6E73" text-anchor="middle">FY25 Q4</text>
-    <text x="1142" y="568" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#1D1D1F" text-anchor="middle">−0.32%</text>
-
-    <text x="742" y="616" font-size="14" fill="#6E6E73">Q4 跌幅显著收窄系换代周期抑或结构性见顶？列入 P11 待回答问题 02</text>
+      <text x="1148" y="478" fill="#5B6B7F">FY25 Q4</text>
+      <rect x="1124" y="486" width="48" height="2.5" fill="#8A99AD"/>
+      <text x="1148" y="508" font-weight="bold" fill="#5B6B7F">-0.32%</text>
+    </g>
+    <text x="784" y="588" font-size="14" fill="#1E293B"><tspan x="784" dy="0">先深跌后急收窄属新品换代周期抑或需求见顶？</tspan><tspan x="784" dy="22">合并报表无单品拆解，留待 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">P11</tspan> 作为管理层第二问。</tspan></text>
   </g>
 
-  <!-- Page Footer -->
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="64 662 1152 32">
-    <line x1="64" y1="662" x2="1216" y2="662" stroke="#D2D2D7" stroke-width="1"/>
-    <text x="64" y="684" font-size="14" fill="#6E6E73">来源：apple_fy2025_product_categories.csv · 与 apple_fy2025_quarterly.xlsx「年度汇总」逐季交叉校验一致</text>
-    <text x="1216" y="684" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#6E6E73" text-anchor="end">06 / 12</text>
+  <!-- Footer -->
+  <g id="cat-footer" data-pptx-role="footer" data-pptx-bounds="60 648 1160 44">
+    <line x1="60" y1="654" x2="1220" y2="654" stroke="#D8DEE6" stroke-width="1"/>
+    <text x="60" y="678" font-size="13" fill="#5B6B7F">来源：apple_fy2025_product_categories.csv 与「年度汇总」sheet；五大品类逐季合计精确等于 416,161 百万美元</text>
+    <text x="1220" y="678" font-size="13" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">06 / 12</text>
   </g>
 </svg>

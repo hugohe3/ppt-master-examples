@@ -5,24 +5,24 @@
 
 | Item | Value |
 | --- | --- |
-| Project Name | cloudflare_outage_postmortem_v2 |
+| Project Name | cloudflare_outage_postmortem_v3 |
 | Canvas Format | PPT 16:9 (1280×720) |
 | Page Count | 12 |
 | Primary Language | en-US |
-| Target Audience | Site-reliability engineers, platform architects, incident commanders, and engineering leaders at organizations depending on global edge infrastructure; secondary readers are reliability reviewers using this postmortem as a benchmark blameless forensic dossier. |
-| Communication Intent | Record and hand off a source-anchored forensic reconstruction of the 18 November 2025 Cloudflare outage first; explain the exact SQL-to-Rust-panic mechanism and the 5-minute oscillation that prolonged diagnosis; then compare the recurring 2019 vs 2025 systemic propagation condition, evaluate controls and corrective accountability, and surface unresolved questions without fabricating missing data. |
-| Desired Audience Outcome | Readers can state the exact 11:28–17:06 UTC window (5h 38m), trace the permissions → SQL → >200-feature Rust unwrap() panic chain, explain the 3-minute detection vs 2h 53m diagnosis gap, distinguish FL2 5xx failures from FL1 silent score-0 false positives, recognize the shared 2019/2025 global-config blast radius, and audit the four published actions and five unresolved questions. |
-| Core Message / Ask / Action | A routine ClickHouse permissions change at 11:05 UTC doubled a Bot Management feature file past a hardcoded 200-feature preallocation limit, crashing FL2 proxies with HTTP 5xx and silently zeroing FL1 bot scores. Detection took 3 minutes, but 5-minute cluster oscillation made the internal defect masquerade as a DDoS attack for nearly three hours—exposing the same unstaged global-config propagation risk behind Cloudflare's July 2019 outage. |
-| Delivery Context | Primary: hybrid SRE postmortem review (30-minute projected walkthrough) and asynchronous forensic engineering dossier circulated across engineering leadership. |
-| Artifact Afterlife | Technical audit, architectural review reference, and executive leave-behind where individual timeline, mechanism, comparison, and accountability slides stand alone. |
+| Target Audience | Site-reliability engineers, platform architects, incident commanders, and engineering leaders relying on global edge infrastructure; secondary readers are reliability reviewers reading this postmortem asynchronously as a blameless forensic dossier. |
+| Communication Intent | Record and hand off a source-anchored forensic reconstruction of the 18 November 2025 Cloudflare outage first; explain the exact ClickHouse-to-Rust-panic mechanism and 5-minute oscillation that prolonged diagnosis; compare the recurring 2019 vs 2025 systemic propagation condition; and evaluate controls, published commitments, and unresolved gaps without fabricating missing data. |
+| Desired Audience Outcome | Readers can state the exact 11:28–17:06 UTC window (5h 38m), trace the permissions → SQL → >200-feature Rust unwrap() panic chain, explain the 3-minute detection vs 2h 53m diagnosis gap, distinguish FL2 HTTP 5xx failures from FL1 silent bot_score=0 false positives, recognize the shared 2019/2025 global-config blast radius, and audit the four published actions and five unsettled questions. |
+| Core Message / Ask / Action | A routine ClickHouse permissions change at 11:05 UTC doubled a Bot Management feature file past a hardcoded 200-feature preallocation cap, crashing FL2 proxies with HTTP 5xx and silently zeroing FL1 bot scores. Alerting fired in 3 minutes, but 5-minute cluster oscillation made the internal bug masquerade as a DDoS attack for nearly three hours—exposing the same unstaged global-config propagation condition behind Cloudflare's July 2019 outage. |
+| Delivery Context | Primary: asynchronous forensic engineering dossier circulated across SRE and platform leadership, plus a 25-minute projected blameless postmortem walkthrough. |
+| Artifact Afterlife | Durable engineering audit record, architectural design review reference, and standalone leave-behind where individual summary, surface impact, mechanism, comparison, and accountability slides stand on their own. |
 | Reading Mode | text |
-| Content Strategy | Stay close and zero fabrication. Every timestamp, metric, product surface, SQL predicate, Rust panic message, and 2019 comparison figure originates verbatim from Cloudflare's published 18 November 2025 and 2 July 2019 postmortems. Elapsed durations are exact arithmetic from published UTC timestamps (derived from 11:28 UTC impact start); unpublished figures are marked NO DATA or UNCONFIRMED; the schematic oscillation curve carries explicit scenario labeling with no fabricated Y-axis scale. |
-| Design Style | SRE Incident War Room × Forensic Engineering Dossier — custom fusion of `dark-tech` and `data-journalism` alternating four dark obsidian-slate architectural anchors with eight crisp cool-grey data spreads, monospace telemetry cues, native calibrated charts, native semantic tables, and custom vector architecture diagrams. |
+| Content Strategy | Stay close with zero fabrication. Every timestamp, duration, product surface, SQL query, Rust panic string, and 2019 comparison figure comes verbatim or by exact arithmetic from Cloudflare's published 18 November 2025 and 2 July 2019 postmortems. Elapsed durations are derived from the 11:28 UTC timeline-table start; unpublished figures are marked NO DATA or UNCONFIRMED; the 5-minute oscillation curve carries explicit scenario/schematic labeling with no fabricated error-rate scale. |
+| Design Style | Elevated Swiss-Minimal Postmortem Dossier — custom synthesis of `swiss-minimal` and `data-journalism` honoring the bright stark-white engineering publication aesthetic (`#FFFFFF` / `#F7F8FA` fields, authoritative `#1C2630` charcoal-slate structural spine and rules, crisp 0–2px rectangular frames, disciplined 4-state semantic severity palette, calibrated native charts, native semantic tables, and custom forensic vector diagrams). |
 | AI Image Acquisition Path | not applicable |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction (full 12-slide English speaker notes) |
-| Custom Animations | enabled — explicit user instruction (full native PowerPoint motion showcase with diverse transitions, >=5 Morph pairs, emphasis chains, motion paths, exit replacement, and interactive click trigger) |
+| Speaker Notes | enabled — explicit user instruction (full 12-slide formal engineering speaker notes grounded in final SVGs) |
+| Custom Animations | enabled — explicit user instruction (full-spectrum physically safe native PowerPoint motion with diverse transitions, deterministic Morph chains, emphasis beats, verified in-bounds motion paths, exit replacement, and interactive click-to-reveal audit) |
 | Narration Audio | disabled — workflow default |
 | Created Date | 2026-12-10 |
 
@@ -33,8 +33,8 @@
 | Format | PPT 16:9 |
 | Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | 48 px left/right, 40 px top, 36 px bottom |
-| Content Area | x 48–1232, y 40–684 (1184 × 644) |
+| Margins | 56 px left/right, 40 px top, 36 px bottom (P01 and P12 reserve a 104 px charcoal-slate architectural spine on the left) |
+| Content Area | x 56–1224, y 40–684 (1168 × 644) |
 
 ## III. Visual Theme
 
@@ -42,27 +42,27 @@
 
 - **Mode**: custom
 - **Mode References**: briefing, narrative
-- **Mode Behavior**: Combine `briefing` factual completeness, neutral non-blaming precision, and scan-ready tabular/chart evidence with a `narrative` tension-to-breakthrough forensic arc (impact → symptom confusion → 5-minute trap → code root cause → 6-year systemic echo → accountability & unresolved audit trail).
+- **Mode Behavior**: Combine `briefing` factual completeness, blameless neutrality, and scan-ready tabular/chart lookup with a `narrative` investigative arc (verdict & scope → symptom confusion → 5-minute oscillation trap → SQL-to-Rust mechanism → four converging factors → 6-year systemic echo → controls, accountability & open audit trail).
 - **Visual style**: custom
-- **Visual Style References**: dark-tech, data-journalism
-- **Visual Style Behavior**: Alternate high-contrast `dark-tech` obsidian-slate incident war-room anchor slides (`#0B1220` with fine telemetry micro-grids, crisp architectural framing, monospace status chips, and luminous semantic accents) against publication-grade `data-journalism` forensic cool-grey data spreads (`#F4F6FA` with crisp `#FFFFFF` elevated cards, hairline rules, calibrated native charts, semantic tables, and running UTC/source footers). Use color strictly for semantic incident state (orange signal, crimson critical, amber degraded, cyan proxy path, emerald recovery) and never as decorative clutter.
-- **Theme**: SRE Incident War Room × Forensic Engineering Dossier — a recurring horizontal UTC Severity Rail (`11:05 → 17:06 UTC`) and modular telemetry header anchor cross-slide orientation and drive deterministic Morph continuity without competing with page evidence.
-- **Tone**: Forensic, blameless, candid, and technically exacting; distinguishes observed events, derived arithmetic, cross-incident inferences, and unpublished gaps transparently.
+- **Visual Style References**: swiss-minimal, data-journalism
+- **Visual Style Behavior**: Bright, flat Swiss-editorial publication aesthetic on stark white (`#FFFFFF`) and cool light-paper (`#F7F8FA` / `#F1F4F7`) surfaces. Anchor P01 and P12 with a full-height deep charcoal-slate (`#1C2630`) left structural spine carrying a subtle crimson accent rule; organize interior spreads on a strict modular grid with crisp 0–2 px rectangular architectural frames, single-weight hairline dividers (`#D7DDE3`), wide visual breathing room, calibrated inline native charts, clean ruled semantic tables, verbatim monospace code plates, and zero shadows, gradients, or ornamental clutter. Restrict color strictly to the 4-state operational severity taxonomy (slate normal, brick crimson critical, ochre amber degraded, forest emerald recovered) plus restrained soft tint backplates for semantic zones.
+- **Theme**: Elevated Swiss-Minimal Blameless Postmortem — a clean horizontal UTC Severity Rail (`11:05 → 17:06 UTC`) and modular phase telemetry strip carry cross-slide orientation and deterministic Morph continuity across incident phases without competing with forensic evidence.
+- **Tone**: Blameless, candid, forensic, and publication-grade; marks observed facts, derived arithmetic, scenario schematics, cross-incident inferences, and unpublished `NO DATA` gaps explicitly.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #F4F6FA | Crisp Forensic Cool Grey canvas for light engineering data spreads (P02–P04, P06–P07, P09–P11) |
-| Secondary background | #FFFFFF | Clean elevated panels, chart canvases, and semantic table surfaces on light spreads |
-| Primary | #0F172A | Primary ink, page titles, table headers, and structural anchors on light spreads |
-| Accent | #F38020 | Cloudflare Blaze Orange — primary signal accent, active markers, and key emphasis callouts |
-| Secondary accent | #0EA5E9 | Telemetry Cyan — proxy routing paths, ClickHouse data flows, and diagnostic annotations |
-| Body text | #1E293B | High-contrast body copy on light spreads |
-| Secondary text | #475569 | Captions, metadata, source footers, and secondary annotations on light spreads |
-| Divider | #CBD5E1 | Hairline rules, table row borders, and subtle light-panel strokes |
+| Background | #FFFFFF | Stark Swiss white primary canvas across all 12 slides |
+| Secondary background | #F7F8FA | Subtle light-paper elevation for evidence panels, alternating table rows, and chart plot zones |
+| Primary | #1C2630 | Authoritative deep charcoal-slate — cover/closing structural spine, major titles, table header rules, primary anchors |
+| Accent | #B4342C | Brick Crimson (Critical) — HTTP 5xx faults, Rust panic, >200 limit breach, cover UTC hero window, fault beam |
+| Secondary accent | #2E7D5B | Forest Emerald (Recovered) — 13:05 proxy bypass relief, known-good restore, 17:06 restoration, protective controls |
+| Body text | #1F2933 | High-contrast charcoal primary body ink (>14:1 on white) |
+| Secondary text | #52606D | Cool-slate subtitles, metadata captions, source attributions, and page numbers (>6:1 on white) |
+| Divider | #D7DDE3 | Swiss architectural hairline rules, table row borders, and clean frame strokes |
 
-Recurring semantic roles locked alongside the core palette: `dark_bg` `#0B1220` (Deep Obsidian Slate ground for dark war-room anchors P01, P05, P08, P12), `dark_surface` `#131E32` (elevated dark cards and code terminals), `dark_text` `#F8FAFC` (high-contrast text on dark anchors), `dark_muted` `#94A3B8` (muted labels and footers on dark anchors), `critical` `#E11D48` (HTTP 5xx faults, Rust panic, breached 200-feature limit), `degraded` `#D97706` (degraded surfaces, dashboard login blocks, NO DATA audit flags), `recovered` `#10B981` (13:05 bypass, known-good restore, controls that held), `grid` `#1E293B` (architectural micro-grid lines on dark slides).
+Recurring semantic roles locked alongside the core palette: `surface` `#F1F4F7` (cool-slate tint for verbatim SQL/Rust code plates and framed evidence badges), `grid` `#E4E8EC` (subtle chart gridlines lighter than structural dividers), `degraded` `#B7791F` (Ochre Amber for degraded surfaces, Dashboard login dips, `NO DATA` audit markers, and timestamp conflicts; darkened local text shade `#8E5B10` used for small labels on light tints for WCAG AA legibility), and `normal` `#4A5568` (Slate Normal for pre-incident `11:05` baseline, unaffected FL1 cohort, and 2019 comparison baseline bars).
 
 ## IV. Typography System
 
@@ -70,12 +70,12 @@ Recurring semantic roles locked alongside the core palette: `dark_bg` `#0B1220` 
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | Crisp modern grotesque; authoritative hierarchy via weight and tight tracking | Arial | — | sans-serif |
-| Body | Matching neutral grotesque for effortless high-density technical reading | Arial | — | sans-serif |
-| Data | Monospaced lining figures for UTC timestamps, elapsed minutes, chart axes, and table data | Consolas | — | monospace |
-| Code | Compact monospace for verbatim SQL queries, Rust panic traces, and HTTP status codes | Consolas | — | monospace |
-| Display | Monospaced hero numerals for incident windows, duration gaps, and threshold callouts | Consolas | — | monospace |
-| Label | Crisp uppercase monospace telemetry badges, pill tags, and section kickers | Consolas | — | monospace |
+| Title | Crisp neo-grotesque; authoritative hierarchy via weight and disciplined Swiss spacing | Arial | — | sans-serif |
+| Body | Matching neutral grotesque for effortless high-density technical prose and tables | Arial | — | sans-serif |
+| Data | Monospace lining figures for UTC timestamps, elapsed minutes, chart axes, and tabular metrics | Consolas | — | monospace |
+| Code | Compact monospace for verbatim ClickHouse SQL queries, Rust panic traces, and HTTP codes | Consolas | — | monospace |
+| Display | Monospace architectural hero numerals for incident windows, duration gaps, and phase counters | Consolas | — | monospace |
+| Label | Compact uppercase monospace section kickers, severity state tags, and claim-class badges | Consolas | — | monospace |
 
 - **Title stack**: Arial, sans-serif
 - **Body stack**: Arial, sans-serif
@@ -83,20 +83,20 @@ Recurring semantic roles locked alongside the core palette: `dark_bg` `#0B1220` 
 - **Code stack**: Consolas, monospace
 - **Display stack**: Consolas, monospace
 - **Label stack**: Consolas, monospace
-- **Role rationale**: Clean Arial sans paired with Consolas monospace honors the forensic engineering brief (explicitly no Cambria), giving timestamps, SQL/Rust code, telemetry badges, and hero duration figures tabular alignment and immediate visual distinction from explanatory prose.
+- **Role rationale**: Pairing neutral grotesque `Arial` for editorial prose and headlines with tabular `Consolas` monospace for UTC clocks, durations, verbatim SQL/Rust code, and state telemetry preserves the authentic engineering postmortem identity while guaranteeing strict vertical digit alignment across timelines, charts, and tables.
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Cover title | 52 |
-| Display | 48 |
-| Title | 34 |
-| Subtitle | 24 |
-| Lead | 22 |
-| Body | 20 |
-| Data | 16 |
-| Code | 15 |
+| Cover title | 48 |
+| Display | 44 |
+| Title | 32 |
+| Subtitle | 22 |
+| Lead | 20 |
+| Body | 18 |
+| Data | 15 |
+| Code | 14 |
 | Annotation | 14 |
 | Footnote | 12 |
 
@@ -104,11 +104,11 @@ Recurring semantic roles locked alongside the core palette: `dark_bg` `#0B1220` 
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: Top telemetry kicker + assertion title establish the finding immediately; a compact governing lead frames the visual centerpiece (calibrated chart, native semantic table, or architecture diagram); bottom source attribution anchors audit provenance.
-- **Composition tendency**: Varied macro compositions across every consecutive page — full-bleed dark war-room cover, causal ribbon + horizontal milestone bar chart, full-width native surface table + latency strip, 3-lane proxy split diagram, dark oscillation radar + ClickHouse cluster schematic, dual-track timeline, column chart + interactive click-to-reveal symptom cards, dark 5-stage SQL-to-Rust pipeline + code terminals, 4-layer Swiss-Cheese fault alignment, grouped comparison chart + 2019/2025 spec cards, emerald controls bar + accountability table, dark split open-questions & verified source dossier.
-- **Cross-page continuity**: Four alternating dark architectural anchor slides (`P01`, `P05`, `P08`, `P12`) frame four narrative acts; a persistent horizontal UTC Severity Rail (`11:05 → 17:06 UTC`), Fault Signal Bar, and phase chips carry deterministic Morph identities across consecutive transitions.
-- **Spacing posture**: Variable by page rhythm — open spatial drama on `anchor` and `breathing` slides, structured grid density on `dense` data and timeline spreads.
-- **Spacing anchors**: page margin 48 px, block gap 20 px, column gutter 24 px, corner radius 8 px, body leading 28 px.
+- **Hierarchy direction**: Left-aligned Swiss kicker + sharp assertion headline establish the finding immediately; a single horizontal hairline rule separates header from structured evidence; primary visual centerpiece (calibrated native chart, native semantic table, or architectural forensic diagram) anchors the main band; crisp source line and two-digit page index anchor the bottom margin.
+- **Composition tendency**: Distinct Swiss editorial grids across every consecutive page — iconic charcoal-spine cover, 4-clock strip + horizontal bar chart + 2×2 ruled evidence grid, severity counter band + full-width native surface table + latency strip, asymmetric 3-lane dual-proxy architecture diagram, publication area chart + ClickHouse gradual-rollout sidebar, dual-act horizontal forensic chronology, 56/40 split duration column chart + interactive click-to-reveal symptom audit, 5-stage chevron mechanism chain + side-by-side SQL/Rust capacity plates, 4-plane Swiss-Cheese alignment diagram, 2019-vs-2025 grouped bar chart + dual-era spec cards, emerald 3-control strip + native governance accountability table, and charcoal-spine closing audit dossier.
+- **Cross-page continuity**: Full-height charcoal-slate architectural left spine bookends P01 and P12; a clean horizontal UTC Severity Rail (`11:05 → 17:06 UTC`) and modular phase markers carry deterministic Morph continuity across chronological transitions without cluttering non-timeline spreads.
+- **Spacing posture**: Variable by page rhythm — generous stark-white negative space on `anchor` (P01, P12) and `breathing` (P04, P08, P09) spreads; rigorous multi-column publication density on `dense` data, table, and timeline spreads (P02, P03, P05, P06, P07, P10, P11).
+- **Spacing anchors**: page margin 56 px, block gap 20 px, column gutter 24 px, corner radius 2 px, body leading 25 px.
 
 ## VI. Icon Usage Specification
 
@@ -117,305 +117,320 @@ Recurring semantic roles locked alongside the core palette: `dark_bg` `#0B1220` 
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
-| chunk-filled/clock | UTC timestamps, incident duration windows, elapsed phase metrics |
-| chunk-filled/alarm-clock | Automated 3-minute detection alert and 5-minute regeneration cycle |
-| chunk-filled/triangle-exclamation | Degraded surface status, warnings, and accountability gaps |
-| chunk-filled/octagon-exclamation | Critical HTTP 5xx faults, Rust panic crashes, and limit breaches |
-| chunk-filled/circle-x | Failed requests, unavailable Turnstile, and blocked logins |
-| chunk-filled/circle-checkmark | Recovered state, bypass active, and protective controls that held |
-| chunk-filled/circle-minus | Pre-incident normal baseline and unaffected customer cohorts |
+| chunk-filled/clock | UTC timestamps, incident duration windows, elapsed phase markers |
+| chunk-filled/alarm-clock | Automated 3-minute synthetic detection alert and 5-minute regeneration cycle |
+| chunk-filled/triangle-exclamation | Degraded surface status, warnings, and governance NO DATA flags |
+| chunk-filled/octagon-exclamation | Critical HTTP 5xx faults, Rust panic crashes, and 200-feature cap breaches |
+| chunk-filled/circle-x | Failed HTTP requests, Turnstile failures, and blocked Dashboard logins |
+| chunk-filled/circle-checkmark | Recovered state, 13:05 proxy bypass active, and protective controls that held |
+| chunk-filled/circle-minus | Pre-incident 11:05 normal baseline and unaffected non-bot-score customer cohort |
 | chunk-filled/circle-question | Open unresolved questions and unconfirmed audit items |
-| chunk-filled/shield | Security modules, Bot Management, and WAF rule protection |
-| chunk-filled/shield-check | Systemic hardening, kill switches, and validated ingestion controls |
-| chunk-filled/server | Core proxy nodes (FL1 / FL2), Pingora, and edge PoPs |
-| chunk-filled/database | ClickHouse distributed cluster (`default` vs `r0` shards) |
-| chunk-filled/code | SQL metadata query and feature-file generation logic |
-| chunk-filled/terminal | Rust `fl2_worker_thread` panic trace and incident command |
+| chunk-filled/shield | Security modules, Bot Management, and 2019 WAF managed rules |
+| chunk-filled/shield-check | Systemic hardening, global kill switches, and untrusted-input validation |
+| chunk-filled/server | Core Frontline proxy nodes (FL1 / FL2), Pingora, and edge PoPs |
+| chunk-filled/database | ClickHouse distributed shards (`default` distributed vs `r0` underlying) |
+| chunk-filled/code | Verbatim SQL metadata query and feature-file generator logic |
+| chunk-filled/terminal | Rust `fl2_worker_thread` panic output and incident command |
 | chunk-filled/bolt | Rapid global propagation (Quicksilver / 5-min push) and bypass action |
 | chunk-filled/globe | Worldwide Cloudflare edge network propagation and global blast radius |
-| chunk-filled/lock-closed | Access authentication and explicit database permission grants |
+| chunk-filled/lock-closed | Cloudflare Access authentication and explicit `r0` permission grants |
 | chunk-filled/lock-open | Unbounded failure path and missing database predicate exposure |
-| chunk-filled/layers | Dual-proxy architecture layers and Swiss-Cheese factor alignment |
-| chunk-filled/wrench | Remediation engineering actions and manual rollback workstreams |
-| chunk-filled/link | Verified primary source hyperlinks and audit provenance |
-| chunk-filled/eye | Observability overhead, forensic visibility, and interactive reveal cue |
+| chunk-filled/layers | Dual-proxy migration architecture and 4-layer Swiss-Cheese defense alignment |
+| chunk-filled/wrench | Remediation workstreams and manual last-known-good queue restoration |
+| chunk-filled/link | Clickable primary-source blog URLs and verification provenance |
+| chunk-filled/eye | Observability CPU overhead and interactive click-to-reveal forensic cues |
 | chunk-filled/arrows-rotate-clockwise | 5-minute periodic ClickHouse query regeneration loop |
 | chunk-filled/files | Doubled Bot Management ML feature configuration file |
-| simple-icons/cloudflare | Cloudflare brand identity on cover, architecture, and source dossier |
-| simple-icons/clickhouse | ClickHouse distributed database system in oscillation and root-cause diagrams |
-| simple-icons/rust | Rust runtime engine in FL2 `Result::unwrap()` panic architecture |
-| simple-icons/cloudflareworkers | Cloudflare Workers KV impacted gateway and 13:05 proxy bypass |
+| simple-icons/cloudflare | Cloudflare brand mark on P01 cover spine, architecture, and P12 closing dossier |
+| simple-icons/clickhouse | ClickHouse brand mark in P05 oscillation rollout and P08 SQL query plate |
+| simple-icons/rust | Rust brand mark in P04 FL2 lane and P08 `Result::unwrap()` panic plate |
+| simple-icons/cloudflareworkers | Cloudflare Workers KV brand mark in P03/P06 impact & 13:05 proxy bypass |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P02 | chart | horizontal_bar_chart | Elapsed minutes from 11:28 UTC impact start across seven published incident milestones |
-| P03 | table | record_table | Six impacted Cloudflare product surfaces with severity class and published impact |
-| P05 | chart | area_chart | Schematic reconstruction of 5-minute oscillating 5xx volume across the 11:05–17:06 UTC event clock |
-| P07 | chart | column_chart | Exact minute breakdown of the 338-minute outage across five operational response phases |
-| P10 | chart | grouped_bar_chart | Direct phase-duration comparison in minutes between the 2 July 2019 and 18 November 2025 outages |
-| P11 | table | record_table | Four published corrective actions mapped to target factor plus NO DATA audit columns for Owner, Due, and Verification |
+| P02 | chart | horizontal_bar_chart | Exact derived elapsed minutes from 11:28 UTC impact start across seven published incident milestones |
+| P03 | table | record_table | Six impacted Cloudflare product surfaces grouped by Critical vs Degraded severity with published scope |
+| P05 | chart | area_chart | Scenario/schematic reconstruction of 5-minute oscillating 5xx error volume across 11:05–17:06 UTC |
+| P07 | chart | column_chart | Exact minute accounting of all 338 outage minutes across five operational response phases |
+| P10 | chart | grouped_bar_chart | Side-by-side phase-duration comparison in minutes between the 2 July 2019 and 18 November 2025 outages |
+| P11 | table | record_table | Four published corrective actions mapped to class, target factor, and NO DATA audit columns for Owner, Due, and Verification |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-No raster or AI-generated image resources are planned. This forensic engineering dossier uses 100% pure native DrawingML vector craft, calibrated native charts, native semantic tables, Office preset geometry, custom vector diagrams, and synced SVG icons.
+No raster or AI-generated image resources are planned. This Swiss-Minimal forensic dossier uses 100% pure native DrawingML vector geometry, calibrated native charts, native semantic tables, Office preset shapes, and synced vector icons.
 
 ## IX. Content Outline
 
-### Part 1: Incident Scope & Impact
+### Part 1: Incident Verdict, Scope & Dual-Proxy Impact
 
-#### Slide 01 - Cover: SRE Incident Dossier (18 Nov 2025)
+#### Slide 01 - Cover: Blameless Engineering Postmortem (18 Nov 2025)
 
-- **Audience move**: Has heard headlines about a major Cloudflare outage → anchors immediately on the exact 5h 38m UTC window, the non-attack verdict, and primary-source provenance.
+- **Audience move**: Has seen headline speculation about a major Cloudflare outage → anchors immediately on the exact 5h 38m UTC incident window, Cloudflare's verbatim non-attack verdict, and strict primary-source boundaries.
 - **Relationships**: none
-- **Cover impact**: Binding hook — Cloudflare's verbatim non-attack verdict ("The issue was not caused, directly or indirectly, by a cyber attack or malicious activity of any kind") juxtaposed against the stark `11:28 → 17:06 UTC` (`5h 38m`) outage window on a dark obsidian war-room canvas.
-- **Composition**: Dark obsidian (`#0B1220`) architectural war-room cover with subtle telemetry grid and radar arc motif on right, Cloudflare brand mark and incident classification tag at top left, bold hero title and `11:28 → 17:06 UTC | 5h 38m` display metric block, verbatim non-attack callout bar, full-width segmented UTC Severity Rail at lower band, and primary-source attribution footer.
-- **Title**: Cloudflare Outage Postmortem: 18 November 2025
-- **Core message**: A database permissions change—not a cyber attack—disrupted Cloudflare core traffic for 5 hours and 38 minutes across global edge proxies.
+- **Cover impact**: Binding hook — Cloudflare's stark editorial verdict ("A database permissions change, not an attack, stopped Cloudflare's core traffic on 18 November 2025") paired directly with the verbatim non-attack quote and bold monospace crimson `11:28 → 17:06 UTC` (`5h 38m`) window on a crisp Swiss-white page framed by a full-height charcoal-slate architectural spine.
+- **Composition**: Stark white (`#FFFFFF`) Swiss poster cover with a full-height deep charcoal-slate (`#1C2630`) left structural spine carrying the crisp white Cloudflare brand mark at top and a restrained brick-crimson accent bar near bottom; right field holds uppercase dossier kicker, bold multi-line charcoal headline, hairline-ruled verbatim quote block, bold crimson Consolas `11:28 → 17:06 UTC` display timestamp paired with compact derived duration facts (`5h 38m` total · `3h 02m` to core recovery · `6` surfaces), clean horizontal 4-state UTC Severity Rail at lower margin (`morph-rail`), and primary-source footer.
+- **Title**: A database permissions change, not an attack, stopped Cloudflare's core traffic on 18 November 2025
+- **Core message**: A routine ClickHouse permissions change—not a cyber attack—disrupted Cloudflare core traffic from 11:28 to 17:06 UTC across six product surfaces.
 - **Content**:
-  - Classification badge: `INCIDENT POSTMORTEM DOSSIER · P0 GLOBAL EDGE OUTAGE · ALL TIMES UTC`
-  - Hero metric callout: `11:28 → 17:06 UTC` · `5h 38m` total impact window (`3h 02m` to core traffic recovery at `14:30 UTC`) · `HTTP 5xx` critical alert tag
-  - Verbatim non-attack verdict: "The issue was not caused, directly or indirectly, by a cyber attack or malicious activity of any kind." — Cloudflare Blog, 18 Nov 2025
-  - Recurring UTC Severity Rail establishing the four incident states (`11:05 Normal` → `11:28 Critical` → `13:05 Bypass` → `14:30 Main Fix` → `17:06 Restored`)
-  - Source attribution: Built exclusively from Matthew Prince's 18 Nov 2025 postmortem & 2 Jul 2019 comparison postmortem
+  - Classification kicker: `BLAMELESS ENGINEERING POSTMORTEM · INCIDENT DOSSIER · ALL TIMES UTC`
+  - Verbatim non-attack verdict: "The issue was not caused, directly or indirectly, by a cyber attack or malicious activity of any kind." — Cloudflare Blog, 18 November 2025
+  - Hero UTC window: `11:28 → 17:06 UTC` (`5 h 38 min` from first customer errors to full restoration; `3 h 02 min` to core traffic recovery at `14:30 UTC` — derived from the published timeline)
+  - Recurring 4-state UTC Severity Rail (`morph-rail`): `11:05 NORMAL` → `11:28 CRITICAL` → `13:05 BYPASS` → `14:30 DEGRADED / MAIN FIX` → `17:06 RECOVERED`
+  - Attribution line: Source: Cloudflare, "Cloudflare outage on November 18, 2025" (Matthew Prince) & July 2, 2019 comparison postmortem. All times UTC.
 - **Fact IDs**: source-2025 opening & paragraph 3; source-2025 timeline table (11:05, 11:28, 14:30, 17:06 UTC).
-- **Motion suggestion**: Establish the recurring UTC Severity Rail (`morph-rail`) and Fault Signal Bar (`morph-signal`) here as Morph carriers into Slide 02; reveal hero title, non-attack verdict, and pulse the `HTTP 5xx` alert badge with subtle ambient radar drift.
+- **Motion suggestion**: Establish `morph-rail` (UTC Severity Rail) and `morph-state-bar` as deterministic Morph carriers into Slide 02; sequence crisp headline, verbatim quote, and crimson UTC clock reveal with restrained editorial pacing.
 
-#### Slide 02 - Executive Summary & Elapsed Milestone Profile
+#### Slide 02 - Incident Summary & Elapsed Milestone Profile
 
-- **Audience move**: Knows the outage window and non-attack verdict → grasps the 4-stage causal chain and exact elapsed timeline from trigger to full restoration on one standalone summary slide.
-- **Relationships**: link — 11:05 ClickHouse permissions change causes duplicate rows, doubling the Bot Management feature file past the 200-feature runtime limit, causing global 5xx errors; order — seven published timestamps progress chronologically from 11:28 UTC impact start to 17:06 UTC full restoration.
-- **Composition**: Light cool-grey (`#F4F6FA`) executive spread. Top compact recurring UTC Severity Rail morphed from P01; upper 4-node horizontal causal flow ribbon (`Permissions` → `2× Feature File` → `>200 Limit Panic` → `Global 5xx`); main lower band featuring a wide calibrated horizontal bar chart (`incident-milestones`) on left paired with an executive KPI synthesis column (`3 min` detection, `3h 02m` main resolution, `5h 38m` full restoration, `~60 vs 200` limit) on right.
-- **Title**: One Doubled Feature File Breached a 200-Feature Limit and Disrupted Core Traffic for 5h 38m
-- **Core message**: The failure lived inside ingestion of Cloudflare's own self-generated configuration—not external traffic—and required 182 minutes to restore core routing and 338 minutes to clear downstream restarts.
+- **Audience move**: Knows the incident window and non-attack verdict → absorbs the four key UTC milestones, the exact 4-part causal summary, and the chronological elapsed-minute profile on one self-contained executive page.
+- **Relationships**: link — 11:05 permissions change caused duplicate query rows, doubling the Bot Management feature file past the 200-feature cap and triggering global 5xx errors; order — seven published UTC timestamps advance monotonically from 11:28 UTC impact onset to 17:06 UTC full restoration.
+- **Composition**: Crisp stark white (`#FFFFFF`) Swiss executive spread elevating the original 4-clock layout. Top compact morphed UTC Severity Rail (`morph-rail`) + hairline rule; upper 4-column UTC Milestone Band (`11:05 NORMAL` Slate · `11:28 CRITICAL` Crimson · `14:30 MAIN FIX` Ochre · `17:06 RECOVERED` Emerald) in large Consolas lining figures; lower asymmetric 54% / 43% split placing **Native Chart #1 (`incident-milestones`, `chart/horizontal_bar_chart`)** on left against a clean 2×2 hairline-ruled forensic brief (`TRIGGER`, `MECHANISM`, `SCOPE`, `RECOVERY`) on right.
+- **Title**: One feature file doubled in size and a fixed 200-feature limit turned it into a global 5xx event
+- **Core message**: The failure occurred in the ingestion of Cloudflare's own self-generated configuration—not external traffic—taking 182 minutes to restore core routing and 338 minutes to clear downstream restarts.
 - **Content**:
-  - 4-stage causal chain: `11:05 UTC` ClickHouse `r0` permissions change → Bot Management feature file doubles (`~60` active features → `>200` rows) → hardcoded `200`-feature preallocation limit triggers FL2 panic → global `HTTP 5xx` across 6 product surfaces
-  - Native horizontal bar chart of exact derived elapsed minutes from `11:28 UTC` impact start: `11:31 Auto-detection (3m)`, `11:35 Incident call (7m)`, `13:05 KV/Access bypass (97m)`, `13:37 Rollback focus (129m)`, `14:24 Bad file halted & tested (176m)`, `14:30 Core traffic restored (182m)`, `17:06 All services normal (338m)`
-  - Executive takeaway card: Ingestion of internally generated configuration failed without consumer-side bounds; core traffic stabilized 6 minutes after halting bad pushes (`14:24 → 14:30`), while downstream service restarts took another `156 min`
+  - Governing deck line: The failure was in the ingestion of Cloudflare's own generated configuration, not in the traffic that configuration governs.
+  - 4-State UTC Milestone Strip:
+    - `11:05` (`NORMAL · CHANGE DEPLOYED`): Database access control change deployed
+    - `11:28` (`CRITICAL · IMPACT STARTS`): First errors observed on customer HTTP traffic
+    - `14:30` (`DEGRADED · MAIN IMPACT ENDS`): Correct configuration file deployed globally
+    - `17:06` (`RECOVERED · ALL RESOLVED`): All downstream services restarted and restored
+  - Native horizontal bar chart (`incident-milestones`) of exact derived elapsed minutes from `11:28 UTC`: `11:31 Auto-detect (3m)`, `11:35 Incident call (7m)`, `13:05 KV/Access bypass (97m)`, `13:37 Rollback focus (129m)`, `14:24 Bad file halted (176m)`, `14:30 Core restored (182m)`, `17:06 All normal (338m)`
+  - 2×2 Ruled Forensic Brief:
+    - `TRIGGER`: Permissions change on ClickHouse made query output duplicate entries into Bot Management feature file.
+    - `MECHANISM`: File doubled past bots module's preallocated cap of `200` features (against `~60` in active use).
+    - `SCOPE`: Core CDN & security, Turnstile, Workers KV, Dashboard, Email Security, and Access affected asymmetrically.
+    - `RECOVERY`: Core traffic stabilized `6 min` after halting bad pushes (`14:24 → 14:30`); remaining restarts took `156 min` until `17:06`.
 - **Visualization**: `incident-milestones` — native horizontal bar chart (`chart/horizontal_bar_chart`), 7 elapsed milestones in exact derived minutes from 11:28 UTC (`3, 7, 97, 129, 176, 182, 338`). `Native-ready`: incident-milestones=yes
 - **Fact IDs**: source-2025 timeline table; source-2025 memory-preallocation section; source-2025 impact table.
-- **Motion suggestion**: Morph the UTC Severity Rail and Fault Signal Bar cleanly from P01 into the compact header strip; stretch-reveal the causal chain, wipe the milestone chart, and pulse the `5h 38m` KPI anchor.
+- **Motion suggestion**: Morph `morph-rail` and `morph-state-bar` from P01 into P02's compact top bar; cascade-reveal the four UTC milestone clocks, wipe in the milestone chart, and spotlight the `182m / 338m` restoration boundary.
 
 #### Slide 03 - Impact Across Six Product Surfaces
 
-- **Audience move**: Assumes uniform global failure → sees the exact published failure mode of each of the six impacted surfaces plus the separate observability-driven CDN latency spike.
-- **Relationships**: membership — six product surfaces belong to the published impact inventory; contrast — four surfaces failed with Critical error states (`Core CDN`, `Turnstile`, `Workers KV`, `Access`) while two surfaces Degraded (`Dashboard`, `Email Security`) without full failure.
-- **Composition**: Light cool-grey (`#F4F6FA`) structured evidence spread. Header paired with two compact severity summary pills (`4 CRITICAL · Error-Returning` vs `2 DEGRADED · Partial Service`); full-width clean native semantic table (`impact-by-surface`) dominating the middle canvas; dedicated amber/crimson warning band at bottom explaining the CDN latency spike caused by debugging & observability CPU consumption.
-- **Title**: Six Product Surfaces Were Impacted: Four Returned Errors While Two Degraded
-- **Core message**: Impact was asymmetrical—core proxy dependents threw HTTP 5xx or failed authentication, whereas Dashboard login broke indirectly via Turnstile and Email Security kept delivering mail.
+- **Audience move**: Assumes every Cloudflare service failed identically → inspects the exact published impact on all six product surfaces plus the separate observability-driven CDN latency spike.
+- **Relationships**: membership — six product surfaces compose the published impact inventory; contrast — four surfaces entered Critical error-returning failure (`Core CDN & Security`, `Turnstile`, `Workers KV`, `Access`) while two surfaces entered Degraded partial failure (`Dashboard`, `Email Security`).
+- **Composition**: Bright Swiss editorial data spread. Header + two clean rectangular architectural severity summary blocks (`4 CRITICAL · Error-Returning` with brick-crimson left bar vs `2 DEGRADED · Partial Operation` with ochre left bar); dominating central **Native Semantic Table #1 (`impact-by-surface`, `table/record_table`)** with stark charcoal header bar and crisp `#D7DDE3` row rules; bottom tinted `#F7F8FA` hairline-framed secondary-effect evidence band documenting CDN latency elevation from debugging & observability CPU consumption.
+- **Title**: Six product surfaces were affected: four returned errors while two degraded without full failure
+- **Core message**: Impact was asymmetrical—core proxy dependents served HTTP 5xx or blocked authentication, while Dashboard broke indirectly via Turnstile and Email Security kept delivering mail.
 - **Content**:
-  - Severity KPI pills: `4 Critical Surfaces` (`Core CDN & Security`, `Turnstile`, `Workers KV`, `Access`) · `2 Degraded Surfaces` (`Dashboard`, `Email Security`)
-  - Native semantic table (columns: `Severity`, `Product Surface`, `Published Impact & Scope`):
-    - `CRITICAL` | `Core CDN & Security` | HTTP 5xx status codes served to end users on bot-module-dependent traffic
-    - `CRITICAL` | `Turnstile` | Failed to load across customer and Cloudflare login flows
+  - Severity counter bar: `4 CRITICAL` (`Core CDN & Security`, `Turnstile`, `Workers KV`, `Access`) · `2 DEGRADED` (`Dashboard`, `Email Security`)
+  - Native semantic table (`impact-by-surface`, 6 rows × 3 columns: `Severity`, `Product Surface`, `Published Impact & Scope`):
+    - `CRITICAL` | `Core CDN & Security` | HTTP 5xx status codes served to end users on traffic depending on Bot Management
+    - `CRITICAL` | `Turnstile` | Failed to load across customer sites and Cloudflare's own login page
     - `CRITICAL` | `Workers KV` | Significantly elevated HTTP 5xx as requests to KV's front-end gateway hit failing core proxy
-    - `CRITICAL` | `Access` | Widespread auth failures until 13:05 rollback; existing sessions unaffected; failed attempts hit error page (never reached target app); config updates failed/delayed
-    - `DEGRADED` | `Dashboard` | Mostly operational, but most users unable to log in due to Turnstile failure & Workers KV reliance (two dips: `11:30–13:10` and `14:40–15:30`)
-    - `DEGRADED` | `Email Security` | Mail processing & delivery unaffected; temporary loss of IP reputation source reduced spam accuracy & new-domain-age checks; some Auto Move actions failed (all reviewed & remediated; no critical customer impact)
-  - Secondary effect callout: **Elevated CDN Latency** — debugging and observability systems consumed heavy CPU automatically enriching uncaught errors with debug payloads
+    - `CRITICAL` | `Access` | Widespread auth failures until 13:05 rollback; existing sessions unaffected; failed logins hit error page (never reached target app); config updates failed or propagated slowly
+    - `DEGRADED` | `Dashboard` | Mostly operational, but most users unable to log in due to Turnstile outage & Workers KV reliance (two dips: `11:30–13:10` and `14:40–15:30`)
+    - `DEGRADED` | `Email Security` | Mail processing & delivery unaffected; temporary loss of IP reputation source reduced spam accuracy & new-domain-age checks; failed Auto Move actions reviewed & remediated (no critical impact)
+  - Secondary Effect Band (`OBSERVED SECONDARY EFFECT`): **Elevated CDN Response Latency** — debugging and observability systems consumed heavy CPU automatically enriching uncaught 5xx errors with additional debug payloads.
 - **Visualization**: `impact-by-surface` — native semantic table (`table/record_table`), 6 rows × 3 columns (`Severity`, `Product Surface`, `Published Impact & Scope`). `Native-ready`: impact-by-surface=yes
 - **Fact IDs**: source-2025 impact table; source-2025 latency paragraph; source-2025 other-impact section.
-- **Motion suggestion**: Enter with a `cover` slide transition; split-enter the 4-vs-2 severity counters, reveal the native table, and draw attention to the observability CPU latency warning card via subtle emphasis motion.
+- **Motion suggestion**: Enter with a `cover` slide transition; stagger the 4-vs-2 severity counters, reveal the native semantic table, and emphasize the bottom observability-CPU latency evidence band.
 
-#### Slide 04 - Split-Brain Proxy Behavior (FL2 vs FL1)
+#### Slide 04 - Dual-Proxy Asymmetry: FL2 Loud Panic vs FL1 Silent Zero
 
-- **Audience move**: Assumes every customer experienced HTTP 5xx → understands how an unrelated in-flight proxy migration split the same bad file into loud FL2 crashes, silent FL1 bot-score-0 false positives, and zero impact for non-bot-score traffic.
-- **Relationships**: link — incoming HTTP/TLS traffic routes through Frontline proxy (`FL2` or `FL1`) before Pingora cache/origin; contrast — `FL2` crashed loudly with HTTP 5xx panic while `FL1` failed silently with `bot_score = 0`; membership — a third cohort not using bot scores in firewall rules experienced zero impact.
-- **Composition**: Light cool-grey (`#F4F6FA`) architectural breathing spread. Left ingress column (`Browser / API / Automated` → `HTTP & TLS Termination` → `Bot Management Feature File >200`) feeding into two bold diverging horizontal architecture lanes (`FL2 New Rust Proxy` in crimson vs `FL1 Legacy Proxy` in amber) converging toward `Pingora / Origin`, anchored below by an emerald/slate horizontal cohort bar for unaffected non-bot-score customers.
-- **Title**: An Unrelated Proxy Migration Split One Bad File Into Loud 5xx Crashes and Silent False Positives
-- **Core message**: Customers on the new FL2 Rust engine saw immediate HTTP 5xx failures; customers on legacy FL1 saw no error pages, but every request got a bot score of zero.
+- **Audience move**: Assumes every customer saw HTTP 5xx error pages → understands how an unrelated in-flight proxy migration split the exact same bad file into loud FL2 panics, silent FL1 bot-score-0 false positives, and zero impact for non-bot-score traffic.
+- **Relationships**: link — incoming HTTP/TLS traffic enters Frontline core proxy (`FL2` or `FL1`) before Pingora cache/origin; contrast — `FL2` failed loudly with Rust `unwrap()` HTTP 5xx panics while `FL1` failed silently by setting `bot_score = 0`; membership — a third FL1 cohort not using bot scores in rules observed zero impact.
+- **Composition**: Bright Swiss architectural breathing spread on `#FFFFFF` with crisp hairline schematic lanes and flat semantic zone fills. Left ingress column (`Browser / API / Automated` → `HTTP & TLS Termination` → `Shared Bad Feature File >200`) splits into two wide horizontal tracks — upper track **`FL2` New Rust Core Proxy** (pale crimson tint `#FDF2F2`, brick-crimson left structural bar, Rust mark, loud `HTTP 5xx PANIC`) and lower track **`FL1` Legacy Core Proxy** (pale ochre tint `#FDF8EE`, ochre left structural bar, silent `bot_score = 0` false positives) — feeding into right-hand **`Pingora` Cache / Origin** column; anchored below by a cool-slate/emerald horizontal evidence bar for Cohort 3 (unaffected FL1 traffic, explaining why the `13:05` bypass worked!).
+- **Title**: An unrelated proxy migration split one oversized file into loud FL2 crashes and silent FL1 false positives
+- **Core message**: Customers on the new FL2 Rust engine received immediate HTTP 5xx errors; customers on legacy FL1 saw no error pages, but every request defaulted to bot_score = 0.
 - **Content**:
-  - Request path architecture: `HTTP / TLS Termination` → `Core Proxy (Frontline: FL2 or FL1)` running domain modules (WAF, DDoS, Bot Management, Workers/R2) → `Pingora` (cache lookup / origin fetch)
-  - Lane 1 — `FL2` (New Rust Proxy Engine, `CRITICAL`): Oversized feature file hit 200-feature limit → unhandled `Result::unwrap()` panic → immediate **HTTP 5xx** for traffic relying on Bot Management (cascading into Workers KV and Access)
-  - Lane 2 — `FL1` (Legacy Proxy Engine, `DEGRADED`): No HTTP 5xx errors returned, but bot scores failed to generate → **all traffic assigned `bot_score = 0`** → customers with bot-blocking rules experienced massive **silent false positives**
-  - Cohort 3 — Unaffected Traffic (`NORMAL`): Customers on FL1 who did **not** use bot scores in rules observed **no impact**; this dual-proxy behavior later enabled the `13:05 UTC` KV/Access fallback to prior proxy
-  - Claim provenance tag: `OBSERVED DISTINCTION · Published Cloudflare Account (18 Nov 2025)`
+  - Request path: `HTTP / TLS Termination` → `Core Proxy (Frontline: FL2 or FL1)` executing domain modules (WAF, DDoS, Bot Management, Workers/R2) → `Pingora` (cache lookups / origin fetches)
+  - Track A — `FL2` (New Rust Core Proxy · `CRITICAL · LOUD FAILURE`): Oversized feature file hit 200-feature limit → unhandled `Result::unwrap()` panic → immediate **HTTP 5xx** on traffic relying on Bot Management (cascading into Workers KV and Access)
+  - Track B — `FL1` (Legacy Core Proxy · `DEGRADED · SILENT FAILURE`): Zero HTTP 5xx errors returned, but bot scores failed to generate → **all traffic assigned `bot_score = 0`** → customers with bot-blocking rules suffered large **false-positive blocks**
+  - Cohort C — Unaffected Legacy Cohort (`NORMAL · ZERO IMPACT`): FL1 customers **not** referencing bot scores in firewall rules observed **no impact**; this asymmetry created the operational fallback used at `13:05 UTC` for Workers KV and Access
+  - Provenance tag: `OBSERVED ARCHITECTURAL SPLIT · Cloudflare Blog (18 Nov 2025)`
 - **Fact IDs**: source-2025 "How Cloudflare processes requests" and FL/FL2 paragraphs; source-2025 timeline 13:05.
-- **Motion suggestion**: Enter with a `split` transition mirroring the dual-proxy fork; animate a fault packet travelling along the ingress path into FL2, retire the healthy FL2 status pill via an exit animation before the crimson `HTTP 5xx PANIC` badge appears, and flash-emphasize `bot_score = 0` on FL1.
+- **Motion suggestion**: Enter with a `split` transition mirroring the dual-proxy fork; animate a small fault indicator cleanly along the open ingress track into FL2 (`path_right`, strictly in-bounds), retire the FL2 healthy badge via `exit_fade` before revealing `HTTP 5xx PANIC`, and spotlight `bot_score = 0` on FL1.
 
-### Part 2: Oscillation Trap & Incident Timeline
+### Part 2: Oscillation Trap & Incident Chronology
 
-#### Slide 05 - The 5-Minute Oscillation Trap (Dark War-Room Radar)
+#### Slide 05 - The 5-Minute Oscillation Trap
 
-- **Audience move**: Wonders why a global outage took nearly three hours to diagnose → sees the 5-minute regeneration wave produced by gradual ClickHouse rollout and understands why recovery-failure cycles mimicked an attack.
-- **Relationships**: order — the Bot Management file regenerated every 5 minutes across the 11:05–17:06 UTC window; contrast — queries hitting non-updated ClickHouse shards produced good files while updated shards produced bad files, alternating global health until cluster convergence; link — oscillation caused responders to misdiagnose the internal bug as a fluctuating attack.
-- **Composition**: Dark obsidian (`#0B1220`) war-room telemetry radar slide. Top header with `morph-clock-badge` (`5-MIN CYCLE`) and compact `morph-rail`; upper-left wide native area chart (`oscillation-schematic`) showing relative 5xx oscillation → full failure plateau → `13:05` bypass drop → `14:30` fix → `17:06` tail, with prominent inline schematic disclaimer directly below the plot; right architectural sidebar illustrating a 3-shard ClickHouse cluster rolling from mixed (`GOOD` / `BAD`) to 100% updated (`ALL BAD`).
-- **Title**: A 5-Minute ClickHouse Rollout Cycle Made an Internal Bug Oscillate Like a Live Attack
-- **Core message**: Because permission updates rolled out gradually across ClickHouse shards, every 5-minute query randomly emitted either a valid or oversized file—causing global 5xx errors to spike and self-heal repeatedly until all shards updated.
+- **Audience move**: Wonders why a global outage resisted diagnosis for nearly three hours → sees how gradual ClickHouse rollout turned a 5-minute file refresh into alternating global spikes and recoveries that mimicked an external attack.
+- **Relationships**: order — the feature file regenerated every 5 minutes across `11:05–17:06 UTC`; contrast — queries hitting non-updated ClickHouse shards produced valid files (brief recovery) while updated shards emitted doubled files (global 5xx spike) until every shard converged; link — unusual fail-recover oscillation steered responders toward an attack hypothesis.
+- **Composition**: Publication-grade Swiss data-journalism spread on `#FFFFFF` with `#F7F8FA` framed plot & sidebar zones. Top compact `morph-cycle-badge` (`5-MIN CYCLE`) and `morph-rail`; left 60% houses **Native Chart #2 (`oscillation-schematic`, `chart/area_chart`)** in crisp brick-crimson stroke & soft rose fill over exact UTC milestones (`11:05 → 17:06`), with an unmistakable hairline-boxed `SCENARIO / SCHEMATIC` provenance strip directly below the X-axis; right 36% houses a clean architectural ClickHouse Shard Rollout diagram (`Un-updated shard → default only → GOOD` vs `Updated shard → default + r0 → >200 BAD` → `All shards updated → Failing plateau`).
+- **Title**: A 5-minute ClickHouse rollout cycle made an internal config defect oscillate like a live attack
+- **Core message**: Because explicit permissions rolled out gradually across ClickHouse shards, every 5-minute query emitted either a valid or oversized file—causing global 5xx errors to spike and self-heal until all shards converged.
 - **Content**:
-  - Native schematic area chart (`oscillation-schematic`) over exact published UTC moments (`11:05`, `11:28`, `11:35`, `11:45`, `11:55`, `12:10`, `12:30`, `13:05`, `13:37`, `14:24`, `14:30`, `15:30`, `17:06`) depicting baseline → oscillating 5-min good/bad cycles → stable failing plateau → `13:05` KV/Access bypass step-down → `14:30` global restore → `17:06` long tail clearing
-  - Explicit inline disclaimer: `SCHEMATIC RECONSTRUCTION (DATA CLASS: SCENARIO) — X-axis timestamps are published UTC facts; Y-axis shows relative failure state only (Cloudflare published no error-rate magnitude).`
-  - ClickHouse gradual rollout mechanism card: Query runs every `5 min` → hits un-updated shard (`default` only → `GOOD FILE` → brief global recovery) OR updated shard (`default + r0` → `BAD FILE >200` → global 5xx spike) → eventually every node updated → stabilized in continuous failing state
-- **Visualization**: `oscillation-schematic` — native area chart (`chart/area_chart`), 1 schematic series across 13 published/anchored UTC clock points (`Data class: scenario` for relative Y-axis values 0–100). `Native-ready`: oscillation-schematic=yes
-- **Data class: scenario**: Y-axis relative 5xx index values (`2, 85, 18, 88, 22, 92, 95, 62, 65, 64, 14, 10, 2`) are schematic shape values only because the published source states the oscillating pattern and UTC timestamps without publishing error-rate magnitudes.
+  - Native schematic area chart (`oscillation-schematic`) across 13 published/anchored UTC clock points (`11:05`, `11:28`, `11:35`, `11:45`, `11:55`, `12:10`, `12:30`, `13:05`, `13:37`, `14:24`, `14:30`, `15:30`, `17:06`) illustrating baseline → oscillating 5-min good/bad waves → stabilized failing plateau → `13:05` bypass drop → `14:30` global fix → `17:06` restart tail
+  - Explicit provenance disclaimer: `DATA CLASS: SCENARIO / SCHEMATIC — X-axis UTC timestamps are published facts; Y-axis shows relative failure state only (Cloudflare published no error-rate magnitude).`
+  - ClickHouse Cluster Rollout Sidebar:
+    - Step 1: Query runs every `5 min` across distributed ClickHouse cluster
+    - Branch A (`UN-UPDATED SHARD`): Only `default` metadata visible → valid file (`~60` features) → brief global recovery
+    - Branch B (`UPDATED SHARD`): `default + r0` metadata visible → doubled file (`>200` features) → global `5xx` spike
+    - Convergence (`ALL SHARDS UPDATED`): Every node emits bad file → oscillation stops and stabilizes in continuous failure
+- **Visualization**: `oscillation-schematic` — native area chart (`chart/area_chart`), 1 schematic series across 13 UTC clock points (`Data class: scenario` relative state 0–100). `Native-ready`: oscillation-schematic=yes
+- **Data class: scenario**: Y-axis relative failure-state values (`2, 85, 18, 88, 22, 92, 95, 62, 65, 64, 14, 10, 2`) are schematic shape markers only because Cloudflare stated the oscillating pattern and UTC timestamps without publishing numerical error rates.
 - **Fact IDs**: source-2025 "The outage" section; source-2025 timeline table.
-- **Motion suggestion**: Enter with a `clock` transition reinforcing the 5-minute periodic sweep; wheel-enter the 5-minute timer badge, animate a pulse across the ClickHouse shard diagram, flash the "Stabilized Failing Plateau" callout, and retain `morph-clock-badge` + `morph-rail` for Slide 06.
+- **Motion suggestion**: Enter with a `clock` transition reinforcing the 5-minute periodic refresh; animate the `5-MIN CYCLE` badge, trace the gradual shard convergence panel, highlight the stabilized failing plateau, and preserve `morph-rail` + `morph-cycle-badge` as deterministic Morph carriers into Slide 06.
 
-#### Slide 06 - Forensic Incident Timeline (11:05 → 17:06 UTC)
+#### Slide 06 - Forensic Chronology: Two Operational Acts (11:05 → 17:06 UTC)
 
-- **Audience move**: Has seen the oscillating wave shape → walks chronologically through every published UTC timestamp across two distinct operational acts: 97 minutes of wrong-layer KV triage vs rapid resolution once Bot Management was isolated.
-- **Relationships**: order — nine published UTC milestones proceed in strict chronological sequence from `11:05` to `17:06`; contrast — Phase 1 (`11:05–13:05`) fought downstream Workers KV symptoms while Phase 2 (`13:37–17:06`) targeted and fixed the Bot Management config pipeline; link — halting bad file propagation at `14:24` enabled global recovery by `14:30`.
-- **Composition**: Light cool-grey (`#F4F6FA`) dual-track timeline spread. Top morphed UTC Severity Rail (`morph-rail`) and `morph-clock-badge` advancing right across the timeline; two clean horizontal swimlane cards stacked cleanly — **Track A (`11:05 → 13:05 UTC · 97 min to First Relief`: Misdirected KV Triage & Proxy Bypass)** with 4 chronological milestone blocks + bypass state switch badge, and **Track B (`13:37 → 17:06 UTC · 6 min Global Fix + 156 min Tail`: Rollback, Halt & Recovery)** with 5 chronological milestone blocks.
-- **Title**: Chronology: 97 Minutes of Wrong-Layer Triage Before First Relief, Then 6 Minutes From Fix to Core Recovery
-- **Core message**: Before knowing the trigger, engineers cut Workers KV and Access impact via a 13:05 legacy-proxy bypass; once bad config pushes stopped at 14:24, global core routing recovered by 14:30.
+- **Audience move**: Has grasped why the outage oscillated → traces all nine published UTC timestamps across two crisp acts: 97 minutes fighting downstream Workers KV symptoms versus 6 minutes from halting bad config pushes to core recovery.
+- **Relationships**: order — nine published UTC timestamps advance strictly from `11:05` to `17:06`; contrast — Act I (`11:05–13:05`, 97 min from impact) targeted downstream Workers KV symptoms while Act II (`13:37–17:06`) targeted and fixed Bot Management config propagation; link — halting automated pushes and testing a known-good file at `14:24` restored core traffic by `14:30`.
+- **Composition**: Crisp Swiss horizontal dual-act chronological matrix on `#FFFFFF`. Top morphed `morph-rail` + `morph-cycle-badge` transitioning cleanly into the two-act phase header; upper horizontal swimlane **ACT I · Detection, KV Misdirection & Bypass (`11:05 → 13:05 UTC · 97 min to First Relief`)** with 5 hairline-framed chronological stations + explicit bypass switch tag; lower horizontal swimlane **ACT II · Trigger Isolation, Global Fix & Tail Recovery (`13:37 → 17:06 UTC · 6 min Fix + 156 min Tail`)** with 5 stations showing the exact 6-minute global resolution leap and 156-minute restart tail.
+- **Title**: Chronology: 97 minutes of wrong-layer triage before first relief, then 6 minutes from fix to core recovery
+- **Core message**: Before confirming the trigger, engineers cut Workers KV and Access impact at 13:05 via a legacy-proxy bypass; once bad config pushes stopped at 14:24, global core routing stabilized by 14:30.
 - **Content**:
-  - Track A — Detection & Misdirection (`11:05 → 13:05 UTC`, `1h 37m` from `11:28` impact to first bypass):
-    - `11:05` `NORMAL`: Database access control change deployed on ClickHouse
+  - Act I — Detection, Wrong-Layer Triage & Bypass (`11:05 → 13:05 UTC`):
+    - `11:05` `NORMAL`: ClickHouse database access control change deployed
     - `11:28` `CRITICAL`: Deployment reaches customer edge; first HTTP 5xx errors observed
-    - `11:31 / 11:32 / 11:35`: First automated test detects fault (`+3m`) → manual investigation starts (`+4m`) → incident call opened (`+7m`)
+    - `11:31 / 11:32 / 11:35`: First automated test detects fault (`+3m`) → manual investigation starts (`+4m`) → incident call created (`+7m`)
     - `11:32–13:05`: Team investigates Workers KV elevated errors/traffic; attempts traffic manipulation & account limiting
-    - `13:05` `BYPASS`: Workers KV & Access internal bypass falls back to prior proxy version — impact reduced before trigger is known
-  - Track B — Isolation, Global Fix & Tail Recovery (`13:37 → 17:06 UTC`, `3h 02m` to core recovery, `5h 38m` total):
-    - `13:37`: Confident Bot Management config file is trigger; parallel workstreams launch, fastest is last-known-good file restore
-    - `14:24` (Halt): Bot Management confirmed as 500 source; automated generation & propagation of new config files stopped
-    - `14:24` (Verify): Manual known-good file tested in distribution queue; recovery verified; global acceleration begins
-    - `14:30` `RECOVERED`: Good file deployed globally + core proxy restart; core traffic largely normal (`6 min` after halt)
-    - `17:06` `CLOSED`: All remaining downstream services restarted (including login backlog concurrency scaling at `15:30`); all systems normal
+    - `13:05` `BYPASS`: Internal bypass routes Workers KV & Access to prior proxy version — impact reduced before trigger is confirmed
+  - Act II — Isolation, Global Fix & Restart Tail (`13:37 → 17:06 UTC`):
+    - `13:37`: Confident Bot Management config file is trigger; parallel workstreams focus on last-known-good file restore
+    - `14:24` (`HALT`): Bot Management confirmed as 500 source; automated generation & propagation of new config files stopped
+    - `14:24` (`TEST`): Manual known-good file inserted in queue and verified; focus shifts to global acceleration
+    - `14:30` `MAIN FIX`: Known-good file deployed globally + core proxy restart; core traffic largely normal (`6 min` after halt)
+    - `17:06` `RESOLVED`: All remaining downstream services restarted (including `15:30` login concurrency scaling); all operations normal
 - **Fact IDs**: source-2025 timeline table (all 9 rows); source-2025 outage & other-impact sections.
-- **Motion suggestion**: Morph `morph-rail` and `morph-clock-badge` from P05 onto P06; glide the timeline cursor along the rail, rise-enter Track A & B milestone rows, and run an exit-to-enter replacement sequence retiring the failing Workers KV core-proxy state badge when `13:05 BYPASS ACTIVE` engages.
+- **Motion suggestion**: Morph `morph-rail` and `morph-cycle-badge` cleanly from P05 into P06; glide a compact timeline cursor along the phase separator, stagger-enter Act I and Act II milestones, and swap the `KV ON FL2 (5xx)` badge out (`exit_fade`) as `13:05 BYPASS ACTIVE` enters.
 
 #### Slide 07 - Detection vs Diagnosis Gap & Interactive Symptom Audit
 
-- **Audience move**: Assumes slow incident response → sees that automated alerting fired in 3 minutes while diagnosis took 2h 53m, and interactively unpacks the three published cues that sustained the false attack hypothesis.
-- **Relationships**: contrast — 3 minutes to detect versus 173 minutes (2h 53m) to identify the failing module, plus 6 minutes to deploy versus 156 minutes of downstream restarts; link — three concurrent cues (5-minute oscillation, off-Cloudflare status page outage, recent Aisuru DDoS wave) anchored the false attack hypothesis.
-- **Composition**: Light cool-grey (`#F4F6FA`) two-zone analytical spread. Left zone (54% width): Hero contrast header (`3 min` Detection vs `2h 53m` Diagnosis) above **Native Chart #3 (`outage-phase-breakdown`, `chart/column_chart`)** accounting for all `338 min` (`3 + 94 + 79 + 6 + 156 min`) + compact callout strip noting Dashboard's two login availability waves (`11:30–13:10` = 100m KV outage; `14:40–15:30` = 50m login retry backlog). Right zone (42% width): **Interactive Click-to-Reveal Forensic Audit Panel** — 3 clickable symptom cards ("1. 5-Min Spike/Recovery Cycle", "2. Off-Cloudflare Status Page Down", "3. Recent Aisuru DDoS Priming") that reveal their verified Forensic Truth panels on click.
-- **Title**: Alerting Fired in 3 Minutes; Diagnosis Took 2h 53m Because Three Cues Pointed to an Attack
-- **Core message**: Detection was nearly instant—the 58× gap to diagnosis came from three converging anomalies that made a self-inflicted config bug look like a coordinated hyper-scale DDoS attack.
+- **Audience move**: Assumes alerting was slow → sees the stark 58:1 gap between 3-minute detection and 2h 53m diagnosis, accounts for all 338 outage minutes, and interactively audits the three published anomalies that sustained the attack hypothesis.
+- **Relationships**: contrast — `3 min` automated detection vs `173 min` (`2h 53m`) module diagnosis, and `6 min` global push vs `156 min` restart tail; link — three concurrent anomalies (5-minute oscillation, independent status page outage, recent Aisuru DDoS waves) reinforced the false attack hypothesis.
+- **Composition**: Crisp 56% / 40% asymmetric Swiss editorial spread separated by a vertical `#D7DDE3` hairline rule. Left zone: Architectural hero metric block (`3 min` Emerald Detect vs `2h 53m` Crimson Diagnose · `58× GAP`) above **Native Chart #3 (`outage-phase-breakdown`, `chart/column_chart`)** accounting for all `338 min` (`3 + 94 + 79 + 6 + 156 min`), anchored below by a compact ruled note on Dashboard's two availability dips (`11:30–13:10` = `100m` KV failure; `14:40–15:30` = `50m` login retry backlog). Right zone: **Interactive Click-to-Reveal Forensic Audit** — three clean non-overlapping Swiss symptom trigger strips (`CLICK SYMPTOM 01 / 02 / 03`) stacked above three distinct non-overlapping Forensic Truth reveal panels (`TRUTH 01 / 02 / 03`) wired via `trigger_shape`.
+- **Title**: Alerting fired in 3 minutes; diagnosis took 2h 53m because three anomalies pointed to an attack
+- **Core message**: Detection worked as designed—the 58× gap to diagnosis arose from three converging anomalies that made a self-inflicted config bug read like a coordinated hyper-scale DDoS attack.
 - **Content**:
-  - Hero diagnostic contrast: `3 min` automated detection (`11:28 → 11:31`) vs `2h 53m` (`173 min`) module identification (`11:31 → 14:24`)
-  - Native column chart (`outage-phase-breakdown`) accounting for every minute of the `338-min` (`5h 38m`) outage:
-    - `Detect (11:28–11:31)`: `3 min`
-    - `KV Triage (11:31–13:05)`: `94 min`
-    - `Trigger Isolation (13:05–14:24)`: `79 min`
-    - `Global Fix (14:24–14:30)`: `6 min`
-    - `Tail Restarts (14:30–17:06)`: `156 min`
-  - Dashboard dual-wave note: Wave 1 `11:30–13:10` (`100 min`, KV gateway failure) · Wave 2 `14:40–15:30` (`50 min`, login retry backlog resolved by scaling control-plane concurrency)
-  - Three interactive Symptom → Forensic Truth cards (click symptom header to reveal forensic truth):
-    1. Symptom: `5-Minute Oscillating 5xx Spikes` → Truth: Gradual ClickHouse cluster rollout alternated updated (`r0` dupes) vs un-updated shards every 5-min query cycle
-    2. Symptom: `Status Page Simultaneously Down` → Truth: Hosted completely off Cloudflare infrastructure with zero dependency — pure coincidence that amplified attack suspicion
-    3. Symptom: `Aisuru DDoS Wave Recency Bias` → Truth: Recent record-breaking Aisuru DDoS attacks (`7.3–15 Tbps` context cited in post) primed internal chat toward attack hypotheses
-- **Visualization**: `outage-phase-breakdown` — native column chart (`chart/column_chart`), 5 sequential phases summing exactly to 338 minutes (`3, 94, 79, 6, 156`). `Native-ready`: outage-phase-breakdown=yes
+  - Hero contrast: `3 min` automated detection (`11:28 → 11:31`) vs `2h 53m` (`173 min`) diagnosis (`11:31 → 14:24`) — `58×` ratio
+  - Native column chart (`outage-phase-breakdown`, summing exactly to `338 min` / `5h 38m`):
+    - `Detect`: `3 min` (`11:28–11:31`)
+    - `KV Triage`: `94 min` (`11:31–13:05`)
+    - `Isolate`: `79 min` (`13:05–14:24`)
+    - `Global Fix`: `6 min` (`14:24–14:30`)
+    - `Tail Restarts`: `156 min` (`14:30–17:06`)
+  - Dashboard two-wave note: Wave 1 `11:30–13:10` (`100m`, Workers KV gateway outage) · Wave 2 `14:40–15:30` (`50m`, post-restore login backlog resolved by scaling control-plane concurrency)
+  - Interactive Forensic Audit (3 clickable symptom controls revealing 3 non-overlapping Forensic Truth evidence boxes):
+    1. `SYMPTOM 01: 5-Min Spike & Self-Heal` → `TRUTH 01`: Gradual ClickHouse shard rollout alternated un-updated (`default`) and updated (`default + r0`) shards every 5-min query
+    2. `SYMPTOM 02: Status Page Down Simultaneously` → `TRUTH 02`: Hosted completely off Cloudflare infrastructure with zero dependency — pure coincidence amplifying attack suspicion
+    3. `SYMPTOM 03: Recent Aisuru DDoS Waves` → `TRUTH 03`: Record-scale Aisuru attacks (`7.3–15 Tbps` cited in post) primed internal incident chat toward an attack frame
+- **Visualization**: `outage-phase-breakdown` — native column chart (`chart/column_chart`), 5 phases summing to exactly 338 minutes (`3, 94, 79, 6, 156`). `Native-ready`: outage-phase-breakdown=yes
 - **Fact IDs**: source-2025 timeline table; source-2025 status-page & Aisuru DDoS paragraphs; source-2025 other-impact dashboard waves.
-- **Motion suggestion**: Enter with a `push` transition; pulse the `3 min vs 2h 53m` gap metric; configure the 3 symptom cards as interactive `trigger_shape` click triggers that reveal their paired Forensic Truth overlays on click.
+- **Motion suggestion**: Enter with a `push` transition; emphasize the `58×` diagnosis gap metric; wire the 3 symptom trigger headers via `trigger_shape` to reveal their paired non-overlapping Forensic Truth boxes on click.
 
 ### Part 3: Root-Cause Mechanism & Systemic Condition
 
-#### Slide 08 - Code & Memory Root-Cause Chain (Dark Forensic Deep-Dive)
+#### Slide 08 - Root-Cause Mechanism: Query Behavior to Rust Panic
 
-- **Audience move**: Understands why diagnosis stalled → traces the exact five-step technical failure chain from an unfiltered ClickHouse SQL metadata query to an unhandled Rust `Result::unwrap()` panic in `fl2_worker_thread`.
-- **Relationships**: link — five strict causal stages (`r0` explicit permissions → unfiltered `system.columns` SQL → >2× duplicate feature rows → 200-feature memory limit breach → Rust `unwrap()` thread panic); parent — `default` distributed table queries underlying `r0` shard tables.
-- **Composition**: Dark obsidian (`#0B1220`) forensic architecture deep-dive. Top 5-stage horizontal causal pipeline connected by directional telemetry vectors (`1. Explicit r0 Grants` → `2. Unfiltered SQL` → `3. >2× Feature File` → `4. 200-Item Limit Hit` → `5. FL2 Rust Panic`); bottom two-column code & capacity terminal band — Left: verbatim ClickHouse SQL block highlighting the missing `AND database = 'default'` predicate; Right: visual runtime feature-limit gauge (`~60 in use` vs `200 preallocated max` vs `>200 breached file`) stacked above the verbatim Rust panic console line + `morph-factor-chip` bridge badge.
-- **Title**: A Missing SQL Database Filter Doubled Features Past a 200-Item Limit Into a Rust `unwrap()` Panic
-- **Core message**: Every single component behaved strictly as coded—the catastrophe emerged from unverified assumptions linking ClickHouse schema visibility to a panicking Rust preallocation guard.
+- **Audience move**: Understands why diagnosis took nearly three hours → follows the exact five-step code and memory chain from an unfiltered ClickHouse SQL query to an unhandled Rust `Result::unwrap()` panic.
+- **Relationships**: link — five strict sequential stages (`11:05` explicit `r0` permissions → unfiltered `system.columns` SQL → `>2×` duplicate feature rows → `200`-feature preallocation cap exceeded → `fl2_worker_thread` panic & 5xx); parent — `default` distributed table queries underlying `r0` shard tables.
+- **Composition**: Elevated Swiss-Minimal engineering homage to the original Slide 09! Stark white (`#FFFFFF`) canvas, crisp top 5-stage Office chevron chain transitioning cleanly from cool slate (`#EEF2F5`) → pale ochre (`#FAF0DC`) → pale brick crimson (`#F8E3E1`); below, two symmetric `#F1F4F7` hairline-bordered forensic code & capacity plates — Left: **`THE QUERY`** showing verbatim ClickHouse SQL with crisp brick-crimson highlight calling out missing `AND database = 'default'`; Right: **`THE LIMIT & PANIC`** pairing a clean flat Swiss linear capacity bar (`~60 active` / `200 cap` / `>200 breached`) directly above the verbatim crimson Rust panic line `thread fl2_worker_thread panicked: called Result::unwrap() on an Err value`; bottom evidentiary note + `morph-factor-chip` bridge tag.
+- **Title**: A query that filtered on table name but not database name became an unhandled panic in the core proxy
+- **Core message**: Every component executed strictly as written—explicit `r0` metadata visibility exposed an implicit SQL assumption, doubling features past a panicking 200-item memory cap.
 - **Content**:
-  - 5-stage causal chain (`ClickHouse` + `Rust` authentic brand marks):
-    1. `11:05 UTC` Explicit `r0` Grants: Shared distributed queries migrated toward initial user accounts for fine-grained limits, exposing underlying `r0` shard table metadata alongside `default`
-    2. Unfiltered Metadata Query: Feature-file generator queried `system.columns` filtering only `table = 'http_requests_features'` with **no `database` filter**
-    3. Duplicate Column Explosion: Query returned both `default` and `r0` column metadata, **more than doubling** feature-file rows
-    4. Fixed 200-Feature Preallocation: Bot Management preallocates memory for max `200` ML features (vs `~60` active in production) for edge performance
-    5. Unhandled FL2 Panic: Loading `>200` features returned `Err`, and FL2 called `Result::unwrap()`, crashing `fl2_worker_thread` and emitting `HTTP 5xx`
-  - Verbatim SQL excerpt: `SELECT name, type FROM system.columns WHERE table = 'http_requests_features' order by name;` (callout: missing `AND database = 'default'`)
-  - Verbatim Rust panic trace: `thread fl2_worker_thread panicked: called Result::unwrap() on an Err value`
-  - Bridge chip (`morph-factor-chip`): `4 CONVERGING CONDITIONS → NO SINGLE ROOT CAUSE`
+  - 5-step causal chevron chain: `1. Access change made explicit (11:05)` → `2. Query returns duplicate rows` → `3. Feature file doubles in size` → `4. 200-feature limit exceeded` → `5. Thread panics, 5xx returned`
+  - Left Plate — `THE QUERY` (`ClickHouse` brand mark):
+    - Verbatim SQL: `SELECT name, type FROM system.columns WHERE table = 'http_requests_features' order by name;`
+    - Missing predicate annotation: omits `AND database = 'default'` — after `11:05` explicit `r0` grants enabled fine-grained user limits, `system.columns` returned columns from both `default` and `r0`
+  - Right Plate — `THE LIMIT & PANIC` (`Rust` brand mark):
+    - Memory capacity scale: `~60` features in normal use vs `200` hardcoded preallocated max vs `>200` doubled file breaching cap
+    - Verbatim panic line: `thread fl2_worker_thread panicked: called Result::unwrap() on an Err value`
+  - Evidentiary note & bridge (`morph-factor-chip`): Observed facts (permissions change, SQL form, file doubling, 200-item cap, panic line) connected into the published causal chain → `4 CONVERGING CONDITIONS`
 - **Fact IDs**: source-2025 "The query behaviour change" and "Memory preallocation" sections.
-- **Motion suggestion**: Enter with an `uncover` transition peeling away symptoms to expose the dark code layer; animate fault packets via `path_right` and `path_down` from the SQL block into the Rust panic terminal; grow-shrink pulse the `>200 / 200` breach meter and teeter the panic banner; establish `morph-factor-chip` for Slide 09.
+- **Motion suggestion**: Enter with an `uncover` transition exposing the code layer; wipe-enter the 5-step chevron sequence, pulse the `>200 / 200` breach indicator, teeter the verbatim Rust panic line, and retain `morph-factor-chip` for Slide 09.
 
 #### Slide 09 - Four Converging Factors (Swiss-Cheese Alignment)
 
-- **Audience move**: Tempted to blame one SQL line or one `unwrap()` → recognizes that four independent technical and procedural defenses had to fail simultaneously, led by unstaged global internal-config propagation.
-- **Relationships**: membership — four distinct contributing factors belong to this single incident; contrast — two are code/design assumptions (`Implicit SQL Scope`, `Unbounded Panic Path`) and two are operational/process gaps (`Weak Internal Config Validation`, `Unstaged Global Config Rollout`); overlap — all four holes aligned along one fault trajectory.
-- **Composition**: Light cool-grey (`#F4F6FA`) custom Swiss-Cheese architectural breathing spread. Left-to-right custom vector diagram of 4 vertical translucent/layered defense plates (`2 CODE LAYERS` in cyan/crimson, `2 PROCESS LAYERS` in orange/amber) pierced cleanly by a horizontal crimson fault beam (`11:05 → Global 5xx`), with each plate anchored to a crisp numbered evidence card below detailing the factor, claim class (`Observed` / `Inferred`), and timeline trace; Factor #4 highlighted as the `morph-systemic-banner` carrying into Slide 10.
-- **Title**: Four Conditions Aligned Simultaneously—Two in Code and Two in Process
-- **Core message**: Blaming a single bug misses the system: implicit query scope, panicking bounds checks, unvalidated internal configs, and unstaged global rollout all had to converge.
+- **Audience move**: Tempted to blame one SQL line or one `unwrap()` → sees that four independent defenses (two in code, two in operational process) had to align simultaneously, led by unstaged global propagation of internal security config.
+- **Relationships**: membership — four contributing factors form the blameless system explanation; contrast — two are code assumptions (`Implicit SQL Scope`, `Unbounded Panic Path`) and two are process gaps (`Trusted Internal Config Ingestion`, `Rapid Unstaged Global Propagation`); overlap — all four apertures aligned along one horizontal fault trajectory.
+- **Composition**: Crisp bright Swiss architectural breathing spread on `#FFFFFF`. Top morphed `morph-factor-chip` (`4 CONVERGING CONDITIONS`); central custom flat vector **Swiss-Cheese Defense Alignment Diagram** featuring 4 vertical sharp-edged architectural planes (`01 CODE`, `02 CODE`, `03 PROCESS`, `04 PROCESS`) with clean cut apertures pierced cleanly by one sharp brick-crimson horizontal fault trajectory (`11:05 → GLOBAL 5xx`); below each plane, a structured hairline-ruled evidence column naming the factor, claim class (`OBSERVED` / `INFERRED`), and mechanism; Factor 04 framed in brick-crimson as the `morph-systemic-banner` carrying forward to Slide 10.
+- **Title**: Four independent conditions aligned at once: two code assumptions and two operational process gaps
+- **Core message**: Blaming a single query or panic misses the system—implicit query scope, unbounded runtime limits, lenient internal config validation, and unstaged global rollout all converged.
 - **Content**:
-  - Morphed header chip (`morph-factor-chip`): `4 CONVERGING CONDITIONS`
-  - Defense Layer 1 (`CODE · Observed`): **Implicit `default` Database Assumption** — Legacy `system.columns` query assumed only `default` metadata would appear and was never revisited when explicit `r0` permissions rolled out (`11:05 UTC`)
-  - Defense Layer 2 (`CODE · Observed`): **Unbounded Failure Path on Fixed Limit** — The `200`-feature preallocation limit guarded memory performance but lacked graceful rejection or fallback, turning an oversized file into a thread panic
-  - Defense Layer 3 (`PROCESS · Inferred from Remediation`): **Trusted Internal Config Ingestion** — Internally generated Cloudflare configuration files bypassed the strict input validation applied to customer-supplied input
-  - Defense Layer 4 (`PROCESS · Systemic Carry-Over`, `morph-systemic-banner`): **Rapid Unstaged Global Propagation & Gradual Cluster Rollout** — Feature files pushed worldwide every 5 minutes without staged PoP rollout or per-feature kill switch, while gradual ClickHouse updates masked the rollout as an attack
+  - Morphed framing chip (`morph-factor-chip`): `4 CONVERGING CONDITIONS · BLAMELESS SYSTEMS VIEW`
+  - Layer 01 (`CODE · OBSERVED`): **Implicit `default` Database Scope** — Legacy `system.columns` query assumed only `default` metadata would return and was not revisited before `11:05` explicit `r0` permissions rolled out
+  - Layer 02 (`CODE · OBSERVED`): **Unbounded Panic on Fixed Cap** — Hardcoded `200`-feature preallocation optimized edge memory but lacked graceful rejection or fallback, turning an oversized file into a worker panic
+  - Layer 03 (`PROCESS · INFERRED FROM REMEDIATION`): **Trusted Internal Config Ingestion** — Cloudflare-generated configuration files were ingested without the strict validation enforced on customer-supplied input
+  - Layer 04 (`PROCESS · SYSTEMIC CONDITION`, `morph-systemic-banner`): **Rapid Unstaged Global Propagation & Gradual Cluster Rollout** — Feature files pushed globally every 5 minutes without staged PoP rollout or a per-feature kill switch, while gradual ClickHouse updates disguised the rollout as an attack
 - **Fact IDs**: source-2025 query-behaviour, memory-preallocation, outage, and remediation sections.
-- **Motion suggestion**: Morph `morph-factor-chip` from P08; zoom-enter the 4 Swiss-Cheese plates, fire a fault vector across all four apertures via `path_right`, and shimmer-emphasize Factor #4 (`morph-systemic-banner`) to bridge directly into Slide 10.
+- **Motion suggestion**: Morph `morph-factor-chip` from P08 into P09; sequentially reveal the four architectural defense planes, shoot a compact fault packet horizontally through the open aperture channel (`path_right`, strictly in-bounds), and highlight Factor 04 (`morph-systemic-banner`) as the Morph bridge into Slide 10.
 
 #### Slide 10 - Systemic Condition: 2019 WAF Regex vs 2025 Bot Feature File
 
-- **Audience move**: Views Nov 2025 as an isolated Bot Management fluke → recognizes the exact architectural echo of Cloudflare's 2 July 2019 WAF outage and sees why the absence of a kill switch multiplied recovery time nearly 7×.
-- **Relationships**: contrast — 2019 (WAF PCRE regex backtracking CPU exhaustion, 27-min main outage, Quicksilver p99 2.29s, rescued by global kill switch) vs 2025 (ClickHouse Bot Management feature file >200 limit, 182-min main outage, 5-min cluster push, no per-feature kill switch); overlap — both bypassed staged DOG/PIG/Canary rollouts to push internally generated security config globally at threat-response speed.
-- **Composition**: Light cool-grey (`#F4F6FA`) high-density comparative spread. Top carried-over systemic banner (`morph-systemic-banner` morphed from P09); left half featuring **Native Chart #4 (`outage-2019-vs-2025`, `chart/grouped_bar_chart`)** contrasting exact published phase durations in minutes (`Detection 3 vs 3`, `Diagnosis 15 vs 173`, `Main Recovery 27 vs 182`, `Full Restoration 70 vs 338`) with multiplier badges (`11.5× diagnosis`, `6.7× main recovery`); right half stacked dual-era forensic comparison cards (`2 July 2019` vs `18 November 2025`) naming trigger, propagation path, rollout bypass, and kill-switch outcome.
-- **Title**: Six Years Apart, 2019 and 2025 Share One Systemic Condition: Fast Global Internal Configs
-- **Core message**: Triggers changed from PCRE regex backtracking to a ClickHouse SQL join, but pushing unvalidated internal security configs globally without staged rollout or kill switches produced Cloudflare's worst outage since 2019.
+- **Audience move**: Treats November 2025 as a one-off Bot Management glitch → sees the exact structural recurrence of Cloudflare's 2 July 2019 WAF outage and quantifies how lacking a per-feature kill switch multiplied recovery time 6.7×.
+- **Relationships**: contrast — 2019 (WAF PCRE regex backtracking CPU exhaustion, 27m main outage, Quicksilver p99 2.29s, halted by Global Terminate kill switch) vs 2025 (ClickHouse Bot Management feature file >200 cap, 182m main outage, 5-min cluster push, no per-feature kill switch); overlap — both bypassed DOG/PIG/Canary staged rollouts to push internal security configs globally at threat-response speed.
+- **Composition**: Dense Swiss comparative publication spread on `#FFFFFF`. Top morphed `morph-systemic-banner` bridging from P09; left 54% houses **Native Chart #4 (`outage-2019-vs-2025`, `chart/grouped_bar_chart`)** contrasting exact derived phase minutes (`2019` Slate Normal vs `2025` Brick Crimson across `Detection`, `Diagnosis`, `Main Recovery`, `Full Restoration`) topped by compact monospace ratio callouts (`1×`, `11.5×`, `6.7×`, `4.8×`); right 42% stacks two hairline-framed Swiss comparative dossiers (`2 JULY 2019 · WAF PCRE BACKTRACKING` vs `18 NOVEMBER 2025 · BOT MANAGEMENT FEATURE FILE`) contrasting trigger, propagation speed, staging bypass, and kill-switch availability.
+- **Title**: Six years apart, 2019 and 2025 share one systemic condition: rapid unstaged global internal configs
+- **Core message**: Triggers changed from a backtracking regex to an unfiltered SQL query, but pushing unvalidated internal security configs globally without staging or kill switches produced Cloudflare's worst outage since 2019.
 - **Content**:
-  - Carried-over systemic headline (`morph-systemic-banner`): **Shared Systemic Condition (Cross-Incident Inference)** — Internally generated threat-response configs push worldwide in seconds/minutes without DOG/PIG/Canary staging
-  - Native grouped bar chart (`outage-2019-vs-2025`, exact derived minutes from both posts):
-    - `Detection`: `2019 = 3 min` (`13:42→13:45`) vs `2025 = 3 min` (`11:28→11:31`) — identical alerting
-    - `Diagnosis (post-detect)`: `2019 = 15 min` (`13:45→14:00`) vs `2025 = 173 min` (`11:31→14:24`) — **11.5× longer**
-    - `Main Traffic Recovery`: `2019 = 27 min` (`13:42→14:09`) vs `2025 = 182 min` (`11:28→14:30`) — **6.7× longer**
-    - `Full Restoration`: `2019 = 70 min` (`13:42→14:52`) vs `2025 = 338 min` (`11:28→17:06`) — **4.8× longer**
-  - 2 July 2019 Card: Single WAF XSS rule (`.*.*=.*` PCRE catastrophic backtracking across 3,868 rules) exhausted HTTP CPU (~100%, 80% traffic drop, HTTP 502); Quicksilver KV pushed globally in `p99 2.29s` skipping `DOG → PIG → Canary`; **Global Terminate kill switch** executed `14:07 → 14:09` (`2 min` recovery; Access lockout delayed execution)
-  - 18 November 2025 Card: ClickHouse `r0` duplicate columns doubled Bot Management feature file (`>200` limit); 5-min cluster push with **no per-feature kill switch** required manual queue injection + core proxy restart
-- **Visualization**: `outage-2019-vs-2025` — native grouped bar chart (`chart/grouped_bar_chart`), 2 series (`2 Jul 2019` vs `18 Nov 2025`) across 4 exact derived duration phases (`3/15/27/70` vs `3/173/182/338` min). `Native-ready`: outage-2019-vs-2025=yes
+  - Carried-over systemic banner (`morph-systemic-banner`): `SHARED SYSTEMIC CONDITION (CROSS-INCIDENT INFERENCE) — Threat-response internal configs bypass DOG / PIG / Canary staging and push worldwide in seconds or minutes`
+  - Native grouped bar chart (`outage-2019-vs-2025`, exact derived minutes from both primary posts):
+    - `Detection`: `2019 = 3 min` (`13:42→13:45`) vs `2025 = 3 min` (`11:28→11:31`) — `1.0×`
+    - `Diagnosis (post-detect)`: `2019 = 15 min` (`13:45→14:00`) vs `2025 = 173 min` (`11:31→14:24`) — `11.5×`
+    - `Main Recovery`: `2019 = 27 min` (`13:42→14:09`) vs `2025 = 182 min` (`11:28→14:30`) — `6.7×`
+    - `Full Restoration`: `2019 = 70 min` (`13:42→14:52`) vs `2025 = 338 min` (`11:28→17:06`) — `4.8×`
+  - `2 JULY 2019` Dossier: Single WAF XSS rule (`.*.*=.*` PCRE backtracking across `3,868` rules) drove HTTP CPU near `100%` (`80%` traffic drop, HTTP `502`); Quicksilver KV pushed globally in `p99 2.29s` bypassing `DOG → PIG → Canary`; **Global Terminate kill switch** executed `14:07 → 14:09` (`2m` restore; Access lockout delayed execution).
+  - `18 NOVEMBER 2025` Dossier: ClickHouse `r0` duplicate columns doubled Bot Management feature file (`>200` cap); `5-min` cluster push with **no per-feature kill switch** required manual queue injection + core proxy restart (`182m` main fix).
+- **Visualization**: `outage-2019-vs-2025` — native grouped bar chart (`chart/grouped_bar_chart`), 2 series (`2 Jul 2019` vs `18 Nov 2025`) across 4 derived duration phases (`3/15/27/70` vs `3/173/182/338` min). `Native-ready`: outage-2019-vs-2025=yes
 - **Fact IDs**: source-2019 events, Quicksilver (p99 2.29s), DOG/PIG/Canary, 3,868 rules, global terminate (14:07–14:09, 14:52); source-2025 remediation & worst-since-2019 paragraph.
-- **Motion suggestion**: Morph `morph-systemic-banner` from P09 into P10's header band; expand-enter the 2019 vs 2025 comparison columns, pulse the `11.5× longer diagnosis` badge, and dissolve-enter the kill-switch takeaway.
+- **Motion suggestion**: Morph `morph-systemic-banner` cleanly from P09 into P10's header zone; expand-enter the 2019 vs 2025 comparison chart, pulse the `11.5×` and `6.7×` ratio badges, and reveal the two side-by-side incident dossiers.
 
 ### Part 4: Controls, Accountability & Open Audit Trail
 
 #### Slide 11 - Controls That Held & Corrective Actions Accountability
 
-- **Audience move**: Ready to assess resilience and follow-through → sees the three protective controls worth preserving alongside a transparent accountability audit of Cloudflare's four published commitments—where Owner, Due Date, and Verification all remain `NO DATA`.
-- **Relationships**: membership — three controls that bounded damage form one protective set, and four published commitments form the remediation set; link — each corrective action maps directly to one contributing factor or latency effect; contrast — commitments are stated clearly while operational accountability metadata (`Owner`, `Due`, `Verification`) is absent.
-- **Composition**: Light cool-grey (`#F4F6FA`) dual-band governance spread. Top emerald-accented 3-column horizontal strip: **Three Controls That Held & Must Be Protected** (`3-Min Auto Detection`, `13:05 KV/Access Bypass`, `FL1 Graceful Degradation`). Main lower band: full-width **Native Semantic Table #2 (`corrective-actions`, `table/record_table`)** listing all 4 published commitments, Class (`Prevention`/`Mitigation`), Factor Addressed, and explicit amber `NO DATA` audit cells for `Owner`, `Due Date`, and `Verification`, paired with compact `morph-rail` & `morph-signal` ready to close into P12.
-- **Title**: Three Controls Bounded Damage; Four Published Commitments Still Lack Owners, Dates, and Verification
-- **Core message**: Automated alerting, legacy bypasses, and FL1 graceful degradation proved their worth—but turning four public promises into engineering guarantees requires named owners, target dates, and verification tests.
+- **Audience move**: Ready to weigh resilience and follow-through → verifies the three protective controls that bounded damage alongside a rigorous accountability matrix of Cloudflare's four published actions—exposing `NO DATA` across every Owner, Due Date, and Verification cell.
+- **Relationships**: membership — three observed protective controls form one resilience set, and four published commitments form the remediation set; link — each corrective action maps directly to a contributing factor or latency effect; contrast — remediation intent is stated clearly while operational ownership metadata (`Owner`, `Due`, `Verification`) is wholly absent.
+- **Composition**: Crisp bright Swiss dual-band governance spread on `#FFFFFF`. Top emerald-ruled 3-column architectural strip (**THREE CONTROLS THAT HELD & MUST BE PROTECTED**: `01 · 3-Min Auto Detection`, `02 · 13:05 Proxy Bypass`, `03 · FL1 Graceful Degradation`); below a clean structural divider, full-width **Native Semantic Table #2 (`corrective-actions`, `table/record_table`)** listing all 4 published commitments with Class, Factor Addressed, and explicit ochre-tinted `NO DATA` audit cells for Owner, Due, and Verification; compact bottom `morph-rail` closing into P12.
+- **Title**: Three controls bounded damage; four published actions still lack owners, due dates, and verification
+- **Core message**: Fast synthetic alerting, pre-diagnosis proxy bypasses, and FL1 graceful degradation proved essential—but converting four public promises into verifiable safeguards requires explicit ownership and dates.
 - **Content**:
-  - Top Emerald Strip — 3 Controls That Held (Observed facts; judged worth protecting):
-    1. **3-Minute Automated Detection**: Synthetic monitoring fired at `11:31` (`+3 min`), human triage at `11:32`, call at `11:35`
-    2. **Usable Pre-Diagnosis Bypass**: `13:05` internal fallback routed Workers KV & Access to prior proxy before root trigger was known
-    3. **Graceful Older Proxy Path**: FL1 avoided HTTP 5xx entirely; customers without bot-score rules experienced zero disruption
+  - Top Protective Strip (`OBSERVED CONTROLS TO PROTECT`):
+    1. `01 · 3-MIN AUTOMATED DETECTION`: Synthetic test alerted at `11:31` (`+3m`), human triage at `11:32`, incident call at `11:35`
+    2. `02 · 13:05 PRE-DIAGNOSIS BYPASS`: Internal fallback routed Workers KV & Access to prior proxy before root trigger was isolated
+    3. `03 · FL1 GRACEFUL DEGRADATION`: Legacy proxy avoided HTTP 5xx outright; customers without bot-score rules experienced zero impact
   - Native Semantic Table (`corrective-actions`, 4 rows × 6 columns: `Published Corrective Action`, `Class`, `Factor Addressed`, `Owner`, `Due`, `Verification`):
-    1. Harden ingestion of Cloudflare-generated config files like user-generated input | `Prevention` | Unvalidated internal config ingestion | `NO DATA` | `NO DATA` | `NO DATA`
+    1. Harden ingestion of Cloudflare-generated config files like user-generated input | `Prevention` | Trusted internal config ingestion | `NO DATA` | `NO DATA` | `NO DATA`
     2. Enable more global kill switches for features | `Mitigation` | Rapid unstaged global propagation | `NO DATA` | `NO DATA` | `NO DATA`
     3. Eliminate ability for core dumps / error reports to overwhelm resources | `Mitigation` | Observability CPU latency spike | `NO DATA` | `NO DATA` | `NO DATA`
     4. Review failure modes for error conditions across all core proxy modules | `Prevention` | Unbounded `unwrap()` failure path | `NO DATA` | `NO DATA` | `NO DATA`
-  - Audit note: Explicit `NO DATA` entries keep missing accountability metadata visible rather than quietly omitted
+  - Audit rule note: All 12 accountability cells intentionally record `NO DATA` rather than omitting the columns silently.
 - **Visualization**: `corrective-actions` — native semantic table (`table/record_table`), 4 rows × 6 columns. `Native-ready`: corrective-actions=yes
 - **Fact IDs**: source-2025 remediation list; source-2025 timeline 11:31 & 13:05; source-2025 FL/FL2 & latency paragraphs.
-- **Motion suggestion**: Enter with a `reveal` transition; peek-enter the three emerald control tiles, fade in the native accountability table, and flash-emphasize the `NO DATA · UNASSIGNED` audit warning badge; carry `morph-rail` & `morph-signal` to P12.
+- **Motion suggestion**: Enter with a `reveal` transition; stagger the three emerald protective controls, reveal the native accountability table, highlight the `12 / 12 NO DATA` governance audit cue, and carry `morph-rail` cleanly into P12.
 
-#### Slide 12 - Open Questions, Source Audit Trail & Engineering Imperative (Dark Closing Anchor)
+#### Slide 12 - Open Questions, Primary Sources & Closing Imperative
 
-- **Audience move**: Might assume the published postmortem settles everything → leaves with an exact checklist of five unsettled record gaps, direct one-click links to all primary records, and one durable architectural takeaway.
-- **Relationships**: membership — five unresolved items belong to the open audit trail; contrast — two are internal timestamp contradictions inside Cloudflare's post (`11:20 vs 11:28`, `13:04/13:05/13:10`) while three are unpublished data absences (`Blast Cost`, `Action Ownership`, `Other Proxy Modules`); link — every verified figure in slides 1–12 traces directly to the two primary blog URLs.
-- **Closing impact**: Binding takeaway — Treat internally generated configuration as untrusted external input, bound every preallocated runtime limit gracefully, and keep an out-of-band kill switch on every globally pushed module—with every claim in this dossier verifiable in one click.
-- **Composition**: Dark obsidian (`#0B1220`) architectural closing anchor balancing P01. Top morphed `morph-rail` + `morph-signal` concluding the full incident arc (`11:05 → 17:06 UTC · RESOLVED`); left panel (56% width) listing the **5 Unsettled Open Questions** cleanly grouped into `2 Timestamp Discrepancies` (amber badges) and `3 Unpublished Absences` (crimson/slate `NO DATA` / `UNCONFIRMED` tags) with exact settling evidence; right panel (40% width) housing the **Primary Source Verification Dossier** (3 clickable live URLs + audit derivation rules) above a glowing orange/emerald **Hardening Imperative** closing banner and Cloudflare brand mark.
-- **Title**: Five Questions Remain Unsettled—And Every Figure Here Traces Directly to Primary Sources
-- **Core message**: A rigorous postmortem keeps its own gaps visible: two timestamp conflicts and three missing disclosures remain open, while every stated metric links directly to Cloudflare's published records.
+- **Audience move**: Might assume the published postmortem settles every detail → leaves with five explicit open questions, one-click links to all primary records, and a three-rule architectural imperative bookending the dossier.
+- **Relationships**: membership — five unresolved items form the open audit trail; contrast — two are internal timestamp inconsistencies inside Cloudflare's post (`11:20 vs 11:28`, `13:04/13:05/13:10`) while three are unpublished absences (`Blast Volume & Cost`, `Action Ownership`, `Sibling Proxy Modules`); link — every figure across slides 1–12 traces directly to the two primary blog posts.
+- **Closing impact**: Binding takeaway — Validate internally generated configuration like untrusted external input, replace panicking runtime limits with bounded fallbacks, and ship out-of-band kill switches before enabling global push—while keeping every open record gap transparent.
+- **Composition**: Bookending P01! Crisp stark white (`#FFFFFF`) closing anchor framed on the left by the returning full-height deep charcoal-slate (`#1C2630`) architectural spine carrying the Cloudflare mark and emerald resolved accent rule; top morphed `morph-rail` (`11:05 → 17:06 UTC · DOSSIER CLOSED`); right field split asymmetrically 55% / 41% by a vertical hairline rule — Left column lists the **5 Unsettled Open Questions** cleanly sectioned into `2 Timestamp Discrepancies` (ochre tags) and `3 Unpublished Absences` (crimson/slate `NO DATA` / `UNCONFIRMED` tags); Right column houses the **Primary Source Verification Dossier** (3 clickable live URLs + audit boundary note) stacked above a bold charcoal-slate architectural **Three-Rule Closing Imperative** panel.
+- **Title**: Five questions remain unsettled—and every stated figure traces directly to primary records
+- **Core message**: A rigorous postmortem preserves its own gaps: two timestamp conflicts and three unpublished disclosures remain open, while every verified number links in one click to Cloudflare's published accounts.
 - **Content**:
-  - 5 Unsettled Open Questions (with evidence needed to settle):
-    1. **Impact Start Conflict (`11:20` vs `11:28 UTC`)**: Opening prose cites `11:20`; official timeline cites `11:28` (this dossier derives all durations from `11:28` explicitly)
-    2. **KV Bypass Timestamp Spread (`13:04` / `13:05` / `13:10`)**: Narrative cites `13:04` patch & `13:10` Dashboard recovery; timeline cites `13:05` bypass for one mitigation
-    3. **Blast Radius & Cost (`NO DATA`)**: Zero published error counts, request volumes, affected-customer totals, availability %, or financial impact
-    4. **Remediation Accountability (`NO DATA`)**: Zero owners, delivery dates, or verification criteria published for the four commitments
-    5. **Sibling Proxy Modules (`UNCONFIRMED`)**: Audit promised across all core proxy modules, but whether other modules share `unwrap()` panics is unconfirmed
-  - Verified Source Audit Trail (3 clickable hyperlinks):
+  - 5 Unsettled Open Questions:
+    1. `TIMESTAMP CONFLICT · 11:20 vs 11:28 UTC`: Opening prose cites `11:20`; official timeline cites `11:28` (this dossier derives all durations from `11:28` explicitly)
+    2. `TIMESTAMP SPREAD · 13:04 / 13:05 / 13:10`: Narrative cites `13:04` KV patch & `13:10` Dashboard recovery; timeline cites `13:05` bypass for one mitigation
+    3. `UNPUBLISHED · BLAST RADIUS & COST (NO DATA)`: Zero published error counts, request volumes, affected customer totals, SLA %, or financial impact
+    4. `UNPUBLISHED · ACTION ACCOUNTABILITY (NO DATA)`: Zero named owners, target due dates, or verification checks published for the four commitments
+    5. `UNCONFIRMED · SIBLING PROXY MODULES`: Failure-mode audit promised across all core proxy modules, but whether siblings share panicking limits is unconfirmed
+  - Verified Primary Sources (3 live clickable hyperlinks):
     - Primary (Slides 1–9, 11–12): Matthew Prince, *Cloudflare outage on November 18, 2025* (`https://blog.cloudflare.com/18-november-2025-outage/`)
     - Comparison (Slide 10): John Graham-Cumming, *Details of the Cloudflare outage on July 2, 2019* (`https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/`)
-    - Operator Status Record (Uncited by policy): *Cloudflare System Status* (`https://www.cloudflarestatus.com/`) — explicitly excluded as a figure source because it failed during the incident
-  - Closing Engineering Imperative: Validate self-generated config as untrusted input · replace `unwrap()` limits with bounded fallbacks · ship global kill switches before global push
+    - Excluded Status Record: *Cloudflare System Status* (`https://www.cloudflarestatus.com/`) — explicitly uncited as a figure source because it failed during the outage
+  - Three-Rule Closing Engineering Imperative:
+    - `01` Validate self-generated configuration like untrusted external input
+    - `02` Replace panicking runtime caps (`unwrap()`) with bounded fallbacks
+    - `03` Ship out-of-band kill switches before enabling global config push
 - **Hyperlinks**:
   - `Cloudflare outage on November 18, 2025` -> `https://blog.cloudflare.com/18-november-2025-outage/`
   - `Details of the Cloudflare outage on July 2, 2019` -> `https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/`
   - `Cloudflare System Status` -> `https://www.cloudflarestatus.com/`
 - **Fact IDs**: source-2025 opening paragraph, timeline table, other-impact section, remediation list, author header; source-2019 author header.
-- **Motion suggestion**: Morph `morph-rail` and `morph-signal` from P11 into the closing resolved bar on P12; rise-enter the 5 open questions, grow-and-turn the Verified Audit badge, and shimmer the Closing Engineering Imperative banner.
+- **Motion suggestion**: Morph `morph-rail` cleanly from P11 into P12's resolved header bar; stagger-enter the 5 open questions, reveal the clickable source audit dossier, and spotlight the Three-Rule Closing Imperative panel.
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
 - **Filename**: match each SVG filename under `notes/`
-- **Content**: One formal, engineering-grade speaker note per slide (12 notes total), strictly grounded in the final slide SVG and the two published Cloudflare accounts. Notes carry operational context, explicit claim classes (observed fact / derived arithmetic / cross-incident inference / scenario schematic / NO DATA gap), smooth transitions between slides, and never introduce unverified numbers, names, or speculation.
-- **Total duration**: approximately 20–24 minutes at a measured executive engineering briefing pace across 12 slides
+- **Content**: One formal, blameless engineering speaker note per slide (12 notes total), grounded strictly in the final SVG and the two published Cloudflare accounts. Notes preserve exact claim classes (observed fact / derived arithmetic / scenario schematic / cross-incident inference / NO DATA gap), provide smooth transitions across slides, and introduce zero unverified numbers or speculation.
+- **Total duration**: approximately 22–25 minutes at a measured executive engineering walkthrough pace across 12 slides
 - **Notes style**: formal
-- **Presentation purpose**: Record and hand off a source-anchored forensic reconstruction of the 18 November 2025 Cloudflare outage, explain the SQL-to-Rust-panic mechanism and 5-minute oscillation trap, compare the 2019 vs 2025 systemic propagation condition, and audit controls, commitments, and unresolved gaps.
+- **Presentation purpose**: Record and hand off a source-anchored forensic reconstruction of the 18 November 2025 Cloudflare outage, explain the SQL-to-Rust-panic mechanism and 5-minute oscillation trap, compare the recurring 2019 vs 2025 systemic propagation condition, and audit controls, commitments, and unresolved questions.

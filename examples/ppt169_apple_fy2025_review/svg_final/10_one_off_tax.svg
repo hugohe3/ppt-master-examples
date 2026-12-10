@@ -1,170 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     data-pptx-page-role="content"
-     font-family="Microsoft YaHei, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Segoe UI, sans-serif">
   <defs>
-    <linearGradient id="topRailTax" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#DC2626"/>
-      <stop offset="50%" stop-color="#0071E3"/>
-      <stop offset="100%" stop-color="#16A34A"/>
+    <linearGradient id="taxSpikeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B4342C" />
+      <stop offset="100%" stop-color="#D96B64" />
     </linearGradient>
-    <filter id="truthGlow" x="-25%" y="-30%" width="150%" height="160%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
-      <feFlood flood-color="#34D399" flood-opacity="0.38" result="c"/>
-      <feComposite in="c" in2="b" operator="in" result="g"/>
-      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
 
-  <!-- Native Slide Background -->
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F5F7"/>
-
-  <!-- Top Rail -->
-  <g id="top-rail" data-pptx-role="header" data-pptx-bounds="64 32 1152 28">
-    <rect x="64" y="32" width="1152" height="3" fill="url(#topRailTax)"/>
-    <text x="64" y="54" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#DC2626" letter-spacing="1">PART 03 · ONE-OFF TAX RECONCILIATION</text>
-    <text x="1216" y="54" font-size="14" fill="#6E6E73" text-anchor="end">特殊事项：FY24 Q4 欧盟 State Aid 一次性税项 $10,246M</text>
+  
+  <g id="tax-header" data-pptx-bounds="60 44 1160 98">
+    <text x="60" y="80" font-size="34" font-weight="bold" fill="#14213D">剔除欧盟一次性税项后，真实可比净利润增速为 <tspan font-family="Consolas, monospace" fill="#1D569C">+7.72%</tspan></text>
+    <text x="60" y="118" font-size="22" fill="#5B6B7F">FY24 Q4 含 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">$10,246M</tspan> 欧盟 State Aid 税项致基数偏低，加回后与营业利润 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#1E7E53">+7.98%</tspan> 严密闭环</text>
+    <rect x="60" y="136" width="1160" height="2" fill="#14213D" />
   </g>
 
-  <!-- Page Header -->
-  <g id="page-header" data-pptx-bounds="64 68 742 74">
-    <text x="64" y="104" font-size="34" font-weight="bold" fill="#1D1D1F">剔除欧盟税项后，可比净利增速为 <tspan font-family="Consolas, monospace" fill="#15803D">+7.72%</tspan></text>
-    <text x="64" y="132" font-size="18" fill="#6E6E73">报告口径 +19.50% 受 FY24 低基数严重放大，不可直接作为经营改善对外沟通</text>
-  </g>
-
-  <!-- Morph Target (from P09): Operating Profit vs Net Income Gap Badge -->
-  <g id="morph-ni-gap" data-pptx-bounds="824 68 392 68">
-    <rect x="824" y="68" width="392" height="68" rx="8" fill="#0E1015"/>
-    <rect x="824" y="68" width="5" height="68" rx="2" fill="#DC2626"/>
-    <text x="844" y="94" font-size="14" fill="#A1A1A6">营业利润 vs 报告净利失真差额</text>
-    <text x="844" y="122" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#F5F5F7">OpInc +7.98% <tspan fill="#F87171">≠ NI +19.50%</tspan></text>
-  </g>
-
-  <!-- Left Panel: Noisy Reported Headline +19.50% (exit_dissolve retirement target!) -->
-  <g id="headline-1950-distortion" data-pptx-bounds="64 156 416 276">
-    <rect x="64" y="156" width="416" height="276" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6,4"/>
-    <!-- icon: tabler-outline/alert-triangle -->
-  <g transform="translate(88, 176) scale(0.916667)" fill="none" stroke="#DC2626" stroke-width="2">
+  
+  <g id="tax-headline-distorted" data-pptx-bounds="60 154 314 186">
+    <rect x="60" y="154" width="314" height="186" rx="4" fill="#FDF6F5" stroke="#B4342C" stroke-width="1.2" stroke-dasharray="5,4" />
+    <rect x="60" y="154" width="4" height="186" fill="#B4342C" />
+    
+  <g transform="translate(336, 166) scale(0.916667)" fill="none" stroke="#B4342C" stroke-width="2">
     <path d="M12 9v4" />
     <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
     <path d="M12 16h.01" />
   </g>
-    <text x="118" y="194" font-size="18" font-weight="bold" fill="#DC2626">报告口径（含一次性基数失真）</text>
-    <line x1="88" y1="210" x2="456" y2="210" stroke="#FCA5A5" stroke-width="1"/>
-
-    <text x="88" y="276" font-family="Consolas, monospace" font-size="56" font-weight="bold" fill="#DC2626" text-decoration="line-through">+19.50%</text>
-    <rect x="330" y="236" width="126" height="32" rx="6" fill="#DC2626"/>
-    <text x="393" y="257" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">非经营性放大</text>
-
-    <text x="88" y="320" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#1D1D1F">$93,736M → $112,010M</text>
-    <text x="88" y="346" font-size="15" fill="#DC2626">账面净增 <tspan font-family="Consolas, monospace" font-weight="bold">+$18,274M</tspan>（含 <tspan font-family="Consolas, monospace" font-weight="bold">$10,246M</tspan> 基数坑）</text>
-
-    <rect x="88" y="366" width="368" height="46" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1"/>
-    <text x="104" y="394" font-size="14" fill="#1D1D1F">FY24 Q4 净利被压至 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#DC2626">$14,736M</tspan>，拉低全年分母</text>
+    <text x="78" y="182" font-size="15" font-weight="bold" fill="#B4342C">报告口径（含基数失真）</text>
+    <text x="78" y="242" font-size="46" font-weight="bold" font-family="Consolas, monospace" fill="#B4342C">+19.50%</text>
+    <line x1="78" y1="227" x2="262" y2="227" stroke="#B4342C" stroke-width="2" stroke-opacity="0.45" />
+    <text x="78" y="282" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F">FY24 93,736M → FY25 112,010M</text>
+    <text x="78" y="314" font-size="14" fill="#1E293B">净增 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">+18,274M</tspan>（背离营业利润 <tspan font-family="Consolas, monospace">+7.98%</tspan>）</text>
   </g>
 
-  <!-- Center Adjustment Bridge (EU State Aid +$10,246M) -->
-  <g id="tax-adjustment-bridge" data-pptx-bounds="496 176 232 236">
-    <rect x="496" y="176" width="232" height="236" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <!-- icon: tabler-outline/coin -->
-  <g transform="translate(598, 194) scale(1.16667)" fill="none" stroke="#0071E3" stroke-width="2">
-    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
-    <path d="M14.8 9a2 2 0 0 0 -1.8 -1h-2a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4h-2a2 2 0 0 1 -1.8 -1" />
-    <path d="M12 7v10" />
-  </g>
-    <text x="612" y="242" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">欧盟 State Aid 还原</text>
-    <text x="612" y="266" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#0071E3" text-anchor="middle">+$10,246M</text>
-    <g id="p10-reconcile-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="562 274 96 36" fill="#0071E3" stroke="none">
-<path d="M 562 283 L 640 283 L 640 274 L 658 292 L 640 310 L 640 301 L 562 301 Z"/>
-</g>
-    <text x="612" y="340" font-size="14" fill="#6E6E73" text-anchor="middle">FY24 净利润基数校正</text>
-    <text x="612" y="366" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#1D1D1F" text-anchor="middle">93,736 + 10,246</text>
-    <text x="612" y="394" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#15803D" text-anchor="middle">= $103,982M</text>
+  
+  <g id="tax-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="379 236 16 18" fill="#9A6700" stroke="none">
+    <path d="M 379 240.5 L 387 240.5 L 387 236 L 395 245 L 387 254 L 387 249.5 L 379 249.5 Z" />
   </g>
 
-  <!-- Right Panel: Comparable True Growth +7.72% (entrance_rise_up + emphasis_bold_flash target!) -->
-  <g id="comparable-772-panel" data-pptx-bounds="744 156 472 276">
-    <g id="p10-truth-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="744 156 472 276" data-pptx-av-adj="val 9000" fill="#0E1015" stroke="#16A34A" stroke-width="2">
-<path d="M 744 156 L 1191.16 156 L 1216 180.84 L 1216 432 L 744 432 Z"/>
-</g>
-    <!-- icon: tabler-outline/shield-check -->
-  <g transform="translate(770, 176)" fill="none" stroke="#34D399" stroke-width="2">
+  
+  <g id="tax-bridge-card" data-pptx-bounds="400 154 440 102">
+    <rect x="400" y="154" width="440" height="102" rx="4" fill="#FBF9F4" stroke="#E5D5B0" stroke-width="1" />
+    <rect x="400" y="154" width="440" height="3" fill="#9A6700" />
+    
+  <g transform="translate(802, 168) scale(0.916667)" fill="none" stroke="#9A6700" stroke-width="2">
+    <path d="M7 20l10 0" />
+    <path d="M6 6l6 -1l6 1" />
+    <path d="M12 3l0 17" />
+    <path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+    <path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" />
+  </g>
+    <text x="418" y="184" font-size="15" font-weight="bold" fill="#9A6700">加回 FY24 Q4 欧盟 State Aid 一次性税项</text>
+    <text x="418" y="232" font-size="26" font-weight="bold" font-family="Consolas, monospace" fill="#9A6700">+$10,246M</text>
+    <text x="572" y="230" font-size="15" fill="#1E293B">还原 FY24 可比基数 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#14213D">103,982M</tspan></text>
+  </g>
+
+  
+  <g id="tax-lfl-formula" data-pptx-replace-with="formula" data-pptx-x="400" data-pptx-y="264" data-pptx-width="440" data-pptx-height="76" data-pptx-bounds="400 264 440 76">
+    <metadata type="application/json">
+      {"latex":"\\frac{112,010 - 103,982}{103,982} = +7.72\\%","display":"block","font_size":18,"color":"#14213D","align":"center"}
+    </metadata>
+    <rect x="400" y="264" width="440" height="76" rx="4" fill="#F7F9FC" stroke="#D8DEE6" stroke-width="1" />
+    <text x="620" y="309" font-size="18" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">(112,010 − 103,982) / 103,982 = +7.72%</text>
+  </g>
+
+  
+  <g id="tax-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="845 236 16 18" fill="#1D569C" stroke="none">
+    <path d="M 845 240.5 L 853 240.5 L 853 236 L 861 245 L 853 254 L 853 249.5 L 845 249.5 Z" />
+  </g>
+
+  
+  <g id="tax-comparable-truth" data-pptx-bounds="866 154 354 186">
+    <rect x="866" y="154" width="354" height="186" rx="4" fill="#EDF4FC" stroke="#B8D0EC" stroke-width="1.2" />
+    <rect x="866" y="154" width="4" height="186" fill="#1D569C" />
+    
+  <g transform="translate(1182, 166) scale(0.916667)" fill="none" stroke="#1E7E53" stroke-width="2">
     <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
     <path d="M15 19l2 2l4 -4" />
   </g>
-    <text x="802" y="194" font-size="18" font-weight="bold" fill="#34D399">可比口径（真实经营净利润增速）</text>
-    <line x1="770" y1="210" x2="1190" y2="210" stroke="#2A3140" stroke-width="1"/>
-
-    <text x="770" y="280" font-family="Consolas, monospace" font-size="58" font-weight="bold" fill="#34D399" filter="url(#truthGlow)">+7.72%</text>
-    <rect x="1028" y="236" width="162" height="34" rx="6" fill="#16A34A" fill-opacity="0.22" stroke="#16A34A" stroke-width="1"/>
-    <text x="1109" y="258" font-size="14" font-weight="bold" fill="#34D399" text-anchor="middle">对外沟通唯一真值</text>
-
-    <text x="770" y="322" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#F5F5F7">$103,982M → $112,010M</text>
-    <text x="770" y="348" font-size="15" fill="#34D399">真实净增 <tspan font-family="Consolas, monospace" font-weight="bold">+$8,028M</tspan> · 贴合营业利润 <tspan font-family="Consolas, monospace" font-weight="bold">+7.98%</tspan></text>
-
-    <rect x="770" y="366" width="420" height="46" rx="6" fill="#171B24" stroke="#2A3140" stroke-width="1"/>
-    <text x="786" y="394" font-size="14" fill="#F5F5F7">剔除后 FY24 Q4 有效税率由 <tspan font-family="Consolas, monospace" fill="#F87171">50.23%</tspan> 回归 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#34D399">15.63%</tspan></text>
+    <text x="884" y="182" font-size="15" font-weight="bold" fill="#1D569C">可比口径（真实经营实绩）</text>
+    <text x="884" y="242" font-size="46" font-weight="bold" font-family="Consolas, monospace" fill="#1D569C">+7.72%</text>
+    <text x="884" y="282" font-size="14" fill="#5B6B7F"><tspan font-family="Consolas, monospace">FY24</tspan> 可比 <tspan font-family="Consolas, monospace">103,982M → FY25 112,010M</tspan></text>
+    <text x="884" y="314" font-size="14" font-weight="bold" fill="#1E7E53">真实净增 <tspan font-family="Consolas, monospace">+8,028M</tspan> · 吻合营业利润 <tspan font-family="Consolas, monospace">+7.98%</tspan></text>
   </g>
 
-  <!-- Bottom Full-Width Evidence Band: 8-Quarter Effective Tax Rate (ETR) Spike Strip -->
-  <g id="etr-spike-ribbon" data-pptx-bounds="64 452 1152 190">
-    <rect x="64" y="452" width="1152" height="190" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <text x="88" y="480" font-size="16" font-weight="bold" fill="#1D1D1F">八季度有效税率（ETR）铁证：仅 FY24 Q4 出现 50.23% 孤立尖峰</text>
-    <text x="1192" y="480" font-size="14" fill="#6E6E73" text-anchor="end">其余七季稳定落于 14.69% – 16.40% 常态带</text>
+  
+  <g id="tax-etr-diagram" data-pptx-bounds="60 360 1160 274">
+    
+    <circle cx="71" cy="375" r="11" fill="#14213D" />
+    <text x="71" y="380" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">A</text>
+    <text x="90" y="381" font-size="20" font-weight="bold" fill="#14213D">八季有效税率（ETR = 所得税 ÷ 税前利润）尖峰拆解</text>
+    <text x="1220" y="381" font-size="15" fill="#5B6B7F" text-anchor="end">其余七季全部落于 14.69%–16.40% 窄带</text>
 
-    <!-- Baseline at y=602, scale 0..55% -> height 104px (1.891 px per 1%) -->
-    <!-- Normal band shading 14.5%..16.5% (y=570.8..574.6) -->
-    <rect x="88" y="569" width="1104" height="7" fill="#16A34A" fill-opacity="0.16"/>
-    <line x1="88" y1="602" x2="1192" y2="602" stroke="#9CA3AF" stroke-width="1.5"/>
+    
+    <rect x="116" y="544.8" width="1084" height="5.1" fill="#1D569C" fill-opacity="0.14" />
+    <line x1="116" y1="549" x2="1200" y2="549" stroke="#7AA3CF" stroke-width="1" stroke-dasharray="4,4" />
+    <line x1="116" y1="444" x2="1200" y2="444" stroke="#E8EDF3" stroke-width="1" stroke-dasharray="4,4" />
+    <line x1="116" y1="594" x2="1200" y2="594" stroke="#14213D" stroke-width="1.5" />
 
-    <!-- 8 Quarter ETR bars (slots across 88..1192: width 138px each, bar width 64px) -->
-    <!-- 24Q1: 15.89% -> h=30.05, y=571.95 -->
-    <rect x="125" y="572" width="64" height="30" rx="3" fill="#94A3B8"/>
-    <text x="157" y="564" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">15.89%</text>
-    <text x="157" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">24Q1</text>
+    
+    <g font-size="13" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">
+      <text x="106" y="598">0%</text>
+      <text x="106" y="553" fill="#1D569C">15%</text>
+      <text x="106" y="448" fill="#B4342C">50%</text>
+    </g>
 
-    <!-- 24Q2: 15.76% -> h=29.8 -->
-    <rect x="263" y="572.2" width="64" height="29.8" rx="3" fill="#94A3B8"/>
-    <text x="295" y="564" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">15.76%</text>
-    <text x="295" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">24Q2</text>
+    
+    
+    <rect x="153" y="546.3" width="62" height="47.7" fill="#7AA3CF" />
+    <text x="184" y="537" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">15.89%</text>
+    <text x="184" y="618" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">24Q1</text>
 
-    <!-- 24Q3: 15.87% -> h=30.0 -->
-    <rect x="401" y="572" width="64" height="30" rx="3" fill="#94A3B8"/>
-    <text x="433" y="564" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">15.87%</text>
-    <text x="433" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">24Q3</text>
+    
+    <rect x="288" y="546.7" width="62" height="47.3" fill="#7AA3CF" />
+    <text x="319" y="537" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">15.76%</text>
+    <text x="319" y="618" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">24Q2</text>
 
-    <!-- 24Q4: 50.23% SPIKE -> h=95.0, y=507.0 (plus 15.63% normalized dashed cut line at y=572.4) -->
-    <rect x="539" y="507" width="64" height="95" rx="3" fill="#DC2626"/>
-    <line x1="533" y1="572.4" x2="609" y2="572.4" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="4,3"/>
-    <text x="571" y="500" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#DC2626" text-anchor="middle">50.23%</text>
-    <text x="612" y="528" font-size="13" font-weight="bold" fill="#DC2626">← 欧盟税项 $10,246M</text>
-    <text x="612" y="546" font-size="13" fill="#15803D">   还原后 15.63%</text>
-    <text x="571" y="624" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle"><tspan font-family="Consolas, monospace">24Q4</tspan> 异常</text>
+    
+    <rect x="423" y="546.4" width="62" height="47.6" fill="#7AA3CF" />
+    <text x="454" y="537" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">15.87%</text>
+    <text x="454" y="618" font-size="14" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">24Q3</text>
 
-    <!-- 25Q1: 14.69% -> h=27.8 -->
-    <rect x="677" y="574.2" width="64" height="27.8" rx="3" fill="#0071E3"/>
-    <text x="709" y="566" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">14.69%</text>
-    <text x="709" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">25Q1</text>
+    
+    <rect x="558" y="547.1" width="62" height="46.9" fill="#7AA3CF" />
+    <rect x="558" y="443.3" width="62" height="103.8" fill="url(#taxSpikeGrad)" />
+    <line x1="554" y1="547.1" x2="624" y2="547.1" stroke="#FFFFFF" stroke-width="1.5" />
+    <text x="589" y="432" font-size="17" font-weight="bold" font-family="Consolas, monospace" fill="#B4342C" text-anchor="middle">50.23%</text>
+    <text x="589" y="618" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#B4342C" text-anchor="middle">24Q4</text>
 
-    <!-- 25Q2: 15.46% -> h=29.2 -->
-    <rect x="815" y="572.8" width="64" height="29.2" rx="3" fill="#0071E3"/>
-    <text x="847" y="564" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">15.46%</text>
-    <text x="847" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">25Q2</text>
+    
+    <line x1="620" y1="468" x2="660" y2="468" stroke="#B4342C" stroke-width="1.5" />
+    <circle cx="620" cy="468" r="3.5" fill="#B4342C" />
+    <rect x="660" y="416" width="540" height="84" rx="4" fill="#FDF6F5" stroke="#EBCBC8" stroke-width="1" />
+    <rect x="660" y="416" width="3.5" height="84" fill="#B4342C" />
+    <text x="678" y="444" font-size="15" font-weight="bold" fill="#B4342C">FY24 Q4 一次性尖峰拆解（所得税 14,874 ÷ 税前利润 29,610）</text>
+    <text font-size="14" fill="#1E293B" x="678" y="472"><tspan>常规税项 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#14213D">4,628M</tspan>（<tspan font-family="Consolas, monospace">15.63%</tspan>）+ 欧盟税项 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">10,246M</tspan>（<tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">+34.60 pct</tspan>）</tspan></text><text font-size="14" fill="#1E293B" x="678" y="492"><tspan>剔除后立即回归正常税带，证明 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#1D569C">+7.72%</tspan> 为内外沟通唯一可比净利增速。</tspan></text><rect x="693" y="549.9" width="62" height="44.1" fill="#1D569C" />
+    <text x="724" y="540" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">14.69%</text>
+    <text x="724" y="618" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">25Q1</text>
 
-    <!-- 25Q3: 16.40% -> h=31.0 -->
-    <rect x="953" y="571" width="64" height="31" rx="3" fill="#0071E3"/>
-    <text x="985" y="563" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">16.40%</text>
-    <text x="985" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">25Q3</text>
+    
+    <rect x="828" y="547.6" width="62" height="46.4" fill="#1D569C" />
+    <text x="859" y="538" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">15.46%</text>
+    <text x="859" y="618" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">25Q2</text>
 
-    <!-- 25Q4: 16.27% -> h=30.8 -->
-    <rect x="1091" y="571.2" width="64" height="30.8" rx="3" fill="#0071E3"/>
-    <text x="1123" y="563" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#1D1D1F" text-anchor="middle">16.27%</text>
-    <text x="1123" y="624" font-family="Consolas, monospace" font-size="14" fill="#6E6E73" text-anchor="middle">25Q4</text>
+    
+    <rect x="963" y="544.8" width="62" height="49.2" fill="#1D569C" />
+    <text x="994" y="535" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">16.40%</text>
+    <text x="994" y="618" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">25Q3</text>
+
+    
+    <rect x="1098" y="545.2" width="62" height="48.8" fill="#1D569C" />
+    <text x="1129" y="535" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">16.27%</text>
+    <text x="1129" y="618" font-size="14" font-weight="bold" font-family="Consolas, monospace" fill="#14213D" text-anchor="middle">25Q4</text>
   </g>
 
-  <!-- Page Footer -->
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="64 662 1152 32">
-    <line x1="64" y1="662" x2="1216" y2="662" stroke="#D2D2D7" stroke-width="1"/>
-    <text x="64" y="684" font-size="14" fill="#6E6E73">来源：apple_fy2025_quarterly.xlsx「来源与口径」特殊事项行 · ETR = 所得税费用 ÷ 税前利润（FY24 Q4: 14,874 ÷ 29,610）</text>
-    <text x="1216" y="684" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#6E6E73" text-anchor="end">10 / 12</text>
+  
+  <g id="tax-footer" data-pptx-role="footer" data-pptx-bounds="60 648 1160 44">
+    <line x1="60" y1="654" x2="1220" y2="654" stroke="#D8DEE6" stroke-width="1" />
+    <text x="60" y="678" font-size="13" fill="#5B6B7F">来源：「季度损益」与「来源与口径」sheet 特殊事项（FY25 Q4 报表非 GAAP 调节表披露欧盟一次性税项 10,246M）</text>
+    <text x="1220" y="678" font-size="13" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">10 / 12</text>
   </g>
 </svg>

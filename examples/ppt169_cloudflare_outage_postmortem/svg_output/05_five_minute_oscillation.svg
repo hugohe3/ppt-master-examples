@@ -1,61 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="18">
 
-  <!-- Native Slide Background (Dark Anchor #2) -->
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1220" />
-  <path id="bg-grid" data-pptx-role="decoration" d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.5" />
-  <rect id="left-rule" data-pptx-role="decoration" x="0" y="0" width="8" height="720" fill="#F38020" />
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
 
-  <!-- Page Header -->
-  <g id="page-header" data-pptx-bounds="48 26 896 94">
-    <text x="48" y="46" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="1.2" fill="#F38020">PART 2 · THE 5-MINUTE OSCILLATION TRAP</text>
-    <text x="48" y="82" font-size="32" font-weight="bold" fill="#F8FAFC">
-      A 5-Min Rollout Mimicked a Live Attack
-    </text>
-    <text x="48" y="110" font-size="18" fill="#CBD5E1">
-      Every 5 minutes, queries hit old or updated shards — alternating failure and recovery.
-    </text>
+  <g id="morph-rail" data-pptx-bounds="56 20 960 18">
+    <rect x="56" y="26" width="132" height="6" fill="#4A5568" />
+    <rect x="192" y="26" width="262" height="6" fill="#B4342C" />
+    <rect x="458" y="26" width="242" height="6" fill="#B7791F" />
+    <rect x="704" y="26" width="312" height="6" fill="#2E7D5B" />
   </g>
 
-  <!-- Morph Carrier: 5-Minute Cycle Badge (carries to P06; entrance_wheel target) -->
-  <g id="clock-cycle-badge" data-pptx-bounds="960 30 272 82">
-    <rect x="960" y="32" width="272" height="78" rx="8" fill="#131E32" stroke="#F38020" stroke-width="1.5" />
-    <g id="p05-cycle-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="circularArrow" data-pptx-frame="974 46 48 48" fill="#F38020" stroke="none">
-      <path d="M 977 70 A 21 21 0 0 1 1018.16 64.13 L 1021.02 64.13 L 1016 70 L 1009.02 64.13 L 1011.8 64.13 A 15 15 0 0 0 983 70 Z" />
-    </g>
-    <text x="1034" y="66" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#F38020">5-MIN CYCLE</text>
-    <text x="1034" y="92" font-family="Consolas, monospace" font-size="14" fill="#CBD5E1">ClickHouse Cron Push</text>
+  <g id="morph-cycle-badge" data-pptx-bounds="1034 16 190 26">
+    <rect x="1034" y="16" width="190" height="26" fill="#1C2630" />
+    <use data-icon="chunk-filled/arrows-rotate-clockwise" x="1044" y="22" width="14" height="14" fill="#FFFFFF" />
+    <text x="1066" y="33" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFFFFF">5-MIN SHARD CYCLE</text>
   </g>
 
-  <!-- Native Chart #2: Schematic Oscillation Curve (combo: area + lineMarker) -->
-  <g id="oscillation-schematic" data-pptx-bounds="48 134 796 362" data-pptx-replace-with="chart" data-pptx-fallback-sha256="810ee2028ac39974a245640dd6e227d5482849e7e38016378b56e6f6d2109da8">
+  <g id="p05-header" data-pptx-bounds="56 48 1168 106">
+    <text x="56" y="64" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#52606D">PART 02 · THE OSCILLATION TRAP</text>
+    <text x="56" y="98" font-size="32" font-weight="bold" fill="#1C2630">A 5-minute ClickHouse rollout cycle made an internal<tspan x="56" dy="38">config defect oscillate like a live attack</tspan></text>
+    <line x1="56" y1="148" x2="1224" y2="148" stroke="#D7DDE3" stroke-width="1" />
+  </g>
+
+  <g id="p05-chart-label" data-pptx-bounds="56 162 716 28">
+    <text x="56" y="180" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#52606D">SCHEMATIC 5XX ERROR ENVELOPE ACROSS PUBLISHED UTC CLOCK POINTS (RELATIVE STATE)</text>
+  </g>
+
+  <g id="oscillation-schematic" data-pptx-bounds="56 196 716 344" data-pptx-replace-with="chart" data-pptx-fallback-sha256="9b918091c1bebfb3cc5358535c26891695f1fe061e77061f49ff827a57ad18ff">
     <metadata type="application/json">
       {
         "name": "oscillation-schematic",
-        "x": 48,
-        "y": 134,
-        "width": 796,
-        "height": 362,
+        "x": 56,
+        "y": 196,
+        "width": 716,
+        "height": 344,
+        "plot_area": {"x": 104, "y": 222, "width": 648, "height": 270},
         "type": "combo",
-        "title": {
-          "text": "Schematic 5xx Oscillation Along Published UTC Clock (Scenario Shape Only)",
-          "font_size": 16,
-          "font_family": "Arial",
-          "color": "#F8FAFC"
-        },
-        "plot_area": {"x": 96, "y": 186, "width": 720, "height": 250},
-        "categories": [
-          "11:05", "11:28", "11:35", "11:45", "11:55", "12:10", "12:30",
-          "13:05", "13:37", "14:24", "14:30", "15:30", "17:06"
-        ],
+        "categories": ["11:05", "11:28", "11:35", "11:45", "11:55", "12:10", "12:30", "13:05", "13:37", "14:24", "14:30", "15:30", "17:06"],
         "plots": [
           {
             "type": "area",
             "grouping": "standard",
             "series": [
               {
-                "name": "Relative 5xx volume (schematic)",
+                "name": "Relative 5xx state fill",
                 "values": [2, 85, 18, 88, 22, 92, 95, 62, 65, 64, 14, 10, 2],
-                "fill_opacity": 0.22
+                "fill_opacity": 0.14
               }
             ]
           },
@@ -63,206 +52,154 @@
             "type": "line",
             "grouping": "standard",
             "line_style": "lineMarker",
-            "marker_size": 8,
+            "marker_size": 6,
             "series": [
               {
-                "name": "5xx state trajectory",
+                "name": "Relative 5xx state",
                 "values": [2, 85, 18, 88, 22, 92, 95, 62, 65, 64, 14, 10, 2],
-                "line_width": 3,
-                "point_colors": [
-                  "#64748B", "#E11D48", "#10B981", "#E11D48", "#10B981", "#E11D48", "#E11D48",
-                  "#D97706", "#F38020", "#E11D48", "#10B981", "#10B981", "#10B981"
-                ]
+                "line_width": 2.5
               }
             ]
           }
         ],
         "axes": {
           "category": {
-            "kind": "text",
             "position": "bottom",
-            "color": "#94A3B8",
-            "font_size": 12,
-            "font_family": "Consolas"
+            "visible": true,
+            "label_position": "next_to",
+            "major_gridlines": false,
+            "tick_marks": "none",
+            "color": "#52606D",
+            "font_family": "Consolas",
+            "font_size": 12
           },
           "value": {
-            "kind": "value",
             "position": "left",
+            "visible": true,
+            "label_position": "next_to",
             "minimum": 0,
             "maximum": 100,
             "major_unit": 25,
             "major_gridlines": true,
-            "label_position": "none",
-            "cross_between": "mid_category"
+            "tick_marks": "none",
+            "cross_between": "mid_category",
+            "color": "#52606D",
+            "font_family": "Consolas",
+            "font_size": 12
           }
         },
         "show_legend": false,
         "style": {
-          "chart_area_fill": "#101A2C",
-          "plot_area_fill": "none",
-          "text_color": "#94A3B8",
-          "axis_color": "#475569",
-          "grid_color": "#1E293B",
+          "colors": ["#B4342C", "#B4342C"],
+          "chart_area_fill": "#F7F8FA",
+          "plot_area_fill": "#FFFFFF",
+          "axis_color": "#9AA5B1",
+          "grid_color": "#E4E8EC",
+          "text_color": "#52606D",
           "font_family": "Consolas",
-          "colors": ["#E11D48", "#E11D48"]
+          "axis_font_size": 12
         }
       }
     </metadata>
-
-    <!-- Dark Radar Chart Panel -->
-    <rect x="48" y="134" width="796" height="362" rx="8" fill="#101A2C" stroke="#1E293B" stroke-width="1.5" />
-    <text x="68" y="164" font-size="16" font-weight="bold" fill="#F8FAFC">
-      Schematic 5xx Oscillation Along Published UTC Clock (Scenario Shape Only)
-    </text>
-
-    <g id="oscillation-schematic-chartArea" font-family="Consolas, monospace">
-      <!-- Horizontal Gridlines (y = 186, 248.5, 311, 373.5, 436) -->
-      <line id="oscillation-schematic-grid-100" x1="96" y1="186" x2="816" y2="186" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4" />
-      <line id="oscillation-schematic-grid-75" x1="96" y1="248.5" x2="816" y2="248.5" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4" />
-      <line id="oscillation-schematic-grid-50" x1="96" y1="311" x2="816" y2="311" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4" />
-      <line id="oscillation-schematic-grid-25" x1="96" y1="373.5" x2="816" y2="373.5" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4" />
-
-      <!-- Axes -->
-      <line id="oscillation-schematic-axis-y" x1="96" y1="186" x2="96" y2="436" stroke="#475569" stroke-width="1.5" />
-      <line id="oscillation-schematic-axis-x" x1="96" y1="436" x2="816" y2="436" stroke="#475569" stroke-width="1.5" />
-
-      <!-- X-Axis UTC Ticks (x = 96 + 60*i) -->
-      <g font-size="12" fill="#94A3B8" text-anchor="middle">
-        <text x="96" y="462">11:05</text>
-        <text x="156" y="462">11:28</text>
-        <text x="216" y="462">11:35</text>
-        <text x="276" y="462">11:45</text>
-        <text x="336" y="462">11:55</text>
-        <text x="396" y="462">12:10</text>
-        <text x="456" y="462">12:30</text>
-        <text x="516" y="462">13:05</text>
-        <text x="576" y="462">13:37</text>
-        <text x="636" y="462">14:24</text>
-        <text x="696" y="462">14:30</text>
-        <text x="756" y="462">15:30</text>
-        <text x="816" y="462">17:06</text>
+    <rect x="56" y="196" width="716" height="344" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="104" y="222" width="648" height="270" fill="#FFFFFF" />
+    <g id="oscillation-schematic-chartArea">
+      <line id="p05-grid-25" x1="104" y1="424.5" x2="752" y2="424.5" stroke="#E4E8EC" stroke-width="1" />
+      <line id="p05-grid-50" x1="104" y1="357" x2="752" y2="357" stroke="#E4E8EC" stroke-width="1" />
+      <line id="p05-grid-75" x1="104" y1="289.5" x2="752" y2="289.5" stroke="#E4E8EC" stroke-width="1" />
+      <line id="p05-grid-100" x1="104" y1="222" x2="752" y2="222" stroke="#E4E8EC" stroke-width="1" />
+      <line id="p05-axis-y" x1="104" y1="222" x2="104" y2="492" stroke="#9AA5B1" stroke-width="1.5" />
+      <line id="p05-axis-x" x1="104" y1="492" x2="752" y2="492" stroke="#9AA5B1" stroke-width="1.5" />
+      <!-- chart-plot-area: object=oscillation-schematic | 104,222,752,492 -->
+      <path d="M 104,492 L 104,486.6 L 158,262.5 L 212,443.4 L 266,254.4 L 320,432.6 L 374,243.6 L 428,235.5 L 482,324.6 L 536,316.5 L 590,319.2 L 644,454.2 L 698,465 L 752,486.6 L 752,492 Z" fill="#B4342C" fill-opacity="0.14" />
+      <path d="M 104,486.6 L 158,262.5 L 212,443.4 L 266,254.4 L 320,432.6 L 374,243.6 L 428,235.5 L 482,324.6 L 536,316.5 L 590,319.2 L 644,454.2 L 698,465 L 752,486.6" fill="none" stroke="#B4342C" stroke-width="2.5" />
+      <g fill="#B4342C">
+        <circle cx="104" cy="486.6" r="3" />
+        <circle cx="158" cy="262.5" r="3" />
+        <circle cx="212" cy="443.4" r="3" />
+        <circle cx="266" cy="254.4" r="3" />
+        <circle cx="320" cy="432.6" r="3" />
+        <circle cx="374" cy="243.6" r="3" />
+        <circle cx="428" cy="235.5" r="3" />
+        <circle cx="482" cy="324.6" r="3" />
+        <circle cx="536" cy="316.5" r="3" />
+        <circle cx="590" cy="319.2" r="3" />
+        <circle cx="644" cy="454.2" r="3" />
+        <circle cx="698" cy="465" r="3" />
+        <circle cx="752" cy="486.6" r="3" />
       </g>
-
-      <!-- chart-plot-area: object=oscillation-schematic | 96,186,816,436 -->
-      <!-- Exact Scale: X = 96 + 60*i; Y = 436 - 2.5*val -->
-      <!-- Area Fill -->
-      <path d="M 96 436 L 96 431 L 156 223.5 L 216 391 L 276 216 L 336 381 L 396 206 L 456 198.5 L 516 281 L 576 273.5 L 636 276 L 696 401 L 756 411 L 816 431 L 816 436 Z" fill="#E11D48" fill-opacity="0.22" />
-      <!-- Top Line -->
-      <path d="M 96 431 L 156 223.5 L 216 391 L 276 216 L 336 381 L 396 206 L 456 198.5 L 516 281 L 576 273.5 L 636 276 L 696 401 L 756 411 L 816 431" fill="none" stroke="#E11D48" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-      <!-- Point Markers -->
-      <circle cx="96" cy="431" r="4" fill="#64748B" />
-      <circle cx="156" cy="223.5" r="4" fill="#E11D48" />
-      <circle cx="216" cy="391" r="4" fill="#10B981" />
-      <circle cx="276" cy="216" r="4" fill="#E11D48" />
-      <circle cx="336" cy="381" r="4" fill="#10B981" />
-      <circle cx="396" cy="206" r="4" fill="#E11D48" />
-      <circle cx="456" cy="198.5" r="4" fill="#E11D48" />
-      <circle cx="516" cy="281" r="4" fill="#D97706" />
-      <circle cx="576" cy="273.5" r="4" fill="#F38020" />
-      <circle cx="636" cy="276" r="4" fill="#E11D48" />
-      <circle cx="696" cy="401" r="4" fill="#10B981" />
-      <circle cx="756" cy="411" r="4" fill="#10B981" />
-      <circle cx="816" cy="431" r="4" fill="#10B981" />
+      <g font-family="Consolas, monospace" font-size="12" fill="#52606D" text-anchor="end">
+        <text x="96" y="496">0</text>
+        <text x="96" y="428.5">25</text>
+        <text x="96" y="361">50</text>
+        <text x="96" y="293.5">75</text>
+        <text x="96" y="226">100</text>
+      </g>
+      <g font-family="Consolas, monospace" font-size="12" fill="#52606D" text-anchor="middle">
+        <text x="104" y="514">11:05</text>
+        <text x="158" y="514">11:28</text>
+        <text x="212" y="514">11:35</text>
+        <text x="266" y="514">11:45</text>
+        <text x="320" y="514">11:55</text>
+        <text x="374" y="514">12:10</text>
+        <text x="428" y="514">12:30</text>
+        <text x="482" y="514">13:05</text>
+        <text x="536" y="514">13:37</text>
+        <text x="590" y="514">14:24</text>
+        <text x="644" y="514">14:30</text>
+        <text x="698" y="514">15:30</text>
+        <text x="752" y="514">17:06</text>
+      </g>
     </g>
   </g>
 
-  <!-- Explicit Inline Scenario Disclaimer Banner -->
-  <g id="schematic-disclaimer" data-pptx-bounds="48 504 796 54">
-    <rect x="48" y="506" width="796" height="50" rx="6" fill="#1C1917" stroke="#D97706" stroke-width="1" />
-    <use data-icon="chunk-filled/triangle-exclamation" x="62" y="519" width="22" height="22" fill="#D97706" />
-    <text x="94" y="527" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FCD34D">
-      SCENARIO DATA · SCHEMATIC RECONSTRUCTION (NO PUBLISHED Y-AXIS SCALE)
-    </text>
-    <text x="94" y="546" font-size="13" fill="#CBD5E1">
-      Event timestamps are published UTC facts; wave height illustrates the stated 5-min good/bad alternation only.
-    </text>
+  <g id="p05-scenario-disclaimer" data-pptx-bounds="56 552 716 104">
+    <rect x="56" y="552" width="716" height="104" fill="#FDF8EE" stroke="#EAD7B3" stroke-width="1" />
+    <rect x="56" y="552" width="4" height="104" fill="#B7791F" />
+    <use data-icon="chunk-filled/triangle-exclamation" x="74" y="568" width="18" height="18" fill="#B7791F" />
+    <text x="100" y="582" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#8E5B10">DATA CLASS: SCENARIO DATA / SCHEMATIC RECONSTRUCTION</text>
+    <text x="74" y="604" font-size="15" fill="#1F2933"><tspan x="74" dy="0">Horizontal UTC ticks are published facts; vertical index values (0–100) are <tspan font-weight="bold" fill="#1C2630">schematic</tspan></tspan><tspan x="74" dy="20"><tspan font-weight="bold" fill="#1C2630">shape only</tspan> because Cloudflare published no numerical 5xx rate scale. Wave traces</tspan><tspan x="74" dy="20">oscillation → plateau → 13:05 KV bypass → 14:30 core restore → 17:06 tail clearing.</tspan></text>
   </g>
 
-  <!-- Right Column Top: 3-Shard ClickHouse Gradual Rollout Diagram -->
-  <g id="clickhouse-shards" data-pptx-bounds="864 134 368 262">
-    <rect x="864" y="134" width="368" height="260" rx="8" fill="#131E32" stroke="#1E293B" stroke-width="1.5" />
-    <use data-icon="simple-icons/clickhouse" x="884" y="150" width="24" height="24" fill="#FCD34D" />
-    <text x="918" y="168" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#F8FAFC">CLICKHOUSE CLUSTER ROLLOUT</text>
-    <text x="884" y="192" font-size="14" fill="#94A3B8">Permissions change rolled out gradually:</text>
-
-    <!-- 3 Native Office 'can' Database Cylinders -->
-    <g id="p05-shard-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="886 206 54 62" fill="#10B981" stroke="#34D399" stroke-width="1.5">
-      <path d="M 886 212.75 A 27 6.75 0 0 0 940 212.75 L 940 261.25 A 27 6.75 0 0 1 886 261.25 Z" stroke="none" />
-      <path d="M 886 212.75 A 27 6.75 0 0 1 940 212.75 A 27 6.75 0 0 1 886 212.75 Z" fill="#70D5B3" stroke="none" />
-      <path d="M 940 212.75 A 27 6.75 0 0 1 886 212.75 A 27 6.75 0 0 1 940 212.75 L 940 261.25 A 27 6.75 0 0 1 886 261.25 L 886 212.75" fill="none" />
-    </g>
-    <g id="p05-shard-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="960 206 54 62" fill="#E11D48" stroke="#FDA4AF" stroke-width="1.5">
-      <path d="M 960 212.75 A 27 6.75 0 0 0 1014 212.75 L 1014 261.25 A 27 6.75 0 0 1 960 261.25 Z" stroke="none" />
-      <path d="M 960 212.75 A 27 6.75 0 0 1 1014 212.75 A 27 6.75 0 0 1 960 212.75 Z" fill="#ED7791" stroke="none" />
-      <path d="M 1014 212.75 A 27 6.75 0 0 1 960 212.75 A 27 6.75 0 0 1 1014 212.75 L 1014 261.25 A 27 6.75 0 0 1 960 261.25 L 960 212.75" fill="none" />
-    </g>
-    <g id="p05-shard-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="1034 206 54 62" fill="#E11D48" stroke="#FDA4AF" stroke-width="1.5">
-      <path d="M 1034 212.75 A 27 6.75 0 0 0 1088 212.75 L 1088 261.25 A 27 6.75 0 0 1 1034 261.25 Z" stroke="none" />
-      <path d="M 1034 212.75 A 27 6.75 0 0 1 1088 212.75 A 27 6.75 0 0 1 1034 212.75 Z" fill="#ED7791" stroke="none" />
-      <path d="M 1088 212.75 A 27 6.75 0 0 1 1034 212.75 A 27 6.75 0 0 1 1088 212.75 L 1088 261.25 A 27 6.75 0 0 1 1034 261.25 L 1034 212.75" fill="none" />
-    </g>
-
-    <text x="913" y="286" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#34D399" text-anchor="middle">OLD</text>
-    <text x="987" y="286" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FDA4AF" text-anchor="middle">NEW</text>
-    <text x="1061" y="286" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FDA4AF" text-anchor="middle">NEW</text>
-
-    <text x="1108" y="232" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#34D399">Old shard:</text>
-    <text x="1108" y="250" font-size="13" fill="#CBD5E1">Good file</text>
-    <text x="1108" y="274" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#FDA4AF">New shard:</text>
-    <text x="1108" y="292" font-size="13" fill="#CBD5E1">Bad &gt;200</text>
-
-    <line x1="884" y1="306" x2="1212" y2="306" stroke="#1E293B" stroke-width="1" />
-    <text x="884" y="330" font-size="15" fill="#E2E8F0">
-      <tspan x="884" dy="0">Each 5-min run randomly pushed a good</tspan>
-      <tspan x="884" dy="22">or bad file globally — “very unusual</tspan>
-      <tspan x="884" dy="22">behavior for an internal error.”</tspan>
-    </text>
+  <g id="p05-shard-trigger" data-pptx-bounds="794 162 430 124">
+    <rect x="794" y="162" width="430" height="124" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="794" y="162" width="430" height="3" fill="#1C2630" />
+    <use data-icon="simple-icons/clickhouse" x="812" y="180" width="22" height="22" fill="#1C2630" />
+    <text x="844" y="196" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#1C2630">STEP 1 · 5-MINUTE CLICKHOUSE QUERY</text>
+    <text x="812" y="226" font-size="15" fill="#1F2933"><tspan x="812" dy="0">Every <tspan font-weight="bold" fill="#1C2630">5 minutes</tspan>, Bot Management regenerates its</tspan><tspan x="812" dy="21">feature file on a ClickHouse cluster receiving</tspan><tspan x="812" dy="21">gradual permissions updates across shards.</tspan></text>
   </g>
 
-  <!-- Cluster Propagation Pulse Bar (path_right target) -->
-  <g id="shard-pulse-token" data-pptx-bounds="864 404 368 42">
-    <rect x="864" y="406" width="368" height="38" rx="6" fill="#0F172A" stroke="#0EA5E9" stroke-width="1" />
-    <use data-icon="chunk-filled/bolt" x="878" y="415" width="20" height="20" fill="#0EA5E9" />
-    <text x="908" y="430" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#38BDF8">
-      QUERY → SHARD LOTTERY → GLOBAL EDGE PUSH
-    </text>
+  <g id="p05-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="997 294 24 22" fill="#4A5568" stroke="none">
+    <path d="M 997 305 L 1003 305 L 1003 294 L 1015 294 L 1015 305 L 1021 305 L 1009 316 Z" />
   </g>
 
-  <!-- Stabilized Failing Plateau Callout (emphasis_flash_bulb target) -->
-  <g id="stabilized-plateau-callout" data-pptx-bounds="864 454 368 106">
-    <g id="p05-plateau-callout" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="864 456 368 102" fill="#2A121D" stroke="#E11D48" stroke-width="1.5">
-      <path d="M 864 456 L 1215 456 L 1232 473 L 1232 558 L 864 558 Z" />
-    </g>
-    <text x="884" y="482" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FDA4AF">
-      CONVERGENCE · STABLE FAILING STATE
-    </text>
-    <text x="884" y="508" font-size="15" fill="#F8FAFC">
-      <tspan x="884" dy="0">Once every ClickHouse node received the</tspan>
-      <tspan x="884" dy="21">grant update, oscillation stopped and 5xx</tspan>
-      <tspan x="884" dy="21">locked solid until the 14:30 global fix.</tspan>
-    </text>
+  <g id="p05-shard-split" data-pptx-bounds="794 322 430 186">
+    <rect x="794" y="322" width="208" height="186" fill="#FFFFFF" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="794" y="322" width="208" height="4" fill="#2E7D5B" />
+    <use data-icon="chunk-filled/database" x="810" y="340" width="18" height="18" fill="#2E7D5B" />
+    <text x="836" y="354" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#2E7D5B">UN-UPDATED SHARD</text>
+    <text x="810" y="384" font-size="15" fill="#1F2933"><tspan x="810" dy="0">Sees <tspan font-family="Consolas, monospace" font-weight="bold">default</tspan> only</tspan><tspan x="810" dy="22">→ valid ~60-row file</tspan><tspan x="810" dy="22">propagates globally</tspan><tspan x="810" dy="26" font-weight="bold" fill="#2E7D5B">Brief network recovery</tspan></text>
+
+    <rect x="1016" y="322" width="208" height="186" fill="#FDF2F2" stroke="#EBCACA" stroke-width="1" />
+    <rect x="1016" y="322" width="208" height="4" fill="#B4342C" />
+    <use data-icon="chunk-filled/database" x="1032" y="340" width="18" height="18" fill="#B4342C" />
+    <text x="1058" y="354" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">UPDATED SHARD</text>
+    <text x="1032" y="384" font-size="15" fill="#1F2933"><tspan x="1032" dy="0">Sees <tspan font-family="Consolas, monospace" font-weight="bold">default + r0</tspan></tspan><tspan x="1032" dy="22">→ doubled &gt;200 file</tspan><tspan x="1032" dy="22">propagates globally</tspan><tspan x="1032" dy="26" font-weight="bold" fill="#B4342C">Global 5xx spike</tspan></text>
   </g>
 
-  <!-- Morph Carrier: UTC Severity Rail (carries into P06 Timeline!) -->
-  <g id="severity-rail" data-pptx-bounds="48 572 1184 82">
-    <rect x="48" y="574" width="1184" height="78" rx="8" fill="#131E32" stroke="#1E293B" stroke-width="1.5" />
-    <text x="68" y="600" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#94A3B8">
-      ACTIVE WINDOW ON TIMELINE · 11:28 OSCILLATION PHASE → 13:05 BYPASS
-    </text>
-    <rect x="68" y="614" width="73" height="12" rx="2" fill="#475569" />
-    <rect x="145" y="614" width="304" height="12" rx="2" fill="#E11D48" />
-    <rect x="453" y="614" width="265" height="12" rx="2" fill="#D97706" />
-    <rect x="722" y="614" width="490" height="12" rx="2" fill="#10B981" />
-    <rect x="145" y="610" width="304" height="20" rx="3" fill="none" stroke="#F8FAFC" stroke-width="2" />
-    <text x="145" y="644" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FDA4AF">11:28–13:05 OSCILLATION &amp; ATTACK HYPOTHESIS</text>
-    <text x="1212" y="644" font-family="Consolas, monospace" font-size="12" fill="#94A3B8" text-anchor="end">NEXT: FULL CHRONOLOGY 11:05 → 17:06 UTC</text>
+  <g id="p05-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="997 514 24 22" fill="#B4342C" stroke="none">
+    <path d="M 997 525 L 1003 525 L 1003 514 L 1015 514 L 1015 525 L 1021 525 L 1009 536 Z" />
   </g>
 
-  <!-- Footer -->
-  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 672 1184 34" fill="#94A3B8" font-size="12">
-    <text x="48" y="694">
-      Source: Cloudflare Blog (18 Nov 2025), “The outage” &amp; incident timeline · Chart Y-values are scenario/schematic only; no error-rate magnitude was published.
-    </text>
-    <text x="1232" y="694" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">05 / 12</text>
+  <g id="p05-shard-plateau" data-pptx-bounds="794 542 430 114">
+    <rect x="794" y="542" width="430" height="114" fill="#FDF2F2" stroke="#B4342C" stroke-width="1" />
+    <rect x="794" y="542" width="5" height="114" fill="#B4342C" />
+    <text x="814" y="566" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">CONVERGENCE · STABILIZED FAILING PLATEAU</text>
+    <text x="814" y="592" font-size="15" fill="#1F2933"><tspan x="814" dy="0">Once <tspan font-weight="bold" fill="#1C2630">every ClickHouse node</tspan> applied the update,</tspan><tspan x="814" dy="21">the 5-minute oscillation ceased and global 5xx</tspan><tspan x="814" dy="21">failures stabilized continuously until 14:30 UTC.</tspan></text>
+  </g>
+
+  <g id="p05-footer" data-pptx-role="footer" data-pptx-bounds="56 672 1168 28" fill="#52606D" font-size="12">
+    <text x="56" y="690">Cloudflare, “Cloudflare outage on November 18, 2025” — “The outage” section &amp; timeline table. Y-axis values are schematic (Scenario data).</text>
+    <text x="1224" y="690" font-family="Consolas, monospace" text-anchor="end">05 / 12</text>
   </g>
 </svg>

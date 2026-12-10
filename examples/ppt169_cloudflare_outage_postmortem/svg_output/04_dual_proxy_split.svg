@@ -1,156 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="18">
 
-  <!-- Native Slide Background -->
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6FA" />
-  <rect id="left-rule" data-pptx-role="decoration" x="0" y="0" width="8" height="720" fill="#0EA5E9" />
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
 
-  <!-- Page Header -->
-  <g id="page-header" data-pptx-bounds="48 28 1184 104">
-    <text x="48" y="48" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="1.2" fill="#0EA5E9">PART 1 · REQUEST PIPELINE &amp; DUAL PROXY GENERATIONS</text>
-    <text x="48" y="84" font-size="32" font-weight="bold" fill="#0F172A">
-      One Bad File Split Customers Into Loud 5xx and Silent Zero Scores
-    </text>
-    <text x="48" y="114" font-size="18" fill="#475569">
-      An unrelated migration onto the <tspan fill="#0F172A" font-weight="bold">FL2 Rust proxy</tspan> produced two sharply different failure signatures on the same bad config.
-    </text>
+  <g id="p04-header" data-pptx-bounds="56 32 1168 106">
+    <text x="56" y="48" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#52606D">PART 01 · DUAL-PROXY ARCHITECTURE ASYMMETRY</text>
+    <text x="56" y="82" font-size="32" font-weight="bold" fill="#1C2630">An unrelated proxy migration split one oversized file into<tspan x="56" dy="38">loud FL2 crashes and silent FL1 false positives</tspan></text>
+    <line x1="56" y1="134" x2="1224" y2="134" stroke="#D7DDE3" stroke-width="1" />
   </g>
 
-  <!-- Left Ingress Architecture Trunk -->
-  <g id="ingress-trunk" data-pptx-bounds="48 156 202 374">
-    <rect x="48" y="158" width="202" height="370" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-    <text x="149" y="176" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">EDGE INGRESS PATH</text>
+  <line id="p04-track-guide" data-pptx-role="decoration" x1="284" y1="157" x2="704" y2="157" stroke="#D7DDE3" stroke-width="1" stroke-dasharray="4,4" />
 
-    <g id="p04-edge-tls" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="flowChartTerminator" data-pptx-frame="62 184 174 58" fill="#0B1220" stroke="#0EA5E9" stroke-width="1.5">
-      <path d="M 89.99 184 L 208.01 184 A 27.99 29 0 0 1 208.01 242 L 89.99 242 A 27.99 29 0 0 1 89.99 184 Z" />
-    </g>
-    <text x="149" y="211" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#F8FAFC" text-anchor="middle">HTTP / TLS</text>
-    <text x="149" y="231" font-size="13" fill="#94A3B8" text-anchor="middle">Browser · API · Bot</text>
-
-    <line x1="149" y1="242" x2="149" y2="274" stroke="#0EA5E9" stroke-width="2" />
-
-    <!-- Bot Management Module Trigger Box -->
-    <rect x="62" y="274" width="174" height="122" rx="6" fill="#FFF7ED" stroke="#F38020" stroke-width="1.5" />
-    <use data-icon="chunk-filled/shield" x="135" y="286" width="28" height="28" fill="#F38020" />
-    <text x="149" y="334" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">BOT MANAGEMENT</text>
-    <text x="149" y="356" font-size="14" fill="#475569" text-anchor="middle">
-      <tspan x="149" dy="0">Loads ML feature file</tspan>
-      <tspan x="149" dy="20" font-family="Consolas, monospace" font-weight="bold" fill="#E11D48">&gt;200 rows pushed</tspan>
-    </text>
-
-    <line x1="149" y1="396" x2="149" y2="424" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4" />
-
-    <!-- Downstream Pingora Note -->
-    <rect x="62" y="424" width="174" height="86" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
-    <text x="149" y="450" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">PINGORA LAYER</text>
-    <text x="149" y="472" font-size="14" fill="#475569" text-anchor="middle">
-      <tspan x="149" dy="0">Cache lookup / origin</tspan>
-      <tspan x="149" dy="20">downstream of proxy</tspan>
-    </text>
+  <g id="p04-fault-packet" data-pptx-bounds="284 146 96 22">
+    <rect x="284" y="146" width="96" height="22" fill="#B4342C" />
+    <text x="332" y="161" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&gt;200 FILE</text>
   </g>
 
-  <!-- Fault Packet Travelling Into FL2 (path_right target) -->
-  <g id="fault-packet" data-pptx-bounds="254 202 98 76">
-    <g id="p04-packet-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="258 224 90 38" fill="#E11D48" stroke="none">
-      <path d="M 258 233.5 L 329 233.5 L 329 224 L 348 243 L 329 262 L 329 252.5 L 258 252.5 Z" />
-    </g>
-    <text x="298" y="218" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#E11D48" text-anchor="middle">&gt;200 CFG</text>
+  <g id="p04-fl2-expected" data-pptx-bounds="728 146 216 22">
+    <rect x="728" y="146" width="216" height="22" fill="#F1F4F7" stroke="#D7DDE3" stroke-width="1" />
+    <text x="836" y="161" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#4A5568" text-anchor="middle">EXPECTED: &lt;=200 CAP OK</text>
   </g>
 
-  <!-- Orthogonal Bent Connector Into Legacy FL1 -->
-  <g id="proxy-fork-fl1" data-pptx-bounds="254 338 100 130">
-    <g id="p04-fork-fl1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="258 342 92 102" fill="none" stroke="#D97706" stroke-width="3">
-      <path d="M 258 342 L 304 342 L 304 444 L 350 444" />
-    </g>
-    <text x="298" y="458" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B45309" text-anchor="middle">LEGACY</text>
+  <g id="p04-fl2-observed" data-pptx-bounds="998 146 226 22">
+    <rect x="998" y="146" width="226" height="22" fill="#FDF2F2" stroke="#B4342C" stroke-width="1" />
+    <text x="1111" y="161" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C" text-anchor="middle">OBSERVED: FL2 PANIC 5XX</text>
   </g>
 
-  <!-- Lane 1: FL2 New Rust Proxy Engine -->
-  <g id="proxy-fl2-lane" data-pptx-bounds="360 156 442 186">
-    <g id="p04-fl2-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="360 158 442 182" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.5">
-      <path d="M 390.33 158 L 771.67 158 L 802 188.33 L 802 340 L 802 340 L 360 340 L 360 340 L 360 188.33 Z" />
-    </g>
-    <use data-icon="simple-icons/rust" x="392" y="176" width="28" height="28" fill="#E11D48" />
-    <text x="430" y="196" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#E11D48">FL2 · NEW RUST PROXY ENGINE</text>
-    <line x1="382" y1="214" x2="780" y2="214" stroke="#E2E8F0" stroke-width="1" />
-    <text x="382" y="242" font-size="18" fill="#1E293B">
-      <tspan x="382" dy="0">Fixed <tspan font-family="Consolas, monospace" font-weight="bold" fill="#0F172A">200-feature</tspan> preallocation check</tspan>
-      <tspan x="382" dy="26">returned an unhandled <tspan font-family="Consolas, monospace" font-weight="bold" fill="#E11D48">Err</tspan> value.</tspan>
-      <tspan x="382" dy="26"><tspan font-family="Consolas, monospace" font-weight="bold">Result::unwrap()</tspan> panicked worker threads</tspan>
-      <tspan x="382" dy="26">on any bot-module-dependent traffic.</tspan>
-    </text>
+  <g id="p04-ingress" data-pptx-bounds="56 178 218 364">
+    <rect x="56" y="178" width="218" height="364" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="56" y="178" width="218" height="4" fill="#1C2630" />
+    <use data-icon="chunk-filled/globe" x="76" y="198" width="24" height="24" fill="#1C2630" />
+    <text x="108" y="215" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#52606D">EDGE INGRESS</text>
+    <text x="76" y="250" font-weight="bold" fill="#1C2630">HTTP &amp; TLS<tspan x="76" dy="22">Termination</tspan></text>
+    <text x="76" y="294" font-size="14" fill="#52606D">Browser · Mobile API<tspan x="76" dy="18">Automated requests</tspan></text>
+    <line x1="76" y1="330" x2="254" y2="330" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="72" y="348" width="186" height="176" fill="#FDF2F2" stroke="#B4342C" stroke-width="1.5" />
+    <use data-icon="chunk-filled/files" x="88" y="364" width="22" height="22" fill="#B4342C" />
+    <text x="116" y="380" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">SHARED CONFIG</text>
+    <text x="88" y="410" font-size="16" font-weight="bold" fill="#1C2630">Bot Management<tspan x="88" dy="20">Feature File</tspan></text>
+    <text x="88" y="460" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#B4342C">&gt;200 items</text>
+    <text x="88" y="486" font-size="14" fill="#52606D">Doubled from ~60;<tspan x="88" dy="18">pushed globally</tspan></text>
   </g>
 
-  <!-- FL2 Pre-Failure State (exit_dissolve target!) -->
-  <g id="fl2-pre-state" data-pptx-bounds="816 156 200 186">
-    <rect x="816" y="158" width="200" height="182" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4,4" />
-    <use data-icon="chunk-filled/circle-checkmark" x="900" y="178" width="32" height="32" fill="#10B981" />
-    <text x="916" y="232" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#047857" text-anchor="middle">PRE-11:28 STATE</text>
-    <text x="916" y="264" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="middle" text-decoration="line-through">HTTP 200 OK</text>
-    <text x="916" y="294" font-size="14" fill="#475569" text-anchor="middle">
-      <tspan x="916" dy="0">~60 ML features</tspan>
-      <tspan x="916" dy="20">within 200 cap</tspan>
-    </text>
+  <g id="p04-arrow-in-fl2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="284 253 44 24" fill="#B4342C" stroke="none">
+    <path d="M 284 259 L 316 259 L 316 253 L 328 265 L 316 277 L 316 271 L 284 271 Z" />
   </g>
 
-  <!-- FL2 Crash State (enters after fl2-pre-state exits!) -->
-  <g id="fl2-panic-badge" data-pptx-bounds="1030 156 202 186">
-    <rect x="1030" y="158" width="202" height="182" rx="8" fill="#0B1220" stroke="#E11D48" stroke-width="2" />
-    <use data-icon="chunk-filled/octagon-exclamation" x="1115" y="176" width="32" height="32" fill="#E11D48" />
-    <text x="1131" y="230" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FDA4AF" text-anchor="middle">LOUD FAILURE</text>
-    <text x="1131" y="266" font-family="Consolas, monospace" font-size="32" font-weight="bold" fill="#E11D48" text-anchor="middle">HTTP 5xx</text>
-    <text x="1131" y="294" font-size="14" fill="#CBD5E1" text-anchor="middle">
-      <tspan x="1131" dy="0">Core CDN, Workers KV,</tspan>
-      <tspan x="1131" dy="20">Access &amp; Turnstile fail</tspan>
-    </text>
+  <g id="p04-arrow-in-fl1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="284 443 44 24" fill="#B7791F" stroke="none">
+    <path d="M 284 449 L 316 449 L 316 443 L 328 455 L 316 467 L 316 461 L 284 461 Z" />
   </g>
 
-  <!-- Lane 2: FL1 Legacy Proxy Engine -->
-  <g id="proxy-fl1-lane" data-pptx-bounds="360 360 544 170">
-    <g id="p04-fl1-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="360 362 544 166" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5">
-      <path d="M 387.67 362 L 876.33 362 L 904 389.67 L 904 528 L 904 528 L 360 528 L 360 528 L 360 389.67 Z" />
-    </g>
-    <use data-icon="chunk-filled/server" x="392" y="380" width="26" height="26" fill="#D97706" />
-    <text x="428" y="399" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#B45309">FL1 · LEGACY CORE PROXY ENGINE</text>
-    <line x1="382" y1="416" x2="882" y2="416" stroke="#E2E8F0" stroke-width="1" />
-    <text x="382" y="438" font-size="18" fill="#1E293B">
-      <tspan x="382" dy="0">Did <tspan font-weight="bold" fill="#0F172A">not</tspan> crash or serve HTTP 5xx error pages, but</tspan>
-      <tspan x="382" dy="24">failed to generate ML bot scores cleanly. Every</tspan>
-      <tspan x="382" dy="24">request defaulted to score zero — triggering silent</tspan>
-      <tspan x="382" dy="24">blocks for customers with bot-blocking rules.</tspan>
-    </text>
+  <g id="p04-lane-fl2" data-pptx-bounds="338 178 606 174">
+    <rect x="338" y="178" width="606" height="174" fill="#FDF2F2" stroke="#EBCACA" stroke-width="1" />
+    <rect x="338" y="178" width="5" height="174" fill="#B4342C" />
+    <use data-icon="simple-icons/rust" x="362" y="196" width="24" height="24" fill="#1C2630" />
+    <text x="396" y="213" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#B4342C">FL2 · NEW RUST CORE PROXY (FRONTLINE 2)</text>
+    <text x="362" y="248" font-weight="bold" fill="#1C2630">Loud Failure: Unhandled Runtime Panic on &gt;200 Limit</text>
+    <text x="362" y="278" font-size="16" fill="#1F2933"><tspan x="362" dy="0">Loading the doubled feature file hit the 200-feature memory cap and</tspan><tspan x="362" dy="22">returned <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">Err</tspan>, calling <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">Result::unwrap()</tspan> and crashing worker threads.</tspan></text>
+    <text x="362" y="334" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">CASCADED TO: Core CDN · Workers KV gateway · Cloudflare Access · Turnstile</text>
   </g>
 
-  <!-- FL1 Silent Failure Metric Card (emphasis_bold_flash target!) -->
-  <g id="fl1-score-zero" data-pptx-bounds="918 360 314 170">
-    <rect x="918" y="362" width="314" height="166" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
-    <use data-icon="chunk-filled/triangle-exclamation" x="938" y="382" width="24" height="24" fill="#D97706" />
-    <text x="970" y="399" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#B45309">SILENT FALSE POSITIVES</text>
-    <text x="1075" y="458" font-family="Consolas, monospace" font-size="34" font-weight="bold" fill="#B45309" text-anchor="middle">bot_score = 0</text>
-    <text x="1075" y="492" font-size="15" fill="#78350F" text-anchor="middle">
-      <tspan x="1075" dy="0">No error page — legitimate traffic</tspan>
-      <tspan x="1075" dy="20">blocked by customer bot rules</tspan>
-    </text>
+  <g id="p04-lane-fl1" data-pptx-bounds="338 368 606 174">
+    <rect x="338" y="368" width="606" height="174" fill="#FDF8EE" stroke="#EAD7B3" stroke-width="1" />
+    <rect x="338" y="368" width="5" height="174" fill="#B7791F" />
+    <use data-icon="chunk-filled/server" x="362" y="386" width="24" height="24" fill="#8E5B10" />
+    <text x="396" y="403" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#8E5B10">FL1 · LEGACY CORE PROXY (PRIOR FRONTLINE)</text>
+    <text x="362" y="438" font-weight="bold" fill="#1C2630">Silent Failure: Zero 5xx Errors, All Traffic Scored Zero</text>
+    <text x="362" y="468" font-size="16" fill="#1F2933"><tspan x="362" dy="0">No HTTP 5xx error pages were returned, but bot scores failed to generate</tspan><tspan x="362" dy="22">and <tspan font-weight="bold" fill="#8E5B10">every request defaulted to bot_score = 0</tspan>, tripping bot-block rules.</tspan></text>
+    <text x="362" y="524" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#8E5B10">IMPACT PATTERN: Large false-positive blocks for customers using bot scores</text>
   </g>
 
-  <!-- Cohort 3: Unaffected Traffic & Bypass Leverage -->
-  <g id="unaffected-cohort" data-pptx-bounds="48 548 1184 116">
-    <rect x="48" y="550" width="1184" height="112" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="1.5" />
-    <rect x="48" y="550" width="6" height="112" rx="2" fill="#10B981" />
-    <use data-icon="chunk-filled/circle-minus" x="72" y="586" width="36" height="36" fill="#10B981" />
-    <text x="124" y="580" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="0.8" fill="#047857">
-      COHORT 3 · UNAFFECTED CUSTOMERS &amp; MITIGATION LEVERAGE (OBSERVED DISTINCTION)
-    </text>
-    <text x="124" y="610" font-size="18" fill="#1E293B">
-      <tspan x="124" dy="0">Customers on <tspan font-weight="bold" fill="#0F172A">legacy FL1</tspan> who did not reference bot scores in firewall rules experienced <tspan font-weight="bold" fill="#047857">zero impact</tspan>.</tspan>
-      <tspan x="124" dy="26">At <tspan font-family="Consolas, monospace" font-weight="bold" fill="#0F172A">13:05 UTC</tspan>, engineers leveraged this exact gap to fail Workers KV &amp; Access back to the prior proxy version.</tspan>
-    </text>
+  <g id="p04-arrow-out-fl2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="950 253 40 24" fill="#B4342C" stroke="none">
+    <path d="M 950 259 L 978 259 L 978 253 L 990 265 L 978 277 L 978 271 L 950 271 Z" />
   </g>
 
-  <!-- Footer -->
-  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 678 1184 32" fill="#475569" font-size="12">
-    <text x="48" y="698">
-      Source: Cloudflare Blog (18 Nov 2025), “How Cloudflare processes requests” &amp; FL/FL2 migration impact · Both failure modes observed directly in published account.
-    </text>
-    <text x="1232" y="698" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">04 / 12</text>
+  <g id="p04-arrow-out-fl1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="950 443 40 24" fill="#B7791F" stroke="none">
+    <path d="M 950 449 L 978 449 L 978 443 L 990 455 L 978 467 L 978 461 L 950 461 Z" />
+  </g>
+
+  <g id="p04-outcome-fl2" data-pptx-bounds="998 178 226 174">
+    <rect x="998" y="178" width="226" height="174" fill="#FFFFFF" stroke="#B4342C" stroke-width="1.5" />
+    <rect x="998" y="178" width="226" height="4" fill="#B4342C" />
+    <use data-icon="chunk-filled/circle-x" x="1016" y="198" width="22" height="22" fill="#B4342C" />
+    <text x="1046" y="214" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">OUTCOME · CRITICAL</text>
+    <text x="1016" y="256" font-family="Consolas, monospace" font-size="24" font-weight="bold" fill="#B4342C">HTTP 5xx</text>
+    <text x="1016" y="286" font-size="14" fill="#1F2933">Request fails at proxy;<tspan x="1016" dy="20">never reaches Pingora</tspan><tspan x="1016" dy="20">cache or origin server.</tspan></text>
+  </g>
+
+  <g id="p04-outcome-fl1" data-pptx-bounds="998 368 226 174">
+    <rect x="998" y="368" width="226" height="174" fill="#FFFFFF" stroke="#B7791F" stroke-width="1.5" />
+    <rect x="998" y="368" width="226" height="4" fill="#B7791F" />
+    <use data-icon="chunk-filled/triangle-exclamation" x="1016" y="388" width="22" height="22" fill="#B7791F" />
+    <text x="1046" y="404" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#8E5B10">OUTCOME · SILENT</text>
+    <text x="1016" y="446" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#8E5B10">bot_score = 0</text>
+    <text x="1016" y="476" font-size="14" fill="#1F2933">Traffic reaches Pingora,<tspan x="1016" dy="20">but bot-blocking rules</tspan><tspan x="1016" dy="20">emit false positives.</tspan></text>
+  </g>
+
+  <g id="p04-cohort-unaffected" data-pptx-bounds="56 560 1168 96">
+    <rect x="56" y="560" width="1168" height="96" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="56" y="560" width="5" height="96" fill="#2E7D5B" />
+    <use data-icon="chunk-filled/circle-checkmark" x="78" y="592" width="28" height="28" fill="#2E7D5B" />
+    <text x="122" y="586" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#2E7D5B">COHORT 03 · UNAFFECTED FL1 TRAFFIC &amp; OPERATIONAL LIFELINE</text>
+    <text x="122" y="612" font-size="16" fill="#1F2933"><tspan x="122" dy="0">Customers on FL1 who did <tspan font-weight="bold" fill="#1C2630">not</tspan> use bot scores in firewall rules observed <tspan font-weight="bold" fill="#2E7D5B">zero impact</tspan>. This observed</tspan><tspan x="122" dy="24">asymmetry enabled the <tspan font-weight="bold" fill="#1C2630">13:05 UTC bypass</tspan> routing Workers KV and Access back to the prior proxy version.</tspan></text>
+  </g>
+
+  <g id="p04-footer" data-pptx-role="footer" data-pptx-bounds="56 672 1168 28" fill="#52606D" font-size="12">
+    <text x="56" y="690">Cloudflare, “Cloudflare outage on November 18, 2025” — request path (HTTP/TLS → Frontline → Pingora) &amp; FL/FL2 migration paragraphs.</text>
+    <text x="1224" y="690" font-family="Consolas, monospace" text-anchor="end">04 / 12</text>
   </g>
 </svg>

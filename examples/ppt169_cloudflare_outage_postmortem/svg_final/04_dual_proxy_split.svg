@@ -1,169 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Arial, sans-serif" font-size="18">
 
-  
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F6FA" />
-  <rect id="left-rule" data-pptx-role="decoration" x="0" y="0" width="8" height="720" fill="#0EA5E9" />
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
 
-  
-  <g id="page-header" data-pptx-bounds="48 28 1184 104">
-    <text x="48" y="48" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="1.2" fill="#0EA5E9">PART 1 · REQUEST PIPELINE &amp; DUAL PROXY GENERATIONS</text>
-    <text x="48" y="84" font-size="32" font-weight="bold" fill="#0F172A">
-      One Bad File Split Customers Into Loud 5xx and Silent Zero Scores
-    </text>
-    <text x="48" y="114" font-size="18" fill="#475569">
-      An unrelated migration onto the <tspan fill="#0F172A" font-weight="bold">FL2 Rust proxy</tspan> produced two sharply different failure signatures on the same bad config.
-    </text>
+  <g id="p04-header" data-pptx-bounds="56 32 1168 106">
+    <text x="56" y="48" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#52606D">PART 01 · DUAL-PROXY ARCHITECTURE ASYMMETRY</text>
+    <text fill="#1C2630" font-size="32" font-weight="bold" x="56" y="82">An unrelated proxy migration split one oversized file into</text><text fill="#1C2630" font-size="32" font-weight="bold" x="56" y="120">loud FL2 crashes and silent FL1 false positives</text><line x1="56" y1="134" x2="1224" y2="134" stroke="#D7DDE3" stroke-width="1" />
   </g>
 
-  
-  <g id="ingress-trunk" data-pptx-bounds="48 156 202 374">
-    <rect x="48" y="158" width="202" height="370" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-    <text x="149" y="176" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#475569" text-anchor="middle">EDGE INGRESS PATH</text>
+  <line id="p04-track-guide" data-pptx-role="decoration" x1="284" y1="157" x2="704" y2="157" stroke="#D7DDE3" stroke-width="1" stroke-dasharray="4,4" />
 
-    <g id="p04-edge-tls" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="flowChartTerminator" data-pptx-frame="62 184 174 58" fill="#0B1220" stroke="#0EA5E9" stroke-width="1.5">
-      <path d="M 89.99 184 L 208.01 184 A 27.99 29 0 0 1 208.01 242 L 89.99 242 A 27.99 29 0 0 1 89.99 184 Z" />
-    </g>
-    <text x="149" y="211" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#F8FAFC" text-anchor="middle">HTTP / TLS</text>
-    <text x="149" y="231" font-size="13" fill="#94A3B8" text-anchor="middle">Browser · API · Bot</text>
-
-    <line x1="149" y1="242" x2="149" y2="274" stroke="#0EA5E9" stroke-width="2" />
-
-    
-    <rect x="62" y="274" width="174" height="122" rx="6" fill="#FFF7ED" stroke="#F38020" stroke-width="1.5" />
-    
-  <g transform="translate(135, 286) scale(1.75)" fill="#F38020">
-    <path d="M4.35009 13.3929L8 16L11.6499 13.3929C13.7523 11.8912 15 9.46667 15 6.88306V3L8 0L1 3V6.88306C1 9.46667 2.24773 11.8912 4.35009 13.3929Z" />
-  </g>
-    <text x="149" y="334" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">BOT MANAGEMENT</text>
-    <text fill="#475569" font-size="14" text-anchor="middle" x="149" y="356">
-      <tspan>Loads ML feature file</tspan>
-      </text><text fill="#475569" font-size="14" text-anchor="middle" x="149" y="376"><tspan font-family="Consolas, monospace" font-weight="bold" fill="#E11D48">&gt;200 rows pushed</tspan>
-    </text><line x1="149" y1="396" x2="149" y2="424" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4" />
-
-    
-    <rect x="62" y="424" width="174" height="86" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
-    <text x="149" y="450" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">PINGORA LAYER</text>
-    <text fill="#475569" font-size="14" text-anchor="middle" x="149" y="472">
-      <tspan>Cache lookup / origin</tspan>
-      </text><text fill="#475569" font-size="14" text-anchor="middle" x="149" y="492"><tspan>downstream of proxy</tspan>
-    </text></g>
-
-  
-  <g id="fault-packet" data-pptx-bounds="254 202 98 76">
-    <g id="p04-packet-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="258 224 90 38" fill="#E11D48" stroke="none">
-      <path d="M 258 233.5 L 329 233.5 L 329 224 L 348 243 L 329 262 L 329 252.5 L 258 252.5 Z" />
-    </g>
-    <text x="298" y="218" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#E11D48" text-anchor="middle">&gt;200 CFG</text>
+  <g id="p04-fault-packet" data-pptx-bounds="284 146 96 22">
+    <rect x="284" y="146" width="96" height="22" fill="#B4342C" />
+    <text x="332" y="161" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">&gt;200 FILE</text>
   </g>
 
-  
-  <g id="proxy-fork-fl1" data-pptx-bounds="254 338 100 130">
-    <g id="p04-fork-fl1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="258 342 92 102" fill="none" stroke="#D97706" stroke-width="3">
-      <path d="M 258 342 L 304 342 L 304 444 L 350 444" />
-    </g>
-    <text x="298" y="458" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B45309" text-anchor="middle">LEGACY</text>
+  <g id="p04-fl2-expected" data-pptx-bounds="728 146 216 22">
+    <rect x="728" y="146" width="216" height="22" fill="#F1F4F7" stroke="#D7DDE3" stroke-width="1" />
+    <text x="836" y="161" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#4A5568" text-anchor="middle">EXPECTED: &lt;=200 CAP OK</text>
   </g>
 
-  
-  <g id="proxy-fl2-lane" data-pptx-bounds="360 156 442 186">
-    <g id="p04-fl2-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="360 158 442 182" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.5">
-      <path d="M 390.33 158 L 771.67 158 L 802 188.33 L 802 340 L 802 340 L 360 340 L 360 340 L 360 188.33 Z" />
-    </g>
+  <g id="p04-fl2-observed" data-pptx-bounds="998 146 226 22">
+    <rect x="998" y="146" width="226" height="22" fill="#FDF2F2" stroke="#B4342C" stroke-width="1" />
+    <text x="1111" y="161" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C" text-anchor="middle">OBSERVED: FL2 PANIC 5XX</text>
+  </g>
+
+  <g id="p04-ingress" data-pptx-bounds="56 178 218 364">
+    <rect x="56" y="178" width="218" height="364" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="56" y="178" width="218" height="4" fill="#1C2630" />
     
-  <g transform="translate(392, 176) scale(1.16667)" fill="#E11D48">
+  <g transform="translate(76, 198) scale(1.5)" fill="#1C2630">
+    <path d="M1.51967 3.30803C0.748393 4.37143 0.232465 5.63209 0.0618896 7L15.9381 7C15.7675 5.63208 15.2516 4.37142 14.4803 3.30801C14.4387 3.3313 14.3965 3.3546 14.3538 3.3779C12.8684 4.1881 10.7045 5 7.99997 5C5.29547 5 3.13149 4.1881 1.64611 3.3779C1.60342 3.35461 1.56127 3.33131 1.51967 3.30803Z" />
+    <path d="M13.0562 1.80011C11.8114 2.42548 10.0975 3 7.99997 3C5.90247 3 4.18861 2.42549 2.94376 1.80013C4.32185 0.674887 6.08211 0 8 0C9.91787 0 11.6781 0.674881 13.0562 1.80011Z" />
+    <path d="M0.0618896 9C0.232466 10.3679 0.748398 11.6286 1.51968 12.692C1.56128 12.6687 1.60344 12.6454 1.64614 12.6221C3.13152 11.8119 5.2955 11 8 11C10.7045 11 12.8685 11.8119 14.3538 12.6221C14.3966 12.6454 14.4387 12.6687 14.4803 12.692C15.2516 11.6286 15.7675 10.3679 15.9381 9L0.0618896 9Z" />
+    <path d="M8 16C6.08212 16 4.32186 15.3251 2.94377 14.1999C4.18862 13.5745 5.90249 13 8 13C10.0975 13 11.8114 13.5745 13.0562 14.1999C11.6781 15.3251 9.91788 16 8 16Z" />
+  </g>
+    <text x="108" y="215" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#52606D">EDGE INGRESS</text>
+    <text fill="#1C2630" font-weight="bold" x="76" y="250">HTTP &amp; TLS</text><text fill="#1C2630" font-weight="bold" x="76" y="272">Termination</text><text fill="#52606D" font-size="14" x="76" y="294">Browser · Mobile API</text><text fill="#52606D" font-size="14" x="76" y="312">Automated requests</text><line x1="76" y1="330" x2="254" y2="330" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="72" y="348" width="186" height="176" fill="#FDF2F2" stroke="#B4342C" stroke-width="1.5" />
+    
+  <g transform="translate(88, 364) scale(1.375)" fill="#B4342C">
+    <path d="M11 0H5V12H15V4L11 0Z" />
+    <path d="M1 4V16H11V14H3V4H1Z" />
+  </g>
+    <text x="116" y="380" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">SHARED CONFIG</text>
+    <text fill="#1C2630" font-size="16" font-weight="bold" x="88" y="410">Bot Management</text><text fill="#1C2630" font-size="16" font-weight="bold" x="88" y="430">Feature File</text><text x="88" y="460" font-family="Consolas, monospace" font-size="20" font-weight="bold" fill="#B4342C">&gt;200 items</text>
+    <text fill="#52606D" font-size="14" x="88" y="486">Doubled from ~60;</text><text fill="#52606D" font-size="14" x="88" y="504">pushed globally</text></g>
+
+  <g id="p04-arrow-in-fl2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="284 253 44 24" fill="#B4342C" stroke="none">
+    <path d="M 284 259 L 316 259 L 316 253 L 328 265 L 316 277 L 316 271 L 284 271 Z" />
+  </g>
+
+  <g id="p04-arrow-in-fl1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="284 443 44 24" fill="#B7791F" stroke="none">
+    <path d="M 284 449 L 316 449 L 316 443 L 328 455 L 316 467 L 316 461 L 284 461 Z" />
+  </g>
+
+  <g id="p04-lane-fl2" data-pptx-bounds="338 178 606 174">
+    <rect x="338" y="178" width="606" height="174" fill="#FDF2F2" stroke="#EBCACA" stroke-width="1" />
+    <rect x="338" y="178" width="5" height="174" fill="#B4342C" />
+    
+  <g transform="translate(362, 196)" fill="#1C2630">
     <path d="M23.8346 11.7033l-1.0073-.6236a13.7268 13.7268 0 00-.0283-.2936l.8656-.8069a.3483.3483 0 00-.1154-.578l-1.1066-.414a8.4958 8.4958 0 00-.087-.2856l.6904-.9587a.3462.3462 0 00-.2257-.5446l-1.1663-.1894a9.3574 9.3574 0 00-.1407-.2622l.49-1.0761a.3437.3437 0 00-.0274-.3361.3486.3486 0 00-.3006-.154l-1.1845.0416a6.7444 6.7444 0 00-.1873-.2268l.2723-1.153a.3472.3472 0 00-.417-.4172l-1.1532.2724a14.0183 14.0183 0 00-.2278-.1873l.0415-1.1845a.3442.3442 0 00-.49-.328l-1.076.491c-.0872-.0476-.1742-.0952-.2623-.1407l-.1903-1.1673A.3483.3483 0 0016.256.955l-.9597.6905a8.4867 8.4867 0 00-.2855-.086l-.414-1.1066a.3483.3483 0 00-.5781-.1154l-.8069.8666a9.2936 9.2936 0 00-.2936-.0284L12.2946.1683a.3462.3462 0 00-.5892 0l-.6236 1.0073a13.7383 13.7383 0 00-.2936.0284L9.9803.3374a.3462.3462 0 00-.578.1154l-.4141 1.1065c-.0962.0274-.1903.0567-.2855.086L7.744.955a.3483.3483 0 00-.5447.2258L7.009 2.348a9.3574 9.3574 0 00-.2622.1407l-1.0762-.491a.3462.3462 0 00-.49.328l.0416 1.1845a7.9826 7.9826 0 00-.2278.1873L3.8413 3.425a.3472.3472 0 00-.4171.4171l.2713 1.1531c-.0628.075-.1255.1509-.1863.2268l-1.1845-.0415a.3462.3462 0 00-.328.49l.491 1.0761a9.167 9.167 0 00-.1407.2622l-1.1662.1894a.3483.3483 0 00-.2258.5446l.6904.9587a13.303 13.303 0 00-.087.2855l-1.1065.414a.3483.3483 0 00-.1155.5781l.8656.807a9.2936 9.2936 0 00-.0283.2935l-1.0073.6236a.3442.3442 0 000 .5892l1.0073.6236c.008.0982.0182.1964.0283.2936l-.8656.8079a.3462.3462 0 00.1155.578l1.1065.4141c.0273.0962.0567.1914.087.2855l-.6904.9587a.3452.3452 0 00.2268.5447l1.1662.1893c.0456.088.0922.1751.1408.2622l-.491 1.0762a.3462.3462 0 00.328.49l1.1834-.0415c.0618.0769.1235.1528.1873.2277l-.2713 1.1541a.3462.3462 0 00.4171.4161l1.153-.2713c.075.0638.151.1255.2279.1863l-.0415 1.1845a.3442.3442 0 00.49.327l1.0761-.49c.087.0486.1741.0951.2622.1407l.1903 1.1662a.3483.3483 0 00.5447.2268l.9587-.6904a9.299 9.299 0 00.2855.087l.414 1.1066a.3452.3452 0 00.5781.1154l.8079-.8656c.0972.0111.1954.0203.2936.0294l.6236 1.0073a.3472.3472 0 00.5892 0l.6236-1.0073c.0982-.0091.1964-.0183.2936-.0294l.8069.8656a.3483.3483 0 00.578-.1154l.4141-1.1066a8.4626 8.4626 0 00.2855-.087l.9587.6904a.3452.3452 0 00.5447-.2268l.1903-1.1662c.088-.0456.1751-.0931.2622-.1407l1.0762.49a.3472.3472 0 00.49-.327l-.0415-1.1845a6.7267 6.7267 0 00.2267-.1863l1.1531.2713a.3472.3472 0 00.4171-.416l-.2713-1.1542c.0628-.0749.1255-.1508.1863-.2278l1.1845.0415a.3442.3442 0 00.328-.49l-.49-1.076c.0475-.0872.0951-.1742.1407-.2623l1.1662-.1893a.3483.3483 0 00.2258-.5447l-.6904-.9587.087-.2855 1.1066-.414a.3462.3462 0 00.1154-.5781l-.8656-.8079c.0101-.0972.0202-.1954.0283-.2936l1.0073-.6236a.3442.3442 0 000-.5892zm-6.7413 8.3551a.7138.7138 0 01.2986-1.396.714.714 0 11-.2997 1.396zm-.3422-2.3142a.649.649 0 00-.7715.5l-.3573 1.6685c-1.1035.501-2.3285.7795-3.6193.7795a8.7368 8.7368 0 01-3.6951-.814l-.3574-1.6684a.648.648 0 00-.7714-.499l-1.473.3158a8.7216 8.7216 0 01-.7613-.898h7.1676c.081 0 .1356-.0141.1356-.088v-2.536c0-.074-.0536-.0881-.1356-.0881h-2.0966v-1.6077h2.2677c.2065 0 1.1065.0587 1.394 1.2088.0901.3533.2875 1.5044.4232 1.8729.1346.413.6833 1.2381 1.2685 1.2381h3.5716a.7492.7492 0 00.1296-.0131 8.7874 8.7874 0 01-.8119.9526zM6.8369 20.024a.714.714 0 11-.2997-1.396.714.714 0 01.2997 1.396zM4.1177 8.9972a.7137.7137 0 11-1.304.5791.7137.7137 0 011.304-.579zm-.8352 1.9813l1.5347-.6824a.65.65 0 00.33-.8585l-.3158-.7147h1.2432v5.6025H3.5669a8.7753 8.7753 0 01-.2834-3.348zm6.7343-.5437V8.7836h2.9601c.153 0 1.0792.1772 1.0792.8697 0 .575-.7107.7815-1.2948.7815zm10.7574 1.4862c0 .2187-.008.4363-.0243.651h-.9c-.09 0-.1265.0586-.1265.1477v.413c0 .973-.5487 1.1846-1.0296 1.2382-.4576.0517-.9648-.1913-1.0275-.4717-.2704-1.5186-.7198-1.8436-1.4305-2.4034.8817-.5599 1.799-1.386 1.799-2.4915 0-1.1936-.819-1.9458-1.3769-2.3153-.7825-.5163-1.6491-.6195-1.883-.6195H5.4682a8.7651 8.7651 0 014.907-2.7699l1.0974 1.151a.648.648 0 00.9182.0213l1.227-1.1743a8.7753 8.7753 0 016.0044 4.2762l-.8403 1.8982a.652.652 0 00.33.8585l1.6178.7188c.0283.2875.0425.577.0425.8717zm-9.3006-9.5993a.7128.7128 0 11.984 1.0316.7137.7137 0 01-.984-1.0316zm8.3389 6.71a.7107.7107 0 01.9395-.3625.7137.7137 0 11-.9405.3635z" />
   </g>
-    <text x="430" y="196" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#E11D48">FL2 · NEW RUST PROXY ENGINE</text>
-    <line x1="382" y1="214" x2="780" y2="214" stroke="#E2E8F0" stroke-width="1" />
-    <text fill="#1E293B" font-size="18" x="382" y="242">
-      <tspan>Fixed <tspan font-family="Consolas, monospace" font-weight="bold" fill="#0F172A">200-feature</tspan> preallocation check</tspan>
-      </text><text fill="#1E293B" font-size="18" x="382" y="268"><tspan>returned an unhandled <tspan font-family="Consolas, monospace" font-weight="bold" fill="#E11D48">Err</tspan> value.</tspan>
-      </text><text fill="#1E293B" font-size="18" x="382" y="294"><tspan><tspan font-family="Consolas, monospace" font-weight="bold">Result::unwrap()</tspan> panicked worker threads</tspan>
-      </text><text fill="#1E293B" font-size="18" x="382" y="320"><tspan>on any bot-module-dependent traffic.</tspan>
-    </text></g>
-
-  
-  <g id="fl2-pre-state" data-pptx-bounds="816 156 200 186">
-    <rect x="816" y="158" width="200" height="182" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4,4" />
-    
-  <g transform="translate(900, 178) scale(2)" fill="#10B981">
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM12.7071 5.70711L11.2929 4.29289L6.5 9.08579L4.70711 7.29289L3.29289 8.70711L6.5 11.9142L12.7071 5.70711Z" />
+    <text x="396" y="213" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#B4342C">FL2 · NEW RUST CORE PROXY (FRONTLINE 2)</text>
+    <text x="362" y="248" font-weight="bold" fill="#1C2630">Loud Failure: Unhandled Runtime Panic on &gt;200 Limit</text>
+    <text fill="#1F2933" font-size="16" x="362" y="278">Loading the doubled feature file hit the 200-feature memory cap and</text><text fill="#1F2933" font-size="16" x="362" y="300"><tspan>returned <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">Err</tspan>, calling <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B4342C">Result::unwrap()</tspan> and crashing worker threads.</tspan></text><text x="362" y="334" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">CASCADED TO: Core CDN · Workers KV gateway · Cloudflare Access · Turnstile</text>
   </g>
-    <text x="916" y="232" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#047857" text-anchor="middle">PRE-11:28 STATE</text>
-    <text x="916" y="264" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#0F172A" text-anchor="middle" text-decoration="line-through">HTTP 200 OK</text>
-    <text fill="#475569" font-size="14" text-anchor="middle" x="916" y="294">
-      <tspan>~60 ML features</tspan>
-      </text><text fill="#475569" font-size="14" text-anchor="middle" x="916" y="314"><tspan>within 200 cap</tspan>
-    </text></g>
 
-  
-  <g id="fl2-panic-badge" data-pptx-bounds="1030 156 202 186">
-    <rect x="1030" y="158" width="202" height="182" rx="8" fill="#0B1220" stroke="#E11D48" stroke-width="2" />
+  <g id="p04-lane-fl1" data-pptx-bounds="338 368 606 174">
+    <rect x="338" y="368" width="606" height="174" fill="#FDF8EE" stroke="#EAD7B3" stroke-width="1" />
+    <rect x="338" y="368" width="5" height="174" fill="#B7791F" />
     
-  <g transform="translate(1115, 176) scale(2)" fill="#E11D48">
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 11.25L4.75 16H11.25L16 11.25V4.75L11.25 0H4.75L0 4.75V11.25ZM7 3V9H9V3H7ZM7 11V13H9V11H7Z" />
-  </g>
-    <text x="1131" y="230" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FDA4AF" text-anchor="middle">LOUD FAILURE</text>
-    <text x="1131" y="266" font-family="Consolas, monospace" font-size="32" font-weight="bold" fill="#E11D48" text-anchor="middle">HTTP 5xx</text>
-    <text fill="#CBD5E1" font-size="14" text-anchor="middle" x="1131" y="294">
-      <tspan>Core CDN, Workers KV,</tspan>
-      </text><text fill="#CBD5E1" font-size="14" text-anchor="middle" x="1131" y="314"><tspan>Access &amp; Turnstile fail</tspan>
-    </text></g>
-
-  
-  <g id="proxy-fl1-lane" data-pptx-bounds="360 360 544 170">
-    <g id="p04-fl1-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="360 362 544 166" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5">
-      <path d="M 387.67 362 L 876.33 362 L 904 389.67 L 904 528 L 904 528 L 360 528 L 360 528 L 360 389.67 Z" />
-    </g>
-    
-  <g transform="translate(392, 380) scale(1.625)" fill="#D97706">
+  <g transform="translate(362, 386) scale(1.5)" fill="#8E5B10">
     <path fill-rule="evenodd" clip-rule="evenodd" d="M16 2H0V7H16V2ZM4 4.5C4 5.05228 3.55228 5.5 3 5.5C2.44772 5.5 2 5.05228 2 4.5C2 3.94772 2.44772 3.5 3 3.5C3.55228 3.5 4 3.94772 4 4.5Z" />
     <path fill-rule="evenodd" clip-rule="evenodd" d="M16 9H0V14H16V9ZM3 12.5C3.55228 12.5 4 12.0523 4 11.5C4 10.9477 3.55228 10.5 3 10.5C2.44772 10.5 2 10.9477 2 11.5C2 12.0523 2.44772 12.5 3 12.5Z" />
   </g>
-    <text x="428" y="399" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#B45309">FL1 · LEGACY CORE PROXY ENGINE</text>
-    <line x1="382" y1="416" x2="882" y2="416" stroke="#E2E8F0" stroke-width="1" />
-    <text fill="#1E293B" font-size="18" x="382" y="438">
-      <tspan>Did <tspan font-weight="bold" fill="#0F172A">not</tspan> crash or serve HTTP 5xx error pages, but</tspan>
-      </text><text fill="#1E293B" font-size="18" x="382" y="462"><tspan>failed to generate ML bot scores cleanly. Every</tspan>
-      </text><text fill="#1E293B" font-size="18" x="382" y="486"><tspan>request defaulted to score zero — triggering silent</tspan>
-      </text><text fill="#1E293B" font-size="18" x="382" y="510"><tspan>blocks for customers with bot-blocking rules.</tspan>
-    </text></g>
+    <text x="396" y="403" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#8E5B10">FL1 · LEGACY CORE PROXY (PRIOR FRONTLINE)</text>
+    <text x="362" y="438" font-weight="bold" fill="#1C2630">Silent Failure: Zero 5xx Errors, All Traffic Scored Zero</text>
+    <text fill="#1F2933" font-size="16" x="362" y="468">No HTTP 5xx error pages were returned, but bot scores failed to generate</text><text fill="#1F2933" font-size="16" x="362" y="490"><tspan>and <tspan font-weight="bold" fill="#8E5B10">every request defaulted to bot_score = 0</tspan>, tripping bot-block rules.</tspan></text><text x="362" y="524" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#8E5B10">IMPACT PATTERN: Large false-positive blocks for customers using bot scores</text>
+  </g>
 
-  
-  <g id="fl1-score-zero" data-pptx-bounds="918 360 314 170">
-    <rect x="918" y="362" width="314" height="166" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2" />
+  <g id="p04-arrow-out-fl2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="950 253 40 24" fill="#B4342C" stroke="none">
+    <path d="M 950 259 L 978 259 L 978 253 L 990 265 L 978 277 L 978 271 L 950 271 Z" />
+  </g>
+
+  <g id="p04-arrow-out-fl1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="950 443 40 24" fill="#B7791F" stroke="none">
+    <path d="M 950 449 L 978 449 L 978 443 L 990 455 L 978 467 L 978 461 L 950 461 Z" />
+  </g>
+
+  <g id="p04-outcome-fl2" data-pptx-bounds="998 178 226 174">
+    <rect x="998" y="178" width="226" height="174" fill="#FFFFFF" stroke="#B4342C" stroke-width="1.5" />
+    <rect x="998" y="178" width="226" height="4" fill="#B4342C" />
     
-  <g transform="translate(938, 382) scale(1.5)" fill="#D97706">
+  <g transform="translate(1016, 198) scale(1.375)" fill="#B4342C">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM4.29289 5.70711L6.58579 8L4.29289 10.2929L5.70711 11.7071L8 9.41421L10.2929 11.7071L11.7071 10.2929L9.41421 8L11.7071 5.70711L10.2929 4.29289L8 6.58579L5.70711 4.29289L4.29289 5.70711Z" />
+  </g>
+    <text x="1046" y="214" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#B4342C">OUTCOME · CRITICAL</text>
+    <text x="1016" y="256" font-family="Consolas, monospace" font-size="24" font-weight="bold" fill="#B4342C">HTTP 5xx</text>
+    <text fill="#1F2933" font-size="14" x="1016" y="286">Request fails at proxy;</text><text fill="#1F2933" font-size="14" x="1016" y="306">never reaches Pingora</text><text fill="#1F2933" font-size="14" x="1016" y="326">cache or origin server.</text></g>
+
+  <g id="p04-outcome-fl1" data-pptx-bounds="998 368 226 174">
+    <rect x="998" y="368" width="226" height="174" fill="#FFFFFF" stroke="#B7791F" stroke-width="1.5" />
+    <rect x="998" y="368" width="226" height="4" fill="#B7791F" />
+    
+  <g transform="translate(1016, 388) scale(1.375)" fill="#B7791F">
     <path fill-rule="evenodd" clip-rule="evenodd" d="M16 15H0V12L7 0H9L16 12V15ZM7 4H9V9H7V4ZM7 11H9V13H7V11Z" />
   </g>
-    <text x="970" y="399" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#B45309">SILENT FALSE POSITIVES</text>
-    <text x="1075" y="458" font-family="Consolas, monospace" font-size="34" font-weight="bold" fill="#B45309" text-anchor="middle">bot_score = 0</text>
-    <text fill="#78350F" font-size="15" text-anchor="middle" x="1075" y="492">
-      <tspan>No error page — legitimate traffic</tspan>
-      </text><text fill="#78350F" font-size="15" text-anchor="middle" x="1075" y="512"><tspan>blocked by customer bot rules</tspan>
-    </text></g>
+    <text x="1046" y="404" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#8E5B10">OUTCOME · SILENT</text>
+    <text x="1016" y="446" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#8E5B10">bot_score = 0</text>
+    <text fill="#1F2933" font-size="14" x="1016" y="476">Traffic reaches Pingora,</text><text fill="#1F2933" font-size="14" x="1016" y="496">but bot-blocking rules</text><text fill="#1F2933" font-size="14" x="1016" y="516">emit false positives.</text></g>
 
-  
-  <g id="unaffected-cohort" data-pptx-bounds="48 548 1184 116">
-    <rect x="48" y="550" width="1184" height="112" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="1.5" />
-    <rect x="48" y="550" width="6" height="112" rx="2" fill="#10B981" />
+  <g id="p04-cohort-unaffected" data-pptx-bounds="56 560 1168 96">
+    <rect x="56" y="560" width="1168" height="96" fill="#F7F8FA" stroke="#D7DDE3" stroke-width="1" />
+    <rect x="56" y="560" width="5" height="96" fill="#2E7D5B" />
     
-  <g transform="translate(72, 586) scale(2.25)" fill="#10B981">
-    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM12 9V7L4 7V9H12Z" />
+  <g transform="translate(78, 592) scale(1.75)" fill="#2E7D5B">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16ZM12.7071 5.70711L11.2929 4.29289L6.5 9.08579L4.70711 7.29289L3.29289 8.70711L6.5 11.9142L12.7071 5.70711Z" />
   </g>
-    <text x="124" y="580" font-family="Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="0.8" fill="#047857">
-      COHORT 3 · UNAFFECTED CUSTOMERS &amp; MITIGATION LEVERAGE (OBSERVED DISTINCTION)
-    </text>
-    <text fill="#1E293B" font-size="18" x="124" y="610">
-      <tspan>Customers on <tspan font-weight="bold" fill="#0F172A">legacy FL1</tspan> who did not reference bot scores in firewall rules experienced <tspan font-weight="bold" fill="#047857">zero impact</tspan>.</tspan>
-      </text><text fill="#1E293B" font-size="18" x="124" y="636"><tspan>At <tspan font-family="Consolas, monospace" font-weight="bold" fill="#0F172A">13:05 UTC</tspan>, engineers leveraged this exact gap to fail Workers KV &amp; Access back to the prior proxy version.</tspan>
-    </text></g>
+    <text x="122" y="586" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#2E7D5B">COHORT 03 · UNAFFECTED FL1 TRAFFIC &amp; OPERATIONAL LIFELINE</text>
+    <text fill="#1F2933" font-size="16" x="122" y="612"><tspan>Customers on FL1 who did <tspan font-weight="bold" fill="#1C2630">not</tspan> use bot scores in firewall rules observed <tspan font-weight="bold" fill="#2E7D5B">zero impact</tspan>. This observed</tspan></text><text fill="#1F2933" font-size="16" x="122" y="636"><tspan>asymmetry enabled the <tspan font-weight="bold" fill="#1C2630">13:05 UTC bypass</tspan> routing Workers KV and Access back to the prior proxy version.</tspan></text></g>
 
-  
-  <g id="footer-source" data-pptx-role="footer" data-pptx-bounds="48 678 1184 32" fill="#475569" font-size="12">
-    <text x="48" y="698">
-      Source: Cloudflare Blog (18 Nov 2025), “How Cloudflare processes requests” &amp; FL/FL2 migration impact · Both failure modes observed directly in published account.
-    </text>
-    <text x="1232" y="698" font-family="Consolas, monospace" font-weight="bold" text-anchor="end">04 / 12</text>
+  <g id="p04-footer" data-pptx-role="footer" data-pptx-bounds="56 672 1168 28" fill="#52606D" font-size="12">
+    <text x="56" y="690">Cloudflare, “Cloudflare outage on November 18, 2025” — request path (HTTP/TLS → Frontline → Pingora) &amp; FL/FL2 migration paragraphs.</text>
+    <text x="1224" y="690" font-family="Consolas, monospace" text-anchor="end">04 / 12</text>
   </g>
 </svg>

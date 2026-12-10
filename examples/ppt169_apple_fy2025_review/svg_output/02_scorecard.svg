@@ -1,293 +1,261 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
      data-pptx-page-role="content"
-     font-family="Microsoft YaHei, Arial, sans-serif">
-  <defs>
-    <linearGradient id="topRailLight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0071E3"/>
-      <stop offset="65%" stop-color="#2997FF"/>
-      <stop offset="100%" stop-color="#16A34A"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Native Slide Background -->
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F5F7"/>
-
-  <!-- Morph Target 1 (from P01): Titanium Top Rail -->
-  <g id="morph-top-rail" data-pptx-bounds="64 32 1152 28">
-    <rect x="64" y="32" width="1152" height="3" fill="url(#topRailLight)"/>
-    <text x="64" y="54" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#0071E3" letter-spacing="1">PART 01 · FULL-YEAR SCORECARD</text>
-    <text x="1216" y="54" font-size="14" fill="#6E6E73" text-anchor="end">比较基准：FY2024 上年同期 · 单位：百万美元（EPS 为美元）</text>
-  </g>
+     font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
 
   <!-- Page Header -->
-  <g id="page-header" data-pptx-bounds="64 68 1152 76">
-    <text x="64" y="106" font-size="34" font-weight="bold" fill="#1D1D1F">全年九项核心指标全面改善，议题不在总量而在结构</text>
-    <text x="64" y="136" font-size="18" fill="#6E6E73">九项经营指标同比全正，但服务增速、净利润基数与研发投入三项呈现显著结构差异</text>
+  <g id="scorecard-header" data-pptx-bounds="60 44 820 112">
+    <text x="60" y="82" font-size="34" font-weight="bold" fill="#14213D">九项核心指标全部改善<tspan x="60" dy="44">问题不在总量而在结构</tspan></text>
   </g>
 
-  <!-- Native Semantic Table: annual-scorecard (ppt-master.semantic-table.v2) -->
-  <g id="annual-scorecard" data-pptx-bounds="64 156 784 484" data-pptx-replace-with="table" data-pptx-fallback-sha256="d6f5afd772c3b3953afa37ab75680f322f86f267ba6d4791c02afb40734910bd">
+  <!-- Right-Aligned Hero KPI (Morph Partner of cover-kpi-revenue; Strictly Inside x=1220) -->
+  <g id="scorecard-hero-revenue" data-pptx-bounds="900 44 320 112" text-anchor="end">
+    <text x="1220" y="66" font-size="15" fill="#5B6B7F">净销售额合计（百万美元）</text>
+    <text x="1220" y="114" font-size="46" font-weight="bold" font-family="Consolas, monospace" fill="#14213D">416,161</text>
+    <text x="1220" y="144" font-size="17" font-weight="bold" fill="#1E7E53">▲ 同比 +6.43%</text>
+  </g>
+
+  <!-- Primary Deep-Slate Ledger Rule (Morph Partner of cover-ledger-rule) -->
+  <g id="scorecard-ledger-rule" data-pptx-bounds="60 166 1160 8">
+    <rect x="60" y="169" width="1160" height="2" fill="#14213D"/>
+  </g>
+
+  <!-- Nine-KPI Native Semantic Ledger Table -->
+  <g id="scorecard-table" data-pptx-bounds="60 190 784 442" data-pptx-replace-with="table" data-pptx-fallback-sha256="13aedb2cc99476ebc6633f3bffeb4b4eb2e41103bb1c68eb5480087a843318f6">
     <metadata type="application/json">
       {
         "schema": "ppt-master.semantic-table.v2",
-        "name": "annual-scorecard",
-        "x": 64,
-        "y": 156,
+        "name": "scorecard-table",
+        "x": 60,
+        "y": 190,
         "width": 784,
-        "height": 484,
-        "column_widths": [244, 145, 145, 135, 115],
-        "row_heights": [44, 49, 49, 49, 49, 49, 49, 49, 49, 48],
+        "height": 442,
         "header_rows": 1,
+        "column_widths": [234, 142, 142, 134, 132],
+        "row_heights": [46, 44, 44, 44, 44, 44, 44, 44, 44, 44],
         "style": {
-          "font_family": "Microsoft YaHei, Arial, sans-serif",
-          "font_size": 16,
+          "font_family": "Microsoft YaHei",
+          "font_size": 17,
           "header_font_size": 16,
-          "header_fill": "#1D1D1F",
-          "header_text": "#F5F5F7",
+          "header_fill": "#14213D",
+          "header_text": "#FFFFFF",
           "body_fill": "#FFFFFF",
-          "body_text": "#1D1D1F",
+          "body_text": "#1E293B",
           "band_row": true,
-          "band_fill": "#F9FAFB",
+          "band_fill": "#F7F9FC",
           "valign": "middle",
-          "padding": 8
+          "padding": {"left": 14, "right": 14, "top": 6, "bottom": 6}
         },
         "defaults": {
           "cell": {
             "borders": {
               "top": {"style": "none"},
-              "bottom": {"style": "solid", "color": "#D2D2D7", "width": 1},
               "left": {"style": "none"},
-              "right": {"style": "none"}
+              "right": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#E8EDF3", "width": 1}
             }
           }
         },
         "columns": [
-          {"text": "指标项目（百万美元）", "align": "l", "bold": true, "color": "#F5F5F7"},
-          {"text": "FY2025", "align": "r", "bold": true, "color": "#F5F5F7"},
-          {"text": "FY2024", "align": "r", "bold": true, "color": "#F5F5F7"},
-          {"text": "同比变化", "align": "r", "bold": true, "color": "#F5F5F7"},
-          {"text": "变化率", "align": "r", "bold": true, "color": "#F5F5F7"}
+          {"text": "项目（百万美元）", "align": "l", "bold": true, "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "none"}}},
+          {"text": "FY2025", "align": "r", "bold": true, "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "none"}}},
+          {"text": "FY2024", "align": "r", "bold": true, "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "none"}}},
+          {"text": "变化", "align": "r", "bold": true, "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "none"}}},
+          {"text": "变化率", "align": "r", "bold": true, "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "none"}}}
         ],
         "rows": [
           [
-            {"text": "净销售额合计", "align": "l", "bold": true, "fill": "#EFF6FF", "color": "#1D1D1F"},
-            {"text": "416,161", "align": "r", "bold": true, "fill": "#EFF6FF", "color": "#1D1D1F"},
-            {"text": "391,035", "align": "r", "fill": "#EFF6FF", "color": "#6E6E73"},
-            {"text": "+25,126", "align": "r", "bold": true, "fill": "#EFF6FF", "color": "#0071E3"},
-            {"text": "+6.43%", "align": "r", "bold": true, "fill": "#EFF6FF", "color": "#0071E3"}
+            {"text": "净销售额合计", "align": "l", "bold": true, "color": "#14213D"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "416,161", "font_family": "Consolas", "bold": true, "color": "#14213D"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "391,035", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+25,126", "font_family": "Consolas", "bold": true, "color": "#1E7E53"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+6.43%", "font_family": "Consolas", "bold": true, "color": "#1E7E53"}]}]}
           ],
           [
-            {"text": "产品净销售额", "align": "l", "color": "#1D1D1F"},
-            {"text": "307,003", "align": "r", "color": "#1D1D1F"},
-            {"text": "294,866", "align": "r", "color": "#6E6E73"},
-            {"text": "+12,137", "align": "r", "color": "#1D1D1F"},
-            {"text": "+4.12%", "align": "r", "color": "#1D1D1F"}
+            {"text": "产品净销售额", "align": "l"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "307,003", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "294,866", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+12,137", "font_family": "Consolas", "color": "#1E7E53"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+4.12%", "font_family": "Consolas", "color": "#1E7E53"}]}]}
           ],
           [
-            {"text": "服务净销售额", "align": "l", "bold": true, "fill": "#F0FDF4", "color": "#1D1D1F"},
-            {"text": "109,158", "align": "r", "bold": true, "fill": "#F0FDF4", "color": "#1D1D1F"},
-            {"text": "96,169", "align": "r", "fill": "#F0FDF4", "color": "#6E6E73"},
-            {"text": "+12,989", "align": "r", "bold": true, "fill": "#F0FDF4", "color": "#15803D"},
-            {"text": "+13.51%", "align": "r", "bold": true, "fill": "#F0FDF4", "color": "#15803D"}
+            {"text": "服务净销售额", "align": "l", "bold": true, "color": "#1D569C"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "109,158", "font_family": "Consolas", "bold": true, "color": "#1D569C"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "96,169", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+12,989", "font_family": "Consolas", "bold": true, "color": "#1D569C"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+13.51%", "font_family": "Consolas", "bold": true, "color": "#1D569C"}]}]}
           ],
           [
-            {"text": "毛利", "align": "l", "bold": true, "color": "#1D1D1F"},
-            {"text": "195,201", "align": "r", "bold": true, "color": "#1D1D1F"},
-            {"text": "180,683", "align": "r", "color": "#6E6E73"},
-            {"text": "+14,518", "align": "r", "bold": true, "color": "#15803D"},
-            {"text": "+8.04%", "align": "r", "bold": true, "color": "#15803D"}
+            {"text": "毛利", "align": "l"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "195,201", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "180,683", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+14,518", "font_family": "Consolas", "color": "#1E7E53"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+8.04%", "font_family": "Consolas", "color": "#1E7E53"}]}]}
           ],
           [
-            {"text": "研发费用 (R&amp;D)", "align": "l", "color": "#1D1D1F"},
-            {"text": "34,550", "align": "r", "color": "#1D1D1F"},
-            {"text": "31,370", "align": "r", "color": "#6E6E73"},
-            {"text": "+3,180", "align": "r", "bold": true, "color": "#B45309"},
-            {"text": "+10.14%", "align": "r", "bold": true, "color": "#B45309"}
+            {"text": "研发费用", "align": "l"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "34,550", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "31,370", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+3,180", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+10.14%", "font_family": "Consolas", "color": "#1E293B"}]}]}
           ],
           [
-            {"text": "销售及管理费用 (SG&amp;A)", "align": "l", "color": "#1D1D1F"},
-            {"text": "27,601", "align": "r", "color": "#1D1D1F"},
-            {"text": "26,097", "align": "r", "color": "#6E6E73"},
-            {"text": "+1,504", "align": "r", "color": "#1D1D1F"},
-            {"text": "+5.76%", "align": "r", "color": "#15803D"}
+            {"text": "销售及管理费用", "align": "l"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "27,601", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "26,097", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+1,504", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+5.76%", "font_family": "Consolas", "color": "#1E7E53"}]}]}
           ],
           [
-            {"text": "营业利润", "align": "l", "bold": true, "color": "#1D1D1F"},
-            {"text": "133,050", "align": "r", "bold": true, "color": "#1D1D1F"},
-            {"text": "123,216", "align": "r", "color": "#6E6E73"},
-            {"text": "+9,834", "align": "r", "bold": true, "color": "#15803D"},
-            {"text": "+7.98%", "align": "r", "bold": true, "color": "#15803D"}
+            {"text": "营业利润", "align": "l", "bold": true, "color": "#14213D"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "133,050", "font_family": "Consolas", "bold": true, "color": "#14213D"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "123,216", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+9,834", "font_family": "Consolas", "bold": true, "color": "#1E7E53"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+7.98%", "font_family": "Consolas", "bold": true, "color": "#1E7E53"}]}]}
           ],
           [
-            {"text": "净利润（报告口径）", "align": "l", "bold": true, "fill": "#FEF2F2", "color": "#1D1D1F"},
-            {"text": "112,010", "align": "r", "bold": true, "fill": "#FEF2F2", "color": "#1D1D1F"},
-            {"text": "93,736", "align": "r", "fill": "#FEF2F2", "color": "#6E6E73"},
-            {"text": "+18,274", "align": "r", "bold": true, "fill": "#FEF2F2", "color": "#DC2626"},
-            {"text": "+19.50%", "align": "r", "bold": true, "fill": "#FEF2F2", "color": "#DC2626"}
+            {"text": "净利润", "align": "l", "bold": true, "color": "#9A6700"},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "112,010", "font_family": "Consolas", "bold": true, "color": "#14213D"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "93,736", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+18,274", "font_family": "Consolas", "bold": true, "color": "#9A6700"}]}]},
+            {"align": "r", "paragraphs": [{"align": "r", "runs": [{"text": "+19.50%", "font_family": "Consolas", "bold": true, "color": "#9A6700"}]}]}
           ],
           [
-            {"text": "稀释每股收益（美元）", "align": "l", "bold": true, "color": "#1D1D1F"},
-            {"text": "$7.46", "align": "r", "bold": true, "color": "#1D1D1F"},
-            {"text": "$6.08", "align": "r", "color": "#6E6E73"},
-            {"text": "+$1.38", "align": "r", "bold": true, "color": "#15803D"},
-            {"text": "+22.70%", "align": "r", "bold": true, "color": "#15803D"}
+            {"text": "稀释每股收益(美元)", "align": "l", "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "solid", "color": "#14213D", "width": 1.5}}},
+            {"align": "r", "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "solid", "color": "#14213D", "width": 1.5}}, "paragraphs": [{"align": "r", "runs": [{"text": "7.46", "font_family": "Consolas", "color": "#1E293B"}]}]},
+            {"align": "r", "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "solid", "color": "#14213D", "width": 1.5}}, "paragraphs": [{"align": "r", "runs": [{"text": "6.08", "font_family": "Consolas", "color": "#5B6B7F"}]}]},
+            {"align": "r", "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "solid", "color": "#14213D", "width": 1.5}}, "paragraphs": [{"align": "r", "runs": [{"text": "+1.38", "font_family": "Consolas", "color": "#1E7E53"}]}]},
+            {"align": "r", "borders": {"top": {"style": "none"}, "left": {"style": "none"}, "right": {"style": "none"}, "bottom": {"style": "solid", "color": "#14213D", "width": 1.5}}, "paragraphs": [{"align": "r", "runs": [{"text": "+22.70%", "font_family": "Consolas", "color": "#1E7E53"}]}]}
           ]
         ]
       }
     </metadata>
-
-    <!-- Table outer card surface -->
-    <rect x="64" y="156" width="784" height="484" fill="#FFFFFF"/>
-    <!-- Header Band (y=156..200) -->
-    <rect x="64" y="156" width="784" height="44" fill="#1D1D1F"/>
-    <!-- Row Background Bands -->
-    <rect x="64" y="200" width="784" height="49" fill="#EFF6FF"/>
-    <rect x="64" y="249" width="784" height="49" fill="#F9FAFB"/>
-    <rect x="64" y="298" width="784" height="49" fill="#F0FDF4"/>
-    <rect x="64" y="347" width="784" height="49" fill="#F9FAFB"/>
-    <rect x="64" y="396" width="784" height="49" fill="#FFFFFF"/>
-    <rect x="64" y="445" width="784" height="49" fill="#F9FAFB"/>
-    <rect x="64" y="494" width="784" height="49" fill="#FFFFFF"/>
-    <rect x="64" y="543" width="784" height="49" fill="#FEF2F2"/>
-    <rect x="64" y="592" width="784" height="48" fill="#FFFFFF"/>
-
-    <!-- Horizontal Hairlines Only -->
-    <g stroke="#D2D2D7" stroke-width="1">
-      <line x1="64" y1="200" x2="848" y2="200"/>
-      <line x1="64" y1="249" x2="848" y2="249"/>
-      <line x1="64" y1="298" x2="848" y2="298"/>
-      <line x1="64" y1="347" x2="848" y2="347"/>
-      <line x1="64" y1="396" x2="848" y2="396"/>
-      <line x1="64" y1="445" x2="848" y2="445"/>
-      <line x1="64" y1="494" x2="848" y2="494"/>
-      <line x1="64" y1="543" x2="848" y2="543"/>
-      <line x1="64" y1="592" x2="848" y2="592"/>
-      <line x1="64" y1="640" x2="848" y2="640"/>
+    <!-- Header Band & Alternating Row Fills -->
+    <rect x="60" y="190" width="784" height="46" fill="#14213D"/>
+    <rect x="60" y="280" width="784" height="44" fill="#F7F9FC"/>
+    <rect x="60" y="368" width="784" height="44" fill="#F7F9FC"/>
+    <rect x="60" y="456" width="784" height="44" fill="#F7F9FC"/>
+    <rect x="60" y="544" width="784" height="44" fill="#F7F9FC"/>
+    <!-- Horizontal Hairline Rules -->
+    <g stroke="#E8EDF3" stroke-width="1">
+      <line x1="60" y1="280" x2="844" y2="280"/>
+      <line x1="60" y1="324" x2="844" y2="324"/>
+      <line x1="60" y1="368" x2="844" y2="368"/>
+      <line x1="60" y1="412" x2="844" y2="412"/>
+      <line x1="60" y1="456" x2="844" y2="456"/>
+      <line x1="60" y1="500" x2="844" y2="500"/>
+      <line x1="60" y1="544" x2="844" y2="544"/>
+      <line x1="60" y1="588" x2="844" y2="588"/>
     </g>
-
-    <!-- Header Text (cols: 64..308, 308..453, 453..598, 598..733, 733..848) -->
-    <g font-size="16" font-weight="bold" fill="#F5F5F7">
-      <text x="76" y="184">指标项目（百万美元）</text>
-      <text x="441" y="184" text-anchor="end">FY2025</text>
-      <text x="586" y="184" text-anchor="end">FY2024</text>
-      <text x="721" y="184" text-anchor="end">同比变化</text>
-      <text x="836" y="184" text-anchor="end">变化率</text>
+    <line x1="60" y1="632" x2="844" y2="632" stroke="#14213D" stroke-width="1.5"/>
+    <!-- Header Text -->
+    <g font-size="16" font-weight="bold" fill="#FFFFFF">
+      <text x="74" y="219">项目（百万美元）</text>
+      <text x="422" y="219" text-anchor="end">FY2025</text>
+      <text x="564" y="219" text-anchor="end">FY2024</text>
+      <text x="698" y="219" text-anchor="end">变化</text>
+      <text x="830" y="219" text-anchor="end">变化率</text>
     </g>
-
-    <!-- Body Rows (16px, right-aligned numbers, exact parity with JSON) -->
-    <g font-size="16" fill="#1D1D1F">
-      <!-- Row 1: Net Sales Total -->
-      <text x="76" y="231" font-weight="bold">净销售额合计</text>
-      <text x="441" y="231" text-anchor="end" font-weight="bold">416,161</text>
-      <text x="586" y="231" text-anchor="end" fill="#6E6E73">391,035</text>
-      <text x="721" y="231" text-anchor="end" font-weight="bold" fill="#0071E3">+25,126</text>
-      <text x="836" y="231" text-anchor="end" font-weight="bold" fill="#0071E3">+6.43%</text>
-
+    <!-- Body Rows -->
+    <g font-size="17" fill="#1E293B">
+      <!-- Row 1: Total Net Sales -->
+      <text x="74" y="264" font-weight="bold" fill="#14213D">净销售额合计</text>
+      <text x="422" y="264" font-family="Consolas, monospace" font-weight="bold" fill="#14213D" text-anchor="end">416,161</text>
+      <text x="564" y="264" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">391,035</text>
+      <text x="698" y="264" font-family="Consolas, monospace" font-weight="bold" fill="#1E7E53" text-anchor="end">+25,126</text>
+      <text x="830" y="264" font-family="Consolas, monospace" font-weight="bold" fill="#1E7E53" text-anchor="end">+6.43%</text>
       <!-- Row 2: Products -->
-      <text x="76" y="280">产品净销售额</text>
-      <text x="441" y="280" text-anchor="end">307,003</text>
-      <text x="586" y="280" text-anchor="end" fill="#6E6E73">294,866</text>
-      <text x="721" y="280" text-anchor="end">+12,137</text>
-      <text x="836" y="280" text-anchor="end">+4.12%</text>
-
+      <text x="74" y="308">产品净销售额</text>
+      <text x="422" y="308" font-family="Consolas, monospace" text-anchor="end">307,003</text>
+      <text x="564" y="308" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">294,866</text>
+      <text x="698" y="308" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+12,137</text>
+      <text x="830" y="308" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+4.12%</text>
       <!-- Row 3: Services -->
-      <text x="76" y="329" font-weight="bold">服务净销售额</text>
-      <text x="441" y="329" text-anchor="end" font-weight="bold">109,158</text>
-      <text x="586" y="329" text-anchor="end" fill="#6E6E73">96,169</text>
-      <text x="721" y="329" text-anchor="end" font-weight="bold" fill="#15803D">+12,989</text>
-      <text x="836" y="329" text-anchor="end" font-weight="bold" fill="#15803D">+13.51%</text>
-
+      <text x="74" y="352" font-weight="bold" fill="#1D569C">服务净销售额</text>
+      <text x="422" y="352" font-family="Consolas, monospace" font-weight="bold" fill="#1D569C" text-anchor="end">109,158</text>
+      <text x="564" y="352" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">96,169</text>
+      <text x="698" y="352" font-family="Consolas, monospace" font-weight="bold" fill="#1D569C" text-anchor="end">+12,989</text>
+      <text x="830" y="352" font-family="Consolas, monospace" font-weight="bold" fill="#1D569C" text-anchor="end">+13.51%</text>
       <!-- Row 4: Gross Margin -->
-      <text x="76" y="378" font-weight="bold">毛利</text>
-      <text x="441" y="378" text-anchor="end" font-weight="bold">195,201</text>
-      <text x="586" y="378" text-anchor="end" fill="#6E6E73">180,683</text>
-      <text x="721" y="378" text-anchor="end" font-weight="bold" fill="#15803D">+14,518</text>
-      <text x="836" y="378" text-anchor="end" font-weight="bold" fill="#15803D">+8.04%</text>
-
+      <text x="74" y="396">毛利</text>
+      <text x="422" y="396" font-family="Consolas, monospace" text-anchor="end">195,201</text>
+      <text x="564" y="396" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">180,683</text>
+      <text x="698" y="396" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+14,518</text>
+      <text x="830" y="396" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+8.04%</text>
       <!-- Row 5: R&D -->
-      <text x="76" y="427">研发费用 (R&amp;D)</text>
-      <text x="441" y="427" text-anchor="end">34,550</text>
-      <text x="586" y="427" text-anchor="end" fill="#6E6E73">31,370</text>
-      <text x="721" y="427" text-anchor="end" font-weight="bold" fill="#B45309">+3,180</text>
-      <text x="836" y="427" text-anchor="end" font-weight="bold" fill="#B45309">+10.14%</text>
-
+      <text x="74" y="440">研发费用</text>
+      <text x="422" y="440" font-family="Consolas, monospace" text-anchor="end">34,550</text>
+      <text x="564" y="440" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">31,370</text>
+      <text x="698" y="440" font-family="Consolas, monospace" text-anchor="end">+3,180</text>
+      <text x="830" y="440" font-family="Consolas, monospace" text-anchor="end">+10.14%</text>
       <!-- Row 6: SG&A -->
-      <text x="76" y="476">销售及管理费用 (SG&amp;A)</text>
-      <text x="441" y="476" text-anchor="end">27,601</text>
-      <text x="586" y="476" text-anchor="end" fill="#6E6E73">26,097</text>
-      <text x="721" y="476" text-anchor="end">+1,504</text>
-      <text x="836" y="476" text-anchor="end" fill="#15803D">+5.76%</text>
-
+      <text x="74" y="484">销售及管理费用</text>
+      <text x="422" y="484" font-family="Consolas, monospace" text-anchor="end">27,601</text>
+      <text x="564" y="484" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">26,097</text>
+      <text x="698" y="484" font-family="Consolas, monospace" text-anchor="end">+1,504</text>
+      <text x="830" y="484" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+5.76%</text>
       <!-- Row 7: Operating Income -->
-      <text x="76" y="525" font-weight="bold">营业利润</text>
-      <text x="441" y="525" text-anchor="end" font-weight="bold">133,050</text>
-      <text x="586" y="525" text-anchor="end" fill="#6E6E73">123,216</text>
-      <text x="721" y="525" text-anchor="end" font-weight="bold" fill="#15803D">+9,834</text>
-      <text x="836" y="525" text-anchor="end" font-weight="bold" fill="#15803D">+7.98%</text>
-
+      <text x="74" y="528" font-weight="bold" fill="#14213D">营业利润</text>
+      <text x="422" y="528" font-family="Consolas, monospace" font-weight="bold" fill="#14213D" text-anchor="end">133,050</text>
+      <text x="564" y="528" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">123,216</text>
+      <text x="698" y="528" font-family="Consolas, monospace" font-weight="bold" fill="#1E7E53" text-anchor="end">+9,834</text>
+      <text x="830" y="528" font-family="Consolas, monospace" font-weight="bold" fill="#1E7E53" text-anchor="end">+7.98%</text>
       <!-- Row 8: Net Income -->
-      <text x="76" y="574" font-weight="bold">净利润（报告口径）</text>
-      <text x="441" y="574" text-anchor="end" font-weight="bold">112,010</text>
-      <text x="586" y="574" text-anchor="end" fill="#6E6E73">93,736</text>
-      <text x="721" y="574" text-anchor="end" font-weight="bold" fill="#DC2626">+18,274</text>
-      <text x="836" y="574" text-anchor="end" font-weight="bold" fill="#DC2626">+19.50%</text>
-
+      <text x="74" y="572" font-weight="bold" fill="#9A6700">净利润</text>
+      <text x="422" y="572" font-family="Consolas, monospace" font-weight="bold" fill="#14213D" text-anchor="end">112,010</text>
+      <text x="564" y="572" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">93,736</text>
+      <text x="698" y="572" font-family="Consolas, monospace" font-weight="bold" fill="#9A6700" text-anchor="end">+18,274</text>
+      <text x="830" y="572" font-family="Consolas, monospace" font-weight="bold" fill="#9A6700" text-anchor="end">+19.50%</text>
       <!-- Row 9: Diluted EPS -->
-      <text x="76" y="622" font-weight="bold">稀释每股收益（美元）</text>
-      <text x="441" y="622" text-anchor="end" font-weight="bold">$7.46</text>
-      <text x="586" y="622" text-anchor="end" fill="#6E6E73">$6.08</text>
-      <text x="721" y="622" text-anchor="end" font-weight="bold" fill="#15803D">+$1.38</text>
-      <text x="836" y="622" text-anchor="end" font-weight="bold" fill="#15803D">+22.70%</text>
+      <text x="74" y="616">稀释每股收益(美元)</text>
+      <text x="422" y="616" font-family="Consolas, monospace" text-anchor="end">7.46</text>
+      <text x="564" y="616" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">6.08</text>
+      <text x="698" y="616" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+1.38</text>
+      <text x="830" y="616" font-family="Consolas, monospace" fill="#1E7E53" text-anchor="end">+22.70%</text>
     </g>
   </g>
 
-  <!-- Morph Target 2 (from P01) & Chain Source (to P03): Dark Titanium Revenue Anchor -->
-  <g id="morph-rev-hero" data-pptx-bounds="872 156 344 96">
-    <rect x="872" y="156" width="344" height="96" rx="8" fill="#0E1015"/>
-    <rect x="872" y="156" width="5" height="96" rx="2" fill="#0071E3"/>
-    <text x="892" y="182" font-size="14" fill="#A1A1A6">FY2025 总收入锚点</text>
-    <text x="892" y="218" font-family="Consolas, monospace" font-size="28" font-weight="bold" fill="#F5F5F7">$416,161M</text>
-    <text x="1198" y="216" font-family="Consolas, monospace" font-size="18" font-weight="bold" fill="#34D399" text-anchor="end">+6.43%</text>
-    <text x="892" y="242" font-size="14" fill="#A1A1A6">净增量 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#F5F5F7">+$25,126M</tspan> · 零预算基线</text>
+  <!-- Right Editorial Reading Rail Header -->
+  <g id="scorecard-rail-title" data-pptx-bounds="872 190 348 44">
+    <text x="872" y="218" font-size="20" font-weight="bold" fill="#14213D">三道结构路标</text>
+    <text x="1220" y="218" font-size="15" fill="#5B6B7F" text-anchor="end">后续十页主线</text>
+    <line x1="872" y1="232" x2="1220" y2="232" stroke="#D8DEE6" stroke-width="1"/>
   </g>
 
-  <!-- Morph Source 3 (to P03): Signpost 01 Services Engine -->
-  <g id="morph-services-517" data-pptx-bounds="872 268 344 114">
-    <rect x="872" y="268" width="344" height="114" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <g id="p02-signpost-tab-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="888 282 34 22" fill="#16A34A" stroke="none">
-<path d="M 888 282 L 911 282 L 922 293 L 911 304 L 888 304 Z"/>
-</g>
-    <text x="900" y="298" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">01</text>
-    <text x="932" y="299" font-size="18" font-weight="bold" fill="#1D1D1F">服务增速是整体 2.1×</text>
-    <text x="888" y="330" font-size="15" fill="#1D1D1F"><tspan x="888" dy="0">服务 +13.51% 独揽 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#15803D">51.7%</tspan> 收入增量，</tspan><tspan x="888" dy="24">毛利率 75.41% 驱动盈利跃升（P03/P05）</tspan></text>
+  <!-- Signpost 01 -->
+  <g id="scorecard-signpost-1" data-pptx-bounds="872 248 348 116">
+    <rect x="872" y="248" width="348" height="116" rx="4" fill="#F7F9FC"/>
+    <rect x="872" y="248" width="3.5" height="116" fill="#1D569C"/>
+    <circle cx="898" cy="274" r="12" fill="#1D569C"/>
+    <text x="898" y="279" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">01</text>
+    <text x="920" y="280" font-size="17" font-weight="bold" fill="#14213D">服务增速超整体两倍</text>
+    <text x="890" y="310" font-size="15" fill="#1E293B"><tspan x="890" dy="0">服务净增 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#1D569C">+13.51%</tspan>，超总收入增速</tspan><tspan x="890" dy="25">两倍，单业务扛起过半增量 → <tspan font-family="Consolas, monospace" fill="#5B6B7F">P03/P05</tspan></tspan></text>
   </g>
 
-  <!-- Signpost 02: Tax Base Distortion -->
-  <g id="signpost-tax-alert" data-pptx-bounds="872 396 344 114">
-    <rect x="872" y="396" width="344" height="114" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1" stroke-opacity="0.5"/>
-    <g id="p02-signpost-tab-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="888 410 34 22" fill="#DC2626" stroke="none">
-<path d="M 888 410 L 911 410 L 922 421 L 911 432 L 888 432 Z"/>
-</g>
-    <text x="900" y="426" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">02</text>
-    <text x="932" y="427" font-size="18" font-weight="bold" fill="#DC2626">净利润含一次性税项失真</text>
-    <text x="888" y="458" font-size="15" fill="#1D1D1F"><tspan x="888" dy="0">净利 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#DC2626">+19.50%</tspan> 远高于营业利润 +7.98%，</tspan><tspan x="888" dy="24">剔除欧盟税项后可比增速 +7.72%（P10）</tspan></text>
+  <!-- Signpost 02 -->
+  <g id="scorecard-signpost-2" data-pptx-bounds="872 380 348 116">
+    <rect x="872" y="380" width="348" height="116" rx="4" fill="#FBF9F4"/>
+    <rect x="872" y="380" width="3.5" height="116" fill="#9A6700"/>
+    <circle cx="898" cy="406" r="12" fill="#9A6700"/>
+    <text x="898" y="411" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">02</text>
+    <text x="920" y="412" font-size="17" font-weight="bold" fill="#14213D">报告净利含基数失真</text>
+    <text x="890" y="442" font-size="15" fill="#1E293B"><tspan x="890" dy="0">净利润 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#9A6700">+19.50%</tspan> 远高于营业利润</tspan><tspan x="890" dy="25"><tspan font-family="Consolas, monospace" font-weight="bold">+7.98%</tspan>，源自欧盟一次性税项 → <tspan font-family="Consolas, monospace" fill="#5B6B7F">P10</tspan></tspan></text>
   </g>
 
-  <!-- Signpost 03: R&D vs SG&A -->
-  <g id="signpost-rd-discipline" data-pptx-bounds="872 524 344 116">
-    <rect x="872" y="524" width="344" height="116" rx="8" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1"/>
-    <g id="p02-signpost-tab-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="888 538 34 22" fill="#D97706" stroke="none">
-<path d="M 888 538 L 911 538 L 922 549 L 911 560 L 888 560 Z"/>
-</g>
-    <text x="900" y="554" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">03</text>
-    <text x="932" y="555" font-size="18" font-weight="bold" fill="#1D1D1F">研发主动加码，销管收敛</text>
-    <text x="888" y="586" font-size="15" fill="#1D1D1F"><tspan x="888" dy="0">研发 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#B45309">+10.14%</tspan> 快于收入，但 SG&amp;A</tspan><tspan x="888" dy="24">+5.76% 占比下降，营业利润率升（P09）</tspan></text>
+  <!-- Signpost 03 -->
+  <g id="scorecard-signpost-3" data-pptx-bounds="872 512 348 120">
+    <rect x="872" y="512" width="348" height="120" rx="4" fill="#F4F8F6"/>
+    <rect x="872" y="512" width="3.5" height="120" fill="#1E7E53"/>
+    <circle cx="898" cy="538" r="12" fill="#1E7E53"/>
+    <text x="898" y="543" font-size="13" font-weight="bold" font-family="Consolas, monospace" fill="#FFFFFF" text-anchor="middle">03</text>
+    <text x="920" y="544" font-size="17" font-weight="bold" fill="#14213D">研发加码 vs 费用纪律</text>
+    <text x="890" y="574" font-size="15" fill="#1E293B"><tspan x="890" dy="0">研发 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#14213D">+10.14%</tspan> 主动加码，销售及</tspan><tspan x="890" dy="25">管理费用仅 <tspan font-family="Consolas, monospace" font-weight="bold" fill="#1E7E53">+5.76%</tspan> 严守纪律 → <tspan font-family="Consolas, monospace" fill="#5B6B7F">P09</tspan></tspan></text>
   </g>
 
-  <!-- Page Footer -->
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="64 662 1152 32">
-    <line x1="64" y1="662" x2="1216" y2="662" stroke="#D2D2D7" stroke-width="1"/>
-    <text x="64" y="684" font-size="14" fill="#6E6E73">来源：apple_fy2025_quarterly.xlsx「年度汇总」· Apple FY2025 Q4 Consolidated Financial Statements</text>
-    <text x="1216" y="684" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#6E6E73" text-anchor="end">02 / 12</text>
+  <!-- Footer -->
+  <g id="scorecard-footer" data-pptx-role="footer" data-pptx-bounds="60 648 1160 44">
+    <line x1="60" y1="654" x2="1220" y2="654" stroke="#D8DEE6" stroke-width="1"/>
+    <text x="60" y="678" font-size="13" fill="#5B6B7F">来源：「年度汇总」sheet；比较基准为 FY2024 上年同期，本项目无计划值</text>
+    <text x="1220" y="678" font-size="13" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="end">02 / 12</text>
   </g>
 </svg>
