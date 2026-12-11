@@ -1,30 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Segoe UI" font-size="22" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="cover">
   <defs>
-    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0B1F3A" stop-opacity="0.92"/>
-      <stop offset="0.5" stop-color="#0B1F3A" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#0B1F3A" stop-opacity="0"/>
+    <linearGradient id="leftScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1F3A" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#0B1F3A" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0B1F3A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="amberRuleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
   </defs>
-  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
-  <image id="cover-hero" data-pptx-role="background" href="../images/cover_transformer_blueprint.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
-  <rect id="cover-scrim" data-pptx-role="decoration" x="0" y="0" width="760" height="720" fill="url(#coverScrim)"/>
 
-  <g id="title-stack" data-pptx-bounds="80 186 700 330">
-    <text x="82" y="212" font-family="Consolas" font-size="15" fill="#F5A623" letter-spacing="2">ARXIV 1706.03762 · NEURIPS 2017</text>
-    <text x="80" y="292" font-size="66" font-weight="bold" fill="#E8F1FA">Attention Is<tspan x="80" dy="72">All You Need</tspan></text>
-    <line x1="82" y1="392" x2="262" y2="392" stroke="#F5A623" stroke-width="3"/>
-    <text x="82" y="436" font-size="24" fill="#C9DBEA">The Transformer, explained:<tspan x="82" dy="34">one paper, no recurrence, no convolutions,</tspan><tspan x="82" dy="34">and a training run measured in days</tspan></text>
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <image id="cover-bg-img" data-pptx-role="background" href="../images/cover_transformer_blueprint.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="cover-scrim" data-pptx-role="decoration" x="0" y="0" width="690" height="720" fill="url(#leftScrim)"/>
+
+  <g id="cover-kicker" data-pptx-bounds="72 78 536 72" font-family="'Consolas', monospace">
+    <text x="72" y="102" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">ARXIV:1706.03762 · NEURIPS 2017 · GOOGLE</text>
+    <text x="72" y="132" font-size="14" fill="#B4CBE0">Submitted 12 June 2017 · 31st NeurIPS (Dec 2017)</text>
   </g>
 
-  <g id="authors-block" data-pptx-bounds="80 540 780 60">
-    <text x="82" y="562" font-family="Consolas" font-size="14" fill="#9CB4CC" letter-spacing="1">VASWANI · SHAZEER · PARMAR · USZKOREIT · JONES · GOMEZ · KAISER · POLOSUKHIN<tspan x="82" dy="26">GOOGLE BRAIN · GOOGLE RESEARCH</tspan></text>
+  <g id="title-accent-rule" data-pptx-bounds="72 252 172 12">
+    <rect x="72" y="255" width="144" height="4" fill="url(#amberRuleGrad)"/>
+    <rect x="224" y="253" width="8" height="8" fill="#F5A623"/>
   </g>
 
-  <g id="sheet-block" data-pptx-role="footer" data-pptx-bounds="1000 668 220 32" font-family="Consolas" font-size="12" fill="#9CB4CC">
-    <rect x="1000" y="668" width="220" height="32" fill="none" stroke="#3C5A80" stroke-width="1"/>
-    <line x1="1110" y1="668" x2="1110" y2="700" stroke="#3C5A80" stroke-width="1"/>
-    <text x="1012" y="688">AIAYN · 2017</text>
-    <text x="1122" y="688">SHEET 01 / 15</text>
+  <g id="cover-title-block" data-pptx-bounds="72 294 532 146" font-family="'Cambria', serif" font-size="56" font-weight="bold">
+    <text x="72" y="350" fill="#E8F1FA">Attention Is<tspan x="72" dy="64" fill="#F5A623">All You Need</tspan></text>
+  </g>
+
+  <g id="cover-subtitle" data-pptx-bounds="72 446 560 60" font-size="20" fill="#E8F1FA">
+    <text x="72" y="468">Dispensing with <tspan fill="#F5A623" font-weight="bold">recurrence and convolutions</tspan> entirely —<tspan x="72" dy="28">a blueprint explainer of the Transformer architecture.</tspan></text>
+  </g>
+
+  <g id="cover-benchmarks" data-pptx-bounds="72 512 524 48">
+    <g id="p01-benchmark-plate" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="72 514 520 44" data-pptx-av-adj="val 18000" fill="#15325A" stroke="#F5A623" fill-opacity="0.88" stroke-width="1.25">
+      <path d="M 72 514 L 584.08 514 L 592 521.92 L 592 558 L 72 558 Z"/>
+    </g>
+    <text x="90" y="542" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#E8F1FA"><tspan fill="#F5A623">28.4</tspan> EN-DE · <tspan fill="#F5A623">41.8</tspan> EN-FR · <tspan fill="#38BDF8">3.5d</tspan> on 8×P100</text>
+  </g>
+
+  <g id="cover-authors" data-pptx-bounds="72 570 556 62" font-size="16" fill="#B4CBE0">
+    <text x="72" y="592">Ashish Vaswani · Noam Shazeer · Niki Parmar · Jakob Uszkoreit<tspan x="72" dy="24">Llion Jones · Aidan N. Gomez · Łukasz Kaiser · Illia Polosukhin</tspan></text>
+  </g>
+
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="72 642 590 40" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="72" y="666">AIAYN · 2017 | SHEET 01 / 15  ·  TITLE NOD TO "ALL YOU NEED IS LOVE"</text>
   </g>
 </svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <defs>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#F5A623"/>
+    </marker>
+    <filter id="amberGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+      <feFlood flood-color="#F5A623" flood-opacity="0.45" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5"/>
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1"/>
+  <line id="contrast-datum" data-pptx-role="decoration" x1="56" y1="336" x2="1224" y2="336" stroke="#3C5A80" stroke-width="1" stroke-dasharray="8,4"/>
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 86">
+    <text x="56" y="58" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART I · THE SEQUENTIAL BOTTLENECK</text>
+    <text x="56" y="102" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Why Replace Recurrence? Breaking the O(n) Wall</text>
+    <line x1="56" y1="118" x2="1224" y2="118" stroke="#3C5A80" stroke-width="1"/>
+  </g>
+
+  <g id="rnn-bottleneck-bay" data-pptx-bounds="56 138 1168 190">
+    <rect x="56" y="138" width="1168" height="190" rx="4" fill="#10284A" fill-opacity="0.65" stroke="#3C5A80" stroke-width="1"/>
+    <rect x="56" y="138" width="5" height="190" fill="#F87171"/>
+    <use data-icon="tabler-outline/clock" x="80" y="158" width="32" height="32" fill="#F87171" stroke-width="2"/>
+    <text x="122" y="182" font-size="22" font-weight="bold" fill="#F87171">Recurrent Models (RNN / LSTM)</text>
+    <text x="80" y="220" font-size="18" fill="#E8F1FA">Hidden state <tspan font-family="'Consolas', monospace" fill="#F87171" font-weight="bold">h_t</tspan> waits for <tspan font-family="'Consolas', monospace" fill="#F87171" font-weight="bold">h_(t−1)</tspan>.<tspan x="80" dy="26">Precludes parallelization across</tspan><tspan x="80" dy="26">tokens within a sequence.</tspan></text>
+    <text x="80" y="310" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#F87171">SEQ OPS: O(n)  ·  MAX PATH: O(n)</text>
+
+    <g font-family="'Consolas', monospace" font-size="16" font-weight="bold" text-anchor="middle">
+      <rect x="394" y="188" width="80" height="58" rx="4" fill="#15325A" stroke="#F87171" stroke-width="1.5"/>
+      <text x="434" y="223" fill="#E8F1FA">h₁</text>
+      <rect x="556" y="188" width="80" height="58" rx="4" fill="#15325A" stroke="#F87171" stroke-width="1.5"/>
+      <text x="596" y="223" fill="#E8F1FA">h₂</text>
+      <rect x="718" y="188" width="80" height="58" rx="4" fill="#15325A" stroke="#F87171" stroke-width="1.5"/>
+      <text x="758" y="223" fill="#E8F1FA">h₃</text>
+      <text x="925" y="224" font-size="24" fill="#B4CBE0">· · ·</text>
+      <rect x="1052" y="188" width="80" height="58" rx="4" fill="#15325A" stroke="#F87171" stroke-width="1.5"/>
+      <text x="1092" y="223" fill="#E8F1FA">hₙ</text>
+    </g>
+
+    <g id="p03-rnn-arr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="482 206 48 22" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 42000" fill="#F87171" stroke="none">
+      <path d="M 482 212.38 L 520.76 212.38 L 520.76 206 L 530 217 L 520.76 228 L 520.76 221.62 L 482 221.62 Z"/>
+    </g>
+    <g id="p03-rnn-arr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="644 206 48 22" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 42000" fill="#F87171" stroke="none">
+      <path d="M 644 212.38 L 682.76 212.38 L 682.76 206 L 692 217 L 682.76 228 L 682.76 221.62 L 644 221.62 Z"/>
+    </g>
+    <g id="p03-rnn-arr-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="806 206 48 22" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 42000" fill="#F87171" stroke="none">
+      <path d="M 806 212.38 L 844.76 212.38 L 844.76 206 L 854 217 L 844.76 228 L 844.76 221.62 L 806 221.62 Z"/>
+    </g>
+    <g id="p03-rnn-arr-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="996 206 48 22" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 42000" fill="#F87171" stroke="none">
+      <path d="M 996 212.38 L 1034.76 212.38 L 1034.76 206 L 1044 217 L 1034.76 228 L 1034.76 221.62 L 996 221.62 Z"/>
+    </g>
+
+    <line x1="434" y1="274" x2="1092" y2="274" stroke="#F87171" stroke-width="1.25" stroke-dasharray="8,4,2,4"/>
+    <line x1="434" y1="264" x2="434" y2="284" stroke="#F87171" stroke-width="1.5"/>
+    <line x1="1092" y1="264" x2="1092" y2="284" stroke="#F87171" stroke-width="1.5"/>
+    <text x="763" y="306" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" fill="#F87171">Long-range signal must cross n−1 sequential hops (t = 1 → n)</text>
+  </g>
+
+  <g id="attention-solution-bay" data-pptx-bounds="56 344 1168 194">
+    <rect x="56" y="344" width="1168" height="194" rx="4" fill="#15325A" fill-opacity="0.72" stroke="#F5A623" stroke-width="1.5"/>
+    <rect x="56" y="344" width="5" height="194" fill="#F5A623"/>
+    <use data-icon="tabler-outline/bolt" x="80" y="364" width="32" height="32" fill="#F5A623" stroke-width="2"/>
+    <text x="122" y="388" font-size="22" font-weight="bold" fill="#F5A623">Transformer Self-Attention</text>
+    <text x="80" y="426" font-size="18" fill="#E8F1FA">Dispenses with recurrence &amp; conv.<tspan x="80" dy="26">Every position connects directly</tspan><tspan x="80" dy="26">in one parallel matrix pass.</tspan></text>
+    <text x="80" y="518" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#4ADE80">SEQ OPS: O(1)  ·  MAX PATH: O(1)</text>
+
+    <g stroke="#38BDF8" stroke-width="1" stroke-opacity="0.42">
+      <line x1="512" y1="398" x2="512" y2="486"/>
+      <line x1="512" y1="398" x2="669" y2="486"/>
+      <line x1="512" y1="398" x2="826" y2="486"/>
+      <line x1="512" y1="398" x2="983" y2="486"/>
+      <line x1="669" y1="398" x2="512" y2="486"/>
+      <line x1="669" y1="398" x2="669" y2="486"/>
+      <line x1="669" y1="398" x2="826" y2="486"/>
+      <line x1="669" y1="398" x2="983" y2="486"/>
+      <line x1="669" y1="398" x2="1140" y2="486"/>
+      <line x1="826" y1="398" x2="512" y2="486"/>
+      <line x1="826" y1="398" x2="669" y2="486"/>
+      <line x1="826" y1="398" x2="826" y2="486"/>
+      <line x1="826" y1="398" x2="983" y2="486"/>
+      <line x1="826" y1="398" x2="1140" y2="486"/>
+      <line x1="983" y1="398" x2="512" y2="486"/>
+      <line x1="983" y1="398" x2="669" y2="486"/>
+      <line x1="983" y1="398" x2="826" y2="486"/>
+      <line x1="983" y1="398" x2="983" y2="486"/>
+      <line x1="983" y1="398" x2="1140" y2="486"/>
+      <line x1="1140" y1="398" x2="669" y2="486"/>
+      <line x1="1140" y1="398" x2="826" y2="486"/>
+      <line x1="1140" y1="398" x2="983" y2="486"/>
+      <line x1="1140" y1="398" x2="1140" y2="486"/>
+    </g>
+    <path d="M 512 398 L 1132 483" fill="none" stroke="#F5A623" stroke-width="2.75" marker-end="url(#arrowAmber)" filter="url(#amberGlow)"/>
+
+    <g font-family="'Consolas', monospace" font-size="16" font-weight="bold" text-anchor="middle">
+      <circle cx="512" cy="382" r="17" fill="#0B1F3A" stroke="#F5A623" stroke-width="2"/>
+      <text x="512" y="388" fill="#F5A623">x₁</text>
+      <circle cx="669" cy="382" r="17" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="669" y="388" fill="#E8F1FA">x₂</text>
+      <circle cx="826" cy="382" r="17" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="826" y="388" fill="#E8F1FA">x₃</text>
+      <circle cx="983" cy="382" r="17" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="983" y="388" fill="#E8F1FA">x₄</text>
+      <circle cx="1140" cy="382" r="17" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="1140" y="388" fill="#E8F1FA">xₙ</text>
+
+      <circle cx="512" cy="502" r="17" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5"/>
+      <text x="512" y="508" fill="#E8F1FA">y₁</text>
+      <circle cx="669" cy="502" r="17" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5"/>
+      <text x="669" y="508" fill="#E8F1FA">y₂</text>
+      <circle cx="826" cy="502" r="17" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5"/>
+      <text x="826" y="508" fill="#E8F1FA">y₃</text>
+      <circle cx="983" cy="502" r="17" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5"/>
+      <text x="983" y="508" fill="#E8F1FA">y₄</text>
+      <circle cx="1140" cy="502" r="17" fill="#0B1F3A" stroke="#F5A623" stroke-width="2"/>
+      <text x="1140" y="508" fill="#F5A623">yₙ</text>
+    </g>
+    <rect x="714" y="424" width="224" height="28" rx="3" fill="#0B1F3A" stroke="#F5A623" stroke-width="1.25"/>
+    <text x="826" y="443" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="bold" fill="#F5A623">DIRECT O(1) HOP: x₁ → yₙ</text>
+  </g>
+
+  <g id="mt-regime-takeaway" data-pptx-bounds="56 552 1168 82">
+    <rect x="56" y="552" width="1168" height="82" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1"/>
+    <use data-icon="tabler-outline/cpu" x="78" y="576" width="32" height="32" fill="#38BDF8" stroke-width="2"/>
+    <text x="124" y="584" font-size="20" fill="#E8F1FA"><tspan font-weight="bold" fill="#38BDF8">Why Self-Attention Wins on Speed in MT:</tspan> Self-attention layers beat recurrent layers whenever sequence length<tspan x="124" dy="28"><tspan font-family="'Consolas', monospace" font-weight="bold" fill="#F5A623">n &lt; d</tspan> — the standard regime for word-piece and BPE sentence representations (d = 512).</tspan></text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F003, F009, F030 · VASWANI ET AL., NEURIPS 2017</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 03 / 15</text>
+  </g>
+</svg>

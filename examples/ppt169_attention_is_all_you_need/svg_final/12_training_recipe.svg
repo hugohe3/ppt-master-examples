@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A" />
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5" />
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1" />
+  <rect id="lr-eq-bg" data-pptx-role="decoration" x="56" y="128" width="628" height="74" rx="4" fill="#10284A" stroke="#F5A623" stroke-width="1.25" />
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
+    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART III · TRAINING RECIPE &amp; SCHEDULE</text>
+    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Training Recipe: 8× P100 GPUs &amp; the Noam LR Schedule</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1" />
+  </g>
+
+  <g id="lr-formula" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="134" data-pptx-width="612" data-pptx-height="62" data-pptx-bounds="64 134 612 62">
+    <metadata type="application/json">
+      {"latex":"\\mathrm{lrate} = d_{\\mathrm{model}}^{-0.5} \\cdot \\min\\left(\\mathrm{step\\_num}^{-0.5},\\ \\mathrm{step\\_num} \\cdot \\mathrm{warmup\\_steps}^{-1.5}\\right)","display":"block","font_size":18,"color":"#F5A623","align":"center"}
+    </metadata>
+    <text x="370" y="172" text-anchor="middle" font-family="'Cambria', serif" font-size="18" fill="#F5A623">lrate = d_model⁻⁰·⁵ · min(step⁻⁰·⁵, step · warmup⁻¹·⁵)</text>
+  </g>
+
+  <g id="adam-lr-schedule" data-pptx-replace-with="chart" data-pptx-bounds="56 216 628 416" data-pptx-fallback-sha256="1c74eb82528b0d7e673084abda40b19f1bb15811a2c4da8cd7c9521071daa29d">
+    <metadata type="application/json">
+      {
+        "name": "adam-lr-schedule",
+        "x": 56,
+        "y": 216,
+        "width": 628,
+        "height": 416,
+        "plot_area": {"x": 132, "y": 280, "width": 520, "height": 276},
+        "type": "line",
+        "grouping": "standard",
+        "line_style": "lineMarker",
+        "marker_size": 10,
+        "title": {"text": "Noam LR Schedule (d_model = 512, warmup = 4k, ×10⁻⁴)", "font_size": 16, "color": "#E8F1FA", "font_family": "Segoe UI"},
+        "categories": ["0", "2k", "4k", "8k", "16k", "30k", "50k", "75k", "100k"],
+        "series": [
+          {
+            "name": "Learning Rate (×10⁻⁴)",
+            "values": [0, 3.49, 6.99, 4.94, 3.49, 2.55, 1.98, 1.61, 1.4],
+            "line_width": 3,
+            "point_colors": ["#38BDF8", "#38BDF8", "#F5A623", "#38BDF8", "#38BDF8", "#38BDF8", "#38BDF8", "#38BDF8", "#38BDF8"]
+          }
+        ],
+        "axes": {
+          "category": {"kind": "text", "position": "bottom", "visible": true, "label_position": "next_to", "color": "#B4CBE0", "font_size": 14},
+          "value": {"kind": "value", "position": "left", "visible": true, "minimum": 0, "maximum": 8, "major_unit": 2, "major_gridlines": true, "cross_between": "mid_category", "color": "#B4CBE0", "font_size": 14}
+        },
+        "category_axis_title": {"text": "Training Steps (Base = 100k, Big = 300k)", "font_size": 14, "color": "#B4CBE0", "font_family": "Segoe UI"},
+        "value_axis_title": {"text": "LR (×10⁻⁴)", "font_size": 14, "color": "#B4CBE0", "font_family": "Segoe UI"},
+        "data_labels": {
+          "position": "above",
+          "font_size": 14,
+          "points": [
+            {"idx": 2, "bold": true, "color": "#F5A623"},
+            {"idx": 8, "bold": true, "color": "#E8F1FA"}
+          ]
+        },
+        "show_legend": false,
+        "style": {
+          "colors": ["#38BDF8"],
+          "chart_area_fill": "#10284A",
+          "plot_area_fill": "none",
+          "text_color": "#B4CBE0",
+          "axis_color": "#3C5A80",
+          "grid_color": "#1D3E6B",
+          "font_family": "Segoe UI",
+          "axis_font_size": 14
+        }
+      }
+    </metadata>
+
+    <rect x="56" y="216" width="628" height="416" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1" />
+    <text x="370" y="248" text-anchor="middle" font-size="16" font-weight="bold" fill="#E8F1FA">Noam LR Schedule (d_model = 512, warmup = 4k, ×10⁻⁴)</text>
+
+    <g id="adam-lr-schedule-chartArea">
+      <g id="grid" stroke="#1D3E6B" stroke-width="1">
+        <line x1="132" y1="280" x2="652" y2="280" />
+        <line x1="132" y1="349" x2="652" y2="349" />
+        <line x1="132" y1="418" x2="652" y2="418" />
+        <line x1="132" y1="487" x2="652" y2="487" />
+      </g>
+      <g id="axis-lines" stroke="#3C5A80" stroke-width="1.5">
+        <line x1="132" y1="280" x2="132" y2="556" />
+        <line x1="132" y1="556" x2="652" y2="556" />
+      </g>
+      <g font-size="14" fill="#B4CBE0" text-anchor="end">
+        <text x="120" y="561">0</text>
+        <text x="120" y="492">2</text>
+        <text x="120" y="423">4</text>
+        <text x="120" y="354">6</text>
+        <text x="120" y="285">8</text>
+      </g>
+      <text x="82" y="418" text-anchor="middle" font-size="14" font-weight="bold" fill="#B4CBE0" transform="rotate(-90 82 418)">LR (×10⁻⁴)</text>
+      <g font-size="14" fill="#B4CBE0" text-anchor="middle">
+        <text x="132" y="582">0</text>
+        <text x="197" y="582">2k</text>
+        <text x="262" y="582" fill="#F5A623" font-weight="bold">4k</text>
+        <text x="327" y="582">8k</text>
+        <text x="392" y="582">16k</text>
+        <text x="457" y="582">30k</text>
+        <text x="522" y="582">50k</text>
+        <text x="587" y="582">75k</text>
+        <text x="652" y="582">100k</text>
+      </g>
+      <text x="392" y="614" text-anchor="middle" font-size="14" font-weight="bold" fill="#B4CBE0">Training Steps (Base = 100k, Big = 300k)</text>
+
+      
+      <polyline points="132,556 197,435.6 262,314.85 327,385.57 392,435.6 457,468.03 522,487.69 587,500.46 652,507.7" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="132" cy="556" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="197" cy="435.6" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="262" cy="314.85" r="7" fill="#F5A623" stroke="#E8F1FA" stroke-width="2" />
+      <circle cx="327" cy="385.57" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="392" cy="435.6" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="457" cy="468.03" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="522" cy="487.69" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="587" cy="500.46" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+      <circle cx="652" cy="507.7" r="5" fill="#38BDF8" stroke="#0B1F3A" stroke-width="1.5" />
+
+      <text x="262" y="298" text-anchor="middle" font-size="14" font-weight="bold" fill="#F5A623">6.99</text>
+      <text x="652" y="492" text-anchor="middle" font-size="14" font-weight="bold" fill="#E8F1FA">1.4</text>
+    </g>
+  </g>
+
+  <g id="recipe-corpora" data-pptx-bounds="708 128 516 116">
+    <line x1="708" y1="128" x2="1224" y2="128" stroke="#3C5A80" stroke-width="1.25" />
+    
+  <g transform="translate(712, 144) scale(1.16667)" fill="none" stroke="#7FB3D5" stroke-width="2">
+    <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+    <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+    <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+  </g>
+    <text x="752" y="165" font-size="22" font-weight="bold" fill="#E8F1FA">Corpora &amp; Token Batching</text>
+    <text font-size="18" fill="#B4CBE0" x="712" y="198">EN-DE: <tspan fill="#E8F1FA" font-weight="bold">4.5M pairs</tspan> (37k BPE) · EN-FR: <tspan fill="#E8F1FA" font-weight="bold">36M</tspan> (32k WP).</text><text font-size="18" fill="#B4CBE0" x="712" y="224">Batches: ~25,000 source + ~25,000 target tokens.</text></g>
+
+  <g id="recipe-hardware" data-pptx-bounds="708 256 516 116">
+    <line x1="708" y1="256" x2="1224" y2="256" stroke="#3C5A80" stroke-width="1.25" />
+    
+  <g transform="translate(712, 272) scale(1.16667)" fill="none" stroke="#F5A623" stroke-width="2">
+    <path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12" />
+    <path d="M9 9h6v6h-6l0 -6" />
+    <path d="M3 10h2" />
+    <path d="M3 14h2" />
+    <path d="M10 3v2" />
+    <path d="M14 3v2" />
+    <path d="M21 10h-2" />
+    <path d="M21 14h-2" />
+    <path d="M14 21v-2" />
+    <path d="M10 21v-2" />
+  </g>
+    <text x="752" y="293" font-size="22" font-weight="bold" fill="#F5A623">Single Node: 8× NVIDIA P100 GPUs</text>
+    <text font-size="18" fill="#B4CBE0" x="712" y="326">Base: <tspan fill="#E8F1FA" font-weight="bold">0.4 s/step</tspan> × 100k steps ≈ <tspan fill="#4ADE80" font-weight="bold">12 hours</tspan>.</text><text font-size="18" fill="#B4CBE0" x="712" y="352"><tspan>Big: <tspan fill="#E8F1FA" font-weight="bold">1.0 s/step</tspan> × 300k steps ≈ <tspan fill="#F5A623" font-weight="bold">3.5 days</tspan>.</tspan></text></g>
+
+  <g id="recipe-optimizer" data-pptx-bounds="708 384 516 116">
+    <line x1="708" y1="384" x2="1224" y2="384" stroke="#3C5A80" stroke-width="1.25" />
+    
+  <g transform="translate(712, 400) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M12 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M4 6l8 0" />
+    <path d="M16 6l4 0" />
+    <path d="M6 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M4 12l2 0" />
+    <path d="M10 12l10 0" />
+    <path d="M15 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M4 18l11 0" />
+    <path d="M19 18l1 0" />
+  </g>
+    <text x="752" y="421" font-size="22" font-weight="bold" fill="#38BDF8">Adam Optimizer &amp; Warmup</text>
+    <text font-size="18" fill="#B4CBE0" x="712" y="454">Adam: <tspan font-family="'Consolas', monospace" fill="#E8F1FA">β₁ = 0.9, β₂ = 0.98, ε = 10⁻⁹</tspan>.</text><text font-size="18" fill="#B4CBE0" x="712" y="480"><tspan>Linear warmup for <tspan fill="#F5A623" font-weight="bold">4,000 steps</tspan>, then inverse-√ decay.</tspan></text></g>
+
+  <g id="recipe-regularization" data-pptx-bounds="708 512 516 116">
+    <line x1="708" y1="512" x2="1224" y2="512" stroke="#3C5A80" stroke-width="1.25" />
+    
+  <g transform="translate(712, 528) scale(1.16667)" fill="none" stroke="#4ADE80" stroke-width="2">
+    <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" />
+    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+    <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+  </g>
+    <text x="752" y="549" font-size="22" font-weight="bold" fill="#4ADE80">Regularization &amp; Smoothing</text>
+    <text font-size="18" fill="#B4CBE0" x="712" y="582">Residual dropout <tspan font-family="'Consolas', monospace" fill="#E8F1FA">P_drop = 0.1</tspan> (0.3 for Big EN-FR).</text><text font-size="18" fill="#B4CBE0" x="712" y="608"><tspan>Label smoothing <tspan font-family="'Consolas', monospace" fill="#E8F1FA">ε_ls = 0.1</tspan> boosts accuracy &amp; BLEU.</tspan></text></g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F013, F014, F015, F027 · NATIVE OMML EQUATION + NATIVE LINE CHART</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 12 / 15</text>
+  </g>
+</svg>

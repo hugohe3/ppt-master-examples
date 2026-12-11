@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#7FB3D5"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#4ADE80"/>
+    </marker>
+  </defs>
+
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5"/>
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1"/>
+  <rect id="layernorm-bg" data-pptx-role="decoration" x="796" y="166" width="428" height="66" rx="4" fill="#10284A" stroke="#F5A623" stroke-width="1.25"/>
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
+    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART I · SYSTEM ARCHITECTURE</text>
+    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Transformer Architecture: Encoder-Decoder Blueprint</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1"/>
+  </g>
+
+  <g id="encoder-label" data-pptx-bounds="86 128 264 126">
+    <text x="92" y="152" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5">ENCODER STACK · N = 6</text>
+    <text x="92" y="182" font-size="18" fill="#B4CBE0">Two sub-layers per block,<tspan x="92" dy="26">each wrapped in residual</tspan><tspan x="92" dy="26">LayerNorm at width <tspan font-family="'Consolas', monospace" fill="#E8F1FA">d_model</tspan>.</tspan></text>
+  </g>
+
+  <g id="encoder-brace" data-pptx-bounds="36 268 46 236">
+    <g id="p04-enc-brace" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="leftBrace" data-pptx-frame="58 272 20 228" fill="none" stroke="#7FB3D5" stroke-width="2">
+      <path d="M 78 500 A 10 1.67 0 0 1 68 498.33 L 68 387.67 A 10 1.67 0 0 0 58 386 A 10 1.67 0 0 0 68 384.33 L 68 273.67 A 10 1.67 0 0 1 78 272 Z" stroke="none"/>
+      <path d="M 78 500 A 10 1.67 0 0 1 68 498.33 L 68 387.67 A 10 1.67 0 0 0 58 386 A 10 1.67 0 0 0 68 384.33 L 68 273.67 A 10 1.67 0 0 1 78 272"/>
+    </g>
+    <text x="48" y="392" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5">6×</text>
+  </g>
+
+  <g id="encoder-ffn-block" data-pptx-bounds="86 266 264 134">
+    <rect x="92" y="268" width="252" height="128" rx="4" fill="#10284A" stroke="#7FB3D5" stroke-width="1.5"/>
+    <rect x="112" y="280" width="212" height="32" rx="3" fill="#15325A" stroke="#3C5A80" stroke-width="1"/>
+    <text x="218" y="301" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#E8F1FA">Add &amp; Norm</text>
+    <line x1="218" y1="336" x2="218" y2="316" stroke="#7FB3D5" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+    <rect x="112" y="336" width="212" height="46" rx="3" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.25"/>
+    <text x="218" y="364" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Position-wise FFN</text>
+    <path d="M 112 372 L 99 372 L 99 296 L 109 296" fill="none" stroke="#7FB3D5" stroke-width="1.25" stroke-dasharray="4,2"/>
+  </g>
+
+  <g id="attn-core-module" data-pptx-bounds="86 410 264 96">
+    <g id="p04-attn-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="92 416 252 84" data-pptx-av-adj="val 16000" fill="#15325A" stroke="#F5A623" stroke-width="2">
+      <path d="M 92 416 L 330.56 416 L 344 429.44 L 344 500 L 92 500 Z"/>
+    </g>
+    <text x="218" y="444" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="bold" fill="#F5A623">SUB-LAYER 01 · ZOOM ON P05</text>
+    <text x="218" y="472" text-anchor="middle" font-size="19" font-weight="bold" fill="#E8F1FA">Multi-Head Attention</text>
+    <text x="218" y="492" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">+ Add &amp; Norm (Q, K, V)</text>
+  </g>
+
+  <g id="encoder-io-base" data-pptx-bounds="86 518 264 116">
+    <line x1="218" y1="548" x2="218" y2="522" stroke="#7FB3D5" stroke-width="1.75" marker-end="url(#arrowBlue)"/>
+    <circle cx="218" cy="560" r="12" fill="#15325A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="218" y="566" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">+</text>
+    <text x="240" y="565" font-family="'Consolas', monospace" font-size="14" fill="#38BDF8">Pos. Encoding</text>
+    <rect x="92" y="582" width="252" height="44" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1.25"/>
+    <text x="218" y="610" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Input Embeddings</text>
+  </g>
+
+  <g id="cross-attn-bridge" data-pptx-bounds="356 266 68 140">
+    <g id="p04-kv-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="360 322 60 24" data-pptx-av-adj1="val 45000" data-pptx-av-adj2="val 42000" fill="#38BDF8" stroke="none">
+      <path d="M 360 328.6 L 409.92 328.6 L 409.92 322 L 420 334 L 409.92 346 L 409.92 339.4 L 360 339.4 Z"/>
+    </g>
+    <text x="390" y="310" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">K, V</text>
+    <text x="390" y="370" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">Cross</text>
+    <text x="390" y="388" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">Bridge</text>
+  </g>
+
+  <g id="decoder-stack" data-pptx-bounds="430 128 354 506">
+    <rect x="444" y="132" width="286" height="36" rx="4" fill="#15325A" stroke="#4ADE80" stroke-width="1.5"/>
+    <text x="587" y="156" text-anchor="middle" font-size="18" font-weight="bold" fill="#4ADE80">Linear → Softmax Output</text>
+    <line x1="587" y1="214" x2="587" y2="174" stroke="#4ADE80" stroke-width="1.75" marker-end="url(#arrowGreen)"/>
+
+    <rect x="434" y="218" width="306" height="300" rx="4" fill="#10284A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="587" y="242" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">DECODER STACK · N = 6</text>
+
+    <rect x="454" y="256" width="266" height="62" rx="3" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.25"/>
+    <text x="587" y="282" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Position-wise FFN</text>
+    <text x="587" y="306" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">+ Add &amp; Norm</text>
+
+    <line x1="587" y1="342" x2="587" y2="324" stroke="#7FB3D5" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+
+    <rect x="454" y="344" width="266" height="68" rx="3" fill="#15325A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="587" y="372" text-anchor="middle" font-size="18" font-weight="bold" fill="#38BDF8">Encoder-Decoder Attention</text>
+    <text x="587" y="396" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#E8F1FA">Q: Decoder · K,V: Encoder</text>
+
+    <line x1="587" y1="436" x2="587" y2="418" stroke="#7FB3D5" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+
+    <rect x="454" y="438" width="266" height="66" rx="3" fill="#0B1F3A" stroke="#F87171" stroke-width="1.5"/>
+    <text x="587" y="466" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Masked Self-Attention</text>
+    <text x="587" y="490" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#F87171">Auto-regressive (−∞ mask)</text>
+
+    <g id="p04-dec-brace" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightBrace" data-pptx-frame="746 224 20 290" fill="none" stroke="#38BDF8" stroke-width="2">
+      <path d="M 746 224 A 10 1.67 0 0 1 756 225.67 L 756 367.33 A 10 1.67 0 0 0 766 369 A 10 1.67 0 0 0 756 370.67 L 756 512.33 A 10 1.67 0 0 1 746 514 Z" stroke="none"/>
+      <path d="M 746 224 A 10 1.67 0 0 1 756 225.67 L 756 367.33 A 10 1.67 0 0 0 766 369 A 10 1.67 0 0 0 756 370.67 L 756 512.33 A 10 1.67 0 0 1 746 514"/>
+    </g>
+    <text x="774" y="374" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">6×</text>
+
+    <line x1="587" y1="548" x2="587" y2="522" stroke="#38BDF8" stroke-width="1.75" marker-end="url(#arrowCyan)"/>
+    <circle cx="587" cy="560" r="12" fill="#15325A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="587" y="566" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">+</text>
+    <text x="609" y="565" font-family="'Consolas', monospace" font-size="14" fill="#38BDF8">Pos. Encoding</text>
+    <rect x="444" y="582" width="286" height="44" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1.25"/>
+    <text x="587" y="610" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Output Embeddings (Shifted)</text>
+  </g>
+
+  <g id="layernorm-header" data-pptx-bounds="796 128 428 34">
+    <text x="796" y="152" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#F5A623">RESIDUAL &amp; NORM SUB-LAYER WRAPPER</text>
+  </g>
+
+  <g id="layernorm-formula" data-pptx-replace-with="formula" data-pptx-x="808" data-pptx-y="174" data-pptx-width="404" data-pptx-height="50" data-pptx-bounds="808 174 404 50">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{LayerNorm}(x + \\mathrm{Sublayer}(x))","display":"block","font_size":24,"color":"#F5A623","align":"center"}
+    ]]></metadata>
+    <text x="1010" y="207" text-anchor="middle" font-family="'Cambria', serif" font-size="24" fill="#F5A623">LayerNorm(x + Sublayer(x))</text>
+  </g>
+
+  <g id="model-specs-ledger" data-pptx-bounds="796 246 428 388">
+    <text x="796" y="272" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5">MODEL SPECIFICATIONS · BASE VS BIG</text>
+    <line x1="796" y1="286" x2="1224" y2="286" stroke="#3C5A80" stroke-width="1.5"/>
+
+    <g font-family="'Consolas', monospace" font-size="16" font-weight="bold">
+      <text x="802" y="314" fill="#B4CBE0">PARAMETER</text>
+      <text x="1044" y="314" text-anchor="end" fill="#38BDF8">BASE</text>
+      <text x="1216" y="314" text-anchor="end" fill="#F5A623">BIG</text>
+    </g>
+    <line x1="796" y1="326" x2="1224" y2="326" stroke="#3C5A80" stroke-width="1"/>
+
+    <g font-family="'Consolas', monospace" font-size="18">
+      <text x="802" y="358" fill="#E8F1FA">Layers (N)</text>
+      <text x="1044" y="358" text-anchor="end" fill="#E8F1FA">6</text>
+      <text x="1216" y="358" text-anchor="end" fill="#F5A623" font-weight="bold">6</text>
+      <line x1="796" y1="372" x2="1224" y2="372" stroke="#1D3E6B" stroke-width="1"/>
+
+      <text x="802" y="404" fill="#E8F1FA">d_model</text>
+      <text x="1044" y="404" text-anchor="end" fill="#E8F1FA">512</text>
+      <text x="1216" y="404" text-anchor="end" fill="#F5A623" font-weight="bold">1,024</text>
+      <line x1="796" y1="418" x2="1224" y2="418" stroke="#1D3E6B" stroke-width="1"/>
+
+      <text x="802" y="450" fill="#E8F1FA">Heads (h)</text>
+      <text x="1044" y="450" text-anchor="end" fill="#E8F1FA">8</text>
+      <text x="1216" y="450" text-anchor="end" fill="#F5A623" font-weight="bold">16</text>
+      <line x1="796" y1="464" x2="1224" y2="464" stroke="#1D3E6B" stroke-width="1"/>
+
+      <text x="802" y="496" fill="#E8F1FA">d_k = d_v</text>
+      <text x="1044" y="496" text-anchor="end" fill="#E8F1FA">64</text>
+      <text x="1216" y="496" text-anchor="end" fill="#F5A623" font-weight="bold">64</text>
+      <line x1="796" y1="510" x2="1224" y2="510" stroke="#1D3E6B" stroke-width="1"/>
+
+      <text x="802" y="542" fill="#E8F1FA">Inner FFN (d_ff)</text>
+      <text x="1044" y="542" text-anchor="end" fill="#E8F1FA">2,048</text>
+      <text x="1216" y="542" text-anchor="end" fill="#F5A623" font-weight="bold">4,096</text>
+      <line x1="796" y1="556" x2="1224" y2="556" stroke="#3C5A80" stroke-width="1.25"/>
+    </g>
+
+    <rect x="796" y="568" width="428" height="60" rx="4" fill="#15325A" stroke="#3C5A80" stroke-width="1"/>
+    <text x="812" y="605" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#B4CBE0">PARAMETERS</text>
+    <text x="1044" y="606" text-anchor="end" font-family="'Cambria', serif" font-size="24" font-weight="bold" fill="#38BDF8">~65M</text>
+    <text x="1212" y="606" text-anchor="end" font-family="'Cambria', serif" font-size="24" font-weight="bold" fill="#F5A623">~213M</text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F003, F004, F005, F024, F028 · ALL SUB-LAYERS OUTPUT DIMENSION d_model</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 04 / 15</text>
+  </g>
+</svg>

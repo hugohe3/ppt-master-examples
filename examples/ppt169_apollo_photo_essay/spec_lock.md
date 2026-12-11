@@ -7,20 +7,20 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 对太空史有兴趣但不是专业读者的中文观众，知道"阿波罗登月"这个名字，记得一两张照片，但说不清这四年里到底发生了几件事
-- objective: 用满版照片建立在场感、用少量精确的数字把 1968–1972 串成一条时间线，成功标志是观众能复述四个关键时刻、说出每张照片的拍摄者与时刻，并意识到最后一次离开月面已过去半个多世纪
-- core_message: 从 1968 年 12 月 21 日到 1972 年 12 月 19 日，1,459 天，人类九次抵达月球、六次落上去、十二个人走过月面，然后再没有回去
+- audience: 对太空史有兴趣但非专业航空航天背景的中文观众，知道“阿波罗登月”与一两张名照，但不清楚 1968–1972 四年里的关键转折、拍摄者与时间线
+- objective: 用真实 NASA 公有领域照片与精确的档案数字串起 1968–1972 四年时间线，使观众能复述绕月、登月、遇险返航与地质收官四个关键节点、说出名照的拍摄者与时刻，并感受人类离开月面已逾半个世纪的分量
+- core_message: 从 1968 年 12 月 21 日到 1972 年 12 月 19 日，1,459 天，人类九次飞抵月球、六次成功落月、十二人走过月面，带回 382 公斤月岩，随后再未重返
 - consumption_mode: presentation
 
 ## mode
 - mode: custom
 - mode_references: narrative
-- mode_behavior: 以 situation → tension → resolution 走四年——1968 设赌注、1969 兑现、1970 崩塌、1971–72 收束；页标题写成推进故事的句子而非标签；张力页与呼吸页按情节需要交替，不做机械轮转；人物、时刻、器材是抓手，抽象的"人类壮举"不作为论据。
+- mode_behavior: 以 situation → tension → resolution 贯通四年——1968 设下赌注、1969 兑现承诺、1970 危机与奇迹返航、1971–1972 从插旗迈向野外地质考察并沉静收束；每一页标题都是推动故事前进的完整句子而非静态标签；以具体人物、UTC 时刻、镜头与月岩重量为叙事抓手，拒绝空泛口号。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: photo-editorial
-- visual_style_behavior: 满版出血照片是页面脊椎，文字只做指认、计数与图注；装饰只有发丝细线、编号章标与小字图注，任何卡片、图标、装饰阴影都不与照片争注意力。构图在四种之间轮换——L 形文字区、标题跨压照片明暗交界、破边的浮动图注卡、无照片时退回 editorial 多栏文字页；相邻两页不重复同一种。留白给文字、出血给照片；文字侧永远是安静的中性暗色，锈橙只落在编号、细线与一两个关键词上。整卷平面，唯一允许的渐变是压字用的方向性 scrim。
+- visual_style_behavior: 档案暗房画册美学——10 幅真实 NASA 照片构成全册视觉脊椎，文字只做指认、计数、引言与精确图注；摒弃一切 SaaS 卡片、装饰图标与浮夸投影，只保留发丝细线、锈橙章节编号、等宽胶片档案编号与必要的方向性暗房渐变 scrim。构图在满版 L 形暗空文字区、跨明暗交界大标题、右侧竖向 70mm 胶片视窗、带聚焦放大镜的月壤特写、高反差单色暗房印样、无照片时的精准暗房出版排印/轨道制图/原生数据账本之间有节奏轮换，相邻两页绝不重复同一构图。
 
 ## colors
 - background: #0B0E11
@@ -39,12 +39,14 @@
 - title_family: Times New Roman, SimSun
 - body_family: Arial, Microsoft YaHei
 - display_family: Times New Roman, SimSun
-- body: 30
-- title: 54
-- subtitle: 40
-- display: 78
+- code_family: Consolas, Microsoft YaHei
+- display: 76
+- title: 50
+- subtitle: 34
+- body: 28
 - annotation: 22
 - footnote: 18
+- code: 18
 
 ## icons
 - library: none

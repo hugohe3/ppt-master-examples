@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5"/>
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1"/>
+  <line id="takeaway-div-1" data-pptx-role="decoration" x1="440" y1="490" x2="440" y2="626" stroke="#3C5A80" stroke-width="1" stroke-dasharray="4,4"/>
+  <line id="takeaway-div-2" data-pptx-role="decoration" x1="840" y1="490" x2="840" y2="626" stroke="#3C5A80" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
+    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART III · COMPLEXITY PROOF (PAPER TABLE 1)</text>
+    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Why Self-Attention? Complexity Analysis (Table 1)</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1"/>
+  </g>
+
+  <g id="table-1-complexity" data-pptx-replace-with="table" data-pptx-bounds="56 130 1168 334" data-pptx-fallback-sha256="d20f4d10b3c00a2afb7fb591b8ab414277a7bb0f47cf065ff6f99e415c4dfead">
+    <metadata type="application/json"><![CDATA[
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "table-1-complexity",
+        "x": 56,
+        "y": 130,
+        "width": 1168,
+        "height": 334,
+        "column_widths": [408, 260, 250, 250],
+        "row_heights": [62, 68, 68, 68, 68],
+        "header_rows": 1,
+        "style": {
+          "font_family": "Segoe UI",
+          "font_size": 18,
+          "header_font_size": 16,
+          "band_row": false,
+          "header_fill": "#15325A",
+          "header_text": "#7FB3D5",
+          "body_fill": "#10284A",
+          "body_text": "#E8F1FA",
+          "valign": "middle",
+          "padding": 10
+        },
+        "defaults": {
+          "cell": {
+            "borders": {
+              "top": {"style": "solid", "color": "#3C5A80", "width": 1},
+              "bottom": {"style": "solid", "color": "#3C5A80", "width": 1},
+              "left": {"style": "none"},
+              "right": {"style": "none"}
+            }
+          }
+        },
+        "columns": [
+          {"text": "Layer Type", "align": "l", "bold": true},
+          {"text": "Complexity per Layer", "align": "ctr", "bold": true},
+          {"text": "Sequential Operations", "align": "ctr", "bold": true},
+          {"text": "Maximum Path Length", "align": "ctr", "bold": true}
+        ],
+        "rows": [
+          [
+            {"text": "Self-Attention", "align": "l", "bold": true, "fill": "#15325A", "color": "#F5A623"},
+            {"text": "O(n² · d)", "align": "ctr", "bold": true, "fill": "#15325A", "color": "#E8F1FA"},
+            {"text": "O(1)", "align": "ctr", "bold": true, "fill": "#15325A", "color": "#4ADE80"},
+            {"text": "O(1)", "align": "ctr", "bold": true, "fill": "#15325A", "color": "#4ADE80"}
+          ],
+          [
+            {"text": "Recurrent", "align": "l", "bold": true, "color": "#E8F1FA"},
+            {"text": "O(n · d²)", "align": "ctr", "color": "#B4CBE0"},
+            {"text": "O(n)", "align": "ctr", "bold": true, "color": "#F87171"},
+            {"text": "O(n)", "align": "ctr", "bold": true, "color": "#F87171"}
+          ],
+          [
+            {"text": "Convolutional (kernel k)", "align": "l", "bold": true, "color": "#E8F1FA"},
+            {"text": "O(k · n · d²)", "align": "ctr", "color": "#B4CBE0"},
+            {"text": "O(1)", "align": "ctr", "color": "#4ADE80"},
+            {"text": "O(log_k n)", "align": "ctr", "color": "#38BDF8"}
+          ],
+          [
+            {"text": "Self-Attention (restricted, r)", "align": "l", "bold": true, "color": "#E8F1FA"},
+            {"text": "O(r · n · d)", "align": "ctr", "color": "#B4CBE0"},
+            {"text": "O(1)", "align": "ctr", "color": "#4ADE80"},
+            {"text": "O(n / r)", "align": "ctr", "color": "#B4CBE0"}
+          ]
+        ]
+      }
+    ]]></metadata>
+
+    <rect x="56" y="130" width="1168" height="62" fill="#15325A"/>
+    <rect x="56" y="192" width="1168" height="68" fill="#15325A"/>
+    <rect x="56" y="260" width="1168" height="68" fill="#10284A"/>
+    <rect x="56" y="328" width="1168" height="68" fill="#10284A"/>
+    <rect x="56" y="396" width="1168" height="68" fill="#10284A"/>
+
+    <g stroke="#3C5A80" stroke-width="1">
+      <line x1="56" y1="130" x2="1224" y2="130"/>
+      <line x1="56" y1="192" x2="1224" y2="192"/>
+      <line x1="56" y1="260" x2="1224" y2="260"/>
+      <line x1="56" y1="328" x2="1224" y2="328"/>
+      <line x1="56" y1="396" x2="1224" y2="396"/>
+      <line x1="56" y1="464" x2="1224" y2="464"/>
+    </g>
+
+    <g font-size="16" font-weight="bold" fill="#7FB3D5">
+      <text x="74" y="167">Layer Type</text>
+      <text x="594" y="167" text-anchor="middle">Complexity per Layer</text>
+      <text x="849" y="167" text-anchor="middle">Sequential Operations</text>
+      <text x="1099" y="167" text-anchor="middle">Maximum Path Length</text>
+    </g>
+
+    <g font-size="18">
+      <text x="74" y="232" font-weight="bold" fill="#F5A623">Self-Attention</text>
+      <text x="594" y="232" text-anchor="middle" font-weight="bold" fill="#E8F1FA">O(n² · d)</text>
+      <text x="849" y="232" text-anchor="middle" font-weight="bold" fill="#4ADE80">O(1)</text>
+      <text x="1099" y="232" text-anchor="middle" font-weight="bold" fill="#4ADE80">O(1)</text>
+
+      <text x="74" y="300" font-weight="bold" fill="#E8F1FA">Recurrent</text>
+      <text x="594" y="300" text-anchor="middle" fill="#B4CBE0">O(n · d²)</text>
+      <text x="849" y="300" text-anchor="middle" font-weight="bold" fill="#F87171">O(n)</text>
+      <text x="1099" y="300" text-anchor="middle" font-weight="bold" fill="#F87171">O(n)</text>
+
+      <text x="74" y="368" font-weight="bold" fill="#E8F1FA">Convolutional (kernel k)</text>
+      <text x="594" y="368" text-anchor="middle" fill="#B4CBE0">O(k · n · d²)</text>
+      <text x="849" y="368" text-anchor="middle" fill="#4ADE80">O(1)</text>
+      <text x="1099" y="368" text-anchor="middle" fill="#38BDF8">O(log_k n)</text>
+
+      <text x="74" y="436" font-weight="bold" fill="#E8F1FA">Self-Attention (restricted, r)</text>
+      <text x="594" y="436" text-anchor="middle" fill="#B4CBE0">O(r · n · d)</text>
+      <text x="849" y="436" text-anchor="middle" fill="#4ADE80">O(1)</text>
+      <text x="1099" y="436" text-anchor="middle" fill="#B4CBE0">O(n / r)</text>
+    </g>
+  </g>
+
+  <g id="takeaway-compute" data-pptx-bounds="56 486 368 148">
+    <use data-icon="tabler-outline/cpu" x="56" y="492" width="28" height="28" fill="#F5A623" stroke-width="2"/>
+    <text x="94" y="514" font-size="22" font-weight="bold" fill="#F5A623">Faster When n &lt; d</text>
+    <text x="56" y="548" font-size="18" fill="#E8F1FA">In MT with BPE or word-piece<tspan x="56" dy="26">tokens, sentence length <tspan font-family="'Consolas', monospace" fill="#F5A623" font-weight="bold">n &lt; d</tspan></tspan><tspan x="56" dy="26">(512), beating recurrence speed.</tspan></text>
+  </g>
+
+  <g id="takeaway-parallel" data-pptx-bounds="456 486 368 148">
+    <use data-icon="tabler-outline/bolt" x="456" y="492" width="28" height="28" fill="#4ADE80" stroke-width="2"/>
+    <text x="494" y="514" font-size="22" font-weight="bold" fill="#4ADE80">O(1) Parallel Ops</text>
+    <text x="456" y="548" font-size="18" fill="#E8F1FA">Zero sequential dependency across<tspan x="456" dy="26">positions lets GPUs evaluate the</tspan><tspan x="456" dy="26">entire sequence in one pass.</tspan></text>
+  </g>
+
+  <g id="takeaway-path" data-pptx-bounds="856 486 368 148">
+    <use data-icon="tabler-outline/git-fork" x="856" y="492" width="28" height="28" fill="#38BDF8" stroke-width="2"/>
+    <text x="894" y="514" font-size="22" font-weight="bold" fill="#38BDF8">O(1) Max Path Length</text>
+    <text x="856" y="548" font-size="18" fill="#E8F1FA">Direct constant-length links ease<tspan x="856" dy="26">long-range dependency learning</tspan><tspan x="856" dy="26">versus O(log_k n) or O(n) hops.</tspan></text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F009, F030 · n = SEQ LENGTH, d = REP. DIM, k = KERNEL, r = WINDOW</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 09 / 15</text>
+  </g>
+</svg>

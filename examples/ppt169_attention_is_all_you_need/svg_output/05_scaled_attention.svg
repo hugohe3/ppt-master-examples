@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <defs>
+    <filter id="amberGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+      <feFlood flood-color="#F5A623" flood-opacity="0.4" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5"/>
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1"/>
+  <rect id="sdpa-formula-bg" data-pptx-role="decoration" x="492" y="128" width="732" height="152" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1.25"/>
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
+    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART II · CORE MECHANISM 01</text>
+    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Scaled Dot-Product Attention &amp; the 1/√d_k Stabilizer</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1"/>
+  </g>
+
+  <g id="attn-core-module" data-pptx-bounds="56 128 412 152">
+    <g id="p05-hero-badge" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="56 128 412 152" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#15325A" stroke="#F5A623" stroke-width="2">
+      <path d="M 74.24 128 L 468 128 L 468 128 L 468 261.76 L 449.76 280 L 56 280 L 56 280 L 56 146.24 Z"/>
+    </g>
+    <text x="80" y="160" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#F5A623">CORE ENGINE · EQUATION (1)</text>
+    <text x="80" y="196" font-size="22" font-weight="bold" fill="#E8F1FA">Batched Matrix Attention</text>
+    <text x="80" y="226" font-size="18" fill="#B4CBE0">Packs queries <tspan font-family="'Consolas', monospace" fill="#E8F1FA">Q</tspan>, keys <tspan font-family="'Consolas', monospace" fill="#E8F1FA">K</tspan>, and values <tspan font-family="'Consolas', monospace" fill="#E8F1FA">V</tspan><tspan x="80" dy="25">into fast matrix multiplications.</tspan></text>
+  </g>
+
+  <g id="sdpa-formula" data-pptx-replace-with="formula" data-pptx-x="508" data-pptx-y="138" data-pptx-width="700" data-pptx-height="132" data-pptx-bounds="508 138 700 132">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{Attention}(Q, K, V) = \\mathrm{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V","display":"block","font_size":32,"color":"#F5A623","align":"center"}
+    ]]></metadata>
+    <text x="858" y="216" text-anchor="middle" font-family="'Cambria', serif" font-size="32" fill="#F5A623">Attention(Q, K, V) = softmax(QKᵀ / √d_k) V</text>
+  </g>
+
+  <g id="sdpa-pipeline" data-pptx-bounds="56 304 720 328">
+    <rect x="56" y="304" width="720" height="328" rx="4" fill="#10284A" fill-opacity="0.72" stroke="#3C5A80" stroke-width="1"/>
+    <text x="80" y="336" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5">FIVE-STAGE MATRIX EXECUTION PIPELINE</text>
+    <text x="752" y="336" text-anchor="end" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">d_k = d_v = 64 (BASE)</text>
+    <line x1="80" y1="350" x2="752" y2="350" stroke="#3C5A80" stroke-width="1"/>
+
+    <rect x="78" y="408" width="106" height="90" rx="4" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5"/>
+    <text x="131" y="446" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">MatMul</text>
+    <text x="131" y="476" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" fill="#7FB3D5">Q · Kᵀ</text>
+
+    <g id="p05-step-arr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="190 444 30 18" fill="#7FB3D5" stroke="none">
+      <path d="M 190 448.5 L 211 448.5 L 211 444 L 220 453 L 211 462 L 211 457.5 L 190 457.5 Z"/>
+    </g>
+
+    <rect x="226" y="402" width="100" height="102" rx="4" fill="#15325A" stroke="#F5A623" stroke-width="2" filter="url(#amberGlow)"/>
+    <text x="276" y="442" text-anchor="middle" font-size="18" font-weight="bold" fill="#F5A623">Scale</text>
+    <text x="276" y="474" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#E8F1FA">÷ √d_k</text>
+
+    <g id="p05-step-arr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="332 444 30 18" fill="#F5A623" stroke="none">
+      <path d="M 332 448.5 L 353 448.5 L 353 444 L 362 453 L 353 462 L 353 457.5 L 332 457.5 Z"/>
+    </g>
+
+    <rect x="368" y="408" width="100" height="90" rx="4" fill="#0B1F3A" stroke="#F87171" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="418" y="444" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Mask</text>
+    <text x="418" y="474" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#F87171">opt. (−∞)</text>
+
+    <g id="p05-step-arr-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="474 444 30 18" fill="#38BDF8" stroke="none">
+      <path d="M 474 448.5 L 495 448.5 L 495 444 L 504 453 L 495 462 L 495 457.5 L 474 457.5 Z"/>
+    </g>
+
+    <rect x="510" y="408" width="100" height="90" rx="4" fill="#0B1F3A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="560" y="446" text-anchor="middle" font-size="18" font-weight="bold" fill="#38BDF8">SoftMax</text>
+    <text x="560" y="474" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">row-wise</text>
+
+    <g id="p05-step-arr-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="616 444 30 18" fill="#7FB3D5" stroke="none">
+      <path d="M 616 448.5 L 637 448.5 L 637 444 L 646 453 L 637 462 L 637 457.5 L 616 457.5 Z"/>
+    </g>
+
+    <rect x="652" y="408" width="104" height="90" rx="4" fill="#15325A" stroke="#4ADE80" stroke-width="1.5"/>
+    <text x="704" y="446" text-anchor="middle" font-size="18" font-weight="bold" fill="#4ADE80">MatMul</text>
+    <text x="704" y="476" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" fill="#E8F1FA">× V</text>
+
+    <line x1="131" y1="364" x2="131" y2="404" stroke="#7FB3D5" stroke-width="1.25"/>
+    <text x="131" y="384" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#E8F1FA">Q, K</text>
+    <line x1="704" y1="364" x2="704" y2="404" stroke="#4ADE80" stroke-width="1.25"/>
+    <text x="704" y="384" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#4ADE80">V</text>
+
+    <line x1="80" y1="538" x2="752" y2="538" stroke="#3C5A80" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="80" y="572" font-size="18" fill="#E8F1FA">Dot-product attention is <tspan fill="#38BDF8" font-weight="bold">much faster and more space-efficient</tspan> in practice<tspan x="80" dy="26">than additive attention because it maps directly to optimized matrix multiply.</tspan></text>
+  </g>
+
+  <g id="scaling-rationale" data-pptx-bounds="796 304 428 328">
+    <rect x="796" y="304" width="428" height="328" rx="4" fill="#15325A" fill-opacity="0.72" stroke="#F5A623" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/adjustments-horizontal" x="818" y="324" width="28" height="28" fill="#F5A623" stroke-width="2"/>
+    <text x="856" y="346" font-size="22" font-weight="bold" fill="#F5A623">Why Scale by 1/√d_k?</text>
+    <line x1="818" y1="364" x2="1202" y2="364" stroke="#3C5A80" stroke-width="1"/>
+
+    <rect x="818" y="380" width="384" height="62" rx="3" fill="#0B1F3A" stroke="#F87171" stroke-width="1.25"/>
+    <text x="834" y="406" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#F87171">UNSCALED (LARGE d_k)</text>
+    <text x="834" y="430" font-size="16" fill="#B4CBE0">Large dot products push softmax flat → tiny ∇</text>
+
+    <rect x="818" y="454" width="384" height="62" rx="3" fill="#0B1F3A" stroke="#4ADE80" stroke-width="1.25"/>
+    <text x="834" y="480" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#4ADE80">SCALED (÷ √d_k = ÷ 8)</text>
+    <text x="834" y="504" font-size="16" fill="#E8F1FA">Counteracts variance growth → stable gradients</text>
+
+    <text x="818" y="546" font-size="18" fill="#E8F1FA">For <tspan font-family="'Consolas', monospace" fill="#F5A623" font-weight="bold">d_k = 64</tspan>, dividing by <tspan font-family="'Consolas', monospace" fill="#F5A623" font-weight="bold">√64 = 8</tspan><tspan x="818" dy="26">keeps softmax responsive during</tspan><tspan x="818" dy="26">early backpropagation steps.</tspan></text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F006, F022 · NATIVE POWERPOINT OMML FORMULA EMBEDDED</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 05 / 15</text>
+  </g>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5"/>
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1"/>
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
+    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART IV · ABLATIONS &amp; GENERALIZATION</text>
+    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Ablations &amp; Generalization Beyond Translation</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1"/>
+  </g>
+
+  <g id="ablation-ledger" data-pptx-bounds="56 128 684 504">
+    <text x="56" y="152" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5">FIVE ARCHITECTURAL ABLATION FINDINGS (WMT 2014 EN-DE)</text>
+    <line x1="56" y1="166" x2="740" y2="166" stroke="#3C5A80" stroke-width="1.5"/>
+
+    <rect x="56" y="180" width="142" height="32" rx="3" fill="#15325A" stroke="#F87171" stroke-width="1.25"/>
+    <text x="127" y="202" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#F87171">−0.9 BLEU</text>
+    <text x="216" y="202" font-size="20" font-weight="bold" fill="#E8F1FA">Single-Head Attention (h = 1)</text>
+    <text x="216" y="230" font-size="18" fill="#B4CBE0">1 head loses <tspan fill="#F87171" font-weight="bold">0.9 BLEU</tspan> below the best multi-head setting.</text>
+    <line x1="56" y1="254" x2="740" y2="254" stroke="#1D3E6B" stroke-width="1"/>
+
+    <rect x="56" y="272" width="142" height="32" rx="3" fill="#15325A" stroke="#F87171" stroke-width="1.25"/>
+    <text x="127" y="294" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#F87171">HURTS BLEU</text>
+    <text x="216" y="294" font-size="20" font-weight="bold" fill="#E8F1FA">Reducing Key Dimension (d_k)</text>
+    <text x="216" y="322" font-size="18" fill="#B4CBE0">Reducing d_k degrades attention scoring quality.</text>
+    <line x1="56" y1="346" x2="740" y2="346" stroke="#1D3E6B" stroke-width="1"/>
+
+    <rect x="56" y="364" width="142" height="32" rx="3" fill="#15325A" stroke="#4ADE80" stroke-width="1.25"/>
+    <text x="127" y="386" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#4ADE80">SCALES UP</text>
+    <text x="216" y="386" font-size="20" font-weight="bold" fill="#E8F1FA">Bigger Models Perform Better</text>
+    <text x="216" y="414" font-size="18" fill="#B4CBE0">Scaling width &amp; inner FFN steadily raises translation quality.</text>
+    <line x1="56" y1="438" x2="740" y2="438" stroke="#1D3E6B" stroke-width="1"/>
+
+    <rect x="56" y="456" width="142" height="32" rx="3" fill="#15325A" stroke="#4ADE80" stroke-width="1.25"/>
+    <text x="127" y="478" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#4ADE80">HELPS FIT</text>
+    <text x="216" y="478" font-size="20" font-weight="bold" fill="#E8F1FA">Residual Dropout Regularization</text>
+    <text x="216" y="506" font-size="18" fill="#B4CBE0">Dropout is very helpful in avoiding over-fitting across layers.</text>
+    <line x1="56" y1="530" x2="740" y2="530" stroke="#1D3E6B" stroke-width="1"/>
+
+    <rect x="56" y="548" width="142" height="32" rx="3" fill="#15325A" stroke="#38BDF8" stroke-width="1.25"/>
+    <text x="127" y="570" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">PARITY</text>
+    <text x="216" y="570" font-size="20" font-weight="bold" fill="#E8F1FA">Learned vs. Sinusoidal Encoding</text>
+    <text x="216" y="598" font-size="18" fill="#B4CBE0">Learned positional embeddings yield <tspan fill="#38BDF8" font-weight="bold">nearly identical</tspan> results.</text>
+    <line x1="56" y1="624" x2="740" y2="624" stroke="#3C5A80" stroke-width="1.25"/>
+  </g>
+
+  <g id="wsj-parsing-f1" data-pptx-replace-with="chart" data-pptx-bounds="764 128 460 398" data-pptx-fallback-sha256="ab6a546287c00bc84f4523bc38bc8fc1149030a189cb7e87afa95db018114e5b">
+    <metadata type="application/json"><![CDATA[
+      {
+        "name": "wsj-parsing-f1",
+        "x": 764,
+        "y": 128,
+        "width": 460,
+        "height": 398,
+        "plot_area": {"x": 836, "y": 192, "width": 360, "height": 280},
+        "type": "column",
+        "grouping": "clustered",
+        "gap_width": 114,
+        "title": {"text": "WSJ Sec. 23 Parsing F1 (Axis 88–95)", "font_size": 17, "color": "#E8F1FA", "font_family": "Segoe UI"},
+        "categories": ["WSJ Only", "Semi-Supervised"],
+        "series": [
+          {
+            "name": "F1 Score",
+            "values": [91.3, 92.7],
+            "point_colors": ["#7FB3D5", "#F5A623"]
+          }
+        ],
+        "axes": {
+          "category": {"kind": "text", "position": "bottom", "visible": true, "label_position": "next_to", "color": "#E8F1FA", "font_size": 15},
+          "value": {"kind": "value", "position": "left", "visible": true, "minimum": 88, "maximum": 95, "major_unit": 1, "major_gridlines": true, "color": "#B4CBE0", "font_size": 14}
+        },
+        "data_labels": {"show_value": true, "position": "outside_end", "font_size": 16, "bold": true, "color": "#E8F1FA"},
+        "show_legend": false,
+        "style": {
+          "colors": ["#7FB3D5"],
+          "chart_area_fill": "#10284A",
+          "plot_area_fill": "none",
+          "text_color": "#B4CBE0",
+          "axis_color": "#3C5A80",
+          "grid_color": "#1D3E6B",
+          "font_family": "Segoe UI",
+          "axis_font_size": 14
+        }
+      }
+    ]]></metadata>
+
+    <rect x="764" y="128" width="460" height="398" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1"/>
+    <text x="994" y="160" text-anchor="middle" font-size="17" font-weight="bold" fill="#E8F1FA">WSJ Sec. 23 Parsing F1 (Axis 88–95)</text>
+
+    <g id="wsj-parsing-f1-chartArea">
+      <g id="grid" stroke="#1D3E6B" stroke-width="1">
+        <line x1="836" y1="192" x2="1196" y2="192"/>
+        <line x1="836" y1="232" x2="1196" y2="232"/>
+        <line x1="836" y1="272" x2="1196" y2="272"/>
+        <line x1="836" y1="312" x2="1196" y2="312"/>
+        <line x1="836" y1="352" x2="1196" y2="352"/>
+        <line x1="836" y1="392" x2="1196" y2="392"/>
+        <line x1="836" y1="432" x2="1196" y2="432"/>
+      </g>
+      <g id="axis-lines" stroke="#3C5A80" stroke-width="1.5">
+        <line x1="836" y1="192" x2="836" y2="472"/>
+        <line x1="836" y1="472" x2="1196" y2="472"/>
+      </g>
+      <g font-size="14" fill="#B4CBE0" text-anchor="end">
+        <text x="824" y="477">88</text>
+        <text x="824" y="437">89</text>
+        <text x="824" y="397">90</text>
+        <text x="824" y="357">91</text>
+        <text x="824" y="317">92</text>
+        <text x="824" y="277">93</text>
+        <text x="824" y="237">94</text>
+        <text x="824" y="197">95</text>
+      </g>
+      <!-- chart-plot-area: object=wsj-parsing-f1 | 836,192,1196,472 -->
+      <rect x="884" y="340" width="84" height="132" fill="#7FB3D5"/>
+      <text x="926" y="328" text-anchor="middle" font-size="16" font-weight="bold" fill="#E8F1FA">91.3</text>
+      <text x="926" y="502" text-anchor="middle" font-size="15" fill="#E8F1FA">WSJ Only</text>
+
+      <rect x="1064" y="284" width="84" height="188" fill="#F5A623"/>
+      <text x="1106" y="272" text-anchor="middle" font-size="16" font-weight="bold" fill="#E8F1FA">92.7</text>
+      <text x="1106" y="502" text-anchor="middle" font-size="15" font-weight="bold" fill="#E8F1FA">Semi-Supervised</text>
+    </g>
+  </g>
+
+  <g id="parsing-takeaway" data-pptx-bounds="764 538 460 94">
+    <rect x="764" y="538" width="460" height="94" rx="4" fill="#15325A" stroke="#F5A623" stroke-width="1.25"/>
+    <use data-icon="tabler-outline/brain" x="784" y="556" width="28" height="28" fill="#F5A623" stroke-width="2"/>
+    <text x="822" y="576" font-size="18" font-weight="bold" fill="#F5A623">4-Layer Constituency Parsing</text>
+    <text x="784" y="608" font-size="16" fill="#E8F1FA">Reaches <tspan font-weight="bold">91.3</tspan> (WSJ-only) and <tspan fill="#F5A623" font-weight="bold">92.7 F1</tspan> semi-supervised.</text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F016, F017 · NATIVE DRAWINGML COLUMN CHART</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 13 / 15</text>
+  </g>
+</svg>

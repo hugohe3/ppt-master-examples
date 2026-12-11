@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A" />
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5" />
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1" />
+  <line id="band-divider" data-pptx-role="decoration" x1="56" y1="334" x2="1224" y2="334" stroke="#3C5A80" stroke-width="1.25" stroke-dasharray="8,4" />
+  <rect id="ffn-eq-bg" data-pptx-role="decoration" x="56" y="152" width="584" height="74" rx="4" fill="#10284A" stroke="#F5A623" stroke-width="1.25" />
+  <rect id="pe-eq-bg" data-pptx-role="decoration" x="56" y="378" width="584" height="156" rx="4" fill="#10284A" stroke="#38BDF8" stroke-width="1.25" />
+
+  <g id="slide-header" data-pptx-bounds="56 34 1168 74">
+    <text x="56" y="54" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART II · NON-LINEARITY &amp; ORDER</text>
+    <text x="56" y="94" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Position-wise FFN &amp; Sinusoidal Positional Encoding</text>
+    <line x1="56" y1="106" x2="1224" y2="106" stroke="#3C5A80" stroke-width="1" />
+  </g>
+
+  <g id="ffn-header" data-pptx-bounds="56 120 584 28">
+    <text x="56" y="142" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#F5A623">01 · POSITION-WISE FEED-FORWARD NETWORK (FFN)</text>
+  </g>
+
+  <g id="ffn-formula" data-pptx-replace-with="formula" data-pptx-x="68" data-pptx-y="160" data-pptx-width="560" data-pptx-height="58" data-pptx-bounds="68 160 560 58">
+    <metadata type="application/json">
+      {"latex":"\\mathrm{FFN}(x) = \\max(0, xW_1 + b_1)W_2 + b_2","display":"block","font_size":24,"color":"#F5A623","align":"center"}
+    </metadata>
+    <text x="348" y="198" text-anchor="middle" font-family="'Cambria', serif" font-size="24" fill="#F5A623">FFN(x) = max(0, xW₁ + b₁) W₂ + b₂</text>
+  </g>
+
+  <g id="ffn-note" data-pptx-bounds="56 236 584 86">
+    <text font-size="18" fill="#E8F1FA" x="56" y="260">Applied identically and independently to every token position:</text><text font-size="18" fill="#E8F1FA" x="56" y="286"><tspan>expands width <tspan fill="#F5A623" font-weight="bold">4× (512 → 2048 → 512)</tspan> through a ReLU gate,</tspan></text><text font-size="18" fill="#E8F1FA" x="56" y="312">using distinct learned parameters across layers.</text></g>
+
+  <g id="ffn-diagram" data-pptx-bounds="664 120 560 202">
+    <rect x="664" y="120" width="560" height="202" rx="4" fill="#10284A" fill-opacity="0.72" stroke="#3C5A80" stroke-width="1" />
+    <text x="684" y="146" font-family="'Consolas', monospace" font-size="14" font-weight="bold" fill="#7FB3D5">4× EXPANSION BOTTLENECK PER POSITION (BASE)</text>
+
+    <rect x="692" y="188" width="94" height="72" rx="3" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5" />
+    <text x="739" y="220" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#E8F1FA">512</text>
+    <text x="739" y="244" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">d_model</text>
+
+    <g id="p08-ffn-arr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="798 212 46 22" fill="#7FB3D5" stroke="none">
+      <path d="M 798 217.5 L 833 217.5 L 833 212 L 844 223 L 833 234 L 833 228.5 L 798 228.5 Z" />
+    </g>
+    <text x="821" y="202" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">W₁</text>
+
+    <rect x="856" y="160" width="174" height="128" rx="4" fill="#15325A" stroke="#F5A623" stroke-width="2" />
+    <text x="943" y="206" text-anchor="middle" font-family="'Cambria', serif" font-size="32" font-weight="bold" fill="#F5A623">2,048</text>
+    <text x="943" y="236" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#E8F1FA">ReLU · d_ff</text>
+    <text x="943" y="264" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">(4,096 in Big)</text>
+
+    <g id="p08-ffn-arr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1042 212 46 22" fill="#F5A623" stroke="none">
+      <path d="M 1042 217.5 L 1077 217.5 L 1077 212 L 1088 223 L 1077 234 L 1077 228.5 L 1042 228.5 Z" />
+    </g>
+    <text x="1065" y="202" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#F5A623">W₂</text>
+
+    <rect x="1100" y="188" width="94" height="72" rx="3" fill="#0B1F3A" stroke="#4ADE80" stroke-width="1.5" />
+    <text x="1147" y="220" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#4ADE80">512</text>
+    <text x="1147" y="244" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">d_model</text>
+  </g>
+
+  <g id="pe-header" data-pptx-bounds="56 346 584 28">
+    <text x="56" y="368" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">02 · SINUSOIDAL POSITIONAL ENCODING (PE)</text>
+  </g>
+
+  <g id="pe-formula-sin" data-pptx-replace-with="formula" data-pptx-x="68" data-pptx-y="384" data-pptx-width="560" data-pptx-height="68" data-pptx-bounds="68 384 560 68">
+    <metadata type="application/json">
+      {"latex":"PE_{(pos, 2i)} = \\sin\\left(\\frac{pos}{10000^{2i / d_{\\mathrm{model}}}}\\right)","display":"block","font_size":20,"color":"#38BDF8","align":"center"}
+    </metadata>
+    <text x="348" y="426" text-anchor="middle" font-family="'Cambria', serif" font-size="20" fill="#38BDF8">PE(pos, 2i) = sin( pos / 10000^(2i / d_model) )</text>
+  </g>
+
+  <g id="pe-formula-cos" data-pptx-replace-with="formula" data-pptx-x="68" data-pptx-y="458" data-pptx-width="560" data-pptx-height="68" data-pptx-bounds="68 458 560 68">
+    <metadata type="application/json">
+      {"latex":"PE_{(pos, 2i+1)} = \\cos\\left(\\frac{pos}{10000^{2i / d_{\\mathrm{model}}}}\\right)","display":"block","font_size":20,"color":"#7FB3D5","align":"center"}
+    </metadata>
+    <text x="348" y="500" text-anchor="middle" font-family="'Cambria', serif" font-size="20" fill="#7FB3D5">PE(pos, 2i+1) = cos( pos / 10000^(2i / d_model) )</text>
+  </g>
+
+  <g id="pe-note" data-pptx-bounds="56 544 584 90">
+    <text font-size="18" fill="#E8F1FA" x="56" y="568"><tspan fill="#38BDF8" font-weight="bold">Linear Relative Offsets:</tspan> For any fixed offset k, PE(pos+k) is a</text><text font-size="18" fill="#E8F1FA" x="56" y="594">linear function of PE(pos), aiding extrapolation. Learned PE</text><text font-size="18" fill="#E8F1FA" x="56" y="620"><tspan>gave <tspan fill="#F5A623" font-weight="bold">nearly identical results</tspan> without extrapolation capability.</tspan></text></g>
+
+  <g id="pe-wave-plot" data-pptx-bounds="664 346 560 288">
+    <rect x="664" y="346" width="560" height="288" rx="4" fill="#10284A" fill-opacity="0.72" stroke="#3C5A80" stroke-width="1" />
+    
+  <g transform="translate(684, 362) scale(1.08333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M21 12h-2c-.894 0 -1.662 -.857 -1.761 -2c-.296 -3.45 -.749 -6 -2.749 -6s-2.5 3.582 -2.5 8s-.5 8 -2.5 8s-2.452 -2.547 -2.749 -6c-.1 -1.147 -.867 -2 -1.763 -2h-2" />
+  </g>
+    <text x="720" y="381" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">GEOMETRIC WAVELENGTHS: 2π → 10000·2π</text>
+
+    <line x1="792" y1="422" x2="1198" y2="422" stroke="#1D3E6B" stroke-width="1" />
+    <line x1="792" y1="474" x2="1198" y2="474" stroke="#1D3E6B" stroke-width="1" />
+    <line x1="792" y1="526" x2="1198" y2="526" stroke="#1D3E6B" stroke-width="1" />
+    <line x1="792" y1="578" x2="1198" y2="578" stroke="#1D3E6B" stroke-width="1" />
+
+    <g font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">
+      <text x="680" y="427" fill="#F5A623">λ = 2π</text>
+      <text x="680" y="479" fill="#38BDF8">λ = 20π</text>
+      <text x="680" y="531" fill="#7FB3D5">λ = 200π</text>
+      <text x="680" y="583">λ = 2×10⁴π</text>
+    </g>
+
+    <path d="M 792 422 Q 809 400 826 422 T 860 422 T 894 422 T 928 422 T 962 422 T 996 422 T 1030 422 T 1064 422 T 1098 422 T 1132 422 T 1166 422 T 1198 422" fill="none" stroke="#F5A623" stroke-width="2.25" />
+    <path d="M 792 474 Q 826 452 860 474 T 928 474 T 996 474 T 1064 474 T 1132 474 T 1198 474" fill="none" stroke="#38BDF8" stroke-width="2.25" />
+    <path d="M 792 526 Q 894 502 996 526 T 1198 526" fill="none" stroke="#7FB3D5" stroke-width="2.25" />
+    <path d="M 792 578 Q 996 558 1198 564" fill="none" stroke="#B4CBE0" stroke-width="2.25" />
+
+    <line x1="792" y1="604" x2="1198" y2="604" stroke="#3C5A80" stroke-width="1" />
+    <text x="995" y="624" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">Sequence Position (pos) →  High-Freq to Long-Range</text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F004, F008, F016, F025, F026, F029 · 3 NATIVE OMML FORMULAS</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 08 / 15</text>
+  </g>
+</svg>

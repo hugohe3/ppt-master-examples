@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#7FB3D5"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#F5A623"/>
+    </marker>
+  </defs>
+
+  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
+  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5"/>
+  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1"/>
+  <rect id="mha-eq1-bg" data-pptx-role="decoration" x="720" y="164" width="504" height="82" rx="4" fill="#10284A" stroke="#F5A623" stroke-width="1.25"/>
+  <rect id="mha-eq2-bg" data-pptx-role="decoration" x="720" y="294" width="504" height="78" rx="4" fill="#10284A" stroke="#38BDF8" stroke-width="1.25"/>
+
+  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
+    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART II · CORE MECHANISM 02</text>
+    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Multi-Head Attention: Parallel Subspaces at Constant Cost</text>
+    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1"/>
+  </g>
+
+  <g id="mha-concat-out" data-pptx-bounds="56 128 640 184">
+    <rect x="196" y="132" width="358" height="48" rx="4" fill="#15325A" stroke="#4ADE80" stroke-width="1.75"/>
+    <text x="375" y="162" text-anchor="middle" font-size="20" font-weight="bold" fill="#4ADE80">Linear Output Projection (Wᴼ · 512)</text>
+
+    <g id="p06-up-arr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="upArrow" data-pptx-frame="362 186 26 32" fill="#4ADE80" stroke="none">
+      <path d="M 362 199 L 375 186 L 388 199 L 381.5 199 L 381.5 218 L 368.5 218 L 368.5 199 Z"/>
+    </g>
+
+    <rect x="148" y="222" width="454" height="36" rx="4" fill="#10284A" stroke="#7FB3D5" stroke-width="1.5"/>
+    <text x="375" y="246" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#E8F1FA">Concat(head₁, head₂, …, head₈)  →  512 dims</text>
+
+    <g id="p06-up-arr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="upArrow" data-pptx-frame="362 260 26 36" fill="#7FB3D5" stroke="none">
+      <path d="M 362 273 L 375 260 L 388 273 L 381.5 273 L 381.5 296 L 368.5 296 L 368.5 273 Z"/>
+    </g>
+
+    <line x1="162" y1="306" x2="600" y2="306" stroke="#7FB3D5" stroke-width="1.5"/>
+    <line x1="162" y1="306" x2="162" y2="312" stroke="#F5A623" stroke-width="2"/>
+    <line x1="346" y1="306" x2="346" y2="312" stroke="#7FB3D5" stroke-width="1.5"/>
+    <line x1="472" y1="306" x2="472" y2="312" stroke="#7FB3D5" stroke-width="1.5"/>
+    <line x1="600" y1="306" x2="600" y2="312" stroke="#7FB3D5" stroke-width="1.5"/>
+  </g>
+
+  <g id="sdpa-pipeline" data-pptx-bounds="56 322 212 162">
+    <g id="p06-head1-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="64 332 196 144" data-pptx-av-adj="val 16000" fill="#15325A" stroke="#F5A623" stroke-width="2">
+      <path d="M 64 332 L 236.96 332 L 260 355.04 L 260 476 L 64 476 Z"/>
+    </g>
+    <text x="162" y="362" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#F5A623">HEAD 1 (FROM P05)</text>
+    <text x="162" y="396" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Scaled Dot-Product</text>
+    <text x="162" y="422" text-anchor="middle" font-size="18" font-weight="bold" fill="#E8F1FA">Attention</text>
+    <text x="162" y="456" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#F5A623">d_k = d_v = 64</text>
+  </g>
+
+  <g id="parallel-heads-array" data-pptx-bounds="276 322 426 162">
+    <rect x="284" y="332" width="124" height="144" rx="4" fill="#10284A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="346" y="366" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">HEAD 2</text>
+    <text x="346" y="406" text-anchor="middle" font-size="16" fill="#E8F1FA">Scaled<tspan x="346" dy="22">Attention</tspan></text>
+    <text x="346" y="456" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">dim 64</text>
+
+    <rect x="418" y="332" width="110" height="144" rx="4" fill="#10284A" stroke="#7FB3D5" stroke-width="1.25" stroke-dasharray="4,3"/>
+    <text x="473" y="396" text-anchor="middle" font-family="'Consolas', monospace" font-size="22" font-weight="bold" fill="#7FB3D5">· · ·</text>
+    <text x="473" y="432" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">Heads 3–7</text>
+
+    <rect x="538" y="332" width="120" height="144" rx="4" fill="#10284A" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="598" y="366" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">HEAD 8</text>
+    <text x="598" y="406" text-anchor="middle" font-size="16" fill="#E8F1FA">Scaled<tspan x="598" dy="22">Attention</tspan></text>
+    <text x="598" y="456" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">dim 64</text>
+
+    <g id="p06-heads-brace" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightBrace" data-pptx-frame="666 336 22 134" fill="none" stroke="#38BDF8" stroke-width="2">
+      <path d="M 666 336 A 11 1.83 0 0 1 677 337.83 L 677 401.17 A 11 1.83 0 0 0 688 403 A 11 1.83 0 0 0 677 404.83 L 677 468.17 A 11 1.83 0 0 1 666 470 Z" stroke="none"/>
+      <path d="M 666 336 A 11 1.83 0 0 1 677 337.83 L 677 401.17 A 11 1.83 0 0 0 688 403 A 11 1.83 0 0 0 677 404.83 L 677 468.17 A 11 1.83 0 0 1 666 470"/>
+    </g>
+  </g>
+
+  <g id="mha-projections-in" data-pptx-bounds="56 492 640 66">
+    <line x1="162" y1="510" x2="162" y2="494" stroke="#F5A623" stroke-width="1.75" marker-end="url(#arrowAmber)"/>
+    <line x1="346" y1="510" x2="346" y2="494" stroke="#7FB3D5" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+    <line x1="473" y1="510" x2="473" y2="494" stroke="#7FB3D5" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+    <line x1="598" y1="510" x2="598" y2="494" stroke="#7FB3D5" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+    <rect x="64" y="512" width="594" height="42" rx="4" fill="#10284A" stroke="#3C5A80" stroke-width="1.25"/>
+    <text x="361" y="539" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" fill="#E8F1FA">h = 8 Learned Linear Projections:  WᵢQ,  WᵢK,  WᵢV  (512 → 64)</text>
+  </g>
+
+  <g id="qkv-anchor" data-pptx-bounds="56 568 640 64">
+    <rect x="64" y="572" width="594" height="56" rx="4" fill="#15325A" stroke="#38BDF8" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/arrows-split" x="84" y="586" width="28" height="28" fill="#38BDF8" stroke-width="2"/>
+    <text x="126" y="606" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#E8F1FA">INPUT TENSORS:  <tspan fill="#F5A623">Q (Queries)</tspan>  ·  <tspan fill="#38BDF8">K (Keys)</tspan>  ·  <tspan fill="#4ADE80">V (Values)</tspan></text>
+  </g>
+
+  <g id="mha-eq-headers" data-pptx-bounds="720 128 504 32">
+    <text x="720" y="150" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#F5A623">MULTI-HEAD FORMULATION · EQUATIONS (2)–(3)</text>
+  </g>
+
+  <g id="mha-formula-1" data-pptx-replace-with="formula" data-pptx-x="720" data-pptx-y="172" data-pptx-width="504" data-pptx-height="66" data-pptx-bounds="720 172 504 66">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{MultiHead}(Q, K, V) = \\mathrm{Concat}(\\mathrm{head}_1, \\dots, \\mathrm{head}_h)W^O","display":"block","font_size":20,"color":"#F5A623","align":"center"}
+    ]]></metadata>
+    <text x="972" y="212" text-anchor="middle" font-family="'Cambria', serif" font-size="20" fill="#F5A623">MultiHead(Q, K, V) = Concat(head₁, …, headₕ) Wᴼ</text>
+  </g>
+
+  <g id="mha-eq2-label" data-pptx-bounds="720 258 504 30">
+    <text x="720" y="280" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">EACH PARALLEL HEAD PROJECTS INTO d_k = d_v = 64:</text>
+  </g>
+
+  <g id="mha-formula-2" data-pptx-replace-with="formula" data-pptx-x="728" data-pptx-y="302" data-pptx-width="488" data-pptx-height="62" data-pptx-bounds="728 302 488 62">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{head}_i = \\mathrm{Attention}(QW_i^Q, KW_i^K, VW_i^V)","display":"block","font_size":20,"color":"#38BDF8","align":"center"}
+    ]]></metadata>
+    <text x="972" y="340" text-anchor="middle" font-family="'Cambria', serif" font-size="20" fill="#38BDF8">headᵢ = Attention(QWᵢQ, KWᵢK, VWᵢV)</text>
+  </g>
+
+  <g id="mha-cost-parity" data-pptx-bounds="720 390 504 242">
+    <rect x="720" y="390" width="504" height="242" rx="4" fill="#10284A" fill-opacity="0.72" stroke="#3C5A80" stroke-width="1"/>
+    <use data-icon="tabler-outline/git-fork" x="742" y="410" width="28" height="28" fill="#F5A623" stroke-width="2"/>
+    <text x="780" y="432" font-size="22" font-weight="bold" fill="#E8F1FA">Why Multiple Heads? Constant Cost</text>
+    <line x1="742" y1="448" x2="1202" y2="448" stroke="#3C5A80" stroke-width="1"/>
+
+    <text x="742" y="482" font-size="18" fill="#E8F1FA">A single full-dimension head averages signals.<tspan x="742" dy="26">Splitting into <tspan fill="#F5A623" font-weight="bold">h = 8 subspaces</tspan> lets the model</tspan><tspan x="742" dy="26">attend jointly to syntax, coreference, and</tspan><tspan x="742" dy="26">position at different locations simultaneously.</tspan></text>
+
+    <rect x="742" y="574" width="460" height="44" rx="3" fill="#15325A" stroke="#4ADE80" stroke-width="1.25"/>
+    <text x="972" y="602" text-anchor="middle" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#4ADE80">8 heads × 64 dim = 512  ⇒  Single-Head Cost Parity</text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
+    <text x="56" y="672">FACT IDS: F004, F007, F023 · DUAL NATIVE POWERPOINT OMML FORMULAS</text>
+    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 06 / 15</text>
+  </g>
+</svg>
