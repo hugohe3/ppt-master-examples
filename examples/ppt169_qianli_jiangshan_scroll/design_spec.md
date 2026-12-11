@@ -133,24 +133,24 @@
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| scroll_start.jpg | 2349x1600 | 1.47:1 | 封面：画卷起首段（含乾隆题诗与钤印）；P11 另取题诗区域局部 | Painting scan | 满版出血作封面场，标题与题字压在画面上方或水面的安静区，下缘深青 scrim 承接说明行 | adaptive | web | Sourced | 维基共享资源公有领域文件 "Wang Ximeng - A Thousand Li of River (Start).jpg"：《千里江山图》卷首段落的高分辨率扫描，青绿山峰与水面，横幅；须是故宫藏原作扫描而非临摹或舞台剧照 | — | — |
-| scroll_strip.png | 3840x154 | 24.94:1 | P02：按真实比例横贯页面的整卷细带 | Painting scan | 以真实长宽比横贯整页，作为"你只看过其中一段"的尺子，一枚小括号标出展柜里常见的那一段 | no-crop | web | Sourced | Derived from scroll_complete.jpg; treatment=fit 3840x154; 保留整卷比例 | — | — |
-| scroll_section1.jpg | 5354x1600 | 3.35:1 | P07–P08：长桥段落，两页共用同一张图、只移动视窗（Executor 调换：此段含著名亭桥） | Painting scan | 出血的横向视窗，P07 对准长桥，P08 视窗向左推移到水村与渔舟；标题落在上方深青带 | adaptive | web | Sourced | 维基共享资源公有领域文件 "A Thousand Li of Rivers and Mountains Section 1.jpg"：画卷中段的山水局部，横幅 | — | — |
-| scroll_bridge.jpg | 7496x1600 | 4.68:1 | P07–P08：长桥段落，两页共用同一张图、只移动视窗 | Painting scan | 出血的横向视窗，P07 对准长桥全貌，P08 视窗向右推移到水村与渔舟；标题落在画面上缘的天空留白 | adaptive | web | Sourced | 维基共享资源公有领域文件 "Wang Ximeng - A Thousand Li of River (Bridge).jpg"：画中著名的跨江长桥段落，横幅高分辨率扫描 | — | — |
-| scroll_river1_faded.png | 2560x543 | 4.71:1 | P10：流转时间线后面褪淡的画卷带 | Painting scan | 作为整页下半部的低对比横向底带，时间线的节点压在它上面 | adaptive | web | Sourced | Derived from scroll_river1.jpg; treatment=desaturate 0.55 + brightness 1.18 + fit 2560x543; 压低对比让文字可读 | — | — |
-| scroll_end.jpg | 7446x1600 | 4.65:1 | P13：收束页的画面场；同一文件的卷尾纸本区域另作 P04 蔡京题跋、P11 溥光题跋的局部裁切 | Painting scan | 满版出血，右侧卷尾的远山与留白承接邀请句，下缘深青 scrim 放图注 | adaptive | web | Sourced | 维基共享资源公有领域文件 "Wang Ximeng - A Thousand Li of River (End).jpg"：画卷末段的远山与开阔水面，横幅 | — | — |
-| obj_azurite.png | 524x396 | 1.32:1 | P06：石青的矿物来源 | Illustration | 与表格同页，作为"石青"行旁的实物锚点 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_malachite.png | 522x368 | 1.42:1 | P06：石绿的矿物来源 | Illustration | 与表格同页，作为"石绿"行旁的实物锚点 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_ochre.png | 499x391 | 1.28:1 | P06：赭石 | Illustration | 与表格同页，作为"赭石"行旁的实物锚点 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_dish.png | 521x304 | 1.71:1 | P05：少年身边的颜料碟 | Illustration | 作为人物页的配角小件，靠近序列的"亲授其法"一步 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_brush.png | 512x567 | 1:1.11 | P05：毛笔 | Illustration | 作为序列末尾"乃以此图进"的收笔物件 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_seal.png | 286x529 | 1:1.85 | P04/P09/P10/P11：贯穿的朱砂印章 | Illustration | 作为页面的不对称配重与"名字"母题，在四页间保持身份、改变位置与大小 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_scroll.png | 589x354 | 1.66:1 | P02/P12：卷起的绢卷 | Illustration | 作为"打开/合上"的物件，P02 在细带一端，P12 在舞台与画卷之间 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| obj_pine.png | 523x551 | 1:1.05 | P14：出处页的一处安静装饰 | Illustration | 放在出处列表的对角空处，小而克制 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
-| fig_painter_desk.png | 961x1130 | 1:1.18 | P05：伏案作画的少年 | Illustration | 页面的主导人物，占据左半或下半，序列文字绕其排布 | no-crop | slice | Generated | Derived from sheet_figures.png; treatment=slice; | none | local |
-| fig_painter_scroll.png | 711x1152 | 1:1.62 | P09：展卷的少年背影 | Illustration | 转折页唯一的具象元素，与一句话和一枚印章相对 | no-crop | slice | Generated | Derived from sheet_figures.png; treatment=slice; | none | local |
-| fig_visitor.png | 409x1136 | 1:2.78 | P12：展柜前的当代观众 | Illustration | 与"只此青绿"的数字并置，代表今天看画的人 | no-crop | slice | Generated | Derived from sheet_figures.png; treatment=slice; | none | local |
-| word_qianli.png | 3584x799 | 4.49:1 | P01：封面题字 display 层 | Lettering | 作为封面的显示层压在画面上方留白处；原生标题与副标题独立存在，保证可搜索可编辑 | no-crop | slice | Generated | Derived from sheet_lettering.png; treatment=slice; | embedded | hero_page |
+| scroll_start.jpg | 1586x1080 | 1.47:1 | 封面：画卷起首段（含乾隆题诗与钤印）；P11 另取题诗区域局部 | Painting scan | 满版出血作封面场，标题与题字压在画面上方或水面的安静区，下缘深青 scrim 承接说明行 | adaptive | web | Sourced | 维基共享资源公有领域文件 "Wang Ximeng - A Thousand Li of River (Start).jpg"：《千里江山图》卷首段落的高分辨率扫描，青绿山峰与水面，横幅；须是故宫藏原作扫描而非临摹或舞台剧照 | — | — |
+| scroll_strip.jpg | 2080x83 | 24.94:1 | P02：按真实比例横贯页面的整卷细带 | Painting scan | 以真实长宽比横贯整页，作为"你只看过其中一段"的尺子，一枚小括号标出展柜里常见的那一段 | no-crop | web | Sourced | Derived from scroll_complete.jpg; treatment=fit 3840x154; 保留整卷比例 | — | — |
+| scroll_section1.jpg | 3212x960 | 3.35:1 | P07–P08：长桥段落，两页共用同一张图、只移动视窗（Executor 调换：此段含著名亭桥） | Painting scan | 出血的横向视窗，P07 对准长桥，P08 视窗向左推移到水村与渔舟；标题落在上方深青带 | adaptive | web | Sourced | 维基共享资源公有领域文件 "A Thousand Li of Rivers and Mountains Section 1.jpg"：画卷中段的山水局部，横幅 | — | — |
+| scroll_bridge.jpg | 4498x960 | 4.68:1 | P07–P08：长桥段落，两页共用同一张图、只移动视窗 | Painting scan | 出血的横向视窗，P07 对准长桥全貌，P08 视窗向右推移到水村与渔舟；标题落在画面上缘的天空留白 | adaptive | web | Sourced | 维基共享资源公有领域文件 "Wang Ximeng - A Thousand Li of River (Bridge).jpg"：画中著名的跨江长桥段落，横幅高分辨率扫描 | — | — |
+| scroll_river1_faded.jpg | 1920x407 | 4.71:1 | P10：流转时间线后面褪淡的画卷带 | Painting scan | 作为整页下半部的低对比横向底带，时间线的节点压在它上面 | adaptive | web | Sourced | Derived from scroll_river1.jpg; treatment=desaturate 0.55 + brightness 1.18 + fit 2560x543; 压低对比让文字可读 | — | — |
+| scroll_end.jpg | 4468x960 | 4.65:1 | P13：收束页的画面场；同一文件的卷尾纸本区域另作 P04 蔡京题跋、P11 溥光题跋的局部裁切 | Painting scan | 满版出血，右侧卷尾的远山与留白承接邀请句，下缘深青 scrim 放图注 | adaptive | web | Sourced | 维基共享资源公有领域文件 "Wang Ximeng - A Thousand Li of River (End).jpg"：画卷末段的远山与开阔水面，横幅 | — | — |
+| obj_azurite.png | 210x159 | 1.32:1 | P06：石青的矿物来源 | Illustration | 与表格同页，作为"石青"行旁的实物锚点 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_malachite.png | 210x148 | 1.42:1 | P06：石绿的矿物来源 | Illustration | 与表格同页，作为"石绿"行旁的实物锚点 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_ochre.png | 210x165 | 1.28:1 | P06：赭石 | Illustration | 与表格同页，作为"赭石"行旁的实物锚点 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_dish.png | 216x126 | 1.71:1 | P05：少年身边的颜料碟 | Illustration | 作为人物页的配角小件，靠近序列的"亲授其法"一步 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_brush.png | 150x166 | 1:1.11 | P05：毛笔 | Illustration | 作为序列末尾"乃以此图进"的收笔物件 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_seal.png | 220x407 | 1:1.85 | P04/P09/P10/P11：贯穿的朱砂印章 | Illustration | 作为页面的不对称配重与"名字"母题，在四页间保持身份、改变位置与大小 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_scroll.png | 339x204 | 1.66:1 | P02/P12：卷起的绢卷 | Illustration | 作为"打开/合上"的物件，P02 在细带一端，P12 在舞台与画卷之间 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| obj_pine.png | 320x337 | 1:1.05 | P14：出处页的一处安静装饰 | Illustration | 放在出处列表的对角空处，小而克制 | no-crop | slice | Generated | Derived from sheet_objects.png; treatment=slice; | none | local |
+| fig_painter_desk.png | 700x823 | 1:1.18 | P05：伏案作画的少年 | Illustration | 页面的主导人物，占据左半或下半，序列文字绕其排布 | no-crop | slice | Generated | Derived from sheet_figures.png; treatment=slice; | none | local |
+| fig_painter_scroll.png | 530x859 | 1:1.62 | P09：展卷的少年背影 | Illustration | 转折页唯一的具象元素，与一句话和一枚印章相对 | no-crop | slice | Generated | Derived from sheet_figures.png; treatment=slice; | none | local |
+| fig_visitor.png | 316x878 | 1:2.78 | P12：展柜前的当代观众 | Illustration | 与"只此青绿"的数字并置，代表今天看画的人 | no-crop | slice | Generated | Derived from sheet_figures.png; treatment=slice; | none | local |
+| word_qianli.png | 800x178 | 4.49:1 | P01：封面题字 display 层 | Lettering | 作为封面的显示层压在画面上方留白处；原生标题与副标题独立存在，保证可搜索可编辑 | no-crop | slice | Generated | Derived from sheet_lettering.png; treatment=slice; | embedded | hero_page |
 
 ## IX. Content Outline
 
@@ -177,7 +177,7 @@
 - **Title**: 你见过它，但很可能没有看完过它
 - **Core message**: 它有近十二米长，面积是《清明上河图》的两倍多；我们看到的往往只是一段
 - **Content**: 细带（整卷真实比例） · 标注"1191.5 cm" 与 "51.5 cm" · 一句：面积约为《清明上河图》的两倍多 · 一句：2017 年才第一次全卷打开展出
-- **Images**: scroll_strip.png 横贯；obj_scroll.png 在细带一端
+- **Images**: scroll_strip.jpg 横贯；obj_scroll.png 在细带一端
 - **Fact IDs**: F001, F014, F016
 - **Motion suggestion**: 细带从卷轴一端向右展开，括号最后出现
 
@@ -281,7 +281,7 @@
 - **Title**: 九百年里，它经过了这些手
 - **Core message**: 从徽宗到故宫，九次易手
 - **Content**: 九节点时间线：1113 徽宗赐蔡京 / 1126 蔡京贬黜被查抄 / 1127 金兵掠走 / 复归南宋内府（宋理宗"缉熙殿宝"印） / 1303 溥光收藏 / 清初 梁清标题签定名 / 1786 乾隆题诗钤印 / 1922 溥仪带出宫 / 1953 拨交故宫博物院
-- **Images**: scroll_river1_faded.png 底带；obj_seal.png 承接
+- **Images**: scroll_river1_faded.jpg 底带；obj_seal.png 承接
 - **Fact IDs**: F008, F009
 - **Motion suggestion**: 印章从 P09 移到"梁清标"节点旁；节点按年代依次出现
 
@@ -332,7 +332,7 @@
 - **Title**: 出处
 - **Core message**: 每个数字、引文与图片都有出处
 - **Content**: 事实来源：故宫博物院藏品页（超链接 https://www.dpm.org.cn/collection/paint/228354.html）/ 国家人文历史《层层迷雾》2023 / 新京报《京华物语》 / 光明日报 2017-09-13 / 新浪收藏 2017-10-29 / 新华网 2024-01-05（超链接 http://www.news.cn/gangao/20240105/b53d4993afb3495181523db8257acb36/c.html）/ 雅昌艺术网 2024-06-08 / 维基百科 · 图片来源：王希孟《千里江山图》，故宫博物院藏，扫描件来自 Wikimedia Commons，公有领域（超链接 https://commons.wikimedia.org/wiki/Category:A_Thousand_Li_of_Rivers_and_Mountains）· 插画元素为 AI 生成示意 · 注：蔡京题跋日期"闰四月一日"另有"八日"之说，本卷采多数来源
-- **Hyperlinks**: "故宫博物院藏品页" → https://www.dpm.org.cn/collection/paint/228354.html；"新华网 2024-01-05" → http://www.news.cn/gangao/20240105/b53d4993afb3495181523db8257acb36/c.html；"Wikimedia Commons" → https://commons.wikimedia.org/wiki/Category:A_Thousand_Li_of_Rivers_and_Mountains
+- **Hyperlinks**: "故宫博物院藏品页" → https://www.dpm.org.cn/collection/paint/228354.html ；"新华网 2024-01-05" → http://www.news.cn/gangao/20240105/b53d4993afb3495181523db8257acb36/c.html ；"Wikimedia Commons" → https://commons.wikimedia.org/wiki/Category:A_Thousand_Li_of_Rivers_and_Mountains
 - **Images**: obj_pine.png
 - **Fact IDs**: F001, F005, F006, F008, F012, F013, F014, F015, F017, F019
 

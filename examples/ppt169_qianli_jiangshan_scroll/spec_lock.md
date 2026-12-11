@@ -60,10 +60,10 @@
 
 ## images
 - scroll_start: images/scroll_start.jpg | source=web | crop=adaptive
-- scroll_strip: images/scroll_strip.png | source=web | crop=no-crop
+- scroll_strip: images/scroll_strip.jpg | source=web | crop=no-crop
 - scroll_section1: images/scroll_section1.jpg | source=web | crop=adaptive
 - scroll_bridge: images/scroll_bridge.jpg | source=web | crop=adaptive
-- scroll_river1_faded: images/scroll_river1_faded.png | source=web | crop=adaptive
+- scroll_river1_faded: images/scroll_river1_faded.jpg | source=web | crop=adaptive
 - scroll_end: images/scroll_end.jpg | source=web | crop=adaptive
 - obj_azurite: images/obj_azurite.png | source=slice | crop=no-crop
 - obj_malachite: images/obj_malachite.png | source=slice | crop=no-crop
