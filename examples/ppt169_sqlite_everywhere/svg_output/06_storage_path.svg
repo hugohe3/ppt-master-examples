@@ -1,19 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Segoe UI, sans-serif" data-pptx-page-role="content">
-  <defs>
-    <marker id="arrowCyan" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
-      <polygon points="0,0 10,5 0,10" fill="#8CC4EE"/>
-    </marker>
-  </defs>
   <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
   <g id="sheet-grid" data-pptx-role="decoration" data-pptx-bounds="20 20 1240 680" stroke="#16305A" stroke-width="1">
-    <line x1="128" y1="20" x2="128" y2="700"/><line x1="256" y1="20" x2="256" y2="700"/><line x1="384" y1="20" x2="384" y2="700"/><line x1="512" y1="20" x2="512" y2="700"/><line x1="640" y1="20" x2="640" y2="700"/><line x1="768" y1="20" x2="768" y2="700"/><line x1="896" y1="20" x2="896" y2="700"/><line x1="1024" y1="20" x2="1024" y2="700"/><line x1="1152" y1="20" x2="1152" y2="700"/>
-    <line x1="20" y1="128" x2="1260" y2="128"/><line x1="20" y1="256" x2="1260" y2="256"/><line x1="20" y1="384" x2="1260" y2="384"/><line x1="20" y1="512" x2="1260" y2="512"/><line x1="20" y1="640" x2="1260" y2="640"/>
+    <line x1="64" y1="20" x2="64" y2="700"/><line x1="128" y1="20" x2="128" y2="700"/><line x1="192" y1="20" x2="192" y2="700"/><line x1="256" y1="20" x2="256" y2="700"/><line x1="320" y1="20" x2="320" y2="700"/><line x1="384" y1="20" x2="384" y2="700"/><line x1="448" y1="20" x2="448" y2="700"/><line x1="512" y1="20" x2="512" y2="700"/><line x1="576" y1="20" x2="576" y2="700"/><line x1="640" y1="20" x2="640" y2="700"/><line x1="704" y1="20" x2="704" y2="700"/><line x1="768" y1="20" x2="768" y2="700"/><line x1="832" y1="20" x2="832" y2="700"/><line x1="896" y1="20" x2="896" y2="700"/><line x1="960" y1="20" x2="960" y2="700"/><line x1="1024" y1="20" x2="1024" y2="700"/><line x1="1088" y1="20" x2="1088" y2="700"/><line x1="1152" y1="20" x2="1152" y2="700"/><line x1="1216" y1="20" x2="1216" y2="700"/>
+    <line x1="20" y1="64" x2="1260" y2="64"/><line x1="20" y1="128" x2="1260" y2="128"/><line x1="20" y1="192" x2="1260" y2="192"/><line x1="20" y1="256" x2="1260" y2="256"/><line x1="20" y1="320" x2="1260" y2="320"/><line x1="20" y1="384" x2="1260" y2="384"/><line x1="20" y1="448" x2="1260" y2="448"/><line x1="20" y1="512" x2="1260" y2="512"/><line x1="20" y1="576" x2="1260" y2="576"/><line x1="20" y1="640" x2="1260" y2="640"/>
     <rect x="20" y="20" width="1240" height="680" fill="none" stroke="#2D4C74"/>
   </g>
 
-  <g id="header" data-pptx-bounds="64 44 1152 100">
-    <text x="64" y="78" font-size="15" letter-spacing="2" fill="#8CC4EE">05 · HOW IT WORKS — STORAGE PATH (LAYERS 06–08)</text>
-    <text x="64" y="126" font-family="Bahnschrift, sans-serif" font-size="40" fill="#EAF2FB">Down the stack: one file, many B-trees, fixed pages</text>
+  <g id="header" data-pptx-bounds="64 44 1152 96">
+    <text x="64" y="76" font-size="15" letter-spacing="2" fill="#8CC4EE">05 · HOW IT WORKS — STORAGE PATH (LAYERS 06–08)</text>
+    <text x="64" y="124" font-family="Trebuchet MS, sans-serif" font-size="40" fill="#EAF2FB">Down the stack: one file, many B-trees, fixed pages</text>
   </g>
 
   <g id="stack-rail" data-pptx-bounds="64 164 160 432">
@@ -49,86 +44,137 @@
     </g>
   </g>
 
-  <g id="storage-chain" data-pptx-bounds="264 156 952 56" font-size="16" fill="#EAF2FB">
-    <text x="264" y="180"><tspan font-weight="bold" fill="#FFB547">B-tree</tspan> asks for page N</text>
-    <line x1="430" y1="174" x2="474" y2="174" stroke="#8CC4EE" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
-    <text x="486" y="180"><tspan font-weight="bold" fill="#FFB547">Pager</tspan> caches pages, provides rollback,</text>
-    <text x="486" y="202">atomic commit, and file locking</text>
-    <line x1="826" y1="174" x2="870" y2="174" stroke="#8CC4EE" stroke-width="1.5" marker-end="url(#arrowCyan)"/>
-    <text x="882" y="180"><tspan font-weight="bold" fill="#FFB547">VFS</tspan> reads and writes the OS file</text>
-    <text x="882" y="202" font-family="Consolas, monospace" font-size="15" fill="#9FB6CF">os_unix.c · os_win.c</text>
+  <g id="storage-chain" data-pptx-bounds="264 154 952 58">
+    <g font-size="16" fill="#EAF2FB">
+      <text x="264" y="176"><tspan font-weight="bold" fill="#FFB547">B-tree</tspan> asks<tspan x="264" dy="22">for page N</tspan></text>
+      <text x="442" y="176"><tspan font-weight="bold" fill="#FFB547">Pager</tspan> caches pages, provides<tspan x="442" dy="22">rollback, commit &amp; file locking</tspan></text>
+      <text x="794" y="176"><tspan font-weight="bold" fill="#FFB547">VFS</tspan> reads &amp; writes OS file</text>
+      <text x="794" y="198" font-family="Consolas, monospace" font-size="15" fill="#9FB6CF">os_unix.c · os_win.c</text>
+    </g>
+    <g id="p06-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="392 170 32 18" fill="#8CC4EE" stroke="none">
+      <path d="M 392 174.5 L 415 174.5 L 415 170 L 424 179 L 415 188 L 415 183.5 L 392 183.5 Z"/>
+    </g>
+    <g id="p06-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="746 170 32 18" fill="#8CC4EE" stroke="none">
+      <path d="M 746 174.5 L 769 174.5 L 769 170 L 778 179 L 769 188 L 769 183.5 L 746 183.5 Z"/>
+    </g>
+    <g id="p06-arrow-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1066 170 32 18" fill="#FFB547" stroke="none">
+      <path d="M 1066 174.5 L 1089 174.5 L 1089 170 L 1098 179 L 1089 188 L 1089 183.5 L 1066 183.5 Z"/>
+    </g>
+    <g id="p06-db-can" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="1114 158 96 48" fill="#11294B" stroke="#FFB547" stroke-width="1.5">
+      <path d="M 1114 164 A 48 6 0 0 0 1210 164 L 1210 200 A 48 6 0 0 1 1114 200 Z" stroke="none"/>
+      <path d="M 1114 164 A 48 6 0 0 1 1210 164 A 48 6 0 0 1 1114 164 Z" fill="#707F93" stroke="none"/>
+      <path d="M 1210 164 A 48 6 0 0 1 1114 164 A 48 6 0 0 1 1210 164 L 1210 200 A 48 6 0 0 1 1114 200 L 1114 164" fill="none"/>
+    </g>
+    <text x="1162" y="191" font-family="Consolas, monospace" font-size="13" fill="#EAF2FB" text-anchor="middle">*.db</text>
   </g>
 
-  <g id="page-anatomy" data-pptx-bounds="264 224 952 116">
+  <g id="page-anatomy" data-pptx-bounds="264 220 952 114">
     <g font-size="13" fill="#9FB6CF" text-anchor="middle">
-      <text x="324" y="242">100 B · page 1 only</text>
-      <text x="439" y="242">8 or 12 B</text>
-      <text x="1180" y="242">usually 0 B</text>
+      <text x="324" y="238">100 B · page 1 only</text>
+      <text x="439" y="238">8 or 12 B</text>
+      <text x="1180" y="238">usually 0 B</text>
     </g>
-    <rect x="264" y="252" width="120" height="50" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5"/>
-    <rect x="384" y="252" width="110" height="50" fill="#11294B" stroke="#FFB547" stroke-width="1.5"/>
-    <rect x="494" y="252" width="170" height="50" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5"/>
-    <rect x="664" y="252" width="250" height="50" fill="none" stroke="#2D4C74" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <rect x="914" y="252" width="230" height="50" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5"/>
-    <rect x="1144" y="252" width="72" height="50" fill="none" stroke="#8CC4EE" stroke-width="1.5"/>
+    <rect x="264" y="248" width="120" height="48" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5"/>
+    <rect x="384" y="248" width="110" height="48" fill="#11294B" stroke="#FFB547" stroke-width="1.5"/>
+    <rect x="494" y="248" width="170" height="48" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5"/>
+    <rect x="664" y="248" width="250" height="48" fill="none" stroke="#2D4C74" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <rect x="914" y="248" width="230" height="48" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5"/>
+    <rect x="1144" y="248" width="72" height="48" fill="none" stroke="#8CC4EE" stroke-width="1.5"/>
     <g font-size="16" fill="#EAF2FB" text-anchor="middle">
-      <text x="324" y="282">DB header</text>
-      <text x="439" y="282">page header</text>
-      <text x="579" y="282">cell pointers →</text>
-      <text x="789" y="282" fill="#9FB6CF">unallocated space</text>
-      <text x="1029" y="282">← cell content area</text>
-      <text x="1180" y="282">rsvd</text>
+      <text x="324" y="278">DB header</text>
+      <text x="439" y="278">page header</text>
+      <text x="579" y="278">cell pointers →</text>
+      <text x="789" y="278" fill="#9FB6CF">unallocated space</text>
+      <text x="1029" y="278">← cell content area</text>
+      <text x="1180" y="278">rsvd</text>
     </g>
-    <text x="264" y="326" font-size="13" fill="#9FB6CF">One b-tree page, regions in file order (widths not to scale). Pointers grow forward, cells grow back.</text>
+    <text x="264" y="320" font-size="13" fill="#9FB6CF">One b-tree page in file order (not to scale). Default page size <tspan font-weight="bold" fill="#FFB547">4096 B</tspan>; any power of two <tspan fill="#EAF2FB">512–65,536 B</tspan>. Pointers grow forward, cells grow back.</text>
   </g>
 
-  <g id="btree-kinds" data-pptx-bounds="264 356 472 268">
-    <text x="264" y="374" font-size="15" letter-spacing="2" fill="#9FB6CF">INTERIOR PAGE → CHILDREN</text>
-    <rect x="344" y="392" width="264" height="40" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5" rx="2"/>
+  <g id="btree-kinds" data-pptx-bounds="264 344 424 292">
+    <text x="264" y="366" font-size="15" letter-spacing="2" fill="#9FB6CF">INTERIOR PAGE → CHILDREN</text>
+    <rect x="330" y="384" width="264" height="38" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5" rx="2"/>
     <g font-family="Consolas, monospace" font-size="15" fill="#EAF2FB" text-anchor="middle">
-      <text x="410" y="417">K1</text>
-      <text x="476" y="417">K2</text>
-      <text x="542" y="417">K3</text>
+      <text x="396" y="408">K1</text>
+      <text x="462" y="408">K2</text>
+      <text x="528" y="408">K3</text>
     </g>
     <g stroke="#2D4C74" stroke-width="1">
-      <line x1="443" y1="392" x2="443" y2="432"/><line x1="509" y1="392" x2="509" y2="432"/>
+      <line x1="429" y1="384" x2="429" y2="422"/><line x1="495" y1="384" x2="495" y2="422"/>
     </g>
     <g stroke="#8CC4EE" stroke-width="1.25">
-      <line x1="352" y1="432" x2="314" y2="474"/>
-      <line x1="443" y1="432" x2="424" y2="474"/>
-      <line x1="509" y1="432" x2="534" y2="474"/>
-      <line x1="600" y1="432" x2="644" y2="474"/>
+      <line x1="338" y1="422" x2="306" y2="462"/>
+      <line x1="429" y1="422" x2="408" y2="462"/>
+      <line x1="495" y1="422" x2="510" y2="462"/>
+      <line x1="586" y1="422" x2="612" y2="462"/>
     </g>
     <g fill="none" stroke="#8CC4EE" stroke-width="1.25">
-      <rect x="270" y="474" width="88" height="32" rx="2"/>
-      <rect x="380" y="474" width="88" height="32" rx="2"/>
-      <rect x="490" y="474" width="88" height="32" rx="2"/>
-      <rect x="600" y="474" width="88" height="32" rx="2"/>
+      <rect x="268" y="462" width="76" height="30" rx="2"/>
+      <rect x="370" y="462" width="76" height="30" rx="2"/>
+      <rect x="472" y="462" width="76" height="30" rx="2"/>
+      <rect x="574" y="462" width="76" height="30" rx="2"/>
     </g>
     <g font-size="13" fill="#9FB6CF" text-anchor="middle">
-      <text x="314" y="495">leaf</text><text x="424" y="495">leaf</text><text x="534" y="495">leaf</text><text x="644" y="495">leaf</text>
+      <text x="306" y="482">leaf</text><text x="408" y="482">leaf</text><text x="510" y="482">leaf</text><text x="612" y="482">leaf</text>
     </g>
-    <text x="264" y="536" font-size="16" fill="#EAF2FB">An interior page holds <tspan font-weight="bold" fill="#FFB547">K keys and K+1 child pointers</tspan>.</text>
-    <text x="264" y="566" font-size="16" fill="#EAF2FB"><tspan font-weight="bold">Table b-tree</tspan> — 64-bit signed rowid key; data only in leaves</text>
-    <text x="264" y="592" font-size="16" fill="#EAF2FB"><tspan font-weight="bold">Index b-tree</tspan> — arbitrary key; no data stored</text>
+    <g font-size="16" fill="#EAF2FB">
+      <text x="264" y="520">Interior page: <tspan font-weight="bold" fill="#FFB547">K keys and K+1 child pointers</tspan></text>
+      <text x="264" y="548"><tspan font-weight="bold">Table b-tree:</tspan> 64-bit rowid key; data in leaves</text>
+      <text x="264" y="574"><tspan font-weight="bold">Index b-tree:</tspan> arbitrary key; no data stored</text>
+      <text x="264" y="602"><tspan font-family="Consolas, monospace" font-size="15" fill="#8CC4EE">sqlite_schema</tspan> rooted at Page 1 · max <tspan font-weight="bold" fill="#8CC4EE">281 TB</tspan></text>
+      <text x="264" y="626" font-size="13" fill="#9FB6CF">Magic bytes 0–15: <tspan font-family="Consolas, monospace" fill="#FFB547">"SQLite format 3\0"</tspan></text>
+    </g>
   </g>
 
-  <g id="file-facts" data-pptx-bounds="744 356 472 268" font-size="20" fill="#EAF2FB">
-    <text x="744" y="374" font-size="15" letter-spacing="2" fill="#9FB6CF">THE FILE, BY THE PAGE</text>
-    <line x1="744" y1="404" x2="756" y2="404" stroke="#FFB547" stroke-width="2"/>
-    <text x="766" y="410">Page size <tspan font-weight="bold" fill="#FFB547">4096 B</tspan> by default; any<tspan x="766" dy="26">power of two from 512 to 65 536</tspan></text>
-    <line x1="744" y1="470" x2="756" y2="470" stroke="#8CC4EE" stroke-width="2"/>
-    <text x="766" y="476">Every read and write is whole pages</text>
-    <line x1="744" y1="510" x2="756" y2="510" stroke="#8CC4EE" stroke-width="2"/>
-    <text x="766" y="516">One b-tree per table and per index;<tspan x="766" dy="26"><tspan font-family="Consolas, monospace" font-size="19" fill="#8CC4EE">sqlite_schema</tspan> is rooted at page 1</tspan></text>
-    <line x1="744" y1="576" x2="756" y2="576" stroke="#8CC4EE" stroke-width="2"/>
-    <text x="766" y="582">≈4.29e9 pages × 64 KiB ≈ 281 TB max<tspan x="766" dy="26" font-size="16" fill="#9FB6CF">file begins with <tspan font-family="Consolas, monospace" fill="#8CC4EE">"SQLite format 3"</tspan></tspan></text>
+  <g id="header-bytes-chart" data-pptx-replace-with="chart" data-pptx-bounds="704 344 512 292" data-pptx-fallback-sha256="b0eada4b6b9b5a136d13796b41e5edf62fd6238d07dc19ec522a8c688259e7ba">
+    <metadata type="application/json">{"name":"header-bytes-chart","x":704,"y":344,"width":512,"height":292,"type":"bar","grouping":"clustered","gap_width":50,"title":{"text":"100-Byte Database Header Layout (Page 1, bytes)","font_size":14,"color":"#8CC4EE"},"plot_area":{"x":904,"y":382,"width":264,"height":210},"categories":["Magic string (0–15)","Page / format (16–23)","Counters / freelist (24–39)","Schema / cache (40–59)","User ver / App ID (60–71)","Expansion reserve (72–91)","Version metadata (92–99)"],"series":[{"name":"Bytes","values":[16,8,16,20,12,20,8],"point_colors":["#FFB547","#8CC4EE","#8CC4EE","#8CC4EE","#8CC4EE","#5E83A8","#8CC4EE"]}],"axes":{"category":{"kind":"text","position":"left","visible":true,"label_position":"next_to","reverse":true,"color":"#EAF2FB","font_size":13},"value":{"kind":"value","position":"bottom","visible":true,"label_position":"next_to","minimum":0,"maximum":24,"major_unit":8,"major_gridlines":true,"number_format":"0\" B\"","color":"#9FB6CF","font_size":13}},"data_labels":{"show_value":true,"position":"outside_end","number_format":"0\" B\"","font_size":13,"color":"#EAF2FB"},"show_legend":false,"style":{"font_family":"Segoe UI","chart_area_fill":"#11294B","plot_area_fill":"none","text_color":"#EAF2FB","axis_color":"#2D4C74","grid_color":"#16305A","colors":["#8CC4EE"]}}</metadata>
+    <rect x="704" y="344" width="512" height="292" fill="#11294B" stroke="#2D4C74" stroke-width="1" rx="2"/>
+    <text x="960" y="368" font-size="14" font-weight="bold" fill="#8CC4EE" text-anchor="middle">100-Byte Database Header Layout (Page 1, bytes)</text>
+    <g id="header-bytes-chart-chartArea">
+      <line id="header-bytes-chart-grid-1" x1="992" y1="382" x2="992" y2="592" stroke="#16305A" stroke-width="1"/>
+      <line id="header-bytes-chart-grid-2" x1="1080" y1="382" x2="1080" y2="592" stroke="#16305A" stroke-width="1"/>
+      <line id="header-bytes-chart-grid-3" x1="1168" y1="382" x2="1168" y2="592" stroke="#16305A" stroke-width="1"/>
+      <line id="header-bytes-chart-axis-y" x1="904" y1="382" x2="904" y2="592" stroke="#2D4C74" stroke-width="1.5"/>
+      <line id="header-bytes-chart-axis-x" x1="904" y1="592" x2="1168" y2="592" stroke="#2D4C74" stroke-width="1.5"/>
+      <!-- chart-plot-area: object=header-bytes-chart | 904,382,1168,592 -->
+      <rect x="904" y="387" width="176" height="20" fill="#FFB547"/>
+      <rect x="904" y="417" width="88" height="20" fill="#8CC4EE"/>
+      <rect x="904" y="447" width="176" height="20" fill="#8CC4EE"/>
+      <rect x="904" y="477" width="220" height="20" fill="#8CC4EE"/>
+      <rect x="904" y="507" width="132" height="20" fill="#8CC4EE"/>
+      <rect x="904" y="537" width="220" height="20" fill="#5E83A8"/>
+      <rect x="904" y="567" width="88" height="20" fill="#8CC4EE"/>
+      <g font-size="13" fill="#EAF2FB" text-anchor="end">
+        <text x="896" y="402">Magic string (0–15)</text>
+        <text x="896" y="432">Page / format (16–23)</text>
+        <text x="896" y="462">Counters / freelist (24–39)</text>
+        <text x="896" y="492">Schema / cache (40–59)</text>
+        <text x="896" y="522">User ver / App ID (60–71)</text>
+        <text x="896" y="552">Expansion reserve (72–91)</text>
+        <text x="896" y="582">Version metadata (92–99)</text>
+      </g>
+      <g font-size="13" fill="#EAF2FB">
+        <text x="1086" y="402">16 B</text>
+        <text x="998" y="432">8 B</text>
+        <text x="1086" y="462">16 B</text>
+        <text x="1130" y="492">20 B</text>
+        <text x="1042" y="522">12 B</text>
+        <text x="1130" y="552">20 B</text>
+        <text x="998" y="582">8 B</text>
+      </g>
+      <g font-size="13" fill="#9FB6CF" text-anchor="middle">
+        <text x="904" y="614">0 B</text>
+        <text x="992" y="614">8 B</text>
+        <text x="1080" y="614">16 B</text>
+        <text x="1168" y="614">24 B</text>
+      </g>
+    </g>
   </g>
 
-  <g id="title-block" data-pptx-role="footer" data-pptx-bounds="840 650 376 38">
-    <rect x="840" y="654" width="376" height="30" fill="#11294B" stroke="#2D4C74"/>
-    <line x1="932" y1="654" x2="932" y2="684" stroke="#2D4C74"/>
-    <text x="852" y="674" font-family="Consolas, monospace" font-size="13" fill="#8CC4EE">SHT 06/12</text>
-    <text x="944" y="674" font-size="13" fill="#9FB6CF">Source: sqlite.org/arch, /fileformat2</text>
+  <g id="title-block" data-pptx-role="footer" data-pptx-bounds="804 650 412 38">
+    <rect x="804" y="654" width="412" height="30" fill="#11294B" stroke="#2D4C74"/>
+    <line x1="892" y1="654" x2="892" y2="684" stroke="#2D4C74"/>
+    <text x="816" y="674" font-family="Consolas, monospace" font-size="13" fill="#8CC4EE">SHEET 05</text>
+    <text x="904" y="674" font-size="13" fill="#9FB6CF">Source: <a href="https://www.sqlite.org/arch.html"><tspan fill="#8CC4EE" text-decoration="underline">sqlite.org/arch</tspan></a>, <a href="https://www.sqlite.org/fileformat2.html"><tspan fill="#8CC4EE" text-decoration="underline">/fileformat2</tspan></a></text>
   </g>
 </svg>

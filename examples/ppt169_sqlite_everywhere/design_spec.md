@@ -1,32 +1,32 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# SQLite Everywhere - Design Spec
+# sqlite_everywhere_v2 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | sqlite_everywhere_ppt169_20261024 |
+| Project Name | sqlite_everywhere_v2_ppt169_20261211 |
 | Canvas Format | ppt169 — PPT 16:9, 1280×720 |
 | Page Count | 12 |
 | Primary Language | en |
-| Target Audience | Software engineers at an internal technical sharing session; they write SQL and run client/server databases, and may think of SQLite as a toy or test-only store |
-| Communication Intent | Explain why SQLite is the most deployed database: first the deployment evidence, then the mechanism (in-process architecture, layer stack, B-tree pages, rollback journal vs WAL), then the trust factors (testing culture, public-domain license); finish by teaching the official when-to-use / when-not-to-use judgment |
-| Desired Audience Outcome | Engineers can describe SQLite's layer stack and the rollback-journal vs WAL trade-off, and can apply sqlite.org's checklist to decide when SQLite fits and when a client/server engine is the better choice |
-| Core Message / Ask / Action | SQLite is everywhere because it competes with fopen(), not with Oracle: an in-process, zero-configuration, single-file engine, verified by test code 590× the size of the library and free of any license |
-| Delivery Context | Presenter-led engineering tech talk (about 20 minutes, projected); secondary: the deck is shared afterwards as a reference |
-| Artifact Afterlife | Shared reference deck for the team; sources cited on page so readers can follow up on sqlite.org |
+| Target Audience | Software engineers at an internal technical sharing session; they write SQL and operate client/server databases, and may treat SQLite as a toy or test-only store |
+| Communication Intent | Explain why SQLite is the most widely deployed database engine: start with the deployment evidence, teach the internal mechanism top-down (serverless in-process design, eight-layer architecture, compile path, storage/B-tree page format, rollback journal vs. WAL and WAL concurrency), present the trust foundations (590× testing culture and public-domain dedication), and close with sqlite.org's actionable decision checklist |
+| Desired Audience Outcome | Engineers can explain SQLite's eight-layer stack, B-tree page layout, and rollback-journal vs. WAL trade-offs, and can apply sqlite.org's three-question checklist to choose accurately between SQLite and a client/server database |
+| Core Message / Ask / Action | SQLite is everywhere because it competes with fopen(), not with Oracle: an in-process, zero-configuration, single-file engine verified by test code 590× larger than the library and dedicated to the public domain |
+| Delivery Context | Presenter-led engineering tech talk (~20 minutes, projected); secondary: shared reference deck with clickable links to the official sqlite.org pages |
+| Artifact Afterlife | Team engineering reference deck; every figure traces to official sqlite.org documentation linked directly on each sheet and on the closing reference directory |
 | Reading Mode | balanced |
-| Content Strategy | balanced default (content_divergence left blank): re-architect the official sqlite.org pages into one teaching arc, keeping every figure exactly as published |
-| Design Style | Custom "Drafting Sheet" — engineering blueprint schematic on dark paper (direction 0 of 3, selected) |
-| AI Image Acquisition Path | auto |
+| Content Strategy | Balanced default: re-architect the eight official sqlite.org pages into one cohesive 12-slide engineering teaching arc while preserving every published number and statement verbatim in meaning and accuracy |
+| Design Style | Custom "Drafting Sheet" — engineering blueprint schematic on deep navy paper (direction 0 of 3, selected) |
+| AI Image Acquisition Path | not applicable (reuses the two prepared blueprint drawings supplied from the legacy showcase) |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction (dogfood brief: Speaker Notes=true) |
-| Custom Animations | enabled — explicit user instruction (dogfood brief: Custom Animations=true, objects scope, adjacent-page Morph at least twice) |
-| Narration Audio | disabled — explicit user instruction (dogfood brief: Narration Audio=false) |
-| Created Date | 2026-10-24 |
+| Speaker Notes | enabled — explicit user instruction (full 12-slide English engineering speaker notes) |
+| Custom Animations | enabled — explicit user instruction (full-spectrum native motion: ≥4 Morph pairs, directional wipes, emphasis, dim after-effects, and click-to-inspect shape triggers) |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-11 |
 
-Confirmation surface: the user explicitly delegated both confirmation gates to the agent. Stage 1 decided `free_design` (no template intent, no supplied workspace root). Stage 2 authored three directions — 0 "Drafting Sheet" (dark blueprint schematic, Bahnschrift + Segoe UI + Consolas, contrast pairing), 1 "Datasheet" (white-paper data-journalism grid, Arial throughout + Consolas, concord pairing, signal-red accent), 2 "Terminal" (near-black dark-tech, phosphor green, Consolas-led headings) — and selected 0 because the content is mostly architecture, page anatomy, and process diagrams that read most naturally as annotated engineering drawings. `design_spec_depth: brief`.
+Confirmation provenance: Both Stage 1 and Stage 2 confirmation gates were explicitly delegated to the agent for this Default Generate run (`free_design`, no template workspace root supplied). Stage 1 locked the communication contract, `ppt169` (`1280×720`), `en`, and `free_design`. Stage 2 evaluated three distinct directions — 0 "Drafting Sheet" (custom deep-navy blueprint schematic, `Trebuchet MS` + `Segoe UI` + `Consolas` with `Bahnschrift` as §IV Windows upgrade reference, contrast pairing, zero drop shadows), 1 "Engineering Datasheet" (light technical specification grid, `Arial` + `Consolas`, signal-red callouts), and 2 "Systems Terminal" (near-black telemetry grid, `Consolas`-led headings, phosphor accents) — and selected direction 0 to preserve the authentic Drafting Sheet blueprint heritage of `ppt169_sqlite_everywhere`. `design_spec_depth: brief`.
 
 ## II. Canvas Specification
 
@@ -44,35 +44,27 @@ Confirmation surface: the user explicitly delegated both confirmation gates to t
 
 - **Mode**: custom
 - **Mode References**: instructional, pyramid
-- **Mode Behavior**: Open with the conclusion-level evidence (it is everywhere, here is why that is plausible), then teach the mechanism top-down through the layer stack in ordered, annotated steps where each page explains one layer or one mechanism; close with the trust factors and a decision checklist the engineer can apply. Titles state what the page teaches.
+- **Mode Behavior**: Open with conclusion-level deployment evidence (why SQLite likely outnumbers all other engines combined), then teach the architecture and storage mechanisms top-down in ordered annotated steps (one layer group or mechanism per sheet), establish engineering trust through verified testing metrics and public-domain governance, and close with an executable selection checklist. Assertion titles state what each sheet proves or teaches.
 - **Visual style**: custom
 - **Visual Style References**: blueprint
-- **Visual Style Behavior**: Each page is a sheet from one engineering drawing set: deep navy paper with a faint 32 px grid, all structure drawn in thin single-weight pale-cyan line work (1.25–2 px, square or 2 px corners), components as outlined boxes with mono component codes, connectors with arrowheads and dimension lines, leader-line annotations instead of cards; one amber spot accent marks the current layer, key path, or hero number per page; a small drawing-sheet title block (sheet number, source page) anchors the lower-right corner of every content page. Depth comes from isometric layering and line weight, never shadows.
-- **Theme**: SQLite as an engineered object laid open on the drafting table — one file, one library, one stack of layers
-- **Tone**: precise, calm, quietly confident; technical without hype
+- **Visual Style Behavior**: Every slide is a sheet in one engineering drawing set on deep navy drafting paper (`#0B1F3A`) with a faint drafting grid (`#16305A`) and hairline outer border (`#2D4C74`); technical structure is rendered in single-weight pale-cyan linework (`#8CC4EE`, 1.25–2 px, crisp square or 2 px corners) with native Office preset cylinders, chevrons, arrows, decision diamonds, and brackets; one amber focal accent (`#FFB547`) highlights the active layer, commit point, or hero figure per sheet; teal (`#5ED3C4`) distinguishes the WAL / "works well" lane and coral red (`#FF7A6B`) marks client/server exits or trade-off constraints; a lower-right drawing-sheet title block (`SHEET 01`..`SHEET 10` plus clickable `sqlite.org` source reference) anchors every content page. Zero drop shadows — depth comes solely from layered line weights, subtle `#11294B` panel lift, and isometric schematic precision.
+- **Theme**: SQLite as an engineered mechanism laid open on the drafting table — one cross-platform file, one in-process library, one transparent stack of layers; recurring eight-layer architecture rail and WAL timeline provide cross-sheet Morph continuity, while the lower-right drawing-sheet title block unifies the set
+- **Tone**: precise, calm, quietly authoritative; technical depth without marketing hype
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #0B1F3A | Blueprint paper field on every page |
-| Secondary background | #11294B | Panel lift, title block, table header fills |
-| Primary | #8CC4EE | Schematic line work, frames, connectors, icons |
-| Accent | #FFB547 | Single spot highlight: current layer, key path, hero number |
-| Secondary accent | #5ED3C4 | Second semantic lane (WAL / "works well" side) when a page contrasts two mechanisms |
-| Body text | #EAF2FB | Titles and body copy |
-| Secondary text | #9FB6CF | Captions, annotations, source lines |
-| Divider | #2D4C74 | Rules, table borders, hairlines |
-| Grid | #16305A | Faint background grid lattice |
-| Negative | #FF7A6B | "Use client/server instead" / failure markers |
-
-### AI Image Strategy
-
-- **Image Rendering**: custom
-- **Image Rendering References**: blueprint
-- **Image Rendering Behavior**: Technical blueprint line drawing on deep navy paper: crisp uniform pale-cyan strokes, isometric axonometric projection, faint grid at very low opacity, a single amber highlight on the focal element. No shading, no texture, no glow halos, no painterly marks; reads like a draftsman's exploded-assembly sheet.
-- **Visual**: an exploded isometric drawing of one database file opened into stacked fixed-size pages, with leader lines and blank callout tags
-- **Mood**: precise and calm, like an exploded-view sheet in a machinist's manual
+| Background | #0B1F3A | Deep navy blueprint drafting paper field on every sheet |
+| Secondary background | #11294B | Panel lift, title block, table headers, active schematic nodes |
+| Primary | #8CC4EE | Crisp pale-cyan single-weight technical linework, connectors, frames, icons |
+| Accent | #FFB547 | Single amber spot accent per sheet: active layer, key path, commit event, hero figure |
+| Secondary accent | #5ED3C4 | Secondary semantic lane: WAL mode, "works well" checks, test code mass |
+| Body text | #EAF2FB | High-contrast white titles, body prose, and primary labels |
+| Secondary text | #9FB6CF | Slate captions, dimension annotations, and metadata |
+| Divider | #2D4C74 | Hairline borders, table rules, and outer drafting frame |
+| Grid | #16305A | Faint background drafting grid lattice |
+| Negative | #FF7A6B | Client/server exit branches, trade-off warnings, and failure markers |
 
 ## IV. Typography System
 
@@ -80,16 +72,17 @@ Confirmation surface: the user explicitly delegated both confirmation gates to t
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | DIN-like engineering sans, slightly condensed | Bahnschrift | — | sans-serif |
+| Title | DIN-like condensed engineering sans | Trebuchet MS | — | sans-serif |
 | Body | Neutral humanist sans | Segoe UI | — | sans-serif |
-| Code | Monospace for component names, file names, API calls, coordinates | Consolas | — | monospace |
+| Code | Technical monospace for C files, APIs, SQL, opcodes, sheet codes | Consolas | — | monospace |
 
-- **Title stack**: Bahnschrift, sans-serif
+- **Typography upgrade (Reference)**: Bahnschrift (Windows 10/11 DIN-like engineering face, retained as post-export target-installed upgrade reference while exporting PPT-safe `Trebuchet MS`)
+- **Title stack**: Trebuchet MS, sans-serif
 - **Body stack**: Segoe UI, sans-serif
 - **Code stack**: Consolas, monospace
-- **Display stack**: Bahnschrift, sans-serif
-- **Hero stack**: Bahnschrift, sans-serif
-- **Role rationale**: `code` carries every component code, source file name, and API symbol the blueprint style labels in mono; `display` keeps hero numerals in the title family.
+- **Display stack**: Trebuchet MS, sans-serif
+- **Hero stack**: Trebuchet MS, sans-serif
+- **Role rationale**: `code` carries all C filenames, API symbols, pragmas, byte offsets, and `SHEET NN` codes; `display` and `hero` keep oversized numerical callouts in `Trebuchet MS` for condensed technical drafting authority across all PowerPoint hosts.
 
 ### Font Size Hierarchy
 
@@ -110,17 +103,17 @@ Confirmation surface: the user explicitly delegated both confirmation gates to t
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: kicker (sheet code) → title → the drawing → annotations → source line; the eye lands on the amber element first
-- **Composition tendency**: the schematic is the layout — one dominant drawing per page with copy hung on leader lines or set in a narrow side column; comparisons as two lanes of the same drawing
-- **Cross-page continuity**: a recurring layer-stack rail (eight labelled bands from Interface to OS Interface) appears on the architecture pages and its amber marker moves as the explanation descends; the drawing-sheet title block recurs on every content page
-- **Spacing posture**: variable by page rhythm — dense diagram pages, one breathing page (P10), open anchors
+- **Hierarchy direction**: sheet kicker → assertion title → dominant engineering schematic / native data view → technical annotations and interactive inspection layers → lower-right drawing-sheet title block with clickable source link
+- **Composition tendency**: the schematic or quantitative data view organizes the sheet; side-by-side lanes compare opposing mechanisms; narrow left architecture rail links the stack sheets via Morph; comparisons and inventories use crisp blueprint hairline semantic tables instead of heavy boxes
+- **Cross-page continuity**: `SQLite library` (`P03`) expands into the eight-layer architecture stack (`P04`), which docks into the left reference rail (`P05` compile highlight → `P06` storage highlight); the WAL file and unaltered DB cylinder (`P07`) expand into the WAL frame timeline and checkpoint destination (`P08`); lower-right drawing-sheet title block recurs on `P02`–`P11`
+- **Spacing posture**: variable by page rhythm — open anchor cover/closing, focused diagram and data-dense engineering sheets, one spacious breathing sheet (`P10`)
 - **Spacing anchors**: page margin 64 px · block gap 24 px · column gutter 32 px · corner radius 2 px · body leading 1.4
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: tabler-outline
 - **Stroke Width**: 1.5
-- **Brand-logo library**: simple-icons (real platforms and products named by sqlite.org/mostdeployed and the SQLite mark itself)
+- **Brand-logo library**: simple-icons (real platforms, browsers, apps, languages, and SQLite itself cited on sqlite.org/mostdeployed.html)
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
@@ -154,6 +147,8 @@ Confirmation surface: the user explicitly delegated both confirmation gates to t
 | icons/tabler-outline/world.svg | |
 | icons/tabler-outline/terminal-2.svg | |
 | icons/tabler-outline/feather.svg | |
+| icons/tabler-outline/external-link.svg | |
+| icons/tabler-outline/click.svg | |
 | icons/simple-icons/sqlite.svg | |
 | icons/simple-icons/android.svg | |
 | icons/simple-icons/apple.svg | |
@@ -172,15 +167,17 @@ Confirmation surface: the user explicitly delegated both confirmation gates to t
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P09 | table | metric_table | Compare the four independent test harnesses by size, case count, and what each one guarantees |
+| P06 | chart | horizontal_bar_chart | Plot the exact byte allocation of the 100-byte database file header on Page 1 from sqlite.org/fileformat2.html |
+| P07 | table | comparison_matrix | Compare rollback journal and write-ahead log across write target, commit trigger, concurrency, and disk files |
+| P09 | table | metric_table | Compare the four independent test harnesses by scale, test cases, and engineering guarantee |
+| P11 | table | comparison_matrix | Map workload domains to SQLite fit versus client/server RDBMS fit |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_file_stack.png | 2752×1536 | 16:9 | Canonical generated drawing; feeds the two placed derivatives | Source | Not placed; source for cover and closing derivatives | adaptive | ai | Generated | Exploded isometric blueprint of a single database file: a thin file slab with about eight stacked equal-size page sheets lifted above it, top sheet amber, leader lines ending in empty callout tags, a dimension line along one edge; subject in the right two-thirds, left third quiet navy paper with faint grid | none | hero_page |
-| cover_file_stack_fit.jpg | 1600×893 | 16:9 | Cover hook visual: one file that is a whole database | Illustration | Full-bleed drawing field; the exploded file sits in the right two-thirds while the left third stays quiet paper for the native title block; the empty callout tags may receive native mono labels | adaptive | ai | Generated | Derived from cover_file_stack.png; treatment=fit 1600x900; | none | hero_page |
-| closing_file_stack_dim.jpg | 1600×893 | 16:9 | Closing field: the same drawing receded behind the final takeaway | Illustration | Full-bleed receded field under a dark scrim; the takeaway sits on top as native text | adaptive | ai | Generated | Derived from cover_file_stack.png; treatment=brightness 0.45, blur 3, fit 1600x900; | none | local |
+| cover_file_stack_fit.jpg | 1600×893 | 16:9 | Cover hero blueprint visual: exploded isometric single database file fanned into fixed-size pages | Illustration | Full-bleed drafting field (`#P2`): exploded isometric file stack in right two-thirds, quiet navy paper on left third for native title lockup, empty right-edge callout tags annotated with native monospace labels | adaptive | user | Existing | Reused verbatim from legacy showcase `ppt169_sqlite_everywhere/images/cover_file_stack_fit.jpg` | none | hero_page |
+| closing_file_stack_dim.jpg | 1600×893 | 16:9 | Closing receded blueprint field behind final takeaway and documentation reference directory | Illustration | Full-bleed receded drafting field under directional dark scrim; takeaway, reason plates, and clickable sqlite.org links sit cleanly as native layers | adaptive | user | Existing | Reused verbatim from legacy showcase `ppt169_sqlite_everywhere/images/closing_file_stack_dim.jpg` | none | local |
 
 ## IX. Content Outline
 
@@ -188,134 +185,157 @@ Confirmation surface: the user explicitly delegated both confirmation gates to t
 
 #### Slide 01 - Cover
 
-- **Audience move**: "SQLite is the toy DB in my test suite" → curious why sqlite.org claims more deployments than every other engine combined
-- **Relationships**: contrast — SQLite vs fopen() vs Oracle (competes with the first, not the second)
-- **Cover impact**: hook = sqlite.org's own line "Think of SQLite not as a replacement for Oracle but as a replacement for fopen()"; composition Reference — exploded single-file drawing on the right, title block on quiet left paper
-- **Title**: SQLite: Why It's Everywhere
-- **Core message**: SQLite competes with fopen(), not Oracle — and that is why it is everywhere
-- **Content**: kicker "SHEET 00 · TECH TALK" · title · subtitle "Not a replacement for Oracle — a replacement for fopen()" · source line sqlite.org/about
-- **Images**: cover_file_stack_fit.jpg as the drawing field
-- **Motion suggestion**: title block then the drawing settle in; the file drawing is the opening state of the deck motif
+- **Audience move**: "SQLite is a toy DB for unit tests" → intrigued by sqlite.org's claim that it replaces `fopen()`, not Oracle
+- **Relationships**: contrast — SQLite vs. `fopen()` vs. Oracle (competes with direct file I/O, not enterprise servers)
+- **Cover impact**: hook = sqlite.org's defining framing "Not a replacement for Oracle — a replacement for fopen()"; composition Reference — full-bleed isometric exploded-file drawing on right, title block and kicker on quiet left drafting paper, native monospace callout labels registered into the four right-edge tags
+- **Title**: Why SQLite Is Everywhere
+- **Core message**: SQLite competes with fopen(), not Oracle — and that explains why it ships inside nearly every device on earth
+- **Content**: kicker `SHEET 00 · ENGINEERING TECH TALK` with SQLite mark · title "Why SQLite Is Everywhere" · subtitle "Not a replacement for Oracle — a replacement for fopen()" · four blueprint callout tags (`PAGE 1`, `B-TREE`, `4096 B`, `ONE FILE`) · clickable source line citing `sqlite.org/about`
+- **Images**: `cover_file_stack_fit.jpg` full-bleed drawing field
+- **Hyperlinks**: `sqlite.org/about` → `https://www.sqlite.org/about.html`
+- **Motion suggestion**: title, subtitle, and monospace callout tags settle in cleanly over the drafting sheet
 
-#### Slide 02 - Most deployed
+#### Slide 02 - Most Deployed
 
-- **Audience move**: skeptical of "most deployed" → sees the concrete host list and the arithmetic behind "over one trillion databases"
-- **Relationships**: membership — named hosts belong to the deployment set; order/link — 4.0e9 smartphones × hundreds of database files each → >1e12 databases in active use; contrast — SQLite vs zlib for "most deployed library"
-- **Composition**: hero arithmetic chain as the dominant drawing; brand-mark host grid as the supporting evidence; zlib note as an annotation
-- **Title**: Likely used more than all other database engines combined
-- **Core message**: SQLite ships inside every phone, every major browser, and every Mac and Windows 10/11 install — over a trillion databases are in use
-- **Content**: Found in every: Android device · iPhone/iOS device · Mac · Windows 10/11 install · Firefox, Chrome, Safari · Skype · iTunes · Dropbox client · TurboTax and QuickBooks; also PHP and Python; most TVs/set-top boxes and automotive multimedia systems · arithmetic: >4.0e9 smartphones × hundreds of SQLite files each → likely >1e12 databases in active use · annotation: probably the second most widely deployed library after zlib — and, being statically linked many times per device, "might" be the first · source sqlite.org/mostdeployed
-- **Visualization**: arithmetic chain (number × number → number) as native type and geometry, unkeyed
+- **Audience move**: skeptical of "most deployed" → sees the concrete ubiquitous host roster and the arithmetic behind over one trillion active databases
+- **Relationships**: order/link — `>4.0 billion (4.0e9)` smartphones × `hundreds` of SQLite files each → `>1e12` (over one trillion) active databases; membership — named OS, browser, desktop, language, TV, and automotive hosts; contrast — SQLite vs. zlib for most deployed software library
+- **Composition**: left arithmetic chain anchored by native equation symbols and hero `>1e12` numeral; right blueprint-framed brand-mark catalog ("IN EVERY..." and "ALSO IN...") plus zlib comparison callout; lower-right `SHEET 01` title block
+- **Title**: SQLite likely outnumbers all other engines combined
+- **Core message**: Shipped in every smartphone, major browser, Mac, and Windows 10/11 install, SQLite accounts for over one trillion active databases worldwide
+- **Content**: arithmetic chain: `>4.0 billion` smartphones (`4.0e9`) × `hundreds` of SQLite files per phone = `>1e12` (over one trillion) active databases · In every: Android device · iPhone & iOS · Mac · Windows 10/11 · Firefox, Chrome, Safari · Skype · iTunes · Dropbox client · TurboTax & QuickBooks · Also in: PHP · Python · most TVs & set-top boxes · most automotive multimedia systems · countless millions more · zlib note: likely 2nd most deployed library after `zlib`, and because it is often statically linked multiple times per machine, it *might* be 1st · source `sqlite.org/mostdeployed`
+- **Hyperlinks**: `sqlite.org/mostdeployed` → `https://www.sqlite.org/mostdeployed.html`
+- **Motion suggestion**: arithmetic chain builds step by step with focal emphasis on `>1e12`, followed by host grids and zlib callout
 
-#### Slide 03 - Serverless by design
+#### Slide 03 - Serverless by Design
 
-- **Audience move**: pictures a database as a server process → sees SQLite as a library linked into the application that reads and writes an ordinary file
-- **Relationships**: contrast — client/server engine (application → network → server process → its files) vs SQLite (application with the library inside → one ordinary disk file); membership — properties of the single file (tables, indices, triggers, views; cross-platform 32/64-bit and big/little-endian)
-- **Composition**: two lanes of one drawing — left lane client/server, right lane in-process; spec callouts hung on the SQLite lane
+- **Audience move**: pictures every SQL database as a separate daemon → grasps SQLite as an in-process C library reading and writing one ordinary cross-platform disk file
+- **Relationships**: contrast — client/server engine (application → network IPC → server process → managed data files) vs. SQLite (application with linked `sqlite3.c` library inside the same process → direct read/write to one disk file); membership — core properties of the single file
+- **Composition**: left lane client/server stack with database cylinder; center lane SQLite in-process stack with separate root library group (Morph source into P04) and direct arrow to single-file document shape; right single-file specification column with blueprint bracket; lower-right `SHEET 02` title block
 - **Title**: No server: the library is the database engine
-- **Core message**: SQLite has no separate server process; the whole SQL database lives in a single cross-platform disk file the application opens directly
-- **Content**: client/server lane: app → network → server process → data files · SQLite lane: app + linked library → one disk file · callouts: zero-configuration, nothing to install or administer · one file holds tables, indices, triggers, views · file copies freely between 32/64-bit and big/little-endian machines · library can be under 900 KiB with all features · max database 281 TB · US Library of Congress recommended storage format · source sqlite.org/about, sqlite.org/whentouse
+- **Core message**: SQLite removes the server process and network hop — the application links `sqlite3.c` directly and opens one portable disk file
+- **Content**: Client/server lane: application → SQL over network → server process → its data files (install, configure, administer) · SQLite lane: application hosting linked `SQLite library` (`sqlite3.c`, same process) → reads and writes directly → one ordinary disk file · Single-file specs: zero-configuration (nothing to install/administer) · holds all tables, indices, triggers, views · cross-platform 32/64-bit & big/little-endian · compact `< 900 KiB` library with all features · max database `281 TB` (`2^48` bytes), max row `1 GB` · US Library of Congress recommended storage format · source `sqlite.org/about`, `sqlite.org/whentouse`
+- **Hyperlinks**: `sqlite.org/about` → `https://www.sqlite.org/about.html`; `sqlite.org/whentouse` → `https://www.sqlite.org/whentouse.html`
+- **Motion suggestion**: client/server lane enters then dims to spotlight the in-process SQLite library and direct disk file; Morph candidate into P04 (`sqlite-library-box` expands into the eight-layer `stack-rail`)
 
-### Part 2: How it works
+### Part 2: How It Works
 
-#### Slide 04 - The layer stack
+#### Slide 04 - The Layer Stack
 
-- **Audience move**: treats SQLite as a black box → holds a map of eight layers in three groups they will descend through next
-- **Relationships**: order — Interface → Tokenizer → Parser → Code Generator → Bytecode Engine (VDBE) → B-tree → Pager (page cache) → OS Interface (VFS); membership — SQL Compiler = tokenizer, parser, code generator; Core = interface, VDBE; Backend = B-tree, pager, OS interface; link — prepare_v2 compiles SQL into bytecode, step() runs it
-- **Composition**: the deck's layer-stack rail drawn at full size: eight stacked bands with group brackets and mono source-file tags; one-sentence summary as the lead
-- **Title**: SQLite compiles SQL into bytecode, then runs it on a virtual machine
-- **Core message**: Every statement flows down one stack: compile (tokenizer → parser → code generator), execute (VDBE), store (B-tree → pager → VFS)
-- **Content**: band labels with files: Interface main.c/legacy.c/vdbeapi.c · Tokenizer tokenize.c · Parser parse.y (Lemon) · Code Generator select.c, where*.c, expr.c… · Bytecode Engine vdbe.c · B-tree btree.c · Pager pager.c, wal.c, pcache*.c · OS Interface os_unix.c, os_win.c · groups: SQL Compiler / Core / Backend · source sqlite.org/arch
-- **Motion suggestion**: Morph candidate into P05 — the layer-stack rail continues and the compiler bands expand; bands reveal top to bottom within this page
+- **Audience move**: treats SQLite as an opaque single file → holds a clear 8-layer architectural map grouped into Core, SQL Compiler, and Backend
+- **Relationships**: order — 01 Interface → 02 Tokenizer → 03 Parser → 04 Code Generator → 05 Bytecode Engine (VDBE) → 06 B-tree → 07 Pager → 08 OS Interface (VFS); membership — Core (Interface, VDBE), SQL Compiler (Tokenizer, Parser, Code Generator), Backend (B-tree, Pager, VFS); link — `sqlite3_prepare_v2()` compiles, `sqlite3_step()` executes
+- **Composition**: full-width eight-band layer stack on the left (`stack-rail`, Morph target from P03 and Morph source into P05), C source file column beside it, native right brackets/braces labeling the three architectural groups, and three concise execution summaries on the right; lower-right `SHEET 03` title block
+- **Title**: SQLite compiles SQL to bytecode, then runs it on a VM
+- **Core message**: Every SQL statement descends one clean stack: compile (Tokenizer → Parser → Code Generator), execute (VDBE), and store (B-tree → Pager → VFS)
+- **Content**: 01 Interface (`main.c`, `legacy.c`, `vdbeapi.c`) · 02 Tokenizer (`tokenize.c`) · 03 Parser (`parse.y`, Lemon) · 04 Code Generator (`select.c`, `where*.c`, `expr.c`) · 05 Bytecode Engine / VDBE (`vdbe.c`) · 06 B-tree (`btree.c`) · 07 Pager (`pager.c`, `wal.c`, `pcache*.c`) · 08 OS Interface / VFS (`os_unix.c`, `os_win.c`) · group brackets: Core / SQL Compiler / Backend · right summaries: Compile (`sqlite3_prepare_v2()` → `sqlite3_stmt`), Execute (`sqlite3_step()` row by row), Store (B-trees → fixed-size pages via Pager → OS VFS) · source `sqlite.org/arch`
+- **Hyperlinks**: `sqlite.org/arch` → `https://www.sqlite.org/arch.html`
+- **Motion suggestion**: Morph from P03 (`sqlite-library-box` → `stack-rail`); Morph candidate into P05 (`stack-rail` shrinks into narrow left rail); source files, group braces, and summaries reveal sequentially
 
-#### Slide 05 - Compile path
+#### Slide 05 - Compile Path
 
-- **Audience move**: knows the layer names → understands how SQL text becomes a prepared statement and why the tokenizer drives the parser
-- **Relationships**: order — SQL text → tokenizer → parser (Lemon, parse tree) → code generator / query planner → bytecode in sqlite3_stmt → sqlite3_step() on the VDBE; contrast — YACC/BISON (parser calls tokenizer) vs SQLite (tokenizer calls parser: thread-safe and faster)
-- **Composition**: the layer-stack rail shrinks to a narrow left column with the compiler bands highlighted; the right field draws one statement's path through the three compiler stages to the VM
+- **Audience move**: knows the layer names → understands how SQL text becomes a `sqlite3_stmt` bytecode program and why SQLite inverts the classic YACC parser/tokenizer call direction
+- **Relationships**: order — SQL text → Tokenizer → Parser (Lemon) → Code Generator / Query Planner → Bytecode Engine (VDBE); contrast — YACC/BISON (parser calls tokenizer) vs. SQLite (tokenizer calls parser: threadsafe and faster)
+- **Composition**: narrow `stack-rail` on the left highlighting layers 02–04 in amber (Morph from P04, Morph into P06); top SQL input bar; four interlocking native directional stage carriers (`homePlate` + three `chevron`s) across the main field with C source annotations underneath; lower dimension brackets spanning `sqlite3_prepare_v2()` vs. `sqlite3_step()`; inversion callout at bottom left; lower-right `SHEET 04` title block
 - **Title**: From SQL text to a bytecode program
-- **Core message**: sqlite3_prepare_v2() is a compiler: tokens → parse tree → bytecode in a sqlite3_stmt, which sqlite3_step() runs until a row, completion, or error
-- **Content**: example statement in mono (e.g. SELECT name FROM users WHERE id = ?) · tokenizer: hand-coded tokenize.c; the tokenizer calls the parser — threadsafe and faster than the YACC way · parser: generated by Lemon — reentrant, thread-safe, no leaks on syntax errors · code generator: where*.c + select.c are the query planner choosing among possibly millions of algorithms · sqlite3_stmt holds one bytecode program · sqlite3_step() runs it until done, a result row, a fatal error, or interruption · source sqlite.org/arch
-- **Motion suggestion**: Morph from P04 (layer-stack rail → narrow rail, compiler bands highlighted); then the path steps reveal in order
-- **Hyperlinks**: none
+- **Core message**: `sqlite3_prepare_v2()` compiles SQL through a hand-coded tokenizer, Lemon parser, and query planner into a `sqlite3_stmt` executed by `sqlite3_step()`
+- **Content**: input SQL `SELECT name FROM users WHERE id = ?` · Stage 1 Tokenizer (`tokenize.c`): hand-coded; tokenizer calls the parser (threadsafe and faster than YACC/BISON) · Stage 2 Parser (`parse.y`, Lemon): reentrant, thread-safe, non-terminal destructors prevent leaks on syntax errors · Stage 3 Code Generator (`where*.c`, `select.c`): query planner chooses among hundreds, thousands, or millions of algorithms and emits bytecode · Stage 4 VDBE (`vdbe.c`): `sqlite3_stmt` holds one bytecode program; `sqlite3_step()` runs until done, a result row, a fatal error, or interrupt · API span brackets: `sqlite3_prepare_v2()` (compile) vs. `sqlite3_step()` (run) · source `sqlite.org/arch`
+- **Hyperlinks**: `sqlite.org/arch` → `https://www.sqlite.org/arch.html`
+- **Motion suggestion**: Morph from P04 (`stack-rail` docks left with layers 02–04 illuminated); Morph candidate into P06 (`stack-rail`); compile stages wipe left-to-right followed by API brackets and tokenizer-inversion highlight
 
-#### Slide 06 - Storage path and page anatomy
+#### Slide 06 - Storage Path and Page Anatomy
 
-- **Audience move**: assumes a database file is opaque → can read the layout of one B-tree page and knows every read/write is in whole pages
-- **Relationships**: order — B-tree requests fixed-size pages → pager caches them, provides rollback/atomic commit and locking → VFS performs OS file I/O; parent — table b-tree (64-bit rowid keys, data in leaves) and index b-tree (arbitrary keys, no data) are the two kinds; one b-tree per table and per index, all in the same file; parent — interior page holds K keys and K+1 child pointers; order — page regions: 100-byte file header (page 1 only) → 8/12-byte page header → cell pointer array → unallocated space → cell content area → reserved region
-- **Composition**: narrow layer rail on the left now highlights the backend bands; the dominant drawing is one page drawn as a horizontal strip with dimensioned regions; a small table-vs-index b-tree note beside it
-- **Title**: Down the stack: one file, many B-trees, fixed-size pages
-- **Core message**: The B-tree layer asks the pager for fixed-size pages; each page has a precise byte layout, and all b-trees for all tables and indices live in one file
-- **Content**: page size default 4096 bytes; any power of two 512–65536 · page regions with sizes: 100-byte database header (page 1 only) · page header 8 bytes (leaf) / 12 bytes (interior) · cell pointer array · unallocated space · cell content area · reserved region (usually 0) · table b-tree: 64-bit signed rowid key, data only in leaves · index b-tree: arbitrary key, no data · interior page: K keys, K+1 child pointers · sqlite_schema is always rooted at page 1 · max ≈ 4.29e9 pages × 65536 B ≈ 281 TB · file starts with the magic string "SQLite format 3" · source sqlite.org/arch, sqlite.org/fileformat2
-- **Motion suggestion**: Morph from P05 (rail marker moves from compiler bands to backend bands); page regions reveal left to right
+- **Audience move**: assumes the single `.db` file is opaque binary → can trace B-tree → Pager → VFS, read all six byte regions of a B-tree page, and inspect the exact 100-byte Page 1 header layout
+- **Relationships**: order — B-tree → Pager → VFS, and the six sequential byte regions of a B-tree page (100 B DB header on Page 1 → 8/12 B page header → cell pointer array → unallocated space → cell content area → reserved region); parent — interior page holds `K` keys and `K+1` 32-bit child page pointers; contrast — table B-tree (64-bit signed rowid key, data in leaves) vs. index B-tree (arbitrary key, no data)
+- **Composition**: narrow `stack-rail` on the left highlighting Backend layers 06–08 in amber (Morph from P05); top storage pipeline with native arrows and DB cylinder; middle six-region horizontal page-anatomy strip; bottom-left interior B-tree diagram plus key page-size facts; bottom-right native horizontal bar chart of the 100-byte Page 1 database header fields; lower-right `SHEET 05` title block
+- **Title**: Down the stack: one file, many B-trees, fixed pages
+- **Core message**: Every read and write happens in fixed-size pages (`4096 B` default, `512–65,536 B`) across table and index B-trees sharing one self-describing file
+- **Content**: storage chain: B-tree asks for page N → Pager caches pages, provides atomic commit/locking → VFS performs OS I/O (`os_unix.c`, `os_win.c`) · 6-region page anatomy: 100 B DB header (Page 1 only), 8 B leaf / 12 B interior page header, cell pointer array (grows forward), unallocated space, cell content area (grows backward), reserved region (usually 0 B) · interior page: `K` keys + `K+1` child pointers · table B-tree (64-bit rowid, data in leaves) vs. index B-tree (arbitrary key, no data); `sqlite_schema` always rooted at Page 1; max `4.29e9` pages × `64 KiB` ≈ `281 TB` · 100-byte Database Header field sizes (bytes, exact from `fileformat2.html` §1.3): Magic string `"SQLite format 3\0"` (0–15) = `16`, Page/format/payload config (16–23) = `8`, Change counter/size/freelist (24–39) = `16`, Schema/cache/vacuum/encoding (40–59) = `20`, User ver/inc-vac/App ID (60–71) = `12`, Reserved for expansion (72–91) = `20`, Version-valid-for & SQLite ver (92–99) = `8` · source `sqlite.org/arch`, `sqlite.org/fileformat2`
+- **Visualization**: `header-bytes-chart` (`chart/horizontal_bar_chart`): 100-byte Database File Header allocation in bytes across the 7 official offset ranges (sum = 100 B)
+- **Native-ready**: `header-bytes-chart=yes`
+- **Hyperlinks**: `sqlite.org/arch` → `https://www.sqlite.org/arch.html`; `sqlite.org/fileformat2` → `https://www.sqlite.org/fileformat2.html`
+- **Motion suggestion**: Morph from P05 (`stack-rail` shifts amber spotlight to layers 06–08); storage chain and page anatomy wipe left-to-right, followed by interior B-tree diagram and 100-byte header chart
 
-#### Slide 07 - Rollback journal vs WAL
+#### Slide 07 - Rollback Journal vs. WAL
 
-- **Audience move**: knows "SQLite has journaling" vaguely → can state exactly what each mode writes where and when COMMIT happens
-- **Relationships**: contrast — rollback journal (copy original pages to the journal, write changes into the database file, COMMIT = journal deleted, crash = play journal back) vs WAL (database file untouched, changes appended to the -wal file, COMMIT = a commit record appended, readers keep reading the original); order within each lane — write steps then commit point
-- **Composition**: two parallel lanes of the same drawing (journal lane in primary, WAL lane in secondary accent) with the commit point marked by the amber accent in each
-- **Title**: Two ways to commit atomically: rollback journal vs write-ahead log
-- **Core message**: The rollback journal saves the old pages and overwrites the database; WAL leaves the database alone and appends the new pages — so readers and the writer stop blocking each other
-- **Content**: rollback journal (default): copy original content → journal file · write changes directly into the database · COMMIT when the journal is deleted · crash/ROLLBACK replays the journal · WAL (since 3.7.0, 2010-07-21): original content stays in the database · changes appended to the WAL file · COMMIT = commit record appended to the WAL · readers continue on the unaltered database while commits proceed · source sqlite.org/wal
+- **Audience move**: knows "SQLite has WAL" vaguely → sees side-by-side how Rollback Journal copies old pages and overwrites in place while WAL leaves the DB untouched and appends new frames, plus the exact engineering trade-off table
+- **Relationships**: contrast — Rollback Journal (default: copy original pages to journal → overwrite DB in place → COMMIT = delete journal; crash replays journal) vs. Write-Ahead Log (since 3.7.0, 2010-07-21: original DB preserved → append new pages to `-wal` → COMMIT = append commit record; readers keep reading unaltered DB); order within each mechanism
+- **Composition**: top half side-by-side schematic lanes — left Rollback Journal lane (with native DB cylinder and journal copy flow), right WAL lane (with unaltered DB cylinder `wal-db` and `-wal` frame strip `wal-file`, both Morph endpoints into P08); bottom half full-width native semantic comparison matrix summarizing Write Target, COMMIT Event, Concurrency, and Disk Files & FS; lower-right `SHEET 06` title block
+- **Title**: Two ways to commit atomically: rollback journal vs. WAL
+- **Core message**: Rollback journal saves old pages and overwrites the DB file; WAL leaves the DB untouched and appends changes — ending reader/writer blocking
+- **Content**: Rollback Journal (default): ① copy original pages to rollback journal → ② overwrite DB in place → ③ COMMIT when journal is deleted (crash/ROLLBACK replays journal) · Write-Ahead Log (since 3.7.0, 2010-07-21): DB file stays unaltered for readers → ① writer appends new pages to `-wal` → ② COMMIT appends a commit record to `-wal` · Comparison matrix rows (`Dimension | Rollback Journal (Default) | Write-Ahead Log (WAL)`): Write Target (`Copy old pages → overwrite DB in place` vs. `Leave DB intact → append frames to -wal`), COMMIT Event (`Delete rollback journal file` vs. `Append commit record to -wal`), Concurrency (`Writer blocks readers on commit` vs. `Readers & writer run concurrently (1 writer)`), Files & Filesystem (`Single DB + temp journal; works on NFS` vs. `Adds -wal & -shm; same-host shared memory`) · source `sqlite.org/wal`
+- **Visualization**: `journal-wal-table` (`table/comparison_matrix`): Rollback Journal vs. Write-Ahead Log engineering comparison table
+- **Native-ready**: `journal-wal-table=yes`
+- **Hyperlinks**: `sqlite.org/wal` → `https://www.sqlite.org/wal.html`
+- **Motion suggestion**: Rollback lane reveals then dims (`after_effect: dim`) as the WAL lane (`wal-db`, `wal-file`) highlights non-blocking commits; comparison table follows; Morph candidates into P08 (`wal-file` → `wal-file`, `wal-db` → `checkpoint-db`)
 
-#### Slide 08 - WAL concurrency and checkpoints
+#### Slide 08 - WAL Concurrency and Checkpoints
 
-- **Audience move**: knows WAL appends → understands end marks, the wal-index, checkpoints, and the costs of WAL
-- **Relationships**: order — writer appends frames → each reader fixes an end mark at its start → reader takes the latest copy of a page before its end mark, else reads the database → checkpoint copies WAL content back to the database, stopping at the oldest active reader's end mark → WAL rewinds when fully checkpointed; contrast — advantages vs disadvantages
-- **Composition**: the WAL lane from P07 extends into a timeline strip of WAL frames with reader end-mark ticks and a checkpoint sweep; pros/cons as a two-column annotation underneath
-- **Title**: WAL: readers don't block the writer; checkpoints move pages home
-- **Core message**: Each reader pins an end mark in the WAL, the single writer keeps appending, and a checkpoint copies pages back — automatically once the WAL reaches 1000 pages
-- **Content**: end mark per read transaction = one consistent snapshot · wal-index in shared memory locates pages fast — so all processes must be on the same host (no network filesystem) · one writer at a time (one WAL file) · auto-checkpoint at 1000 pages by default · a long-running reader can stall the checkpointer · pros: significantly faster in most scenarios · more concurrency · more sequential I/O · far fewer fsync() calls · cons: same host only · extra -wal and -shm files · very slightly slower (1–2%) for read-mostly workloads · source sqlite.org/wal
-- **Motion suggestion**: Morph from P07 — the WAL lane continues and stretches into the frame timeline; then end marks and the checkpoint sweep reveal in order
+- **Audience move**: knows WAL appends → understands reader end marks, shared-memory `wal-index`, automatic 1000-page checkpoints, and WAL's exact operational trade-offs
+- **Relationships**: order — single writer appends frames to `-wal` → each reader pins its own end mark for snapshot isolation → checkpointer copies frames back to the database file, stopping at the oldest active reader's end mark → WAL rewinds when fully checkpointed and idle; contrast — WAL advantages vs. operational constraints
+- **Composition**: top expanded `wal-file` frame timeline (Morph from P07) with reader A/B end marks and writer append callout; middle checkpoint sweep (`downArrow` preset) into `checkpoint-db` (Morph from P07 `wal-db`) plus an interactive click-to-inspect checkpoint rule button and reveal panel; bottom three concise engineering columns (Consistency, Why WAL, What It Costs); lower-right `SHEET 07` title block
+- **Title**: WAL: readers never block the writer; checkpoints bring pages home
+- **Core message**: Each reader pins an end mark in the `-wal` file while one writer appends; automatic checkpoints copy pages back at `1000 pages` (`~4 MB`)
+- **Content**: `-wal` frame timeline in append order with commit record · Reader A & Reader B end marks = point-in-time snapshot isolation · single writer appends at end (one WAL file → one writer at a time) · interactive checkpoint inspection rule: copies WAL pages back into DB, stops at oldest active reader's end mark; auto-checkpoint at `1000 pages` (`~4 MB`); rewinds when idle; long reader can stall checkpointer · Consistency: shared-memory `wal-index` (`-shm`, rarely `>32 KiB`) locates pages fast → all processes must share one host · Why WAL: faster in most scenarios, concurrent readers + writer, sequential disk I/O, far fewer `fsync()` calls · What It Costs: same-host only (no network FS), extra `-wal` & `-shm` files, `1–2%` slower on read-mostly workloads, large tx (`>100 MB`) fixed in 3.11.0 · source `sqlite.org/wal`
+- **Hyperlinks**: `sqlite.org/wal` → `https://www.sqlite.org/wal.html`
+- **Motion suggestion**: Morph from P07 (`wal-file` expands into timeline; `wal-db` slides into `checkpoint-db`); end marks and writer note reveal; click-to-inspect trigger (`inspect-checkpoint-btn`) reveals the detailed checkpoint rule box (`checkpoint-detail`) on click
 
-### Part 3: Why you can trust it
+### Part 3: Why You Can Trust It
 
-#### Slide 09 - Testing culture
+#### Slide 09 - Testing Culture
 
-- **Audience move**: assumes a small embedded library is lightly tested → sees test code at 590× the library and four independent harnesses with 100% MC/DC
-- **Relationships**: contrast — 155.8 KSLOC library vs 92,053.1 KSLOC of test code and scripts (590×); membership — four independent harnesses (TCL, TH3, SQL Logic Test, dbsqlfuzz); link — TH3 provides 100% branch and 100% MC/DC coverage of the core
-- **Composition**: hero ratio "590×" with a unit-scale visual (one library block vs its test mass) on the left; harness table on the right
+- **Audience move**: assumes a compact embedded library is lightly tested → confronts `590×` test-to-library code volume, 100% MC/DC coverage, and four independent harnesses
+- **Relationships**: contrast — `155.8 KSLOC` active library vs. `92,053.1 KSLOC` total test code & scripts (`590×`), and compiled C code comparison (`TH3` `1,055.4 KSLOC` vs. library `155.8 KSLOC` vs. TCL C harness `27.2 KSLOC`); membership — four independent test harnesses (`TCL tests`, `TH3`, `SQL Logic Test`, `dbsqlfuzz`); link — TH3 delivers 100% branch + 100% MC/DC coverage of core
+- **Composition**: left column top hero `590×` framed in a blueprint snipped plate (`92,053.1 KSLOC` vs. `155.8 KSLOC`, SQLite 3.42.0) above a native horizontal bar chart of compiled C source KSLOC (`1,055.4` / `155.8` / `27.2`); right column native semantic table comparing the four harnesses above an anomaly/soak verification strip; lower-right `SHEET 08` title block
 - **Title**: The test code is 590 times larger than the library
-- **Core message**: As of 3.42.0 the library is about 155.8 KSLOC of C and the project carries 92,053.1 KSLOC of test code — with 100% branch and 100% MC/DC coverage
-- **Content**: hero 590× · 155.8 KSLOC library vs 92,053.1 KSLOC tests (version 3.42.0, 2023-05-16) · table rows: TCL tests — 51,445 distinct cases, millions of runs, public domain · TH3 — 1,055.4 KSLOC C, 50,362 cases, about 2.4 million instances, 100% branch + MC/DC, 248.5 million tests in a pre-release soak · SQL Logic Test — 7.2 million queries compared against PostgreSQL, MySQL, SQL Server, Oracle 10g · dbsqlfuzz — about one billion mutations per day, mutates SQL and database file together · also: out-of-memory, I/O error, crash and power-loss tests · source sqlite.org/testing
-- **Visualization**: harness-table (table/metric_table) · 590× unit-scale visual (unkeyed microvisual)
-- **Native-ready**: harness-table=yes
+- **Core message**: SQLite 3.42.0 pairs `155.8 KSLOC` of library C with `92,053.1 KSLOC` of tests across four independent harnesses achieving 100% branch and 100% MC/DC coverage
+- **Content**: hero `590×` (`92,053.1 KSLOC` test code & scripts vs. `155.8 KSLOC` library, SQLite 3.42.0, 2023-05-16) · Compiled C KSLOC bar chart: TH3 C test suite `1,055.4`, SQLite core library `155.8`, TCL C harness `27.2` · Harness table (`HARNESS | SCALE | TEST CASES | GUARANTEE`): TCL tests (`1,390 files, 23.2 MB`, `51,445 distinct; millions of runs`, `Primary dev suite; 304.7K veryquick`), TH3 (`1,055.4 KSLOC C; proprietary`, `50,362 distinct; ~2.4 M instances`, `100% branch + 100% MC/DC coverage`), SQL Logic Test (`1.12 GB test data`, `7.2 M queries`, `Matches PostgreSQL, MySQL, SQL Server, Oracle 10g`), dbsqlfuzz (`336 seeds; proprietary`, `~1 billion mutations/day`, `Mutates SQL & DB file simultaneously`) · Verification extras: OOM, I/O-error, crash & power-loss simulation · `6,754 assert()` · `1,184 testcase()` · `248.5 M` pre-release TH3 soak · `~200` manual checklist items · source `sqlite.org/testing`
+- **Visualization**: `code-scale-chart` (`chart/horizontal_bar_chart`): Compiled C source volume in KSLOC (TH3 C test suite `1,055.4`, SQLite core library `155.8`, TCL C harness `27.2`) · `harness-table` (`table/metric_table`): Four independent test harnesses matrix
+- **Native-ready**: `code-scale-chart=yes; harness-table=yes`
+- **Hyperlinks**: `sqlite.org/testing` → `https://www.sqlite.org/testing.html`
+- **Motion suggestion**: `590×` hero plate zooms in with focal emphasis pulse/flash, followed by the C-code chart, harness table, and anomaly-testing strip
 
-#### Slide 10 - Public domain
+#### Slide 10 - Public Domain
 
-- **Audience move**: worries about licensing a dependency → knows there is no license at all, and why contributions are restricted to keep it that way
-- **Relationships**: link — every author signed a public-domain affidavit → anyone may copy, modify, sell, or distribute for any purpose → project is open-source but not open-contribution; link — jurisdictions that do not recognize public domain → Hwaci sells a Warranty of Title
-- **Composition**: breathing page — one large statement with a short three-step chain beneath; generous paper
-- **Title**: No license to comply with: SQLite is in the public domain
-- **Core message**: All code and documentation are dedicated to the public domain by signed affidavits; anyone may use SQLite for any purpose, commercial or private
-- **Content**: statement "Anyone is free to copy, modify, publish, use, compile, sell, or distribute the original SQLite code… for any purpose" · chain: authors sign public-domain affidavits (kept in a firesafe at Hwaci) → every line written from scratch, traceable → open-source, not open-contribution · footnote: where public domain is not recognized, a Warranty of Title can be purchased · source sqlite.org/copyright
+- **Audience move**: worries about open-source license compliance or copyleft risk → understands there is no license at all, why SQLite stays open-source but not open-contribution, and how Warranty of Title handles strict jurisdictions
+- **Relationships**: link — signed public-domain affidavits in Hwaci's firesafe → every line written from scratch and author-traceable → open-source, not open-contribution; link — jurisdictions not recognizing public domain → Hwaci sells a Warranty of Title
+- **Composition**: breathing blueprint sheet with generous drafting grid — prominent quoted dedication framed by an amber vertical rule and snipped drafting corner accent; three-step provenance chain connected by native right arrows; concise Warranty of Title note below; lower-right `SHEET 09` title block
+- **Title**: No license to comply with: SQLite is public domain
+- **Core message**: Every author signed a public-domain affidavit kept on file at Hwaci, making SQLite free for any commercial or private use with zero license obligations
+- **Content**: official quote: "Anyone is free to copy, modify, publish, use, compile, sell, or distribute the original SQLite code, either in source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any means." · 3-step chain: ① Every author & employer signs a public-domain affidavit (originals stored in a firesafe at Hwaci) → ② Every deliverable line written from scratch, traceable to its original author → ③ Open-source, not open-contribution (no external patches without an affidavit) · Warranty of Title footnote: where public domain is unrecognized or legal teams require indemnity, Hwaci sells a Warranty of Title funding ongoing development · source `sqlite.org/copyright`
+- **Hyperlinks**: `sqlite.org/copyright` → `https://www.sqlite.org/copyright.html`
+- **Motion suggestion**: pull quote enters calmly, then the three provenance steps and directional arrows chain left-to-right, closing with the Warranty of Title note
 
-### Part 4: Choosing it
+### Part 4: Choosing It
 
-#### Slide 11 - When to use it
+#### Slide 11 - When to Use It
 
-- **Audience move**: knows how SQLite works → can apply the official four-question checklist to their own system
-- **Relationships**: order — checklist questions asked in sequence (data separated by a network? → many concurrent writers? → big data? → otherwise SQLite); contrast — works well (embedded/IoT, application file format, low-to-medium websites under ~100K hits/day, data analysis, enterprise cache, server-side per-user databases, data transfer, archives, temporary databases) vs client/server better (many clients over a network, high-volume write-heavy sites, datasets toward 281 TB, many simultaneous writers)
-- **Composition**: decision flow drawn as a vertical chain of three gates exiting right to "client/server" and ending at "choose SQLite"; works-well list as a compact side column
-- **Title**: The checklist: three questions before you pick SQLite
-- **Core message**: Choose client/server when the data is across a network, when many writers must write at the same instant, or when the data outgrows one file — otherwise choose SQLite
-- **Content**: Q1 data separated from the application by a network? → client/server · Q2 many concurrent writers that cannot take turns? → client/server (SQLite: unlimited readers, one writer at a time) · Q3 big data, more than fits one file? → client/server (limit 281 TB) · otherwise → choose SQLite · works well: embedded & IoT · application file format · websites under ~100K hits/day (conservative) · data analysis · cache for enterprise data · server-side database · data transfer format · archives · internal/temporary databases · source sqlite.org/whentouse
+- **Audience move**: understands SQLite's internals and reliability → can apply sqlite.org's official three-question checklist and traffic benchmarks to real architecture decisions
+- **Relationships**: order — Q1 data separated by a network? → Q2 many simultaneous writers that cannot queue? → Q3 big data outgrowing one file (`281 TB` hard cap / TB-scale)? → Otherwise choose SQLite; contrast — SQLite sweet spots vs. Client/Server sweet spots across workload domains
+- **Composition**: left half interactive 3-question decision flowchart built with native `flowChartDecision` diamonds and `flowChartTerminator` (`Otherwise → choose SQLite`), where clicking each question reveals its client/server verdict callout (`trigger_shape`); right half top native semantic decision table (`SQLite Fit` vs. `Client/Server Fit`) over bottom native horizontal bar chart of documented web-traffic scale (`100K` guideline, `400K`–`500K` live `sqlite.org`, `1,000K` demonstrated `10×`); lower-right `SHEET 10` title block
+- **Title**: Three questions before you pick SQLite
+- **Core message**: Choose client/server when data crosses a network, writers cannot queue, or datasets outgrow one file — otherwise SQLite is simpler, faster, and scales well past 100K hits/day
+- **Content**: Interactive decision checklist (click each gate to inspect verdict): Q1 Data separated from the application by a network? → Yes: Client/Server (avoid NFS latency & buggy remote file locks) · Q2 Many concurrent writers that cannot take turns? → Yes: Client/Server (SQLite allows unlimited readers, 1 writer at a time in ms) · Q3 Big data beyond one disk file (`281 TB` max, TB range)? → Yes: Client/Server (spread across volumes) · Otherwise → Choose SQLite! · Workload decision table (`WORKLOAD | SQLITE FIT | CLIENT/SERVER FIT`): Local & Edge (Embedded, IoT, app file format, `fopen()` replacement | Multi-host shared SQL over network), Web & Server (`<100K`–`1M` hits/day; sharded per-user server DB | Write-heavy or multi-server web tiers), Concurrency (Unlimited readers; fast queued ms writes | Simultaneous multi-writer contention), Scale & Transfer (KB–GB single file, SQLite Archive, data transfer | Multi-TB shared enterprise repository) · Documented web traffic chart (`K req/day`, `whentouse.html` §1): Conservative guideline `100`, `sqlite.org` daily low (2015) `400`, `sqlite.org` daily high (2015) `500`, Demonstrated traffic (`10×`) `1,000` (note: `sqlite.org` runs on 1 shared VM of 24, load avg `< 0.1`) · source `sqlite.org/whentouse`
+- **Visualization**: `use-case-table` (`table/comparison_matrix`): Workload domain fit matrix (SQLite vs. Client/Server) · `web-traffic-chart` (`chart/horizontal_bar_chart`): Documented SQLite web traffic capacity (`100K`, `400K`, `500K`, `1,000K` req/day)
+- **Native-ready**: `use-case-table=yes; web-traffic-chart=yes`
+- **Hyperlinks**: `sqlite.org/whentouse` → `https://www.sqlite.org/whentouse.html`
+- **Motion suggestion**: checklist questions wipe downward, conclusion terminator zooms with amber emphasis, workload table and traffic chart appear; clicking `q1-trigger`, `q2-trigger`, or `q3-trigger` interactively reveals its matching `client/server` verdict card
 
 #### Slide 12 - Closing
 
-- **Audience move**: has the pieces → leaves with one sentence and a reason to reach for SQLite where they would have reached for fopen()
-- **Relationships**: link — three reasons (architecture: in-process single file, zero-config; trust: 590× test code, 100% MC/DC; freedom: public domain) → one conclusion (it competes with fopen())
-- **Closing impact**: binding takeaway "Reach for SQLite wherever you would have reached for fopen()"; composition Reference — the receded file drawing as field with three short reason tags converging on the takeaway
+- **Audience move**: holds the complete mental model → leaves ready to reach for SQLite wherever local application data lives, with clickable links to every official sqlite.org reference
+- **Relationships**: link — three verified pillars (Architecture: in-process single file, zero-config; Trust: `590×` test code, 100% MC/DC; Freedom: public domain, no license) → binding takeaway ("Reach for SQLite wherever you would have reached for fopen()"); membership — eight clickable official sqlite.org documentation sources
+- **Closing impact**: binding takeaway = "Reach for SQLite wherever you would have reached for fopen()."; composition Reference — receded blueprint file-stack background under dark directional scrim, bold headline and takeaway on left, three snipped blueprint pillar plates, official motto, and a clean clickable `sqlite.org` documentation reference directory along the bottom (`SHEET 11`)
 - **Title**: SQLite competes with fopen()
-- **Core message**: Small, fast, reliable — and free: use SQLite as your application's file format wherever local data lives
-- **Content**: takeaway line · three reason tags: in-process single file, zero-configuration · 590× test code, 100% MC/DC · public domain · motto "Small. Fast. Reliable. Choose any three." · source sqlite.org
-- **Images**: closing_file_stack_dim.jpg as receded field
+- **Core message**: Small. Fast. Reliable. Choose any three — reach for SQLite wherever you would have reached for `fopen()`
+- **Content**: kicker `SHEET 11 · TAKEAWAY & REFERENCE SHEET` · title "SQLite competes with fopen()" · binding takeaway "Reach for SQLite wherever you would have reached for fopen()." · three blueprint pillar plates: Architecture (In-process, one cross-platform file, zero configuration) · Trust (`590×` test code, 100% branch & MC/DC coverage) · Freedom (Public domain — free for any purpose, no license) · motto "Small. Fast. Reliable. Choose any three." · clickable official documentation directory: `about.html` · `mostdeployed.html` · `arch.html` · `fileformat2.html` · `wal.html` · `testing.html` · `whentouse.html` · `copyright.html`
+- **Images**: `closing_file_stack_dim.jpg` receded blueprint field
+- **Hyperlinks**: `about.html` → `https://www.sqlite.org/about.html`; `mostdeployed.html` → `https://www.sqlite.org/mostdeployed.html`; `arch.html` → `https://www.sqlite.org/arch.html`; `fileformat2.html` → `https://www.sqlite.org/fileformat2.html`; `wal.html` → `https://www.sqlite.org/wal.html`; `testing.html` → `https://www.sqlite.org/testing.html`; `whentouse.html` → `https://www.sqlite.org/whentouse.html`; `copyright.html` → `https://www.sqlite.org/copyright.html`
+- **Motion suggestion**: closing headline and takeaway settle cleanly, followed by the three blueprint pillar plates, official motto, and clickable documentation directory
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
 - **Filename**: match each SVG filename under `notes/`
-- **Content**: explain each drawing in the order it reveals; every number comes from the cited sqlite.org page; mention the source page aloud where a number is surprising
+- **Content**: explain every schematic, chart, table, and interactive inspection gate in natural speaking order; cite the exact sqlite.org source page aloud whenever presenting a remarkable figure; prose only (no bullet markup or metadata headers)
 - **Total duration**: about 20 minutes
 - **Notes style**: conversational, patient engineering explainer
-- **Presentation purpose**: explain why SQLite is the most deployed database, teach its architecture and journaling trade-offs, and equip engineers to decide when to use it
+- **Presentation purpose**: explain why SQLite is the most widely deployed database engine, teach its internal architecture and WAL trade-offs, and equip engineers to apply sqlite.org's decision checklist accurately

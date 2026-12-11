@@ -8,19 +8,19 @@
 ## communication
 - primary_language: zh-CN
 - audience: 对设计史感兴趣的大众与设计专业学生
-- objective: 讲清包豪斯三阶段、预备课程与双导师制、四件代表作品及关闭后的流散，使听众能把作品与“艺术×工业”的方法联系起来并说出理念去了哪里
-- core_message: 包豪斯只存在 14 年、三易其址，却把“造型教育 + 工坊生产”变成可迁移的方法，并经由流散成为现代设计的通用语法
+- objective: 讲清包豪斯三阶段、预备课程与双导师制、核心人物档案、四件代表作品及关闭后的流散延续，使听众把作品与“艺术×工业”方法相连并理解理念去向
+- core_message: 包豪斯只存在 14 年、三易其址，却把“造型教育 + 工坊生产”变成可迁移的方法，并经由流散延续为现代设计的通用语法
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: narrative, instructional
-- mode_behavior: 叙事弧（宣言→三地十四年→方法→作品证据→1933 关闭→流散与影响），方法段按 instructional 先基础课后工坊拆解；标题写成推进的判断句，并列讲解用同构结构。
+- mode_behavior: 叙事弧（宣言→三地十四年→方法→作品证据→1933 关闭→流散延续与结语），方法段按 instructional 先基础课后工坊再人物拆解；标题写成推进的判断句，数据与档案页采用规整结构便于对照。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: editorial, photo-editorial
-- visual_style_behavior: 暖白纸本底上的编辑排版：细规则线、栏线、编号 kicker、Arial Black 巨型年份锚定页面；照片做编辑式裁切——放入圆/方/三角窗口、跨越栏线或双色调满版铺底；圆、方、三角作为页面场与图片遮罩，每页至多一个主形，朱红只给一个焦点，不散布彩色几何贴纸；无阴影，层次靠规则线粗细与留白。
+- visual_style_behavior: 暖白纸本底上的展览图录编辑排版：细规则线、栏线、编号 kicker、Arial Black 巨型年份锚定页面；照片做编辑式裁切——放入圆/方/三角窗口、跨越栏线或满版铺底；包豪斯基本形作为页面场、图片遮罩与原生预设几何锚点，每页至多一个主形，朱红只给一个焦点，零阴影零圆角卡片，层次靠规则线粗细、纸面色阶与留白建立。
 
 ## colors
 - background: #F2EEE5
@@ -45,12 +45,13 @@
 - title: 40
 - subtitle: 28
 - lead: 26
+- table_cell: 18
 - annotation: 16
+- kicker: 15
 - footnote: 13
 - cover_title: 72
 - display: 120
 - quote: 34
-- kicker: 15
 
 ## icons
 - library: none
@@ -81,7 +82,10 @@
 - P13: anchor
 
 ## page_visualizations
-- P03: chart/gantt_chart
+- P03: chart/stacked_bar_chart
+- P05: table/record_table
+- P06: table/record_table
+- P12: chart/horizontal_bar_chart
 
 ## pptx_structure
 - mode: flat
@@ -89,3 +93,6 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
+- zero shadows, zero rounded SaaS cards (user)
+- Do NOT call image_gen.py or download unverified images (user)
+- Use ONLY verified facts and dates from sources/bauhaus_1919_1933_research.md and .facts.json (user)

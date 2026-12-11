@@ -1,117 +1,145 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Segoe UI, sans-serif" data-pptx-page-role="content">
   <defs>
     <marker id="arrowCyan" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
-      <polygon points="0,0 10,5 0,10" fill="#8CC4EE" />
-    </marker>
-    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
-      <polygon points="0,0 10,5 0,10" fill="#5ED3C4" />
+      <polygon points="0,0 10,5 0,10" fill="#8CC4EE"/>
     </marker>
   </defs>
-  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A" />
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A"/>
   <g id="sheet-grid" data-pptx-role="decoration" data-pptx-bounds="20 20 1240 680" stroke="#16305A" stroke-width="1">
-    <line x1="128" y1="20" x2="128" y2="700" /><line x1="256" y1="20" x2="256" y2="700" /><line x1="384" y1="20" x2="384" y2="700" /><line x1="512" y1="20" x2="512" y2="700" /><line x1="640" y1="20" x2="640" y2="700" /><line x1="768" y1="20" x2="768" y2="700" /><line x1="896" y1="20" x2="896" y2="700" /><line x1="1024" y1="20" x2="1024" y2="700" /><line x1="1152" y1="20" x2="1152" y2="700" />
-    <line x1="20" y1="128" x2="1260" y2="128" /><line x1="20" y1="256" x2="1260" y2="256" /><line x1="20" y1="384" x2="1260" y2="384" /><line x1="20" y1="512" x2="1260" y2="512" /><line x1="20" y1="640" x2="1260" y2="640" />
-    <rect x="20" y="20" width="1240" height="680" fill="none" stroke="#2D4C74" />
+    <line x1="64" y1="20" x2="64" y2="700"/><line x1="128" y1="20" x2="128" y2="700"/><line x1="192" y1="20" x2="192" y2="700"/><line x1="256" y1="20" x2="256" y2="700"/><line x1="320" y1="20" x2="320" y2="700"/><line x1="384" y1="20" x2="384" y2="700"/><line x1="448" y1="20" x2="448" y2="700"/><line x1="512" y1="20" x2="512" y2="700"/><line x1="576" y1="20" x2="576" y2="700"/><line x1="640" y1="20" x2="640" y2="700"/><line x1="704" y1="20" x2="704" y2="700"/><line x1="768" y1="20" x2="768" y2="700"/><line x1="832" y1="20" x2="832" y2="700"/><line x1="896" y1="20" x2="896" y2="700"/><line x1="960" y1="20" x2="960" y2="700"/><line x1="1024" y1="20" x2="1024" y2="700"/><line x1="1088" y1="20" x2="1088" y2="700"/><line x1="1152" y1="20" x2="1152" y2="700"/><line x1="1216" y1="20" x2="1216" y2="700"/>
+    <line x1="20" y1="64" x2="1260" y2="64"/><line x1="20" y1="128" x2="1260" y2="128"/><line x1="20" y1="192" x2="1260" y2="192"/><line x1="20" y1="256" x2="1260" y2="256"/><line x1="20" y1="320" x2="1260" y2="320"/><line x1="20" y1="384" x2="1260" y2="384"/><line x1="20" y1="448" x2="1260" y2="448"/><line x1="20" y1="512" x2="1260" y2="512"/><line x1="20" y1="576" x2="1260" y2="576"/><line x1="20" y1="640" x2="1260" y2="640"/>
+    <rect x="20" y="20" width="1240" height="680" fill="none" stroke="#2D4C74"/>
   </g>
 
-  <g id="header" data-pptx-bounds="64 44 1152 100">
-    <text x="64" y="78" font-size="15" letter-spacing="2" fill="#8CC4EE">06 · ATOMIC COMMIT — TWO MECHANISMS</text>
-    <text x="64" y="126" font-family="Bahnschrift, sans-serif" font-size="40" fill="#EAF2FB">Rollback journal vs write-ahead log</text>
+  <g id="header" data-pptx-bounds="64 44 1152 96">
+    <text x="64" y="76" font-size="15" letter-spacing="2" fill="#8CC4EE">06 · ATOMIC COMMIT — TWO MECHANISMS</text>
+    <text x="64" y="124" font-family="Trebuchet MS, sans-serif" font-size="40" fill="#EAF2FB">Two ways to commit atomically: rollback journal vs. WAL</text>
   </g>
 
-  <g id="rb-label" data-pptx-bounds="64 168 212 180">
-    <text x="64" y="186" font-size="15" letter-spacing="2" fill="#8CC4EE">ROLLBACK JOURNAL</text>
-    <text x="64" y="216" font-size="16" fill="#9FB6CF">The default mode.</text>
-    <text font-size="22" fill="#EAF2FB" x="64" y="256">Save the old pages,</text><text font-size="22" fill="#EAF2FB" x="64" y="286">overwrite in place.</text></g>
-
-  <g id="rb-diagram" data-pptx-bounds="288 180 640 172">
-    <rect x="292" y="196" width="216" height="124" fill="none" stroke="#8CC4EE" stroke-width="1.5" rx="2" />
-    <text x="308" y="222" font-size="16" fill="#EAF2FB">database file</text>
-    <g stroke-width="1.5">
-      <rect x="308" y="240" width="40" height="56" fill="#11294B" stroke="#8CC4EE" />
-      <rect x="356" y="240" width="40" height="56" fill="#FFB547" fill-opacity="0.25" stroke="#FFB547" />
-      <rect x="404" y="240" width="40" height="56" fill="#11294B" stroke="#8CC4EE" />
-      <rect x="452" y="240" width="40" height="56" fill="#FFB547" fill-opacity="0.25" stroke="#FFB547" />
+  <g id="lane-rollback" data-pptx-bounds="64 154 552 278">
+    <text x="64" y="176" font-size="15" letter-spacing="2" fill="#8CC4EE">ROLLBACK JOURNAL · DEFAULT MODE</text>
+    <text x="64" y="202" font-size="16" fill="#9FB6CF">Save original pages first, then overwrite the database file in place.</text>
+    <g id="p07-rb-db" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="72 224 144 84" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5">
+      <path d="M 72 234.5 A 72 10.5 0 0 0 216 234.5 L 216 297.5 A 72 10.5 0 0 1 72 297.5 Z" stroke="none"/>
+      <path d="M 72 234.5 A 72 10.5 0 0 1 216 234.5 A 72 10.5 0 0 1 72 234.5 Z" fill="#707F93" stroke="none"/>
+      <path d="M 216 234.5 A 72 10.5 0 0 1 72 234.5 A 72 10.5 0 0 1 216 234.5 L 216 297.5 A 72 10.5 0 0 1 72 297.5 L 72 234.5" fill="none"/>
     </g>
-    <line x1="512" y1="252" x2="716" y2="252" stroke="#8CC4EE" stroke-width="1.5" marker-end="url(#arrowCyan)" />
-    <text x="524" y="240" font-size="16" fill="#EAF2FB">① copy original pages</text>
-    <line x1="716" y1="290" x2="516" y2="290" stroke="#8CC4EE" stroke-width="1.25" stroke-dasharray="8,4" marker-end="url(#arrowCyan)" />
-    <text x="528" y="312" font-size="13" fill="#9FB6CF">crash or ROLLBACK: play the journal back</text>
-    <rect x="720" y="196" width="200" height="124" fill="none" stroke="#8CC4EE" stroke-width="1.5" stroke-dasharray="4,4" rx="2" />
-    <text x="736" y="222" font-size="16" fill="#EAF2FB">journal file</text>
-    <g fill="#11294B" stroke="#8CC4EE" stroke-width="1.5">
-      <rect x="736" y="240" width="40" height="56" />
-      <rect x="784" y="240" width="40" height="56" />
+    <text x="144" y="276" font-size="16" fill="#EAF2FB" text-anchor="middle">database file</text>
+    <text x="290" y="242" font-size="13" fill="#EAF2FB" text-anchor="middle">① copy originals</text>
+    <g id="p07-rb-copy" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="248 250 82 22" fill="#8CC4EE" stroke="none">
+      <path d="M 248 255.5 L 319 255.5 L 319 250 L 330 261 L 319 272 L 319 266.5 L 248 266.5 Z"/>
     </g>
-    <text x="292" y="344" font-size="16" fill="#EAF2FB">② write the changes <tspan fill="#FFB547">directly into the database</tspan></text>
+    <line x1="340" y1="292" x2="236" y2="292" stroke="#8CC4EE" stroke-width="1.25" stroke-dasharray="8,4" marker-end="url(#arrowCyan)"/>
+    <text x="290" y="314" font-size="13" fill="#9FB6CF" text-anchor="middle">crash: replay</text>
+    <rect x="364" y="224" width="184" height="84" fill="none" stroke="#8CC4EE" stroke-width="1.5" stroke-dasharray="4,4" rx="2"/>
+    <text x="380" y="248" font-size="15" fill="#EAF2FB">rollback journal</text>
+    <rect x="380" y="260" width="34" height="36" fill="#11294B" stroke="#8CC4EE" stroke-width="1.25"/>
+    <rect x="422" y="260" width="34" height="36" fill="#11294B" stroke="#8CC4EE" stroke-width="1.25"/>
+    <text x="470" y="283" font-family="Consolas, monospace" font-size="13" fill="#9FB6CF">-journal</text>
+    <text x="64" y="352" font-size="16" fill="#EAF2FB">② Overwrite modified pages <tspan fill="#FFB547">directly into the database</tspan></text>
+    <text x="64" y="382" font-size="16" fill="#EAF2FB"><tspan font-weight="bold" fill="#FFB547">③ COMMIT =</tspan> the rollback journal file is deleted</text>
+    <text x="64" y="410" font-size="13" fill="#FF7A6B">Exclusive lock blocks readers while committing changes</text>
   </g>
 
-  <g id="rb-commit" data-pptx-bounds="944 188 272 156">
-    <line x1="944" y1="214" x2="960" y2="214" stroke="#FFB547" stroke-width="2" />
-    <text x="968" y="220" font-size="20" font-weight="bold" fill="#FFB547">③ COMMIT =</text>
-    <text font-size="20" fill="#EAF2FB" x="968" y="250">the journal file</text><text font-size="20" fill="#EAF2FB" x="968" y="278">is deleted</text></g>
-
-  <g id="lane-divider" data-pptx-bounds="64 384 1152 16">
-    <line x1="64" y1="392" x2="1216" y2="392" stroke="#2D4C74" stroke-width="1" stroke-dasharray="4,4" />
+  <g id="lane-divider" data-pptx-bounds="634 156 12 274">
+    <line x1="640" y1="160" x2="640" y2="424" stroke="#2D4C74" stroke-width="1" stroke-dasharray="4,4"/>
   </g>
 
-  <g id="wal-label" data-pptx-bounds="64 412 212 180">
-    <text x="64" y="430" font-size="15" letter-spacing="2" fill="#5ED3C4">WRITE-AHEAD LOG</text>
-    <text x="64" y="460" font-size="16" fill="#9FB6CF">Since 3.7.0 (2010-07-21).</text>
-    <text font-size="22" fill="#EAF2FB" x="64" y="500">Append the new,</text><text font-size="22" fill="#EAF2FB" x="64" y="530">leave the database</text><text font-size="22" fill="#EAF2FB" x="64" y="560">alone.</text></g>
+  <g id="wal-header" data-pptx-bounds="664 154 552 54">
+    <text x="664" y="176" font-size="15" letter-spacing="2" fill="#5ED3C4">WRITE-AHEAD LOG (WAL) · SINCE 3.7.0 (2010-07-21)</text>
+    <text x="664" y="202" font-size="16" fill="#9FB6CF">Keep the database unaltered and append new pages sequentially.</text>
+  </g>
 
-  <g id="wal-db" data-pptx-bounds="288 428 236 196">
-    <rect x="292" y="440" width="216" height="124" fill="none" stroke="#8CC4EE" stroke-width="1.5" rx="2" />
-    <text x="308" y="466" font-size="16" fill="#EAF2FB">database file</text>
-    <g fill="#11294B" stroke="#8CC4EE" stroke-width="1.5">
-      <rect x="308" y="484" width="40" height="56" />
-      <rect x="356" y="484" width="40" height="56" />
-      <rect x="404" y="484" width="40" height="56" />
-      <rect x="452" y="484" width="40" height="56" />
+  <g id="wal-db" data-pptx-bounds="664 214 164 156">
+    <g id="p07-wal-db" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="672 224 148 84" fill="#11294B" stroke="#8CC4EE" stroke-width="1.5">
+      <path d="M 672 234.5 A 74 10.5 0 0 0 820 234.5 L 820 297.5 A 74 10.5 0 0 1 672 297.5 Z" stroke="none"/>
+      <path d="M 672 234.5 A 74 10.5 0 0 1 820 234.5 A 74 10.5 0 0 1 672 234.5 Z" fill="#707F93" stroke="none"/>
+      <path d="M 820 234.5 A 74 10.5 0 0 1 672 234.5 A 74 10.5 0 0 1 820 234.5 L 820 297.5 A 74 10.5 0 0 1 672 297.5 L 672 234.5" fill="none"/>
     </g>
-    
-  <g transform="translate(292, 578)" fill="none" stroke="#9FB6CF" stroke-width="1.5">
+    <text x="746" y="276" font-size="16" fill="#EAF2FB" text-anchor="middle">database file</text>
+    <!-- icon: tabler-outline/users -->
+  <g transform="translate(672, 324) scale(0.833333)" fill="none" stroke="#5ED3C4" stroke-width="1.5">
     <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
     <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
     <path d="M16 3.13a4 4 0 0 1 0 7.75" />
     <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
   </g>
-    <text x="324" y="596" font-size="16" fill="#9FB6CF">readers use the original</text>
+    <text x="698" y="339" font-size="13" fill="#5ED3C4">readers keep reading</text>
+    <text x="698" y="357" font-size="13" fill="#9FB6CF">the unaltered DB</text>
   </g>
 
-  <g id="wal-writer" data-pptx-bounds="532 448 104 116">
-    
-  <g transform="translate(550, 456)" fill="none" stroke="#5ED3C4" stroke-width="1.5">
+  <g id="wal-writer" data-pptx-bounds="834 218 82 130">
+    <!-- icon: tabler-outline/code -->
+  <g transform="translate(863, 222) scale(0.916667)" fill="none" stroke="#5ED3C4" stroke-width="1.5">
     <path d="M7 8l-4 4l4 4" />
     <path d="M17 8l4 4l-4 4" />
     <path d="M14 4l-4 16" />
   </g>
-    <text x="580" y="474" font-size="13" fill="#5ED3C4">writer</text>
-    <line x1="540" y1="512" x2="632" y2="512" stroke="#5ED3C4" stroke-width="1.5" marker-end="url(#arrowTeal)" />
-    <text font-size="13" fill="#9FB6CF" x="540" y="540">① changes</text><text font-size="13" fill="#9FB6CF" x="540" y="556">appended</text></g>
-
-  <g id="wal-file" data-pptx-bounds="640 436 304 132">
-    <rect x="640" y="440" width="300" height="124" fill="none" stroke="#5ED3C4" stroke-width="1.5" rx="2" />
-    <g stroke-width="1.5">
-      <rect x="656" y="484" width="38" height="56" fill="#11294B" stroke="#5ED3C4" />
-      <rect x="702" y="484" width="38" height="56" fill="#11294B" stroke="#5ED3C4" />
-      <rect x="748" y="484" width="38" height="56" fill="#11294B" stroke="#5ED3C4" />
-      <rect x="794" y="484" width="38" height="56" fill="#11294B" stroke="#5ED3C4" />
-      <rect x="840" y="484" width="38" height="56" fill="#11294B" stroke="#5ED3C4" />
-      <rect x="886" y="484" width="38" height="56" fill="#FFB547" fill-opacity="0.35" stroke="#FFB547" />
+    <g id="p07-wal-append" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="842 256 66 22" fill="#5ED3C4" stroke="none">
+      <path d="M 842 261.5 L 897 261.5 L 897 256 L 908 267 L 897 278 L 897 272.5 L 842 272.5 Z"/>
     </g>
-    <text x="656" y="466" font-size="16" fill="#EAF2FB">WAL file <tspan font-family="Consolas, monospace" font-size="15" fill="#5ED3C4">-wal</tspan></text>
+    <text x="875" y="298" font-size="13" fill="#5ED3C4" text-anchor="middle">① append</text>
+    <text x="875" y="316" font-size="13" fill="#9FB6CF" text-anchor="middle">new pages</text>
   </g>
 
-  <g id="wal-commit" data-pptx-bounds="944 432 272 180">
-    <line x1="944" y1="458" x2="960" y2="458" stroke="#FFB547" stroke-width="2" />
-    <text x="968" y="464" font-size="20" font-weight="bold" fill="#FFB547">② COMMIT =</text>
-    <text font-size="20" fill="#EAF2FB" x="968" y="494">a commit record</text><text font-size="20" fill="#EAF2FB" x="968" y="522">appended to the WAL</text><text font-size="16" fill="#9FB6CF" x="968" y="572">The database file is never</text><text font-size="16" fill="#9FB6CF" x="968" y="594">touched to commit.</text></g>
+  <g id="wal-file" data-pptx-bounds="922 214 294 146">
+    <rect x="924" y="224" width="290" height="110" fill="none" stroke="#5ED3C4" stroke-width="1.5" rx="2"/>
+    <text x="940" y="248" font-size="15" fill="#EAF2FB">WAL file <tspan font-family="Consolas, monospace" font-size="14" fill="#5ED3C4">-wal</tspan></text>
+    <g stroke-width="1.5">
+      <rect x="940" y="262" width="36" height="54" fill="#11294B" stroke="#5ED3C4"/>
+      <rect x="984" y="262" width="36" height="54" fill="#11294B" stroke="#5ED3C4"/>
+      <rect x="1028" y="262" width="36" height="54" fill="#11294B" stroke="#5ED3C4"/>
+      <rect x="1072" y="262" width="36" height="54" fill="#11294B" stroke="#5ED3C4"/>
+      <rect x="1116" y="262" width="36" height="54" fill="#11294B" stroke="#5ED3C4"/>
+      <rect x="1160" y="262" width="38" height="54" fill="#FFB547" fill-opacity="0.30" stroke="#FFB547"/>
+    </g>
+    <text x="1179" y="294" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FFB547" text-anchor="middle">CMT</text>
+  </g>
+
+  <g id="wal-commit" data-pptx-bounds="664 374 552 58">
+    <text x="664" y="394" font-size="16" fill="#EAF2FB"><tspan font-weight="bold" fill="#FFB547">② COMMIT =</tspan> a commit record is appended to <tspan font-family="Consolas, monospace" font-size="15" fill="#5ED3C4">-wal</tspan></text>
+    <text x="664" y="420" font-size="13" fill="#5ED3C4">The main database file is never written during commit — readers stay unblocked</text>
+  </g>
+
+  <g id="journal-wal-table" data-pptx-replace-with="table" data-pptx-bounds="64 446 1152 190" data-pptx-fallback-sha256="0e713d0b64a0eb0686382f4d3eb4393a990ef8b380e0eb8c321c8b1a1a2ed425">
+    <metadata type="application/json">{"schema":"ppt-master.semantic-table.v2","name":"journal-wal-table","x":64,"y":446,"width":1152,"height":190,"column_widths":[200,476,476],"row_heights":[38,38,38,38,38],"style":{"font_family":"Segoe UI","font_size":15,"header_font_size":14,"header_fill":"#11294B","header_text":"#8CC4EE","body_text":"#EAF2FB","band_row":false,"valign":"middle","padding":10},"defaults":{"cell":{"align":"l","borders":{"left":{"style":"none"},"right":{"style":"none"},"top":{"style":"none"},"bottom":{"style":"solid","color":"#2D4C74","width":1}}}},"cell_styles":{"head":{"bold":true,"valign":"middle","borders":{"left":{"style":"none"},"right":{"style":"none"},"top":{"style":"none"},"bottom":{"style":"solid","color":"#8CC4EE","width":1.5}}},"head-wal":{"bold":true,"color":"#5ED3C4","valign":"middle","borders":{"left":{"style":"none"},"right":{"style":"none"},"top":{"style":"none"},"bottom":{"style":"solid","color":"#5ED3C4","width":1.5}}},"dim":{"bold":true,"color":"#9FB6CF"}},"columns":[{"text":"DIMENSION","cell_style":"head"},{"text":"ROLLBACK JOURNAL (DEFAULT)","cell_style":"head"},{"text":"WRITE-AHEAD LOG (WAL)","cell_style":"head-wal"}],"rows":[[{"text":"Write target","cell_style":"dim"},"Copy original pages to journal, then overwrite DB in place","Preserve DB file untouched; append new pages to -wal"],[{"text":"COMMIT event","cell_style":"dim"},"Deleting the rollback journal commits the transaction",{"text":"Appending a commit record to -wal commits immediately","bold":true,"color":"#FFB547"}],[{"text":"Concurrency","cell_style":"dim"},"Writer blocks readers during commit (2 ops: read, write)",{"text":"Readers &amp; 1 writer run concurrently (3 ops: read, write, checkpoint)","color":"#5ED3C4"}],[{"text":"Files &amp; network","cell_style":"dim"},"Single DB + temporary journal; works over network filesystems","Adds -wal &amp; -shm wal-index; requires same-host shared memory"]]}</metadata>
+    <rect x="64" y="446" width="1152" height="38" fill="#11294B"/>
+    <line x1="64" y1="484" x2="740" y2="484" stroke="#8CC4EE" stroke-width="1.5"/>
+    <line x1="740" y1="484" x2="1216" y2="484" stroke="#5ED3C4" stroke-width="1.5"/>
+    <g stroke="#2D4C74" stroke-width="1">
+      <line x1="64" y1="522" x2="1216" y2="522"/>
+      <line x1="64" y1="560" x2="1216" y2="560"/>
+      <line x1="64" y1="598" x2="1216" y2="598"/>
+      <line x1="64" y1="636" x2="1216" y2="636"/>
+    </g>
+    <g font-size="14" font-weight="bold">
+      <text x="74" y="470" fill="#8CC4EE">DIMENSION</text>
+      <text x="274" y="470" fill="#8CC4EE">ROLLBACK JOURNAL (DEFAULT)</text>
+      <text x="750" y="470" fill="#5ED3C4">WRITE-AHEAD LOG (WAL)</text>
+    </g>
+    <g font-size="15" fill="#EAF2FB">
+      <text x="74" y="508" font-weight="bold" fill="#9FB6CF">Write target</text>
+      <text x="274" y="508">Copy original pages to journal, then overwrite DB in place</text>
+      <text x="750" y="508">Preserve DB file untouched; append new pages to -wal</text>
+
+      <text x="74" y="546" font-weight="bold" fill="#9FB6CF">COMMIT event</text>
+      <text x="274" y="546">Deleting the rollback journal commits the transaction</text>
+      <text x="750" y="546" font-weight="bold" fill="#FFB547">Appending a commit record to -wal commits immediately</text>
+
+      <text x="74" y="584" font-weight="bold" fill="#9FB6CF">Concurrency</text>
+      <text x="274" y="584">Writer blocks readers during commit (2 ops: read, write)</text>
+      <text x="750" y="584" fill="#5ED3C4">Readers &amp; 1 writer run concurrently (3 ops: read, write, checkpoint)</text>
+
+      <text x="74" y="622" font-weight="bold" fill="#9FB6CF">Files &amp; network</text>
+      <text x="274" y="622">Single DB + temporary journal; works over network filesystems</text>
+      <text x="750" y="622">Adds -wal &amp; -shm wal-index; requires same-host shared memory</text>
+    </g>
+  </g>
 
   <g id="title-block" data-pptx-role="footer" data-pptx-bounds="880 650 336 38">
-    <rect x="880" y="654" width="336" height="30" fill="#11294B" stroke="#2D4C74" />
-    <line x1="972" y1="654" x2="972" y2="684" stroke="#2D4C74" />
-    <text x="892" y="674" font-family="Consolas, monospace" font-size="13" fill="#8CC4EE">SHT 07/12</text>
-    <text x="984" y="674" font-size="13" fill="#9FB6CF">Source: sqlite.org/wal</text>
+    <rect x="880" y="654" width="336" height="30" fill="#11294B" stroke="#2D4C74"/>
+    <line x1="968" y1="654" x2="968" y2="684" stroke="#2D4C74"/>
+    <text x="892" y="674" font-family="Consolas, monospace" font-size="13" fill="#8CC4EE">SHEET 06</text>
+    <text x="980" y="674" font-size="13" fill="#9FB6CF">Source: <a href="https://www.sqlite.org/wal.html"><tspan fill="#8CC4EE" text-decoration="underline">sqlite.org/wal</tspan></a></text>
   </g>
 </svg>
