@@ -1,46 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" font-family="Microsoft YaHei" data-pptx-page-role="cover">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1024" height="768" fill="#1F3D33"/>
-  <g id="ripples" data-pptx-role="decoration" data-pptx-bounds="470 330 554 438">
-    <g fill="none" stroke="#9DDCE6" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.55">
-      <circle cx="700" cy="560" r="36"/>
-      <circle cx="700" cy="560" r="84"/>
-      <circle cx="700" cy="560" r="132"/>
-      <circle cx="700" cy="560" r="180"/>
-      <circle cx="700" cy="560" r="228" stroke-opacity="0.3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" font-family="Microsoft YaHei, Segoe UI, sans-serif" data-pptx-page-role="cover">
+  <defs>
+    <radialGradient id="chalkboardLight" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#24473B"/>
+      <stop offset="65%" stop-color="#1F3D33"/>
+      <stop offset="100%" stop-color="#19332A"/>
+    </radialGradient>
+  </defs>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1024" height="768" fill="url(#chalkboardLight)"/>
+  <rect id="board-border" data-pptx-role="decoration" x="22" y="22" width="980" height="724" fill="none" stroke="#3B5E50" stroke-width="2" stroke-opacity="0.75"/>
+  <rect id="chalk-tray" data-pptx-role="decoration" x="22" y="732" width="980" height="14" fill="#173028"/>
+
+  <g id="cover-ripples" data-pptx-role="decoration" data-pptx-bounds="478 278 524 452">
+    <g fill="none" stroke="#9DDCE6" stroke-linecap="round">
+      <circle cx="688" cy="536" r="44" stroke-width="2.5" stroke-opacity="0.7"/>
+      <circle cx="688" cy="536" r="72" stroke-width="1.6" stroke-dasharray="6,6" stroke-opacity="0.45"/>
+      <circle cx="688" cy="536" r="100" stroke-width="2.4" stroke-opacity="0.6"/>
+      <circle cx="688" cy="536" r="128" stroke-width="1.5" stroke-dasharray="6,6" stroke-opacity="0.38"/>
+      <circle cx="688" cy="536" r="156" stroke-width="2.2" stroke-opacity="0.48"/>
+      <circle cx="688" cy="536" r="184" stroke-width="1.4" stroke-dasharray="6,6" stroke-opacity="0.28"/>
     </g>
-    <g fill="none" stroke="#F4A9A3" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.55">
-      <circle cx="900" cy="600" r="36"/>
-      <circle cx="900" cy="600" r="84"/>
-      <circle cx="900" cy="600" r="132"/>
-      <circle cx="900" cy="600" r="180"/>
-      <circle cx="900" cy="600" r="228" stroke-opacity="0.3"/>
+    <g fill="none" stroke="#F4A9A3" stroke-linecap="round">
+      <circle cx="848" cy="572" r="44" stroke-width="2.5" stroke-opacity="0.7"/>
+      <circle cx="848" cy="572" r="72" stroke-width="1.6" stroke-dasharray="6,6" stroke-opacity="0.45"/>
+      <circle cx="848" cy="572" r="100" stroke-width="2.4" stroke-opacity="0.6"/>
+      <circle cx="848" cy="572" r="128" stroke-width="1.5" stroke-dasharray="6,6" stroke-opacity="0.38"/>
+      <circle cx="848" cy="572" r="156" stroke-width="2.2" stroke-opacity="0.45"/>
     </g>
-    <circle cx="700" cy="560" r="6" fill="#9DDCE6"/>
-    <circle cx="900" cy="600" r="6" fill="#F4A9A3"/>
-    <text x="682" y="540" font-family="KaiTi" font-size="22" fill="#9DDCE6">S₁</text>
-    <text x="912" y="584" font-family="KaiTi" font-size="22" fill="#F4A9A3">S₂</text>
+    <circle cx="688" cy="536" r="6" fill="#9DDCE6"/>
+    <circle cx="848" cy="572" r="6" fill="#F4A9A3"/>
+    <text x="668" y="518" font-family="KaiTi, Cambria, serif" font-size="22" font-weight="bold" fill="#9DDCE6">S₁</text>
+    <text x="860" y="562" font-family="KaiTi, Cambria, serif" font-size="22" font-weight="bold" fill="#F4A9A3">S₂</text>
     <g fill="#F6D77A">
-      <circle cx="560" cy="380" r="2.5"/>
-      <circle cx="990" cy="360" r="2"/>
-      <circle cx="520" cy="700" r="2"/>
-      <circle cx="640" cy="740" r="1.8"/>
+      <circle cx="786" cy="494" r="4.5"/>
+      <circle cx="752" cy="614" r="4.5"/>
+      <circle cx="798" cy="426" r="4"/>
+      <circle cx="732" cy="672" r="4"/>
+      <circle cx="614" cy="360" r="2.5" fill-opacity="0.7"/>
+      <circle cx="944" cy="382" r="2.5" fill-opacity="0.7"/>
+      <circle cx="536" cy="676" r="2" fill-opacity="0.6"/>
     </g>
+    <text x="720" y="712" font-size="14" fill="#B9C2B4">实线：波峰  ·  虚线：波谷  ·  黄点：加强区</text>
   </g>
-  <g id="eyebrow" data-pptx-bounds="80 96 560 44">
-    <text x="80" y="128" font-size="24" fill="#B9C2B4" letter-spacing="2">高中物理 · 机械波与光的波动性</text>
+
+  <g id="cover-eyebrow" data-pptx-bounds="64 82 540 42">
+    <use data-icon="tabler-outline/wave-sine" x="64" y="88" width="26" height="26" fill="#9DDCE6" stroke-width="2"/>
+    <text x="102" y="109" font-size="20" fill="#B9C2B4" letter-spacing="1.5">高中物理 · 机械波与光的波动性</text>
   </g>
-  <g id="title" data-pptx-bounds="80 168 640 160">
-    <text x="80" y="256" font-family="KaiTi" font-size="76" font-weight="bold" fill="#F3EFE4">波的干涉与衍射</text>
-    <path d="M84 292 Q260 280 420 290 T640 286" fill="none" stroke="#F6D77A" stroke-width="5" stroke-linecap="round" stroke-opacity="0.9"/>
-    <path d="M90 306 Q300 298 560 302" fill="none" stroke="#F6D77A" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.5"/>
+
+  <g id="cover-title" data-pptx-bounds="64 152 620 156">
+    <text x="64" y="236" font-family="KaiTi, Cambria, serif" font-size="72" font-weight="bold" fill="#F3EFE4">波的干涉与衍射</text>
+    <path d="M68 272 Q220 260 368 270 T620 264" fill="none" stroke="#F6D77A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M76 286 Q276 278 526 284" fill="none" stroke="#F6D77A" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.55"/>
   </g>
-  <g id="lead" data-pptx-bounds="80 344 500 100">
-    <text x="80" y="376" font-size="24" fill="#F3EFE4">两列波相遇时会发生什么?</text>
-    <text x="80" y="418" font-size="24" fill="#F3EFE4">波为什么能绕过障碍物?</text>
+
+  <g id="cover-questions" data-pptx-bounds="64 342 406 152">
+    <text x="64" y="382" font-size="24" fill="#F3EFE4">
+      <tspan x="64" dy="0">两列波<tspan fill="#F6D77A" font-weight="bold">相遇</tspan>时会发生什么？</tspan>
+      <tspan x="64" dy="46">波为什么能<tspan fill="#9DDCE6" font-weight="bold">绕过障碍物</tspan>？</tspan>
+    </text>
+    <text x="64" y="476" font-size="18" fill="#B9C2B4">从看得见的水波槽，一路推向光的波动本性</text>
   </g>
-  <g id="course-tag" data-pptx-bounds="80 600 380 60">
-    <path d="M84 606 L452 603 L456 654 L82 657 Z" fill="none" stroke="#F3EFE4" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7"/>
-    <use data-icon="tabler-outline/school" x="100" y="614" width="30" height="30" fill="#F3EFE4"/>
-    <text x="144" y="638" font-size="20" fill="#F3EFE4">课堂讲解课件 · 从水波讲到光波</text>
+
+  <g id="cover-course-tag" data-pptx-bounds="64 590 388 76">
+    <path d="M68 596 L444 593 L447 658 L66 661 Z" fill="#173028" stroke="#F3EFE4" stroke-width="2" stroke-linecap="round" stroke-opacity="0.78"/>
+    <use data-icon="tabler-outline/school" x="86" y="611" width="32" height="32" fill="#F6D77A" stroke-width="2"/>
+    <text x="130" y="634" font-size="20" fill="#F3EFE4">课堂讲解课件 · 从水波讲到光波</text>
   </g>
 </svg>

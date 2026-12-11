@@ -1,39 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" font-family="Microsoft YaHei" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" font-family="Microsoft YaHei, Segoe UI, sans-serif" data-pptx-page-role="content">
   <rect id="bg" data-pptx-role="background" x="0" y="0" width="1024" height="768" fill="#1F3D33"/>
-  <g id="header" data-pptx-bounds="60 48 900 100">
-    <text x="60" y="98" font-family="KaiTi" font-size="42" font-weight="bold" fill="#F3EFE4">光的衍射</text>
-    <path d="M62 116 Q140 110 232 115" fill="none" stroke="#F6D77A" stroke-width="4" stroke-linecap="round"/>
-    <text x="270" y="96" font-size="22" fill="#B9C2B4">缝要窄到接近光的波长,衍射才看得见</text>
+  <rect id="board-border" data-pptx-role="decoration" x="22" y="22" width="980" height="724" fill="none" stroke="#3B5E50" stroke-width="2" stroke-opacity="0.75"/>
+  <rect id="chalk-tray" data-pptx-role="decoration" x="22" y="732" width="980" height="14" fill="#173028"/>
+
+  <g id="header" data-pptx-bounds="56 44 912 92">
+    <text x="56" y="92" font-family="KaiTi, Cambria, serif" font-size="40" font-weight="bold" fill="#F3EFE4">光的单缝衍射与光强分布</text>
+    <path d="M58 108 Q240 102 476 107" fill="none" stroke="#9DDCE6" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="504" y="90" font-size="20" fill="#B9C2B4">照片 + 定量曲线，一眼分清单缝衍射与双缝干涉</text>
   </g>
-  <g id="slit-photo" data-pptx-bounds="60 160 580 330">
-    <rect x="68" y="168" width="564" height="266" fill="none" stroke="#F3EFE4" stroke-width="2.5" stroke-opacity="0.8"/>
-    <image href="../images/single_slit_diffraction.jpg" x="74" y="174" width="552" height="254" preserveAspectRatio="xMidYMid meet"/>
-    <circle cx="350" cy="170" r="6" fill="#F6D77A"/>
-    <text x="68" y="460" font-size="17" fill="#F3EFE4">单缝衍射图样:缝宽 b 与波长 λ 之比从 1000 降到 1,条纹越来越宽</text>
-    <text x="68" y="484" font-size="15" fill="#B9C2B4">图:MikeRun / Wikimedia Commons / CC BY-SA 4.0</text>
+
+  <g id="single-slit-photo" data-pptx-bounds="56 144 476 252">
+    <rect x="60" y="148" width="468" height="214" fill="#173028" stroke="#F3EFE4" stroke-width="2" stroke-opacity="0.82"/>
+    <image href="../images/single_slit_diffraction.jpg" x="66" y="154" width="456" height="202" preserveAspectRatio="xMidYMid meet"/>
+    <text x="62" y="376" font-size="14" fill="#F3EFE4">激光单缝衍射实拍：中央主极大最宽最亮，两侧迅速变暗</text>
+    <text x="62" y="392" font-size="14" fill="#B9C2B4">图：MikeRun / Wikimedia Commons / CC BY-SA 4.0</text>
   </g>
-  <g id="single-slit-notes" data-pptx-bounds="670 160 290 330">
-    <text x="680" y="190" font-family="KaiTi" font-size="26" fill="#F6D77A">单缝衍射的特点</text>
-    <path d="M680 200 Q760 197 848 200" fill="none" stroke="#F6D77A" stroke-width="2.5" stroke-linecap="round"/>
-    <text x="680" y="240" font-size="19" fill="#F3EFE4">·  被照亮的范围远大于缝宽</text>
-    <text x="680" y="284" font-size="19" fill="#F3EFE4">·  明暗相间</text>
-    <text x="680" y="328" font-size="19" fill="#F3EFE4">·  中央条纹最宽、最亮</text>
-    <text x="680" y="372" font-size="19" fill="#F3EFE4">·  缝越窄,衍射越明显</text>
-    <text x="680" y="420" font-size="17" fill="#B9C2B4">和双缝干涉不同:</text>
-    <text x="680" y="446" font-size="17" fill="#B9C2B4">衍射条纹不等间距,<tspan x="680" dy="26">两侧越来越窄、越来越暗</tspan></text>
-  </g>
-  <g id="circular-aperture" data-pptx-bounds="60 510 900 200">
-    <path d="M66 518 L954 514 L958 704 L62 708 Z" fill="none" stroke="#F3EFE4" stroke-width="2" stroke-dasharray="4,4" stroke-opacity="0.6"/>
-    <g fill="none" stroke="#F6D77A" stroke-linecap="round">
-      <circle cx="160" cy="612" r="14" stroke-width="10"/>
-      <circle cx="160" cy="612" r="34" stroke-width="4" stroke-opacity="0.8"/>
-      <circle cx="160" cy="612" r="52" stroke-width="3" stroke-opacity="0.55"/>
-      <circle cx="160" cy="612" r="70" stroke-width="2.5" stroke-opacity="0.35"/>
+
+  <g id="fringe-cue-bar" data-pptx-bounds="552 144 416 64">
+    <rect x="556" y="148" width="408" height="56" fill="#26493D" stroke="#9DDCE6" stroke-width="2"/>
+    <g fill="#9DDCE6">
+      <rect x="572" y="168" width="8" height="16" fill-opacity="0.45"/>
+      <rect x="588" y="164" width="12" height="24" fill-opacity="0.7"/>
+      <rect x="608" y="158" width="38" height="36"/>
+      <rect x="654" y="164" width="12" height="24" fill-opacity="0.7"/>
+      <rect x="674" y="168" width="8" height="16" fill-opacity="0.45"/>
     </g>
-    <text x="260" y="560" font-family="KaiTi" font-size="24" fill="#F6D77A">圆孔衍射</text>
-    <text x="260" y="600" font-size="19" fill="#F3EFE4">光通过很小的圆孔,屏上出现明暗相间的同心圆环,中央是一个亮斑。</text>
-    <text x="260" y="636" font-size="18" fill="#B9C2B4">孔越小,环越大越明显;孔大到远超波长时,就只剩一个亮圆——光沿直线传播。</text>
-    <text x="260" y="682" font-size="18" fill="#B9C2B4">所以"光沿直线传播"只是衍射不明显时的近似说法。</text>
+    <text x="696" y="182" font-size="16" font-weight="bold" fill="#9DDCE6">单缝：中央亮纹宽 ≈ 两侧 2 倍</text>
   </g>
-  <text id="page-number" data-pptx-role="page-number" x="964" y="740" text-anchor="end" font-size="16" fill="#B9C2B4">15</text>
+
+  <g id="diffraction-notes" data-pptx-bounds="552 218 416 178">
+    <text x="556" y="246" font-family="KaiTi, Cambria, serif" font-size="24" font-weight="bold" fill="#F6D77A">单缝与圆孔衍射特征</text>
+    <text x="556" y="280" font-size="18" fill="#F3EFE4">
+      <tspan x="556" dy="0">· 屏上照亮范围远大于缝宽，呈明暗相间分布</tspan>
+      <tspan x="556" dy="30">· <tspan fill="#9DDCE6" font-weight="bold">中央亮纹最宽最亮</tspan>，第一侧峰光强仅 4.6%</tspan>
+      <tspan x="556" dy="30">· 缝越窄，条纹展得越宽、衍射越明显</tspan>
+      <tspan x="556" dy="30" fill="#B9C2B4">· 圆孔衍射则形成明暗相间的同心圆环图样</tspan>
+    </text>
+  </g>
+
+  <g id="intensity-profile" data-pptx-replace-with="chart" data-pptx-x="56" data-pptx-y="406" data-pptx-width="912" data-pptx-height="298" data-pptx-bounds="56 406 912 298" data-pptx-fallback-sha256="bf0f69dd1f74bdc702ef740b3e964fb566cf9345c87767799eba35a2953ee637">
+    <metadata type="application/json">
+      {
+        "name": "intensity-profile",
+        "x": 56,
+        "y": 406,
+        "width": 912,
+        "height": 298,
+        "type": "scatter",
+        "scatter_style": "line",
+        "lang": "zh-CN",
+        "title": {"text": "相对光强分布对比：双缝干涉 vs 单缝衍射（情景理论模型）", "font_size": 20, "color": "#F3EFE4"},
+        "show_legend": true,
+        "legend_position": "top",
+        "plot_area": {"x": 136, "y": 464, "width": 800, "height": 180},
+        "axes": {
+          "x": {"kind": "value", "position": "bottom", "minimum": -2.5, "maximum": 2.5, "major_unit": 0.5, "number_format": "0.0"},
+          "y": {"kind": "value", "position": "left", "minimum": 0.0, "maximum": 1.0, "major_unit": 0.5, "number_format": "0.0", "major_gridlines": true}
+        },
+        "axis_titles": {
+          "x": {"text": "屏上位置（按衍射级次 u）", "font_size": 14, "color": "#B9C2B4"},
+          "y": {"text": "相对光强 I/I₀", "font_size": 14, "color": "#B9C2B4"}
+        },
+        "series": [
+          {
+            "name": "双缝干涉 cos²(πu)",
+            "line_width": 2.5,
+            "x": [-2.5,-2.375,-2.25,-2.125,-2.0,-1.875,-1.75,-1.625,-1.5,-1.375,-1.25,-1.125,-1.0,-0.875,-0.75,-0.625,-0.5,-0.375,-0.25,-0.125,0.0,0.125,0.25,0.375,0.5,0.625,0.75,0.875,1.0,1.125,1.25,1.375,1.5,1.625,1.75,1.875,2.0,2.125,2.25,2.375,2.5],
+            "y": [0.0,0.146,0.5,0.854,1.0,0.854,0.5,0.146,0.0,0.146,0.5,0.854,1.0,0.854,0.5,0.146,0.0,0.146,0.5,0.854,1.0,0.854,0.5,0.146,0.0,0.146,0.5,0.854,1.0,0.854,0.5,0.146,0.0,0.146,0.5,0.854,1.0,0.854,0.5,0.146,0.0]
+          },
+          {
+            "name": "单缝衍射 sinc²(πu)",
+            "line_width": 3.5,
+            "x": [-2.5,-2.375,-2.25,-2.125,-2.0,-1.875,-1.75,-1.625,-1.5,-1.375,-1.25,-1.125,-1.0,-0.875,-0.75,-0.625,-0.5,-0.375,-0.25,-0.125,0.0,0.125,0.25,0.375,0.5,0.625,0.75,0.875,1.0,1.125,1.25,1.375,1.5,1.625,1.75,1.875,2.0,2.125,2.25,2.375,2.5],
+            "y": [0.016,0.015,0.01,0.003,0.0,0.004,0.017,0.033,0.045,0.046,0.032,0.012,0.0,0.019,0.09,0.221,0.405,0.615,0.811,0.95,1.0,0.95,0.811,0.615,0.405,0.221,0.09,0.019,0.0,0.012,0.032,0.046,0.045,0.033,0.017,0.004,0.0,0.003,0.01,0.015,0.016]
+          }
+        ],
+        "style": {
+          "colors": ["#F6D77A", "#9DDCE6"],
+          "chart_area_fill": "#173028",
+          "plot_area_fill": "none",
+          "text_color": "#B9C2B4",
+          "axis_color": "#B9C2B4",
+          "grid_color": "#3B5E50",
+          "font_family": "Segoe UI",
+          "axis_font_size": 14,
+          "legend_font_size": 14
+        }
+      }
+    </metadata>
+
+    <rect x="56" y="406" width="912" height="298" fill="#173028" stroke="#3B5E50" stroke-width="1.5"/>
+    <text x="78" y="434" font-size="20" font-weight="bold" fill="#F3EFE4">相对光强分布对比：双缝干涉 vs 单缝衍射（情景理论模型）</text>
+
+    <g id="intensity-legend" font-size="14" fill="#B9C2B4">
+      <line x1="628" y1="428" x2="656" y2="428" stroke="#F6D77A" stroke-width="2.5"/>
+      <text x="664" y="433">双缝干涉 cos²(πu)</text>
+      <line x1="794" y1="428" x2="822" y2="428" stroke="#9DDCE6" stroke-width="3.5"/>
+      <text x="830" y="433">单缝衍射 sinc²(πu)</text>
+    </g>
+
+    <g id="intensity-profile-chartArea">
+      <g id="grid" stroke="#3B5E50" stroke-width="1">
+        <line x1="136" y1="464" x2="936" y2="464"/>
+        <line x1="136" y1="554" x2="936" y2="554"/>
+      </g>
+      <g id="axis-lines" stroke="#B9C2B4" stroke-width="1.5">
+        <line id="y-axis" x1="136" y1="464" x2="136" y2="644"/>
+        <line id="x-axis" x1="136" y1="644" x2="936" y2="644"/>
+      </g>
+
+      <g id="y-ticks" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#B9C2B4" text-anchor="end">
+        <text x="124" y="469">1.0</text>
+        <text x="124" y="559">0.5</text>
+        <text x="124" y="649">0.0</text>
+      </g>
+      <text x="72" y="554" font-size="14" fill="#B9C2B4" transform="rotate(-90 72 554)" text-anchor="middle">相对光强 I/I₀</text>
+
+      <g id="x-ticks" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#B9C2B4" text-anchor="middle">
+        <text x="136" y="666">-2.5</text>
+        <text x="216" y="666">-2.0</text>
+        <text x="296" y="666">-1.5</text>
+        <text x="376" y="666">-1.0</text>
+        <text x="456" y="666">-0.5</text>
+        <text x="536" y="666">0.0</text>
+        <text x="616" y="666">0.5</text>
+        <text x="696" y="666">1.0</text>
+        <text x="776" y="666">1.5</text>
+        <text x="856" y="666">2.0</text>
+        <text x="936" y="666">2.5</text>
+      </g>
+      <text x="536" y="692" font-size="14" fill="#B9C2B4" text-anchor="middle">屏上位置（按衍射级次 u）</text>
+
+      <!-- chart-plot-area: object=intensity-profile | 136,464,936,644 -->
+      <polyline id="series-double-slit" fill="none" stroke="#F6D77A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+        points="136,644 156,617.7 176,554 196,490.3 216,464 236,490.3 256,554 276,617.7 296,644 316,617.7 336,554 356,490.3 376,464 396,490.3 416,554 436,617.7 456,644 476,617.7 496,554 516,490.3 536,464 556,490.3 576,554 596,617.7 616,644 636,617.7 656,554 676,490.3 696,464 716,490.3 736,554 756,617.7 776,644 796,617.7 816,554 836,490.3 856,464 876,490.3 896,554 916,617.7 936,644"/>
+      <polyline id="series-single-slit" fill="none" stroke="#9DDCE6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"
+        points="136,641.1 156,641.3 176,642.2 196,643.5 216,644 236,643.3 256,640.9 276,638.1 296,635.9 316,635.7 336,638.2 356,641.8 376,644 396,640.6 416,627.8 436,604.2 456,571.1 476,533.3 496,498 516,473 536,464 556,473 576,498 596,533.3 616,571.1 636,604.2 656,627.8 676,640.6 696,644 716,641.8 736,638.2 756,635.7 776,635.9 796,638.1 816,640.9 836,643.3 856,644 876,643.5 896,642.2 916,641.3 936,641.1"/>
+    </g>
+  </g>
+
+  <text id="page-number" data-pptx-role="page-number" x="968" y="720" text-anchor="end" font-size="14" fill="#B9C2B4">15</text>
 </svg>
