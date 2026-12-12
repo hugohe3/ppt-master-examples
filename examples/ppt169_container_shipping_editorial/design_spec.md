@@ -142,7 +142,7 @@
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P04 | chart | horizontal_bar_chart | 直观对比 1956 年同船传统散杂货（$5.83/吨）与 Ideal X 集装箱（$0.16/吨）单吨装卸成本断崖 |
+| P04 | chart | horizontal_bar_chart | 直观对比 1956 年普通中型货船传统散杂货（$5.83/吨）与 Ideal X 集装箱估算（低于 $0.16/吨）单吨装卸成本断崖 |
 | P06 | table | comparison_matrix | 按成本、工时、周转与系统衔接四项指标对比 1956 散杂货旧体系与 ISO 集装箱标准体系 |
 | P10 | chart | horizontal_bar_chart | 对比 Bernhofen 等（2016）同一回归下 15 年累计双边贸易效应：完全集装箱化 517%、仅港口 258%、GATT 101%、FTA 60% |
 
@@ -224,7 +224,7 @@
 
 #### Slide 04 - 那一船：不到 8 小时
 
-- **Audience move**: 记住旧世界每吨 5.83 美元 → 在同船同航次上亲眼看见 97% 成本断崖的直观条形落差
+- **Audience move**: 记住旧世界普通中型货船每吨 5.83 美元 → 在 Ideal X 集装箱装船估算对照中亲眼看见约 97% 成本断崖的直观条形落差
 - **Relationships**: 三条航行事实为 order（启航 → 载货 → 抵港），与下方横向成本条形图构成 contrast（传统 $5.83/吨 vs Ideal X <$0.16/吨）
 - **Composition**: 使用原型 `04_split_bleed_reverse`：右半幅满高 `idealx_deck.jpg`，左半幅深海蓝黑上部排布 `chapter-rail`、橙色短棒、标题与精炼航次事实，下部暗面嵌入原生横向条形图与 `-97%` 下降箭头标，底部贴来源行
 - **Title**: 那一船：不到 8 小时
@@ -234,9 +234,9 @@
   - 1956 年 4 月 26 日，Ideal X 由二战 T2 油轮改装，自纽瓦克港驶往休斯敦
   - 甲板 58 个 35 英尺铝箱，甲板下同载 15,000 吨散装石油
   - 不到 8 小时装船完毕，五天后抵达休斯敦
-  - 成本断崖对照图（1956 同船装卸成本，美元/吨）：传统散杂货 $5.83 vs Ideal X 集装箱 $0.16（低于 $0.16，降幅约 97%）
+  - 成本断崖对照图（1956 单吨装卸成本，美元/吨）：传统散杂货 $5.83 vs Ideal X 集装箱估算低于 $0.16（降幅约 97%）
   - 来源行：来源：美国国家发明家名人堂；Levinson《The Box》(2006)
-- **Visualization**: p04-loading-cost-chart（chart/horizontal_bar_chart）：1956 年同船单吨装卸成本横向条形对比图（传统散杂货 5.83 美元/吨 vs Ideal X 集装箱 0.16 美元/吨）
+- **Visualization**: p04-loading-cost-chart（chart/horizontal_bar_chart）：1956 年单吨装卸成本横向条形对比图（传统散杂货 5.83 美元/吨 vs Ideal X 集装箱估算 0.16 美元/吨）
 - **Native-ready**: p04-loading-cost-chart=yes
 - **Images**: idealx_deck.jpg
 - **Motion suggestion**: `chapter-rail` 自 P03 Morph 迁移至左栏；航次事实先出，随后原生条形图向右擦除展开，并对 `-97%` 成本断崖徽标执行轻度强调

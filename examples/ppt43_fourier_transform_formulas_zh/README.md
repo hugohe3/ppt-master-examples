@@ -12,7 +12,7 @@
   - **51 Office preset shapes** (`preset_shape_svg.py` across 15 preset types: `rightArrow`, `homePlate`, `chevron`, `downArrow`, `leftBracket`, `snip1Rect`, `leftBrace`, `rightBrace`, `rightBracket`, `leftRightArrow`, `mathPlus`, `upDownArrow`, `diamond`, `mathMultiply`, `wedgeRectCallout`)
   - **3 clickable native academic reference hyperlinks** (`P15`): [Stanford EE261](https://see.stanford.edu/Course/EE261), [NIST DLMF §1.14](https://dlmf.nist.gov/1.14), and [Cooley & Tukey 1965](https://ui.adsabs.harvard.edu/abs/1965MaCom..19..297C)
   - Full 15-slide Simplified Chinese public-lecture speaker notes (`notes/total.md` + 15 split `.md` files)
-  - Full-spectrum pedagogical native motion (`animations.json`): **5 deterministic cross-slide Morph transitions** (`P03→P04`, `P06→P07`, `P09→P10`, `P11→P12→P13`), directional textbook wipes, focal emphasis (`P10` convolution theorem, `P12` 102× FFT speedup), `after_effect: dim` (`P12` brute-force $O(N^2)$ block), and **5 interactive `trigger_shape` click triggers** (`P09` linearity/time-shift/modulation intuition cards; `P13` Cooley–Tukey even $E[k]$ / odd $O[k]$ sub-transform derivations)
+  - Full-spectrum pedagogical native motion (`animations.json`): **5 deterministic cross-slide Morph transitions** (`P03→P04`, `P06→P07`, `P09→P10`, `P11→P12→P13`), directional textbook wipes, focal emphasis (`P10` convolution theorem, `P12` ~102× theoretical op-count gap), `after_effect: dim` (`P12` brute-force $O(N^2)$ block), and **5 interactive `trigger_shape` click triggers** (`P09` linearity/time-shift/modulation intuition cards; `P13` Cooley–Tukey even $E[k]$ / odd $O[k]$ sub-transform derivations)
 
 ## Directories
 
