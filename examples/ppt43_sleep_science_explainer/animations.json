@@ -1,131 +1,395 @@
 {
   "version": 1,
   "defaults": {
-    "transition": {"effect": "fade", "duration": 0.4},
-    "animation": {"trigger": "after-previous", "duration": 0.5}
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.4,
+      "stagger": 0.16
+    }
   },
   "slides": {
     "01_cover": {
       "groups": {
-        "cover-visual": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "up"}, "order": 1, "duration": 0.8}]},
-        "cover-title": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.2}]},
-        "cover-note": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.4}]}
+        "cover-arithmetic-hook": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "cover-roadmap": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        }
       }
     },
-    "02_familiar": {
+    "02_sleep_by_age": {
       "groups": {
-        "header": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.4}]},
-        "scene-night": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.6}]},
-        "experience-list": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 3, "duration": 0.8}]},
-        "transition-note": {"effects": [{"effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.3}]}
+        "consensus-callout": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "third-of-life-note": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        }
       }
     },
-    "03_puzzle": {
-      "transition": {"effect": "morph", "effect_options": {"morph_by": "object"}, "duration": 0.8},
-      "morph": {"from": "02_familiar", "pairs": {"night-scene": {"from": "scene-night", "to": "scene-night"}}},
+    "03_sleep_gap_puzzle": {
       "groups": {
-        "contrast-pair": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 1, "duration": 0.7}]},
-        "puzzle-question": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.5}]},
-        "fact-note": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.6, "delay": 0.2}]}
+        "cdc-trend-note": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.2,
+          "duration": 0.4
+        },
+        "puzzle-question-banner": {
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": { "direction": "right" },
+              "order": 2,
+              "delay": 0.2,
+              "duration": 0.45
+            },
+            {
+              "effect": "emphasis_grow_shrink",
+              "effect_options": { "size": 103 },
+              "auto_reverse": true,
+              "order": 3,
+              "delay": 0.1,
+              "duration": 0.35
+            }
+          ]
+        }
       }
     },
-    "04_stages": {
+    "04_process_s_adenosine": {
       "groups": {
-        "sleep-stage-share": {"effects": [{"effect": "entrance_wheel", "order": 1, "duration": 1.0}]},
-        "term-nrem": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.5}]},
-        "term-rem": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.5}]}
+        "process-s-step-1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 1,
+          "duration": 0.35
+        },
+        "process-s-step-2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.35
+        },
+        "process-s-step-3": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "process-s-step-4": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.35
+        },
+        "process-s-glossary": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "morph-process-s-bar": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 6,
+          "delay": 0.15,
+          "duration": 0.45
+        }
       }
     },
-    "05_cycles": {
+    "05_caffeine_half_life": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "04_process_s_adenosine",
+        "pairs": {
+          "process-s-bar": {
+            "from": "morph-process-s-bar",
+            "to": "morph-process-s-bar"
+          }
+        }
+      },
       "groups": {
-        "one-night-cycles": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 1, "duration": 1.4}]},
-        "reading-note": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.5}]}
+        "receptor-blockade-panel": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "p05-caffeine-decay-chart": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.45
+        }
       }
     },
-    "06_two_forces": {
+    "06_process_c_circadian": {
       "groups": {
-        "force-vessel": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.6}]},
-        "force-tide": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.6}]},
-        "analogy-limit": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 3, "duration": 0.6, "delay": 0.3}]}
+        "circadian-specimen": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "circadian-step-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35
+        },
+        "circadian-step-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.35
+        },
+        "circadian-step-3": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.35
+        },
+        "circadian-step-4": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.35
+        },
+        "morph-process-c-wave": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 6,
+          "delay": 0.15,
+          "duration": 0.45
+        }
       }
     },
-    "07_adenosine": {
-      "transition": {"effect": "morph", "effect_options": {"morph_by": "object"}, "duration": 0.9},
-      "morph": {"from": "06_two_forces", "pairs": {"vessel": {"from": "force-vessel", "to": "force-vessel"}, "tide": {"from": "force-tide", "to": "force-tide"}}},
+    "07_two_process_analogy": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "06_process_c_circadian",
+        "pairs": {
+          "process-c-wave": {
+            "from": "morph-process-c-wave",
+            "to": "morph-process-c-wave"
+          }
+        }
+      },
       "groups": {
-        "body-main": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.6}]},
-        "pressure-chain": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 2, "duration": 0.9}]},
-        "source-note": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.4}]}
+        "morph-process-s-bar": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.4
+        },
+        "two-process-schematic": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "analogy-breaking-point": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "delay": 0.25,
+          "duration": 0.5
+        }
       }
     },
-    "08_clock": {
-      "transition": {"effect": "morph", "effect_options": {"morph_by": "object"}, "duration": 0.9},
-      "morph": {"from": "07_adenosine", "pairs": {"vessel": {"from": "force-vessel", "to": "force-vessel"}, "tide": {"from": "force-tide", "to": "force-tide"}}},
+    "08_sleep_stages_mix": {
       "groups": {
-        "body-main": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.6}]},
-        "light-path": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 2, "duration": 0.9}]},
-        "source-note": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.4}]}
+        "stage-cards-n1-n2": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "stage-card-n3": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.4
+        },
+        "stage-card-rem": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.4
+        }
       }
     },
-    "09_caffeine": {
+    "09_night_cycles_hypnogram": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "08_sleep_stages_mix",
+        "pairs": {
+          "stage-legend": {
+            "from": "morph-stage-legend",
+            "to": "morph-stage-legend"
+          }
+        }
+      },
       "groups": {
-        "coffee-block": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.6}]},
-        "caffeine-decay": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 2, "duration": 1.2}]},
-        "caffeine-note": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.5}]}
+        "hypnogram-schematic": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 1,
+          "delay": 0.1,
+          "duration": 0.65
+        },
+        "early-night-card": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "late-night-card": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.15,
+          "duration": 0.4
+        }
       }
     },
-    "10_by_age": {
+    "10_memory_consolidation": {
       "groups": {
-        "sleep-by-age": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 1, "duration": 1.2}]},
-        "age-note": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.5}]}
+        "memory-brain-specimen": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "consolidation-step-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35
+        },
+        "p10-arrow-1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 3,
+          "duration": 0.25
+        },
+        "consolidation-step-2": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.35
+        },
+        "p10-arrow-2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 5,
+          "duration": 0.25
+        },
+        "consolidation-step-3": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "duration": 0.35
+        },
+        "epistemic-note-p10": {
+          "effect": "entrance_fade",
+          "order": 7,
+          "delay": 0.15,
+          "duration": 0.4
+        }
       }
     },
-    "11_evidence": {
+    "11_clearance_debate": {
       "groups": {
-        "hero-toll": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.6}]},
-        "caveat-callout": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.4}]},
-        "wheel-scene": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.6}]},
-        "context-note": {"effects": [{"effect": "entrance_fade", "order": 4, "duration": 0.4}]}
+        "study-xie-2013": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "debate-scales-badge": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.3
+        },
+        "study-miao-2024": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.45
+        },
+        "clearance-boundary-ribbon": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "delay": 0.2,
+          "duration": 0.45
+        }
       }
     },
-    "12_myths": {
+    "12_real_world_stakes": {
       "groups": {
-        "myth-lead": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.5}]},
-        "week-strip": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.5}]},
-        "myth-vs-evidence": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 3, "duration": 1.0}]},
-        "closing-note": {"effects": [{"effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.3}]}
+        "nhtsa-drowsy-driving": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45
+        },
+        "chronic-health-risks": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.45
+        }
       }
     },
-    "13_edge": {
+    "13_myths_vs_evidence": {
       "groups": {
-        "claim-2013": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "with-previous"}]},
-        "claim-2024": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.6, "trigger": "with-previous"}]},
-        "papers-visual": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.5}]},
-        "settled-knowledge": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "down"}, "order": 4, "duration": 0.7}]}
+        "myths-takeaway": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.25,
+          "duration": 0.4
+        }
       }
     },
-    "14_tonight": {
+    "15_closing_return": {
       "groups": {
-        "recall-line": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.5}]},
-        "pillow-scene": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.6}]},
-        "action-coffee": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 3, "duration": 0.5}]},
-        "action-light": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 4, "duration": 0.5}]},
-        "action-weekend": {"effects": [{"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 5, "duration": 0.5}]},
-        "closing-statement": {"effects": [{"effect": "entrance_fade", "order": 6, "duration": 0.8, "delay": 0.4}]}
-      }
-    },
-    "15_sources": {
-      "groups": {
-        "sources-intro": {"effects": [{"effect": "entrance_fade", "order": 1, "duration": 0.5}]},
-        "source-1": {"effects": [{"effect": "entrance_fade", "order": 2, "duration": 0.3}]},
-        "source-2": {"effects": [{"effect": "entrance_fade", "order": 3, "duration": 0.3}]},
-        "source-3": {"effects": [{"effect": "entrance_fade", "order": 4, "duration": 0.3}]},
-        "source-4": {"effects": [{"effect": "entrance_fade", "order": 5, "duration": 0.3}]},
-        "source-5": {"effects": [{"effect": "entrance_fade", "order": 6, "duration": 0.3}]},
-        "source-6": {"effects": [{"effect": "entrance_fade", "order": 7, "duration": 0.3}]},
-        "source-7": {"effects": [{"effect": "entrance_fade", "order": 8, "duration": 0.3}]},
-        "source-8": {"effects": [{"effect": "entrance_fade", "order": 9, "duration": 0.3}]},
-        "closing-line": {"effects": [{"effect": "entrance_fade", "order": 10, "duration": 0.5, "delay": 0.3}]}
+        "closing-takeaway-1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35
+        },
+        "closing-takeaway-2": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35
+        },
+        "closing-takeaway-3": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.35
+        },
+        "going-further-sources": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.15,
+          "duration": 0.4
+        }
       }
     }
   }

@@ -1,87 +1,87 @@
 # 01_cover
 
-先问在座一个问题:如果把一天二十四小时摊开,有多少时间是你完全不参与的?按权威机构给成年人的建议,每晚七到九小时,差不多就是一天的三分之一。我们今天要讲的,就是这三分之一到底在干什么。先说清楚这个三分之一是怎么来的:它不是抒情的说法,而是从建议时长直接推算出来的量级。
+Every single night, without much debate, we lie down, close our eyes, and hand over roughly a third of our day to darkness. That one-third estimate is not a mystery survey statistic — it is plain arithmetic from adult sleep guidance, dividing seven to nine recommended hours by twenty-four hours in a day. From the outside, sleep looks like switching off a machine. Over the next fifteen minutes, we are going to trace what biology is actually doing overnight: the two independent engines that govern when we feel sleepy, the shifting cycle of four distinct sleep stages, what science knows about memory and still debates about brain waste clearance, and how everyday myths hold up in the lab.
 
 ---
 
-# 02_familiar
+# 02_sleep_by_age
 
-我们从一个所有人都经历过的场景开始,不用任何术语。熬夜之后的第二天,反应会慢半拍,情绪一碰就碎,眼睛发涩,可真躺下又睡不着。这几件事你大概都遇到过。今天这一场想说明的是,这种迟钝不是心情问题,也不是意志力不够,它有具体的生理原因。
-
----
-
-# 03_puzzle
-
-这里有一个值得停一下的矛盾。休息是可以少做一点的,加班一天、少歇一会儿,身体不会强制把你按住;可睡觉不行,熬到某个点你会不受控制地睡过去。如果睡眠只是休息,它不该是强制的。而且权威机构给出的也不是"尽量多睡"这种建议,是一条下限:美国睡眠医学会和睡眠研究学会二零一五年的共识声明说,十八到六十岁的成年人每晚要睡七小时或以上。一件"只是休息"的事,不该有下限。
+Before asking how sleep works, it helps to ground ourselves in how much sleep humans actually need across a lifetime. According to guidance from the National Heart, Lung, and Blood Institute at the NIH, sleep requirements decline step by step as we grow — from twelve to sixteen hours a day in infancy, down through eleven to fourteen hours for toddlers, ten to thirteen for preschoolers, nine to twelve for school-age children, and eight to ten for teenagers. By adulthood, the recommended range settles at seven to nine hours. And on the lower threshold, major medical bodies speak with one voice: the 2015 joint consensus statement of the American Academy of Sleep Medicine and the Sleep Research Society, echoed by the CDC, recommends that adults aged eighteen to sixty sleep seven or more hours regularly for optimal health. That consensus baseline is where our talk begins.
 
 ---
 
-# 04_stages
+# 03_sleep_gap_puzzle
 
-要回答那个问题,得先看看睡着以后到底发生了什么。睡眠不是一段均匀的空白,它由几种状态组成。眼球不动的那三档合称非快速眼动睡眠,简称NREM,越往后睡得越深;眼球快速转动、做梦最多的那一档叫快速眼动睡眠,简称REM。按平均值算,最浅的N1大约占百分之五,N2大约百分之四十五,深睡N3大约百分之二十五,REM大约百分之二十五。请注意这是平均比例,不是每个人每晚的实测。
-
----
-
-# 05_cycles
-
-这些状态不是排成一队走一遍就完了,而是一夜绕四到五圈。一个完整周期大约九十到一百一十分钟,每一圈的推进顺序是N1、N2、N3、再回到N2、然后进入REM。重要的是这张图的形状:深睡集中在前半夜,做梦集中在后半夜。所以当你少睡最后那两个小时,砍掉的主要不是深睡,而是REM。这张图是按周期规律画出来的示意,不是某一次实测记录,这一点我在图上也标了。
+If seven or more hours is settled medical consensus, here is the immediate puzzle: why do so many adults still fall short? In 2022 data from the U.S. Centers for Disease Control and Prevention — and to be clear about scope, these are U.S. adult figures, not global averages — the share of adults getting insufficient sleep ranged from thirty percent in Vermont, the lowest state, up to forty-six percent in Hawaii, the highest. Among U.S. men, thirty-seven percent fell short, and among adults aged forty-five to sixty-four, thirty-nine percent did. Just as striking, across the entire decade from 2013 to 2022, the national proportion barely budged. That stubborn gap hints at something deeper than willpower. Why can we feel bone-tired and still lie awake staring at the ceiling, or stay alert past midnight on a single cup of coffee? Because sleep is not controlled by one switch — it is driven by two separate biological engines.
 
 ---
 
-# 06_two_forces
+# 04_process_s_adenosine
 
-现在来回答"为什么会困"。让你困的其实是两件不同的事。一件是醒着越久越困,像一个容器在慢慢注水,水位越来越高;另一件是到点就困,半夜三点最困,下午两点也会困,像每天准点涨落的潮汐。学术上把前者叫稳态过程,记作Process S,把后者叫昼夜过程,记作Process C,两者相互作用,共同决定你什么时候睡着。这里我要主动说明类比在哪里失效:水位不是一种可以称重的物质储量,双过程模型描述的是脑电活动的定量规律,不是某个分子的浓度读数。
-
----
-
-# 07_adenosine
-
-不过"水位"确实对应着实物。清醒的时候,一种叫腺苷的物质会随着神经元的能量代谢,在基底前脑这些区域一点点累积;睡够了以后它才降下去。所以研究者把腺苷当作睡眠稳态的中介信号。清醒时间变长,腺苷累积,困意上升,这条链条是可以测量的。也正因为如此,补觉补的是这条曲线,而不是时长这个数字本身。
+Let us open the hood on the first engine. From the moment you wake up in the morning, active neurons continuously expend energy. Alongside that normal neuronal metabolism, a chemical messenger called adenosine gradually builds up outside brain cells in regions such as the basal forebrain. Neuroscientists view this accumulating extracellular adenosine as a key mediator of sleep homeostasis — what researchers formally call Process S, and what we experience as growing sleep pressure. The longer you stay awake, the higher Process S climbs, nudging your brain harder toward rest. And when you finally get restorative sleep, extracellular adenosine levels fall back down, resetting the drive for the next morning.
 
 ---
 
-# 08_clock
+# 05_caffeine_half_life
 
-另一股力量是生物钟,它有具体的位置。下丘脑里有一小团神经细胞叫视交叉上核,是人体的主时钟。它按你眼睛接收到的光量来控制褪黑素的分泌,傍晚光线一暗,分泌增加,人就开始犯困。昼夜节律指的就是这种大约二十四小时周期内的生理和行为变化。由此可以推出一条很实用的结论:夜里的强光不是让你精神,而是让主时钟以为天还没黑。
-
----
-
-# 09_caffeine
-
-理解了腺苷,咖啡因就好解释了。它不给你能量,它只是挡住信号:咖啡因拮抗全部四种腺苷受体亚型,其中A2a那一种和促觉醒的关系最直接。关键在于它待得很久,普通成年人体内的半衰期大约五个小时。按这个速度算,下午三点那杯,到晚上八点还剩一半,到凌晨一点还剩四分之一。要提醒的是半衰期因人而异,吸烟者可以缩短大约一半。
+That single chemical mechanism explains why afternoon coffee feels like a miracle — and why it can quietly sabotage your night. Caffeine does not clear adenosine out of your brain or erase sleep pressure. Instead, it acts as an antagonist across all four adenosine receptor subtypes — A1, A2a, A2b, and A3 — with blocking the A2a receptor linked most directly to staying awake. Think of caffeine as parking inside the sensor so adenosine cannot deliver its signal. Meanwhile, Process S never pauses; adenosine keeps accumulating behind the blockade. Even more important is how slowly caffeine leaves the body. Based on StatPearls clinical data, caffeine's average half-life in typical healthy adults is roughly five hours. Modeling that five-hour halving mathematically — keeping in mind that individual metabolism varies — means half of an initial dose remains five hours later, a quarter is still active at ten hours, and roughly twelve and a half percent lingers fifteen hours after you drank it.
 
 ---
 
-# 10_by_age
+# 06_process_c_circadian
 
-那到底该睡多久?答案跟年龄有关。四到十二个月的婴儿是十二到十六小时,一到两岁是十一到十四小时,三到五岁是十到十三小时,六到十二岁是九到十二小时,十三到十八岁的青少年是八到十小时,成年人是七到九小时。这是美国国立心肺血液研究所给出的分年龄建议。请特别注意成年人那一条:七小时是共识给出的下限,不是目标值。
-
----
-
-# 11_evidence
-
-我们怎么知道少睡是有代价的?一个可以数出来的例子是交通。美国国家公路交通安全管理局的数据显示,二零一七年,困倦驾驶涉及大约九万一千起警方报告的事故,造成大约五万人受伤,七百九十五人死亡。这个口径必须说清楚:它只基于警方报告,官方自己也说明这会低估真实规模。作为背景,二零二二年美国各州成年人睡眠不足的比例在百分之三十到百分之四十六之间,并不是少数人的问题。
+Sleep pressure is only half the story. If you have ever pulled an all-nighter and felt a strange burst of alertness around nine o'clock the next morning, you have felt the second engine at work. Independent of how long you have been awake, the human body runs a roughly twenty-four-hour circadian rhythm — formally called Process C. According to the National Institute of General Medical Sciences at the NIH, the master clock sits inside a tiny cluster of cells in the hypothalamus called the suprachiasmatic nucleus, or SCN. The SCN monitors how much light enters through your eyes. During bright daylight, it promotes daytime alertness across physical, mental, and behavioral systems. As evening light fades, the SCN signals the brain to increase melatonin secretion, nudging you toward drowsiness at night.
 
 ---
 
-# 12_myths
+# 07_two_process_analogy
 
-接下来是两句大家大概都说过的话。第一句是"周末补回来就行"。二零一九年发表在《当代生物学》上的研究让受试者在工作日睡眠不足、周末自由补觉,结果补觉没能阻止代谢紊乱,补觉组的肌肉和肝脏胰岛素敏感性反而比一直少睡的那组更差。第二句是"我天生只需要五小时"。加州大学旧金山分校的研究确实发现了一个DEC2基因的点突变,携带者平均每天睡大约六小时,但这种情况极为罕见,而且是天生的,不是练出来的。这两句话听起来都很合理,只是刚好和证据相反。
-
----
-
-# 13_edge
-
-也有还没定论的部分,我不想把它讲成定论。二零一三年发表在《科学》上的研究报告,小鼠睡眠和麻醉期间皮层细胞间隙的体积增加超过百分之六十,β淀粉样蛋白的清除速度大约是清醒时的两倍,这就是"睡觉是为了洗脑子"这句流行说法的来源。但二零二四年发表在《自然·神经科学》上的研究,同样在小鼠身上测量,得到的结果是清除在睡眠和麻醉期间显著降低,而不是升高,作者明确说这挑战了"睡眠的核心功能是清除废物"的观点。两项都是小鼠实验,都不能直接写成人类结论,目前这块还在争论。相比之下,另一件事已经比较确立:慢波睡眠期间,新近编码的记忆表征会被重新激活,并逐步转移到新皮层长期储存。
+Now we can see how both engines work together. In the Two-Process Model — reappraised in 2016 by Borbély and colleagues in the Journal of Sleep Research — homeostatic Process S and circadian Process C interact continuously to decide when we fall asleep and when we wake up. A helpful visual analogy is to picture Process S as a container steadily filling all day, while Process C behaves like an ocean tide rising and falling on a fixed twenty-four-hour clock. Bedtime arrives smoothly when the container is full right as the evening tide ebbs, opening the widest sleep window, as illustrated in this conceptual schematic. Before we carry that metaphor any further, though, let us state plainly where the analogy breaks down. Process S is not a literal weighable fluid sloshing inside your skull. In the actual scientific model, Process S is a quantitative measure of slow-wave electrical activity on an EEG, and adenosine is simply one well-studied biochemical mediator linked to it.
 
 ---
 
-# 14_tonight
+# 08_sleep_stages_mix
 
-回到开头那个熬夜后的第二天。现在那种迟钝有名字了:水位没降下去,潮汐还没到点。今晚可以做的事其实很具体,而且每一件都对应前面讲过的一个机制。把最后一杯咖啡提前到下午三点之前,因为半衰期大约五小时;睡前把强光调暗,因为主时钟是按光对时的;别把账留给周末,因为补觉并没有挡住代谢紊乱。睡眠是这一天里唯一一段你不参与、却决定明天的时间。
+Once Process S and Process C open the door to sleep, what actually happens inside a single night? Sleep is not one flat, uniform state of unconsciousness. Based on adult physiology summarized in StatPearls, total overnight sleep divides into four distinct stages. Roughly five percent is stage N1, a brief, easily interrupted doorway from wakefulness into sleep. Nearly half the night — about forty-five percent — is stage N2, the steady light sleep that forms the structural backbone of the night. About twenty-five percent is stage N3, deep slow-wave sleep, when the brain slows into high-amplitude restorative rhythms. And the remaining quarter — roughly twenty-five percent — is REM, short for Rapid Eye Movement sleep, a vividly active dreaming stage where brain activity looks strikingly wake-like.
 
 ---
 
-# 15_sources
+# 09_night_cycles_hypnogram
 
-最后是可以自己查下去的入口。这一场里的每一个数字都能点开核查:睡眠时长的建议来自美国睡眠医学会和睡眠研究学会的共识声明以及国立心肺血液研究所;睡眠阶段和周期、咖啡因的半衰期来自StatPearls;双过程模型来自Borbély等人二零一六年在《睡眠研究杂志》上的再评估;困倦驾驶的数据来自美国国家公路交通安全管理局。还在争论的那一条我也一并放上了,你可以自己对照两篇原文再下判断。
+Those four stages do not happen once in a straight line; they loop across the night in structured cycles. Each complete cycle lasts roughly ninety to one hundred ten minutes and follows a characteristic progression — from N1 into N2, down into deep N3, back through N2, and up into REM — repeating four to five times in a typical night. The profile shown here is an illustrative schematic built from those directional StatPearls trends, not an individual patient's minute-by-minute EEG recording, and it highlights one crucial shift across the hours. During the first half of the night, deep N3 sleep occupies a large share of each cycle while REM episodes stay short. Toward morning, deep N3 largely tapers off while REM segments grow progressively longer. That uneven architecture means truncating your sleep by two hours in the morning does not trim every stage equally — it disproportionately cuts into late-night REM.
+
+---
+
+# 10_memory_consolidation
+
+Why would evolution maintain such an elaborate sequence of slow-wave and REM stages? One of the strongest answers comes from memory research. In their landmark 2013 review in Physiological Reviews, Björn Rasch and Jan Born synthesize a widely supported mainstream framework called systems consolidation. During the day, newly learned experiences are rapidly encoded as fragile traces in the hippocampus, a short-term memory hub deep inside the brain. When you enter deep slow-wave sleep at night, those newly encoded neural representations are reactivated and replayed. Over repeated sleep cycles, that reactivation helps gradually transfer and integrate those memories into the outer neocortex for durable long-term storage. Note that this is a well-established synthesis framework describing a multi-stage biological process rather than a single trial percentage.
+
+---
+
+# 11_clearance_debate
+
+Now let us step directly onto the edge of current knowledge, where popular headlines often run ahead of actual scientific consensus. You have probably heard that sleep "washes toxins out of the human brain." In reality, that mechanism is currently the subject of a lively, unresolved scientific debate — and both headline studies come from mouse experiments. In 2013, Xie and colleagues reported in Science that during sleep and anesthesia in mice, the fluid space between cortical cells expanded by more than sixty percent — from roughly fourteen percent awake to twenty-three or twenty-four percent — and beta-amyloid clearance roughly doubled. Eleven years later, in 2024, Miao and colleagues published a striking counter-finding in Nature Neuroscience: measuring fluorescent tracer molecules in male mice, they found that brain clearance actually decreased significantly during sleep and anesthesia, directly challenging the claim that waste clearance is sleep's core purpose. Both findings are peer-reviewed mouse studies using different tracers and methods, so honest science communication puts them side by side as an active debate rather than settled human fact.
+
+---
+
+# 12_real_world_stakes
+
+Even while neuroscientists debate specific clearance mechanisms, the real-world stakes of chronic sleep loss are overwhelmingly clear. On the immediate safety side, data from the U.S. National Highway Traffic Safety Administration attribute an estimated ninety-one thousand police-reported traffic crashes in 2017 to drowsy driving, resulting in roughly fifty thousand injuries and seven hundred ninety-five deaths. Crucially, NHTSA explicitly warns that relying on police reports alone underestimates the true scale of drowsy driving on the road. Over the longer term, the AASM and SRS consensus statement together with the CDC link regularly sleeping fewer than seven hours a night in adults to elevated risks of heart disease and stroke, high blood pressure, type 2 diabetes, weight gain and obesity, depression, and a higher overall risk of death.
+
+---
+
+# 13_myths_vs_evidence
+
+With stakes that tangible, it is easy to see why two comforting myths remain so popular — and why testing them in controlled studies matters. The first belief is that sleeping in on weekends pays off weekday sleep debt. It feels plausible because a long Sunday morning eases subjective grogginess. Yet in a 2019 Current Biology study, Depner and colleagues tested repeated cycles of weekday sleep restriction followed by unrestricted weekend recovery sleep. Weekend catch-up failed to prevent metabolic dysregulation — and muscle and liver insulin sensitivity in the weekend-recovery group actually ended up worse than in people who stayed continuously short on sleep. The second belief is that anyone can train themselves to thrive on five hours a night. Caffeine and habit can mask how impaired we feel, but UCSF researcher Ying-Hui Fu's team showed that true natural short sleepers — who average about six hours instead of eight — carry an extremely rare point mutation called P384R in the DEC2 gene, which lifts inhibition on the wake-promoting neuropeptide orexin. Natural short sleep is a rare genetic quirk, not a trainable skill.
+
+---
+
+# 14_certainty_map
+
+Before we return to where we began, let us step back and sort everything we covered by scientific confidence, because knowing how sure we are is just as important as knowing the findings themselves. In the settled consensus tier sit the seven-hour adult floor, age-scaled duration ranges, four sleep stages looping in ninety-to-one-hundred-ten-minute cycles, caffeine's five-hour half-life and receptor antagonism, the SCN-to-melatonin light clock, and the documented safety toll of drowsy driving. In the mainstream model tier sit Borbély's Two-Process Model, adenosine's mediating role, and slow-wave systems memory consolidation — powerful explanatory maps backed by wide evidence, though not simplistic single-molecule laws. The DEC2 short-sleeper mutation stands in its own category: a genuine biological phenotype, yet far too rare to generalize into everyday advice. And brain metabolic waste clearance sits squarely in active debate, with conflicting mouse experiments awaiting deeper human research.
+
+---
+
+# 15_closing_return
+
+So tonight, when you turn off the lights, that familiar third of your day will look a little different. Sleep is not lost hours or passive shutdown — it is an active, finely timed biological program. Three practical principles carry out of the evidence: first, protect the settled seven-hour adult floor as a baseline for long-term health and road safety; second, work with both biological engines rather than against them, using daylight to steady Process C and respecting caffeine's five-hour tail so Process S is not masked; and third, stay scientifically curious, keeping reliable medical consensus cleanly distinct from exciting open debates like brain clearance. If you want to explore further, every fact in this talk traces directly to reachable public guides from NHLBI, NIGMS, CDC, and NHTSA, along with the peer-reviewed reviews and frontier studies cited along the way. Thank you for listening — and sleep well tonight.

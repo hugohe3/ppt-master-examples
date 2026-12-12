@@ -1,300 +1,165 @@
 {
   "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.45,
+      "stagger": 0.12
+    }
+  },
   "slides": {
     "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.5 },
       "groups": {
-        "cover-lockup": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.6
-        }
+        "p01-title-lockup": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.55 },
+        "p01-round-badge": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "trigger": "after-previous", "delay": 0.1, "duration": 0.45 }
       }
     },
     "02_why_now": {
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "why-now-figure": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "policy-floor": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
+        "p02-eu-installations": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.45 },
+        "p02-policy-eu": { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.08, "duration": 0.4 },
+        "p02-policy-us": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.08, "duration": 0.4 },
+        "p02-headroom": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "trigger": "after-previous", "delay": 0.08, "duration": 0.4 }
       }
     },
     "03_problem": {
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "shortage-figure": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "capacity-gap": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.6
-        },
-        "installer-evidence": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.4
-        }
+        "p03-uk-engineers": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.45 },
+        "p03-eu-gap": { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 },
+        "p03-nesta-survey": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.08, "duration": 0.4 },
+        "p03-capacity-bridge": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 }
       }
     },
     "04_solution": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.9
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
       },
       "morph": {
         "from": "03_problem",
         "pairs": {
-          "capacity-gap": {
-            "from": "capacity-gap",
-            "to": "capacity-gap"
+          "capacity-bridge": {
+            "from": "p03-capacity-bridge",
+            "to": "p04-capacity-bridge"
           }
         }
       },
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "mechanism-chain": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "solution-boundary": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
+        "p04-layer-1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "trigger": "after-previous", "duration": 0.35 },
+        "p04-arrow-1": { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.2 },
+        "p04-layer-2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "trigger": "after-previous", "delay": 0.06, "duration": 0.35 },
+        "p04-arrow-2": { "effect": "entrance_fade", "order": 4, "trigger": "with-previous", "delay": 0.2, "duration": 0.2 },
+        "p04-layer-3": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "trigger": "after-previous", "delay": 0.06, "duration": 0.35 },
+        "p04-contrast": { "effect": "entrance_fade", "order": 6, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 }
       }
     },
     "05_product_evidence": {
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "capacity-planner": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "planner-callouts": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.5
-        }
+        "p05-ledger-board": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.5 },
+        "p05-rule-1": { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 },
+        "p05-rule-2": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.06, "duration": 0.35 },
+        "p05-rule-3": { "effect": "entrance_fade", "order": 4, "trigger": "after-previous", "delay": 0.06, "duration": 0.35 }
       }
     },
     "06_traction": {
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
+        "p06-arr-trajectory": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.5 },
+        "p06-arr-anchor": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 },
+            { "effect": "emphasis_grow_shrink", "effect_options": { "size": 103.0 }, "auto_reverse": true, "order": 5, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 }
+          ]
         },
-        "traction-figures": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "metric-definition": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
+        "p06-pilots": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 },
+        "p06-pipeline": { "effect": "entrance_fade", "order": 4, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 }
       }
     },
-    "07_business_model": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "payback-panel": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "basis-and-comparator": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
-      }
-    },
-    "08_market": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "market-revenue": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        }
-      }
-    },
-    "09_competition": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "competition-closing": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        }
-      }
-    },
-    "10_go_to_market": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "channel-timeline": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "channel-callout": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
-      }
-    },
-    "11_team": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "founder-1": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "founder-2": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        },
-        "founder-3": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.4
-        },
-        "team-advisor": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.4
-        }
-      }
-    },
-    "12_financials": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "plan-drivers": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        }
-      }
-    },
-    "13_the_ask": {
-      "groups": {
-        "ask-headline": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.6
-        },
-        "ask-figure-segments": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "ask-terms": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
-      }
-    },
-    "14_use_of_funds": {
+    "07_unit_economics": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.9
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
       },
       "morph": {
-        "from": "13_the_ask",
+        "from": "06_traction",
         "pairs": {
-          "ask-segments": {
-            "from": "ask-figure-segments",
-            "to": "ask-figure-segments"
+          "arr-to-acv": {
+            "from": "p06-arr-anchor",
+            "to": "p07-acv-anchor"
           }
         }
       },
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        }
+        "p07-branch-economics": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.5 },
+        "p07-ratios": { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 },
+        "p07-price-anchor": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 }
       }
     },
-    "15_appendix": {
+    "08_market_opportunity": {
       "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "policy-reference": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "source-links": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
+        "p08-market-sizing": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.45 },
+        "p08-derivation": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 },
+        "p08-caveat": { "effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.15, "duration": 0.4 }
+      }
+    },
+    "09_competition": {
+      "groups": {
+        "p09-competition-matrix": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.45 },
+        "p09-moat": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 }
+      }
+    },
+    "10_go_to_market": {
+      "groups": {
+        "p10-channel-1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "trigger": "after-previous", "duration": 0.35 },
+        "p10-channel-2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 },
+        "p10-channel-3": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "trigger": "after-previous", "delay": 0.08, "duration": 0.35 },
+        "p10-expand": { "effect": "entrance_fade", "order": 4, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 }
+      }
+    },
+    "11_team": {
+      "groups": {
+        "p11-founder-1": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.35 },
+        "p11-founder-2": { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.06, "duration": 0.35 },
+        "p11-founder-3": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.06, "duration": 0.35 },
+        "p11-insight": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "trigger": "after-previous", "delay": 0.1, "duration": 0.4 }
+      }
+    },
+    "12_financials_risks": {
+      "groups": {
+        "p12-arr-projection": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "duration": 0.45 },
+        "p12-risks": { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.1, "duration": 0.45 },
+        "p12-ask-anchor": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "trigger": "after-previous", "delay": 0.08, "duration": 0.4 }
+      }
+    },
+    "13_the_ask": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "12_financials_risks",
+        "pairs": {
+          "seed-ask": {
+            "from": "p12-ask-anchor",
+            "to": "p13-ask-anchor"
+          }
+        }
+      },
+      "groups": {
+        "p13-allocation": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "trigger": "after-previous", "duration": 0.45 },
+        "p13-milestones": {
+          "effects": [
+            { "effect": "entrance_fade", "order": 2, "trigger": "after-previous", "delay": 0.08, "duration": 0.4 },
+            { "effect": "emphasis_grow_shrink", "effect_options": { "size": 102.0 }, "auto_reverse": true, "order": 3, "trigger": "after-previous", "delay": 0.12, "duration": 0.4 }
+          ]
         }
       }
     }

@@ -7,66 +7,72 @@
 
 ## communication
 - primary_language: en-GB
-- audience: Seed-stage investors at climate-tech and vertical-software funds, reading both in the room and forwarded
-- objective: Establish that installer capacity is the binding constraint on residential heat-pump deployment and that Heatline lifts it, so investors can distinguish achieved from projected and take a first-meeting decision on the £4.2M seed ask
-- core_message: Home-heating electrification is limited by installer capacity, not demand; Heatline sells the capacity-planning layer and is raising a £4.2M seed round
+- audience: Seed-stage climate-tech and B2B vertical SaaS venture capital partners and principals evaluating European decarbonization infrastructure, reading both live and forwarded asynchronously
+- objective: Persuade seed investors that Europe's legislated residential heat-pump rebound is now constrained by certified installer capacity rather than demand and that Heatline solves multi-month crew scheduling, so they distinguish verified public evidence from illustrative company projections and advance to diligence on the £4.2M seed ask
+- core_message: Europe's residential heat-pump rollout is limited by installer capacity, not demand; Heatline is the capacity-planning operating system for multi-crew installation firms and is raising a £4.2M illustrative seed round
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: narrative, pyramid
-- mode_behavior: Run the investor arc as a story with one turn at the problem-to-solution pair, carried by a continuing object rather than a new frame; inside that arc every page states its conclusion in the title as a claim with its evidence directly beneath, so a forwarded page argues alone; appendix pages drop the arc and become retrieval surfaces.
+- mode_behavior: Run the fundraising pitch as a disciplined narrative arc with a visual turn from the European capacity bottleneck into Heatline's planning layer; inside that arc every slide states its conclusion directly in the title backed by immediate evidence so forwarded decks read alone, while Appendix A and B drop the arc to act as high-density diligence retrieval ledgers.
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: editorial, blueprint
-- visual_style_behavior: A warm paper field organised by an editorial column grid and heavy horizontal hairline rules — one rule under the claim line at a fixed height on every page, a second closing the evidence block, and no card unless a real container is needed. Type carries the page: a large statement scale for claims and hero numerals, a quiet monospace for measurements, definitions and attribution. The blueprint contribution is an annotation layer rather than a field — leader lines, tick marks and monospace callouts label the product surface, the capacity curve and the market derivation. Decoration is otherwise near zero, and the ember accent appears at most twice per page and only on evidence.
+- visual_style_behavior: Warm architectural paper structured by an editorial column grid, a consistent top claim hairline rule, and fine evidence closures rather than repetitive rounded-card grids; the blueprint layer supplies technical leader lines, dimension ticks, monospace measurement tags, and clean orthogonal product schematics; decoration stays near zero, thermal ember appears sparingly only on decisive evidence and the seed ask, and achieved vs illustrative/projected figures always differ in both color and shape/texture.
 
 ## colors
-- background: #FBF7F1
-- secondary_bg: #EFE7DA
-- primary: #16233A
-- accent: #D65A1E
-- secondary_accent: #2E6F5E
-- body_text: #1F2733
-- secondary_text: #6B6154
-- divider: #C9BCA8
+- background: #FAF6EF
+- secondary_bg: #EFE8DC
+- primary: #142238
+- accent: #D4551B
+- secondary_accent: #256B5B
+- body_text: #1C2430
+- secondary_text: #635B4F
+- divider: #CFC3B1
+- surface: #FFFFFF
+- grid: #E4DDD0
+- scrim: #142238
 - image_rendering: custom
 - image_rendering_references: corporate-photo, editorial
-- image_rendering_behavior: Real editorial photography of ordinary working situations in warm low-angle daylight, one clear subject with usable quiet space on one side for type, natural colour inside the deck's warm paper and deep-ink range, visible material texture in metal, brick and workwear; no studio gloss, no anonymous stock professionals, no abstract technology, and no synthetic text, screens or interfaces in frame.
+- image_rendering_behavior: Documentary-grade European architectural and industrial photography in crisp low-angle morning daylight with natural depth of field, authentic brick, copper, steel, and workwear textures graded softly toward warm paper highlights, deep slate shadows, and subtle copper accents matching the deck palette; one clear real-world subject with a quiet negative-space zone on one side for framing; no studio gloss, no posed stock smiles, no identifiable faces, and no synthetic text, logos, or rendered UI screens in frame.
 
 ## typography
 - font_family: Calibri, sans-serif
-- title_family: Arial Black, sans-serif
+- title_family: Segoe UI, sans-serif
 - body_family: Calibri, sans-serif
+- display_family: Segoe UI, sans-serif
 - data_family: Consolas, monospace
-- display_family: Arial Black, sans-serif
+- annotation_family: Consolas, monospace
+- display: 88
+- cover_title: 58
+- title: 36
+- subtitle: 28
+- lead: 26
 - body: 24
-- title: 42
-- subtitle: 32
-- annotation: 18
-- display: 108
-- lead: 30
 - data: 20
+- annotation: 18
 - footnote: 16
 
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: tabler-outline/tools, tabler-outline/home, tabler-outline/calendar, tabler-outline/users, tabler-outline/trending-up, tabler-outline/building-factory, tabler-outline/certificate, tabler-outline/clock, tabler-outline/route, tabler-outline/target, tabler-outline/alert-triangle, tabler-outline/coin, tabler-outline/chart-line, tabler-outline/file-text, tabler-outline/flame, tabler-outline/bolt
+- inventory: tabler-outline/flame, tabler-outline/bolt, tabler-outline/tools, tabler-outline/users, tabler-outline/calendar, tabler-outline/clock, tabler-outline/route, tabler-outline/certificate, tabler-outline/building-factory, tabler-outline/home, tabler-outline/trending-up, tabler-outline/chart-line, tabler-outline/target, tabler-outline/alert-triangle, tabler-outline/coin, tabler-outline/file-text, tabler-outline/shield-check, tabler-outline/stack-2
 
 ## images
-- p01: images/cover_installation_dawn.jpg | source=ai | crop=adaptive
-- p03: images/problem_capacity_yard.jpg | source=ai | crop=adaptive
-- p04: images/solution_survey_handover.jpg | source=ai | crop=adaptive
+- p01: images/cover_heatpump_dawn.jpg | source=ai | crop=adaptive
+- p03: images/problem_installer_yard.jpg | source=ai | crop=adaptive
+- p04: images/solution_site_survey.jpg | source=ai | crop=adaptive
+- p10: images/gtm_regional_crews.jpg | source=ai | crop=adaptive
 
 ## page_visualizations
 - P02: chart/column_chart
+- P03: chart/column_chart
 - P06: chart/line_chart
 - P07: chart/waterfall_chart
 - P08: table/record_table
 - P09: table/comparison_matrix
-- P10: chart/column_chart
 - P12: chart/stacked_bar_chart
 - P14: table/record_table
 - P15: table/metric_table
@@ -95,8 +101,3 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- Never use a real company's name, logo or brand as the pitching company. (user)
-- The company, product, team, customers and all traction / revenue / pipeline / financial figures are fictional and must be labeled "illustrative" on the cover, on every page where they appear, and in the notes. (user)
-- no screenshot, no AI-rendered fake UI (user)
-- no AI faces of real people (user)
-- never fill display text with a scene or gradient, never put a title over a busy image without a scrim (user)

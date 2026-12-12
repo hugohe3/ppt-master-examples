@@ -1,32 +1,32 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# 我们为什么要睡觉 - Design Spec
+# Sleep Science Explainer - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | sleep_science_explainer_ppt43_20260910 |
-| Canvas Format | PPT 4:3 (1024×768) |
+| Project Name | Sleep Science Explainer 2026 |
+| Canvas Format | PPT 4:3 (1024 × 768) |
 | Page Count | 15 |
-| Primary Language | zh-CN |
-| Target Audience | 没有生物学背景的成年听众:上班族、学生家长、熬夜的人;他们知道"睡不够会难受",但没想过睡眠内部有结构,也不知道那些睡眠建议是怎么来的 |
-| Communication Intent | 先解释、后说服:用一条从熟悉经验出发的链条,把"睡眠是一个有结构、有功能的主动过程"讲通;在此基础上让听众重新掂量"少睡一点没关系"这句话;全程把共识、争议、罕见特例分开 |
-| Desired Audience Outcome | 听众能用自己的话说出"睡眠压力"和"生物钟"两股力量各是什么、怎么互相作用,能说出 7 小时建议的来源,并能指出"睡眠清洗大脑"目前仍有争议 |
-| Core Message / Ask / Action | 睡眠不是关机,而是一段被两股力量安排好的主动工作;把它当成可以随时挪用的时间,代价是可核查的 |
-| Delivery Context | 主讲人现场讲解(科普讲座 / 公司分享 / 课堂),约 25 分钟;次要用途是讲后把文件发给听众自读 |
-| Artifact Afterlife | 传阅与复用:听众自读、被引用其中的数字、来源页可点开核查 |
-| Reading Mode | presentation |
-| Content Strategy | 事实全部来自已导入的研究对(`sources/sleep_science_research.md` 与 `.facts.json`),叙述结构自由重组;不引入未溯源数字,凡范围与估算都写明;小鼠实验不改写成人类结论 |
-| Design Style | 纸层夜谈:分层剪纸的暖纸底,深夜蓝与暖橙两色各自承担固定的解释职责,每页一层新纸盖上去 |
-| AI Image Acquisition Path | auto |
+| Primary Language | en-US |
+| Target Audience | Non-specialist adult readers and public-science lecture attendees who experience sleep and caffeine daily and want clear, honest biological explanations without medical jargon |
+| Communication Intent | Explain why humans spend roughly a third of life asleep by building step-by-step from familiar daily experience into the two-process biological engine (Process S sleep pressure and Process C circadian timing), overnight sleep architecture, core functional evidence (memory consolidation and the active brain-clearance debate), measurable safety and health risks of sleep debt, and common myths tested against evidence — keeping settled consensus, working models, rare genetic exceptions, and active debates cleanly separated |
+| Desired Audience Outcome | Listeners can explain in plain language how Process S (adenosine/sleep pressure) and Process C (SCN/light/melatonin) jointly set bedtime, distinguish slow-wave deep sleep from REM across 90–110 minute cycles, evaluate caffeine, weekend catch-up, and brain-clearance claims with scientific literacy, and retain the 7+ hour adult sleep consensus |
+| Core Message / Ask / Action | Sleep is not passive shutdown — it is an active, two-engine biological cycle that organizes distinct brain stages, consolidates memory, and guards daily health and road safety, even as scientists still actively debate how brain waste clearance works |
+| Delivery Context | Primary: presenter-led 15–18 minute public-science explainer talk projected on a 4:3 hall screen; Secondary: self-contained visual explainer deck read asynchronously with full citations and speaker notes |
+| Artifact Afterlife | Reusable public-science showcase and reference deck whose empirical figures, caveats, schematic disclaimers, and consensus-vs-debate boundaries remain transparent and verifiable after the talk |
+| Reading Mode | balanced |
+| Content Strategy | Balanced translation and narrative restructuring from the researched source pair (`sleep_science_research.md` and `sleep_science_research.facts.json`) into 100% English public-science storytelling with strict factual fidelity to F001–F016 — no invented numbers, every species/scope/underestimation caveat preserved explicitly |
+| Design Style | Tactile Paper-Cut Science Explainer (`tactile-paper-museum`, selected from three complete Stage-2 directions over Editorial Science Journal and Lecture Sketchnote Notebook as the strongest fit for the installed `science-explainer` style workspace) |
+| AI Image Acquisition Path | api |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — 工作流默认(final Stage-2 proactive value `true`) |
-| Custom Animations | enabled — 用户在任务书中明确要求自定义动画,并要求压测原生图表的分阶段出现 |
-| Narration Audio | disabled — 工作流默认 |
-| Created Date | 2026-09-10 |
+| Speaker Notes | enabled — explicit user instruction |
+| Custom Animations | enabled — explicit user instruction (explanatory diagram/chart reveals and deterministic cross-slide Morph pairs connecting the two-process model and night cycle) |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-12 |
 
-- **Template Application**: 采用已安装的 Science Explainer Style 的方法层:instructional 的讲解顺序、§III 的整套页面角色(熟悉的地面 → 谜题 → building block → 类比并标出失效点 → 机制 → 尺度 → 证据 → 误解 → 知识边缘 → 为什么重要 → 继续探索)、以及"每页一个想法、标题用大白话、术语首次出现处附白话释义、类比必须标出边界、图表先讲坐标轴再上数据并直接在标记上标注"的表达纪律。视觉层沿用 Style 的 paper-cut 偏好与"颜色承担固定解释职责"的规则;偏离一处:Style §VI 的 Preferred Image Rendering 写的是 `vector-illustration`,本项目改用 `paper-cut` 渲染,理由是 Style §V 已把视觉风格定为 paper-cut,而 catalog 中 paper-cut 风格的配对渲染就是 paper-cut,沿用 vector-illustration 会让插画与页面材质分裂。Style 只提供方法与视觉默认,不提供画布、结构、原型与身份,页面保持 flat 自由设计。
+- **Template Application**: Adopt the installed `science-explainer` style workspace wholesale for communication method (familiar ground -> puzzle -> step-by-step build -> visual analogy with explicit breaking points -> evidence -> misconceptions -> edge of knowledge -> real-world stakes -> going further), plain-language page titling (idea before technical term, definition beside first occurrence), explicit epistemic-tier labeling (consensus, working model, rare exception, active debate), fixed semantic color coding across all 15 slides, hall-legible warm humanist typography, and tactile layered paper-cut visual restraint on a flat 4:3 canvas with no invented prototypes.
 
 ## II. Canvas Specification
 
@@ -35,45 +35,45 @@
 | Format | PPT 4:3 |
 | Dimensions | 1024 × 768 |
 | viewBox | `0 0 1024 768` |
-| Margins | 上下左右各 56px |
-| Content Area | x: 56–968, y: 56–712(可用宽 912,可用高 656) |
+| Margins | 48 px left/right, 40 px top/bottom |
+| Content Area | 928 × 688 px (x: 48..976, y: 40..728) |
 
 ## III. Visual Theme
 
 ### Theme Style
 
 - **Mode**: custom
-- **Visual style**: custom
 - **Mode References**: instructional
-- **Mode Behavior**: 按 instructional 的分解—排序骨架讲解,但每一步都必须由上一步"欠下的问题"引出:先给共享经验,再制造谜题,之后每页只加一块必需的积木;类比页必须在同页写出类比失效的地方;结尾回到开头那个经验并重新解释它。标题写"这个想法"的白话说法,术语只在其所指之物出现之后才登场,并与白话释义同页。
+- **Mode Behavior**: Follows the `instructional` step-by-step exposition skeleton shaped by the `science-explainer` method: open on familiar nightly experience, pose an unresolved puzzle, introduce one biological building block per slide before naming its technical term, ground abstractions in visual analogy with an explicit breaking point, test everyday myths against controlled evidence, spotlight an active scientific frontier without false certainty, and return to tonight's sleep with actionable scientific literacy.
+- **Visual style**: custom
 - **Visual Style References**: paper-cut
-- **Visual Style Behavior**: 每个元素都是一张剪下来的纸,层叠而非描边:形状用略不规则的 polygon/path 切边,层与层之间只用 8–12% 的柔影表示高度;暖纸底作为"桌面",内容纸盖在上面;跨页保留一条底部的夜色波浪纸带作为累积容器,同一元素在相邻页保持同位置以便叠加;顶层允许小块镂空口子(die-cut window)露出下层。装饰即层次,不额外加边框与图标网格。
-- **Theme**: 一夜是一张张叠上去的纸:白天那张纸越叠越厚(睡眠压力),另一张纸每天准点起落(生物钟),两张纸叠在一起才决定你什么时候睡着。
-- **Tone**: 温和、具体、克制;不吓唬,不许诺,不把小鼠实验说成人类结论。
+- **Visual Style Behavior**: Realizes the tactile layered `paper-cut` aesthetic over a warm matte ivory paper ground (`#FAF7F0`): concepts sit on stacked cardstock sheets with subtle inter-layer elevation shadows, tabbed edges, and organic scissor-cut accents rather than uniform corporate card grids. Color carries a strict, deck-wide semantic contract — Deep Night Indigo (`#1F3A5F`) for Process S / sleep pressure and deep N3 sleep, Warm Solar Amber (`#C97A16`) for Process C / daylight clock and melatonin timing, Terracotta Coral (`#C84B31`) for REM sleep, active debate, and sleep-debt hazard, and Sage Teal (`#2A7B6F`) for settled health consensus — always paired with text labels or icons so color never encodes meaning alone. Zero decorative floating molecules, glowing sci-fi brains, or cluttered chrome.
+- **Theme**: Nocturnal-to-Dawn Tactile Paper Museum — a recurring subtle top-edge paper tab and layered horizon cut motif guides orientation across all 15 slides while keeping 35%+ open backing paper for hall legibility.
+- **Tone**: Curious, warm, precise, and intellectually honest — explaining mechanisms cleanly without dumbing them down or overstating scientific certainty.
+
+### AI Image Strategy
+
+- **Image Rendering**: custom
+- **Image Rendering References**: paper-cut, vector-illustration
+- **Image Rendering Behavior**: Combines `paper-cut` layered cardstock craft (crisp slightly organic scissor-cut silhouettes, soft 8–12% inter-layer drop shadows, light matte paper grain) with `vector-illustration` explanatory clarity (clean semantic color zoning strictly mapped to the deck's Night Indigo `#1F3A5F`, Solar Amber `#C97A16`, Terracotta Coral `#C84B31`, Sage Teal `#2A7B6F`, and Warm Ivory `#FAF7F0` paper sheets, balanced negative space, zero outlines on paper edges, zero embedded text, and zero sci-fi neon ornament).
+- **Visual**: Stacked matte colored cardstock shapes arranged as tactile museum-exhibit science plates with clean negative space and crisp inter-layer shadows.
+- **Mood**: Warm, tactile, curious, and trustworthy — like a hands-on natural history museum diorama paired with a clear science magazine diagram.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FBF5E9 | 暖纸底,所有剪纸层的"桌面" |
-| Secondary background | #F0E4CE | 第二层纸:分区块、图表底板、引文块 |
-| Primary | #2E4A7D | 固定语义=夜 / 睡眠 / 睡眠压力(Process S);深睡 N3 也用它 |
-| Accent | #E08A32 | 固定语义=光 / 清醒 / 生物钟(Process C);仅用于大色块与标记,不做小字 |
-| Secondary accent | #B4553E | 固定语义=REM(做梦)与风险提示;可做正文级小字 |
-| Body text | #2A2622 | 正文与标题墨色 |
-| Secondary text | #5C554C | 注释、图注、脚注、来源行 |
-| Divider | #D9C9AC | 纸层切边、细分隔线 |
-| Surface | #FFFDF7 | 最上层纸(卡片 / 图表面板)的纸面 |
-| Block shade | #E6D8BE | 纸层落影与底纹块,比 Divider 深一档 |
-| Light sleep | #6E8FBF | 固定语义=浅睡 N1/N2,是 Primary 的浅一档,与深睡形成同族梯度 |
-
-### AI Image Strategy
-
-- **Image Rendering**: custom
-- **Image Rendering References**: paper-cut
-- **Mood**: 温暖、可触摸、手工感——像 Eric Carle 绘本里那种用彩色卡纸剪贴出来的夜晚场景。
-- **Visual**: 彩色卡纸剪贴:形状由略不规则的剪切边定义,不画轮廓线;每层纸带 10–15% 纸纹,层与层之间落 8–12% 柔影;造型极简到能一眼认出的程度,不追求写实。所有插画都要在解释一件事(容器里的水位、被挡住的接收口、方向盘上打盹的手),不出现漂浮分子、发光大脑、实验室器皿这类只标示学科不解释内容的装饰。
-- **Image Rendering Behavior**: 以 paper-cut 渲染为唯一基底:线条=无轮廓,只有纸的剪切边;纹理=每张纸 12% 纸纹;深度=层间 10% 柔影,禁止渐变与投射高光;材质=哑光卡纸;情绪=暖、手作、夜晚但不阴郁。图内不出现任何文字。
+| Background | #FAF7F0 | Warm ivory matte paper primary canvas field |
+| Secondary background | #F0E9DC | Layered cream cardstock backing sheet and subtle framing band |
+| Primary | #1F3A5F | Deep Night Indigo — Process S (sleep pressure), adenosine buildup, deep slow-wave N3 sleep, primary structural headers |
+| Accent | #C97A16 | Warm Solar Amber — Process C (circadian clock), daylight/SCN/melatonin cues, rare genetic exception callouts |
+| Secondary accent | #C84B31 | Terracotta Coral — REM sleep, active scientific debate, caffeine blockade alert, sleep-debt hazard and analogy breaking points |
+| Body text | #1B2432 | Deep charcoal ink for primary copy and high-contrast data labels (>13:1 on #FAF7F0) |
+| Secondary text | #4E5B6E | Muted slate ink for captions, axis annotations, and citations (>6.2:1 on #FAF7F0) |
+| Divider | #D8CEBC | Warm sand hairline rules, subtle table grid borders, and sheet separators |
+| Positive | #2A7B6F | Botanical Sage Teal — settled health consensus, 7+ hour baseline, memory consolidation transfer |
+| Surface | #FFFFFF | Crisp top cut-paper sheet for native charts, semantic tables, and high-contrast callout cards |
+| Grid | #E6DEC9 | Soft warm chart gridlines and schematic guide marks |
 
 ## IV. Typography System
 
@@ -81,278 +81,383 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | 温暖、人文的无衬线;标题可坐在剪纸横幅上 | Microsoft YaHei | Trebuchet MS | sans-serif |
-| Body | 高易读的无衬线,远距离可读 | Microsoft YaHei | Verdana | sans-serif |
-| Data | 数字必须是等高数字,图表刻度与英文缩写在此角色 | Microsoft YaHei | Verdana | sans-serif |
+| Title | Warm humanist sans-serif with clean lining numerals for approachable public-science authority | Trebuchet MS | — | Segoe UI, sans-serif |
+| Body | Clean neutral humanist sans-serif for crisp body copy, diagram labels, and tables | Segoe UI | — | Arial, sans-serif |
+| Display | Oversized warm humanist display and hero numerals matching title character with lining digits | Trebuchet MS | — | Segoe UI, sans-serif |
 
-- **Title stack**: `Microsoft YaHei, Trebuchet MS, sans-serif`
-- **Body stack**: `Microsoft YaHei, Verdana, sans-serif`
-- **Data stack**: `Microsoft YaHei, Verdana, sans-serif`
-- **Role rationale**: 中文面只用一款(微软雅黑)是有意的——讲堂后排的可读性优先于字族对比,层级由字号、字重与颜色承担;拉丁面分两支:标题走 Trebuchet MS 取其人文的暖调,正文与数据走 Verdana 取其等高数字与远距离辨识度,避免 Georgia 一类旧式数字在图表中高低不齐。
+- **Title stack**: Trebuchet MS, Segoe UI, sans-serif
+- **Body stack**: Segoe UI, Arial, sans-serif
+- **Display stack**: Trebuchet MS, Segoe UI, sans-serif
+- **Role rationale**: `Display` mirrors the `Title` humanist family (`Trebuchet MS`) so hero numerals (such as `91,000`, `5 hr`, `7+ hrs`) keep clean lining figures and match slide titles rather than falling back to neutral body text.
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 28 |
-| Title | 52 |
-| Subtitle | 36 |
-| Annotation | 20 |
-| Cover title | 84 |
-| Lead | 34 |
-| Hero number | 72 |
-| Footnote | 18 |
+| Cover title | 54 |
+| Hero number | 52 |
+| Title | 34 |
+| Subtitle | 26 |
+| Lead | 24 |
+| Body | 22 |
+| Annotation | 16 |
+| Footnote | 14 |
 
 ## V. Layout Principles
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: 视线先落在页面唯一的那个视觉物(插画、图表或大数字),再向下读一行白话结论;标题在顶部横幅纸上,是入口不是重点。
-- **Composition tendency**: 每页一个想法一个视觉;大量留白由暖纸底承担;避免卡片网格与并列多栏,除非内容本身就是并列。
-- **Cross-page continuity**: 底部的夜色波浪纸带贯穿全卷,水位/曲线类元素在相邻页保持同一位置累积;颜色的语义职责全卷固定不变(蓝=睡眠压力/夜,橙=光/生物钟,赤陶=REM 与风险)。
-- **Spacing posture**: breathing 为主,数据页与证据页允许 dense。
-- **Spacing anchors**: 页边距 56px;块间距 32px;栏间距 40px;圆角 12px;正文行高 42px。
+- **Hierarchy direction**: Top-left plain-language kicker and idea title establish the single question or finding -> central dominant visual (native chart, bespoke paper-cut plate, schematic pathway, or semantic table) carries the explanation -> concise side or lower cut-paper takeaway slip delivers the boundary, caveat, or term meaning -> quiet bottom-left source citation + bottom-right slide number anchor traceability.
+- **Composition tendency**: Varied 4:3 visual compositions tailored to each slide's communication job (full-bleed layered cover, horizontal bar + consensus card, vertical column + puzzle strip, horizontal causal pathway + persistent gauge, split receptor-lock + decay curve, circular illustration + causal ladder, converging two-engine analogy + breaking-point slip, donut + stacked stage strips, wide stepped hypnogram, brain-transfer specimen + 3-step arc, balanced courtroom study split, asymmetric hero-stat vs. health-web layout, clean comparison matrices, and warm layered closing return). Never repeat a monotonous multi-card grid across adjacent slides.
+- **Cross-page continuity**: Three deterministic Morph anchors maintain the mental map across explanatory sequences — `morph-process-s-bar` (Night Indigo Process S gauge across P04 -> P05 -> P07), `morph-process-c-wave` (Solar Amber Process C curve across P06 -> P07), and `morph-stage-legend` (4-stage color key across P08 -> P09) — alongside a consistent subtle top-left chapter tab and bottom citation baseline.
+- **Spacing posture**: Variable by page rhythm — generous open paper fields on `anchor` (P01, P15) and `breathing` (P03, P07, P10) slides; crisp structured separation with ample chart/table breathing room on `dense` slides.
+- **Spacing anchors**: page margin 48 px, block gap 24 px, column gutter 28 px, corner radius 12 px, body leading 30 px.
 
 ## VI. Icon Usage Specification
 
-- **Primary bundled library**: tabler-filled
+- **Primary bundled library**: phosphor-duotone
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
-| tabler-filled/moon | 夜 / 睡眠状态标记 |
-| tabler-filled/sun | 白天 / 光照输入 |
-| tabler-filled/mug | 咖啡因 |
-| tabler-filled/clock | 时长与时刻 |
-| tabler-filled/bed | 就寝 / 睡眠时段 |
-| tabler-filled/alert-triangle | 风险与警示 |
-| tabler-filled/book | 继续阅读的来源 |
-| tabler-filled/link | 可点开的外部链接 |
-| tabler-filled/droplet | 腺苷 / 水位隐喻 |
-| tabler-filled/steering-wheel | 驾驶场景 |
-| tabler-filled/calendar-week | 工作日与周末的节律 |
-| tabler-filled/microscope | 实验与证据 |
-| tabler-filled/bulb | 想法 / 结论 |
-| tabler-filled/hourglass | 半衰期与流逝 |
+| phosphor-duotone/moon-stars | Nighttime sleep, melatonin rise, restorative darkness, cover & closing themes |
+| phosphor-duotone/sun-horizon | Daylight input, dawn transition, circadian entrainment cues |
+| phosphor-duotone/clock | Sleep duration standards, 24-hour cycle timing, half-life milestones |
+| phosphor-duotone/hourglass-high | Accumulating waking hours and rising sleep pressure |
+| phosphor-duotone/gauge | Process S homeostatic drive indicator and intensity levels |
+| phosphor-duotone/coffee | Caffeine intake and afternoon alertness borrowing |
+| phosphor-duotone/lock-key | Adenosine receptor binding and caffeine A2a receptor blockade |
+| phosphor-duotone/eye | Retinal light detection (Process C) and rapid eye movement (REM) |
+| phosphor-duotone/brain | Neural metabolism, hypothalamic SCN, memory consolidation, clearance debate |
+| phosphor-duotone/waves | Daily circadian tide analogy and slow-wave neural oscillations |
+| phosphor-duotone/waveform | EEG slow-wave activity, sleep architecture stages, hypnogram cycles |
+| phosphor-duotone/bed | Restorative sleep recovery and adult sleep duration target |
+| phosphor-duotone/flask | Controlled lab experiments, mouse clearance studies, sleep trials |
+| phosphor-duotone/scales | Active scientific debate weighing conflicting evidence |
+| phosphor-duotone/car | Drowsy driving road-safety crashes, injuries, and fatalities |
+| phosphor-duotone/heartbeat | Cardiovascular, hypertensive, and metabolic health consequences |
+| phosphor-duotone/warning | Analogy breaking points, underestimation caveats, hazard flags |
+| phosphor-duotone/dna | Rare DEC2 (P384R) genetic mutation and orexin regulation |
+| phosphor-duotone/shield-check | Settled scientific consensus tier and verified baselines |
+| phosphor-duotone/book-open-text | Going further reading list and primary public-health sources |
+| phosphor-duotone/question | The opening sleep puzzle and open scientific frontiers |
+| phosphor-duotone/drop-half-bottom | Filling container metaphor for Process S and brain interstitial fluid |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P04 | chart | donut_chart | 一夜里四个睡眠阶段各占多少 |
-| P05 | chart | line_chart | 一整夜的睡眠深度如何在四到五个周期里起伏 |
-| P09 | chart | line_chart | 咖啡因按约 5 小时半衰期衰减 |
-| P10 | chart | horizontal_bar_chart | 各年龄段的每日建议睡眠时长区间 |
-| P12 | table | comparison_matrix | 两个常见说法与实际证据的逐条对照 |
+| P02 | chart | grouped_bar_chart | Compare NHLBI recommended minimum and maximum daily sleep hours across six life stages |
+| P03 | chart | column_chart | Compare 2022 U.S. CDC adult insufficient-sleep prevalence across state extremes and key demographics |
+| P05 | chart | line_chart | Plot modeled caffeine clearance over 0–15 hours from StatPearls ~5-hour adult half-life |
+| P08 | chart | donut_chart | Show approximate adult night sleep stage shares across N1, N2, N3, and REM |
+| P13 | table | comparison_matrix | Contrast two common sleep myths against controlled metabolic and genetic evidence |
+| P14 | table | record_table | Map the talk's claims across four scientific certainty tiers from settled consensus to active debate |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_night_third.jpg | 1920x1072 | 16:9 | 封面主视觉:夜色里被剪成三段的一天,其中一段是睡眠 | Illustration | 满幅横带压在封面下半,标题压在其上方的暖纸空处 | adaptive | ai | Generated | 剪纸夜晚:一条水平的时间带被剪成三段,最左那段是深蓝的夜,城市与床的极简剪影卧在夜段里;不要文字与刻度 | none | hero_page |
-| el_night_window.png | 781x765 | 781:765 | 熟悉的地面:夜里亮着的窗与一张床 | Illustration | 放在页面右侧,与左侧的白话句子并排 | no-crop | slice | Generated | 切自 sheet_elements_a.png 左上格 | none | local |
-| el_water_vessel.png | 670x811 | 670:811 | 类比与机制:一个装着水的容器,水位越醒越高 | Illustration | 页面中部偏右,水位线与相邻页保持同一高度以便承接 | no-crop | slice | Generated | 切自 sheet_elements_a.png 右上格;与 el_tide_arc 同族,可在相邻页共存 | none | local |
-| el_tide_arc.png | 866x609 | 866:609 | 类比:每天准点起落的潮汐弧线与太阳月亮 | Illustration | 压在容器元素之上或之侧,表示两股力量叠加 | no-crop | slice | Generated | 切自 sheet_elements_a.png 左下格 | none | local |
-| el_coffee_block.png | 816x694 | 816:694 | 机制:一只杯子挡住了一个接收口 | Illustration | 与咖啡因衰减图表同页,置于图表标题一侧 | no-crop | slice | Generated | 切自 sheet_elements_a.png 右下格 | none | local |
-| el_wheel_nod.png | 663x835 | 663:835 | 证据:方向盘与一只垂下的手 | Illustration | 与困倦驾驶的大数字并排,数字为主图为辅 | no-crop | slice | Generated | 切自 sheet_elements_b.png 左上格 | none | local |
-| el_two_papers_question.png | 836x546 | 836:546 | 知识边缘:两张方向相反的纸并排,中间留空 | Illustration | 居中,两侧各留一段说明位 | no-crop | slice | Generated | 切自 sheet_elements_b.png 左下格 | none | local |
-| el_pillow_book.png | 770x614 | 770:614 | 为什么重要 / 继续探索:枕头上摊开的一本书 | Illustration | 页面一角,安静收束 | no-crop | slice | Generated | 切自 sheet_elements_b.png 右下格 | none | local |
+| cover_sleep_night.jpg | 2336x1752 | 4:3 | Tactile paper-cut night-to-dawn layered landscape anchoring the P01 cover and returning as an editorial closing frame on P15 | Hero Background | Full-bleed atmospheric backdrop with calm upper-left title space on P01; cropped side/top editorial strip on P15 | adaptive | ai | Generated | Layered tactile paper-cut landscape transitioning from deep night indigo hills and a warm ivory crescent moon on the right toward a soft golden amber dawn glow along the lower right horizon; upper-left 55% is calm deep indigo-slate matte cardstock leaving uncluttered space for overlaid English typography; crisp scissor-cut paper edges with soft inter-layer shadows, subtle matte grain, zero text, zero numbers, zero floating icons or molecules | none | hero_page |
+| circadian_clock_cut.png | 1024x1024 | 1:1 | Explanatory tactile paper-cut 24-hour sun-to-moon circadian dial illustrating daylight cueing of Process C on P06 | Supporting Illustration | Isolated circular paper-cut specimen anchored in left zone beside native SCN-to-melatonin causal pathway | no-crop | ai | Generated | Isolated layered tactile cut-paper circular 24-hour sun-and-moon dial centered on a pure transparent background: upper warm solar amber cardstock arc with a cut-paper sun disc seamlessly rotating into a lower deep night indigo cardstock arc with a warm cream crescent moon and subtle directional light beam; crisp scissor-cut paper silhouettes with soft inter-layer shadows, matte cardstock texture, generous margin so nothing touches edges, zero text, zero numbers, zero clock digits | none | local |
+| memory_transfer_cut.png | 1024x1024 | 1:1 | Explanatory tactile paper-cut brain cross-section illustrating slow-wave reactivation from inner hippocampus to outer neocortex on P10 | Supporting Illustration | Isolated layered paper-cut anatomical silhouette anchored on left beside three-step systems-consolidation pathway | no-crop | ai | Generated | Isolated layered tactile cut-paper minimalist human brain side-profile cross-section centered on a pure transparent background: stacked warm cream and soft sand cardstock outer neocortex shell surrounding a distinct deep night indigo inner seahorse-curve hippocampus core, with gentle concentric botanical sage-teal cut-paper ripple arcs radiating outward from core to cortex; crisp scissor-cut edges with soft inter-layer shadows, matte paper grain, generous padding around silhouette, zero text, zero labels, zero glowing circuits | none | local |
 
 ## IX. Content Outline
 
-### Part 1: 从你已经有的经验出发
+### Part 1: The Nightly Puzzle
 
-#### Slide 01 - 封面:把一生的三分之一交给黑夜
+#### Slide 01 - Cover: Why Do We Sleep?
 
-- **Audience move**: 以为这是又一场"劝你早睡"的讲座 → 意识到问题是"这三分之一到底在干什么"
-- **Relationships**: 一天被分成的三段与"其中一段是睡眠"之间是 membership 关系;三分之一这个量与建议时长之间是 link(由后者推算得出)
-- **Cover impact**: 钩子(binding)=按建议时长推算,人一天有大约三分之一在睡觉——这不是一句抒情,而是从 7–9 小时的建议直接算出来的量级
-- **Composition**: 夜色横带压住下半页,主标题坐在上半的暖纸空处,副标题一行小字说明"三分之一"的来源
-- **Title**: 我们为什么要睡觉
-- **Core message**: 一天有三分之一交给了黑夜,而我们几乎从不问它在干什么
-- **Content**: 主标题《我们为什么要睡觉》·副标题"把一生的三分之一交给黑夜"·一行来源说明:成人建议 7–9 小时,约占一天的三分之一(按建议时长推算)
-- **Images**: cover_night_third.jpg 作为下半页主视觉
+- **Audience move**: Everyday familiarity with going to bed -> curiosity about why biology commits roughly a third of every day to an active nocturnal cycle.
+- **Relationships**: Core question linked to derived 1/3-of-life arithmetic anchor and four-part talk preview.
+- **Composition**: Full-bleed tactile paper-cut night-to-dawn backdrop (`cover_sleep_night.jpg`) with calm upper-left breathing space holding native title, subtitle, arithmetic hook badge, and minimal talk roadmap chips; visual crescent & dawn layers balance the right side.
+- **Cover impact**: Binding hook — "7–9 hours out of every 24: by recommended duration, roughly one-third of a human life spent offline — yet the brain never shuts down." Composition is a Reference.
+- **Title**: Why Do We Sleep?
+- **Core message**: Spending roughly a third of life asleep is not idle downtime — it is a structured biological program that science is still actively mapping.
+- **Content**:
+  - Kicker: PUBLIC SCIENCE EXPLAINER
+  - Main title: Why Do We Sleep?
+  - Subtitle: Spending roughly a third of life in the dark — what biology actually does overnight
+  - Hook badge: 7–9 hrs / 24 hrs ≈ 1/3 of life (arithmetic derived from NHLBI adult duration guidance, not an institutional statistic)
+  - Four-beat legend strip: 1. Two Engines · 2. Night Architecture · 3. Memory & Debate · 4. Stakes & Myths
+  - Source note: Grounded in AASM/SRS, NHLBI, CDC, NIGMS, NHTSA, StatPearls & peer-reviewed sleep research
+- **Images**: `images/cover_sleep_night.jpg` (full-bleed cover atmosphere, calm upper-left typography zone).
 - **Fact IDs**: F002
-- **Motion suggestion**: 夜色横带先落位,标题随后从纸面浮出
 
-#### Slide 02 - 熬夜之后的第二天
+#### Slide 02 - Sleep Need Across a Lifetime
 
-- **Audience move**: 把"困"当成一种可以靠意志力压过去的情绪 → 认出那是身体在收账
-- **Relationships**: 几种熬夜后的具体体感之间是 membership(同属一个共享经验),它们与"第二天补觉后的缓解"之间是 order(先欠后还)
-- **Composition**: 左侧三行白话短句,右侧一个亮着的窗与一张床
-- **Title**: 每个人都熬过一次夜
-- **Core message**: 那种第二天的迟钝不是心情问题,是有生理原因的欠账
-- **Content**: 熬夜第二天的共享体感:反应慢半拍 / 情绪易碎 / 眼睛发涩 · 这一页不出现任何术语 · 一句过渡:这种感觉从哪来
-- **Images**: el_night_window.png
-- **Motion suggestion**: 窗与床先在场,三行短句依次出现;此页的窗保持位置不变,进入下一页
+- **Audience move**: Vague sense that everyone "needs 8 hours" -> concrete age-scaled spectrum anchored by the 7+ hour adult medical consensus.
+- **Relationships**: Ordered life-stage progression (Infants -> Adults) paired with adult consensus health threshold and arithmetic 1/3-of-life derivation.
+- **Composition**: Dominant left-center white paper sheet carrying the horizontal clustered bar chart (`p02-sleep-age-chart`) explaining axes clearly; right layered Sage Teal consensus card presenting the 7+ hr adult standard and explicit arithmetic note on "one-third of life".
+- **Title**: Sleep need shrinks across life, yet adults still need 7+ hours
+- **Core message**: Daily sleep needs step down steadily from infancy to adulthood, and major sleep-medicine consensus puts the adult floor at 7 hours per night.
+- **Content**:
+  - Claim badge: SETTLED CONSENSUS
+  - Chart data (NHLBI/NIH recommended daily hours, Min vs Max): Infants (4–12 mo) 12–16 h; Toddlers (1–2 yr) 11–14 h; Preschool (3–5 yr) 10–13 h; School-age (6–12 yr) 9–12 h; Teens (13–18 yr) 8–10 h; Adults (18+) 7–9 h.
+  - Consensus panel: AASM & SRS (2015) joint consensus and CDC advise 7 or more hours regularly for adults aged 18–60 for optimal health.
+  - Honest scale note: Why "one-third of life"? Dividing 7–9 recommended hours by 24 hours gives roughly a third — simple arithmetic from guidance, not a separate survey.
+  - Source line: Sources: NHLBI/NIH (How Much Sleep Is Enough?); AASM & SRS Consensus Statement (2015); CDC About Sleep.
+- **Visualization**: `p02-sleep-age-chart` (`chart/grouped_bar_chart`, horizontal clustered bar showing Recommended Min vs Recommended Max hours across 6 age brackets, direct end labels, unbroken 0–18 hr axis).
+- **Native-ready**: `p02-sleep-age-chart=yes`
+- **Motion suggestion**: Reveal consensus callout after the age-range bars establish the downward slope across life.
+- **Fact IDs**: F001, F002, F016
 
-#### Slide 03 - 如果只是休息,为什么不能少睡一点
+#### Slide 03 - The Puzzle: Why Millions Still Fall Short
 
-- **Audience move**: 认为睡觉是"没事干的时候才做的事" → 意识到它是一件不能取消的事
-- **Relationships**: "睡眠只是休息"这一常识与"它无法被意志力取消"之间是 contrast;后者与 7 小时建议之间是 link
-- **Composition**: 沿用上一页的窗与床位置,页面上叠一层问号形状的镂空纸,把安静的场景变成一个悬而未决的问题
-- **Title**: 可它为什么不能少睡一点
-- **Core message**: 如果睡眠只是"休息",它不该是强制的——但事实上你无法用意志力取消它
-- **Content**: 谜题:休息可以少做,睡觉不能 · 权威机构给出的不是"尽量多睡",而是一条下限:成人 18–60 岁每晚 7 小时或以上 · 长期低于 7 小时与体重增加、糖尿病、高血压、心血管疾病、抑郁及死亡风险上升相关 · 悬而未决:一件"只是休息"的事,不该有下限
-- **Fact IDs**: F001, F016
-- **Motion suggestion**: 承接上一页的窗与床(同位置),问号镂空纸后落
+- **Audience move**: Accepting 7+ hours as consensus -> feeling the puzzle of why 30%–46% of U.S. adults chronically fall short despite knowing sleep matters.
+- **Relationships**: Contrast across U.S. CDC adult insufficient-sleep groups (state low vs. demographic cuts vs. state high) linked to an unresolved mechanistic question.
+- **Composition**: Breathing composition with crisp vertical column chart (`p03-us-short-sleep-chart`) spanning upper-left/center, a clean decade-stability sidebar ("2013–2022: broadly flat"), and a warm Terracotta puzzle card along the lower band framing the mechanistic mystery without resolving it yet.
+- **Title**: If sleep is vital, why do 30%–46% of U.S. adults fall short?
+- **Core message**: Roughly one in three to nearly half of U.S. adults across states sleep too little — a stubborn 10-year gap showing that willpower alone doesn't explain how sleep turns on.
+- **Content**:
+  - Claim badge: U.S. PUBLIC HEALTH DATA
+  - Chart data (U.S. CDC 2022 adult insufficient sleep, % sleeping <7 h): Lowest state — Vermont 30%; U.S. Men 37%; Ages 45–64 39%; Highest state — Hawaii 46%.
+  - Scope & trend note: Figures reflect U.S. adults only (not global averages); U.S. national prevalence stayed broadly stable from 2013 to 2022.
+  - The Puzzle callout: If sleep is biologically essential, why can we lie awake exhausted — or push past bedtime with a single cup of coffee? To answer that, we need the two biological engines running under the hood.
+  - Source line: Source: U.S. CDC, Adults Sleep Facts and Stats (2022 state & demographic data; 2013–2022 national trend).
+- **Visualization**: `p03-us-short-sleep-chart` (`chart/column_chart`, 4 bars with unbroken 0–50% axis, direct percentage labels above bars).
+- **Native-ready**: `p03-us-short-sleep-chart=yes`
+- **Motion suggestion**: Present the four CDC prevalence columns first, then reveal the decade-trend note and bottom puzzle prompt.
+- **Fact IDs**: F003
 
-### Part 2: 一夜内部发生了什么
+### Part 2: The Two Biological Engines
 
-#### Slide 04 - 睡着以后,大脑并没有关机
+#### Slide 04 - Engine 1: Biological Sleep Pressure (Process S)
 
-- **Audience move**: 以为睡眠是一段均匀的空白 → 知道它由几种不同的状态组成,各占多少
-- **Relationships**: 四个睡眠阶段之间是 membership(共同构成一夜的总睡眠时间);N1/N2/N3 与 REM 之间是 contrast(非快速眼动 vs 快速眼动)
-- **Composition**: 左侧圆环图占据主要视觉,右侧四行标注直接对应色块,不用图例
-- **Title**: 睡着以后,大脑分成了几种状态
-- **Core message**: 一夜不是一段均匀的空白,而是四种状态按固定比例分掉的时间
-- **Content**: 术语首次登场并附白话:非快速眼动睡眠(NREM,眼球不动的三档,越往后越深)/ 快速眼动睡眠(REM,眼球快速转动、做梦最多的一档)· 各阶段占总睡眠时间的大致比例:N1 约 5%、N2 约 45%、N3 约 25%、REM 约 25% · 一句提醒:比例是平均值,不是每个人每晚的实测
-- **Visualization**: 圆环图 `sleep-stage-share`,四段=N1/N2/N3/REM,直接在段上标注名称与百分比,不用图例;Native-ready: sleep-stage-share=yes
+- **Audience move**: Treating sleepiness as vague tiredness -> understanding it as a physical metabolic debt mediated by accumulating adenosine (**Process S**).
+- **Relationships**: Causal sequence from waking neuronal energy use -> extracellular adenosine buildup -> rising sleep pressure -> clearance during restorative sleep.
+- **Composition**: Step-by-step left-to-right cut-paper causal ribbon using layered preset shapes and `phosphor-duotone` icons across the upper/mid field, anchored by a rising Deep Night Indigo horizontal pressure bar (`morph-process-s-bar`) along the lower band plus plain-language glossary tags defining **Adenosine** and **Process S** right where they first appear.
+- **Title**: Every waking hour quietly builds biological "sleep pressure"
+- **Core message**: As neurons burn energy during wakefulness, extracellular adenosine accumulates in regions like the basal forebrain — creating homeostatic sleep pressure (**Process S**) that only restorative sleep clears.
+- **Content**:
+  - Claim badge: MAINSTREAM MODEL
+  - Step 1 — Awake & Active: Neurons burn energy continuously throughout every waking hour.
+  - Step 2 — Chemical Signal Builds: Extracellular **adenosine** (*a cellular energy byproduct acting as a sleep-pressure messenger*) accumulates in the basal forebrain and related areas.
+  - Step 3 — Sleep Pressure Peaks: Homeostatic sleep drive — formally called **Process S** (*the drive that rises the longer you stay awake*) — pushes the brain toward sleep.
+  - Step 4 — Restorative Reset: During restorative sleep, extracellular adenosine levels decline and pressure resets.
+  - Persistent Process S Gauge (`morph-process-s-bar`): Morning low -> Afternoon steady climb -> Late-evening high -> Sleep drop.
+  - Source line: Sources: Basheer et al., Prog Neurobiol (2004); Borbély et al., J Sleep Res (2016).
+- **Motion suggestion**: Step through the four causal blocks sequentially; carry `morph-process-s-bar` as a deterministic Morph endpoint onto Slide 05 and Slide 07.
+- **Fact IDs**: F007, F015
+
+#### Slide 05 - Caffeine: Blocking the Sensor Without Clearing the Debt
+
+- **Audience move**: Believing coffee "gives energy" or erases tiredness -> seeing that caffeine merely parks inside adenosine receptors for hours while sleep pressure keeps mounting behind the block.
+- **Relationships**: Molecular blockade mechanism (caffeine vs. adenosine at A2a receptor) paired with quantitative exponential clearance curve over 0–15 hours.
+- **Composition**: Left vertical cut-paper mechanism panel illustrating receptor blockade (native preset shapes: Adenosine key blocked by Caffeine cap on **A2a** receptor) plus the morphed Deep Night Indigo `morph-process-s-bar` showing pressure still rising underneath; right dominant white paper sheet carrying the modeled caffeine decay line chart (`p05-caffeine-decay-chart`).
+- **Title**: Caffeine doesn't erase pressure — it blocks the sensor for hours
+- **Core message**: Caffeine antagonizes all four adenosine receptor subtypes (most directly A2a) and clears with a ~5-hour adult half-life, leaving a quarter of an afternoon dose still active 10 hours later.
+- **Content**:
+  - Claim badge: SETTLED MECHANISM & PHARMACOKINETICS
+  - Receptor blockade panel: Caffeine blocks all 4 adenosine receptors (**A1, A2a, A2b, A3**), with **A2a** antagonism most directly promoting wakefulness. Meanwhile, adenosine keeps accumulating (Process S never pauses).
+  - Chart data (Modeled clearance from StatPearls ~5-hr adult half-life, % of initial dose): 0 h = 100%, 5 h = 50%, 10 h = 25%, 15 h = 12.5%.
+  - Explicit modeling disclaimer: Curve shows mathematical halving every 5 hours (typical healthy adult average); individual clearance varies.
+  - Source line: Sources: Caffeine — StatPearls, NCBI Bookshelf; Basheer et al., Prog Neurobiol (2004).
+- **Visualization**: `p05-caffeine-decay-chart` (`chart/line_chart`, marked decay curve from 100% to 12.5% across 0, 5, 10, 15 h, direct percentage labels, unbroken 0–100% Y-axis).
+- **Native-ready**: `p05-caffeine-decay-chart=yes`
+- **Motion suggestion**: Morph `morph-process-s-bar` from Slide 04 into the lower-left Process S strip, then reveal the receptor blockade and 5-hour half-life curve.
+- **Fact IDs**: F006, F007
+
+#### Slide 06 - Engine 2: The Master Clock Set by Daylight (Process C)
+
+- **Audience move**: Thinking sleepiness depends only on hours awake -> discovering a second, light-synced 24-hour pacemaker (**Process C**) that times alertness and melatonin independently.
+- **Relationships**: Four-stage physiological signaling pathway (Daylight -> Eyes -> Hypothalamus SCN -> Melatonin & ~24-hr cycle) anchored by the circular 24-hour sun/moon specimen.
+- **Composition**: Left focal paper-cut illustration (`circadian_clock_cut.png`, `no-crop`) inside a clean circular/ivory breathing field with warm Solar Amber (`#C97A16`) wave bar (`morph-process-c-wave`) below; right four-step vertical causal ladder defining **SCN**, **Melatonin**, and **Process C** in plain English on first use.
+- **Title**: A 24-hour brain clock reads daylight to schedule drowsiness
+- **Core message**: Independent of waking hours, the brain's master clock — the **suprachiasmatic nucleus (SCN)** — reads light through the eyes and raises **melatonin** at dusk to coordinate ~24-hour rhythms (**Process C**).
+- **Content**:
+  - Claim badge: SETTLED CONSENSUS
+  - Step 1 — Light Enters the Eyes: Light intensity acts as the daily calibration cue.
+  - Step 2 — Master Clock Reads the Signal: The **SCN** (*suprachiasmatic nucleus, a tiny pacemaker cluster in the hypothalamus*) tracks the 24-hour light-dark cycle.
+  - Step 3 — Evening Darkness Triggers Melatonin: As light fades in the evening, the SCN prompts greater secretion of **melatonin** (*the hormone that signals night and invites drowsiness*).
+  - Step 4 — Whole-Body Rhythm (**Process C**): Circadian rhythms coordinate physical, mental, and behavioral shifts roughly every 24 hours.
+  - Persistent Process C Wave anchor (`morph-process-c-wave`): Solar Amber ~24-hour rise-and-dip ribbon ready to converge on Slide 07.
+  - Source line: Sources: Circadian Rhythms Fact Sheet — NIGMS, NIH; Borbély et al., J Sleep Res (2016).
+- **Images**: `images/circadian_clock_cut.png` (isolated circular paper-cut 24-hour sun/moon specimen on left, `no-crop`).
+- **Motion suggestion**: Reveal the four daylight-to-melatonin steps in sequence; carry `morph-process-c-wave` as a deterministic Morph endpoint onto Slide 07.
+- **Fact IDs**: F012, F015
+
+#### Slide 07 - Visual Analogy: Filling Tank Meets Daily Tide (Two-Process Model)
+
+- **Audience move**: Holding Process S and Process C separately -> seeing how they interact to open and close the sleep gate, while knowing exactly where the metaphor stops being literally true.
+- **Relationships**: Convergence of two independent engines (Process S tank + Process C tide) into Borbély's Two-Process schematic, contrasted explicitly with the analogy's scientific boundary.
+- **Composition**: Breathing central schematic where `morph-process-s-bar` (Night Indigo tank, morphed from P04/P05) and `morph-process-c-wave` (Solar Amber daily tide, morphed from P06) converge on a clearly labeled **Conceptual Schematic** showing bedtime at the maximum gap between rising S and dipping C; anchored across the bottom by a dedicated, high-contrast **Where This Analogy Breaks Down** paper slip with a Terracotta warning edge.
+- **Title**: Two engines set bedtime: a filling tank meeting a daily tide
+- **Core message**: In Borbély's **Two-Process Model**, sleep arrives easily when rising homeostatic pressure (**Process S**) aligns with the evening trough of the circadian clock (**Process C**).
+- **Content**:
+  - Claim badge: ANALOGY + MAINSTREAM MODEL
+  - Left analogy cue — **Process S ≈ "A container that fills all day"**: Builds steadily from morning wake-up and drains during sleep.
+  - Center graphic (explicitly badged **Conceptual Schematic — Two-Process Model, Borbély et al., 2016**): Illustrative curves showing rising Process S (Night Indigo) meeting oscillating 24-h Process C (Solar Amber); widest bedtime gap opens sleep, morning intersection triggers waking.
+  - Right analogy cue — **Process C ≈ "A daily ocean tide"**: Rises and ebbs on a ~24-hour clock regardless of how tired you feel.
+  - Explicit Analogy Breaking Point (required by `science-explainer`): **Where the analogy breaks down:** Process S is *not* a literal weighable fluid inside a tank — mathematically, the model tracks EEG slow-wave brain activity, and adenosine is only one well-studied biochemical mediator.
+  - Source line: Sources: Borbély, Daan, Wirz-Justice & Deboer, J Sleep Res 25:131–143 (2016); Basheer et al., Prog Neurobiol (2004).
+- **Motion suggestion**: Morph both `morph-process-s-bar` and `morph-process-c-wave` into the unified schematic; reveal the "Where the analogy breaks down" slip last as an explicit epistemic checkpoint.
+- **Fact IDs**: F007, F015
+
+### Part 3: Inside One Night — Architecture, Memory & Debate
+
+#### Slide 08 - Four Distinct Sleep Stages Inside One Night
+
+- **Audience move**: Imagining sleep as one uniform blackout -> seeing a finely proportioned mix of four physiologically distinct stages.
+- **Relationships**: Part-to-whole night composition (N1 ~5%, N2 ~45%, N3 ~25%, REM ~25%) linked to plain-language stage roles and fixed color keys carried into Slide 09.
+- **Composition**: Left crisp white paper sheet holding the native donut chart (`p08-sleep-stage-share`) with direct companion callouts and center label ("1 Night · 4 Stages"); right four staggered cut-paper stage strips ordered from entry to dreaming (`morph-stage-legend`), each pairing its fixed stage color, approximate share, and plain-language meaning.
+- **Title**: Sleep isn't one flat state — it splits into four distinct stages
+- **Core message**: Across a typical adult night, light N2 accounts for nearly half of total sleep (~45%), while deep slow-wave N3 (~25%) and dreaming REM (~25%) split most of the rest.
+- **Content**:
+  - Claim badge: SETTLED PHYSIOLOGY
+  - Chart data (StatPearls adult night shares): **N1** ~5% (brief entry transition), **N2** ~45% (light, stabilizing bulk of the night), **N3** ~25% (deep slow-wave restorative sleep), **REM** ~25% (Rapid Eye Movement — active dreaming brain).
+  - Plain-language note: N1–N3 are Non-REM stages; REM stands for *Rapid Eye Movement*, when brain activity looks surprisingly wake-like while muscles stay calm.
+  - Persistent Stage Key (`morph-stage-legend`): Color-and-label chips for N1 (Warm Sand), N2 (Slate Blue), N3 Deep (Night Indigo `#1F3A5F`), and REM (Terracotta `#C84B31`).
+  - Source line: Source: Physiology, Sleep Stages — StatPearls, NCBI Bookshelf (NBK526132).
+- **Visualization**: `p08-sleep-stage-share` (`chart/donut_chart`, 4 slices with companion labels and center title, zero overlapping callouts).
+- **Native-ready**: `p08-sleep-stage-share=yes`
+- **Motion suggestion**: Reveal stage descriptions beside the donut; carry `morph-stage-legend` as a deterministic Morph endpoint onto Slide 09.
 - **Fact IDs**: F004
-- **Motion suggestion**: 先出现空的圆环与坐标说明,再逐段填入四个阶段,顺序按 N1→N2→N3→REM
 
-#### Slide 05 - 一夜要绕四到五圈
+#### Slide 09 - Overnight Architecture: 4–5 Cycles Shift From Deep Sleep to REM
 
-- **Audience move**: 以为深睡是"睡得越久越深" → 看见深睡集中在前半夜、做梦集中在后半夜
-- **Relationships**: 一夜的四到五个周期之间是 order;每个周期内 N1→N2→N3→N2→REM 是 order;前半夜与后半夜之间是 contrast
-- **Composition**: 整页一张横跨的睡眠深度曲线,横轴是入睡后的小时数,纵轴向下越深;先讲两根轴,再落数据
-- **Title**: 一夜要绕四到五圈
-- **Core message**: 深睡集中在前半夜,做梦集中在后半夜——所以少睡的那两小时,砍掉的主要是 REM
-- **Content**: 一个完整周期约 90–110 分钟,一夜通常 4–5 个周期 · 周期内的推进顺序:N1→N2→N3→N2→REM · 越到后半夜,REM 段越长,深睡越少 · 说明:这张图是按上述规律画的示意,不是某一次实测记录
-- **Visualization**: 阶梯状折线图 `one-night-cycles`,横轴=入睡后小时数 0–8,纵轴=睡眠深度(清醒 / REM / N1 / N2 / N3),直接在曲线段上标注阶段名;Native-ready: one-night-cycles=no(原生 line 图的数值轴只能显示数字刻度,无法承载"清醒/REM/N1/N2/N3"这一分类深度轴;半小时粒度的类别标签也无法与绘制的整点刻度一致。保留完整图形,按 native-data-interface §2 判定为不可原生表达。)
-- **Fact IDs**: F005, F004
-- **Motion suggestion**: 先出两根轴与轴的说明,再一段一段推进曲线,让四到五个周期依次成形
+- **Audience move**: Knowing the 4 percentages -> seeing how those stages unfold dynamically across 90–110 minute cycles and why early night differs dramatically from pre-dawn hours.
+- **Relationships**: Ordered cyclic progression (`N1 -> N2 -> N3 -> N2 -> REM`) repeated 4–5 times across the night, contrasting early deep-sleep dominance with late-night REM lengthening.
+- **Composition**: Wide full-measure white paper sheet framing a crisp custom native SVG **Illustrative Schematic Hypnogram** (explicitly stamped *"Illustrative Schematic — directional cycle trend from StatPearls, not an individual EEG recording"*), carrying `morph-stage-legend` from P08 along the top edge and two bottom directional callout banners contrasting **Early Night (Deep N3 dominant)** vs. **Late Night (REM stretches longer)**.
+- **Title**: Four to five 90–110 minute cycles shift from deep sleep to REM
+- **Core message**: Each night repeats a structured loop (`N1 -> N2 -> N3 -> N2 -> REM`) every 90–110 minutes — front-loading deep N3 sleep early and expanding REM segments toward morning.
+- **Content**:
+  - Claim badge: SETTLED ARCHITECTURE · ILLUSTRATIVE SCHEMATIC
+  - Cycle sequence strip: `N1 -> N2 -> N3 -> N2 -> REM` · ~90–110 min per cycle · typically 4–5 cycles/night.
+  - Schematic hypnogram visual: 5 stepped cycles over an illustrative 8-hour night showing tall deep-indigo N3 valleys in Cycles 1–2 giving way to progressively wider Terracotta REM peaks in Cycles 3–5.
+  - Explicit disclaimer badge: *Illustrative schematic based on StatPearls directional trends — not a single patient's minute-by-minute EEG recording.*
+  - Why architecture matters: Because deep sleep dominates early cycles and REM expands late, cutting sleep short doesn't trim every stage evenly.
+  - Source line: Source: Physiology, Sleep Stages — StatPearls, NCBI Bookshelf (NBK526132).
+- **Motion suggestion**: Morph `morph-stage-legend` from Slide 08 into the hypnogram header, then highlight Early Night (N3) followed by Late Night (REM) trend zones.
+- **Fact IDs**: F004, F005
 
-### Part 3: 是什么决定你什么时候困
+#### Slide 10 - Brain Function 1: Moving Fresh Memories Into Long-Term Storage
 
-#### Slide 06 - 两股力量,不是一股
+- **Audience move**: Wondering what those deep slow-wave stages actually accomplish -> seeing the mainstream **systems consolidation** framework transferring fragile memories from hippocampus to neocortex.
+- **Relationships**: Sequential biological transfer (Daytime encoding in hippocampus -> Slow-wave reactivation during N3 -> Gradual redistribution to neocortex for durable storage).
+- **Composition**: Breathing editorial split — left focal paper-cut brain cross-section (`memory_transfer_cut.png`, `no-crop`) highlighting the Night Indigo inner core radiating Sage Teal waves to the outer shell; right three numbered vertical paper tabs explaining **Systems Consolidation** with an honest epistemic badge noting this is a broadly accepted review framework rather than a single experiment's percentage.
+- **Title**: During slow-wave sleep, fresh memories migrate to long-term storage
+- **Core message**: Under the mainstream **systems consolidation** model, slow-wave sleep reactivates newly encoded memories so they gradually shift from temporary hippocampal traces into durable neocortical networks.
+- **Content**:
+  - Claim badge: MAINSTREAM FRAMEWORK (REVIEW SYNTHESIS)
+  - Stage 1 — Daytime Encoding: New experiences are rapidly logged as fragile traces in the **hippocampus** (*short-term memory hub*).
+  - Stage 2 — Slow-Wave Reactivation: During deep slow-wave sleep, those newly encoded neural patterns replay and reactivate.
+  - Stage 3 — Neocortical Transfer: Over repeated sleep cycles, representations gradually redistribute to the **neocortex** (*long-term cortical storage*).
+  - Epistemic note: This is a widely supported synthesis framework (Rasch & Born, 2013), describing a multi-stage biological process rather than a single trial metric.
+  - Source line: Source: Rasch & Born, "About Sleep's Role in Memory," Physiological Reviews (2013).
+- **Images**: `images/memory_transfer_cut.png` (isolated layered paper-cut brain cross-section on left, `no-crop`).
+- **Motion suggestion**: Step sequentially through Stages 1 -> 2 -> 3 beside the tactile brain-transfer illustration.
+- **Fact IDs**: F010
 
-- **Audience move**: 以为"困"只有一个来源 → 分得清"越醒越困"和"到点就困"是两回事
-- **Relationships**: 睡眠压力与生物钟之间是 overlap(两条同时存在、互相叠加的力量);两者与"什么时候睡着"之间是 parent(共同决定)
-- **Composition**: 页面中部并排两个剪纸物:左边一个越来越满的容器,右边一条每天起落的潮汐弧;下方一行写明类比在哪里失效
-- **Title**: 让你困的,是两件不同的事
-- **Core message**: 一个是越醒越满的水位,一个是每天准点涨落的潮汐;睡意是它们叠在一起的结果
-- **Content**: 白话版:醒着越久越困(水位),但半夜三点最困、下午两点也困(潮汐)· 术语登场:稳态过程 Process S = 水位;昼夜过程 Process C = 潮汐;两者相互作用共同决定睡与醒的时机(双过程模型)· **类比在这里失效**:水位不是一种可以称重的物质储量,模型描述的是脑电活动的定量规律,不是某个分子的浓度读数;下一页要讲的腺苷只是其中一个被研究得较多的中介信号
-- **Fact IDs**: F015, F007
-- **Motion suggestion**: 容器先出现并注水到当前水位,潮汐弧再叠加进来;两个元素的位置在下一页保持不变
+#### Slide 11 - Edge of Knowledge: The "Brain Washing" Debate
 
-#### Slide 07 - 水位是什么:一个整天都在堆积的信号
+- **Audience move**: Assuming the popular "sleep washes toxins out of the brain" headline is settled human fact -> recognizing an active, unresolved scientific controversy based on conflicting mouse studies.
+- **Relationships**: Direct contrast between two peer-reviewed mouse studies (Xie et al. 2013 *Science* vs. Miao et al. 2024 *Nature Neuroscience*) bridged by shared species boundary and open frontier synthesis.
+- **Composition**: Balanced courtroom split on two tactile raised white paper sheets divided by a central `scales` icon — Left sheet (Sage Teal top strip: **2013 · Science · Xie et al.**) vs. Right sheet (Terracotta top strip: **2024 · Nature Neuroscience · Miao et al.**) — united beneath by a dark-bordered **Species & Frontier Reality Check** ribbon emphasizing both are **mouse experiments**.
+- **Title**: Does sleep "wash" the brain? Scientists still actively disagree
+- **Core message**: A landmark 2013 mouse study found faster clearance during sleep, while a 2024 mouse study found slower clearance — proving "brain washing" is an active scientific debate, not settled human consensus.
+- **Content**:
+  - Claim badge: ACTIVE SCIENTIFIC DEBATE
+  - Left Study — **Xie et al., *Science* (2013)** [Mice]: During sleep and anesthesia, cortical interstitial space expanded by **>60%** (~14% awake -> 23–24%), and **β-amyloid clearance roughly doubled** compared with wakefulness.
+  - Right Study — **Miao et al., *Nature Neuroscience* (2024)** [Male Mice]: Clearance of fluorescent tracer molecules **significantly decreased** during sleep and anesthesia — explicitly challenging waste clearance as sleep's core function.
+  - Shared Scientific Boundary: **Both studies are mouse experiments** using different tracers and imaging methods. Translating either headline into "how much toxin the human brain washes each night" outruns current evidence.
+  - Source line: Sources: Xie et al., Science (2013, PMC3880190); Miao et al., Nature Neuroscience (2024, s41593-024-01638-y).
+- **Motion suggestion**: Present the 2013 clearance result first, then reveal the 2024 counter-finding and the bottom mouse-model boundary ribbon.
+- **Fact IDs**: F008, F009
 
-- **Audience move**: 把"睡眠压力"当成比喻 → 知道它对应一个可测量的物质信号
-- **Relationships**: 清醒时长与腺苷累积之间是 order(前者驱动后者);腺苷累积与困意之间是 link;恢复性睡眠与水位下降之间是 link
-- **Composition**: 承接上一页的容器(同位置),水位升高,容器旁多出一行说明这是什么
-- **Title**: 水位其实有实物
-- **Core message**: 清醒时,腺苷在脑内随能量代谢一点点累积;睡够了,它才降下去
-- **Content**: 腺苷(adenosine):清醒期间随神经元能量代谢在基底前脑等区域累积的一种物质 · 它在恢复性睡眠中回落,因此被当作睡眠稳态的中介信号 · 所以"补觉"补的是这条曲线,不是补时长本身
-- **Images**: el_water_vessel.png(与上一页同位置,水位更高)
-- **Fact IDs**: F007
-- **Motion suggestion**: 承接上一页的容器与潮汐弧位置,只让水位继续上升
+### Part 4: Real-World Stakes, Myths & What Holds True
 
-#### Slide 08 - 潮汐是什么:眼睛看见的光
+#### Slide 12 - Why It Matters: Road Safety & Long-Term Health Toll
 
-- **Audience move**: 以为生物钟是个抽象说法 → 知道它有具体位置和具体输入
-- **Relationships**: 光照与视交叉上核之间是 order(输入在前);视交叉上核与褪黑素分泌之间是 parent(前者控制后者);褪黑素与困意之间是 link
-- **Composition**: 承接上一页的容器与潮汐弧位置,潮汐一侧点亮:加入太阳与眼睛的路径
-- **Title**: 潮汐由光对时
-- **Core message**: 主时钟在脑内一个具体的位置,它按你眼睛收到的光量来决定什么时候放出困意
-- **Content**: 视交叉上核(SCN):下丘脑里的"主时钟" · 它按眼睛接收到的光量控制褪黑素分泌,傍晚光线减弱时分泌增加,人开始犯困 · 昼夜节律 = 约 24 小时周期内的生理、心理与行为变化 · 一句实用推论:夜里的强光不是让你"精神",而是让主时钟以为天还没黑
-- **Images**: el_tide_arc.png(与上一页同位置)
-- **Fact IDs**: F012
-- **Motion suggestion**: 保留容器与水位不动,只让光的路径与潮汐弧的当前点亮起
+- **Audience move**: Viewing sleep science as academic curiosity -> feeling the concrete immediate safety toll and chronic disease risks documented when adults routinely sleep under 7 hours.
+- **Relationships**: Split contrast between acute road-safety evidence (NHTSA 2017 crash/injury/death toll + underestimation warning) and chronic medical risk cluster (AASM/SRS 2015 & CDC).
+- **Composition**: Asymmetric two-zone layout — Left tall Deep Night Indigo cut-paper monolith highlighting the three NHTSA 2017 figures (`~91,000` crashes, `~50,000` injuries, `795` deaths) with an inline amber-bordered underestimation caveat; Right warm cream paper panel arranging the six AASM/SRS & CDC chronic <7 h health risks into crisp paired icon-and-label rows.
+- **Title**: Chronic sleep debt compounds health risks and costs lives on the road
+- **Core message**: Regularly sleeping under 7 hours raises long-term cardiometabolic and mental-health risks — and drowsy driving causes tens of thousands of U.S. crashes every year.
+- **Content**:
+  - Claim badge: SETTLED EPIDEMIOLOGY & SAFETY DATA
+  - Left Zone — **Immediate Toll: U.S. Drowsy Driving (NHTSA, 2017)**:
+    - **~91,000** police-reported crashes
+    - **~50,000** people injured
+    - **795** lives lost
+    - Explicit Caveat: *NHTSA notes police-report figures alone underestimate the true scale of drowsy driving.*
+  - Right Zone — **Chronic <7 h Adult Risks (AASM/SRS 2015 & CDC)**:
+    - Type 2 diabetes & metabolic disruption
+    - Weight gain & obesity
+    - Hypertension (high blood pressure)
+    - Heart disease & stroke
+    - Depression
+    - Increased risk of death (all-cause mortality)
+  - Source line: Sources: NHTSA Drowsy Driving (2017); AASM & SRS Consensus Statement (2015); CDC About Sleep.
+- **Motion suggestion**: Reveal the immediate NHTSA road-safety monolith and its underestimation caveat first, then step in the chronic medical risk rows.
+- **Fact IDs**: F001, F011, F016
 
-#### Slide 09 - 咖啡因不给你能量,它只是挡住信号
+#### Slide 13 - Common Misconceptions Tested Against Lab Evidence
 
-- **Audience move**: 以为咖啡"提供能量" → 知道它只是挡住了报困的信号,而且挡得很久
-- **Relationships**: 咖啡因与腺苷受体之间是 contrast(拮抗关系);摄入时间与残余量之间是 order
-- **Composition**: 左上一个杯子挡住接收口的剪纸,右侧整幅衰减曲线;先讲两根轴,再落点
-- **Title**: 咖啡因不给你能量
-- **Core message**: 它拮抗腺苷受体,把"我困了"的信号挡在门外;半衰期约 5 小时,下午三点那杯,睡前还剩一小半
-- **Content**: 机制:咖啡因拮抗全部 4 种腺苷受体亚型,其中 A2a 与促觉醒关系最直接 · 半衰期:普通成年人体内约 5 小时 · 由此推算(算术,非实测):下午 15:00 摄入,20:00 还剩约一半,凌晨 01:00 还剩约四分之一 · 注意:半衰期因人而异,吸烟者可缩短约一半
-- **Images**: el_coffee_block.png
-- **Visualization**: 折线图 `caffeine-decay`,横轴=摄入后小时数 0/5/10/15/20,纵轴=体内剩余比例 100%/50%/25%/12.5%/6.25%,直接在点上标注百分比;Native-ready: caffeine-decay=yes
-- **Fact IDs**: F006
-- **Motion suggestion**: 先出两根轴与"每过 5 小时减半"的读法,再让曲线从左向右衰减
+- **Audience move**: Relying on comforting folklore ("I'll catch up Sunday" or "I only need 5 hours") -> seeing calmly why both intuition traps fail under controlled testing.
+- **Relationships**: Direct row-by-row contrast between two widely held beliefs, why each feels believable, and what controlled lab/genetic evidence actually demonstrates.
+- **Composition**: Dominant crisp white native semantic table (`p13-myths-evidence-table`, `ppt-master.semantic-table.v2`, 4 columns × 2 rich body rows with warm paper borders and color-coded status markers) anchored above a calm bottom synthesis slip ("Why the mistake is natural — and why biology doesn't bend to willpower").
+- **Title**: Two comforting sleep myths fail when tested in the lab
+- **Core message**: Controlled studies show weekend catch-up sleep fails to stop metabolic disruption, and true natural short sleepers rely on an exceedingly rare genetic mutation — not self-training.
+- **Content**:
+  - Claim badge: COMMON MISCONCEPTIONS VS. EVIDENCE
+  - Table (`p13-myths-evidence-table`):
+    - Columns: `Common Myth` | `Why It Feels True` | `What Controlled Evidence Shows` | `Source`
+    - Row 1: `"Weekend catch-up erases weekday sleep debt"` | Sleeping late on weekends briefly eases subjective fatigue | Under repeated weekday restriction + weekend recovery, weekend sleep **failed to prevent metabolic dysregulation** — muscle & liver insulin sensitivity ended **worse** than continuous short sleep | Depner et al., *Current Biology* (2019)
+    - Row 2: `"I trained myself to thrive on 5 hours"` | Caffeine and routine mask perceived drowsiness | Natural short sleepers (~6 h vs ~8 h) carry a **rare DEC2 point mutation (P384R)** that lifts inhibition on wake-promoting **orexin** — biologically real, but far too rare to train | UCSF / Fu Lab (2018)
+  - Bottom takeaway note: Feeling less sleepy after coffee or a Sunday lie-in does not mean metabolism or genetics have adapted.
+  - Source line: Sources: Depner et al., Current Biology (2019); UCSF News / Ying-Hui Fu Lab (2018).
+- **Visualization**: `p13-myths-evidence-table` (`table/comparison_matrix`, native semantic table `ppt-master.semantic-table.v2`).
+- **Native-ready**: `p13-myths-evidence-table=yes`
+- **Motion suggestion**: Present the myth-vs-evidence table cleanly, then reveal the bottom takeaway slip.
+- **Fact IDs**: F013, F014
 
-### Part 4: 我们怎么知道,以及还不知道什么
+#### Slide 14 - Edge of Knowledge: What Science Agrees On vs. What's Open
 
-#### Slide 10 - 到底该睡多久:一条随年龄下移的线
+- **Audience move**: Leaving with a blurred impression that every claim has equal certainty -> walking away with an explicit four-tier epistemic map distinguishing consensus, models, rarities, and debates.
+- **Relationships**: Ordered four-tier epistemic classification (`Settled Consensus` -> `Mainstream Model` -> `Rare Genetic Exception` -> `Active Debate`) mapping every major claim of the deck to its honest confidence level.
+- **Composition**: Full-width refined white paper sheet carrying the four-row native semantic table (`p14-certainty-map-table`, `ppt-master.semantic-table.v2`) with distinct color-coded Tier pills on column 1 (Sage Teal, Night Indigo, Solar Amber, Terracotta) and crisp plain-language interpretation rules in column 3.
+- **Title**: Knowing what science agrees on — and where certainty stops
+- **Core message**: Good science communication separates reliable public-health consensus from evolving biological models, rare genetic exceptions, and live experimental debates.
+- **Content**:
+  - Claim badge: EPISTEMIC MAP · FULL TALK SYNTHESIS
+  - Table (`p14-certainty-map-table`):
+    - Columns: `Certainty Tier` | `Claims in This Talk` | `How to Read & Use It`
+    - Row 1 — **Settled Consensus** | 7+ hr adult floor; age-scaled ranges; 4 stages & 90–110 min cycles; ~5-hr caffeine half-life; SCN–melatonin clock; drowsy-driving toll | Solid baseline for everyday sleep habits and public-health policy (AASM/SRS, NHLBI, CDC, StatPearls, NIGMS, NHTSA)
+    - Row 2 — **Mainstream Model** | Two-Process Model (S + C); adenosine as sleep-pressure mediator; sleep-driven systems memory consolidation | Best working explanatory frameworks — powerful maps, not complete single-molecule laws (Borbély 2016; Basheer 2004; Rasch & Born 2013)
+    - Row 3 — **Rare Exception** | `DEC2` (P384R) natural short sleepers averaging ~6 hrs/night via orexin disinhibition | Genuine genetic phenotype, yet far too rare to generalize into training advice (UCSF)
+    - Row 4 — **Active Debate** | Whether sleep accelerates or reduces brain metabolic waste clearance | Conflicting mouse results (*Science* 2013 vs *Nature Neuroscience* 2024) — keep an open mind pending further human research
+  - Source line: Sources: Synthesizes F001–F016 across NIH (NHLBI, NIGMS), CDC, NHTSA, AASM/SRS, StatPearls, UCSF & peer-reviewed journals.
+- **Visualization**: `p14-certainty-map-table` (`table/record_table`, native semantic table `ppt-master.semantic-table.v2`).
+- **Native-ready**: `p14-certainty-map-table=yes`
+- **Motion suggestion**: Fade cleanly into the certainty map without flashy distractions, letting the four epistemic tiers speak clearly.
+- **Fact IDs**: F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014, F015, F016
 
-- **Audience move**: 记得"8 小时"这个孤零零的数字 → 知道建议是分年龄的区间,并且知道它来自谁
-- **Relationships**: 六个年龄段与各自的建议时长之间是 link;各年龄段之间是 order(按年龄递增,时长递减)
-- **Composition**: 整页一组横向条,每条直接标注年龄段与小时区间;成人一条用主色强调
-- **Title**: 该睡多久,看你多大
-- **Core message**: 建议时长随年龄递减,成人落在 7–9 小时;这是机构给出的区间,不是某个人的实测
-- **Content**: 4–12 个月 12–16 小时 / 1–2 岁 11–14 小时 / 3–5 岁 10–13 小时 / 6–12 岁 9–12 小时 / 13–18 岁 8–10 小时 / 成人 7–9 小时 · 来源:美国国立心肺血液研究所(NHLBI)· 与前面的下限对照:成人 7 小时是共识下限,不是目标值
-- **Visualization**: 横向条形图 `sleep-by-age`,每条=一个年龄段的建议区间(起点=下限,终点=上限),直接在条上标注小时数;Native-ready: sleep-by-age=yes
-- **Fact IDs**: F002, F001
-- **Motion suggestion**: 六条从最长到最短依次伸出,成人那条最后出现并被强调
+#### Slide 15 - Closing Return: Tonight, a Third of Your Life Goes Back to Work
 
-#### Slide 11 - 我们怎么知道少睡有代价
-
-- **Audience move**: 觉得"缺觉有害"是一句劝诫 → 看到一个具体、可核查、有口径说明的数字
-- **Relationships**: 困倦驾驶事故数与其统计口径之间是 parent(口径限定数字的含义);这一证据与"普遍睡眠不足"之间是 link
-- **Composition**: 左侧一个大数字与一行口径说明,右侧方向盘与垂下的手;口径说明必须与数字同样醒目
-- **Title**: 代价是可以数出来的
-- **Core message**: 2017 年美国,困倦驾驶涉及约 91,000 起警方报告事故、约 50,000 人受伤、795 人死亡——而官方说这还是低估
-- **Content**: 大数字:795(2017 年美国困倦驾驶死亡人数)· 同一年:约 91,000 起警方报告事故,约 50,000 人受伤 · 口径必须同页写明:仅基于警方报告,NHTSA 本身说明这会低估真实规模 · 背景:2022 年美国各州成年人睡眠不足比例从 30%(佛蒙特)到 46%(夏威夷)不等
-- **Images**: el_wheel_nod.png
-- **Fact IDs**: F011, F003
-- **Motion suggestion**: 数字先到位,口径说明紧随其后出现,不让数字单独停留
-
-#### Slide 12 - 两句你大概说过的话
-
-- **Audience move**: 相信"周末能补回来"和"有人天生睡得少" → 知道前者被实验否定,后者是极罕见的基因特例
-- **Relationships**: 两个常见说法与各自的对照证据之间是 contrast;两行之间是 membership(同属"听起来合理但站不住"的一类)
-- **Composition**: 一张三列两行的小对照表:说法 / 实际 / 依据;上方一个被涂厚了周末两格的周历
-- **Title**: 两句你大概说过的话
-- **Core message**: 周末补觉没能挡住代谢紊乱;天生短睡者存在,但那是极罕见的基因特例,不是可以练成的能力
-- **Content**: 说法一"周末补回来就行"→ 实际:在"工作日不足+周末自由补觉"的反复模式下,补觉未能阻止代谢紊乱,补觉组的肌肉与肝脏胰岛素敏感性反而更差(Depner 等,2019)· 说法二"我天生只需要五小时"→ 实际:DEC2 基因点突变携带者平均每天睡约 6 小时,但极为罕见,且这是天生的,不是训练出来的(UCSF)· 周历对照(工作日薄、周末两格加厚)由原生 SVG 绘制,不用位图 · 一句不嘲笑的收束:这两个说法都很合理——它们只是刚好和证据相反
-- **Visualization**: 三列两行对照表 `myth-vs-evidence`,列=说法 / 实际 / 依据,表头用白话;Native-ready: myth-vs-evidence=yes
-- **Fact IDs**: F014, F013
-- **Motion suggestion**: 两行依次出现,每行先出"说法"再出"实际"
-
-#### Slide 13 - 还没定论的那一块
-
-- **Audience move**: 以为"睡觉是为了清洗大脑"已成定论 → 知道这正是当前争论的焦点,并且知道分歧在哪
-- **Relationships**: 2013 年与 2024 年两项研究之间是 contrast(结论方向相反);两者与"睡眠的核心功能"这一问题之间是 membership
-- **Composition**: 两张方向相反的纸并排居中,各自写一段结论;中间留出空白,不做裁决
-- **Title**: 这一块还在吵
-- **Core message**: "睡觉是为了洗脑子"这句流行说法,目前有两组方向相反的小鼠实验结果,尚无定论
-- **Content**: 2013 年《Science》:小鼠睡眠与麻醉期间皮层细胞间隙体积增加逾 60%(从约 14% 扩大到 23–24%),β-淀粉样蛋白清除速度约为清醒时的两倍 · 2024 年《Nature Neuroscience》:在小鼠中测得示踪分子的清除在睡眠与麻醉期间显著降低而非升高,作者称结果挑战了"睡眠的核心功能是清除废物"的观点 · 两者都是小鼠实验,不能直接写成人类结论 · 已确立的是另一件事:睡眠参与记忆的系统固化,慢波睡眠期间新近编码的表征被重新激活并逐步转移到新皮层
-- **Images**: el_two_papers_question.png
-- **Fact IDs**: F008, F009, F010
-- **Motion suggestion**: 两张纸左右同时进场,谁也不先于谁
-
-### Part 5: 所以今晚
-
-#### Slide 14 - 回到熬夜的第二天
-
-- **Audience move**: 记住了一堆机制 → 能把机制换算成今晚的一个具体动作
-- **Relationships**: 开头那个共享经验与现在的解释之间是 link(同一件事被重新解释);三条可执行的动作与各自对应的机制之间是 link
-- **Closing impact**: 收束(binding)=你熬掉的不是"时间",是被两股力量安排好的一段工作;今晚能做的最小一件事,是把最后一杯咖啡往前挪
-- **Composition**: 回到第二页那个窗与床的位置,画面不变,旁边多出三行由机制推出的动作
-- **Title**: 回到熬夜的第二天
-- **Core message**: 睡眠不是关机,而是一段被安排好的工作;知道是哪两股力量之后,能动的地方就变得很具体
-- **Content**: 那种迟钝有名字了:水位没降下去,潮汐还没到点 · 今晚可以做的三件事,每件都对应前面讲过的一个机制:把最后一杯咖啡提前到下午三点前(半衰期约 5 小时)/ 睡前把强光调暗(主时钟按光对时)/ 别指望周末还账(补觉未能阻止代谢紊乱)· 一句收束:睡眠是这一天里唯一一段你不参与、却决定明天的时间
-- **Images**: el_pillow_book.png
-- **Fact IDs**: F006, F012, F014
-- **Motion suggestion**: 窗与床先回到原位,三行动作依次出现
-
-#### Slide 15 - 想自己查下去
-
-- **Audience move**: 愿意相信这场讲解 → 拿到可以自己点开核查的入口
-- **Relationships**: 每条来源与它支撑的页面之间是 link;来源之间是 membership(同属可自行核查的公开材料)
-- **Composition**: 安静收尾:一列可点击的来源行,每行一句它回答了哪个问题;不做花哨版式
-- **Title**: 想自己查下去
-- **Core message**: 这场讲解里的每个数字都能点开核查,包括那条还在吵的
-- **Content**: 睡多久:AASM/SRS 2015 共识声明 https://aasm.org/aasm-and-srs-publish-new-sleep-duration-consensus-statement/ · 分年龄建议:NHLBI https://www.nhlbi.nih.gov/health/sleep/how-much-sleep · 睡眠阶段与周期:StatPearls https://www.ncbi.nlm.nih.gov/books/NBK526132/ · 咖啡因:StatPearls https://www.ncbi.nlm.nih.gov/books/NBK519490/ · 双过程模型:Borbély 等 2016 https://onlinelibrary.wiley.com/doi/abs/10.1111/jsr.12371 · 争议的两篇:Xie 等 2013 https://pmc.ncbi.nlm.nih.gov/articles/PMC3880190/ 与 Miao 等 2024 https://www.nature.com/articles/s41593-024-01638-y · 困倦驾驶:NHTSA https://www.nhtsa.gov/risky-driving/drowsy-driving
-- **Fact IDs**: F001, F002, F004, F005, F006, F008, F009, F011, F015
-- **Motion suggestion**: 来源行自上而下依次出现,节奏平缓
+- **Audience move**: Returning to the ordinary act of going to bed tonight -> seeing bedtime differently as two biological engines handing the brain over to structured work, with real sources to explore further.
+- **Relationships**: Return callback to Slide 01's night-to-dawn motif paired with three concrete takeaways and a quiet curated reading list ("Going Further").
+- **Composition**: Calm asymmetric closing canvas — left vertical cropped editorial window reusing `cover_sleep_night.jpg` (`adaptive`) anchoring the opening return; right generous warm ivory field carrying three clear takeaway slips (Consensus Floor, Both Engines, Honest Science) above a quiet horizontal **Going Further** source strip.
+- **Closing impact**: Binding takeaway — "Protect the 7+ hour adult floor, respect both biological engines (daylight timing + caffeine's 5-hour tail), and keep settled consensus distinct from active brain-clearance debates." Composition is a Reference.
+- **Title**: Tonight, a third of your life goes back to work
+- **Core message**: Sleep is not lost hours — it is an active two-engine biological cycle worth protecting, and a frontier worth watching with honest scientific curiosity.
+- **Content**:
+  - Kicker: RETURNING TO FAMILIAR GROUND
+  - Takeaway 1 (Sage Teal) — **Protect the 7+ Hour Floor**: Adult consensus (AASM/SRS, CDC) links 7+ regular hours to cardiovascular, metabolic, mental, and road safety.
+  - Takeaway 2 (Night Indigo & Solar Amber) — **Work With Both Engines**: Morning/daytime light anchors Process C (SCN & melatonin), while respecting caffeine's ~5-hour half-life stops hidden Process S debt.
+  - Takeaway 3 (Terracotta) — **Keep Consensus & Debate Apart**: Memory consolidation and two-process timing stand on strong foundations; brain waste clearance remains an active research frontier.
+  - Going Further (Real, Reachable Sources):
+    - NIH / NHLBI — *How Much Sleep Is Enough?* (`nhlbi.nih.gov`)
+    - NIH / NIGMS — *Circadian Rhythms Fact Sheet* (`nigms.nih.gov`)
+    - U.S. CDC — *Adults Sleep Facts & Stats* (`cdc.gov/sleep`) · NHTSA *Drowsy Driving* (`nhtsa.gov`)
+    - Primary Reviews — Borbély et al. (*J Sleep Res* 2016); Rasch & Born (*Physiol Rev* 2013); Xie (*Science* 2013) & Miao (*Nat Neurosci* 2024)
+- **Images**: `images/cover_sleep_night.jpg` (cropped left editorial window echoing Slide 01).
+- **Fact IDs**: F001, F002, F006, F012, F015
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: 每页讲稿承担页面刻意不写的深度:术语的第二层解释、数字的口径、类比失效的补充说明、以及到下一页的过渡句("现在我们有了水位,就可以问潮汐是什么")。事实只用 `sources/sleep_science_research.facts.json` 里的条目,讲稿不得引入页面上没有的新数字;小鼠实验在讲稿里也必须说明是小鼠。
-- **Total duration**: 约 25 分钟(每页 90–120 秒)
-- **Notes style**: 耐心的讲解口吻:先定义后使用,先类比后原理,预判听众会问的那一句并当场回答
-- **Presentation purpose**: 先解释、后说服:把睡眠讲成一个有结构、有功能的主动过程,并让听众重新掂量"少睡一点没关系"
+- **Filename**: match each SVG filename under `notes/` (`notes/total.md` split into per-slide `notes/NN_*.md` in Step 7.1)
+- **Content**: Grounded strictly in the final authored SVGs and F001–F016; no unverified claims or outside statistics; every technical term introduced conversationally after its plain-language intuition; explicit vocal signposting of schematic figures, analogy breaking points, U.S.-only data scopes, mouse-model boundaries, and police-report underestimation caveats.
+- **Total duration**: 15–18 minutes (~60–75 seconds per slide)
+- **Notes style**: Warm, patient, conversational public-science lecture — speaking directly to curious adults without jargon or condescension, bridging smoothly from slide to slide.
+- **Presentation purpose**: Explain why humans spend roughly a third of life asleep by walking from familiar daily experience through the two-process biological engine, overnight sleep architecture, memory consolidation vs. active brain-clearance debate, real-world safety/health stakes, and evidence-tested misconceptions.
