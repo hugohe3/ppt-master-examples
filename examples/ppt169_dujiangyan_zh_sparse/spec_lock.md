@@ -15,12 +15,12 @@
 ## mode
 - mode: custom
 - mode_references: instructional, narrative
-- mode_behavior: 按问题—机制拆解—机制合拢—制度—今天五段推进：以成都平原涝旱并存的矛盾开场，用三页并列拆解鱼嘴／飞沙堰／宝瓶口，再把三件放回同一张总图讲一次洪水中的动作顺序，最后由治水口诀与岁修制度过渡到今天的灌区数字收束开篇矛盾；每页标题写成一句可复述的机制判断。
+- mode_behavior: 按问题—机制拆解—机制合拢—制度—今天五段推进：以成都平原涝旱并存的地形矛盾开场，用三页并列拆解鱼嘴／飞沙堰／宝瓶口，再把三件放回同一张总图讲一次洪水中的三步工序，最后由治水口诀与岁修制度过渡到今天的灌区数据与世界遗产收束开篇矛盾；每页标题写成一句可复述的机制判断。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: blueprint, data-journalism
-- visual_style_behavior: 版面即图纸——深底上以单一线色的细线框、引线、尺寸括号与极淡底纹网格构成全部结构，几乎不用实心色块与圆角；原理页让示意图充当版式骨架、文字挂在引线端点，角落保留图纸标题栏；数据页改用多栏栅格、发丝分隔线、等宽数字、超大英雄数字与页脚来源行，图表横跨主栏充当版面脊柱；全卷只有一个暖色重点色用来标注当前正在讲的那一件。
+- visual_style_behavior: 版面即施工图纸——深色水工蓝图纸底叠加极淡正交网格，全部结构以单一蓝图青线色的细线框、引线、尺寸括号、工程箭头与切角图签板构成，零投影、2 px 工程倒角；原理页让示意图充当骨架、文字沿引线与切角铭牌组织，底栏保留图纸标题块；数据页改用多栏栅格、发丝分隔线、等宽数字、超大英雄数字与原生图表/表格；全卷仅用单一暖琥珀色标注当前讲解子系统或关键数值，洪水/外江对照项用淡青绿色区分。
 
 ## colors
 - background: #0B1B2E
@@ -29,6 +29,7 @@
 - accent: #E8A33D
 - secondary_accent: #7FD1C3
 - body_text: #D6E4F0
+- heading_text: #EAF3FB
 - secondary_text: #93AEC8
 - divider: #1E3A57
 - surface: #16314C
@@ -55,7 +56,7 @@
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: tabler-outline/droplet, tabler-outline/mountain, tabler-outline/arrows-split, tabler-outline/ripple, tabler-outline/ruler-measure, tabler-outline/calendar-repeat, tabler-outline/award, tabler-outline/wheat, tabler-outline/alert-triangle, tabler-outline/chart-line, tabler-outline/map-pin, tabler-outline/topology-star, tabler-outline/wave-sine, tabler-outline/history
+- inventory: tabler-outline/droplet, tabler-outline/mountain, tabler-outline/arrows-split, tabler-outline/ripple, tabler-outline/ruler-measure, tabler-outline/calendar-repeat, tabler-outline/award, tabler-outline/wheat, tabler-outline/alert-triangle, tabler-outline/chart-line, tabler-outline/map-pin, tabler-outline/topology-star, tabler-outline/wave-sine, tabler-outline/history, tabler-outline/external-link, tabler-outline/hand-click
 
 ## images
 - p01: images/dujiangyan_weir_aerial.jpg | source=web | crop=adaptive
@@ -65,7 +66,7 @@
 - P01: anchor
 - P02: anchor
 - P03: dense
-- P04: breathing
+- P04: dense
 - P05: dense
 - P06: dense
 - P07: dense
@@ -78,6 +79,7 @@
 - P14: anchor
 
 ## page_visualizations
+- P04: table/record_table
 - P05: chart/stacked_bar_chart
 - P11: chart/line_chart
 - P12: table/record_table

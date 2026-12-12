@@ -15,12 +15,12 @@
 ## mode
 - mode: custom
 - mode_references: briefing, pyramid
-- mode_behavior: 每个部分的首页先给一句可引用的判断句,部分内各页按等权可扫读方式铺事实与口径,标题写判断不写话题词,结尾把四个部分的判断收束为双方可共同使用的议题。
+- mode_behavior: 每个部分的首页先给一句可引用的判断句,部分内各页按等权可扫读方式铺事实与口径,标题写判断不写话题词,结尾把四个部分的判断收束为双方可共同使用的议题与公开出处。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: data-journalism, swiss-minimal, editorial
-- visual_style_behavior: 12 栏硬栅格与大留白承载同页双语,中文主行在上、英文副行在下并以更小字号、次级文字色与细线左缘标记为副层;多栏证据密度、微型图注与常驻来源条来自数据新闻版面,中文衬线标题与拉丁衬线副标题构成层级互文,圆角为零、装饰近零,分层只靠栅格与细规则线。
+- visual_style_behavior: 12 栏硬栅格与清晰留白承载同页双语,中文主行在上、英文副行在下并以更小字号与石板灰次级文字色紧贴中文行下缘;多栏证据密度、原生图表/表格、微型图注与常驻来源条来自数据新闻版面,中文衬线标题与拉丁衬线副标题构成层级互文,普通容器圆角为零、全卷零阴影,以栅格、细规则线与精准克制的 Office 原生几何轮廓承载层级与关系。
 
 ## colors
 - background: #FFFFFF
@@ -47,6 +47,7 @@
 - en_title_family: Cambria
 - en_body_family: Cambria
 - display_family: SimSun
+- kpi_family: Cambria
 - body: 22
 - title: 40
 - subtitle: 28
@@ -54,12 +55,13 @@
 - annotation: 17
 - footnote: 14
 - display: 64
+- kpi: 48
 - en_title: 24
 - en_body: 18
 
 ## icons
 - library: chunk-filled
-- inventory: icons/chunk-filled/ship.svg, icons/chunk-filled/factory.svg, icons/chunk-filled/truck.svg, icons/chunk-filled/plug.svg, icons/chunk-filled/globe.svg, icons/chunk-filled/map-pin.svg, icons/chunk-filled/chart-bar.svg, icons/chunk-filled/chart-line.svg, icons/chunk-filled/table.svg, icons/chunk-filled/percent.svg, icons/chunk-filled/shield-check.svg, icons/chunk-filled/circle-exclamation.svg, icons/chunk-filled/circle-checkmark.svg, icons/chunk-filled/calendar.svg, icons/chunk-filled/coin.svg, icons/chunk-filled/building.svg, icons/chunk-filled/target.svg, icons/chunk-filled/arrow-trend-up.svg
+- inventory: icons/chunk-filled/ship.svg, icons/chunk-filled/factory.svg, icons/chunk-filled/truck.svg, icons/chunk-filled/plug.svg, icons/chunk-filled/globe.svg, icons/chunk-filled/map-pin.svg, icons/chunk-filled/chart-bar.svg, icons/chunk-filled/chart-line.svg, icons/chunk-filled/table.svg, icons/chunk-filled/percent.svg, icons/chunk-filled/shield-check.svg, icons/chunk-filled/circle-exclamation.svg, icons/chunk-filled/circle-checkmark.svg, icons/chunk-filled/calendar.svg, icons/chunk-filled/coin.svg, icons/chunk-filled/building.svg, icons/chunk-filled/target.svg, icons/chunk-filled/arrow-trend-up.svg, icons/chunk-filled/link.svg, icons/chunk-filled/arrow-up-right-from-square.svg
 
 ## images
 - p01: images/cover_port_roro.jpg | source=ai | crop=adaptive
@@ -69,9 +71,11 @@
 ## page_visualizations
 - P04: chart/donut_chart
 - P05: chart/column_chart
+- P06: table/comparison_matrix
 - P07: chart/horizontal_bar_chart
 - P08: table/metric_table
 - P10: table/record_table
+- P12: chart/horizontal_bar_chart
 
 ## page_rhythm
 - P01: anchor
@@ -79,7 +83,7 @@
 - P03: breathing
 - P04: dense
 - P05: dense
-- P06: breathing
+- P06: dense
 - P07: dense
 - P08: dense
 - P09: breathing

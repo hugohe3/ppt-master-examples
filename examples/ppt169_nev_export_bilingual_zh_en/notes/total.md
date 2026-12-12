@@ -1,117 +1,117 @@
 # 01_cover
 
-这份简报只讲一件事:2025 年中国新能源汽车出口翻了一倍,但真正值得两边同事一起讨论的,是增长方式已经变了。全部数据来自公开发布来源,以中国汽车工业协会口径为主,乘联分会口径在同一页并列标注,每页底部都写明机构与年份,方便会后各自引用核对。今天大约三十分钟,四个部分。
+各位同事、各位海外合作伙伴，欢迎来到本期关于 2025 年中国新能源汽车出海的公开数据双语简报。这份材料全部基于中国汽车工业协会、乘联分会、欧盟委员会及美国贸易代表办公室在 2024 至 2026 年间的公开发布数据，全卷采用中汽协口径作为主基准，并在差异处并列标注乘联分会口径。今天我们最希望对齐的核心判断只有一句话：2025 年中国新能源汽车出口实现了翻倍，但真正决定未来走向的，已经不再是单纯卖出多少辆整车，而是出海增长方式本身发生了结构切换。
 
-This briefing makes one point: China's NEV exports doubled in 2025, but what matters for both sides is that the growth model itself has changed. Every figure comes from public sources, CAAM first, with CPCA shown alongside on the same page, and each page footer names the institution and the year so you can cite it afterwards. About thirty minutes, four parts.
+Welcome to this bilingual public-data briefing on China's 2025 new energy vehicle exports. Every figure in this deck is grounded in public disclosures from CAAM, CPCA, the European Commission, and USTR between 2024 and 2026, with CAAM serving as our primary statistical calibre and CPCA labelled alongside wherever scopes diverge. Our core thesis is straightforward: China's NEV exports doubled in 2025, yet the decisive shift is no longer headline volume alone, but a structural transition in how overseas growth is built.
 
 ---
 
 # 02_agenda
 
-四个部分依次回答四个问题:第一部分先把规模和口径说清楚,出口了多少、按谁的口径;第二部分讲卖到哪里、谁在卖;第三部分解释为什么开始在当地造车;第四部分是规则怎么变、2026 年怎么看。部分顺序就是论证顺序,如果只关心某一段,可以直接跳到那一部分。
+整场简报分为四个递进部分，总计十五页，依次回答四个双方都关心的问题。第一部分聚焦规模与口径，讲清楚 2025 年到底出口了多少辆、为什么不同机构报出的数字不一样；第二部分进入市场与企业，拆解目的国首位易主和头部车企的量速分化；第三部分转向本地化，说明为什么车企开始在海外建厂并铺设补能售后网络；第四部分落脚壁垒与展望，对照欧美两道关税墙、2026 年价格承诺谈判进展以及面向 2026 与 2030 年的共同议题。
 
-The four parts answer four questions in order: how much was exported and on whose count; where the cars went and who shipped them; why plants are replacing shipments; and how the rules are changing into 2026. The order of the parts is the order of the argument, so feel free to jump to the part you care about.
+The briefing follows a four-part progression across fifteen slides, answering four shared questions in sequence. Part 1 establishes scale and statistical calibres so both sides read the 2025 numbers from the same baseline. Part 2 examines destination markets and the leading exporters, contrasting volume leadership with growth momentum. Part 3 explains why Chinese automakers are shifting from shipping finished vehicles to local manufacturing and charging networks. Part 4 maps the EU and US tariff walls, the 2026 price-undertaking framework, and our shared agenda for 2026 and beyond.
 
 ---
 
 # 03_calibres
 
-在看任何数字之前,先讲口径,否则两边引用的数据永远对不上。中国汽车工业协会的口径是 2025 年新能源汽车出口 261.5 万辆,这是本简报的主口径;乘联分会同一年给出的是 343 万辆,统计范围更宽。两个数字都对,差别在统计范围,所以我们既不相加也不折中,而是在需要时并列标注。本页的口径对照是编者按调研来源整理的,不是任何一家机构的原文表述。
+在展开任何一张图表之前，我们先统一数据口径，避免双方在讨论时各执一词。本页由编者按公开调研来源整理：同样指向 2025 年中国新能源汽车出口，中国汽车工业协会公布的数字是 261.5 万辆、同比增长 103.7%，聚焦汽车企业新能源整车出口，将作为本简报贯穿全卷的主口径；乘联分会崔东树口径同期报出 343 万辆、同比增长 70%，统计范围更宽，覆盖更广的新能源与混动类别，本简报并列标注而不做相加或折中。此外，后面谈到的出口目的国排名以及 2025 年降至 1.6 万美元的出口均价，均采用乘联分会整车统计，包含燃油车。全卷每一页底部都会常驻机构名称与发布年份，确保每一组数字都可以追溯核验。
 
-Before any number, a word on calibres, otherwise the two sides will never quote the same figure. CAAM puts 2025 NEV exports at 2.615 million units, and that is the primary calibre here. CPCA gives 3.43 million for the same year on a wider definition. Both are correct; the difference is scope, so we never add them together or average them. This comparison is our own reading of the sources, not a quotation from either institution.
+Before looking at a single chart, let us align on statistical calibres so both sides speak from one factual baseline. As compiled from public releases, two widely cited numbers describe China's 2025 NEV exports: CAAM reports 2.615 million units, up 103.7 percent year over year, which serves as our primary calibre throughout this briefing; CPCA reports 3.43 million units, up 70 percent, under a broader scope covering wider NEV and hybrid categories, which we show alongside rather than averaging or combining. Meanwhile, destination-country rankings and the average export price of 16,000 US dollars come from CPCA's all-vehicle statistics, which include internal-combustion models. Every slide footer pins the institution and publication year for traceability.
 
 ---
 
 # 04_volumes
 
-2025 年中国汽车出口总量 709.8 万辆,同比增长 21.1%。拆开看,新能源汽车 261.5 万辆,同比增长 103.7%,几乎正好翻了一倍;传统燃料汽车 448.3 万辆,同比下降 2%。也就是说,这一年的增量全部来自新能源,燃油车已经在收缩。按这两个数计算,新能源约占出口总量的 36.8%,这个百分比是我们自己算的,不是来源里的原始数字。
+回到中汽协 2026 年 1 月发布的 2025 年主口径总量数据。2025 年中国汽车出口总量达到 709.8 万辆，同比增长 21.1%。拆开结构就能一眼看清增长动力所在：新能源汽车出口 261.5 万辆，同比大增 103.7%，在总出口中的占比升至约 36.8%；而传统燃料汽车出口 448.3 万辆，同比反而小幅下降 2%，占总量的 63.2%。换句话说，传统燃油车出口已经进入存量微降阶段，2025 年中国汽车出口的全部净增量都来自新能源汽车。
 
-Total vehicle exports reached 7.098 million units in 2025, up 21.1 percent. Within that, NEVs were 2.615 million, up 103.7 percent — almost exactly double — while conventional vehicles fell 2 percent to 4.483 million. All of the growth came from NEVs; the combustion side is already shrinking. From those two figures NEVs are about 36.8 percent of exports, and that share is our calculation rather than a number taken from the source.
+Under CAAM's January 2026 release, China's total vehicle exports reached 7.098 million units in 2025, an increase of 21.1 percent year over year. Splitting the mix reveals the sole growth engine immediately: new energy vehicle exports surged 103.7 percent to 2.615 million units, representing roughly 36.8 percent of total shipments, while traditional internal-combustion vehicle exports edged down 2 percent to 4.483 million units, or 63.2 percent of the total. In short, conventional fuel exports slightly contracted, meaning all net export growth in 2025 came from NEVs.
 
 ---
 
 # 05_four_year_step
 
-把四年放在一起看,增长不是匀速的,而是两级台阶。2022 年 67.9 万辆,2023 年 120.3 万辆,到 2024 年只有 128.4 万辆,几乎走平,增幅大约 6.7%;2025 年直接跳到 261.5 万辆。所以用平均增速去推 2026 年是危险的,这条曲线的形状本身就说明它受政策和产能节奏影响很大。
+把时间轴拉长到四年，就能发现增长并不是一条平稳直线，而是清晰的两级台阶。依据中国汽车工业协会 2023 至 2026 年发布以及国家发改委引述的 2022 年数据，中国新能源汽车出口在 2022 年为 67.9 万辆，2023 年跃升至 120.3 万辆，但 2024 年仅微增至 128.4 万辆，全年增幅约 6.7%，几乎走平。真正的第二级台阶出现在 2025 年，规模直接翻倍跨过 261.5 万辆。这意味着我们在研判 2026 年走势时，不能把 2025 年的翻倍增速简单线性外推，而要看清这一跃升背后的结构变化。
 
-Seen across four years the growth is not steady, it comes in two steps. From 679,000 units in 2022 to 1.203 million in 2023, then almost flat at 1.284 million in 2024, a rise of only about 7 percent, and then a jump to 2.615 million in 2025. Extrapolating from an average growth rate would be misleading; the shape of this line shows how strongly policy and capacity timing drive it.
+Zooming out across four years shows that expansion has not been linear, but unfolded in two distinct steps. Using CAAM's 2023 to 2026 releases and the NDRC-cited 2022 figure, China's NEV exports climbed from 679,000 units in 2022 to 1.203 million in 2023, then plateaued at 1.284 million in 2024—a modest gain of roughly 6.7 percent. The second step arrived in 2025, when volume doubled by 103.7 percent to 2.615 million units. Recognizing this step-change pattern cautions against extrapolating 2025's doubling rate mechanically into 2026.
 
 ---
 
 # 06_two_calibres
 
-这一页把两个口径放在一起。中汽协 261.5 万辆,统计的是新能源整车出口;乘联分会 343 万辆,范围更宽,增速口径也不同,是同比增长 70%。两者不是矛盾,是范围不同,所以引用时一定要带机构名。还有一个值得注意的方向性事实:同期整车出口均价从 2024 年的 1.8 万美元降到 1.6 万美元,量在增、单价在降,这对海外经销商的定价和库存策略是直接相关的。
+把中汽协的 261.5 万辆和乘联分会的 343 万辆放在同一张维度表里，两者之间 81.5 万辆的差距就不再神秘。差异完全源于统计覆盖边界：中汽协统计车企新能源整车出口，2025 年同比增幅 103.7%；乘联分会口径涵盖范围更宽，包含更广的新能源及混动类别，同比增幅 70%。双方在内部汇报或对外合作中，只需记住一条纪律——引用任何数字都必须带上机构名，绝不将两套口径混算。同时还要留意乘联分会披露的价格侧面：2025 年中国汽车整车出口均价从 2024 年的 1.8 万美元降至 1.6 万美元，呈现出明显的量增价减特征，说明中低价位车型贡献了主要增量。
 
-This page puts the two calibres side by side. CAAM counts 2.615 million NEVs; CPCA counts 3.43 million on a wider definition, with growth of 70 percent on its own basis. They do not contradict each other, they measure different things, so always cite the institution. One more directional fact matters: the average export price fell from eighteen thousand US dollars in 2024 to sixteen thousand in 2025. More units at a lower unit price bears directly on pricing and inventory decisions overseas.
+Placing CAAM's 2.615 million units beside CPCA's 3.43 million units clarifies the 815,000-unit gap immediately: it reflects statistical scope rather than conflicting data. CAAM tracks OEM new energy vehicle CBU exports, up 103.7 percent, whereas CPCA captures a wider set of electrified and hybrid classifications, up 70 percent. The operational rule for both teams is simple: always attach the institution name when citing a figure, and never merge the two series. Equally important is the pricing context from CPCA: average vehicle export value dropped from 18,000 US dollars in 2024 to 16,000 dollars in 2025, showing that more affordable models drove much of the volume surge.
 
 ---
 
 # 07_destinations
 
-出口地图在 2025 年发生了位置变化。墨西哥以 62.52 万辆首次超过俄罗斯,成为中国汽车出口第一大目的国;俄罗斯 58.27 万辆,阿联酋 57.2 万辆。前三名之间的差距不到 6 万辆,谁排第一并不稳定,更重要的是三个市场分属北美、独联体和中东三个完全不同的准入环境。第四到第六位是英国、巴西和沙特,本简报没有拿到可核对的确切数值,所以没有画进图里。提醒一下,这一页是乘联分会的整车出口统计,包含燃油车。
+进入第二部分市场与企业，首先看出口目的地的版图换位。根据乘联分会崔东树 2026 年 1 月发布的整车出口统计，请注意这一口径包含燃油车，2025 年墨西哥以 62.52 万辆首次超过俄罗斯，跃居中国汽车出口第一大目的国。俄罗斯以 58.27 万辆退居第二，阿联酋以 57.2 万辆位列第三，前三名分别落在北美、独联体和中东三大板块，彼此差距不到 6 万辆，格局非常胶着。第四至第六位依次是英国、巴西和沙特，由于本次调研来源未提供确切数值，页面不作图形绘制，只作文字标明。
 
-The export map shifted in 2025. Mexico took first place for the first time with 625,200 units, ahead of Russia at 582,700 and the UAE at 572,000. The top three are within sixty thousand units of each other, so the ranking is not stable; what matters more is that the three sit in three completely different access regimes — North America, the CIS and the Middle East. Fourth to sixth are the UK, Brazil and Saudi Arabia, but we have no verified figures for them, so they are not charted. Note this page counts all vehicles, combustion included.
+Turning to Part 2 on markets and players, the global destination map shifted decisively in 2025. According to Cui Dongshu at CPCA in January 2026—noting that this ranking covers all exported vehicles including internal-combustion models—Mexico overtook Russia for the first time to become China's top auto export destination at 625,200 units. Russia ranked second at 582,700 units and the United Arab Emirates third at 572,000 units, placing North America, the CIS, and the Middle East within 60,000 units of one another. The United Kingdom, Brazil, and Saudi Arabia followed in fourth through sixth place; since exact volumes were not cited in our verified sources, we note them without charting.
 
 ---
 
 # 08_exporters
 
-出口量第一和增速第一不是同一家,这一点对合作方判断对手很关键。奇瑞以 134.4 万辆继续保持中国车企出口第一,同比增长 17.4%,集团总销量 280.6 万辆;上汽出口 107.1 万辆;比亚迪海外销量 104.96 万辆,同比增长 145%,首次突破百万辆。长安 63.7 万辆,长城 50.6 万辆,增速都在两位数以内。补充三个事实:上汽 MG 品牌在欧洲卖了 30 万辆以上,同比接近 30%;比亚迪的出口约占它自己总销量的 23%;上汽通用五菱出口 26.7 万辆,同比增长 128.6%。
+再看是谁在把这些车卖向海外。2025 年企业格局呈现出清晰的双龙头分化：出口总量第一与增速第一并不是同一家。按各企业 2026 年 1 月公开披露的数据，奇瑞以 134.4 万辆继续蝉联出口第一，同比增长 17.4%，集团总销量 280.6 万辆；上汽以 107.1 万辆位居第二，集团总销量 450.7 万辆，其中 MG 品牌在欧洲销售 30 万辆以上，同比增速接近 30%；比亚迪海外销量达到 104.96 万辆，以高达 145% 的增速首次跨过百万辆门槛，占其 460.2 万辆集团总销量的约 23%。其后长安海外销量 63.7 万辆、增长 18.9%，长城海外销量 50.6 万辆、增长 11.7%；另据行业盘点，上汽通用五菱出口 26.7 万辆、同比大增 128.6%。
 
-The largest exporter and the fastest-growing one are not the same company, which matters when you assess a counterpart. Chery remains first at 1.344 million units, up 17.4 percent, on group sales of 2.806 million. SAIC exported 1.071 million. BYD sold 1.0496 million abroad, up 145 percent, passing one million for the first time. Changan and Great Wall grew in the teens, at 637,000 and 506,000. Three additions: MG sold over 300,000 in Europe, up nearly 30 percent; exports are about 23 percent of BYD's own sales; and SGMW exported 267,000, up 128.6 percent.
+Looking at the leading automakers in 2025, scale leadership and growth momentum belong to different players. Based on January 2026 company disclosures, Chery retained the top export spot at 1.344 million vehicles, up 17.4 percent, out of 2.806 million group sales. SAIC ranked second at 1.071 million exports out of 4.507 million group sales, anchored by over 300,000 MG deliveries in Europe, up nearly 30 percent. BYD recorded the fastest surge at 145 percent to reach 1.0496 million overseas sales—roughly 23 percent of its 4.602 million group total. Changan and Great Wall Motor followed at 637,000 units, up 18.9 percent, and 506,000 units, up 11.7 percent, respectively, while SAIC-GM-Wuling added 267,000 exports, up 128.6 percent.
 
 ---
 
 # 09_localization
 
-第三部分是本简报最想传达的判断。建厂常被理解为规模扩张,但从这几年的公开动作看,它同时回答三个问题。第一步出口整车,受关税和运输成本直接约束;第二步在当地生产,在欧洲是直接对冲关税并满足当地对投资的要求,在东南亚和拉美更多是服务本地与区域市场;第三步是当地网络,充电和售后决定复购,也决定品牌能不能留下来。这个三步框架是我们按调研事实整理的读法,不是某一家机构的原话。结论是,2026 年的增量更多来自海外产能,而不是整车出口。
+进入第三部分本地化。这一页的三步演进框架是编者根据调研事实整理出的分析脉络。中国车企密集赴海外建厂，并非简单的规模扩张动作，而是在同时回答关税、交付和服务三个现实问题。第一步纯整车出口直接暴露在进口关税与海运成本约束之下；第二步转向当地生产，在东南亚与拉美服务本地及区域需求，在欧洲则直接对冲反补贴关税并满足本地投资诉求；第三步进一步补齐当地充电与售后网络，这决定了用户复购与品牌口碑。由此得出我们面向合作方的核心判断：2026 年的海外增量将更多来自海外本地产能，而不是继续依赖单一的整车海运出口。
 
-Part three carries the judgement this briefing wants to leave you with. Building plants is usually read as expansion, but the public record of the past few years shows it answering three questions at once. Shipping finished cars is directly exposed to tariffs and freight. Producing locally hedges tariffs and meets investment expectations in Europe, while in Southeast Asia and Latin America it mainly serves local and regional demand. Local networks come third: charging and after-sales decide repeat purchase, and therefore whether a brand stays. This three-step framework is our reading of the sourced facts, not a quotation. The conclusion is that the 2026 increment comes more from overseas capacity than from shipments.
+Part 3 examines localization through a three-step framework compiled from our sourced facts. Building factories abroad is not mere expansion; it simultaneously answers tariffs, delivery lead times, and after-sales service. Stage one, shipping finished vehicles, leaves automakers directly exposed to tariffs and ocean freight costs. Stage two, building locally, serves regional demand in Southeast Asia and Latin America while directly hedging tariffs and meeting local investment expectations in Europe. Stage three, building local charging and service networks, secures repeat purchases despite heavier capital intensity. Consequently, incremental overseas growth in 2026 will come increasingly from overseas manufacturing capacity rather than pure finished-vehicle exports.
 
 ---
 
 # 10_overseas_plants
 
-四个已经落地的基地说明了这两种目的。泰国罗勇府工厂 2024 年 7 月 4 日竣工投产,年产能约 15 万辆,同一天下线了比亚迪第 800 万辆新能源汽车。巴西卡马萨里基地 2025 年 7 月 1 日首车下线,规划产能 15 万辆,投资 55 亿雷亚尔,约合 71 亿元人民币,预计带来 2 万个就业岗位。匈牙利塞格德工厂投资 40 亿欧元,约合 350 亿元人民币,最大年产能 30 万辆,初期约 15 万辆,2026 年第一季度试生产、第二季度量产。西班牙巴塞罗那自贸区的合资工厂 2024 年 11 月 23 日投产首款车型,有望带来 1250 个当地岗位。泰国和巴西偏向服务本地市场,匈牙利和西班牙则明显是对冲关税。
+本地化已经不是纸面规划，四个代表性海外基地给出了清晰的时间表与投入量级。在服务本地市场的方向上，据新华网和比亚迪官网披露，比亚迪泰国罗勇府工厂已于 2024 年 7 月 4 日竣工投产，年产能约 15 万辆，同日下线比亚迪第 800 万辆新能源汽车；巴西卡马萨里基地于 2025 年 7 月 1 日迎来首车下线，规划产能 15 万辆，投资 55 亿雷亚尔、折合约 71 亿元人民币，预计带动 2 万个就业岗位。在直接对冲欧洲关税的方向上，比亚迪匈牙利塞格德工厂投资 40 亿欧元、约 350 亿元人民币，最大年产能 30 万辆、初期约 15 万辆，计划 2026 年一季度试生产、二季度量产首款车型 Dolphin Surf；奇瑞与西班牙埃布罗公司在巴塞罗那自贸区的合资工厂已于 2024 年 11 月 23 日投产首款 SUV S700，有望带来 1250 个当地就业岗位。
 
-Four bases already on the ground show both purposes. Rayong in Thailand came on stream on 4 July 2024 with capacity of about 150,000 units a year, the same day BYD's eight-millionth NEV came off the line. Camaçari in Brazil produced its first car on 1 July 2025, planned at 150,000 units, on an investment of 5.5 billion reais, roughly 7.1 billion yuan, with an expected twenty thousand jobs. Szeged in Hungary carries a 4 billion euro investment, about 35 billion yuan, a peak capacity of 300,000 units and about 150,000 initially, with trial production in the first quarter of 2026 and volume production in the second. The joint-venture plant in the Barcelona free zone started its first model on 23 November 2024 and is expected to bring 1,250 local jobs. Thailand and Brazil lean towards serving local demand; Hungary and Spain are clearly about tariffs.
+Localization is already concrete on the ground across four landmark plants. To serve regional markets, BYD's Rayong plant in Thailand began production on July 4, 2024 with roughly 150,000 units of annual capacity, rolling off BYD's eight-millionth NEV the same day, according to Xinhua. In Brazil, BYD's Camaçari site produced its first vehicle on July 1, 2025, backed by 5.5 billion reais—about 7.1 billion yuan—in investment for 150,000 units of planned capacity and an expected 20,000 jobs. To hedge European duties directly, BYD's Szeged factory in Hungary represents a 4-billion-euro investment with up to 300,000 units of peak capacity and roughly 150,000 initially, targeting Q1 2026 trial runs and Q2 mass production of the Dolphin Surf, while the Chery–Ebro joint venture in Barcelona began producing the SUV S700 on November 23, 2024, supporting an estimated 1,250 local jobs.
 
 ---
 
 # 11_charging_network
 
-卖出去只是开始。公开披露的计划是,自 2026 年 3 月到 2027 年 3 月底在海外建成 6000 座闪充站,其中欧洲 3000 座、美洲 2000 座、亚太 1000 座,这是比亚迪集团品牌及公关处总经理李云飞 2026 年 7 月给出的数字。量级很清楚,但推进通常慢于计划,原因也很具体:充电难和维修难要同时靠售后服务中心、零件仓库和充换电设施解决,基础设施投入大、回报周期长,再加上用地审批和跨行业协作,进度往往不及预期。对合作伙伴来说,这一段恰恰是可以共同出力的地方。
+把车造出来、卖出去之后，真正的考验才刚刚开始。据澎湃新闻 2026 年 7 月引述比亚迪集团品牌及公关处总经理李云飞的披露，比亚迪计划在 2026 年 3 月至 2027 年 3 月底之间，在海外建成 6000 座闪充站，区域拆分非常明确：欧洲 3000 座占一半，美洲 2000 座，亚太 1000 座。但与此同时，行业报道也反复提醒落地侧的现实约束：海外用户普遍面临充电难和维修难，车企必须同步建设售后服务中心、零件仓库与充换电设施；这类重资产基础设施投入大、回报周期长，加上各国用地审批流程与跨行业电网协作，使得实际推进节奏常常慢于计划预期。
 
-Selling the car is only the start. The disclosed plan is six thousand overseas fast-charging sites between March 2026 and the end of March 2027 — three thousand in Europe, two thousand in the Americas, one thousand in Asia-Pacific — a figure given by BYD's brand and public relations head Li Yunfei in July 2026. The scale is clear, but build-out usually runs behind plan for concrete reasons: charging and repair gaps have to be closed together through service centres, parts warehouses and charging sites; the capital outlay is heavy and payback slow; and land permits and cross-industry coordination add delay. For partners, this is exactly where joint effort pays.
+Once vehicles are built and delivered, sustaining ownership experience becomes the decisive hurdle. As reported by The Paper in July 2026 citing BYD spokesperson Li Yunfei, BYD plans to construct 6,000 overseas fast-charging stations between March 2026 and the end of March 2027, split clearly across Europe with 3,000 sites, the Americas with 2,000, and Asia-Pacific with 1,000. Yet industry reporting from October 2025 underscores why rollout lags headlines: resolving charging and repair friction demands after-sales service centers, spare-parts warehouses, and power infrastructure, where heavy upfront capital, long payback horizons, land-use permits, and cross-sector coordination frequently slow execution.
 
 ---
 
 # 12_tariff_walls
 
-第四部分讲规则。两道墙的性质完全不同。欧盟自 2024 年 10 月 31 日起征收确定性反补贴税,按企业分级:特斯拉 7.8%,比亚迪 17%,吉利 18.8%,配合调查但未被抽样的企业加权平均 20.3%,上汽 35.3%。关键是这笔税叠加在原有 10% 的汽车进口关税之上,所以综合税负最高可达 45.3%。美国是另一种做法:301 条款下,中国产电动汽车关税自 2024 年 9 月 27 日起统一提高到 100%,同一批还包括光伏电池 50%、动力电池与关键矿产 25%,发布机构是美国贸易代表办公室。分级税率意味着不同企业的欧洲策略会不一样,一刀切则基本关闭了整车路径。
+进入第四部分壁垒与展望，先用同一把尺子对比欧美两道截然不同的关税墙。横条图按综合税率从高到低排列：美国贸易代表办公室 USTR 依据 301 条款，自 2024 年 9 月 27 日起对中国产电动汽车实施一刀切的 100% 关税，同批还对光伏电池征收 50%、对动力电池与关键矿产征收 25%。相比之下，欧盟自 2024 年 10 月 31 日起按企业分层加征确定性反补贴税，且全部叠加在原本 10% 的汽车进口基准关税之上——个别附加税率分别为特斯拉 7.8%、比亚迪 17.0%、吉利 18.8%、配合调查未抽样企业加权平均 20.3%、上汽 35.3%，叠加后的综合税负从 17.8% 一直攀升至上汽最高的 45.3%。正是这道分级税墙，直接推动了前面看到的欧洲本地建厂布局。
 
-Part four is about rules, and the two walls are different in kind. The EU has charged definitive countervailing duties since 31 October 2024, tiered by producer: Tesla 7.8 percent, BYD 17, Geely 18.8, a 20.3 percent weighted average for cooperating but unsampled producers, and SAIC 35.3. Crucially these sit on top of the existing 10 percent car import duty, so the combined burden reaches 45.3 percent. The United States took the other route: under Section 301 the tariff on Chinese EVs rose to a flat 100 percent on 27 September 2024, in a package that also raised solar cells to 50 percent and EV batteries and key minerals to 25, announced by the US Trade Representative. Tiered rates mean each company's European strategy differs; a flat rate closes the shipment route almost entirely.
+Part 4 turns to trade barriers and the 2026 outlook, comparing the EU and US tariff walls on one combined scale. Under USTR's Section 301 measures effective September 27, 2024, the United States imposes a flat 100 percent tariff on Chinese electric vehicles, alongside 50 percent on solar cells and 25 percent on EV batteries and critical minerals. By contrast, the European Union introduced producer-specific definitive countervailing duties on October 31, 2024 stacked atop its existing 10 percent import tariff: individual surcharges stand at 7.8 percent for Tesla, 17.0 percent for BYD, 18.8 percent for Geely, a 20.3 percent weighted average for cooperating non-sampled automakers, and 35.3 percent for SAIC—lifting combined burdens from 17.8 percent up to 45.3 percent. This tiered structure directly explains the push toward European factories.
 
 ---
 
 # 13_price_undertaking
 
-2026 年出现了一个新变量。当年 1 月,欧盟发布《关于提交价格承诺申请的指导文件》,中国商务部同日通报。机制本身是最低进口价格,企业承诺不低于某个价格销售,以此替代 17% 到 35.3% 的反补贴税,也就是替代那个最高 45.3% 的综合税负。价格怎么定,依据是调查期到岸价加上反补贴税额,并对标欧盟同类非补贴纯电车的售价。还有一个附加条件:企业需要承诺在欧洲建厂的投资规模与时间表,这一点正好和第三部分的本地化判断对上。必须说清楚的是,报道只说框架已经达成、进入软着陆阶段,没有明确生效日期,所以本页按未生效处理,这也是我们建议双方共同跟踪的第一件事。
+面对最高 45.3% 的欧盟综合税负，2026 年 1 月出现了关键的替代机制窗口，但我们必须严谨区分“达成框架”与“正式生效”。2026 年 1 月欧盟发布了关于提交价格承诺申请的指导文件，中国商务部同日通报。在现场演示中，我们可以分别点击对比静态关税路径与最低进口价格 MIP 机制：如果沿用原关税路径，车企须在海关刚性缴纳 10% 基准加 7.8% 至 35.3% 的反补贴税；而在价格承诺路径下，最低进口价机制可替代 17% 至 35.3% 的反补贴税，价格底线依据调查期到岸价加反补贴税额、并对标欧盟同类非补贴纯电车售价确定，同时附带明确前提——企业必须承诺在欧洲建厂的投资规模与时间表。需要反复强调的是，尽管报道称双方进入软着陆阶段，但目前仍未明确生效日期，因此本简报严格将其按未生效事项处理。
 
-A new variable appeared in 2026. In January the EU issued its guidance on submitting price-undertaking applications and China's Ministry of Commerce notified it the same day. The mechanism is a minimum import price: a company commits to selling at or above a set price instead of paying the 17 to 35.3 percent duties, that is, instead of the combined burden of up to 45.3 percent. The price is derived from the CIF value in the investigation period plus the duty amount, benchmarked against comparable non-subsidised EU electric cars. One condition is attached: the company must commit to the scale and timetable of a European plant, which lines up exactly with the localization argument in part three. To be precise, reporting says only that a framework has been agreed and the case has entered a soft landing; no effective date has been announced, so we treat it as not yet in force, and it is the first thing we suggest both sides track together.
+Facing up to 45.3 percent combined EU duties, January 2026 opened an alternative policy window, though we must distinguish carefully between an agreed framework and an enacted rule. In January 2026, the European Union published guidance on submitting price-undertaking applications, with China's Ministry of Commerce issuing a parallel notice the same day. Comparing the two paths side by side, the static tariff path collects 10 percent base duty plus 7.8 to 35.3 percent countervailing duties directly at customs, whereas the Minimum Import Price mechanism could replace the 17 to 35.3 percent surcharges using a price floor based on investigation-period CIF price plus duty and benchmarked against unsubsidized EU battery-electric models—conditioned on binding European plant investment and timetable commitments. Crucially, while talks are described as entering a soft landing, no effective date has been set, so we treat MIP strictly as not yet in force.
 
 ---
 
 # 14_outlook
 
-对 2026 年,两个公开预测都指向个位数增长。中国汽车工业协会 2026 年 1 月 14 日预测全年汽车出口 740 万辆,同比增长 4.3%;中国电动汽车百人会理事长张永伟给出的判断是冲击 800 万辆。对比 2025 年实际的 21.1%,总量增速明显回落。更值得注意的是更长的判断:车百会预计到 2030 年,中国汽车含出口在内的海外产销达到 1000 万辆,其中海外生产销售的占比有望冲击 50%。如果这个方向成立,今天讨论的重点就不该是出口量,而是海外产能。
+综合规模基数、产能爬坡与规则演变，行业对 2026 年与 2030 年的判断已经形成清晰共识：整车出口总量增速将显著回落，增长重心正式交棒给海外本地生产。中国汽车工业协会在 2026 年 1 月 14 日预测，2026 年中国汽车出口为 740 万辆，同比增速从 2025 年实际的 21.1% 回落至 4.3%；中国电动汽车百人会理事长张永伟预计 2026 年出口有望冲击 800 万辆，并预计到 2030 年中国汽车含出口在内的海外产销规模将达 1000 万辆，其中海外生产销售占比有望冲击 50%。在页面下方，编者整理了三个可在演示中按需点击展开的 2026 战略观察点：一是匈牙利与巴西基地的产能爬坡兑现，二是欧盟 MIP 生效日期与建厂细则的落地节奏，三是 1.6 万美元出口均价走势与 6000 座闪充网络的实际推进。
 
-Both public forecasts for 2026 point to single-digit growth. On 14 January 2026 CAAM projected 7.4 million vehicle exports, up 4.3 percent, while Zhang Yongwei of the China EV100 put the figure nearer eight million. Against the 21.1 percent actually recorded in 2025, volume growth clearly slows. The longer view matters more: the EV100 expects overseas production and sales, exports included, to reach ten million units by 2030, with locally produced and sold vehicles possibly approaching half of that. If that direction holds, the subject of conversations like this one should be overseas capacity rather than export volume.
+Looking ahead to 2026 and 2030, industry forecasts converge on one structural shift: headline export growth is moderating sharply as overseas production takes the lead. On January 14, 2026, CAAM projected 2026 Chinese vehicle exports at 7.4 million units, slowing to 4.3 percent growth from 21.1 percent in 2025. Zhang Yongwei of CEV100 sees 2026 exports testing 8 million units and projects total overseas sales and production reaching 10 million units by 2030, with overseas local manufacturing potentially accounting for half of that volume. Below, three compiled strategic watchpoints can be explored on demand: overseas plant ramp-up in Hungary and Brazil, the timing and conditions of the EU MIP framework, and how the 16,000-dollar average price and 6,000-station charging rollout unfold.
 
 ---
 
 # 15_takeaway
 
-收一下。2025 年出口确实翻倍到 261.5 万辆,中汽协口径;但下一阶段比的不是出口量,而是本地产能、网络与规则适配。给双方三件可以马上做的事:第一,口径对齐,以后引用任何数字都标注机构和年份,避免会议上出现两套数据;第二,本地化配套,按各基地的时间表去对齐产能、零部件与售后计划,尤其是匈牙利 2026 年第二季度量产这个节点;第三,规则跟踪,共同盯住最低进口价格机制的生效进展和各市场准入变化。全部数据的口径与年份都在各页页脚,会后可以直接引用。
+最后，我们把整场十五页简报收束为一句话结论和三项中外双方可以立刻对齐的共同议题。2025 年中国新能源汽车出口按中汽协口径已翻倍至 261.5 万辆，下一阶段比的不再是单纯出口量，而是本地产能、补能售后网络与贸易规则的综合适配能力。围绕这一判断，我们建议双方推进三项日常协同：第一是口径对齐，今后引用任何出口与销量数字都固定标明机构与年份；第二是本地化配套，围绕泰国、巴西、匈牙利和西班牙等基地的时间表提前协同产能、零部件与售后计划；第三是规则跟踪，共同盯紧欧盟价格承诺机制的生效节点及各主要市场的准入变化。页面底部还附上了中汽协 2025 统计、发改委 2022 基线、欧盟反补贴终裁及美国 301 关税四条可点击直达的公开原始出处链接，方便各位会后随时复核引用。谢谢各位。
 
-To close. Exports did double, to 2.615 million units on the CAAM calibre, but the next stage is about local capacity, networks and rule alignment rather than volume. Three things both sides can act on now. First, align the numbers: cite the institution and the year for every figure so we never argue from two datasets. Second, match the plants: align capacity, parts and after-sales plans to each base's timetable, especially volume production at Szeged in the second quarter of 2026. Third, track the rules: watch the minimum-import-price timetable and market-access changes together. Calibres and years are in every page footer, ready to cite after the meeting.
+To close, let us condense this fifteen-slide briefing into one shared takeaway and three actionable agenda items. Under CAAM's primary calibre, China's NEV exports doubled to 2.615 million units in 2025; the next competitive stage is no longer about raw export volume, but about local manufacturing capacity, charging and service networks, and regulatory alignment. We propose three joint workstreams: first, align on numbers by naming the source institution and year whenever data is cited; second, match capacity, parts supply, and after-sales planning directly to overseas plant timetables; and third, track the EU price-undertaking timeline alongside shifting market-access rules. Four direct hyperlinks to the underlying public releases—CAAM 2025, NDRC 2022, EU definitive duties, and US Section 301 tariffs—sit along the bottom for post-meeting verification. Thank you.
