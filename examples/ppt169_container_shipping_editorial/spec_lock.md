@@ -7,20 +7,20 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 公司读书会成员,来自不同部门、非物流专业,对"一个铁盒子怎么会那么重要"普遍存疑
-- objective: 用 1956 年那一船切入,讲清标准化与多式联运两个机制,交代代价与今天的量级,使听众能复述三个成立条件与两组带年份的量化对照,并愿意就"下一个集装箱是什么"发言
-- core_message: 改变世界的不是那个铁盒子,而是所有人同意用同一个盒子
+- audience: 公司读书会成员，来自不同部门、非物流专业，对“一个铁盒子怎么会那么重要”普遍存疑
+- objective: 用 1956 年那一船切入，以实证图表与体系对照讲清标准化与多式联运两个机制，交代代价与今天的量级，使听众能复述三个成立条件与两组带年份的量化对照，并愿意就“下一个集装箱是什么”现场发言
+- core_message: 改变世界的不是那个铁盒子，而是所有人同意用同一个盒子
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: narrative, showcase
-- mode_behavior: 以 1956 年 4 月 26 日那一船的具体数字开场,按"旧世界的代价 → 那一船 → 为什么它没有立刻改变世界 → 标准怎么成立 → 战争把它推向亚洲 → 代价与今天的量级 → 留给现场的问题"推进张力弧,每章以一句可争论的判断收束;页面节奏一页一个主张,数字以版面焦点的大字对照出现,解释留给讲者与备注。
+- mode_behavior: 以 1956 年 4 月 26 日那一船的三个具体数字开场，按“旧世界的代价 → 那一船与 97% 成本断崖 → 无法量化的悬念 → 体系对照与标准三件事 → 战争推向亚洲 → 量化验证与代价量级 → 读书会现场讨论”推进张力弧，每章以可争论判断收束；页面保持 showcase 节奏，关键量化对照用原生横向条形图与暗底细线表直接呈现，解释留给讲者与备注。
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: photo-editorial, editorial, data-journalism
-- visual_style_behavior: 满幅照片承担论证,每页图片至少触及一条画布边,文字反白压在黑色渐变 scrim 上;层级靠一根 6 px 橙色短棒起笔与固定 24 px 块间距建立,正文自左上起排;每一页带外部事实的版面在 80 px 文字下边距内贴一条 16 px 来源行写明出处与年份,自建归类框架在页面右端标「整理」;唯一热点色是集装箱橙,只给数字和一个关键词。
+- visual_style_behavior: 满幅照片承担论证，每页图片至少触及一条画布边，文字反白压在黑色渐变 scrim 上；无照片深底与分栏暗面承托原生横向条形图与细横线对照表，绝不使用圆角 SaaS 卡片或投影；层级靠 6 px/8 px 集装箱橙短棒、固定 24 px 块间距与克制 Office 预设编辑几何建立，正文左上起排；每页外部事实附 16 px 来源行写明出处与年份，自建归类框架标「整理」；唯一热点色集装箱橙只给核心数字、关键条柱与一个关键词。
 
 ## colors
 - background: #0B1220
@@ -35,7 +35,7 @@
 - surface: #16212F
 - image_rendering: custom
 - image_rendering_references: corporate-photo, editorial
-- image_rendering_behavior: 线条与材质走 corporate-photo 的纪实摄影语言,真实焦段与自然光、保留实际质感与真实景深,不插画化,画面内不出现文字、标牌字样或可辨认商标;构图与色彩纪律走 editorial,一个主焦区、对齐隐形栏线、留一块低反差安静区给压字,调色收敛到深蓝黑加一处集装箱橙;历史段落在同一摄影语言内降饱和、暖灰高光、轻微颗粒,当代段落保持全彩冷色夜景;深度靠光而不是靠滤镜。
+- image_rendering_behavior: 沿用 15 张纪实摄影素材，真实焦段与自然/工业光影，保留金属、混凝土与海面质感，画面无文字商标；构图与色彩收敛于深海蓝黑、港口钢蓝与集装箱橙暖点，历史段落降饱和偏暖灰，当代段落冷色夜景。
 
 ## typography
 - font_family: Microsoft YaHei, Cambria, sans-serif
@@ -60,7 +60,7 @@
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: icons/tabler-outline/ruler.svg, icons/tabler-outline/lock.svg, icons/tabler-outline/stack-2.svg, icons/tabler-outline/ship.svg, icons/tabler-outline/clock.svg, icons/tabler-outline/world.svg
+- inventory: icons/tabler-outline/ruler.svg, icons/tabler-outline/lock.svg, icons/tabler-outline/stack-2.svg, icons/tabler-outline/ship.svg, icons/tabler-outline/clock.svg, icons/tabler-outline/world.svg, icons/tabler-outline/message-circle.svg, icons/tabler-outline/anchor.svg
 
 ## images
 - p01: images/cover_night_gantry.jpg | source=ai | crop=adaptive
@@ -92,6 +92,11 @@
 - P10: breathing
 - P11: dense
 - P12: anchor
+
+## page_visualizations
+- P04: chart/horizontal_bar_chart
+- P06: table/comparison_matrix
+- P10: chart/horizontal_bar_chart
 
 ## pptx_structure
 - mode: structured
@@ -144,3 +149,5 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
+- zero rounded SaaS cards or drop shadows (user)
+- NEVER use "position": "best_fit" on any line chart (user)

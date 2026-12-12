@@ -1,52 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" data-pptx-page-role="content" font-family="Microsoft YaHei, Cambria, sans-serif" font-size="24">
   <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1024" height="768" fill="#FFFFFF" />
-  <line id="title-rule" data-pptx-role="decoration" x1="64" y1="180" x2="960" y2="180" stroke="#D6DBE1" stroke-width="1" />
-  <rect id="formula-band" data-pptx-role="decoration" x="64" y="200" width="896" height="110" fill="#F2F4F7" />
-  <rect id="formula-band-bar" data-pptx-role="decoration" x="64" y="200" width="3" height="110" fill="#123B63" />
+  <line id="title-rule" data-pptx-role="decoration" x1="64" y1="176" x2="960" y2="176" stroke="#D6DBE1" stroke-width="1" />
+  <rect id="formula-band" data-pptx-role="decoration" x="64" y="234" width="896" height="102" fill="#F2F4F7" />
+  <rect id="formula-band-bar" data-pptx-role="decoration" x="64" y="234" width="3" height="102" fill="#123B63" />
   <g id="section-kicker" data-pptx-bounds="64 56 480 40">
     <rect x="64" y="58" width="28" height="3" fill="#C2452D" />
-    <text x="64" y="88" font-size="18" fill="#5A6472">第 4 节 · 三条性质</text>
+    <text x="64" y="88" font-size="18" fill="#5A6472">第 4 节 · 三条性质与卷积</text>
   </g>
-  <g id="page-title" data-pptx-bounds="64 106 896 60">
-    <text x="64" y="146" font-family="SimSun, Cambria, serif" font-size="42" fill="#123B63">时域卷积,频域相乘</text>
+  <g id="page-title" data-pptx-bounds="64 104 896 60">
+    <text x="64" y="144" font-family="SimSun, Cambria, serif" font-size="42" fill="#123B63">时域卷积，频域相乘</text>
   </g>
-  <g id="convolution-formula" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="200" data-pptx-width="896" data-pptx-height="110" data-pptx-bounds="64 200 896 110">
+  <g id="prop-conv-bridge-p10" data-pptx-bounds="64 188 460 36">
+    <rect x="64" y="188" width="460" height="36" fill="#F2F4F7" />
+    <rect x="64" y="188" width="4" height="36" fill="#C2452D" />
+    <text x="82" y="212" font-size="18" font-weight="bold" fill="#C2452D">核心定理 · 时域卷积积分 ⟺ 频域逐点相乘</text>
+  </g>
+  <g id="convolution-formula" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="234" data-pptx-width="896" data-pptx-height="102" data-pptx-bounds="64 234 896 102">
     <metadata type="application/json">
-      {"latex":"(f * g)(t) = \\int_{-\\infty}^{\\infty} f(t-s)\\, g(s)\\, ds \\leftrightarrow F(\\omega)\\, G(\\omega)",
+      {"latex":"(f * g)(t) = \\int_{-\\infty}^{\\infty} f(t-s)\\, g(s)\\, ds \\;\\longleftrightarrow\\; F(\\omega)\\, G(\\omega)",
        "display":"block","font_size":28,"color":"#123B63","align":"center"}
     </metadata>
-    <text x="512" y="266" text-anchor="middle" font-family="Cambria Math, serif" font-size="28" fill="#123B63">(f ∗ g)(t) = ∫₋∞⁺∞ f(t−s) g(s) ds ↔ F(ω) G(ω)</text>
+    <text x="512" y="296" text-anchor="middle" font-family="Cambria Math, serif" font-size="28" fill="#123B63">(f ∗ g)(t) = ∫₋∞⁺∞ f(t−s) g(s) ds ⟷ F(ω) G(ω)</text>
   </g>
-  <g id="convolution-steps" data-pptx-bounds="64 336 896 78">
-<g id="p10-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 340 280 70" fill="#123B63" stroke="none">
-<path d="M 64 340 L 309 340 L 344 375 L 309 410 L 64 410 L 99 375 Z" />
-</g>
-<g id="p10-step-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="314 340 280 70" fill="#2E7D7B" stroke="none">
-<path d="M 314 340 L 559 340 L 594 375 L 559 410 L 314 410 L 349 375 Z" />
-</g>
-<g id="p10-step-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="564 340 280 70" fill="#C2452D" stroke="none">
-<path d="M 564 340 L 809 340 L 844 375 L 809 410 L 564 410 L 599 375 Z" />
-</g>
-    <text x="205" y="384" fill="#FFFFFF" text-anchor="middle">① 变到频域</text>
-    <text x="455" y="384" fill="#FFFFFF" text-anchor="middle">② 乘一条曲线</text>
-    <text x="705" y="384" fill="#FFFFFF" text-anchor="middle">③ 变回时域</text>
+  <g id="convolution-steps" data-pptx-bounds="64 352 896 80">
+    <g id="p10-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 358 294 70" fill="#123B63" stroke="none">
+      <path d="M 64 358 L 323 358 L 358 393 L 323 428 L 64 428 L 99 393 Z" />
+    </g>
+    <g id="p10-step-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="365 358 294 70" fill="#2E7D7B" stroke="none">
+      <path d="M 365 358 L 624 358 L 659 393 L 624 428 L 365 428 L 400 393 Z" />
+    </g>
+    <g id="p10-mul-icon" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="mathMultiply" data-pptx-frame="416 384 18 18" fill="#FFFFFF" stroke="none">
+      <path d="M 418.83 389.82 L 421.82 386.83 L 425 390.01 L 428.18 386.83 L 431.17 389.82 L 427.99 393 L 431.17 396.18 L 428.18 399.17 L 425 395.99 L 421.82 399.17 L 418.83 396.18 L 422.01 393 Z" />
+    </g>
+    <g id="p10-step-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="666 358 294 70" fill="#C2452D" stroke="none">
+      <path d="M 666 358 L 925 358 L 960 393 L 925 428 L 666 428 L 701 393 Z" />
+    </g>
+    <text x="212" y="401" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">① 变到频域</text>
+    <text x="444" y="401" font-size="22" font-weight="bold" fill="#FFFFFF">② 乘传递函数</text>
+    <text x="814" y="401" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">③ 变回时域</text>
   </g>
-  <g id="convolution-reading" data-pptx-bounds="64 430 896 146" fill="#1B2027">
-    <text x="64" y="454">定理说:时域里那个麻烦的<tspan font-weight="bold" fill="#123B63">卷积</tspan>,到频域只是逐点相乘。</text>
-    <text x="64" y="490">于是滤波不用在时域一格一格地卷:变过去,乘一条传递函数 <tspan data-pptx-inline-formula="G(\omega)">G(ω)</tspan>,</text><text x="64" y="526">再变回来。三步之中只有中间那步是「设计」,两头都是机械操作。</text><text x="64" y="562">前提是两个函数都绝对可积——课堂上的信号一般都满足。</text>
-  </g>
-  <g id="equalizer-note" data-pptx-bounds="64 590 896 104">
+  <g id="convolution-reading" data-pptx-bounds="64 446 896 132" fill="#1B2027" font-size="22">
+    <text x="64" y="474">定理（NIST §1.14）：f、g 绝对可积时，时域<tspan font-weight="bold" fill="#123B63">卷积</tspan>的变换等于 <tspan data-pptx-inline-formula="F(\omega)G(\omega)">F(ω)G(ω)</tspan>。</text>
+    <text x="64" y="520">滤波不必在时域逐点滑动求积分：在频域乘传递函数 <tspan data-pptx-inline-formula="G(\omega)">G(ω)</tspan> 再变回即可。</text><text x="64" y="554">三步之中只有中间一步是「工程设计」，两头都是标准变换。</text></g>
+  <g id="equalizer-note" data-pptx-bounds="64 590 896 116">
+    <rect x="64" y="590" width="896" height="114" fill="#F2F4F7" />
+    <rect x="64" y="590" width="3" height="114" fill="#C2452D" />
     
-  <g transform="translate(64, 594) scale(0.916667)" fill="none" stroke="#C2452D" stroke-width="2">
+  <g transform="translate(84, 604) scale(0.916667)" fill="none" stroke="#C2452D" stroke-width="2">
     <path d="M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
     <path d="M13 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
     <path d="M9 17v-13h10v13" />
     <path d="M9 8h10" />
   </g>
-    <text x="94" y="611" font-size="18" fill="#5A6472">你每天都在用它</text>
-    <text fill="#1B2027" x="64" y="650">均衡器那几个推子就是 <tspan data-pptx-inline-formula="G(\omega)">G(ω)</tspan> 的形状:低频推高一点、齿音压低一点,</text><text fill="#1B2027" x="64" y="686">再变回时域——「调音色」和「乘一条曲线」是同一件事。</text></g>
-  <g id="page-footer" data-pptx-bounds="64 722 896 22" fill="#5A6472" font-size="16">
-    <text x="64" y="736">来源:NIST Digital Library of Mathematical Functions §1.14 卷积定理(F010)</text>
+    <text x="114" y="621" font-size="18" font-weight="bold" fill="#C2452D">日常工程读法：你每天都在用卷积定理</text>
+    <text fill="#1B2027" font-size="22" x="84" y="656">均衡器推子就是 <tspan data-pptx-inline-formula="G(\omega)">G(ω)</tspan> 的形状：低音推高、齿音压低，再逆变换回时域——</text><text fill="#1B2027" font-size="22" x="84" y="688">「调音色」与「在频域乘一条曲线」本质上是同一件事。</text></g>
+  <g id="page-footer" data-pptx-bounds="64 720 896 24" fill="#5A6472" font-size="16">
+    <text x="64" y="736">来源：NIST Digital Library of Mathematical Functions §1.14 卷积定理（F010）</text>
     <text x="960" y="736" text-anchor="end">10</text>
   </g>
 </svg>
