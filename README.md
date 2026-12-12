@@ -18,6 +18,12 @@ examples/
     notes/          speaker notes
     design_spec.md  design decisions recorded during generation
   examples.json     gallery index consumed by index.html
+
+benchmarks/         cross-model benchmark decks generated from the same prompt
+  README.md         benchmark protocol & standard zero-interaction prompts
+  prompt_default.txt
+  prompt_quick.txt
+  <project>/        same per-project structure as examples/<project>/
 ```
 
 ## Local preview

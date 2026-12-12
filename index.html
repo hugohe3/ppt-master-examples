@@ -521,6 +521,110 @@
             .projects-grid {
                 grid-template-columns: 1fr;
             }
+
+            .benchmark-prompts {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Benchmark specification banner (shown when Model Benchmarks filter is active) */
+        .benchmark-panel {
+            margin-bottom: 28px;
+            padding: 22px 24px;
+            border-radius: 14px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+        }
+
+        .benchmark-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 10px 16px;
+            margin-bottom: 10px;
+        }
+
+        .benchmark-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text);
+            letter-spacing: -0.01em;
+        }
+
+        .benchmark-source-link {
+            font-size: 0.82rem;
+            color: var(--primary-light);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(136, 170, 255, 0.35);
+            transition: border-color 0.16s ease, color 0.16s ease;
+        }
+
+        .benchmark-source-link:hover {
+            color: #fff;
+            border-bottom-color: #fff;
+        }
+
+        .benchmark-desc {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            max-width: 920px;
+        }
+
+        .benchmark-prompts {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .benchmark-prompt-card {
+            background: var(--darker);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .benchmark-prompt-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .benchmark-prompt-label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--primary-light);
+            letter-spacing: 0.01em;
+        }
+
+        .benchmark-copy-btn {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 3px 9px;
+            border-radius: 6px;
+            font-size: 0.74rem;
+            cursor: pointer;
+            transition: color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .benchmark-copy-btn:hover {
+            color: var(--text);
+            border-color: var(--text-muted);
+        }
+
+        .benchmark-prompt-text {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace;
+            font-size: 0.8rem;
+            line-height: 1.55;
+            color: var(--text);
+            word-break: break-word;
+            user-select: all;
         }
 
         /* Hidden class for filtering */
@@ -579,10 +683,12 @@
             <button class="nav-btn" data-filter="culture">Culture</button>
             <button class="nav-btn" data-filter="design">Art &amp; Design</button>
             <button class="nav-btn" data-filter="formats">Social &amp; Print Formats</button>
+            <button class="nav-btn" data-filter="benchmark">Model Benchmarks</button>
         </div>
     </nav>
 
     <main class="main">
+        <section class="benchmark-panel hidden" id="benchmark-panel" aria-live="polite"></section>
         <div class="projects-grid" id="projects-grid">
             <!-- Projects will be inserted here by JavaScript -->
         </div>
@@ -620,8 +726,12 @@
                     data: 'Data',
                     culture: 'Culture',
                     design: 'Art & Design',
-                    formats: 'Social & Print Formats'
+                    formats: 'Social & Print Formats',
+                    benchmark: 'Model Benchmarks'
                 },
+                benchmarkSource: 'Source article',
+                copyPrompt: 'Copy prompt',
+                copiedPrompt: 'Copied',
                 generated: d => `Generated ${d}`,
                 pageCount: n => `${n} pages`,
                 loadErrTitle: 'Unable to load examples',
@@ -650,8 +760,12 @@
                     data: '数据简报',
                     culture: '人文生活',
                     design: '艺术设计',
-                    formats: '社媒与印刷画幅'
+                    formats: '社媒与印刷画幅',
+                    benchmark: '模型评测'
                 },
+                benchmarkSource: '评测原文',
+                copyPrompt: '复制提示词',
+                copiedPrompt: '已复制',
                 generated: d => `生成于 ${d}`,
                 pageCount: n => `${n} 页`,
                 loadErrTitle: '无法加载示例列表',
@@ -665,8 +779,30 @@
         };
 
         let projects = [];
-        let activeFilter = 'all';
+        let benchmarksData = {};
+        let activeFilter = detectInitialFilter();
         let currentLang = detectInitialLang();
+
+        function detectInitialFilter() {
+            const f = new URLSearchParams(window.location.search).get('filter');
+            if (f && document.querySelector(`.nav-btn[data-filter="${CSS.escape(f)}"]`)) {
+                return f;
+            }
+            return 'all';
+        }
+
+        function projectRoot(project) {
+            return project.root || 'examples';
+        }
+
+        function escapeHtml(value) {
+            return String(value ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
 
         function detectInitialLang() {
             const urlLang = new URLSearchParams(window.location.search).get('lang');
@@ -731,9 +867,15 @@
 
         async function initProjects() {
             applyLanguage();
+            if (activeFilter !== 'all') {
+                document.querySelectorAll('.nav-btn').forEach(b => {
+                    b.classList.toggle('active', b.dataset.filter === activeFilter);
+                });
+            }
             try {
                 const data = await loadExamplesData();
                 projects = data.projects || [];
+                benchmarksData = data.benchmarks || {};
                 updateStats(data.stats);
                 updateFilterCounts();
                 renderProjects(activeFilter);
@@ -789,9 +931,64 @@
             });
         }
 
+        function renderBenchmarkPanel(filter) {
+            const panel = document.getElementById('benchmark-panel');
+            if (!panel) return;
+            const bench = benchmarksData.pritzker_2026 || Object.values(benchmarksData)[0];
+            if (filter !== 'benchmark' || !bench) {
+                panel.classList.add('hidden');
+                panel.innerHTML = '';
+                return;
+            }
+            const t = I18N[currentLang];
+            const isZh = currentLang === 'zh';
+            const title = isZh ? (bench.titleZh || bench.title) : (bench.title || bench.titleZh);
+            const desc = isZh ? (bench.descriptionZh || bench.description) : (bench.description || bench.descriptionZh);
+            const srcTitle = isZh ? (bench.sourceTitleZh || bench.sourceTitle) : (bench.sourceTitle || bench.sourceTitleZh);
+            const routes = ['default', 'quick'].filter(k => bench.prompts && bench.prompts[k]);
+
+            panel.innerHTML = `
+                <div class="benchmark-header">
+                    <h2 class="benchmark-title">${escapeHtml(title)}</h2>
+                    ${bench.sourceUrl ? `<a class="benchmark-source-link" href="${escapeHtml(bench.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.benchmarkSource)}: ${escapeHtml(srcTitle || bench.sourceUrl)} ↗</a>` : ''}
+                </div>
+                <p class="benchmark-desc">${escapeHtml(desc)}</p>
+                <div class="benchmark-prompts">
+                    ${routes.map(key => {
+                        const item = bench.prompts[key];
+                        const label = isZh ? (item.labelZh || item.label) : (item.label || item.labelZh);
+                        return `
+                            <div class="benchmark-prompt-card">
+                                <div class="benchmark-prompt-top">
+                                    <span class="benchmark-prompt-label">${escapeHtml(label)}</span>
+                                    <button type="button" class="benchmark-copy-btn" data-copy-route="${escapeHtml(key)}">${escapeHtml(t.copyPrompt)}</button>
+                                </div>
+                                <div class="benchmark-prompt-text">${escapeHtml(item.text)}</div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+            panel.classList.remove('hidden');
+
+            panel.querySelectorAll('.benchmark-copy-btn').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const key = btn.dataset.copyRoute;
+                    const text = bench.prompts?.[key]?.text || '';
+                    if (!text) return;
+                    try {
+                        await navigator.clipboard.writeText(text);
+                        btn.textContent = t.copiedPrompt;
+                        setTimeout(() => { btn.textContent = t.copyPrompt; }, 1600);
+                    } catch (_) {}
+                });
+            });
+        }
+
         // Render projects
         function renderProjects(filter = 'all') {
             const t = I18N[currentLang];
+            renderBenchmarkPanel(filter);
             const grid = document.getElementById('projects-grid');
             grid.innerHTML = '';
 
@@ -806,8 +1003,9 @@
                 const pages = project.slides?.length || 0;
                 const cover = project.cover || project.slides?.[0]?.file || '';
                 const folder = project.folder || `${project.id}/svg_final`;
-                const coverUrl = encodeURI(`examples/${folder}/${cover}`);
-                const thumbUrl = encodeURI(`examples/_thumbs/${folder.split('/')[0]}.webp`);
+                const root = projectRoot(project);
+                const coverUrl = encodeURI(`${root}/${folder}/${cover}`);
+                const thumbUrl = encodeURI(`${root}/_thumbs/${folder.split('/')[0]}.webp`);
                 const img = document.createElement('img');
                 img.loading = 'lazy';
                 img.decoding = 'async';

@@ -6,6 +6,30 @@
     "pages": 880,
     "templates": 67
   },
+  "benchmarks": {
+    "pritzker_2026": {
+      "id": "pritzker_2026",
+      "title": "2026 Pritzker Laureates · Model Benchmark",
+      "titleZh": "2026 普利兹克奖大师季 · 多模型评测",
+      "description": "Same source URL, same zero-interaction prompt, no style or slide-count hints, and zero manual confirmation — apples-to-apples comparison across AI models and PPT Master runtimes.",
+      "descriptionZh": "同一篇源文章链接、同一句零交互提示词——不预设页数、不暗示风格配色、不中途人工确认——用于横向对比不同 AI 模型与运行时的真实生成能力。",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "prompts": {
+        "default": {
+          "label": "Default Full Pipeline (Explicit Delegation)",
+          "labelZh": "Default 完整赛道（显式委托免确认）",
+          "text": "根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 生成一份 PPT。请走完整流程，所有确认环节全权委托你按推荐方案自行决定，不要启动确认页面也不要中途停下来等我确认，直接完成并导出最终 PPTX。"
+        },
+        "quick": {
+          "label": "Quick Direct Pipeline",
+          "labelZh": "Quick 直出赛道",
+          "text": "根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 快速生成一份 PPT，直接导出最终 PPTX。"
+        }
+      }
+    }
+  },
   "projects": [
     {
       "id": "ppt169_dujiangyan_zh_sparse",
@@ -1324,7 +1348,7 @@
       "description": "建筑艺术专刊画册 15 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程、全 AI 默认推荐；零 AI 生图，100% 真实建筑摄影 + image_treat 语义底版）— 完整转译公众号长文《2026“普利兹克奖大师季”：8座新作，8种深耕》（https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw），以三幕策展结构呈现跨越 37 年（1989–2023）九位普利兹克奖得主的 8 座 2026 落成新作：安藤忠雄苏州 H+ 美术馆、诺曼·福斯特上海嘉艺术、奇普菲尔德米兰圣朱利亚冰球馆、扎哈遗作淡江大桥（920m）、OMA × SANAA 纽约新美术馆扩建、卒姆托洛杉矶 LACMA 大卫·格芬画廊、盖里阿布扎比古根海姆博物馆与凯雷塞内加尔歌德学院；暖雪花石膏纸底交替深画廊炭黑与赤陶砖红建筑专刊美学（衬线大标题 + 建筑原型几何裁切视口 + 5 张语义处理底版含古罗马剧场暖棕单色与纽约新美术馆扩建前去饱和度 Before/After 对照），含 1 组 0.0 px 精校 37 年代际跨度原生条形图、1 组 8 座新作 6 维全景原生对照表、27 枚 Office 预设形状、19 处细线图标、克制画册动效（fade/morph/reveal + 5 组跨页确定性 Morph + 920m 微强调）、全 15 页建筑导赏讲稿及标准/原生图表表格双版 PPTX",
       "icon": "🏛️",
       "color": "#B55436",
-      "style": "design",
+      "style": "benchmark",
       "styleName": "Architectural Monograph Gallery",
       "desc": "A fifteen-page Simplified Chinese architectural monograph gallery translating the feature article \"2026 Pritzker Laureates Season: 8 New Works, 8 Forms of Devotion\" (https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw) — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route using AI-recommended defaults with zero AI image generation (100% authentic architectural photography plus five image_treat.py tonal/monochrome/mist plates). Structured as a three-act curatorial exhibition spanning 37 years of laureates (1989–2023) across eight 2026 openings: Tadao Ando's Suzhou H+ Museum, Norman Foster's Shanghai Jia Art, David Chipperfield's Milan Santa Giulia Arena, Zaha Hadid's 920 m Danjiang Bridge, OMA × SANAA's New Museum expansion, Peter Zumthor's LACMA David Geffen Galleries, Frank Gehry's Guggenheim Abu Dhabi, and Francis Kéré's Goethe-Institut Dakar. Styled in warm alabaster paper alternating with gallery charcoal dark anchors, terracotta and blueprint-slate accents, serif display typography, and architectural clipPath viewports (including warm monochrome Roman-amphitheater heritage pairing and desaturated Before/After New Museum streetscapes). Includes 1 native PowerPoint horizontal bar chart verified at 0.0 px error, 1 native 6-column panoramic archive semantic table, 27 Office preset shapes, 19 tabler-outline icon placements, restrained monograph motion (fade/morph/reveal transitions, 5 deterministic cross-slide Morph pairs, and subtle 920 m emphasis), 15 pages of Chinese gallery-docent speaker notes, and dual standard and native-chart/table PPTX exports.",
       "tags": [
@@ -1344,8 +1368,8 @@
       "folder": "ppt169_pritzker_2026_masters/svg_final",
       "generatedAt": "2026-12-10",
       "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters.pptx",
-      "pptxNative": "examples/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters_native_charts_tables.pptx",
+      "pptx": "benchmarks/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters.pptx",
+      "pptxNative": "benchmarks/ppt169_pritzker_2026_masters/exports/ppt169_pritzker_2026_masters_native_charts_tables.pptx",
       "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
       "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
       "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
@@ -1425,7 +1449,10 @@
           "title": "epilogue",
           "desc": "结语：所有传世的经典，皆源于日复一日的坚守（时间的耐心 / 土地的温度 / 边界的勇气）"
         }
-      ]
+      ],
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default"
     },
     {
       "id": "ppt169_cloudflare_outage_postmortem",
@@ -6041,7 +6068,7 @@
       "description": "2026 普利兹克大师季 — 8 座新作深读,实景摄影全用 + 每座建筑专属几何语言,Quick 路线生成",
       "icon": "🏛️",
       "color": "#594A3C",
-      "style": "design",
+      "style": "benchmark",
       "styleName": "Architecture Editorial",
       "desc": "Long-read on the eight Pritzker-laureate buildings opening in 2026, from Ando's Suzhou museum to Kéré's Goethe-Institut in Dakar. Photography-forward editorial layout built entirely from the source article's real photographs, with a bespoke geometric motif per building. Generated on the Quick runtime with speaker notes and transition animations.",
       "tags": [
@@ -6120,7 +6147,13 @@
           "desc": "所有传世的经典,皆源于日复一日的坚守"
         }
       ],
-      "pptx": "examples/ppt169_pritzker_2026_quick/exports/pritzker_2026_quick.pptx"
+      "pptx": "benchmarks/ppt169_pritzker_2026_quick/exports/pritzker_2026_quick.pptx",
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "quick",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）"
     },
     {
       "id": "ppt169_kubernetes_blueprint_2026",
