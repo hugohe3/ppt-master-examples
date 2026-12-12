@@ -8,12 +8,11 @@
 
 - `svg_output/`: authored SVG slides (native-export source)
 - `svg_final/`: self-contained preview SVGs (images embedded; rendered by the gallery viewer)
-- `images/`: slide images (compressed for distribution)
 - `icons/`: project-local icons referenced by the slides
 - `notes/`: speaker notes
-- `sources/`: source material
 - `animations.json`: transition and object-animation configuration
 - `exports/`: exported PPTX (with speaker notes and animations)
+- *(Per `benchmarks/README.md`, duplicate `sources/` and standalone `images/` are omitted from benchmark archive copies because images are already embedded inside `svg_final/` and `exports/*.pptx`.)*
 
 ## Regenerate the PPTX
 

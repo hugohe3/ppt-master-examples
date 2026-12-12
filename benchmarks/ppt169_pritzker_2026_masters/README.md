@@ -16,16 +16,15 @@
 
 - `svg_output/`: hand-authored SVG slides (native-export source with chart/table markers and JSON payloads)
 - `svg_final/`: self-contained preview SVGs (icons and optimized photos embedded; rendered by the gallery viewer)
-- `images/`: 28 referenced authentic architectural photographs and `image_treat.py` semantic plates (optimized JPEG q88)
 - `icons/`: project-local synced icons (`tabler-outline`)
 - `notes/`: full 15-slide Simplified Chinese speaker notes (`total.md` and per-slide split files)
-- `sources/`: converted Markdown and conversion profile from the original article
 - `analysis/`: image dimensions & aspect-ratio analysis (`image_analysis.csv`)
 - `design_spec.md` / `spec_lock.md`: confirmed Default-route design specification and execution lock
 - `animations.json`: transitions, deterministic Morph pairs, and per-object motion choreography
 - `exports/`: dual native DrawingML PPTX deliverables:
   - `ppt169_pritzker_2026_masters.pptx` — shape-based native DrawingML export
   - `ppt169_pritzker_2026_masters_native_charts_tables.pptx` — editable PowerPoint native chart (`c:chart`) and panoramic semantic table (`a:tbl`)
+- *(Per `benchmarks/README.md`, duplicate `sources/` and standalone `images/` are omitted from benchmark archive copies because images are already embedded inside `svg_final/` and `exports/*.pptx`.)*
 
 ## Regenerate the PPTX
 
