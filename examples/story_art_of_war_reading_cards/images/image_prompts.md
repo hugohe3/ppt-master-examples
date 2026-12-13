@@ -3,38 +3,58 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: art_of_war_cards_quick_story_20260918
-> Generated: 2026-09-18
-> Color scheme: Background #F4F1E8 | Secondary_bg #EBE6DA | Primary #232323 | Accent #A8322D | Secondary_accent #7A756B | Body_text #3A3A3A
+> Project: story_art_of_war_reading_cards_story_20261213
+> Generated: 2026-12-13
+> Color scheme: Background #F4F0E6 | Secondary_bg #EAE3D4 | Primary #1C1B18 | Accent #B8342A | Secondary_accent #5C5549 | Body_text #2F2C27
 > Deck Rendering: watercolor
 
 ---
 
-### Image 1: p07_unfought_field.png
+### Image 1: p01_cover_scroll.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Card 07 — winning without fighting (image over text panel) |
+| Purpose | Card 01 — Cover atmospheric ink-wash mountain scroll band |
 | Page role | local |
 | Text policy | none |
-| Aspect ratio | 4:3 |
+| Aspect ratio | 21:9 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Watercolor painting style with soft painterly edges and natural color bleeding. Forms emerge from washes of pigment rather than outlines — a shape is suggested by where the wash darkens, not by a line. Color pools and bleeds at edges, with characteristic wet-on-wet zones where one tone transitions into another. Composition feels organic and intentional, flowing rather than loose. Negative space is part of the artwork as untouched paper. Optional very subtle pencil lines suggest underlying structure without dominating. Calm, contemplative, artistic. The warm rice-paper background #F4F1E8 is the untouched breathing field and covers most of the canvas; the ink primary #232323 carries the main forms as diluted grey-black washes with a natural saturation gradient, palest in the distance; the secondary accent #7A756B softens the middle distance; the accent #A8322D appears only as one very small concentrated pigment pool, under three percent of the canvas. Composition: a wide empty valley read from a high vantage, two encampments implied on opposite low ridges — each only a cluster of faint triangular tent silhouettes and a single slender vertical banner pole — separated by a broad untouched paper plain where nothing happens; the left ridge sits lower and paler, the right ridge slightly nearer and darker, and a thin band of drifting mist crosses between them. One small square seal-red mark rests low on the right ridge as the single warm pigment pool. No figures, no weapons, no combat, no horses, no smoke. Composed as a 1200x900 px local illustration block for a vertical reading card; the lower third stays pale and calm. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #232323) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
+Watercolor painting style with soft painterly edges and natural color bleeding, inspired by Song-dynasty Chinese literati ink-wash landscape scrolls. Forms emerge from layered washes of ink pigment rather than outlines, with wet-on-wet mist transitions and delicate cold-press xuan paper grain visible across untouched breathing space. The warm rice-paper background #F4F0E6 dominates the upper third and mist valleys as untouched calm paper; deep ink #1C1B18 carries the nearer layered mountain ridges and misty pine silhouettes in expressive charcoal-black washes fading gently into the distance; muted stone #5C5549 softens the far peaks across wide drifting horizontal mist bands; vermilion red #B8342A appears only as one minute warm pigment accent—a tiny distant cliff-side pavilion roof dot on the right-side ridge, under two percent of the canvas. Composition: an expansive horizontal panoramic mountain horizon stretching softly across the lower two-thirds while the entire upper third dissolves seamlessly into pure untouched #F4F0E6 warm rice paper, creating serene Eastern negative space with no hard upper edge. No figures, no borders, no frames, no calligraphy, no seals. Composed as a wide 1080x420 px editorial scroll band for a vertical reading card cover. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #F4F0E6) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
 
 **Alt Text**:
-> Two distant encampments across an empty misty valley, ink-wash watercolor
+> Wide Chinese ink-wash mountain scroll fading upward into warm rice paper mist
 
 ---
 
-### Image 2: p10_water_form.png
+### Image 2: p07_unfought_field.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Card 10 — tactics take shape like water (full-bleed image) |
+| Purpose | Card 07 — Winning without fighting (Unfought misty valley) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 3:2 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Watercolor painting style with soft painterly edges and natural color bleeding, in contemplative Chinese ink-wash literati brushwork. Forms emerge from translucent washes of pigment rather than hard outlines, pooling organically with wet-on-wet transitions and natural cold-press paper texture. Negative space is central to the artwork as untouched warm paper. The warm rice-paper background #F4F0E6 covers over half the canvas as a broad luminous open plain and drifting mist; deep ink #1C1B18 defines the nearer right hillside in graded charcoal washes; muted stone #5C5549 renders the distant left ridge in pale grey-brown mist; vermilion red #B8342A appears only once as a tiny slender pennant touch near the quiet right crest, under two percent of the canvas. Composition: a wide, serene empty valley viewed from an elevated vantage point—two quiet distant encampments suggested on opposite low ridges by minimal ink silhouettes of slender vertical banner poles and soft ridge contours, separated by an expansive, pristine untouched rice-paper plain crossed by a delicate band of horizontal mist where no conflict occurs. Lower edge fades gently into pale warm paper tones. No soldiers, no weapons, no combat, no horses, no smoke, no frames. Composed as a 920x620 px editorial ink-wash plate for a vertical reading card. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #1C1B18) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
+
+**Alt Text**:
+> Two quiet distant ridges facing across a vast misty untouched valley in Chinese ink wash
+
+---
+
+### Image 3: p10_water_form.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Card 10 — Tactics take shape like water (Full-bleed vertical ink stream) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 3:4 |
@@ -43,9 +63,9 @@ Watercolor painting style with soft painterly edges and natural color bleeding. 
 
 **Prompt**:
 
-Watercolor painting style with soft painterly edges and natural color bleeding. Forms emerge from washes of pigment rather than outlines — the water is suggested by where the wash darkens and where the paper is left bare, not by drawn lines. Color pools and bleeds at edges with wet-on-wet transitions; negative space is part of the artwork as untouched paper; very subtle pencil under-drawing may hint at structure. Calm, contemplative, artistic. The warm rice-paper background #F4F1E8 is the dominant untouched field; the ink primary #232323 carries the rock forms as saturated grey-black washes in the foreground, fading to pale grey upstream; the secondary accent #7A756B tints the shallow water; the accent #A8322D appears only as one tiny concentrated pigment mark near the lower right, under two percent of the canvas. Composition: a tall vertical view down a mountain stream, water descending from the pale upper distance toward the viewer, threading around three or four dark irregular boulders that force it to divide and rejoin; the water's path is read from the bare paper channels left between the washes, widening where the bed opens and narrowing where the rocks crowd; a faint wash of bank and grass at the lower left edge. No people, no buildings, no boats, no bridges. Composed as a 1080x1440 px full-bleed vertical hero image; the upper quarter stays pale and calm so a native title can sit over it. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #232323) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
+Watercolor painting style with soft painterly edges and natural color bleeding, rendered as a vertical Chinese ink-wash scroll painting. Forms emerge purely from tonal pigment washes and untouched paper channels rather than drawn outlines, with characteristic wet-on-wet edge blooms and delicate xuan paper texture. The warm rice-paper background #F4F0E6 acts as both the serene upper sky-mist and the luminous flowing water channels left completely bare between washes; deep ink #1C1B18 models four organic dark river boulders in rich saturated charcoal washes near the middle and lower foreground, fading to pale delicate washes upstream; muted stone #5C5549 softly tints the shallow eddies, mossy banks, and gentle ripples; vermilion red #B8342A appears solely as one tiny floating autumn leaf near a lower-right eddy, under two percent of the canvas. Composition: a tall vertical elevated perspective looking down a quiet mountain stream descending gracefully from the airy pale upper quarter toward the foreground, splitting cleanly around smooth dark ink boulders and rejoining into wide tranquil paper-white currents—illustrating water adapting its form effortlessly to terrain. Keep the upper quarter very pale and quiet warm #F4F0E6 paper so top framing and a small top-right mark stay legible; keep the bottom edge soft pale wash so it melts gently into a lower caption band. No people, no boats, no bridges, no buildings, no borders. Composed as a 1080x1220 px full-bleed vertical ink-wash hero plate. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #F4F0E6) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
 
 **Alt Text**:
-> A mountain stream dividing around dark boulders, vertical ink-wash watercolor
+> Vertical Chinese ink-wash mountain stream dividing and flowing gracefully around dark boulders
 
 ---

@@ -3,73 +3,198 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: first_aid_kit_zh_xhs_20260917
-> Generated: 2026-09-17
+> Project: xiaohongshu_first_aid_kit_zh
+> Generated: 2026-12-13
 > Color scheme: Background #FBF6EC | Secondary_bg #F2E8D5 | Primary #1F6F5C | Accent #D94F3D | Secondary_accent #E8A33D | Body_text #2B2A26
-> Deck Rendering: custom
+> Deck Rendering: sketch-notes
 
 ---
 
-### Image 1: cover_kit.jpg
+### Image 1: cover_kit.png
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover hero illustration (Slide 01) - an opened home first-aid kit with its contents fanned out |
-| Page role | hero_page |
+| Purpose | P01 Cover hero illustration of an open household first-aid kit organized into four clear compartments |
+| Page role | local |
 | Text policy | none |
-| Aspect ratio | 3:4 |
-| Image size | 2K |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Background | transparent |
 | Status | Generated |
 
 **Prompt**:
 
-Warm hand-drawn sketchnote illustration on a warm cream paper field #FBF6EC carrying a subtle paper grain at roughly 10% opacity. Every outline is black ink #2B2A26 drawn with a deliberate slight wobble, never perfectly straight, at a uniform medium weight, with the human-hand quality of a patient teacher's notebook. Colour fills are restrained pastel tints derived from deep green #1F6F5C, warm amber #E8A33D and a scarce emergency red #D94F3D, hand-painted so each fill slightly overshoots its own outline. The artwork is completely flat and two-dimensional: no gradients, no drop shadows, no highlights, no three-dimensional rendering, no perspective depth. One dominant subject occupies the lower two thirds of the canvas: a soft fabric home first-aid pouch seen from directly above with its lid folded back and open. Around it, its contents are fanned outward in a loose radial spread, each drawn as a separate clearly recognisable line object with its own pastel fill and none of them overlapping the pouch body: a roll of sterile gauze, a roll of elastic bandage, a flat tin of assorted adhesive plasters, a small antiseptic bottle with a screw cap, a small handful of cotton swabs, a pair of round-tipped scissors, a pair of tweezers, a digital stick thermometer, and one folded disposable glove. The emergency red appears only once, as a small cross mark on the folded-back lid of the pouch. The upper third of the canvas is left as completely empty cream paper with nothing drawn in it, reserved calm for a title overlay. A few tiny hand-drawn dots and short stroke marks are sprinkled very sparingly in the middle band for warmth. Composed as a 1242x1660 portrait hero image for hero_page use, with the calm empty paper band across the top kept free for text overlay. NO text of any kind anywhere in the image - no letters, numbers, signs, watermarks, labels, or written symbols. Colour values (HEX codes like #1F6F5C) and colour names are rendering guidance only - do NOT display HEX codes, colour names, or palette labels as visible text anywhere in the image.
+Isolated cleanly on a pure transparent background with generous empty transparent margin around the edges and no paper rectangle, card, frame, or backdrop behind the subject. Warm hand-drawn editorial sketchnote illustration in flat 2D picture-book craft, using uniform medium-weight charcoal ink lines (#2B2A26) with gentle natural hand wobble and flat muted pastel watercolor color blocks that slightly and charmingly overflow their outlines — completely flat 2D with zero 3D shading and zero drop shadows. Centered dominant subject: an open warm cream canvas household first-aid box seen from a friendly gentle top-three-quarter angle, its hinged lid propped open with a small simple muted vermilion (#D94F3D) medical cross emblem on the lid, neatly divided inside into four tidy intuitive sections containing rolled white sterile gauze and adhesive bandage strips accented in muted herbal sage green (#1F6F5C), a small brown amber antiseptic bottle with cotton swabs, a plain small pill bottle and ointment tube accented in warm ochre (#E8A33D), and stainless round-tip medical scissors beside a sleek digital thermometer. Two or three tiny hand-drawn ink sparkles float delicately near the box corners for warmth. Composed as a 1200x900px local editorial centerpiece with generous transparent breathing margin on all four sides. NO text of any kind anywhere in the image — no letters, numbers, medicine labels, brand logos, signs, watermarks, or written symbols. Color values (#1F6F5C, #D94F3D, #E8A33D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated kit and tiny sparkles must remain pure transparent background.
 
 **Alt Text**:
-> 手绘风格的家用急救包俯视图,内容物向外摊开
+> Open hand-drawn household first-aid kit showing bandages, antiseptic, medicines, and medical tools
 
 ---
 
-### Image 2: illus_sheet_a.png
+### Image 2: kit_bandage.png
 
 | Attribute | Value |
 |---|---|
-| Purpose | Illustration sheet for the four first-aid-kit category cues (Slides 02-04) |
+| Purpose | P02 & P03 Category 01 hemostasis and bandaging spot illustration |
 | Page role | local |
 | Text policy | none |
 | Aspect ratio | 1:1 |
-| Image size | 2K |
-| Slice grid | 2x2 |
-| Slice names | kit_bandage,kit_antiseptic,kit_medicine,kit_tools |
+| Image size | 1K |
+| Background | transparent |
 | Status | Generated |
 
 **Prompt**:
 
-The entire background of this image is one flat pure blue chroma key #0000FF, edge to edge. Every single pixel that is not part of a drawn object is that exact pure blue, with no gradient, no texture, no paper, no card, no mat, no panel, no frame, no border, no divider line, no gutter tint and no second shade of blue anywhere. Nothing blue appears inside the drawn objects themselves. Rendering: warm hand-drawn sketchnote style. Every outline is black ink #2B2A26 drawn with a deliberate slight wobble, never perfectly straight, at a uniform medium weight. Colour fills are restrained pastel tints derived from deep green #1F6F5C, warm amber #E8A33D and a scarce emergency red #D94F3D, hand-painted so each fill slightly overshoots its own outline. Completely flat two-dimensional artwork: no gradients, no drop shadows, no highlights, no three-dimensional rendering. Arrange exactly four separate object groups on an invisible logical 2x2 grid of square cells. Top-left cell: a roll of sterile gauze standing beside a rolled elastic bandage and one folded triangular bandage. Top-right cell: a small antiseptic bottle with a screw cap beside three loose cotton swabs and one small squeeze bottle of saline. Bottom-left cell: a flat cardboard medicine box standing beside one blister strip of round tablets. Bottom-right cell: a pair of round-tipped surgical scissors crossed over a pair of tweezers with a digital stick thermometer laid beside them. Each group is centred within roughly 65 percent of its own cell and keeps at least 10 percent pure-blue margin on every side, so no object, stroke tip or fill overshoot ever touches a cell edge or another group. The four groups never touch, overlap or connect to each other. Do not draw the grid, the cells, any dividing line, any box or any background scenery of any kind. Composed as a 2048x2048 square element sheet for local use. NO text of any kind anywhere in the image - no letters, numbers, signs, watermarks, labels, or written symbols. Colour values (HEX codes like #1F6F5C) and colour names are rendering guidance only - do NOT display HEX codes, colour names, or palette labels as visible text anywhere in the image. To repeat the most important rule: the whole background, including every gap between the four groups and every outer margin, is the single flat pure blue #0000FF and nothing else.
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote spot illustration in flat 2D craft matching a Japanese health magazine notebook, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel flat color washes slightly overflowing the ink edges — completely flat 2D with no 3D shading and no drop shadows. Centered compact grouping of household bandaging supplies: one neatly rolled white sterile gauze bandage partially uncurling with soft warm cream (#FBF6EC) and muted herbal sage-green (#1F6F5C) pastel wash, a roll of woven medical tape beside it, and two crossed adhesive bandage strips tinted in gentle warm ochre (#E8A33D) and soft sage. Clean silhouettes that read crisply even at small display sizes, filling about 75% of the square frame with clear transparent margin all around. Composed as a 1024x1024px local transparent editorial spot. NO text of any kind anywhere in the image — no letters, numbers, brand marks, labels, signs, watermarks, or written symbols. Color values (#1F6F5C, #E8A33D, #FBF6EC, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
 
 **Alt Text**:
-> 四格手绘物件母版:止血包扎、消毒、常用药、工具
+> Hand-drawn gauze bandage roll, medical tape, and adhesive bandage strips
 
 ---
 
-### Image 3: illus_sheet_b.png
+### Image 3: kit_antiseptic.png
 
 | Attribute | Value |
 |---|---|
-| Purpose | Illustration sheet for the clear-out, storage and two treatment-step cues (Slides 05-08) |
+| Purpose | P02 & P03 Category 02 wound cleansing and antiseptic spot illustration |
 | Page role | local |
 | Text policy | none |
 | Aspect ratio | 1:1 |
-| Image size | 2K |
-| Slice grid | 2x2 |
-| Slice names | no_old_drugs,kit_storage,cut_press,burn_water |
+| Image size | 1K |
+| Background | transparent |
 | Status | Generated |
 
 **Prompt**:
 
-The entire background of this image is one flat pure blue chroma key #0000FF, edge to edge. Every single pixel that is not part of a drawn object is that exact pure blue, with no gradient, no texture, no paper, no card, no mat, no panel, no frame, no border, no divider line, no gutter tint and no second shade of blue anywhere. Nothing blue appears inside the drawn objects themselves. Rendering: warm hand-drawn sketchnote style. Every outline is black ink #2B2A26 drawn with a deliberate slight wobble, never perfectly straight, at a uniform medium weight. Colour fills are restrained pastel tints derived from deep green #1F6F5C, warm amber #E8A33D and a scarce emergency red #D94F3D, hand-painted so each fill slightly overshoots its own outline. Completely flat two-dimensional artwork: no gradients, no drop shadows, no highlights, no three-dimensional rendering. Arrange exactly four separate object groups on an invisible logical 2x2 grid of square cells. Top-left cell: two small old-fashioned glass medicine bottles with worn blank labels and dark screw caps, standing beside one half-used blister strip whose bubbles are mostly empty and popped. Top-right cell: a simple wooden chest of drawers drawn in flat front view with one middle drawer pulled open, and a small soft first-aid pouch resting inside that open drawer. Bottom-left cell: two bare forearms only, no faces and no bodies, where one hand presses a folded square pad of gauze firmly down onto the forearm of the other arm. Bottom-right cell: one bare forearm only, no face and no body, held palm-down under a steady falling stream of tap water from a simple wall faucet, with a few small water drops around the stream. Each group is centred within roughly 65 percent of its own cell and keeps at least 10 percent pure-blue margin on every side, so no object, stroke tip, water drop or fill overshoot ever touches a cell edge or another group. The four groups never touch, overlap or connect to each other. Do not draw the grid, the cells, any dividing line, any box, any floor, any wall or any background scenery of any kind. Composed as a 2048x2048 square element sheet for local use. NO text of any kind anywhere in the image - no letters, numbers, signs, watermarks, labels, or written symbols. Colour values (HEX codes like #1F6F5C) and colour names are rendering guidance only - do NOT display HEX codes, colour names, or palette labels as visible text anywhere in the image. To repeat the most important rule: the whole background, including every gap between the four groups and every outer margin, is the single flat pure blue #0000FF and nothing else.
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote spot illustration in flat 2D craft matching a gentle health handbook, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel watercolor washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Centered compact grouping of household wound-cleaning essentials: a small apothecary amber povidone-iodine bottle with a blank cream paper wrap (completely blank, zero text) tinted in warm ochre (#E8A33D), three slender sterile cotton swabs bundled neatly beside it, and a translucent single-use saline rinse ampoule accented with a soft muted herbal sage-green (#1F6F5C) wash and two tiny stylized water droplets. Crisp readable contours filling about 75% of the square frame with clean transparent margin all around. Composed as a 1024x1024px local transparent editorial spot. NO text of any kind anywhere in the image — no letters, numbers, dosage markings, brand marks, labels, signs, watermarks, or written symbols. Color values (#1F6F5C, #E8A33D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
 
 **Alt Text**:
-> 四格手绘母版:该清出去的旧药、抽屉里的急救包、按压止血、流水冲洗
+> Hand-drawn amber antiseptic bottle, sterile cotton swabs, and saline ampoule
+
+---
+
+### Image 4: kit_medicine.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | P02 & P04 Category 03 household medicines spot illustration |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote spot illustration in flat 2D craft matching a friendly household health notebook, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel color washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Centered compact grouping of everyday household medicine forms: a small capped medicine bottle with a blank pastel warm ochre (#E8A33D) wrap and tiny minimal medical cross symbol, a tidy foil blister strip of six smooth oval tablets in soft cream (#FBF6EC) and muted sage green (#1F6F5C), and a small squeezed topical ointment tube with a subtle warm vermilion (#D94F3D) stripe accent. Clean simple contours filling about 75% of the square frame with clear transparent margin all around. Composed as a 1024x1024px local transparent editorial spot. NO text of any kind anywhere in the image — no letters, numbers, medicine names, dosages, brand marks, signs, watermarks, or written symbols. Color values (#1F6F5C, #E8A33D, #D94F3D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
+
+**Alt Text**:
+> Hand-drawn plain medicine bottle, tablet blister pack, and topical ointment tube
+
+---
+
+### Image 5: kit_tools.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | P02 & P04 Category 04 protective tools and instruments spot illustration |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote spot illustration in flat 2D craft matching a gentle family health guide, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Centered compact grouping of household first-aid tools: blunt round-tip medical bandage scissors with muted herbal sage-green (#1F6F5C) handles, slim stainless tweezers, a simple electronic stick thermometer with a blank display window (no digits), and a pair of neatly folded disposable medical gloves in pale warm cream (#FBF6EC) and soft sage tint. Clean recognizable forms filling about 75% of the square frame with generous transparent margin on every side. Composed as a 1024x1024px local transparent editorial spot. NO text of any kind anywhere in the image — no letters, numbers, thermometer digits, brand logos, labels, signs, watermarks, or written symbols. Color values (#1F6F5C, #FBF6EC, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
+
+**Alt Text**:
+> Hand-drawn blunt-tip medical scissors, tweezers, digital thermometer, and disposable gloves
+
+---
+
+### Image 6: clear_out_drugs.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | P05 Clear-out warning illustration for obsolete red/purple tinctures and expired medicine boxes |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote spot illustration in flat 2D craft, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Centered expressive vignette showing outdated items to discard: two small vintage glass tincture bottles with applicator caps — one filled with translucent muted red liquid and one with muted dusty purple liquid — alongside a slightly crumpled open blank paper medicine box being torn apart for safe disposal, with a bold hand-drawn muted vermilion (#D94F3D) brush-stroke X sweeping cleanly across the two old bottles and two tiny hand-drawn motion flick lines. Clean readable composition filling about 75% of the square frame with clear transparent margin all around. Composed as a 1024x1024px local transparent editorial warning vignette. NO text of any kind anywhere in the image — no letters, numbers, labels, words, brand logos, signs, watermarks, or written symbols. Color values (#D94F3D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
+
+**Alt Text**:
+> Hand-drawn old red and purple glass tincture bottles crossed out beside a torn blank medicine box
+
+---
+
+### Image 7: kit_storage.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | P06 Cool dry elevated household storage spot illustration |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote spot illustration in flat 2D craft, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel watercolor washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Centered warm domestic vignette: a tidy closed cream first-aid box with a small muted vermilion (#D94F3D) cross emblem sitting safely atop a high warm-ochre (#E8A33D) wooden cabinet shelf, accompanied by a cute small hand-drawn child-safety padlock icon on the cabinet latch and two airy muted herbal sage-green (#1F6F5C) breeze swirl lines with a tiny leaf evoking cool, dry, shaded indoor ventilation. Clean charming vignette filling about 75% of the square frame with clear transparent margin on all four sides. Composed as a 1024x1024px local transparent editorial vignette. NO text of any kind anywhere in the image — no letters, numbers, labels, signs, watermarks, or written symbols. Color values (#1F6F5C, #D94F3D, #E8A33D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
+
+**Alt Text**:
+> Hand-drawn first-aid kit stored on a high dry wooden shelf with safety padlock and cool breeze lines
+
+---
+
+### Image 8: cut_press.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | P08 Direct firm gauze pressure hemostasis instructional spot illustration |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote medical-instructional vignette in flat 2D craft, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel watercolor washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Gentle non-graphic instructional scene: two calm simplified illustrated hands wearing pale sage-tinted cuff sleeves firmly pressing a clean folded thick white sterile gauze pad downward onto a resting forearm, with two small clean hand-drawn muted vermilion (#D94F3D) downward action arrows above the pressing hand showing steady direct pressure; warm neutral skin tone wash, muted herbal sage-green (#1F6F5C) sleeve accents, completely calm and family-friendly with zero gore, zero open wound detail, and zero graphic blood. Centered cleanly filling about 75% of the square frame with generous transparent margin all around. Composed as a 1024x1024px local transparent instructional vignette. NO text of any kind anywhere in the image — no letters, numbers, labels, signs, watermarks, or written symbols. Color values (#1F6F5C, #D94F3D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
+
+**Alt Text**:
+> Hand-drawn instructional illustration of hands pressing a folded sterile gauze pad firmly onto a forearm
+
+---
+
+### Image 9: burn_water.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | P09 Cool running tap water burn cooling instructional spot illustration |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Isolated cleanly on a pure transparent background with generous empty transparent outer margin and no paper card, rectangle, border, or backdrop behind the subject. Warm hand-drawn editorial sketchnote medical-instructional vignette in flat 2D craft, drawn with uniform medium-weight charcoal ink outlines (#2B2A26) showing gentle natural hand wobble, and soft muted pastel watercolor washes slightly overflowing the ink lines — completely flat 2D with no 3D shading and no drop shadows. Gentle family-friendly instructional scene: a simple curved household kitchen faucet pouring a steady gentle stream of cool tap water over an outstretched forearm and wrist held comfortably beneath the flow, with soft muted sage-teal (#1F6F5C) water ribbons, tiny clean splash droplets, and one subtle muted vermilion (#D94F3D) heat-dissipation shimmer dot fading away as the cool stream washes past; warm neutral skin wash, no gore or graphic injury. Centered cleanly filling about 75% of the square frame with generous transparent margin all around. Composed as a 1024x1024px local transparent instructional vignette. NO text of any kind anywhere in the image — no letters, numbers, temperature digits, labels, signs, watermarks, or written symbols. Color values (#1F6F5C, #D94F3D, #2B2A26) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere. Every pixel outside the illustrated objects must remain pure transparent background.
+
+**Alt Text**:
+> Hand-drawn instructional illustration of a forearm held under gentle cool running tap water from a faucet
 
 ---
