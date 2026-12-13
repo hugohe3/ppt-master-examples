@@ -2,93 +2,94 @@
 # Execution Lock
 
 ## canvas
-- viewBox: 0 0 1280 720
 - format: PPT 16:9
+- viewBox: 0 0 1280 720
 
 ## communication
-- primary_language: en
-- audience: English-reading adults interested in architecture who recognise brutalist buildings but not their origin, ethic, or history
-- objective: Explain where brutalism came from and what its material ethic was, inform completely about its architects, buildings and the demolition-versus-listing record, and leave the reader able to judge a concrete building on the terms the style set for itself
-- core_message: Brutalism was an ethic before it was a look — show the plan, show the structure, show the material as found — and that honesty is what made it both hated and worth saving
-- consumption_mode: text
+- primary_language: en-US
+- audience: Architecture enthusiasts, design students, urban-history readers, and cultural-heritage audiences seeking an authoritative visual field guide to Brutalist architecture
+- objective: Inform and teach readers to trace Brutalism from 1950s etymology and structural ethic through global landmarks, reception debates, heritage battles, and 21st-century neobrutalism so they can read and identify Brutalist works on sight.
+- core_message: Brutalism began as a radical ethic of material honesty and civic utility, and after decades of backlash and demolition its surviving monuments and neobrutalist successors are finally being re-read as enduring architectural heritage.
+- consumption_mode: balanced
 
 ## mode
 - mode: custom
-- mode_references: narrative
-- mode_behavior: One arc across five parts — a Swedish house gets a name, the name hardens into an ethic, the ethic becomes public buildings worldwide, the public turns on them and they come down, then the style is listed and rebuilt. Titles read as beats that advance the story rather than topic labels; each part opens on a visibly reset page, and the two evidence tables land as the story's factual floor rather than an appendix.
+- mode_references: instructional, narrative
+- mode_behavior: Combine an instructional concept-and-anatomy progression (etymology, formal rules, typologies, field identification checklist) inside a chronological narrative arc from 1950 post-war ethic through 1960s expansion, late-20th-century backlash and demolition, to 21st-century heritage listing and neobrutalist revival.
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: brutalist
-- visual_style_behavior: Newsprint field guide. Irregular two-, three-, and four-column measures mixed on one 12-column ruleset; hairline column dividers with 6-10 px full-bleed rule bars slicing sections; an oversized masthead numeral crossing the top rule as the deck's continuity carrier; one grid cell per page inverted to solid ink with paper-light type as the focal cell; a single rotated stamp box breaking the grid at one deliberate point on anchor pages; rx=0 everywhere, strictly flat, halftone dot pattern as the only texture. Photography enters only as high-contrast duotone cropped hard into a ruled box. Colour is punctuation — the spot red appears at most twice per page.
+- visual_style_references: brutalist, editorial
+- visual_style_behavior: Pair brutalist structural candor — exposed carbon-ink grid rules, sharp zero-radius rectilinear and chamfered geometry, monumental heavy sans display headers, inverted solid-ink focal cells, and strictly flat elevation — with editorial monograph discipline: warm cast-concrete stone paper ground, generous readable gutters, monospace catalog stamps and plate numbers, disciplined hairline dividers, and italic serif pull quotes.
 
 ## colors
-- background: #F2F0EA
-- secondary_bg: #E2DFD5
-- primary: #14110F
-- accent: #C8331E
-- secondary_accent: #6E6A62
-- body_text: #1C1A17
-- secondary_text: #55514A
-- divider: #9A958B
-- surface: #E2DFD5
-- grid: #C9C5BA
-- block_shade: #D8D4C8
+- background: #EFECE6
+- secondary_bg: #E3DFD6
+- primary: #141210
+- accent: #C83E2B
+- secondary_accent: #3D4F5F
+- body_text: #1E1C1A
+- secondary_text: #59544D
+- divider: #B8B2A6
+- surface: #F7F5F0
+- scrim: #141210
 
 ## typography
-- font_family: Cambria
-- title_family: Arial Black
-- body_family: Cambria
-- subtitle_family: Cambria
-- cover_title_family: Arial Black
-- display_numeral_family: Arial Black
-- lead_family: Cambria
-- data_family: Consolas
-- annotation_family: Consolas
-- table_body_family: Consolas
-- footnote_family: Consolas
-- body: 20
+- font_family: Arial, sans-serif
+- title_family: Arial Black, sans-serif
+- display_family: Arial Black, sans-serif
+- data_hero_family: Arial Black, sans-serif
+- body_family: Arial, sans-serif
+- annotation_family: Consolas, monospace
+- footnote_family: Consolas, monospace
+- quote_family: Georgia, serif
+- cover_title: 56
+- chapter_title: 48
+- data_hero: 44
 - title: 36
-- subtitle: 26
-- annotation: 16
-- cover_title: 80
+- subtitle: 28
 - lead: 24
-- display_numeral: 120
-- data: 22
-- table_body: 16
-- footnote: 12
+- body: 22
+- quote: 22
+- annotation: 16
+- footnote: 14
 
 ## icons
 - library: chunk-filled
-- inventory: chunk-filled/building, chunk-filled/block-quote, chunk-filled/calendar, chunk-filled/trash, chunk-filled/bookmark, chunk-filled/globe, chunk-filled/hammer, chunk-filled/user, chunk-filled/book, chunk-filled/link
+- inventory: chunk-filled/building, chunk-filled/city, chunk-filled/museum, chunk-filled/bridge, chunk-filled/compass-drafting, chunk-filled/ruler, chunk-filled/cube, chunk-filled/layers, chunk-filled/grid-masonry, chunk-filled/columns, chunk-filled/hammer, chunk-filled/book-open, chunk-filled/globe, chunk-filled/map-pin, chunk-filled/shield-check, chunk-filled/triangle-exclamation, chunk-filled/cloud-rain, chunk-filled/leaf, chunk-filled/recycle, chunk-filled/eye, chunk-filled/square-checkmark, chunk-filled/badge-check, chunk-filled/quote-left, chunk-filled/clock, chunk-filled/flag
 
 ## images
-- p01: images/cover_beton_brut_duo.png | source=web | crop=adaptive
-- p07: images/boston_city_hall_half.png | source=web | crop=no-crop
-- p12: images/demolition_mono.png | source=web | crop=adaptive
-- p14: images/ningbo_museum_duo.png | source=web | crop=no-crop
+- p01: images/photo_barbican_cover.jpg | source=web | crop=adaptive
+- p07_left: images/photo_boston_city_hall.jpg | source=web | crop=adaptive
+- p07_right: images/photo_national_theatre.jpg | source=web | crop=adaptive
+- p08: images/photo_geisel_library.jpg | source=web | crop=adaptive
+- p09: images/photo_genex_tower.jpg | source=web | crop=adaptive
+- p13: images/photo_preston_bus_station.jpg | source=web | crop=adaptive
+- p14: images/photo_ningbo_museum.jpg | source=web | crop=adaptive
 
 ## page_visualizations
-- P09: table/record_table
-- P13: table/record_table
+- P03: chart/column_chart
+- P06: chart/horizontal_bar_chart
+- P10: table/record_table
+- P11: chart/donut_chart
+- P12: table/comparison_matrix
 
 ## page_rhythm
 - P01: anchor
 - P02: dense
 - P03: dense
-- P04: breathing
-- P05: dense
+- P04: dense
+- P05: anchor
 - P06: dense
 - P07: dense
 - P08: dense
 - P09: dense
 - P10: dense
-- P11: breathing
+- P11: dense
 - P12: dense
 - P13: dense
 - P14: dense
-- P15: anchor
-- P16: anchor
+- P15: breathing
 
 ## pptx_structure
 - mode: flat
@@ -96,10 +97,5 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- font-family 写单一具体名不要逗号栈 (user)
-- 英文 deck 不要出现 CJK 字体名做主字体 (user)
-- 不能整张彩照直贴 (user)
-- 不为原生而降级图型 (user)
-- 音效不配 (user)
-- 配对两端都不能是 Native-ready 对象 (user)
-- 入场用 entrance 家族,别全部 fade (user)
+- NO AI-generated fake landmarks (user)
+- Do NOT copy the tiny 120px thumbnails from Brutalist_architecture_Wikipedia_files/ (user)

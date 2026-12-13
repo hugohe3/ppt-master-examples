@@ -7,47 +7,50 @@
 
 ## communication
 - primary_language: en-GB
-- audience: The executive committee of a 200-person UK professional-services firm — managing partner, COO, finance director, HR director and two practice heads, sceptical of advocacy numbers and accountable for client service and senior retention
-- objective: Put an auditable go/no-go decision in front of the committee so that each member can separate the robust evidence from the self-reported and non-significant, name the conditions that would make this fail here, and approve, reject or defer a defined pilot with owners, metrics and kill criteria
-- core_message: The wellbeing case is strong and controlled, the business case is unproven rather than disproven on the pilots' own admission, and professional services is the observed failure mode — so commit to a six-month redesign-first pilot on 100-80-100 in two practice groups with pre-agreed kill criteria, not to the policy
+- audience: Executive committee (managing partner, practice heads, CFO, COO, HR director) of an illustrative 200-person UK professional-services firm
+- objective: Weigh verified 100-80-100 four-day week evidence against statistical caveats and consultancy failure modes so the committee rejects firm-wide rollout and compressed hours and votes on a gated 6-month staggered pilot.
+- core_message: International trials prove employee wellbeing gains but not commercial proof for a 200-person consultancy; authorise 2–3 months of workflow redesign and a reversible 6-month staggered pilot governed by hard kill gates.
 - consumption_mode: text
 
 ## mode
-- mode: pyramid
+- mode: custom
+- mode_references: pyramid
+- mode_behavior: Conclusion-first executive pyramid governed by consulting-decision; open with the board verdict and three MECE pillars on P02, pair every empirical metric directly beside its methodological caveat across P03–P07, evaluate four options on P08, engineer operational controls on P09–P10, and close on P11 with three votable resolutions.
 
 ## visual_style
-- visual_style: swiss-minimal
+- visual_style: custom
+- visual_style_references: swiss-minimal, editorial
+- visual_style_behavior: Strict A4 Swiss-minimal print grid with 0 px square geometry, flat 2D planes without shadows or gradients, crisp hairline rules, and generous print margins, paired with editorial running folios, uppercase section kickers, ruled caveat rails, and compact source provenance footnotes.
 
 ## colors
 - background: #FFFFFF
-- secondary_bg: #F2F0EB
-- primary: #16232E
-- accent: #B4471C
-- secondary_accent: #4A6B7C
-- body_text: #16232E
-- secondary_text: #5C6871
-- divider: #D6D2C9
-- surface: #F7F6F3
-- grid: #E7E3DB
-- muted: #6E777E
+- secondary_bg: #F4F6F8
+- primary: #102A43
+- accent: #B43E2F
+- secondary_accent: #1E6091
+- body_text: #1F2933
+- secondary_text: #52606D
+- divider: #D9E2EC
+- positive: #1E6B52
+- warning: #B4690E
+- grid: #E4E7EB
 
 ## typography
-- font_family: Arial
-- title_family: Arial
-- body_family: Arial
-- display_family: Arial Black
-- body: 26
-- display: 84
-- title: 44
-- subtitle: 34
-- lead: 30
-- data: 22
+- font_family: Arial, sans-serif
+- title_family: Arial, sans-serif
+- body_family: Arial, sans-serif
+- cover_title: 64
+- kpi_hero: 48
+- title: 38
+- subtitle: 28
+- lead: 26
+- body: 24
 - annotation: 20
 - footnote: 16
 
 ## icons
-- library: chunk-filled
-- inventory: chunk-filled/checkmark, chunk-filled/x, chunk-filled/minus, chunk-filled/triangle-exclamation, chunk-filled/circle-question, chunk-filled/arrow-trend-up, chunk-filled/arrow-trend-down, chunk-filled/clock, chunk-filled/users, chunk-filled/building, chunk-filled/file, chunk-filled/link, chunk-filled/flag, chunk-filled/target, chunk-filled/calendar, chunk-filled/coin
+- library: phosphor-duotone
+- inventory: phosphor-duotone/scales, phosphor-duotone/chart-bar, phosphor-duotone/heartbeat, phosphor-duotone/currency-gbp, phosphor-duotone/globe-hemisphere-west, phosphor-duotone/warning-diamond, phosphor-duotone/briefcase, phosphor-duotone/sliders-horizontal, phosphor-duotone/shield-check, phosphor-duotone/shield-warning, phosphor-duotone/clock-countdown, phosphor-duotone/users-three, phosphor-duotone/calendar-check, phosphor-duotone/check-circle, phosphor-duotone/x-circle, phosphor-duotone/gavel, phosphor-duotone/list-checks, phosphor-duotone/git-branch
 
 ## page_rhythm
 - P01: anchor
@@ -56,17 +59,20 @@
 - P04: dense
 - P05: dense
 - P06: dense
-- P07: anchor
+- P07: dense
 - P08: dense
 - P09: dense
 - P10: dense
+- P11: breathing
 
 ## page_visualizations
-- P02: chart/horizontal_bar_chart
+- P03: chart/column_chart
 - P04: chart/horizontal_bar_chart
-- P05: chart/column_chart
-- P06: table/comparison_matrix
-- P09: table/record_table
+- P05: table/comparison_matrix
+- P06: chart/grouped_bar_chart
+- P07: chart/horizontal_bar_chart
+- P08: table/comparison_matrix
+- P10: table/metric_table
 
 ## pptx_structure
 - mode: flat
