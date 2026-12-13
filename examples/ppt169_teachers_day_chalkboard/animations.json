@@ -1,127 +1,159 @@
 {
   "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    }
+  },
   "slides": {
     "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "cover-headline": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.9 },
-        "cover-title-native": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "cover-hook": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.6 },
-        "cover-theme": { "effect": "entrance_fade", "order": 4, "duration": 0.4 },
-        "cover-podium": { "effect": "entrance_fade", "order": 5, "duration": 0.5 }
+        "cover-masthead": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "trigger": "with-previous", "delay": 0.1 },
+        "cover-title-block": { "effect": "entrance_rise_up", "order": 2, "duration": 0.65, "trigger": "with-previous", "delay": 0.25 },
+        "cover-podium-art": { "effect": "entrance_fade", "order": 3, "duration": 0.6, "trigger": "with-previous", "delay": 0.45 },
+        "cover-toc-strip": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "trigger": "after-previous", "delay": 0.1 }
       }
     },
-    "02_why_910": {
+    "02_why_sep10": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "p02-date-plate": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.5 },
-        "decision-date": { "effect": "entrance_fade", "order": 4, "duration": 0.4 },
-        "reason-one": { "effect": "entrance_fade", "order": 5, "duration": 0.4 },
-        "reason-two": { "effect": "entrance_fade", "order": 6, "duration": 0.4 },
-        "number-corner": { "effect": "entrance_fade", "order": 7, "duration": 0.4 }
+        "p02-date-anchor": { "effect": "entrance_zoom", "order": 1, "duration": 0.5, "trigger": "with-previous", "delay": 0.1 },
+        "p02-reason-brace": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 2, "duration": 0.4, "trigger": "after-previous" },
+        "p02-reason-1": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "trigger": "with-previous", "delay": 0.1 },
+        "p02-reason-2": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 },
+        "p02-industry-strip": { "effect": "entrance_rise_up", "order": 5, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 }
       }
     },
-    "03_four_dates_a": {
+    "03_four_dates_early": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "chalk-timeline": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 1.0 },
-        "era-1931": { "effect": "entrance_fade", "order": 4, "duration": 0.45 },
-        "era-1939": { "effect": "entrance_fade", "order": 5, "duration": 0.45 },
-        "fact-corner": { "effect": "entrance_fade", "order": 6, "duration": 0.4 }
+        "history-timeline": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.6, "trigger": "with-previous", "delay": 0.1 },
+        "p03-col-1931": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 },
+        "p03-col-1939": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "trigger": "after-previous", "delay": 0.15 }
       }
     },
-    "04_four_dates_b": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "03_four_dates_a", "pairs": { "chalk-timeline": { "from": "chalk-timeline", "to": "chalk-timeline" } } },
+    "04_four_dates_modern": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "03_four_dates_early",
+        "pairs": {
+          "history-timeline": {
+            "from": "history-timeline",
+            "to": "history-timeline"
+          }
+        }
+      },
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "era-1951": { "effect": "entrance_fade", "order": 3, "duration": 0.45 },
-        "era-1985": { "effect": "entrance_fade", "order": 4, "duration": 0.45 },
-        "p04-focus-arrow": { "effect": "entrance_fade", "order": 5, "duration": 0.3 },
-        "number-corner": { "effect": "entrance_fade", "order": 6, "duration": 0.4 }
+        "p04-pivot-left": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "trigger": "with-previous", "delay": 0.25 },
+        "four-dates-table": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous", "delay": 0.1 }
       }
     },
-    "05_one_morning": {
+    "05_1984_motion_chain": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "step-1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.45 },
-        "step-2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "duration": 0.45 },
-        "step-3": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "duration": 0.45 },
-        "date-stamp": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "duration": 0.45 },
-        "founder-quote": { "effect": "entrance_fade", "order": 7, "duration": 0.5 }
+        "p05-relay-1": { "effect": "entrance_fade", "order": 1, "duration": 0.35, "trigger": "with-previous", "delay": 0.1 },
+        "p05-relay-2": { "effect": "entrance_fade", "order": 2, "duration": 0.35, "trigger": "after-previous", "delay": 0.08 },
+        "p05-relay-3": { "effect": "entrance_fade", "order": 3, "duration": 0.35, "trigger": "after-previous", "delay": 0.08 },
+        "p05-relay-4": { "effect": "entrance_fade", "order": 4, "duration": 0.35, "trigger": "after-previous", "delay": 0.08 },
+        "p05-relay-5": { "effect": "entrance_fade", "order": 5, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 },
+        "p05-professors": { "effect": "entrance_rise_up", "order": 6, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 },
+        "p05-wording-note": { "effect": "entrance_fade", "order": 7, "duration": 0.4, "trigger": "with-previous", "delay": 0.15 }
       }
     },
-    "06_first_teachers_day": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "05_one_morning", "pairs": { "date-stamp": { "from": "date-stamp", "to": "date-stamp" } } },
+    "06_first_teachers_day_1985": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "three-events": { "effect": "entrance_fade", "order": 3, "duration": 0.5 },
-        "number-corner": { "effect": "entrance_fade", "order": 4, "duration": 0.4 },
-        "fact-corner": { "effect": "entrance_fade", "order": 5, "duration": 0.4 }
+        "p06-hero-stat": { "effect": "entrance_zoom", "order": 1, "duration": 0.5, "trigger": "with-previous", "delay": 0.1 },
+        "p06-scene-1": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 },
+        "p06-scene-2": { "effect": "entrance_fade", "order": 3, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 },
+        "p06-scene-3": { "effect": "entrance_fade", "order": 4, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 },
+        "p06-lamp-art": { "effect": "entrance_fade", "order": 5, "duration": 0.55, "trigger": "with-previous", "delay": 0.15 },
+        "p06-echo-2026": { "effect": "entrance_rise_up", "order": 6, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 }
       }
     },
-    "07_wipe_the_board": {
-      "transition": { "effect": "wipe", "effect_options": { "direction": "right" }, "duration": 0.7 },
+    "07_board_turn_divider": {
+      "transition": {
+        "effect": "wipe",
+        "effect_options": { "direction": "right" },
+        "duration": 0.7
+      },
       "groups": {
-        "eraser-sweep": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 1.0 },
-        "transition-question": { "effect": "entrance_fade", "order": 2, "duration": 0.5 },
-        "section-note": { "effect": "entrance_fade", "order": 3, "duration": 0.4 }
+        "p07-eraser-art": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "trigger": "with-previous", "delay": 0.1 },
+        "hero-teacher-stat": { "effect": "entrance_zoom", "order": 2, "duration": 0.55, "trigger": "after-previous", "delay": 0.1 },
+        "p07-macro-schools": { "effect": "entrance_fade", "order": 3, "duration": 0.4, "trigger": "after-previous", "delay": 0.1 },
+        "p07-macro-students": { "effect": "entrance_fade", "order": 4, "duration": 0.4, "trigger": "with-previous", "delay": 0.15 }
       }
     },
-    "08_how_many_teachers": {
+    "08_teacher_scale_by_tier": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "07_board_turn_divider",
+        "pairs": {
+          "hero-teacher-stat": {
+            "from": "hero-teacher-stat",
+            "to": "hero-teacher-stat"
+          }
+        }
+      },
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "total-hero": { "effect": "entrance_fade", "order": 2, "duration": 0.5 },
-        "total-context": { "effect": "entrance_fade", "order": 3, "duration": 0.4 }
+        "tier-headcount-chart": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "trigger": "with-previous", "delay": 0.25 },
+        "p08-left-notes": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 }
       }
     },
-    "09_who_they_are": {
+    "09_education_degree_ratio": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "ratio-column": { "effect": "entrance_fade", "order": 3, "duration": 0.5 }
+        "bachelor-share-chart": { "effect": "entrance_fade", "order": 1, "duration": 0.5, "trigger": "with-previous", "delay": 0.1 },
+        "p09-separate-scope": { "effect": "entrance_rise_up", "order": 2, "duration": 0.45, "trigger": "after-previous", "delay": 0.12 },
+        "p09-ratios-card": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "trigger": "after-previous", "delay": 0.12 }
       }
     },
-    "10_world_teacher_days": {
+    "10_world_teachers_day": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "globe-illustration": { "effect": "entrance_fade", "order": 3, "duration": 0.5 },
-        "unesco-note": { "effect": "entrance_fade", "order": 4, "duration": 0.4 }
+        "world-dates-table": { "effect": "entrance_fade", "order": 1, "duration": 0.5, "trigger": "with-previous", "delay": 0.1 },
+        "p10-globe-sidebar": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous", "delay": 0.12 }
       }
     },
-    "11_snow_at_the_gate": {
+    "11_chengmen_snow_story": {
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "gushi-column": { "effect": "entrance_fade", "order": 3, "duration": 0.55 },
-        "shishuo-column": { "effect": "entrance_fade", "order": 4, "duration": 0.55 }
+        "p11-snow-visual": { "effect": "entrance_fade", "order": 1, "duration": 0.6, "trigger": "with-previous", "delay": 0.1 },
+        "p11-quote-block": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous", "delay": 0.1 },
+        "classical-seal-motif": { "effect": "entrance_zoom", "order": 3, "duration": 0.4, "trigger": "with-previous", "delay": 0.15 },
+        "p11-reading-tags": { "effect": "entrance_rise_up", "order": 4, "duration": 0.45, "trigger": "after-previous", "delay": 0.1 }
       }
     },
-    "12_board_corners": {
+    "12_classical_teacher_quotes": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "11_chengmen_snow_story",
+        "pairs": {
+          "classical-seal-motif": {
+            "from": "classical-seal-motif",
+            "to": "classical-seal-motif"
+          }
+        }
+      },
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "lead-claim": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "quote-corner": { "effect": "entrance_fade", "order": 3, "duration": 0.45 },
-        "riddle-corner": { "effect": "entrance_fade", "order": 4, "duration": 0.45 },
-        "technique-corner": { "effect": "entrance_fade", "order": 5, "duration": 0.45 }
+        "p12-quote-1": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "trigger": "with-previous", "delay": 0.25 },
+        "p12-quote-2": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 },
+        "p12-quote-3": { "effect": "entrance_fade", "order": 3, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 },
+        "p12-quote-4": { "effect": "entrance_fade", "order": 4, "duration": 0.4, "trigger": "after-previous", "delay": 0.08 }
       }
     },
-    "13_say_it_to_them": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "12_board_corners", "pairs": { "chalk-stub": { "from": "chalk-stub", "to": "chalk-stub" } } },
+    "13_chalkboard_tribute_closing": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "masthead": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.5 },
-        "greeting-banner": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "closing-takeaway": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.7 },
-        "phrase-tips": { "effect": "entrance_fade", "order": 4, "duration": 0.5 },
-        "sources-column": { "effect": "entrance_fade", "order": 5, "duration": 0.5 },
-        "flower-illustration": { "effect": "entrance_fade", "order": 6, "duration": 0.5 }
+        "p13-tribute-board": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "trigger": "with-previous", "delay": 0.12 },
+        "p13-provenance-box": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous", "delay": 0.15 }
       }
     }
   }

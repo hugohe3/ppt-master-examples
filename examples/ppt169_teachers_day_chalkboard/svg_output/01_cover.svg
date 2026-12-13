@@ -1,48 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="cover" font-family="&quot;Microsoft YaHei&quot;, Arial, sans-serif" font-size="22">
   <defs>
-    <pattern id="chalkDust" data-pptx-pattern="pct5" data-pptx-fg="#55635B" data-pptx-bg="#1E2B27" patternUnits="userSpaceOnUse" width="18" height="18">
-      <rect x="0" y="0" width="18" height="18" fill="#1E2B27"/>
-      <circle cx="4" cy="5" r="0.9" fill="#55635B"/>
-      <circle cx="13" cy="12" r="0.7" fill="#55635B"/>
-    </pattern>
+    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14251E" stop-opacity="0.72" />
+      <stop offset="56%" stop-color="#14251E" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#14251E" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="chalkRuleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F2C864" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#8EC6D6" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#8EC6D6" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
-  <rect id="board-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#chalkDust)"/>
-  <g id="board-frame" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="frame" data-pptx-frame="0 0 1280 720" data-pptx-av-adj1="val 3400" fill="#3A3129" stroke="none">
-<path d="M 0 0 L 1280 0 L 1280 720 L 0 720 Z M 24.48 24.48 L 24.48 695.52 L 1255.52 695.52 L 1255.52 24.48 Z"/>
-</g>
-  <rect id="chalk-ledge" data-pptx-role="decoration" x="24.48" y="676" width="1231.04" height="19.52" fill="#33291F"/>
+  <!-- Native background + chalkboard surface -->
+  <rect id="bg-base" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1B3127" />
+  <image id="bg-chalkboard" data-pptx-role="background" href="../images/cover_chalkboard_bg.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" />
+  <rect id="bg-scrim" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#coverScrim)" />
 
-  <g id="cover-headline" data-pptx-bounds="182 92 896 329">
-    <image href="../images/cover_lettering.png" x="190" y="100" width="880" height="313" preserveAspectRatio="xMidYMid meet"/>
+  <!-- Masthead ribbon badge -->
+  <g id="cover-masthead" data-pptx-bounds="84 72 428 56">
+    <g id="p01-masthead-badge" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="88 78 416 44" fill="#233D31" stroke="#F2C864" stroke-width="2">
+      <path d="M 88 78 L 496.67 78 L 504 85.33 L 504 122 L 504 122 L 95.33 122 L 88 114.67 L 88 78 Z" />
+    </g>
+    <use data-icon="tabler-outline/chalkboard-teacher" x="108" y="88" width="24" height="24" fill="#F2C864" stroke-width="2" />
+    <text x="142" y="107" font-size="18" font-weight="bold" fill="#F2C864">第 42 个教师节 · 2026 年 9 月 10 日</text>
   </g>
 
-  <g id="cover-title-native" data-pptx-bounds="190 445 620 86">
-    <text x="190" y="482" font-family="KaiTi, &quot;Trebuchet MS&quot;, serif" font-size="32" fill="#F4F1E8">粉笔写下的节日 · 教师节黑板报</text>
-    <text x="190" y="518" font-size="18" fill="#B4AE9E">2026 年 9 月 10 日 · 我国第 42 个教师节</text>
+  <!-- Hero title & official theme -->
+  <g id="cover-title-block" data-pptx-bounds="84 156 690 278">
+    <text x="88" y="238" font-family="KaiTi, Cambria, serif" font-size="68" font-weight="bold" fill="#F4F1E8">粉笔写下的节日</text>
+    <g id="p01-star-a" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="star5" data-pptx-frame="618 250 22 22" fill="#F2C864" stroke="none">
+      <path d="M 618 258.4 L 626.4 258.4 L 629 250 L 631.6 258.4 L 640 258.4 L 633.2 263.6 L 635.8 272 L 629 266.81 L 622.2 272 L 624.8 263.6 Z" />
+    </g>
+    <path d="M 90 264 Q 340 256 604 266" fill="none" stroke="url(#chalkRuleGrad)" stroke-width="4" stroke-linecap="round" />
+    <text x="88" y="318" font-family="KaiTi, Cambria, serif" font-size="28" font-weight="bold" fill="#F2C864">「大力弘扬教育家精神，共筑尊师重教风尚」</text>
+    <text x="88" y="366" fill="#F4F1E8">一卷面向师生与家长的教室黑板报专题卷：<tspan x="88" dy="34">从 <tspan fill="#F2C864" font-weight="bold">1985 年立法定格 9·10</tspan>，到 <tspan fill="#8EC6D6" font-weight="bold">1870.10 万名</tspan>专任教师。</tspan></text>
   </g>
 
-  <g id="cover-hook" data-pptx-bounds="190 548 500 100">
-    <line x1="190" y1="556" x2="238" y2="556" stroke="#F3C969" stroke-width="4" stroke-linecap="round"/>
-    <text x="190" y="590" font-size="30" fill="#E8E4D8">今天是第 <tspan fill="#F3C969" font-weight="bold">42</tspan> 个教师节。<tspan x="190" dy="48">这个日子,改了四次才定下来。</tspan></text>
+  <!-- Three-section wall-newspaper index strip -->
+  <g id="cover-toc-strip" data-pptx-bounds="84 462 710 132">
+    <g id="toc-part-1">
+      <rect x="88" y="468" width="222" height="118" rx="8" fill="#172B22" fill-opacity="0.88" stroke="#466155" stroke-width="1.5" stroke-dasharray="6,4" />
+      <use data-icon="tabler-outline/calendar-event" x="106" y="484" width="26" height="26" fill="#F2C864" stroke-width="2" />
+      <text x="142" y="504" font-size="18" font-weight="bold" fill="#F2C864">01 由来与立法</text>
+      <text x="106" y="538" font-size="18" fill="#C5D0C8">四次寻日曲折变迁<tspan x="106" dy="26">与 44 天立法接力</tspan></text>
+    </g>
+    <g id="toc-part-2">
+      <rect x="328" y="468" width="222" height="118" rx="8" fill="#172B22" fill-opacity="0.88" stroke="#466155" stroke-width="1.5" stroke-dasharray="6,4" />
+      <use data-icon="tabler-outline/users-group" x="346" y="484" width="26" height="26" fill="#8EC6D6" stroke-width="2" />
+      <text x="382" y="504" font-size="18" font-weight="bold" fill="#8EC6D6">02 教师数据像</text>
+      <text x="346" y="538" font-size="18" fill="#C5D0C8">1870.10 万分学段<tspan x="346" dy="26">结构与学历口径</tspan></text>
+    </g>
+    <g id="toc-part-3">
+      <rect x="568" y="468" width="222" height="118" rx="8" fill="#172B22" fill-opacity="0.88" stroke="#466155" stroke-width="1.5" stroke-dasharray="6,4" />
+      <use data-icon="tabler-outline/book-2" x="586" y="484" width="26" height="26" fill="#E6867C" stroke-width="2" />
+      <text x="622" y="504" font-size="18" font-weight="bold" fill="#E6867C">03 全球与典源</text>
+      <text x="586" y="538" font-size="18" fill="#C5D0C8">世界教师日图谱<tspan x="586" dy="26">程门立雪与师道句</tspan></text>
+    </g>
   </g>
 
-  <g id="cover-theme" data-pptx-bounds="720 556 300 92">
-    <text x="720" y="584" font-size="18" fill="#9FD0C0">今年教师节主题</text>
-    <text x="720" y="616" font-size="16" fill="#B4AE9E">大力弘扬教育家精神,<tspan x="720" dy="24">共筑尊师重教风尚</tspan></text>
+  <!-- Right chalkboard podium vignette -->
+  <g id="cover-podium-art" data-pptx-bounds="820 132 396 462">
+    <image href="../images/art_podium.png" x="836" y="152" width="364" height="346" preserveAspectRatio="xMidYMid meet" />
+    <g id="p01-star-b" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="star5" data-pptx-frame="1174 534 18 18" fill="#8EC6D6" stroke="none">
+      <path d="M 1174 540.88 L 1180.88 540.88 L 1183 534 L 1185.12 540.88 L 1192 540.88 L 1186.44 545.12 L 1188.56 552 L 1183 547.75 L 1177.44 552 L 1179.56 545.12 Z" />
+    </g>
+    <text x="1010" y="550" font-family="KaiTi, Cambria, serif" fill="#C5D0C8" text-anchor="middle">「三尺讲台，一支粉笔写春秋」</text>
   </g>
 
-  <g id="cover-podium" data-pptx-bounds="1050 460 180 145">
-    <image href="../images/art_podium.png" x="1050" y="460" width="180" height="145" preserveAspectRatio="xMidYMid meet"/>
-  </g>
-
-  <g id="cover-marks" data-pptx-bounds="1090 96 150 120">
-    <path d="M1104 128 L1131 128 M1117 115 L1117 141" stroke="#9FD0C0" stroke-width="3" stroke-linecap="round"/>
-    <path d="M1168 172 L1189 172 M1178 162 L1178 182" stroke="#E8A0A8" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="1216" cy="120" r="4" fill="#F3C969"/>
-  </g>
-
-  <g id="cover-signature" data-pptx-bounds="190 650 420 24">
-    <text x="190" y="666" font-size="16" fill="#B4AE9E">班级板报组 编 · 资料截至 2026 年 9 月 10 日</text>
+  <!-- Cover provenance line -->
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="140 624 1000 36">
+    <text x="640" y="646" font-size="14" fill="#C5D0C8" text-anchor="middle">权威资料溯源：中华人民共和国教育部官网与《2025 年全国教育事业发展统计公报》· UNESCO · 《论语》《师说》《宋史》（共 36 条已核事实）</text>
   </g>
 </svg>

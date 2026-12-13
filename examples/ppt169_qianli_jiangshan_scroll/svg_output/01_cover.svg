@@ -1,18 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial" data-pptx-page-role="cover">
-<rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F3ECDA"/>
-<g id="cover-painting" data-pptx-bounds="515 0 765 720">
-<svg id="cover-painting-crop" x="515" y="0" width="765" height="720" viewBox="0 0 0.7237 1" preserveAspectRatio="none" overflow="hidden"><image href="../images/scroll_start.jpg" x="0" y="0" width="1" height="1" preserveAspectRatio="none"/></svg><rect x="515" y="0" width="3" height="720" fill="#A8734A"/>
-</g>
-<g id="cover-lettering" data-pptx-bounds="56 150 430 130">
-<image href="../images/word_qianli.png" x="60" y="160" width="400" height="107" preserveAspectRatio="xMidYMid meet"/>
-</g>
-<g id="cover-title" data-pptx-bounds="60 285 440 135">
-<text x="64" y="330" font-family="KaiTi, Times New Roman" font-size="48" fill="#1F2422">《千里江山图》</text><text x="64" y="395" font-family="KaiTi, Times New Roman" font-size="36" fill="#2B5C8A">十八岁的青绿</text>
-</g>
-<g id="cover-hook" data-pptx-bounds="60 440 440 110">
-<text x="64" y="480" font-size="32" fill="#1F2422"><tspan x="64" dy="0">十八岁的少年，半年，</tspan><tspan x="64" dy="46">画了一卷近十二米的江山</tspan></text>
-</g>
-<g id="cover-caption" data-pptx-bounds="60 590 440 80">
-<text x="64" y="618" font-size="20" fill="#6E675B"><tspan x="64" dy="0">北宋 · 王希孟 · 绢本设色</tspan><tspan x="64" dy="30">51.5 × 1191.5 cm · 故宫博物院藏</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="cover"
+     font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <radialGradient id="vitrineGlow" cx="72%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#264754" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#1B2A32" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#161D22" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentRuleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B53B2B"/>
+      <stop offset="45%" stop-color="#9E6B3E"/>
+      <stop offset="100%" stop-color="#2F7A67" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="vitrineShadow" x="-8%" y="-10%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Museum Darkroom Background -->
+  <rect id="p01-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#161D22"/>
+  <rect id="p01-ambient-glow" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#vitrineGlow)"/>
+
+  <!-- Native Office Preset: Gallery Mounting Corner -->
+  <g id="p01-corner-tl" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="36 36 56 56" data-pptx-av-adj1="val 8000" data-pptx-av-adj2="val 8000" fill="#9E6B3E" stroke="none" fill-opacity="0.55">
+    <path d="M 36 36 L 92 36 L 87.52 40.48 L 40.48 40.48 L 40.48 87.52 L 36 92 Z"/>
+  </g>
+
+  <!-- Archival Exhibition Eyebrow -->
+  <g id="p01-eyebrow" data-pptx-bounds="64 92 436 44">
+    <text x="64" y="116" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#C9A276" letter-spacing="1">北宋政和三年（1113） · 故宫博物院藏</text>
+    <rect x="64" y="129" width="296" height="2" fill="url(#accentRuleGrad)"/>
+  </g>
+
+  <!-- Monumental Cover Title & Cinnabar Seal -->
+  <g id="p01-title-block" data-pptx-bounds="64 166 436 186">
+    <text x="64" y="242" font-family="SimSun, Cambria, serif" font-size="72" font-weight="bold" fill="#F5EFE2">千里江山图</text>
+    <rect x="444" y="180" width="38" height="82" rx="3" fill="#B53B2B"/>
+    <text x="463" y="213" font-family="SimSun, Cambria, serif" font-size="22" font-weight="bold" fill="#F5EFE2" text-anchor="middle">青</text>
+    <text x="463" y="246" font-family="SimSun, Cambria, serif" font-size="22" font-weight="bold" fill="#F5EFE2" text-anchor="middle">绿</text>
+    <text x="64" y="316" font-family="SimSun, Cambria, serif" font-size="28" fill="#8CC4B4">王希孟传世唯一青绿长卷导赏</text>
+  </g>
+
+  <!-- Core Cover Hook -->
+  <g id="p01-hook" data-pptx-bounds="64 380 436 130">
+    <line x1="64" y1="388" x2="64" y2="496" stroke="#9E6B3E" stroke-width="2.5"/>
+    <text x="84" y="422" font-size="24" fill="#EAE1CE">
+      <tspan x="84" dy="0">十八岁少年王希孟，用<tspan fill="#7CC2D8" font-weight="bold">半年</tspan>时间</tspan>
+      <tspan x="84" dy="40">画完一卷近<tspan fill="#7CC2D8" font-weight="bold">十二米</tspan>的北宋山河</tspan>
+    </text>
+  </g>
+
+  <!-- Archival Artifact Metadata Footer -->
+  <g id="p01-meta" data-pptx-bounds="64 568 436 96">
+    <line x1="64" y1="576" x2="476" y2="576" stroke="#344048" stroke-width="1"/>
+    <text x="64" y="608" font-family="Consolas, Microsoft YaHei, monospace" font-size="16" fill="#B8B0A0">
+      <tspan x="64" dy="0">文物号：新00146004 · 绢本设色</tspan>
+      <tspan x="64" dy="28">尺幅：纵 51.5 厘米 × 横 1191.5 厘米</tspan>
+    </text>
+  </g>
+
+  <!-- Illuminated Museum Vitrine: Authentic Opening Scroll Scan -->
+  <g id="p01-vitrine" data-pptx-bounds="528 96 696 568">
+    <rect x="536" y="108" width="680" height="464" fill="#0F1418" stroke="#9E6B3E" stroke-opacity="0.65" stroke-width="1.5" filter="url(#vitrineShadow)"/>
+    <image href="../images/scroll_start.jpg" x="544" y="116" width="664" height="448" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="544" y="116" width="664" height="448" fill="none" stroke="#EAE1CE" stroke-opacity="0.22" stroke-width="1"/>
+    <text x="536" y="600" font-size="14" fill="#9E988C">
+      <tspan x="536" dy="0">故宫博物院藏《千里江山图》卷首真迹（Wikimedia Commons 公有领域扫描）</tspan>
+      <tspan x="536" dy="22">右侧留存宋锦装裱与历代藏印，左上为乾隆御题诗“江山千里望无垠”</tspan>
+    </text>
+  </g>
 </svg>

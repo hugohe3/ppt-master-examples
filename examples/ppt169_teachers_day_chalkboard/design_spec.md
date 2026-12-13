@@ -1,30 +1,30 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# 粉笔写下的节日 · 教师节黑板报 - Design Spec
+# teachers_day_chalkboard_2026 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | 粉笔写下的节日 · 教师节黑板报 |
+| Project Name | teachers_day_chalkboard_2026 |
 | Canvas Format | PPT 16:9 (1280×720) |
 | Page Count | 13 |
-| Primary Language | zh-Hans-CN |
-| Target Audience | 中小学师生与到校家长,以及负责出黑板报的宣传委员和班主任;他们知道教师节是 9 月 10 日,但基本说不出这个日期怎么定下来的,也没见过教师队伍的整体数字 |
-| Communication Intent | 先把教师节的来历讲清楚(四次改期与 1985 年设节的动议链条),再用官方数据让"老师"这个群体有具体体量感,最后落到今天就能做出的尊师表达;顺序上"讲清来历"优先于"讲数据",数据服务于情感落点 |
-| Desired Audience Outcome | 看完能说出教师节为什么定在 9 月 10 日、能举出至少一个尊师典故,并愿意在今天对老师说一句具体的话 |
-| Core Message / Ask / Action | 教师节不是凭空定下来的——它被提了四次、改了四次日期,才在 1985 年落到 9 月 10 日;今天全国有 1870.10 万名专任教师站在讲台后面 |
-| Delivery Context | 主:教室投影,班会课上由老师或宣传委员逐页讲;次:导出后作为校园公众号推文素材与打印板报底稿留存 |
-| Artifact Afterlife | 存档复用——明年教师节换一组数据可再用;也可拆页作为黑板报版式参考 |
+| Primary Language | zh-CN |
+| Target Audience | 中小学师生、到校家长与关注教育的公众，以及校园教师节主题活动与黑板报策划组织者 |
+| Communication Intent | 以教室黑板报图文体例讲清我国教师节自 1931 年历经四次改期至 1985 年立法定格 9 月 10 日的完整脉络，用教育部 2025 年统计公报数据呈现全国 1870.10 万名专任教师的学段结构、生师比与分口径学历面貌，并串联世界教师日与中华古籍尊师原典，让节日纪念兼有史实厚度与讲台温度 |
+| Desired Audience Outcome | 听众能说清 9 月 10 日设节的两重理由与四次历史变迁，记住 1870.10 万专任教师的分学段体量及口径差异，辨识世界教师日与多国设节渊源、准确记诵至少一则古籍尊师原句，并愿意在 9 月 10 日向一位具体老师表达具体谢意 |
+| Core Message / Ask / Action | 我国教师节历经四次改期，于 1985 年经第六届全国人民代表大会常务委员会第九次会议定于 9 月 10 日；2026 年迎来第 42 个教师节，全国 1870.10 万专任教师正托举 28040.43 万在校生 |
+| Delivery Context | 主要为校园主题班会、教师节庆祝活动与教育文化分享的 13–15 分钟现场主讲投影；次要为会后可独立翻阅留存的教室黑板报图文电子卷 |
+| Artifact Afterlife | 作为学校与班级教师节黑板报策划参考卷、权威事实科普档案及原生可编辑 PPTX 演示稿 |
 | Reading Mode | balanced |
-| Content Strategy | 自采事实为唯一数字与史实来源,官方共识与出处不确的传闻分开写并标注;版式上按黑板报栏目自由重组,不受源文件段落顺序约束 |
-| Design Style | 黑板报:深板面 + 干涩粉笔笔触 + 粉质彩粉点缀;每页一块板报版面(报头 + 主栏 + 小栏目 + 粉笔花边) |
+| Content Strategy | 严格忠于 36 条已核外部事实（F001–F036）；所有历史日期、会议全称、统计公报数值、口径边界（七学段合计差额与学前专科学历口径）及古籍原字（如《师说》作“受业”不作“授业”）逐一据源书写，绝不杜撰数字或未经核实的人物故事 |
+| Design Style | 教室黑板报·刊头分栏卷（Direction 0：三套方案中择优——对比 Direction 1 教史档案·双栏讲义卷与 Direction 2 三尺讲台·致敬展陈卷，Direction 0 兼顾教室黑板报的亲切温度、13 页均衡可读性与图表表格数据清晰度） |
 | AI Image Acquisition Path | auto |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — 最终 Stage-2 proactive 默认值 `true`,用户未作相反指示 |
-| Custom Animations | enabled — 用户在任务书中明确要求 `animations.json` 与自定义入场/承接动画 |
-| Narration Audio | disabled — 最终 Stage-2 proactive 默认值 `false` |
-| Created Date | 2026-09-10 |
+| Speaker Notes | enabled — explicit user instruction |
+| Custom Animations | enabled — explicit user instruction |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-13 |
 
 ## II. Canvas Specification
 
@@ -33,8 +33,8 @@
 | Format | PPT 16:9 |
 | Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | 上下左右各 56px;板面木框内侧再留 20px 粉笔留白 |
-| Content Area | x 56–1224, y 56–664(可用 1168 × 608) |
+| Margins | 左右 56 px，上下 44 px |
+| Content Area | 1168 × 632 px（x: 56–1224，y: 44–676） |
 
 ## III. Visual Theme
 
@@ -42,33 +42,34 @@
 
 - **Mode**: custom
 - **Mode References**: narrative, instructional
-- **Mode Behavior**: 全卷主轴用 narrative 的 situation → tension → resolution 走"教师节被提了四次、改了四次日期,才落到 9 月 10 日"这条曲折;每一页内部改用 instructional 的分块并列——一个主栏把这一段讲透,两到三个小栏目(数字角/小知识角/名言角)平行承载可扫读的碎片,像真实黑板报那样一版多栏。转场页用板擦擦过的动作完成幕的切换。
+- **Mode Behavior**: 全卷叙事主轴循 narrative 的起承转合推进——先以“为何是 9 月 10 日”悬念破题，再展开 1931–1985 年四次改期波折与 44 天立法接力，中段借“擦净旧板书”幕间页切入 2025 年 1870.10 万专任教师的数据群像，后段拓展至世界教师日图谱与古籍尊师原典，最终落回写给老师的黑板寄语；各内容页内部循 instructional 原则进行有序分解、分栏对照与口径显性标示，让史实、数据与情感都清晰可读。
 - **Visual style**: chalkboard
-- **Theme**: 教室后墙的一整排黑板报——深板面、木框、粉笔槽;报头是手写粉笔艺术字,主栏用手绘粉笔框圈住,小栏目用非对齐点的粉笔线框,页脚有粉笔灰与半截粉笔头
-- **Tone**: 怀旧、亲切、课堂气;不端着,也不卖萌
+- **Theme**: 教室黑板报美学（Editorial Slate-Green Chalkboard）——深板岩绿黑板铺底，手绘感粉笔双线框与虚线分栏划分版面，温润粉笔白正文搭配克制淡彩粉笔高亮（鹅黄标标题与核心数字、浅天蓝标数据与国际注解、珊瑚粉标情感与典籍摘录、薄荷青辅佐分级）；跨页视觉母题为“黑板报刊头横额、粉笔角星与底部木质粉笔槽页码条”，封面完整呈板报总版头，内容页收束为细粉笔页眉与粉笔槽脚标，P07 转场页借板擦拂尘自然换幕。
+- **Tone**: 怀旧温润、克制雅致、史实严谨而富教室讲台温度
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #1E2B27 | 黑板板面主色(深墨绿石板) |
-| Secondary background | #26352F | 栏目底板、板面分区、木框内侧的稍亮区块 |
-| Primary | #F4F1E8 | 主粉笔白——报头、主标题、主栏正文的主要笔迹 |
-| Accent | #F3C969 | 粉质暖黄——重点圈画、关键数字、当前节点 |
-| Secondary accent | #9FD0C0 | 粉质薄荷绿——次级强调、图表第二序列、时间轴刻度 |
-| Body text | #E8E4D8 | 正文粉笔字 |
-| Secondary text | #B4AE9E | 注释、栏目落款、图注、来源行 |
-| Divider | #46564F | 粉笔分栏线、表格格线、栏目边框 |
-| Chalk rose | #E8A0A8 | 粉质胭脂——图表第三序列与引文标记 |
-| Surface | #2B3A34 | 小栏目卡片抬起一档的底 |
-| Grid | #38473F | 图表网格发丝线(比 divider 更淡) |
-| Block shade | #24322C | 手绘框的错位投影块(平涂,非阴影) |
+| Background | `#1B3127` | 深板岩绿黑板主底色，承载全部粉笔图文 |
+| Secondary background | `#14251E` | 深邃板岩绿底槽、顶底刊头带与凹陷对照底色 |
+| Primary | `#F4F1E8` | 温润粉笔白，用于主要粉笔线条、边框、主标题与核心图标 |
+| Accent | `#F2C864` | 鹅黄粉笔，用于重点标题词、年份徽章、核心指标与关键强调 |
+| Secondary accent | `#8EC6D6` | 浅天蓝粉笔，用于数据主系列、国际对照表头与口径标签 |
+| Body text | `#F4F1E8` | 高对比粉笔白正文（相对 `#1B3127` 对比度 > 11:1，确保远距清晰） |
+| Secondary text | `#C5D0C8` | 柔灰绿粉笔尘辅助色，用于说明、坐标轴刻度和出处注脚 |
+| Divider | `#466155` | 粉笔细虚线与分栏隔线 |
+| Chalk coral | `#E6867C` | 珊瑚粉彩粉笔，用于温情提示、古籍批注与强调对比线 |
+| Chalk mint | `#9FD0C0` | 薄荷青粉笔，用于次级数据条、分类胶囊与辅助标尺 |
+| Surface | `#233D31` | 轻抬粉笔黑板分栏面板底色，区分主次区块而不显网页硬卡 |
+| Grid | `#314D40` | 图表辅助网格线与表格淡分隔线 |
+| Block shade | `#172B22` | 粉笔暗衬底块，承载口径提醒或古籍注释区 |
 
 ### AI Image Strategy
 
 - **Image Rendering**: chalkboard
-- **Visual**: 粉笔画在深色石板上——干涩起毛的白色主线、粉质彩色点染、笔画末端有断续与粉尘,没有渐变与高光,没有描边外框
-- **Mood**: 课间刚被人画完的那块黑板报,粉笔灰还浮在空气里;像小学教室后墙拍下来的一角
+- **Visual**: 深板岩绿教室黑板全景肌理底板与统一风格原生透明粉笔手绘小插画家族：干燥微晕粉笔线条、以温白粉笔为主线稿并轻点鹅黄/珊瑚粉/浅天蓝淡彩，纯平面无投影，无多余边框背景卡片，自然融入教室黑板报版面。
+- **Mood**: 怀旧、温润、带着三尺讲台与课后黑板报气息的手绘校园插画氛围，宛如美术课代表在深绿黑板角落一笔一画勾出的节日配图。
 
 ## IV. Typography System
 
@@ -76,47 +77,44 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | 手写楷体,粉笔书写的顿挫感 | KaiTi | Trebuchet MS | serif |
-| Body | 清晰黑体,投影可读 | Microsoft YaHei | Arial | sans-serif |
-| Quote | 古文引句,竖排感的楷书 | KaiTi | Times New Roman | serif |
-| Data | 等高数字,图表与数字角专用 | Trebuchet MS | Trebuchet MS | sans-serif |
-| Annotation | 小字注释与图注 | Microsoft YaHei | Arial | sans-serif |
-| Emphasis | 等高数字,比率强调 | Trebuchet MS | Trebuchet MS | sans-serif |
+| Title | 手写板书楷体（对比气质） | KaiTi | Cambria | serif |
+| Body | 清晰无衬线黑板正文 | Microsoft YaHei | Arial | sans-serif |
+| Quote | 典雅古籍楷体 | KaiTi | Times New Roman | serif |
+| Data | 等高醒目无衬线数字 | Trebuchet MS | Microsoft YaHei | sans-serif |
+| Annotation | 干净紧凑小字无衬线 | Microsoft YaHei | Arial | sans-serif |
+| Display | 封面与幕间大号板书楷体 | KaiTi | Cambria | serif |
 
-- **Typography upgrade (Reference)**: 若目标机安装了「华文行楷」或「方正粉笔体」,可将 Title 与 Quote 角色替换为其一,粉笔手写感更强;未安装时保持 KaiTi
-- **Title stack**: `KaiTi, "Trebuchet MS", serif`
+- **Title stack**: `KaiTi, Cambria, serif`
 - **Body stack**: `"Microsoft YaHei", Arial, sans-serif`
 - **Quote stack**: `KaiTi, "Times New Roman", serif`
 - **Data stack**: `"Trebuchet MS", "Microsoft YaHei", sans-serif`
 - **Annotation stack**: `"Microsoft YaHei", Arial, sans-serif`
-- **Emphasis stack**: `"Trebuchet MS", "Microsoft YaHei", sans-serif`
-- **Role rationale**: Emphasis 是 P09 三个生师比数字反复出现的比率显示档,低于 Data 的 64 而高于 Subtitle,须单独命名;Quote 与 Data 各自需要不同族——古文引句要楷体的书写体势,而 KaiTi 的数字不等高,图表与数字角必须换成等高数字的 Trebuchet MS
+- **Display stack**: `KaiTi, Cambria, serif`
+- **Role rationale**: `Quote` 专用于《论语》《师说》《宋史》典籍摘抄；`Data` 选用等高阿拉伯数字清晰的 Trebuchet MS 承载 1870.10 万、99.47% 与图表坐标；`Display` 保持封面和幕间转场大字板书气质；`Annotation` 统一数据口径与来源出处小注。
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 24 |
-| Title | 44 |
-| Subtitle | 32 |
-| Cover title | 84 |
-| Column head | 28 |
-| Lead | 30 |
-| Quote | 30 |
-| Data | 64 |
+| Display | 68 |
+| Data | 54 |
+| Title | 40 |
+| Subtitle | 28 |
+| Quote | 28 |
+| Lead | 26 |
+| Body | 22 |
 | Annotation | 18 |
-| Emphasis | 40 |
-| Footnote | 16 |
+| Footnote | 14 |
 
 ## V. Layout Principles
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: 视线从左上角报头(艺术字 + 原生标题)进入,沿主栏向右下读完,再被粉笔花边引到右侧或下方的小栏目;每页只有一个主栏
-- **Composition tendency**: 一版多栏的板报式分区——主栏占约三分之二,小栏目沿一条边排开;分区靠粉笔线与留白,不靠卡片堆叠
-- **Cross-page continuity**: 木框与粉笔槽每页复现且位置不变;报头永远在左上;页脚右下角永远有半截粉笔与粉笔灰;时间轴弧线在 P03–P05 连续推移
-- **Spacing posture**: variable by page rhythm——anchor 页放空,dense 页栏目排满但每栏内部保持行距宽松
-- **Spacing anchors**: 页边距 56px;区块间距 32px;分栏槽 40px;圆角 12px;正文行高 38px
+- **Hierarchy direction**: 顶栏版报栏目名与主标题定调 → 中心或左侧主论点/核心视觉（大图、原生图表、表格或巨型数字）抓住视线 → 右侧或下方分栏证据与口径小注完成核验与延展。
+- **Composition tendency**: 借黑板报非对称分栏、手绘粉笔括弧、横向年代带、双栏典籍摘抄与开阔留白呼吸页交替推进，避免千篇一律的等分卡片网格。
+- **Cross-page continuity**: 顶部细粉笔栏目徽标与底部粉笔槽来源页码条保持克制统一；三大焦点主体 Morph 贯通相邻叙事转折（P03→P04 四次改期时间轴、P07→P08 1870.10 万核心指标板、P11→P12 古籍师道印徽）。
+- **Spacing posture**: 依 `page_rhythm` 动态张弛——`anchor` 与 `breathing` 页保持宽阔深绿黑板留白，`dense` 页通过粉笔虚线分栏与清晰行距维持从容可读。
+- **Spacing anchors**: page margin 56 px, block gap 24 px, column gutter 28 px, corner radius 8 px, body leading 1.45
 
 ## VI. Icon Usage Specification
 
@@ -125,229 +123,287 @@
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
-| icons/tabler-outline/chalkboard-teacher.svg | 教师、讲台、课堂角色 |
-| icons/tabler-outline/school.svg | 学校、学段、校园场景 |
-| icons/tabler-outline/pencil.svg | 书写、提议、起草 |
-| icons/tabler-outline/book-2.svg | 典籍、课文、引文出处 |
-| icons/tabler-outline/calendar-event.svg | 日期、节点、改期 |
-| icons/tabler-outline/quote.svg | 名言角、引句标记 |
-| icons/tabler-outline/award.svg | 表彰、优秀教师 |
-| icons/tabler-outline/users-group.svg | 教师队伍、人数规模 |
-| icons/tabler-outline/star.svg | 粉笔星点缀、重点标记 |
-| icons/tabler-outline/bulb.svg | 小知识角、提示 |
-| icons/tabler-outline/ruler-2.svg | 度量、比例、生师比 |
-| icons/tabler-outline/world.svg | 各国教师节 |
-| icons/tabler-outline/snowflake.svg | 程门立雪 |
-| icons/tabler-outline/mail-heart.svg | 慰问信、给老师的话 |
-| icons/tabler-outline/link.svg | 来源链接栏 |
+| `tabler-outline/chalkboard-teacher` | 教室讲台、教师职业、版报刊头标志 |
+| `tabler-outline/school` | 学校规模、校园教育体系与学段标识 |
+| `tabler-outline/pencil` | 粉笔书写、备课批改与板报摘抄 |
+| `tabler-outline/book-2` | 古籍文献、《论语》《师说》与典籍出处 |
+| `tabler-outline/calendar-event` | 节日日期、9 月 10 日与历史年份节点 |
+| `tabler-outline/quote` | 古籍原句引述与主题引语 |
+| `tabler-outline/award` | 优秀教师表彰、省级集体与个人荣誉 |
+| `tabler-outline/users-group` | 专任教师队伍与在校生群体规模 |
+| `tabler-outline/star` | 重点标注、黑板角星装饰与关键提示 |
+| `tabler-outline/bulb` | 创意萌发、王梓坤院士提议灵感 |
+| `tabler-outline/world` | UNESCO 世界教师日与国际日期对照 |
+| `tabler-outline/snowflake` | 程门立雪冬季雪夜典故意象 |
+| `tabler-outline/mail-heart` | 写给老师的感谢信、寄语与温暖致谢 |
+| `tabler-outline/scale` | 立法决议、人大常委会与放假办法口径 |
+| `tabler-outline/certificate` | 教师学历比例与“双师型”专业素养 |
+| `tabler-outline/checklist` | 献给老师的几件具体小事与资料核验清单 |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P08 | chart | column_chart | 按学段比较 2025 年专任教师人数,让"1870 万"落成七根可读的柱子 |
-| P09 | chart | horizontal_bar_chart | 比较四个学段专任教师中本科及以上学历的比例,呈现学历结构的台阶 |
-| P10 | table | record_table | 六个国家/国际组织各占一行,列出教师节日期与它的来历 |
+| P04 | table | record_table | 汇总 1931–1985 年我国四次教师节的日期、发起主体与推行结果 |
+| P08 | chart | column_chart | 对比 2025 年全国七个学段专任教师规模分布（单位：万人） |
+| P09 | chart | horizontal_bar_chart | 对比同口径（本科及以上）四个学段专任教师学历比例（%） |
+| P10 | table | record_table | 对照世界教师日与中、印、韩、美、泰五国教师节日期与渊源 |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_lettering.png | 1760×627 | 2.81:1 | 封面刊头艺术字「粉笔写下的节日」 | Illustration | 横贯封面上半的手写粉笔大字,原生副标题在其正下方另起一行 | no-crop | slice | Generated | Derived from cover_head_sheet.png; grid cell 1 | embedded | local |
-| head_p02.png | 800×158 | 5.06:1 | P02 刊头字 | Illustration | 报头左上角,原生小标题在其右下 | no-crop | slice | Generated | Derived from head_sheet_a.png; grid cell 1 | embedded | local |
-| head_p03.png | 800×124 | 6.46:1 | P03 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_a.png; grid cell 2 | embedded | local |
-| head_p04.png | 800×139 | 5.75:1 | P04 刊头字 | Illustration | 报头左上角,与 P03 同位承接 | no-crop | slice | Generated | Derived from head_sheet_a.png; grid cell 3 | embedded | local |
-| head_p05.png | 800×170 | 4.7:1 | P05 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_a.png; grid cell 4 | embedded | local |
-| head_p06.png | 800×174 | 4.61:1 | P06 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_a.png; grid cell 5 | embedded | local |
-| head_p07.png | 1400×255 | 5.49:1 | P07 转场页刊头字 | Illustration | 居中放大,作为幕间大字 | no-crop | slice | Generated | Derived from head_sheet_a.png; grid cell 6 | embedded | local |
-| head_p08.png | 800×148 | 5.4:1 | P08 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_b.png; grid cell 1 | embedded | local |
-| head_p09.png | 800×143 | 5.58:1 | P09 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_b.png; grid cell 2 | embedded | local |
-| head_p10.png | 800×201 | 3.99:1 | P10 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_b.png; grid cell 3 | embedded | local |
-| head_p11.png | 800×234 | 3.42:1 | P11 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_b.png; grid cell 4 | embedded | local |
-| head_p12.png | 800×251 | 3.18:1 | P12 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_b.png; grid cell 5 | embedded | local |
-| head_p13.png | 800×201 | 3.98:1 | P13 刊头字 | Illustration | 报头左上角 | no-crop | slice | Generated | Derived from head_sheet_b.png; grid cell 6 | embedded | local |
-| art_chalk_stub.png | 694×483 | 1.44:1 | 半截粉笔与板擦——页脚复现物与承接件 | Illustration | 页脚右下角小尺寸复现;P07 放大为主角 | no-crop | slice | Generated | Derived from chalk_sheet.png; grid cell 1 | none | local |
-| art_podium.png | 765×593 | 1.29:1 | 讲台与黑板一角——封面与数字页的场景锚 | Illustration | 封面右下角压住木框;P08 缩小为栏目角标 | no-crop | slice | Generated | Derived from chalk_sheet.png; grid cell 2 | none | local |
-| art_book_brush.png | 792×519 | 1.53:1 | 线装书与毛笔——典故与引文栏的插图 | Illustration | P11 主栏右侧 | no-crop | slice | Generated | Derived from chalk_sheet.png; grid cell 3 | none | local |
-| art_snow_gate.png | 800×604 | 1.32:1 | 程门立雪——雪中门前两个身影 | Illustration | P11 主栏主视觉,与引文左右并置 | no-crop | slice | Generated | Derived from chalk_sheet.png; grid cell 4 | none | local |
-| art_globe_caps.png | 800×511 | 1.56:1 | 地球与不同学士帽——各国教师节栏插图 | Illustration | P10 表格右上角留白处 | no-crop | slice | Generated | Derived from chalk_sheet.png; grid cell 5 | none | local |
-| art_flower_card.png | 771×469 | 1.64:1 | 粉笔花与贺卡——收尾页尾花 | Illustration | P13 右下尾花 | no-crop | slice | Generated | Derived from chalk_sheet.png; grid cell 6 | none | local |
+| `cover_chalkboard_bg.jpg` | 1920×1080 | 1.78:1 | 封面全幅深板岩绿黑板报肌理底板（P01） | Background | 满版教室黑板肌理底图，中左大面积干净暗绿留白承载原生标题，底缘微露粉笔槽 | adaptive | ai | Generated | 深板岩绿教室黑板全景底板，自然柔和的粉笔擦拭淡雾纹理与极克制的四角手绘粉笔星叶边饰，最底端隐约可见窄木质粉笔槽边缘，中上部与左侧保持开阔干净的深绿区域供大字标题清晰呈现，无任何文字、字母、数字或人物。 | none | hero_page |
+| `art_podium.png` | 560×531 | 1.05:1 | 封面右侧三尺讲台与粉笔盒视觉主道具（P01） | Illustration | 透明粉笔手绘插图直接浮于封面黑板右侧，与左侧板书主标题平衡呼应 | no-crop | slice | Generated | Sliced from sheet_chalk_vignettes.png (row 1, col 1): 木质三尺讲台、摊开教案本与粉笔盒的透明手绘粉笔插图 | none | local |
+| `art_desk_lamp.png` | 560×494 | 1.13:1 | 首届教师节温暖讲台台灯与批改本插图（P06） | Illustration | 透明粉笔手绘道具置于版面右侧底部，呼应 1985 年首届教师节的备课记忆 | no-crop | slice | Generated | Sliced from sheet_chalk_vignettes.png (row 1, col 2): 怀旧台灯暖光、叠放作业本与红笔的透明手绘粉笔插图 | none | local |
+| `art_eraser_chalk.png` | 560×443 | 1.26:1 | 幕间转场“擦黑板”黑板擦与粉笔灰意象（P07） | Illustration | 透明粉笔板擦与尘雾置于转场页右上侧，直观传递擦旧板书、翻开今日数据一页的节奏 | no-crop | slice | Generated | Sliced from sheet_chalk_vignettes.png (row 1, col 3): 木柄黑板擦拂起粉笔灰尘与两截粉笔的透明手绘粉笔插图 | none | local |
+| `art_globe_books.png` | 560×522 | 1.07:1 | 世界教师日页面地球仪与典籍伴读插图（P10） | Illustration | 透明粉笔地球仪置于国际对照表右栏上方，建立全球教师节的视觉锚点 | no-crop | slice | Generated | Sliced from sheet_chalk_vignettes.png (row 2, col 1): 教室地球仪与叠放书本的透明手绘粉笔插图 | none | local |
+| `art_snow_gate.png` | 560×516 | 1.09:1 | 程门立雪页面左侧雪夜庭门与书生剪影插画（P11） | Illustration | 较大尺寸透明粉笔雪夜柴门插画居左半幅，与右侧《宋史》楷体原句形成诗意对位 | no-crop | slice | Generated | Sliced from sheet_chalk_vignettes.png (row 2, col 2): 雪夜木门庭院与两位侍立书生剪影的透明手绘粉笔插图 | none | local |
+| `art_carnation_card.png` | 430×560 | 0.77:1 | 结语致谢黑板寄语页康乃馨与谢师卡（P13） | Illustration | 透明康乃馨与手写贺卡信封点缀左侧致谢板下缘，温柔收束全卷 | no-crop | slice | Generated | Sliced from sheet_chalk_vignettes.png (row 2, col 3): 康乃馨花束与手折谢师贺卡的透明手绘粉笔插图 | none | local |
 
 ## IX. Content Outline
 
-### Part 1: 这个日子是怎么来的
+### Part 1: 版头与由来——九月十日怎样落到黑板上
 
-#### Slide 01 - 封面 · 粉笔写下的节日
+#### Slide 01 - 封面：粉笔写下的节日
 
-- **Audience move**: 知道今天是教师节 → 意识到这个日期本身有故事,愿意读下去
-- **Relationships**: 三个单元——刊头(节日名)、当届标记(第 42 个、2026-09-10)、今年主题;当届标记与主题是刊头的从属说明(parent)
-- **Cover impact**: 钩子(binding)——「今天是第 42 个教师节。这个日子,改了四次才定下来。」;构图 Reference:艺术字横贯上半,原生副标题压在其下,右下角讲台插图咬住木框
-- **Composition**: 单焦点——报头艺术字独大,其余全部让位
+- **Audience move**: 听众从“只知道 9 月 10 日是教师节”的日常印象 → 进入教室黑板报情境，带着“它从何而来、今天有多少老师、古人如何尊师”的三重好奇展开阅读
+- **Relationships**: 2026 年第 42 个教师节官方主题与三大篇章导引构成 `parent` 总分统领关系
+- **Composition**: 全幅深绿黑板肌理铺底，左侧开放区落超大号楷体原生主标题与官方主题副题、底栏嵌三大篇章索引胶囊，右侧浮置透明粉笔三尺讲台插画，外框饰以手绘粉笔双线与角星
+- **Cover impact**: 绑定钩子——「2026·第 42 个教师节｜粉笔写下的节日：从 1985 年立法定格到 1870.10 万名专任教师的教室黑板报」；构图可自由微调
 - **Title**: 粉笔写下的节日
-- **Core message**: 教师节的日期改过四次,今天是它定型后的第 42 个年头
-- **Content**: 副标题「教师节黑板报 · 2026 年 9 月 10 日 · 第 42 个教师节」· 今年主题「大力弘扬教育家精神,共筑尊师重教风尚」· 落款「班级板报组 编」
-- **Images**: cover_lettering.png 作显示层,原生标题另起一行;art_podium.png 压右下木框
-- **Motion suggestion**: 刊头字按笔顺逐笔写出,副标题随后浮现;粉笔插图最后落位
-- **Fact IDs**: F001
-- **page_rhythm**: anchor
+- **Core message**: 2026 年 9 月 10 日迎来我国第 42 个教师节，本卷黑板报以权威史料与统计公报还原节日由来、教师群像与尊师传统
+- **Content**:
+  - 刊头眉标：第 42 个教师节 · 2026 年 9 月 10 日 · 教室黑板报专题卷
+  - 主标题：粉笔写下的节日
+  - 副标题：大力弘扬教育家精神，共筑尊师重教风尚
+  - 卷首三栏预告：一、四次改期与 1985 立法由来 ｜ 二、1870.10 万专任教师数据实像 ｜ 三、世界图谱与古籍尊师原典
+  - 底部标注：全部史实、数据与古籍均溯源教育部公报、UNESCO 及权威典籍（36 条核验事实）
+- **Images**: `cover_chalkboard_bg.jpg`（满版黑板肌理底板），`art_podium.png`（右侧透明粉笔讲台视觉道具）
+- **Motion suggestion**: 开场标题与主题副题温和渐显，右侧讲台粉笔插画与三栏导引依次轻柔浮现
+- **Fact IDs**: F001, F008, F013
 
-#### Slide 02 - 为什么是九月十日
+#### Slide 02 - 为什么是 9 月 10 日：开学伊始的两重考量
 
-- **Audience move**: 只知道日期 → 能说出选 9 月 10 日的两条官方理由,并记住 1985-01-21 这个决定日
-- **Relationships**: 两个单元——"哪一天作的决定"与"为什么选这一天";后者是前者的理由(link),两条理由之间是并列(membership)
-- **Composition**: 左侧一个大日期块作焦点,右侧两条理由平行排开
-- **Title**: 为什么是九月十日
-- **Core message**: 1985 年 1 月 21 日,第六届全国人大常委会第九次会议决定,每年 9 月 10 日为教师节
-- **Content**: 决定日「1985.01.21」与会议全称 · 理由一:新生入学伊始即开始尊师重教,给"教师教好、学生学好"创造气氛 · 理由二:9 月份全国性节日少,便于集中组织活动和宣传报道 · 数字角「9·10」
-- **Visualization**: 无独立数据对象;日期块为原生 SVG 排版
-- **Motion suggestion**: 日期块先立住,两条理由依次从粉笔线上滑入
-- **Fact IDs**: F008, F009
-- **page_rhythm**: breathing
+- **Audience move**: 听众从把 9 月 10 日当成理所当然的日历日期 → 理解其背后“新生入学气氛”与“9 月节日稀少”的现实考量，以及三大行业性节日和不放假的法定定位
+- **Relationships**: 9 月 10 日核心日期与两条设节理由为 `parent` 因果支撑；三大行业性节日（教师节、护士节、记者节）为 `membership` 并列成员；“行业性节日”与“法定不放假”为 `contrast` 口径界定
+- **Composition**: 呼吸型非对称黑板报版面——左侧手绘粉笔圆圈框住超大号「9·10」日历锚点与法定定位小牌，右侧上下两大粉笔括弧栏并排解析两条设节理由，底部通栏呈现“全国仅有的三个行业性节日”徽标带
+- **Title**: 为什么教师节定在 9 月 10 日？
+- **Core message**: 选定 9 月 10 日既因新学年开学伊始最宜营造尊师氛围，又因 9 月全国性节日较少，便于集中组织宣传
+- **Content**:
+  - 左侧视觉焦点：9 月 10 日（1985 年 1 月 21 日经第六届全国人民代表大会常务委员会第九次会议正式确立）
+  - 考量一·开学气象：新生入学伊始即开展尊师重教活动，有助于为“教师教好、学生学好”创造良好气氛
+  - 考量二·节期避峰：9 月份全国性节日少，便于社会各界集中时间组织活动并突出宣传报道
+  - 行业节日定位：我国仅有的三个行业性节日之一（另两个为护士节、记者节）
+  - 法定放假口径：依据《全国年节及纪念日放假办法》第五条，教师节等纪念日均不放假——老师们往往仍在三尺讲台度过自己的节日
+- **Motion suggestion**: 左侧 9·10 粉笔圆徽先立住，右侧两条考量与底部行业节日条依次显现
+- **Fact IDs**: F008, F009, F011, F012
 
-#### Slide 03 - 改了四次的日子(上)
+#### Slide 03 - 曲折寻日（上）：1931「六·六」与 1939「八·二七」
 
-- **Audience move**: 以为教师节一直是 9 月 10 日 → 知道 1931 年和 1939 年各有过一个不同的教师节
-- **Relationships**: 一条时间序列(order)上的两个节点;两个节点之间是对比(contrast)——一个由教师自发、政府未承认,一个由政府另立、未能推行
-- **Composition**: 一条手绘粉笔弧线横贯页面,两个节点挂在弧线上,弧线右端留白指向下一页
-- **Title**: 改了四次的日子(上)
-- **Core message**: 头两个教师节,一个不被承认,一个推不下去
-- **Content**: 1931「六·六」:邰爽秋、程其保等发起,拟定每年 6 月 6 日,发表《教师节宣言》,提出改善教师待遇、保障教师工作、增进教师修养三项目标;教师自发设立,当时的国民党政府没有承认,但在各地产生了一定影响 · 1939「八·二七」:决定另立孔子诞辰日 8 月 27 日为教师节,颁发《教师节纪念暂行办法》,当时未能在全国推行 · 小知识角:自 1931 年以来共有过 4 种不同日期和性质的教师节
-- **Motion suggestion**: 弧线先画出,两个节点按年份先后点亮;弧线右端保持未完成
+- **Audience move**: 听众从以为教师节始于 1985 年 → 得知自 1931 年起我国曾有 4 种不同日期和性质的教师节，并看清前两次自发倡议与孔子诞辰设节的来龙去脉
+- **Relationships**: 1931 → 1939 → 1951 → 1985 构成 `order` 历史时序；1931「六·六」与 1939「八·二七」在发起主体与推行结果上构成 `contrast` 对照
+- **Composition**: 上部横向贯穿四节点粉笔年代丝带（点亮前两站 1931 与 1939，后两站留作灰粉笔预告）；主体左右双栏粉笔板报深入对比 1931 教育界自发《教师节宣言》三目标与 1939 孔子诞辰《暂行办法》
+- **Title**: 四次寻日（上）：1931「六·六」与 1939「八·二七」
+- **Core message**: 自 1931 年以来我国共有过 4 种不同日期和性质的教师节；前两次分别源于教育界自发呼声与孔子诞辰纪念，但均未能在全国稳固推行
+- **Content**:
+  - 顶部四站年代带：1931「六·六」（当前聚焦）→ 1939「八·二七」（当前聚焦）→ 1951「五·一」→ 1985「九·一〇」
+  - 左栏 · 1931 年「六·六」教师节：教育界知名教授邰爽秋、程其保等发起联络京、沪教育界人士，拟定每年 6 月 6 日为教师节，并发表《教师节宣言》
+  - 宣言三项目标：① 改善教师待遇 ② 保障教师工作 ③ 增进教师修养
+  - 推行实况：由教师自发组织设立，当时的国民党政府没有承认，但在全国各地产生了一定影响
+  - 右栏 · 1939 年「八·二七」教师节：1939 年决定另立孔子诞辰日 8 月 27 日为教师节，并颁发《教师节纪念暂行办法》
+  - 推行实况：当时未能在全国推行，教师节依然缺乏稳固的全国性落脚日
+- **Motion suggestion**: 顶部四站年代丝带 `history-timeline` 作为焦点 Morph 起点，向 Slide 04 推进高亮至后两站并收束到表头上方
 - **Fact IDs**: F002, F003, F004, F012
-- **page_rhythm**: dense
 
-#### Slide 04 - 从五一到九一〇(下)
+#### Slide 04 - 曲折寻日（下）：1951「五·一」至 1985「九·一〇」立法定格
 
-- **Audience move**: 知道前两次改期 → 补齐后两次,能完整复述四次变迁
-- **Relationships**: 承接上一页的同一条时间序列(order),补上第三、第四个节点;第三个节点与第四个节点之间是转折(contrast)
-- **Composition**: 同一条粉笔弧线从上一页推移过来,左端两个旧节点淡去,右端两个新节点点亮
-- **Title**: 从五一到九一〇
-- **Core message**: 并进"五一"的教师节缺少教师的特点,直到 1985 年才有了自己的日子
-- **Content**: 1951「五·一」:4 月 19 日,教育部长和中国教育工会全国委员会主席发表书面谈话,宣布"五一国际劳动节"同时为教师节;由于这一天缺少教师的特点,执行的结果并不理想 · 1985「九·一〇」:1 月 11 日国务院提出议案,1 月 21 日第六届全国人大常委会第九次会议作出决议 · 数字角:四次改期,历时 54 年
-- **Motion suggestion**: 弧线与前两个节点保持位置不动,后两个节点依次点亮,第四个节点用暖黄圈住
-- **Fact IDs**: F005, F007, F008
-- **page_rhythm**: dense
+- **Audience move**: 听众从了解民国两次尝试 → 看清 1951 年合设“五一”为何行之不畅、1985 年人大常委会决议如何一锤定音，并通过一张四次沿革总表形成完整记忆
+- **Relationships**: 1951「五·一」与 1985「九·一〇」构成 `order` 演进与 `contrast` 结果对照；四次教师节全部要素在总表中形成 `membership` 结构化记录集
+- **Composition**: 顶部承接自 P03 滑动收紧的四站年代丝带（此刻后两站 1951 与 1985 亮起鹅黄高亮）；中下部左窄右宽——左侧精炼交代 1951“五一”试行不足与 1985 立法定格，右侧铺陈完整的原生语义四次变迁对照表
+- **Title**: 四次寻日（下）：从「五·一」合设到 1985「九·一〇」定格
+- **Core message**: 1951 年并入“五一”劳动节因缺乏教师特点执行不理想；1985 年全国人大常委会正式决议，9 月 10 日成为延续至今的法定教师节
+- **Content**:
+  - 顶部年代丝带：承接 P03，1951「五·一」与 1985「九·一〇」进入焦点高亮
+  - 左侧转折纪要：1951 年 4 月 19 日，教育部长与中国教育工会全国委员会主席发表书面谈话，宣布“五一国际劳动节”同时为教师节，但因缺少教师特点，执行结果并不理想；1985 年 1 月 21 日，第六届全国人民代表大会常务委员会第九次会议作出决议，定每年 9 月 10 日为我国教师节
+  - 右侧四次教师节总表（`four-dates-table`）：列项为「年份与名称｜日期｜发起或决定主体｜性质与推行结果」，覆盖 1931 六·六、1939 八·二七、1951 五·一、1985 九·一〇四行完整事实
+  - 底部口径小注：本卷统一采用教育部《我国教师节简介》完整表述“第六届全国人民代表大会常务委员会第九次会议”
+- **Visualization**: `four-dates-table`（`table/record_table` — 1931–1985 四次教师节日期、主体与结果对照表）
+- **Native-ready**: `four-dates-table=yes`
+- **Motion suggestion**: 顶部 `history-timeline` 承接 Slide 03 的 Morph 焦点过渡（切换高亮至 1951 与 1985）；原生表格本身不参与 Morph 配对，仅作温和入场
+- **Fact IDs**: F002, F003, F004, F005, F008, F012
 
-#### Slide 05 - 一个早上的念头
+#### Slide 05 - 44 天立法接力：从王梓坤灵感到人大常委会落槌
 
-- **Audience move**: 以为设节是一纸公文 → 知道它起于一个人某天早上的念头,经过报纸、联名、议案四步才落地
-- **Relationships**: 四个事件构成严格的时间因果链(order + link):念头 → 见报 → 联名提议 → 议案与决议
-- **Composition**: 四格粉笔链条自左向右,每格一日期一动作,末格放大
-- **Title**: 一个早上的念头
-- **Core message**: 从一个人的念头到全国性的节日,只用了 43 天
-- **Content**: 1984.12.09 王梓坤教授当天把想法告诉《北京晚报》 · 次日该报刊出《王梓坤校长建议开展尊师重教月活动》 · 1984.12.15 北师大钟敬文、启功、王梓坤、陶大镛、朱智贤、黄济、赵擎寰联名正式提议设立教师节 · 1985.01.11 国务院提出议案,01.21 全国人大常委会作出决议 · 引语角:"我也不知道为什么,那天早上一起床就忽然想到老师应该有自己的节日。"——王梓坤
-- **Motion suggestion**: 四格按时间依次出现,末格放大后与下一页的日期章对齐
+- **Audience move**: 听众从知道“1985 年设立”的静态结论 → 看到 1984 年 12 月 9 日至 1985 年 1 月 21 日短短 44 天里，学者、报界、北师大七教授、国务院与全国人大常委会环环相扣的真实动议链
+- **Relationships**: 1984.12.9 → 12.10 → 12.15 → 1985.1.11 → 1985.1.21 五个历史节点构成严格 `order` 因果递进链
+- **Composition**: 主视觉为跨越板面的五步粉笔折线接力轨，每步用原生粉笔徽章与箭头承接，底部辟出“北师大七位联名教授名录”与“会议全称口径辨析”双注解盒
+- **Title**: 44 天接力：一个清晨创意如何成为国家决议
+- **Core message**: 从 1984 年 12 月 9 日中科院院士王梓坤萌发创意，到 1985 年 1 月 21 日全国人大常委会决议通过，仅用 44 天便走完从倡议到立法的全过程
+- **Content**:
+  - 第一棒 · 1984 年 12 月 9 日：中科院院士王梓坤教授产生设立教师节的创意，并于当天告知《北京晚报》
+  - 第二棒 · 1984 年 12 月 10 日：《北京晚报》刊出《王梓坤校长建议开展尊师重教月活动》，引发社会反响
+  - 第三棒 · 1984 年 12 月 15 日：北京师范大学钟敬文、启功、王梓坤、陶大镛、朱智贤、黄济、赵擎寰七位教授联名正式提议设立教师节
+  - 第四棒 · 1985 年 1 月 11 日：国务院向全国人民代表大会常务委员会提出关于确定每年 9 月 10 日为教师节的议案
+  - 第五棒 · 1985 年 1 月 21 日：第六届全国人民代表大会常务委员会第九次会议正式作出决议，确定每年 9 月 10 日为我国教师节
+  - 史料严谨注：教育部两篇同专题网页分别写作“全国人大常委会第九次会议”与“全国人大第九次会议”，本卷严格采用带“常务委员会”之完整法定表述
+- **Motion suggestion**: 五站接力节点按时间顺序逐棒擦亮呈现，底部七位联名教授与史料注释随后浮现
 - **Fact IDs**: F006, F007, F008
-- **page_rhythm**: dense
 
-#### Slide 06 - 第一个教师节
+#### Slide 06 - 1985 年 9 月 10 日：第一个教师节的历史实景
 
-- **Audience move**: 知道日期定了 → 知道 1985 年 9 月 10 日那天真实发生了什么
-- **Relationships**: 一个日期下挂三件同日发生的事(parent + membership);另有一条与节日属性有关的小知识,与主栏无从属关系(none)
-- **Composition**: 中央一枚放大的日期章作焦点,三件事绕章排开,右下角小知识角独立成框
-- **Title**: 第一个教师节
-- **Core message**: 1985 年 9 月 10 日,中国恢复建立的第一个教师节
-- **Content**: 国家主席李先念向全国教师发出慰问信祝贺节日 · 首都召开万人庆祝大会 · 教师节期间 20 个省市共表彰 11871 个省级优秀教师集体和个人 · 数字角「11871」 · 小知识角:教师节是我国仅有的三个行业性节日之一(另两个是护士节、记者节);按《全国年节及纪念日放假办法》第五条,教师节不放假
-- **Motion suggestion**: 日期章先落下,三件事依次浮现,数字 11871 最后跳出
-- **Fact IDs**: F010, F011, F012
-- **page_rhythm**: breathing
+- **Audience move**: 听众从立法程序 → 切身感受 1985 年首届教师节全国尊师热潮的三个真实历史镜头，并与 2026 年第 42 个教师节官方主题建立跨时空回响
+- **Relationships**: 首届教师节三项标志事件为 `membership` 并列实景；1985 首届开篇与 2026 第 42 届主题形成 `link` 跨时代呼应
+- **Composition**: 呼吸型版报特写——左上半区以巨幅鹅黄粉笔数字「11,871」作为历史见证视觉锚点，中部展开首届教师节三则粉笔简报栏，右下放置透明怀旧台灯作业本插画，底栏连接 2026 第 42 个教师节主题条
+- **Title**: 1985 年 9 月 10 日：第一个教师节的三幕实景
+- **Core message**: 首个教师节以国家主席慰问信、首都万人庆祝大会和 20 省市 11,871 个省级表彰立起仪式感，这份精神绵延至 2026 年第 42 届
+- **Content**:
+  - 历史高光数据：11,871 个——第一个教师节期间，全国 20 个省市共表彰 11,871 个省级优秀教师集体和个人
+  - 实景一·主席慰问信：当时的国家主席李先念向全国教师发出慰问信，代表国家祝贺节日
+  - 实景二·万人庆祝会：首都北京召开万人庆祝大会，全社会掀起尊师重教热潮
+  - 实景三·省级大表彰：20 个省市集中表彰 11,871 个省级优秀教师集体与个人，肯定三尺讲台的长期奉献
+  - 四十一载回响：2026 年 9 月 10 日迎来我国第 42 个教师节，教育部办公厅确定主题为“大力弘扬教育家精神，共筑尊师重教风尚”
+- **Images**: `art_desk_lamp.png`（右下透明粉笔怀旧台灯与作业本红笔插画）
+- **Motion suggestion**: 11,871 主数字与三幕简报依次浮现，右下台灯插画柔光渐显
+- **Fact IDs**: F001, F010
 
-### Part 2: 讲台后面有多少人
+### Part 2: 擦黑板转幕与今天有多少老师
 
-#### Slide 07 - 擦一擦,换一版
+#### Slide 07 - 幕间板书：擦净旧粉笔，看清讲台上的 1870.10 万
 
-- **Audience move**: 读完来历 → 意识到叙述要换一个方向,从历史转向今天的教师队伍
-- **Relationships**: none
-- **Composition**: 幕间大字居中,一块板擦从左向右擦出一道干净板面,右侧露出下一版的起头
-- **Title**: 擦一擦,换一版
-- **Core message**: 日子讲完了,该讲讲今天站在讲台后面的人
-- **Content**: 幕间大字「擦一擦,换一版」 · 一行引导句:今天全国有多少位专任教师?
-- **Images**: art_chalk_stub.png 放大为主角,板擦与粉笔头并置
-- **Motion suggestion**: 板擦横向扫过,擦过之处旧笔迹消失、新板面露出;粉笔头随后落在粉笔槽上
-- **page_rhythm**: anchor
+- **Audience move**: 听众从 1931–1985 的历史纵深完成情绪呼吸与转幕 → 直观建立 2025 年全国教育体系三大宏观尺度（44.07 万所学校、28040.43 万在校生、1870.10 万专任教师）
+- **Relationships**: 历史篇章与今日数据篇章构成 `order` 章节转折；44.07 万所学校、28040.43 万在校生与 1870.10 万专任教师构成 `membership` 宏观三基数
+- **Composition**: 锚点式留白转场页——右上置透明粉笔黑板擦与扬起粉笔灰插画，中左醒目立起粉笔双框焦点数字牌「1,870.10 万 全国专任教师」（作为 Morph 起点），下方左右辅以「44.07 万所学校」与「28,040.43 万在校生」双伴生指标条
+- **Title**: 擦净旧粉笔：今天讲台上有多少老师？
+- **Core message**: 据教育部《2025 年全国教育事业发展统计公报》，全国 44.07 万所学校与 28,040.43 万在校生背后，站着 1,870.10 万名专任教师
+- **Content**:
+  - 幕间导语：PART 02 · 当代教师队伍数据实像（教育部 2025 年统计公报）
+  - 核心主数字牌（Morph 锚点）：1,870.10 万人——2025 年全国各级各类教育专任教师总规模
+  - 伴生基数一：44.07 万所——全国各级各类学校总数
+  - 伴生基数二：28,040.43 万人——全国各级各类学历教育在校生总数（约 2.80 亿名学子）
+- **Images**: `art_eraser_chalk.png`（右上透明黑板擦与粉笔灰插画）
+- **Motion suggestion**: `hero-teacher-stat`（1,870.10 万焦点数字牌）作为 Morph 起点，向 Slide 08 左侧平滑飞移并缩放为图表旁的核心总览牌
+- **Fact IDs**: F013
 
-#### Slide 08 - 讲台后面有多少人
+#### Slide 08 - 1870.10 万名老师分布在哪些学段？（原生柱状图）
 
-- **Audience move**: 对"很多老师"没有量感 → 能说出全国专任教师总数,并知道人最多的是小学
-- **Relationships**: 七个学段构成一个整体的分项(parent + membership),彼此之间按人数可比(contrast)
-- **Composition**: 上方一行总量数字,下方一幅按学段排开的柱状图占据主栏
-- **Title**: 讲台后面有多少人
-- **Core message**: 2025 年,全国专任教师 1870.10 万人
-- **Content**: 总量「1870.10 万人」,同年各级各类学校 44.07 万所、在校生 28040.43 万人 · 分学段柱状:学前 261.26、小学 645.82、初中 423.95、普通高中 237.20、中职 70.32、特殊教育 8.51、高等教育 222.36(单位:万人) · 口径注:七个学段合计 1869.42 万人,与总数的差额来自公报另计的其他学校教师,不可写成"等于总数" · 数字角「1870.10 万」
-- **Visualization**: teacher-count-by-stage = 按学段的专任教师人数柱状图(chart/column_chart);`Native-ready` teacher-count-by-stage=yes
-- **Fact IDs**: F013, F014, F015, F016, F017, F018, F019, F020
-- **page_rhythm**: dense
+- **Audience move**: 听众从 1870.10 万的宏观总数 → 看清七大学段专任教师的真实分布梯队、义务教育近六成的压舱石地位，以及分学段合计与全国总数的 0.68 万精确口径差
+- **Relationships**: 全国总数与七学段构成为 `parent` 拆解关系；七学段按规模排序构成 `order` 梯度对比；七学段合计（1869.42 万）与全国总数（1870.10 万）构成 `contrast` 口径边界说明
+- **Composition**: 左窄右宽数据展板——左侧承接自 P07 滑移而来的 `hero-teacher-stat` 总数牌 + 义务教育合计卡（1069.76 万教师 / 15687.63 万在校生）+ 透明口径小注盒；右侧主展区放置经像素坐标校准的原生 PowerPoint 七学段专任教师柱状图
+- **Title**: 1870.10 万名老师，分布在哪些学段？
+- **Core message**: 义务教育阶段集聚 1,069.76 万专任教师（小学 645.82 万、初中 423.95 万），占全国教师队伍主力；七学段合计 1,869.42 万，另有 0.68 万属工读等其他学校
+- **Content**:
+  - 左侧承接指标（Morph 终点）：全国专任教师总数 1,870.10 万人
+  - 义务教育核心亮点：义务教育阶段专任教师 1,069.76 万人，对应义务教育在校生 15,687.63 万人
+  - 右侧原生柱状图（`tier-headcount-chart`，单位：万人，按规模降序）：小学 645.82｜初中 423.95｜学前教育 261.26｜普通高中 237.20｜高等教育 222.36｜中等职业教育 70.32｜特殊教育 8.51
+  - 严谨口径提示：以上七个学段“分学段合计”为 1,869.42 万人，与全国总数 1,870.10 万人相差 0.68 万人（统计公报另含工读学校等其他学校教师），故标注“分学段合计”而不混作总数
+- **Visualization**: `tier-headcount-chart`（`chart/column_chart` — 2025 年全国七个学段专任教师规模柱状图，万人）
+- **Native-ready**: `tier-headcount-chart=yes`
+- **Motion suggestion**: 左侧 `hero-teacher-stat` 承接 Slide 07 的焦点 Morph 飞移；原生图表容器不配 Morph，随页温和淡入
+- **Fact IDs**: F013, F014, F015, F016, F017, F018, F019, F020, F021
 
-#### Slide 09 - 他们是怎样一群人
+#### Slide 09 - 学历素养与生师比：高学历底色下的分口径实像（原生条形图）
 
-- **Audience move**: 只有总数概念 → 知道教师队伍的学历结构与生师比这两个侧面
-- **Relationships**: 四个学段在同一把学历标尺上比较(contrast);生师比是另一组独立指标,与学历无从属关系(none)
-- **Composition**: 左侧横向条形图占主栏,右侧一列生师比小栏目
-- **Title**: 他们是怎样一群人
-- **Core message**: 学段越高,本科及以上学历的比例越高;而生师比在初中与普通高中最低
-- **Content**: 本科及以上学历比例:小学 85.30%、初中 95.51%、中职 97.59%、普通高中 99.47% · 生师比小栏:小学 15.76:1、初中 13.00:1、普通高中 12.81:1 · 口径注:学前教育用的是"专科及以上"96.05%,与上面四行口径不同,单独放在注释里,不进同一组比较 · 义务教育阶段专任教师合计 1069.76 万人
-- **Visualization**: teacher-degree-share = 四学段本科及以上学历比例横向条形图(chart/horizontal_bar_chart);`Native-ready` teacher-degree-share=yes
-- **Fact IDs**: F015, F016, F017, F021, F022, F023, F034, F035, F036
-- **page_rhythm**: dense
+- **Audience move**: 听众从“有多少老师”的数量认识 → 深入理解各学段教师的高学历结构与一线生师比，同时学会区分“本科及以上”与学前“专科及以上”两种不同统计口径
+- **Relationships**: 四个同口径“本科及以上”学段构成 `order` 排序比较；学前“专科及以上”口径与本科口径构成 `contrast` 严格分栏隔离；三学段生师比（小学、初中、高中）构成 `order` 递减梯度
+- **Composition**: 左主右副黑板数据双区——左侧主区呈现 4 个同口径（本科及以上）学段的原生水平条形图；右侧上下双卡分区，上卡以珊瑚粉警戒边明确单列“学前专科及以上 96.05%”与“中职双师型 57.49%”，下卡并列小学/初中/高中三学段生师比黑板尺标
+- **Title**: 学历与生师比：同口径看本科，分口径看学前
+- **Core message**: 普通高中（99.47%）、中职（97.59%）、初中（95.51%）与小学（85.30%）本科及以上占比均超八成半；学前“专科及以上”为 96.05%，统计口径不同须独立标示
+- **Content**:
+  - 左侧原生水平条形图（`bachelor-share-chart`，仅限“本科及以上学历比例”同口径四学段）：普通高中 99.47%｜中等职业教育 97.59%｜初中 95.51%｜小学 85.30%
+  - 右上独立口径专卡（不与本科组混排）：
+    - 学前教育专任教师“专科及以上”学历比例：96.05%（口径与左侧“本科及以上”不同，特此单列）
+    - 中等职业教育“双师型”专任教师占专业（技能）课程专任教师比例：57.49%
+  - 右下三学段生师比尺标卡：小学 15.76:1 ｜ 初中 13.00:1 ｜ 普通高中 12.81:1（高学段每位教师对应更精专的分科班额）
+- **Visualization**: `bachelor-share-chart`（`chart/horizontal_bar_chart` — 同口径四个学段专任教师本科及以上学历比例水平条形图）
+- **Native-ready**: `bachelor-share-chart=yes`
+- **Motion suggestion**: 左侧原生条形图先稳妥显现，右上独立口径提示卡与右下生师比尺标卡随后分步出现
+- **Fact IDs**: F015, F016, F017, F022, F023, F034, F035, F036
 
-#### Slide 10 - 世界的教师节
+#### Slide 10 - 放眼全球：世界教师日与五国设节渊源（原生语义表）
 
-- **Audience move**: 以为教师节是中国独有 → 知道各国日期不同,且每个日期背后都有一个来由
-- **Relationships**: 六行并列记录(membership),每行"日期"与"由来"之间是解释关系(link)
-- **Composition**: 一张占据主栏的原生表格,右上留白处放一枚粉笔插图
-- **Title**: 世界的教师节
-- **Core message**: 每个国家的教师节都挂在一个具体的人或一份具体的文件上
-- **Content**: 表格三列(国家/地区、日期、由来):中国 9 月 10 日 / 1985 年全国人大常委会决议;世界教师日 10 月 5 日 / 1994 年设立,纪念 1966 年 ILO-UNESCO《关于教师地位的建议》通过;印度 9 月 5 日 / 纪念学者、第二任总统拉达克里希南生日,自 1962 年起;美国 5 月第一个整周的星期二 / 1985 年起由全国教育协会确定;泰国 1 月 16 日 / 源于 1945 年 1 月 16 日《教师法》公布,1957 年首次举办;韩国 5 月 15 日 / 1965 年起定于世宗大王诞辰
-- **Visualization**: world-teacher-days = 各国教师节日期与来历记录表(table/record_table);`Native-ready` world-teacher-days=yes
-- **Images**: art_globe_caps.png 置于表格右上留白
-- **Fact IDs**: F008, F024, F025, F026, F027, F028
-- **page_rhythm**: dense
+- **Audience move**: 听众从中国 9 月 10 日的本土视角 → 抬眼看见全球共同敬师的日历坐标：联合国 10 月 5 日世界教师日，以及中、印、韩、美、泰五国各自植根文化与法治的纪念日
+- **Relationships**: 世界教师日与五国教师节构成 `membership` 国际对照记录集；各国设节依据（国际公约、先贤诞辰、立法纪念、开学节点）构成 `contrast` 文化渊源对比
+- **Composition**: 左大右小黑板图谱格局——左侧宽幅铺开 6 行原生语义对照表（清晰列明国家/组织、日期、设立年份、渊源），右侧窄栏上置透明粉笔地球仪插画，下凝练三条“全球设节的三种常见来源”读表笔记
+- **Title**: 放眼全球：世界教师日与五国设节渊源
+- **Core message**: 1994 年 UNESCO 设立 10 月 5 日世界教师日纪念 1966 年教师地位建议书；各国设节多锚定教育立法、先贤诞辰或教学周期
+- **Content**:
+  - 左侧原生语义对照表（`world-dates-table`）：
+    - 世界教师日（UNESCO）｜10 月 5 日｜1994 年｜纪念 1966 年 ILO/UNESCO《关于教师地位的建议》通过
+    - 中国｜9 月 10 日｜1985 年｜第六届全国人大常委会第九次会议决议，契合新生入学伊始
+    - 印度｜9 月 5 日｜1962 年｜纪念学者、印度第二任总统拉达克里希南诞辰（1888.9.5）
+    - 韩国｜5 月 15 日｜1965 年｜由 5 月 26 日改定于世宗大王诞辰日
+    - 美国｜5 月首整周周二｜1985 年｜由全国教育协会（NEA）确立全国教师日（National Teacher Day）
+    - 泰国｜1 月 16 日｜1957 年｜源于 1945 年 1 月 16 日《教师法》公报公布，1957 年首办官方节日
+  - 右侧读表提炼（配地球仪插画）：① 致敬公约与法规（UNESCO、泰国）② 铭记先贤与学者（印度、韩国）③ 贴合学年与行业倡导（中国、美国）
+- **Visualization**: `world-dates-table`（`table/record_table` — 世界教师日与五国教师节日期与历史渊源对照表）
+- **Native-ready**: `world-dates-table=yes`
+- **Images**: `art_globe_books.png`（右侧栏顶透明粉笔地球仪与书本插画）
+- **Motion suggestion**: 原生对照表清晰呈现，右侧地球仪与三条读表提炼依次出现
+- **Fact IDs**: F008, F009, F024, F025, F026, F027, F028
 
-### Part 3: 尊师是一件具体的事
+### Part 3: 尊师传统与写给老师的黑板报
 
-#### Slide 11 - 程门立雪
+#### Slide 11 - 程门立雪：《宋史》里跨越千年的尊师一幕
 
-- **Audience move**: 听过"程门立雪"这个成语 → 能说出它的原文出处与两个当事人,并读到《师说》里对"师"的定义
-- **Relationships**: 两个单元——典故与经典定义;二者并列(membership),共同支撑"尊师"这一主题(parent)
-- **Composition**: 左侧典故插图与原文竖排引句,右侧《师说》两句引文,中间一道粉笔分栏线
-- **Title**: 程门立雪
-- **Core message**: 尊师在古人那里是站在雪里等一个人醒来
-- **Content**: 典故原文(《宋史·杨时传》):"又见程颐于洛,时盖年四十矣。一日见颐,颐偶瞑坐,时与游酢侍立不去。颐既觉,则门外雪深一尺矣。" · 一句白话释义与人物说明(杨时、游酢、程颐) · 韩愈《师说》:"古之学者必有师。师者,所以传道、受业、解惑也。" · "是故无贵无贱,无长无少,道之所存,师之所存也。" · 引用注:两段引文的权威底本为繁体,此处转写为简体,原字词未改;"受业"不写作"授业"
-- **Images**: art_snow_gate.png 主视觉;art_book_brush.png 作《师说》栏角标
-- **Fact IDs**: F031, F032, F033
-- **page_rhythm**: dense
+- **Audience move**: 听众从现代统计与国际日历 → 沉静下来走进北宋洛阳的一场大雪，通过《宋史·杨时传》原典细节触摸中华尊师传统的敬重与克制
+- **Relationships**: 《宋史·杨时传》原句与典故三细节（四十岁拜师、偶瞑坐侍立、门外雪深一尺）构成 `parent` 原文与精读阐释关系
+- **Composition**: 诗意呼吸双栏——左半幅让大尺寸透明粉笔“雪夜庭门与拱手书生”插画自由舒展于深绿黑板，右上置“师道·典源”粉笔印徽（作为 Morph 起点），右主区竖排珊瑚粉引线旁落楷体《宋史》忠实原句，下配三枚简洁细读注签
+- **Title**: 程门立雪：《宋史》里的一尺飞雪
+- **Core message**: 年届四十的杨时与游酢在程颐门外静候师醒、雪深一尺，这则载于《宋史·杨时传》的实录写尽求学者对师长的赤诚敬意
+- **Content**:
+  - 典籍原句（《宋史·杨时传》，权威繁体底本忠实转简体，原字不改）：“（杨时）又见程颐于洛，时盖年四十矣。一日见颐，颐偶瞑坐，时与游酢侍立不去。颐既觉，则门外雪深一尺矣。”
+  - 细读注签一 · 年四十仍拜师：杨时见程颐时已年近不惑，印证求学问道不因年长而止步
+  - 细读注签二 · 偶瞑坐侍立不去：不忍惊扰先生闭目静坐，与同门游酢肃立等候
+  - 细读注签三 · 门外雪深一尺：无声的积雪厚度，成为后世最动人的尊师意象
+  - 右上焦点徽章（Morph 起点）：「师道·典源」粉笔方章（承接至 Slide 12 串联《论语》与《师说》）
+- **Images**: `art_snow_gate.png`（左侧大幅透明粉笔雪夜柴门与侍立书生插画）
+- **Motion suggestion**: 右上 `classical-seal-motif`（「师道·典源」粉笔方章）作为 Morph 焦点起点，向 Slide 12 中央轴心平滑滑动并展开串联四则古籍摘抄
+- **Fact IDs**: F033
 
-#### Slide 12 - 板报角
+#### Slide 12 - 墙角摘抄栏：《论语》与韩愈《师说》的师道四句
 
-- **Audience move**: 读完主线 → 在三个小栏目里各带走一件可复述或可动手的小东西
-- **Relationships**: 三个小栏目并列(membership),彼此无先后
-- **Composition**: 三栏等宽的小栏目并排,每栏一个手绘粉笔框,框的错位投影块用平涂
-- **Title**: 板报角
-- **Core message**: 名言、谜语、画法——黑板报该有的三个小栏目
-- **Content**: 名言角:"三人行,必有我师焉。择其善者而从之,其不善者而改之。"(《论语·述而》);"温故而知新,可以为师矣。"(《论语·为政》) · 谜语角(编者出题,非古籍典故):"一身白衣不怕脏,越写越短越漂亮,黑板上面留下字,自己却是无声响。"——打一文具 · 粉笔技法角:握笔要平推不要立着戳,粉笔侧面拖出来的宽笔画适合写报头;先用点定四角再连线,框才不歪;写完用手指抹一下笔画外缘,粉笔字才有毛边
-- **Motion suggestion**: 三栏依次浮现,谜语的答案在框内保持隐藏,由讲述者口头揭晓
-- **Fact IDs**: F029, F030
-- **page_rhythm**: breathing
+- **Audience move**: 听众从程门立雪的一则故事 → 收获四句出处可核、字字准确的《论语》与《师说》原典，并记住韩愈《师说》作“受业”而非“授业”的文字考据
+- **Relationships**: 《论语》两句（孔门求学为师之道）与韩愈《师说》两句（唐代重申师道之义）构成 `contrast` 跨时代呼应与 `membership` 经典四句辑录
+- **Composition**: 黑板报“墙角摘抄”对称四格展板，正中央由承接自 P11 的 `classical-seal-motif`（「师道·典源」粉笔方章）作为视觉轴心，左侧两格收录《论语·述而》《论语·为政》，右侧两格收录韩愈《师说》两则名句并附珊瑚粉“受业”考据小签
+- **Title**: 墙角摘抄栏：《论语》与《师说》的师道四句
+- **Core message**: 从孔子“三人行必有我师”“温故知新”，到韩愈“传道、受业、解惑”与“道之所存，师之所存”，中华师道始终以学问与道义为根
+- **Content**:
+  - 左上 · 《论语·述而》第二十二章：“子曰：三人行，必有我师焉。择其善者而从之，其不善者而改之。”——谦逊向学，人人皆可为师
+  - 左下 · 《论语·为政》第十一章：“子曰：温故而知新，可以为师矣。”——温习旧知而得新悟，方堪为人师表
+  - 右上 · 韩愈《师说》开篇：“古之学者必有师。师者，所以传道、受业、解惑也。”——【粉笔考据注】权威底本用“受业”（承授学业之义），不写作“授业”
+  - 右下 · 韩愈《师说》：“是故无贵无贱，无长无少，道之所存，师之所存也。”——打破门第与年齿，唯道是从
+  - 居中视觉枢纽（Morph 终点）：`classical-seal-motif`（「师道·典源」粉笔方章）居中统摄左儒家先秦、右中唐古文两脉师道
+- **Motion suggestion**: `classical-seal-motif` 承接 Slide 11 焦点 Morph 滑移至画幅中央，随后左右四则楷体摘抄栏依序舒展呈现
+- **Fact IDs**: F029, F030, F031, F032
 
-#### Slide 13 - 说给老师听
+#### Slide 13 - 结语：写给老师的黑板寄语与权威资料溯源
 
-- **Audience move**: 读完全篇 → 带走一句可以今天就说出口的话,并知道去哪里核对本卷的每一个数字
-- **Relationships**: 两个单元——行动建议与来源清单;二者并列(membership),来源清单是全卷事实的凭据(link)
-- **Closing impact**: 落点(binding)——「与其说'老师辛苦了',不如说出一件具体的事:哪一节课、哪一句话、哪一次你被拉了一把。」;构图 Reference:落点句独占左侧主栏,来源清单收在右侧窄栏,尾花在右下
-- **Composition**: 左重右轻——一句大字落点,右侧一列可点击的来源行
-- **Title**: 说给老师听
-- **Core message**: 把感谢说具体,把数字留下出处
-- **Content**: 落点大字 · 三条可照着说的句式提示 · 想自己查:教育部《我国教师节简介》《教师节的由来》《2025 年全国教育事业发展统计公报》、教育部《关于做好庆祝第 42 个教师节有关工作的通知》、UNESCO 世界教师日 · 落款「资料截至 2026 年 9 月 10 日」
-- **Images**: art_flower_card.png 作右下尾花
-- **Motion suggestion**: 落点句先出,来源行随后逐条浮现;粉笔头从上一页的位置移到本页落款处
-- **Fact IDs**: F001, F013, F024
-- **page_rhythm**: anchor
+- **Audience move**: 听众从历史、数据与典籍的完整阅读 → 把这份理解转化为 9 月 10 日当下可执行的一份具体致谢行动，并拿到可查证的权威出处清单
+- **Relationships**: 三件具体致谢小事为 `membership` 行动建议，与右侧全卷权威出处清单构成 `link` 情感落点与求真溯源的闭环收束
+- **Composition**: 温情收官双区——左侧占据约 58% 版幅，打造“给老师留一句黑板寄语”主面板，列三件零门槛的具体致谢小事，左下角浮置透明粉笔康乃馨与手折谢师贺卡插画；右侧 42% 为深暗衬底的“本卷 36 条事实权威溯源一览”，清晰罗列教育部、UNESCO 及古籍出处
+- **Closing impact**: 绑定落点——「不放假的节日，值得一句说给具体老师的真心话：记起一堂课、发一条不群发的问候、交一次工整的回应；2026 第 42 个教师节，向 1870.10 万名老师致敬」；构图可自由微调
+- **Title**: 写给老师的黑板寄语 · 第 42 个教师节
+- **Core message**: 9 月 10 日虽不放假，但一句说给具体老师的真挚感谢，便是对 1870.10 万名讲台守望者最暖的回响
+- **Content**:
+  - 左区主旨：今天，给一位具体的老师留一句话（2026 年 9 月 10 日 · 第 42 个教师节）
+  - 行动一 · 说出一堂记得的课：比起泛泛的“节日快乐”，提起当年课堂上一句曾点醒你的板书或批语，最能让老师动容
+  - 行动二 · 发一条不群发的问候：写上老师的姓氏与你近年的成长片段，让牵挂落地有声
+  - 行动三 · 用认真回应三尺讲台：在校同学不妨在 9 月 10 日交出一份字迹工整的作业，或抬头给出专注的眼神回应
+  - 右区 · 本卷权威资料溯源（36 条核验事实 F001–F036）：
+    - 历史与届次：中华人民共和国教育部官网《我国教师节简介》《教师节的由来》及《关于做好庆祝第 42 个教师节有关工作的通知》（F001–F012）
+    - 教师统计：教育部《2025 年全国教育事业发展统计公报》（F013–F023，F034–F036）
+    - 国际对照：UNESCO World Teachers' Day、印度 PIB、美国 NEA、Thailand NOW、Korea.net（F024–F028）
+    - 古籍典源：中国哲学书电子化计划《论语》、香港教育局指定文言经典《师说》《程门立雪》（F029–F033）
+- **Images**: `art_carnation_card.png`（左下透明粉笔康乃馨与谢师贺卡插画）
+- **Motion suggestion**: 左侧致谢寄语与三条行动小事温和显现，康乃馨贺卡插画与右侧溯源清单轻柔落定
+- **Fact IDs**: F001, F008, F011, F013, F024, F029, F031, F033
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
 - **Filename**: match each SVG filename under `notes/`
-- **Content**: 每页写给站在班上讲这块板报的老师或宣传委员——先一句把本页的板报版面指给听众看,再按主栏、小栏目的顺序讲;所有数字与史实只复述页面上已有的内容,不引入页面外的新事实;古文引句先读原文再给一句白话;涉及出处不确的传闻一律不讲
-- **Total duration**: 全卷约 11–13 分钟,平均每页 50–60 秒,P07 转场页约 20 秒
-- **Notes style**: conversational——课堂口语,可以直接对学生发问
-- **Presentation purpose**: 先把教师节的来历讲清楚,再用官方数据让教师群体有体量感,最后落到今天就能做出的尊师表达
+- **Content**: 全程使用自然温润的简体中文口语化讲稿，结合教室黑板报策展主讲人的口吻串联历史起承转合、数据解读与典籍导读；不生硬念读屏幕标题或逐字背表格，每页补充有温度的衔接过渡并主动提醒统计口径与古籍字义（如 0.68 万差额、学前专科学历口径、韩愈“受业”字义），绝不引入来源之外的编造事实
+- **Total duration**: 13–15 分钟（平均每页约 60–70 秒，封面与转场页紧凑至 35–45 秒）
+- **Notes style**: 温润亲切、叙事与科普并重的校园主题分享口吻
+- **Presentation purpose**: 以教室黑板报图文体例讲清我国教师节自 1931 年历经四次改期至 1985 年立法定格 9 月 10 日的完整脉络，用教育部 2025 年统计公报数据呈现全国 1870.10 万名专任教师的学段结构、生师比与分口径学历面貌，并串联世界教师日与中华古籍尊师原典，让节日纪念兼有史实厚度与讲台温度
