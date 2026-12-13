@@ -7,86 +7,88 @@
 
 ## communication
 - primary_language: en-US
-- audience: Working designers, front-end developers and marketers who choose colours every week and have no formal training in optics, colour science or accessibility
-- objective: Teach the minimum physical and perceptual model of colour and have it applied live, so each participant can name why a colour pair fails, check it against a WCAG threshold, extract and repair a five-colour palette, and explain why a rainbow ramp is the wrong default for ordered data
-- core_message: Most colour decisions that feel like taste are lightness decisions — separate hue from lightness, measure the lightness, and what is left is judgement you can defend
+- audience: Designers, developers, marketers, and product builders who make weekly color choices in interfaces, presentations, and print without formal color-science training
+- objective: Teach the practical mechanics of color—light physics, retinal cones, perceptual spaces, simultaneous contrast, CVD, and WCAG engineering—through live optical demonstrations and two studio exercises so participants can diagnose and build accessible palettes unaided
+- core_message: Color is not pigment magic—it is light interpreted by three retinal cones, shifted by surrounding context, and governed by measurable luminance and accessibility rules rather than fixed color-wheel formulas
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: instructional
-- mode_behavior: Run the deck as one 90-minute teaching cycle — state the observable capability first, introduce each concept only where it is needed to act, demonstrate the whole task with real input and real output, hand the same task over for timed practice, show the two mistakes with their actual cause, and close with a check that asks for application rather than recall. Titles say what the page teaches or what the learner does. Every claim is labelled RULE, CONVENTION, RECOMMENDATION or PREFERENCE, and every deliberate simplification is marked as one.
+- mode_behavior: Builds on instructional under the workshop-teaching pedagogical arc: state observable outcomes, establish the minimum physical or perceptual mechanism needed to act, prove it with worked specimens and real data, hand it over in two distinct timed studio exercises, and close with an actionable toolkit while separating physical fact, accessibility standard, and design convention.
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: swiss-minimal, editorial, sketch-notes
-- visual_style_behavior: swiss-minimal owns the skeleton — strict modular grid, flush-left alignment, exact square-cornered geometry, one large organizing plane per page, vast whitespace, strictly flat with no shadow or material. editorial owns the hierarchy — a kicker above each title, hairline rules instead of repeated cards, asymmetric column splits, and small labelled asides carrying the claim chips and source lines. sketch-notes contributes only its functional annotation layer: a hand-weight arrow pointing at one exact target, a ring around the part that changed, a short inline label beside it; no doodles, ribbons, wobbled containers or pastel blocks. The page field stays warm near-white and near-monochrome so swatches, ramps, wheels and contrast pairs are the only saturated marks on the canvas.
+- visual_style_references: swiss-minimal, editorial
+- visual_style_behavior: Combines swiss-minimal modular grid precision, hairline rules, and architectural negative space with editorial specimen typography, margin kickers, and structured reference columns on strictly neutral warm studio paper so saturated color appears exclusively inside optical diagrams, live contrast specimens, data charts, and artwork studies, while exercise slides shift into a crisp studio-lab frame with an explicit timing header.
 
 ## colors
 - background: #FAF8F4
-- secondary_bg: #EDE7DC
-- primary: #23201C
-- accent: #A8452B
-- secondary_accent: #3E5C6B
-- body_text: #2E2A25
-- secondary_text: #6B6259
-- divider: #D8D0C3
+- secondary_bg: #F0EDE6
+- primary: #1D2024
+- accent: #2563EB
+- secondary_accent: #D9532F
+- body_text: #1D2024
+- secondary_text: #575C66
+- divider: #D8D2C5
 - surface: #FFFFFF
-- grid: #E8E1D5
-- positive: #2E7D32
-- negative: #C62828
-- warning: #F57C00
+- grid: #E8E3D8
+- positive: #1F7A4D
+- warning: #B45309
+- negative: #B91C1C
 - image_rendering: custom
-- image_rendering_references: ink-notes, editorial
-- image_rendering_behavior: Explanatory pen-on-paper drawing on the deck's warm paper field. ink-notes owns the mark — confident medium-weight ink line work in the body-text tone with a slight human wobble, flat, no shadow, no grain, fills left mostly empty so the line carries the explanation. editorial owns the composition — one dominant focal subject, deliberate alignment to invisible columns, generous negative space, simple geometric forms drawn with editorial confidence rather than cartoon warmth. Colour stays under 10% of each image and comes only from the accent and secondary-accent roles, except where the subject is light itself and the spectrum it disperses may be fully saturated.
+- image_rendering_references: minimalist-swiss, editorial
+- image_rendering_behavior: Synthesizes minimalist-swiss geometric clarity, crisp optical alignments, and generous negative space with editorial paper-and-glass studio materiality and restrained flat shading; optical specimens display accurate spectral colors against strictly neutral warm off-white or transparent plates, with uniform charcoal structural outlines where diagrammatic and zero synthetic text inside generated pixels.
 
 ## typography
-- font_family: Segoe UI
-- title_family: Trebuchet MS
-- body_family: Segoe UI
-- display_family: Consolas
-- data_family: Consolas
-- body: 24
-- title: 42
-- subtitle: 32
-- annotation: 18
-- cover_title: 72
-- lead: 30
-- display: 64
-- data: 22
-- footnote: 16
+- font_family: Segoe UI, sans-serif
+- title_family: Cambria, serif
+- body_family: Segoe UI, sans-serif
+- display_family: Cambria, serif
+- code_family: Consolas, monospace
+- cover_title: 64
+- display: 48
+- title: 34
+- subtitle: 24
+- lead: 22
+- body: 20
+- label: 16
+- annotation: 14
+- footnote: 13
 
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: tabler-outline/eye, tabler-outline/bulb, tabler-outline/palette, tabler-outline/color-swatch, tabler-outline/contrast, tabler-outline/droplet, tabler-outline/device-desktop, tabler-outline/printer, tabler-outline/ruler, tabler-outline/alert-triangle, tabler-outline/circle-check, tabler-outline/circle-x, tabler-outline/clock, tabler-outline/pencil, tabler-outline/help-circle, tabler-outline/link, tabler-outline/chart-bar
+- inventory: tabler-outline/prism-light, tabler-outline/sun, tabler-outline/eye, tabler-outline/eye-off, tabler-outline/device-desktop, tabler-outline/printer, tabler-outline/layers-intersect, tabler-outline/adjustments, tabler-outline/contrast-2, tabler-outline/palette, tabler-outline/color-swatch, tabler-outline/flask, tabler-outline/clock, tabler-outline/accessible, tabler-outline/scale, tabler-outline/ruler-2, tabler-outline/circle-check, tabler-outline/alert-triangle, tabler-outline/bulb, tabler-outline/book, tabler-outline/tools, tabler-outline/external-link
 
 ## images
-- p01: images/prism_bench.jpg | source=ai | crop=adaptive
-- p03: images/eye_cones.png | source=slice | crop=no-crop
-- p04: images/press_and_screen.png | source=slice | crop=no-crop
-- p08: images/great_wave_fit.jpg | source=web | crop=no-crop
+- p01: images/cover_prism_optics.jpg | source=ai | crop=adaptive
+- p04: images/optical_eye_diagram.png | source=ai | crop=no-crop
+- p08: images/hokusai_great_wave.jpg | source=web | crop=no-crop
+- p14: images/studio_color_deck_plate.png | source=ai | crop=no-crop
 
 ## page_visualizations
-- P03: chart/column_chart
-- P07: table/comparison_matrix
-- P12: chart/horizontal_bar_chart
+- P04: chart/column_chart
+- P05: table/comparison_matrix
+- P06: chart/column_chart
+- P10: chart/horizontal_bar_chart
+- P11: table/record_table
 
 ## page_rhythm
 - P01: anchor
-- P02: anchor
+- P02: breathing
 - P03: dense
-- P04: breathing
+- P04: dense
 - P05: dense
 - P06: dense
-- P07: dense
+- P07: breathing
 - P08: dense
-- P09: dense
-- P10: breathing
+- P09: anchor
+- P10: dense
 - P11: dense
-- P12: dense
+- P12: anchor
 - P13: dense
-- P14: anchor
+- P14: breathing
 
 ## pptx_structure
 - mode: flat

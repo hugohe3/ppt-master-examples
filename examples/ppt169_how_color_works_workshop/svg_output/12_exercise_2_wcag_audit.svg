@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     font-family="Segoe UI, sans-serif" font-size="20" data-pptx-page-role="section">
+  <!-- Distinct Workshop Studio Lab Ground matching Lab 1 -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F0EDE6"/>
+  <rect id="lab-top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="8" fill="#2563EB"/>
+  <line id="bottom-rule" data-pptx-role="decoration" x1="56" y1="664" x2="1224" y2="664" stroke="#D8D2C5" stroke-width="1"/>
+
+  <!-- Distinct Workshop Exercise Banner Header -->
+  <g id="lab2-header" data-pptx-bounds="56 26 1168 122">
+    <rect x="56" y="26" width="1168" height="122" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="56" y="26" width="14" height="122" rx="3" fill="#2563EB"/>
+    <use data-icon="tabler-outline/flask" x="92" y="42" width="22" height="22" fill="#2563EB"/>
+    <text x="122" y="59" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#2563EB" letter-spacing="1.4">STUDIO LAB 02 · INDIVIDUAL AUDIT + DEBRIEF</text>
+    <!-- Timer pill -->
+    <rect x="1044" y="38" width="156" height="32" rx="4" fill="#2563EB"/>
+    <use data-icon="tabler-outline/clock" x="1058" y="45" width="18" height="18" fill="#FFFFFF"/>
+    <text x="1084" y="59" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#FFFFFF">12 MINUTES</text>
+    <text x="92" y="100" font-family="Cambria, serif" font-size="32" font-weight="700" fill="#1D2024">Lab 2 · Audit and Fix Four Bugs in a Live UI Card</text>
+    <text x="92" y="130" font-size="17" fill="#575C66">Audit the product widget on the left against WCAG 2.1/2.2 and CVD safety, then reveal the repaired accessible card.</text>
+  </g>
+
+  <!-- Morph Destination from P11 p11-wcag-badge: Audit Target Threshold Strip -->
+  <g id="p12-wcag-badge" data-pptx-bounds="56 158 1168 34">
+    <rect x="56" y="158" width="1168" height="34" rx="4" fill="#1D2024"/>
+    <text x="640" y="180" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">AUDIT PASS TARGETS:  UI BORDERS ≥ 3.0:1 (SC 1.4.11)  ·  NORMAL TEXT ≥ 4.5:1 (SC 1.4.3)  ·  ZERO HUE-ONLY STATUS (CVD)</text>
+  </g>
+
+  <!-- Left Panel: Failing UI Card with 4 Numbered Defect Pins -->
+  <g id="lab2-failing-ui" data-pptx-bounds="56 204 550 446">
+    <rect x="56" y="204" width="550" height="446" rx="6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5"/>
+    <rect x="56" y="204" width="550" height="38" rx="5" fill="#FEF2F2"/>
+    <use data-icon="tabler-outline/alert-triangle" x="76" y="213" width="18" height="18" fill="#B91C1C"/>
+    <text x="102" y="228" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#B91C1C">BEFORE · FAILING UI CARD (SCENARIO DATA)</text>
+
+    <!-- Mock SaaS Billing Widget -->
+    <rect x="82" y="258" width="498" height="250" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+    <text x="106" y="288" font-size="18" font-weight="700" fill="#1D2024">Plan Billing Status</text>
+
+    <!-- Pin 4: Hue-only dots -->
+    <circle cx="430" cy="282" r="7" fill="#16A34A"/>
+    <circle cx="452" cy="282" r="7" fill="#DC2626"/>
+    <circle cx="556" cy="282" r="12" fill="#B91C1C"/>
+    <text x="556" y="287" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+
+    <!-- Pin 1: Faint Input Border (#D1D5DB = 1.47:1 FAIL) -->
+    <text x="106" y="324" font-size="14" font-weight="700" fill="#1D2024">Invoice Email</text>
+    <rect x="106" y="334" width="414" height="40" rx="4" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="120" y="360" font-size="15" fill="#9CA3AF">billing@acme.example</text>
+    <circle cx="556" cy="354" r="12" fill="#B91C1C"/>
+    <text x="556" y="359" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+    <!-- Pin 2: Low-contrast helper text (#A1A1AA = 2.56:1 FAIL) -->
+    <text x="106" y="400" font-size="14" fill="#A1A1AA">Receipts are emailed automatically on the 1st.</text>
+    <circle cx="556" cy="396" r="12" fill="#B91C1C"/>
+    <text x="556" y="401" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+    <!-- Pin 3: Low-contrast cyan CTA (#FFFFFF on #06B6D4 = 2.43:1 FAIL) -->
+    <rect x="106" y="432" width="256" height="44" rx="5" fill="#06B6D4"/>
+    <text x="234" y="459" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Update Payment Method</text>
+    <circle cx="386" cy="454" r="12" fill="#B91C1C"/>
+    <text x="386" y="459" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+
+    <!-- Defect Audit List -->
+    <text x="82" y="534" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#B91C1C">MEASURED VIOLATIONS ON #FFFFFF CARD:</text>
+    <text x="82" y="560" font-size="14" fill="#1D2024">
+      <tspan x="82" dy="0"><tspan font-weight="700" fill="#B91C1C">[1]</tspan> Border #D1D5DB = 1.47:1 (fails SC 1.4.11 ≥ 3.0:1)</tspan>
+      <tspan x="82" dy="22"><tspan font-weight="700" fill="#B91C1C">[2]</tspan> Helper #A1A1AA = 2.56:1 (fails SC 1.4.3 ≥ 4.5:1)</tspan>
+      <tspan x="82" dy="22"><tspan font-weight="700" fill="#B91C1C">[3]</tspan> CTA #FFFFFF on #06B6D4 = 2.43:1 (fails SC 1.4.3)</tspan>
+      <tspan x="82" dy="22"><tspan font-weight="700" fill="#B91C1C">[4]</tspan> Bare red/green status dots fail CVD &amp; color-alone</tspan>
+    </text>
+  </g>
+
+  <!-- Center Native Preset Arrow -->
+  <g id="p12-audit-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="618 396 44 34" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 38000" fill="#2563EB" stroke="none">
+    <path d="M 618 405.86 L 649.08 405.86 L 649.08 396 L 662 413 L 649.08 430 L 649.08 420.14 L 618 420.14 Z"/>
+  </g>
+
+  <!-- Right Panel: Click-Reveal Repaired Accessible UI Card -->
+  <g id="lab2-repaired-card" data-pptx-bounds="674 204 550 446">
+    <rect x="674" y="204" width="550" height="446" rx="6" fill="#FFFFFF" stroke="#1F7A4D" stroke-width="1.5"/>
+    <rect x="674" y="204" width="550" height="38" rx="5" fill="#ECFDF5"/>
+    <use data-icon="tabler-outline/circle-check" x="694" y="213" width="18" height="18" fill="#1F7A4D"/>
+    <text x="720" y="228" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#1F7A4D">DEBRIEF REVEAL · ACCESSIBLE REPAIRED CARD</text>
+
+    <!-- Repaired SaaS Billing Widget -->
+    <rect x="700" y="258" width="498" height="250" rx="6" fill="#FFFFFF" stroke="#737882" stroke-width="1.2"/>
+    <text x="724" y="288" font-size="18" font-weight="700" fill="#1D2024">Plan Billing Status</text>
+
+    <!-- Fix 4: Dual-coded badges -->
+    <rect x="978" y="268" width="90" height="24" rx="4" fill="#1F7A4D"/>
+    <use data-icon="tabler-outline/circle-check" x="984" y="272" width="15" height="15" fill="#FFFFFF"/>
+    <text x="1004" y="285" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#FFFFFF">ACTIVE</text>
+    <rect x="1076" y="268" width="104" height="24" rx="4" fill="#B91C1C"/>
+    <use data-icon="tabler-outline/alert-triangle" x="1082" y="272" width="15" height="15" fill="#FFFFFF"/>
+    <text x="1102" y="285" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#FFFFFF">PAST DUE</text>
+
+    <!-- Fix 1: Accessible Input Border (#737882 = 4.43:1 PASS) -->
+    <text x="724" y="324" font-size="14" font-weight="700" fill="#1D2024">Invoice Email</text>
+    <rect x="724" y="334" width="414" height="40" rx="4" fill="#FFFFFF" stroke="#737882" stroke-width="2"/>
+    <text x="738" y="360" font-size="15" fill="#1D2024">billing@acme.example</text>
+    <circle cx="1174" cy="354" r="12" fill="#1F7A4D"/>
+    <text x="1174" y="359" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+
+    <!-- Fix 2: Readable helper caption (#575C66 = 6.71:1 PASS) -->
+    <text x="724" y="400" font-size="14" fill="#575C66">Receipts are emailed automatically on the 1st.</text>
+    <circle cx="1174" cy="396" r="12" fill="#1F7A4D"/>
+    <text x="1174" y="401" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+    <!-- Fix 3: Accessible Optical Cobalt CTA (#FFFFFF on #1D4ED8 = 6.70:1 PASS) -->
+    <rect x="724" y="432" width="256" height="44" rx="5" fill="#1D4ED8"/>
+    <text x="852" y="459" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Update Payment Method</text>
+    <circle cx="1004" cy="454" r="12" fill="#1F7A4D"/>
+    <text x="1004" y="459" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+
+    <!-- Verified Ratios Summary -->
+    <text x="700" y="534" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#1F7A4D">VERIFIED PASSING RATIOS ON #FFFFFF CARD:</text>
+    <text x="700" y="560" font-size="14" fill="#1D2024">
+      <tspan x="700" dy="0"><tspan font-weight="700" fill="#1F7A4D">[1]</tspan> Border #737882 = 4.43:1 (passes SC 1.4.11 ≥ 3.0:1)</tspan>
+      <tspan x="700" dy="22"><tspan font-weight="700" fill="#1F7A4D">[2]</tspan> Helper #575C66 = 6.71:1 (passes AA ≥ 4.5:1)</tspan>
+      <tspan x="700" dy="22"><tspan font-weight="700" fill="#1F7A4D">[3]</tspan> CTA #FFFFFF on #1D4ED8 = 6.70:1 (passes AA)</tspan>
+      <tspan x="700" dy="22"><tspan font-weight="700" fill="#1F7A4D">[4]</tspan> Dual-coded badges: 5.32:1 &amp; 6.47:1 + icons + text</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 674 1168 30" font-family="Consolas, monospace" font-size="13" fill="#575C66">
+    <text x="56" y="694">Sources: WCAG 2.1 / 2.2 SC 1.4.3 &amp; SC 1.4.11 · Exact contrast ratios verified via sRGB luminance formula</text>
+    <text x="1224" y="694" text-anchor="end">12 / 14</text>
+  </g>
+</svg>

@@ -3,51 +3,72 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: how_color_works_ppt169_20260910
-> Generated: 2026-09-10
-> Color scheme: Background #FAF8F4 | Secondary_bg #EDE7DC | Primary #23201C | Accent #A8452B | Secondary_accent #3E5C6B | Body_text #2E2A25
+> Project: how_color_works_workshop_2026_ppt169_20261213
+> Generated: 2026-12-13
+> Color scheme: Background #FAF8F4 | Secondary_bg #F0EDE6 | Primary #1D2024 | Accent #2563EB | Secondary_accent #D9532F | Body_text #1D2024
 > Deck Rendering: custom
 
 ---
 
-### Image 1: prism_bench.png
+### Image 1: cover_prism_optics.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover hook (Slide 01): one beam of light enters, a spectrum comes out |
+| Purpose | Cover visual hook depicting physical light dispersion through a minimalist optical glass prism on warm studio paper (Slide 01) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 16:9 |
 | Image size | 2K |
+| Background | opaque |
 | Status | Generated |
 
 **Prompt**:
 
-Explanatory pen-on-paper drawing in a professional hand-drawn visual-note style. All line work is confident medium-weight ink in the deck's body-text tone #2E2A25 with the slight wobble of a thoughtful human hand — considered, exact and unhurried, never cartoonish. Strictly flat: no shadow, no gradient, no glow, no paper grain, no three-dimensional shading. Composition follows editorial discipline — one dominant focal subject, deliberate alignment to invisible columns, generous negative space, simple geometric forms drawn with confidence. The whole canvas is the deck's warm paper background #FAF8F4; line work carries the explanation and shape fills stay empty. The subject: a single upright triangular glass prism standing on a plain flat workbench, both drawn in bare outline, placed in the lower right third of the canvas. One narrow straight beam of light enters the prism's left face from the left edge of the canvas, drawn as a single ink line. From the prism's right face the light leaves as a widening fan that spreads downward and to the right and falls across the bench surface; that fan is a smooth continuous spread of spectral colour running from violet through blue, green and yellow into red, with no visible steps, stripes or separate bands. The spectral fan is the only saturated colour in the image and covers roughly the lower right quarter of the canvas; everything else is ink on bare paper. The entire upper-left half of the canvas stays empty warm paper with nothing drawn in it, kept calm for a text overlay. Composed as a 1280x720px full-bleed hero background for hero_page use. NO text of any kind anywhere in the image — no letters, numbers, words, signs, labels, captions, watermarks, or written symbols. Color values (HEX codes like #2E2A25) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
+Strict Swiss-grid minimalist editorial studio still life with architectural restraint and vast quiet negative space. The broad left half of the canvas (about 48% of width) is completely open, calm, matte warm off-white optical paper (#FAF8F4) with only the gentlest paper materiality and zero visual clutter, deliberately reserved for cover typography. Positioned along the right-of-center vertical third sits a single precision-cut clear optical glass equilateral prism resting flat on the warm off-white surface, casting a crisp, delicate neutral studio shadow in deep charcoal tint (#1D2024 at low opacity). Entering the left facet of the glass prism from the upper middle is one slim, razor-clean beam of bright warm-white light; emerging from the right facet of the prism and fanning smoothly toward the right edge is a calibrated, physically accurate visible spectrum ribbon transitioning cleanly through deep violet, optical cobalt blue (#2563EB), luminous emerald green, warm yellow, vermilion orange (#D9532F), and rich spectral red. Strictly minimalist Bauhaus-meets-optics laboratory aesthetic: flat studio illumination, geometric purity, clean surfaces, zero decorative clutter, no floating particles, no lens flares, no frames or borders. Composed as a 1280x720 full-bleed hero background with the left 48% completely quiet for SVG cover title overlay. Color values (HEX codes like #FAF8F4, #1D2024, #2563EB, #D9532F) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols.
 
 **Alt Text**:
-> Ink line drawing of a prism on a workbench splitting one beam of light into a spectrum
+> Minimalist optical glass prism on warm off-white studio paper splitting a white light ray into a calibrated spectral rainbow fan on the right half
 
 ---
 
-### Image 2: teaching_sheet.png
+### Image 2: optical_eye_diagram.png
 
 | Attribute | Value |
 |---|---|
-| Purpose | Generation parent for the two explanatory drawings used on Slides 03 and 04 |
+| Purpose | Clean cross-section optical diagram of a human eye showing light rays focusing onto the fovea beside the S/M/L cone chart (Slide 04) |
 | Page role | local |
 | Text policy | none |
-| Aspect ratio | 4:5 |
-| Image size | 2K |
-| Slice grid | 2x1 |
-| Slice names | eye_cones,press_and_screen |
+| Aspect ratio | 3:2 |
+| Image size | 1K |
+| Background | transparent |
 | Status | Generated |
 
 **Prompt**:
 
-A two-cell illustration sheet on a flat uniform chroma key field of exactly #0000FF pure blue. Every single pixel that is not part of a drawing is that exact pure blue key colour: no white card, no paper sheet, no panel, no mat, no frame, no border, no cell divider, no gutter line, no drop shadow, no vignette and no second tint of the key anywhere on the canvas. Both drawings are in the same professional hand-drawn visual-note style: confident medium-weight ink line work in the tone #2E2A25 with the slight wobble of a thoughtful human hand, strictly flat with no shadow, no gradient and no grain, shape fills left empty so the line carries the explanation, and one warm ochre #A8452B used sparingly on under 10% of the drawn area to mark the one part being explained. An invisible logical grid of 2 rows and 1 column divides the canvas into a top cell and a bottom cell; each cell holds one complete drawing centred in about 65% of its cell, with at least 10% key-only margin on every side, and no line, tip, stroke or effect crosses the horizontal midline between the two cells or reaches any outer edge of the canvas. TOP CELL: a human eye drawn in cross-section from the side as a simple outline — the round eyeball, the pupil and lens at the left, the curved back wall of the eye at the right — with a single straight ray of light entering the pupil and travelling to the back wall; connected to that back wall by two thin leader lines is a magnified circular inset showing three tapered cone-shaped receptor cells standing upright side by side, drawn as three plain outlines of visibly different heights, with the ochre accent marking only the receptor tips. BOTTOM CELL: two objects side by side on a shared invisible baseline — on the left a flat printing press sheet lying horizontally with a cylindrical ink roller resting on its surface, drawn in outline with the ochre accent marking only the band of ink under the roller; on the right an upright flat display panel on a small stand, its screen face emitting light drawn as short straight radiating strokes. Composed as a 1024x1280px two-cell source sheet for local use. NO text of any kind anywhere in the image — no letters, numbers, words, signs, labels, captions, watermarks, or written symbols. Color values (HEX codes like #2E2A25) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. To repeat the most important rule: the background of the entire sheet, including the whole area between and around the two drawings, is one flat unbroken field of exactly #0000FF pure blue with nothing drawn on it.
+Pure transparent background with empty transparent outer margins on every side — every pixel outside the diagram itself is completely transparent alpha with no white card, no paper sheet, no border, no box, and no background tint. Minimalist Swiss-editorial scientific textbook schematic diagram showing a clean anatomical cross-section of a human eye in crisp horizontal side profile facing left. Drawn with uniform, razor-clean architectural deep charcoal ink outlines (#1D2024) and refined flat editorial fills: a soft cool-neutral translucent cornea and biconvex crystalline lens on the left, a clean pale warm-neutral vitreous chamber interior (#F0EDE6), a distinct thin curved inner retinal layer along the back right wall, and a subtly highlighted small central fovea indentation on the rear optical axis with three tiny stylized cone photoreceptor receptors clustered cleanly inside the fovea pocket. Three thin, precise parallel rays of colored light — optical cobalt blue (#2563EB), spectral emerald green (#16A34A), and vermilion red (#D9532F) — enter from the left, refract cleanly through the biconvex lens, and converge smoothly onto the rear fovea spot. Flat 2D museum-manual graphic precision with balanced visual weight, zero drop shadows, zero gradients outside subtle glass lens tint, zero callout lines or arrows, and generous transparent padding around the entire eye silhouette so nothing touches any edge. Composed as a 960x640 transparent floating specimen diagram. Color values (HEX codes like #1D2024, #F0EDE6, #2563EB, #D9532F) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. NO text of any kind anywhere in the image — no letters, numbers, signs, watermarks, labels, or written symbols. Keep the entire surrounding background strictly transparent alpha.
 
 **Alt Text**:
-> Two-cell key sheet: an eye in cross-section with three cone cells, and a press sheet beside a lit screen
+> Minimalist architectural cross-section diagram of a human eye on a transparent background showing blue, green, and red light rays focusing onto the retinal fovea
+
+---
+
+### Image 3: studio_color_deck_plate.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | Minimalist optical studio swatch fan and matte charcoal loupe anchoring the closing Workshop Toolkit slide (Slide 14) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+Pure transparent background with empty transparent outer margins on every side — every pixel outside the studio objects themselves is completely transparent alpha with no paper sheet, no tabletop, no card, no frame, and no background tint. Crisp minimalist overhead Swiss-editorial studio still-life cutout of two designer color-lab tools arranged harmoniously together: a neatly fanned architectural Pantone-style matte paper color swatch deck pinned by one brushed silver brass rivet on the left, displaying six clean unlabelled rectangular swatch blades fanning upward from warm off-white (#FAF8F4), studio warm gray (#F0EDE6), deep charcoal (#1D2024), optical cobalt blue (#2563EB), spectral emerald (#1F7A4D), and vermilion (#D9532F); resting neatly beside its lower-right edge sits a compact matte anodized charcoal (#1D2024) optical printer's inspection loupe with a clean clear glass lens. Crisp soft editorial daylight illumination, refined flat tactile materiality, clean crisp silhouettes with generous transparent space around every edge so nothing is clipped. Composed as an 800x600 transparent floating studio object cutout. Color values (HEX codes like #FAF8F4, #F0EDE6, #1D2024, #2563EB, #1F7A4D, #D9532F) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. NO text of any kind anywhere in the image — no letters, numbers, brand marks, logos, signs, watermarks, labels, or written symbols. Keep the entire surrounding background strictly transparent alpha.
+
+**Alt Text**:
+> Overhead minimalist studio cutout of a fanned neutral-and-spectral matte color swatch deck beside a matte charcoal optical inspection loupe on a transparent background
 
 ---

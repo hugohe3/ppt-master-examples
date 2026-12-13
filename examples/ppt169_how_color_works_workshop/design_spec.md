@@ -1,32 +1,32 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# How Color Works - Design Spec
+# How Color Works: 90-Minute Hands-On Workshop - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | how_color_works_ppt169_20260910 |
-| Canvas Format | PPT 16:9 — 1280 × 720 |
+| Project Name | How Color Works: 90-Minute Hands-On Workshop |
+| Canvas Format | PPT 16:9 (1280×720) |
 | Page Count | 14 |
 | Primary Language | en-US |
-| Target Audience | Working designers, front-end developers and marketers who choose colors every week — fluent in their tools, with no formal training in optics, color science or accessibility, sceptical of "design taste" arguments, and short on time |
-| Communication Intent | Teach first, then persuade: give practitioners the minimum physical and physiological model they need, get them to apply it in two live exercises, and along the way keep what is a published rule separate from what is only an inherited convention, so they stop treating the two the same way |
-| Desired Audience Outcome | Each participant can say why a specific color pair fails, check it against a WCAG threshold, extract and repair a five-color palette from a real image, and explain why a rainbow ramp is the wrong default for ordered data |
-| Core Message / Ask / Action | Most color decisions that feel like taste are lightness decisions — separate hue from lightness, measure the lightness, and what is left is judgement you can defend |
-| Delivery Context | Primary: a presenter-led 90-minute hands-on workshop with two working exercises at the participants' own screens. Secondary: the file is handed out afterwards and re-read alone |
-| Artifact Afterlife | Reused as a self-serve reference and as material another facilitator can re-run; the source links must stay clickable |
+| Target Audience | Designers, developers, marketers, and product builders who make weekly color choices in interfaces, presentations, and print without formal color-science training |
+| Communication Intent | Teach the practical mechanics of color—from light physics and retinal physiology to perceptual color spaces, simultaneous contrast, color-vision deficiency, and WCAG contrast engineering—through worked optical demonstrations and two hands-on studio exercises so participants can diagnose and build accessible palettes unaided |
+| Desired Audience Outcome | Participants can distinguish physical laws from design conventions, explain why relative luminance governs legibility, audit and fix low-contrast or CVD-failing interfaces, extract structured color weight from visual specimens, and apply 60-30-10 and WCAG 2.1/2.2 thresholds in daily work |
+| Core Message / Ask / Action | Color is not pigment magic—it is light interpreted by three retinal cones, shifted by surrounding context, and governed by measurable luminance and accessibility rules rather than fixed color-wheel formulas |
+| Delivery Context | Primary: 90-minute presenter-led interactive hands-on workshop projected on a 16:9 screen with live optical illusions and two timed studio labs; Secondary: self-contained post-workshop field reference and self-study deck |
+| Artifact Afterlife | Post-workshop studio reference guide and reusable audit toolkit with live verification links (WebAIM, W3C WCAG Quick Reference, Coblis, ColorBrewer 2.0, Adobe Color, UCL CVRL) |
 | Reading Mode | balanced |
-| Content Strategy | Balanced default (no material-divergence constraint stated). The research pair is the only fact source; every external number is cited by fact id and no figure is invented |
-| Design Style | Studio Worksheet — a quiet warm-paper worksheet on a strict grid, where the only saturated color on any page is the color being taught |
-| AI Image Acquisition Path | auto |
+| Content Strategy | Balanced — organize researched color-science facts into a clear four-module workshop arc with live optical proofs and two guided labs while keeping every wavelength, prevalence rate, luminance coefficient, and WCAG threshold strictly grounded in the source research pair |
+| Design Style | Quiet Optical-Lab Workshop Grid — custom instructional mode paired with a Swiss-minimal + editorial visual system on warm neutral optical paper (`#FAF8F4` / `#F0EDE6`) so saturated pixels appear solely inside color specimens, optical proofs, and data encodings |
+| AI Image Acquisition Path | api |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — final Stage-2 proactive policy (`proactive_speaker_notes: true`) |
-| Custom Animations | enabled — final Stage-2 proactive policy (`proactive_custom_animations: true`); the deck teaches by building swatches and states up in order |
-| Narration Audio | disabled — final Stage-2 proactive policy (`proactive_narration_audio: false`) |
-| Created Date | 2026-09-10 |
+| Speaker Notes | enabled — explicit user instruction for full workshop facilitator notes with timing cues and audience interaction prompts |
+| Custom Animations | enabled — explicit user instruction for pedagogical stepwise reveals on illusions and studio exercises plus deterministic cross-slide Morph continuity |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-13 |
 
-- **Template Application**: Adopt the Workshop Teaching method wholesale — its objective → minimum concept → worked demonstration → guided practice → common mistake → understanding check → recap sequence orders the roster, and its claim discipline becomes a visible labelling system on the pages (RULE / CONVENTION / RECOMMENDATION / PREFERENCE). Adopt its evidence obligations: charts teach a relationship and are labelled directly on the mark, the reference card is a native editable table, exercise pages stay visually distinct from teaching pages, and the incorrect and corrected states sit in direct correspondence. Adopt its color-behavior default of a light calm field with a fixed teaching mapping for new / changed / correct / wrong that survives without color alone, and its typography character of a warm legible sans with a genuinely monospaced companion for anything the learner types or reads as a value. Depart from its preferred `sketch-notes` visual style and rendering, and from its hand-adjacent decoration density, for one reason recorded in §III: this deck's subject is color itself, so the page's own palette and texture must recede completely; a warm-paper field with a strict grid and hairline rules keeps every saturated pixel available to the demonstrated colors, and precise swatch and contrast comparisons need exact edges rather than wobbled ones. The Style's functional annotation layer — an arrow that points at something specific, a mark on the part that changed — is kept, because it is the part of that decoration budget which carries information. The Style supplies no structure or roster, so the deck stays flat free design.
+- **Template Application**: Apply the installed `workshop-teaching` Style workspace (`design_spec.style.workshop-teaching.md`) as the deck's pedagogical direction—sequencing learning objective, minimum concept anchor, worked optical demonstration, timed guided practice, reference cards, and objective-mirrored takeaways—with explicit claim discipline separating physical law, standard, and design convention, and visually unmistakable studio-lab frames on Exercise 1 (P09) and Exercise 2 (P12). Keep pages flat free-design and calibrate the visual system to optical neutrality (`#FAF8F4` / `#F0EDE6` warm paper, charcoal `#1D2024` ink, muted warm-gray rules) rather than pastel sketchnote fills so every saturated hue belongs strictly to the color phenomena being taught.
 
 ## II. Canvas Specification
 
@@ -35,8 +35,8 @@
 | Format | PPT 16:9 |
 | Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | 64 px left/right, 56 px top, 56 px bottom |
-| Content Area | x 64–1216, y 56–664 (1152 × 608) |
+| Margins | 56 px left/right, 44 px top, 40 px bottom |
+| Content Area | 1168 × 636 (x: 56..1224, y: 44..680) |
 
 ## III. Visual Theme
 
@@ -44,39 +44,40 @@
 
 - **Mode**: custom
 - **Mode References**: instructional
-- **Mode Behavior**: Run the deck as one 90-minute teaching cycle rather than a topic tour: state the observable capability first, introduce each concept only at the moment it is needed to act, then demonstrate the whole task with real input and real output, hand the same task over for timed practice, show the two mistakes the learner is about to make with their actual cause, and close with a check that asks for application rather than recall. Titles say what the page teaches or what the learner does there. Every claim on a page is labelled as a rule, a convention, a recommendation or a preference, and a deliberate simplification is marked as one instead of being left to look complete.
+- **Mode Behavior**: Builds on `instructional` under the `workshop-teaching` pedagogical arc: state what participants will master, establish the minimum physical or perceptual mechanism needed to act, prove it with a worked optical specimen or real data, hand it over in two distinct timed exercises, and close with an actionable toolkit while explicitly separating physical fact, accessibility standard, and historical design convention.
 - **Visual style**: custom
-- **Visual Style References**: swiss-minimal, editorial, sketch-notes
-- **Visual Style Behavior**: `swiss-minimal` owns the skeleton — a strict modular grid, flush-left alignment, exact square-cornered geometry, one large organizing plane per page and vast deliberate whitespace, strictly flat with no shadow or material. `editorial` owns the hierarchy — a kicker line above each page title, hairline rules instead of repeated cards, an asymmetric column split, and small labelled asides that carry the RULE / CONVENTION / RECOMMENDATION / PREFERENCE chips and the source lines. `sketch-notes` contributes only its functional annotation layer: a hand-weight arrow that points at one exact target, a ring around the part that changed, a short inline label next to it — never doodles, ribbons, wobbled containers or pastel blocks. The page field stays warm near-white and near-monochrome so that swatches, ramps, wheels and contrast pairs are the only saturated marks on the canvas.
-- **Theme**: A studio worksheet — paper, a ruler-straight grid, ink, and the colors under examination pinned to it.
-- **Tone**: Plain, unhurried, unsentimental; confident about what is measurable and honest about what is only convention.
+- **Visual Style References**: swiss-minimal, editorial
+- **Visual Style Behavior**: Combines `swiss-minimal` modular grid precision, hairline rules, and architectural negative space with `editorial` specimen typography, margin kickers, and structured reference columns on strictly neutral warm studio paper (`#FAF8F4` / `#F0EDE6`); saturated color appears exclusively inside optical diagrams, live contrast specimens, data charts, and artwork studies, while exercise slides shift into a crisp studio-lab frame with an explicit timing header and numbered task zone.
+- **Theme**: Quiet Optical-Lab Workshop Grid — intentional optical-neutrality calibration where the slide chrome stays achromatic warm-paper and charcoal so the audience's eye evaluates every chromatic demonstration without ambient color bias. Cross-page motif: a crisp 1 px hairline optical registration rule paired with a calibrated modular slide-tag kicker (`MODULE 01 · PHYSICS`, `STUDIO LAB 01 · 10 MIN`) that echoes a laboratory specimen plate across all 14 slides.
+- **Tone**: Calm, curious, studio-practical, and scientifically honest—demystifying color mechanics without jargon or preaching.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | `#FAF8F4` | The warm paper field of every page |
-| Secondary background | `#EDE7DC` | Recessed panels: exercise blocks, reference card ground, aside tint |
-| Primary | `#23201C` | Ink — page titles, rules that must read as structure, the darkest mark |
-| Accent | `#A8452B` | The `new` teaching state: what is being introduced on this page; kicker rules and pointer marks |
-| Secondary accent | `#3E5C6B` | The `changed` teaching state: what was just edited or repaired; hyperlink color |
-| Body text | `#2E2A25` | All running text |
-| Secondary text | `#6B6259` | Captions, annotations, source lines, footnotes |
-| Divider | `#D8D0C3` | Hairline rules, column dividers, table borders |
+| Background | `#FAF8F4` | Primary quiet warm-paper studio field calibrated for optical neutrality |
+| Secondary background | `#F0EDE6` | Subtle recessed specimen tray, sidebar rail, and studio-lab workbench surface |
+| Primary | `#1D2024` | Deep charcoal ink for titles, architectural rules, primary borders, and high-contrast structure |
+| Accent | `#2563EB` | Optical cobalt accent reserved for studio-lab badges, active indicators, and functional teaching callouts |
+| Secondary accent | `#D9532F` | Vermilion studio signal reserved for highlight pointers, contrast-failure cues, and paired comparisons |
+| Body text | `#1D2024` | High-contrast body copy (>15:1 on `#FAF8F4`) |
+| Secondary text | `#575C66` | Captions, axis labels, source citations, and muted annotations (>6.3:1 on `#FAF8F4`) |
+| Divider | `#D8D2C5` | Crisp hairline rules, grid rails, and specimen framing strokes |
+| Surface | `#FFFFFF` | Elevated optical specimen cards, print-paper plates, and native table cells |
+| Grid | `#E8E3D8` | Hairline chart gridlines and quiet architectural table borders |
+| Positive | `#1F7A4D` | Verified pass states (paired with checkmark icon and explicit PASS label) |
+| Warning | `#B45309` | Caution or convention flags (paired with explicit label) |
+| Negative | `#B91C1C` | Failure states in WCAG/CVD audits (paired with alert icon and explicit FAIL label) |
 
-Additional locked neutral and semantic tiers: `surface` `#FFFFFF` (the white card a swatch or chart sits on so a light demonstrated color still has an edge), `grid` `#E8E1D5` (chart hairlines, lighter than dividers), `positive` `#2E7D32` (the `correct` state), `negative` `#C62828` (the `wrong` state), `warning` `#F57C00` (a borderline result).
-
-**Fixed teaching mapping, reused on every page and never re-assigned**: `new` = accent `#A8452B` plus a filled square marker; `changed` = secondary accent `#3E5C6B` plus a dashed outline on the edited element; `correct` = positive `#2E7D32` plus a check glyph and the word PASS; `wrong` = negative `#C62828` plus a cross glyph and the word FAIL. Every state carries a glyph and a word, so the deck's own status encoding survives being read by someone who cannot separate its hues — which is itself the point of P12.
-
-**Demonstrated colors are content, not identity**: the five palette colors sampled from the P08 artwork, the hue-wheel wedges, the lightness ramp steps and the before/after contrast pairs are page-local content paint derived from the material, not palette roles, and never replace an anchor above.
+*Design Direction Selection Note (Delegated Stage 2)*: Three distinct directions were authored against the installed `workshop-teaching` Style—(0) **Optical-Lab Studio Grid** (`swiss-minimal` + `editorial`, `Cambria` + `Segoe UI` + `Consolas`, `tabler-outline`), (1) **Bauhaus Sketchbook Workshop** (`sketch-notes`, `Segoe UI` concord + `Consolas`, `phosphor-duotone`), and (2) **Data-Journalism Optical Field Guide** (`data-journalism` + `swiss-minimal`, `Trebuchet MS` + `Calibri` + `Consolas`, `tabler-outline`). Direction 0 was selected because simultaneous-contrast and WCAG luminance demonstrations require an optically neutral studio field (`#FAF8F4` / `#F0EDE6`) with razor-sharp alignment and serif/sans/mono specimen typography rather than pastel doodle fills or dense financial multi-columns.
 
 ### AI Image Strategy
 
 - **Image Rendering**: custom
-- **Image Rendering References**: ink-notes, editorial
-- **Image Rendering Behavior**: Explanatory pen-on-paper drawing on the deck's own warm paper field. `ink-notes` owns the mark — confident medium-weight ink line work in the deck's body-text tone with a slight human wobble, flat, no shadow, no grain, backgrounds and fills left mostly empty so the line carries the explanation. `editorial` owns the composition — one dominant focal subject, deliberate alignment to invisible columns, generous negative space, and simple geometric forms rendered with editorial confidence rather than cartoon warmth. Color stays under 10% of each image and comes only from the deck's accent and secondary-accent roles, except where the drawing's own subject is light itself, where the spectrum it disperses is the subject and may be fully saturated.
-- **Visual**: Ink line drawings of physical apparatus and anatomy — a prism on a bench, an eye in section, a press sheet beside a lit screen — drawn as if by a patient instructor mid-explanation, with everything not being explained left as bare paper.
-- **Mood**: The margin of a good textbook: unhurried, exact, hand-made but not cute. Closest real-world analogy is a Mike Rohde sketchnote redrawn with an architect's discipline.
+- **Image Rendering References**: minimalist-swiss, editorial
+- **Visual**: Precision optical-studio diagrams and minimalist physical apparatus plates on neutral warm paper or transparent grounds, paired with authentic museum artwork photography.
+- **Mood**: Calm, tactile Bauhaus-meets-optics laboratory manual—crisp studio illumination, architectural stillness, zero decorative noise so chromatic behavior reads unambiguously.
+- **Image Rendering Behavior**: Synthesizes `minimalist-swiss` geometric clarity, crisp optical alignments, and generous negative space with `editorial` paper-and-glass studio materiality and restrained flat shading; optical specimens display accurate spectral colors against strictly neutral warm off-white `#FAF8F4` or transparent plates, with uniform charcoal `#1D2024` structural outlines where diagrammatic and zero synthetic text or numbers inside generated pixels.
 
 ## IV. Typography System
 
@@ -84,268 +85,354 @@ Additional locked neutral and semantic tiers: `surface` `#FFFFFF` (the white car
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | Humanist sans, warm, slightly calligraphic terminals | Trebuchet MS | — | — |
-| Body | Humanist sans, open apertures, high legibility at distance | Segoe UI | — | — |
-| Display | Monospaced, lining figures, exact digit widths | Consolas | — | — |
-| Data | Monospaced, lining figures | Consolas | — | — |
+| Title | Editorial specimen serif with lining figures | Cambria | — | serif |
+| Body | Neutral humanist UI sans-serif | Segoe UI | — | sans-serif |
+| Display | Architectural serif for cover and hero numerals | Cambria | — | serif |
+| Code | Technical monospace for HEX, nm, ratios, and lab tags | Consolas | — | monospace |
 
-- **Title stack**: `Trebuchet MS`
-- **Body stack**: `Segoe UI`
-- **Display stack**: `Consolas`
-- **Data stack**: `Consolas`
-- **Role rationale**: `Display` and `Data` leave the body family deliberately. Every number in this deck is a value the learner is expected to read exactly and often to type — hex triplets, contrast ratios, wavelengths, percentages — and the Style requires a genuinely monospaced companion for anything the learner types. `Display` carries the recurring hero ratios and percentages at scale; `Data` carries inline hex and ratio values inside running text and inside the reference table.
+- **Title stack**: `Cambria, serif`
+- **Body stack**: `Segoe UI, sans-serif`
+- **Display stack**: `Cambria, serif`
+- **Code stack**: `Consolas, monospace`
+- **Role rationale**: `Display` shares `Cambria` for cover headlines and oversized studio figures with lining numerals; `Code` adds `Consolas` as a recurring monospace companion (explicitly recommended by `workshop-teaching` §V) for exact wavelengths, HEX values, WCAG ratios, and lab-module tags.
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 24 |
-| Title | 42 |
-| Subtitle | 32 |
-| Annotation | 18 |
-| Cover title | 72 |
-| Lead | 30 |
-| Display | 64 |
-| Data | 22 |
-| Footnote | 16 |
+| Cover title | 64 |
+| Display | 48 |
+| Title | 34 |
+| Subtitle | 24 |
+| Lead | 22 |
+| Body | 20 |
+| Label | 16 |
+| Annotation | 14 |
+| Footnote | 13 |
 
 ## V. Layout Principles
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: A kicker line and a hairline rule at the top left establish where the page sits in the 90 minutes; the title states what happens here; attention then drops into one dominant demonstration region on the right or lower two-thirds, with the labelled claim chips and source line held at the bottom left where they never compete with the color being shown.
-- **Composition tendency**: One large organizing plane or one dominant specimen region per page against wide margins; asymmetric splits rather than even columns; the demonstrated color always sits on the white `surface` tier so a pale sample still has an edge. Teaching pages keep a light two-region rhythm; the reference card and the check page may run denser under the same grid.
-- **Cross-page continuity**: The kicker/rule/title lockup, the claim chips, the fixed four-state teaching mapping and the source line recur on every page. The hue wheel introduced on P05 is the same object on P06; the five sampled swatches introduced on P08 are the same five objects on P09 and are referenced again on P10. Exercise pages (P10) and the check page (P13) carry the recessed `secondary_bg` ground so a learner scanning the handout later finds them without reading.
-- **Spacing posture**: Open on teaching and concept pages, deliberately denser on the reference card (P07) and the check page (P13), never uniform.
-- **Spacing anchors**: page margin 64 px · block gap 32 px · column gutter 40 px · corner radius 4 px · body leading 36 px.
+- **Hierarchy direction**: Left-to-right and top-to-bottom laboratory specimen reading—module kicker and clear action/concept title anchor the top edge, followed by a dominant optical specimen, native chart, or interactive lab stage paired with concise structured interpretation and an explicit claim-type or source footer.
+- **Composition tendency**: Modular asymmetric splits (60/40, 55/45, full-width optical strip over split breakdown) anchored by 1 px warm-gray hairlines rather than repetitive boxed card grids; breathing optical illusion slides strip chrome to the minimum so the phenomenon dominates the canvas.
+- **Cross-page continuity**: Consistent top-left uppercase monospace module kicker + subtle hairline rule (`#D8D2C5`), bottom-right slide index (`01 / 14`), fixed semantic color meanings (`#1F7A4D` + check = pass, `#B91C1C` + alert = fail, `#2563EB` = lab action), and three deterministic Morph continuity anchors across P03→P04, P06→P07, and P11→P12.
+- **Spacing posture**: Variable by page rhythm—spacious architectural openness on `anchor` and `breathing` slides (cover, roadmap, simultaneous contrast, toolkit), crisp modular alignment on `dense` science and reference slides, and unmistakable dual-zone task/specimen framing on both studio lab slides.
+- **Spacing anchors**: page margin `56` px, block gap `24` px, column gutter `28` px, corner radius `6` px, body leading `28` px (1.4× body).
 
 ## VI. Icon Usage Specification
 
-- **Primary bundled library**: tabler-outline
-- **Stroke Width**: 2
+- **Primary bundled library**: `tabler-outline`
+- **Stroke Width**: `2`
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
-| `tabler-outline/eye` | Vision, perception, what the viewer actually receives |
-| `tabler-outline/bulb` | Light as a physical source; a point being introduced |
-| `tabler-outline/palette` | Palette construction and color choice |
-| `tabler-outline/color-swatch` | An individual sampled color, swatch handling |
-| `tabler-outline/contrast` | Contrast, lightness comparison, the measurable rule |
-| `tabler-outline/droplet` | Pigment, ink, subtractive mixing |
-| `tabler-outline/device-desktop` | Screens, emitted light, additive mixing |
-| `tabler-outline/printer` | Print output, physical reproduction |
-| `tabler-outline/ruler` | Measurement, thresholds, checking a value |
-| `tabler-outline/alert-triangle` | The common mistake, a warning about a tempting error |
-| `tabler-outline/circle-check` | A passing result, a completed objective |
-| `tabler-outline/circle-x` | A failing result |
-| `tabler-outline/clock` | Timing inside the 90-minute run sheet, exercise duration |
-| `tabler-outline/pencil` | Guided practice, something the learner does |
-| `tabler-outline/help-circle` | The understanding check |
-| `tabler-outline/link` | External tools and further reading |
-| `tabler-outline/chart-bar` | Data encoding, ordered data |
+| `tabler-outline/prism-light` | Optical dispersion, light physics, visible spectrum |
+| `tabler-outline/sun` | Radiant light, additive illumination, wavelength source |
+| `tabler-outline/eye` | Retinal perception, human cone vision, visual inspection |
+| `tabler-outline/eye-off` | Color-vision deficiency, inaccessible contrast, perceptual blindness |
+| `tabler-outline/device-desktop` | Digital screens, RGB additive display emission |
+| `tabler-outline/printer` | Physical print, CMYK subtractive ink absorption |
+| `tabler-outline/layers-intersect` | Mixing overlap, additive/subtractive color synthesis |
+| `tabler-outline/adjustments` | Color-space axes (HSL, CIELAB, OKLCH), luminance tuning |
+| `tabler-outline/contrast-2` | Simultaneous contrast, luminance separation, WCAG contrast |
+| `tabler-outline/palette` | Color harmony, extracted artwork swatches, palette architecture |
+| `tabler-outline/color-swatch` | Swatch specimens, 60-30-10 ratios, studio reference cards |
+| `tabler-outline/flask` | Hands-on studio lab exercises and live optical experiments |
+| `tabler-outline/clock` | Workshop timing cues and timed exercise indicators |
+| `tabler-outline/accessible` | WCAG 2.1/2.2 accessibility conformance and inclusive UI |
+| `tabler-outline/scale` | Visual weight, proportional balance, measurement standards |
+| `tabler-outline/ruler-2` | Calibrated wavelength scales, perceptual uniformity, ratios |
+| `tabler-outline/circle-check` | Passing WCAG ratios, verified accessible choices, safe coding |
+| `tabler-outline/alert-triangle` | Contrast failures, rainbow-map distortion, CVD traps |
+| `tabler-outline/bulb` | Key studio insight, mental-model takeaway, facilitator cue |
+| `tabler-outline/book` | Further reading, standards documentation, primary research |
+| `tabler-outline/tools` | Practical verification utilities and post-workshop toolkit |
+| `tabler-outline/external-link` | Live external reference tool links on closing slide |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P03 | chart | column_chart | Compare where the three cone types peak along the spectrum |
-| P07 | table | comparison_matrix | Look up the required contrast ratio by text class and conformance level |
-| P12 | chart | horizontal_bar_chart | Compare how common each type of red-green color vision deficiency is among men |
+| P04 | chart | column_chart | Compare Bowmaker & Dartnall (1980) mean photopigment peak absorbance wavelengths across S (420 nm), M (534 nm), and L (563 nm) retinal cones |
+| P05 | table | comparison_matrix | Compare Additive RGB, Subtractive CMYK, and Perceptual HSL/OKLCH models across base state, primaries, mixing direction, and primary medium |
+| P06 | chart | column_chart | Prove non-uniform perceived luminance across six pure hues at identical HSL L=50% using WCAG relative luminance weights |
+| P10 | chart | horizontal_bar_chart | Display worldwide red-green CVD prevalence split across male subtypes (5% deuteranomaly, 1% deuteranopia, 1% protanomaly, 1% protanopia) and women (0.5%) |
+| P11 | table | record_table | Present exact WCAG 2.1/2.2 Level AA and AAA contrast ratio thresholds across SC 1.4.3, SC 1.4.6, and SC 1.4.11 |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `prism_bench.jpg` | 1920×1072 | 16:9 | Cover hook: light arriving as one beam and leaving as a spectrum | Illustration | Full-canvas field the cover title sits inside, with the dispersed spectrum band low and right so the display title keeps clean paper above and left of it | adaptive | ai | Generated | An ink line drawing of a triangular glass prism standing on a plain workbench; a single narrow beam enters from the left and leaves the far face as a widening fan of spectral color that falls across the bench surface; the bench, the prism and the beam are bare line work on the deck's paper field, and the dispersed fan is the only saturated area | none | hero_page |
-| `eye_cones.png` | 1032×444 | ~2.33:1 | Show that the eye samples the spectrum with three receptors rather than measuring it | Illustration | Transparent drawing sitting in the page's right region beside the chart, its inset aligned to the chart's category axis so the three receptors and the three chart columns read as the same three things | no-crop | slice | Generated | Derived from `teaching_sheet.png`; top cell | none | local |
-| `press_and_screen.png` | 800×385 | ~2.08:1 | Anchor additive and subtractive mixing to the two physical systems the learner actually ships into | Illustration | Transparent drawing along the lower band of the page, the press half sitting under the subtractive diagram and the screen half under the additive one so each drawing labels the diagram above it | no-crop | slice | Generated | Derived from `teaching_sheet.png`; bottom cell | none | local |
-| `great_wave_fit.jpg` | 1400×967 | ~1.45:1 | The real specimen the demonstration palette is sampled from | Photo | Shown complete on the left of the page as the specimen under examination, with the sampled swatches building down the right against it | no-crop | web | Sourced | Derived from `great_wave.jpg`; treatment=fit 1400x970 | none | local |
+| `cover_prism_optics.jpg` | 1920×1080 | 16:9 | Cover visual hook depicting physical light dispersion through a minimalist glass prism on warm neutral paper | Hero scene | Editorial full-canvas warm-paper studio plate with optical prism and spectral beam weighted on the right half, leaving clean quiet paper on the left for typography | adaptive | ai | Generated | Minimalist triangular optical glass prism resting on a calm warm off-white paper studio surface (#FAF8F4), splitting a single crisp incident white light ray into a calibrated spectral rainbow band fanning to the right with clean optical precision, generous empty warm-paper negative space across the left half, studio flat-lay photography meets Swiss architectural minimalism, zero text or markings | none | hero_page |
+| `optical_eye_diagram.png` | 953×672 | 1.42:1 | Clean cross-section optical diagram of a human eye showing light rays focusing onto the retinal fovea beside the S/M/L peak chart | Supporting diagram | Transparent floating studio diagram plate aligned cleanly beside the native S/M/L cone wavelength bar chart | no-crop | ai | Generated | Minimalist Swiss-editorial anatomical cross-section diagram of a human eye in clean side profile on a solid transparent background, crisp deep-charcoal ink lines (#1D2024), subtle frosted glass cornea and lens refracting three fine spectral light rays (cobalt blue, emerald green, vermilion red) onto the small back retinal fovea, clean modern laboratory manual aesthetic, zero text, zero numbers, zero arrows or labels | none | local |
+| `hokusai_great_wave.jpg` | 1600×1094 | 1.46:1 | Authentic public-domain woodblock print specimen for live 5-color palette extraction and visual-weight analysis on Slide 08 | Documentary artwork | Crisp museum-framed complete woodblock print specimen above an aligned 5-swatch pixel-extracted proportional weight bar | no-crop | web | Sourced | Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), c. 1830-32, Metropolitan Museum of Art Open Access CC0 polychrome woodblock print, complete uncropped composition with Prussian blue waves, boats, foam, and Mount Fuji | none | local |
+| `studio_color_deck_plate.png` | 686×626 | 1.10:1 | Minimalist optical studio swatch deck and charcoal loupe cutout anchoring the closing Workshop Toolkit slide | Supporting object | Clean transparent floating studio object plate paired beside the three takeaway pillars and live verification toolkit | no-crop | ai | Generated | Minimalist overhead studio photograph of a sleek fanned swatch deck showing neutral warm-paper cards and calibrated primary color chips resting beside a matte charcoal optical loupe on a pure transparent background, crisp soft studio illumination, Swiss design-lab aesthetic, zero text, zero numbers, zero logos | none | local |
 
 ## IX. Content Outline
 
-### Part 1: The contract
+### Part 1: Opening & Light Physics
 
-#### Slide 01 - Cover
+#### Slide 01 - Cover: How Color Works
 
-- **Audience move**: Arrives expecting another opinionated talk about taste → understands within one screen that this session is about a physical system with measurable rules
-- **Relationships**: One title, one subtitle and one run-time promise; no order, link or hierarchy among them beyond title → qualifier
-- **Cover impact**: The hook is the prism itself — one beam in, a spectrum out — stated as the line "One beam goes in. Everything you argue about comes out." The composition is a Reference: display title on clean paper in the upper left, the dispersed band low across the canvas, nothing overlapping the title
-- **Composition**: Full-canvas illustration field, display title flush left in the upper third on bare paper, a hairline rule under it, the subtitle and the 90-minute stamp below
+- **Audience move**: Curious practitioner picking colors intuitively → focused workshop participant ready to examine color as measurable optics and perception
+- **Relationships**: Title, subtitle, and optical prism light-refraction hook unify as one cohesive opening statement paired with workshop session metadata
+- **Cover impact**: Binding hook — physical white light dispersing through a minimalist optical prism on neutral studio paper proves color begins as light wavelength, not pigment magic. Composition Reference: left-anchored Cambria display title and workshop metadata over the quiet warm-paper left field of the prism plate, with the refracted spectrum opening cleanly to the right.
 - **Title**: How Color Works
-- **Core message**: Color is a physical system you can reason about, and this session hands you the parts of it you can actually check.
-- **Content**: Display title `How Color Works` · subtitle `A 90-minute hands-on workshop for people who choose colours every week` · hook line · run stamp `90 minutes · two exercises · bring a screen`
-- **Images**: `prism_bench.jpg`
-- **Motion suggestion**: The beam should arrive before the spectrum exists — the title and the incoming beam settle first, then the dispersed band spreads outward from the prism's far face
-- **Fact IDs**: F001
+- **Core message**: A 90-minute hands-on studio workshop moving from light physics and retinal cones to perceptual illusions, CVD-safe palettes, and WCAG contrast engineering.
+- **Content**:
+  - Kicker: `OPTICAL-LAB WORKSHOP · 90 MINUTES · HANDS-ON`
+  - Title: How Color Works
+  - Subtitle: From Light Physics & Retinal Cones to Accessible, High-Craft Palettes
+  - Metadata strip: 4 Core Modules · 2 Timed Studio Labs · Live Optical Proofs · Verified Audit Toolkit
+- **Images**: `cover_prism_optics.jpg` (hero visual anchor on warm neutral paper; left quiet field carries typography cleanly)
 
-#### Slide 02 - What you will be able to do
+#### Slide 02 - Workshop Roadmap & Warm-Up
 
-- **Audience move**: Wants to know whether this is worth 90 minutes → holds four concrete, observable capabilities and knows exactly when each one gets practised
-- **Relationships**: Four learning objectives, each an observable action; the run sheet's five time blocks map onto them in order — objective → the block that delivers it
-- **Composition**: Objective list dominant on the left as the contract; the run sheet as a quiet timed rail down the right, deliberately subordinate
-- **Title**: By the end of this session you will be able to
-- **Core message**: Four things you will be able to do — not four topics you will have heard about.
-- **Content**: Four objectives as observable actions: name why a colour pair fails · check any pair against a WCAG threshold and read the result · pull a five-colour palette off a real image and repair the pair that fails · say why a rainbow ramp is the wrong default for ordered data · 90-minute run sheet with five blocks and their minutes · one honest note that this session simplifies and marks where it does
-- **Motion suggestion**: The four objectives arrive one at a time in order; the run-sheet rail is already in place and does not move
+- **Audience move**: Unoriented attendee → oriented learner who knows the four-step learning path, timing, and diagnostic warm-up question
+- **Relationships**: Four sequential modules (`order`: 01 Physics & Eye → 02 Models & Context → 03 CVD & WCAG → 04 System & Toolkit) linked to two timed practice labs (`membership`), paired with one warm-up reflection prompt (`contrast` between intuition and measurement)
+- **Composition**: Reference — horizontal four-stage architectural studio timeline across the upper working field with module durations and lab markers, anchored below by a full-width quiet warm-gray Warm-Up Poll strip.
+- **Title**: Four Modules from Light Physics to Accessible Palettes
+- **Core message**: By the end of 90 minutes, you will diagnose and repair real interface palettes using physics, perception, and WCAG math instead of guesswork.
+- **Content**:
+  - Learning objective callout: Diagnose broken palettes, pass WCAG AA/AAA, and build CVD-safe color hierarchies unaided.
+  - Module 01 (20 min) — Light & Eyes: Visible spectrum bounds (~380–700 nm) and trichromatic S/M/L cone physiology.
+  - Module 02 (20 min + Lab 1) — Models & Context: RGB vs. CMYK, HSL luminance pitfalls, simultaneous contrast, and Hokusai weight study.
+  - Module 03 (30 min + Lab 2) — Inclusive Engineering: Red-green CVD prevalence, dual coding, WCAG 2.1/2.2 ratios, and live UI audit.
+  - Module 04 (20 min) — Shipping Rules: 60-30-10 allocation, perceptually uniform ramps, and your 6-tool verification kit.
+  - Warm-Up Prompt (3 min): Think of the last color you shipped—did you pick it by eye, by brand rule, or after checking luminance contrast?
+- **Motion suggestion**: Progressive reveal of the four sequential modules from left to right, then warm-up prompt entrance.
 
-### Part 2: The minimum model
+#### Slide 03 - Visible Spectrum & Light Physics
 
-#### Slide 03 - Your eye does not measure light
+- **Audience move**: Thinks "380–700 nm" is a rigid wall and color lives inside objects → understands visible light is a soft biological sensitivity band along electromagnetic wavelengths
+- **Relationships**: Continuous visible wavelength spectrum (`order` 380 nm violet → 700 nm red flanked by UV and IR zones) contrasted with four textbook boundary definitions (`contrast`: physics facts vs. rounded textbook cutoffs)
+- **Composition**: Reference — full-width calibrated optical spectrum ruler as the dominant studio centerpiece with soft tapered UV/IR edges, followed below by a two-column split comparing textbook boundary ranges on the left and a Claim Discipline callout (`FACT vs. CONVENTION`) on the right.
+- **Title**: Visible Light Is a Soft Band Around 380–700 nm
+- **Core message**: Color begins as electromagnetic wavelength—violet near 380 nm to red near 700 nm—but retinal sensitivity fades gradually at both ends rather than stopping at a sharp wall.
+- **Content**:
+  - Calibrated Optical Spectrum Strip: UV (<380 nm, invisible) → Violet (~380–450 nm) → Blue (~450–495 nm) → Green (~495–570 nm) → Yellow (~570–590 nm) → Orange (~590–620 nm) → Red (~620–700 nm) → Infrared (>700 nm, invisible), drawn with softly feathered ends.
+  - Textbook Range Comparison (Physics Factbook): NASA Science (~380–700 nm), common physics variants (380–750 nm, 400–700 nm, 380–780 nm)—differences reflect where each source rounds a gradual biological roll-off.
+  - Claim Discipline: Physical fact = light travels in continuous wavelengths; Convention = the rounded 380–700 nm cutoff cited in introductory charts.
+- **Fact IDs**: F001, F002
+- **Motion suggestion**: Calibrated spectral ruler serves as a Morph source candidate (`morph-spectrum-bar`) transitioning into the cone wavelength context on Slide 04.
 
-- **Audience move**: Assumes the eye reads colour the way a spectrometer does → understands that colour is a three-number summary the brain builds from three overlapping receptors
-- **Relationships**: The spectrum is a continuous range; three cone types each sample it; each cone has one peak wavelength — parent (spectrum) to members (three cones), each member carrying one value
-- **Composition**: A continuous spectrum band across the top as the thing being sampled; below it the three-column chart of the peaks on the left and the eye drawing on the right, the drawing's three receptors aligned to the chart's three categories
-- **Title**: Your eye does not measure light — it samples it three times
-- **Core message**: Everything you will ever see is reconstructed from three numbers, which is why colour behaves less like physics and more like a summary.
-- **Content**: Visible light runs roughly 380–700 nm, and that boundary is soft — different authorities round it differently, so it is a convention not a constant `CONVENTION` · human vision is trichromatic: three cone types named S, M and L for where they peak `RULE` · measured mean peaks approximately 420 nm (S), 534 nm (M), 563 nm (L) `RULE` · about 6 million cones against about 120 million rods, roughly 5% of photoreceptors, concentrated in the fovea · marked simplification: the real curves overlap heavily and are not three clean spikes, and the full tabulated dataset lives at CVRL
-- **Visualization**: `cone-peaks` — column chart, three categories (S cone, M cone, L cone), one series, values 420 / 534 / 563, axis labelled in nanometres from zero, each column labelled directly on the mark, each column filled with an approximation of the hue near its own peak so the chart is also a spectrum reading
-- **Native-ready**: `cone-peaks`=yes
-- **Images**: `eye_cones.png`
-- **Motion suggestion**: The spectrum band exists first, then the three columns rise one at a time in wavelength order, each one pulling its matching receptor in the drawing into view
-- **Fact IDs**: F001, F002, F003, F004, F005, F006
+#### Slide 04 - Human Eye: S, M, and L Retinal Cones
 
-#### Slide 04 - Two ways colour mixes
+- **Audience move**: Assumes the eye sees every wavelength directly like a spectrometer → understands trichromatic vision compresses the whole spectrum into three overlapping cone signals (420, 534, 563 nm)
+- **Relationships**: Anatomical light path into the fovea (`link`: light → lens → fovea) paired with quantitative peak wavelength comparison across three cone classes (`order` S 420 nm < M 534 nm < L 563 nm) and photoreceptor scale (`contrast`: ~6M cones vs. ~120M rods)
+- **Composition**: Reference — left 44% pairs the transparent optical eye cross-section diagram with the ~6M cones vs. ~120M rods (~5%) fovea callout; right 56% showcases the calibrated native column chart of S/M/L peak absorbance wavelengths with direct annotation highlighting the tight 29 nm M–L spacing.
+- **Title**: Three Retinal Cone Types Compress Light Into Trichromatic Vision
+- **Core message**: Cones make up just ~5% of retinal photoreceptors (~6M cones vs. ~120M rods), yet their peak sensitivities at 420, 534, and 563 nm build every hue we see—and the tight 29 nm M–L gap sets up red-green CVD.
+- **Content**:
+  - Trichromatic Architecture: S (short-wavelength), M (medium-wavelength), and L (long-wavelength) cones concentrated in the central fovea for fine detail and color.
+  - Photoreceptor Ratio: ~6 million cones vs. ~120 million rods (~5% of total photoreceptors).
+  - Native Chart Data (Bowmaker & Dartnall, 1980, *J. Physiol.* 298): S-Cone peak ~420 nm, M-Cone peak ~534 nm, L-Cone peak ~563 nm (only 29 nm separating M and L).
+  - Provenance Note: Full continuous spectral curves live in the Stockman & Sharpe (2000) CVRL / CIE 2° cone fundamentals dataset; this chart plots only the three cited peak wavelengths.
+- **Visualization**: `cone-peak-wavelengths` (`chart/column_chart`): 3 vertical bars comparing mean photopigment peak absorbance in nanometers — S-Cone `420`, M-Cone `534`, L-Cone `563`
+- **Native-ready**: `cone-peak-wavelengths=yes`
+- **Images**: `optical_eye_diagram.png` (transparent-ground eye optical diagram)
+- **Fact IDs**: F003, F004, F005, F006
+- **Motion suggestion**: Morph destination (`morph-spectrum-bar`) shrinks the Slide 03 spectral strip into a compact wavelength header bar above the S/M/L peak chart; chart and fovea callout reveal sequentially.
 
-- **Audience move**: Has been mixing screen colours and print colours with the same mental model → can say which system they are in and predict which way a mix will move
-- **Relationships**: Two mixing systems in contrast; within each, three primaries combine pairwise and then all together; across the two, each additive primary is a subtractive secondary — a one-to-one correspondence
-- **Composition**: A hard vertical split; three overlapping discs on the left starting from a dark field, three overlapping discs on the right starting from a white field, identical geometry so only the result differs; the drawing runs as a low band underneath, anchoring each half to its physical machine
-- **Title**: Two ways colour mixes, and you ship into both
-- **Core message**: Adding light and adding pigment move in opposite directions, and every argument about "the colour looked different" starts here.
-- **Content**: Additive mixing starts from black and adds red, green and blue light; all three at full intensity give white; every screen works this way `RULE` · subtractive mixing starts from white paper and each cyan, magenta or yellow layer absorbs part of the spectrum, so more pigment gets darker; all physical print works this way `RULE` · the two primary sets are complements of each other — each additive primary is a secondary mixture in the subtractive system and the reverse · practical consequence: a colour picked on a screen has no obligation to be reachable in ink
-- **Images**: `press_and_screen.png`
-- **Motion suggestion**: Each side builds in the same order — one disc, two discs with their overlap, three discs with the centre — so the two systems are seen diverging step for step
-- **Fact IDs**: F007, F008, F009
+### Part 2: Color Models, Perception & Visual Weight
 
-#### Slide 05 - Three dials, and the schemes built on one of them
+#### Slide 05 - Additive RGB vs. Subtractive CMYK
 
-- **Audience move**: Treats complementary and triadic schemes as rules handed down from the physics of light → recognises them as one teacher's teaching device drawn on one of three dials
-- **Relationships**: One colour decomposes into three independent components; the named harmony schemes are angular selections on only the first of them — parent (hue dial) to members (four schemes), while saturation and lightness are siblings the schemes ignore
-- **Composition**: A large hue wheel dominating the right two-thirds with the four scheme geometries drawn as selections on it; the three dials stacked as labelled tracks on the left; the claim chip sits on the scheme block, not the wheel
-- **Title**: Three dials — and the schemes that only turn one of them
-- **Core message**: Harmony schemes are conventions inherited from specific teachers, and they only ever touch one of the three dials.
-- **Content**: HSL: hue as an angle 0–360° around a circle (red 0/360, green 120, blue 240), saturation 100% to 0% grey, lightness 0% black to 100% white `RULE` · complementary, analogous, triadic and split-complementary are angular picks on the hue dial `CONVENTION` · the vocabulary traces to Johannes Itten's twelve-hue wheel in *The Art of Color* (1961), from the colour course he taught at the Bauhaus, and he catalogued them as categories of contrast for teaching, not as laws · Munsell built a competing system on perceptually equal steps, and different models produce different "complementary" pairs, so the scheme depends on which wheel you drew it on · what to take from it: schemes are a fast way to get a starting set, and nothing more `RECOMMENDATION`
-- **Motion suggestion**: The wheel arrives whole and stays; each scheme's geometry is drawn onto it in turn and cleared before the next, so the wheel is visibly the constant and the scheme the variable
-- **Fact IDs**: F010, F024, F025
+- **Audience move**: Confused why vibrant RGB screen colors turn muddy in CMYK print → grasps that additive light and subtractive ink start from opposite grounds and are exact complements
+- **Relationships**: Direct opposition and complement pairing (`contrast` and `link`: Additive RGB light from black ↔ Subtractive CMY pigment from white; R↔C, G↔M, B↔Y) structured alongside a multi-model comparison grid (`membership`)
+- **Composition**: Reference — upper half displays twin side-by-side optical lab plates (dark-ground Additive RGB overlapping circles on left vs. crisp white-paper Subtractive CMY overlapping circles on right, linked by a complement bridge `R↔C · G↔M · B↔Y`); lower half presents the clean native comparison matrix across RGB, CMYK, and Perceptual spaces.
+- **Title**: Screens Add Light from Black; Print Subtracts Light from White
+- **Core message**: Additive RGB primaries and subtractive CMY primaries are exact complements of each other—each additive primary is a subtractive secondary mixture, explaining screen-to-print gamut shifts.
+- **Content**:
+  - Additive Plate (Screens, Phones, Projectors): Starts from black (no light); adds Red + Green + Blue light → full intensity produces White.
+  - Subtractive Plate (Inkjet, Offset, Laser Print): Starts from white paper (reflected light); adds Cyan + Magenta + Yellow inks that absorb wavelengths → more ink yields darker tones (plus Black `K` ink for crisp darks).
+  - Complement Bridge: Red ↔ Cyan · Green ↔ Magenta · Blue ↔ Yellow.
+  - Native Semantic Comparison Matrix (3 models × 4 criteria): Model (`RGB Additive`, `CMYK Subtractive`, `HSL / OKLCH Perceptual`) × Starting Field, Primary Channels, Mixing Direction, Primary Medium.
+- **Visualization**: `color-systems-matrix` (`table/comparison_matrix`): 3 rows × 4 columns comparing RGB, CMYK, and Perceptual Models
+- **Native-ready**: `color-systems-matrix=yes`
+- **Fact IDs**: F007, F008, F009, F010
+- **Motion suggestion**: Reveal Additive RGB plate first, then Subtractive CMY plate and complement bridge, then the comparison matrix.
 
-#### Slide 06 - Lightness is the dial that carries legibility
+#### Slide 06 - Perceptual Color Spaces: Why HSL Fails Uniformity
 
-- **Audience move**: Believes a strong colour difference means a readable colour difference → can predict failure from lightness alone and knows there is a formula behind it
-- **Relationships**: One dial of the three is singled out; the accessibility definition depends on it and on nothing else; two demonstration pairs contrast with each other — same hue and far apart in lightness passes, different hue and close in lightness fails
-- **Composition**: The same wheel from the previous page, now with hue and saturation removed so only the lightness of each wedge remains, held in the same position; the two demonstration pairs stacked beside it with their measured ratios; the formula set as a quiet monospaced line beneath
-- **Title**: Lightness is the dial that carries legibility
-- **Core message**: The accessibility rule contains no hue term at all — only relative luminance — which is why two colours that look nothing alike can still be unreadable together.
-- **Content**: The W3C's text-contrast rule is defined purely as a function of the two colours' relative luminance, with no hue or saturation term `RULE` · relative luminance is computed from gamma-linearised sRGB channels · demonstration A: two colours far apart in hue, close in luminance — reads as mud, FAIL · demonstration B: two tones of one hue, far apart in lightness — reads cleanly, PASS · the practical instruction: judge the pair in greyscale first, and only then argue about hue `RECOMMENDATION`
-- **Mathematical content**: L = 0.2126R + 0.7152G + 0.0722B
-- **Motion suggestion**: Continuous with the previous page — the wheel stays exactly where it is and drains of hue in place; only then do the two demonstration pairs enter
-- **Fact IDs**: F011, F012
+- **Audience move**: Trusts HSL's `L=50%` slider to produce equally legible colors → sees mathematically and visually that green dominates perceived luminance while blue collapses, justifying perceptual spaces like Munsell, CIELAB, and OKLCH
+- **Relationships**: Cause-and-effect link (`link`: sRGB relative luminance formula weights → dramatic 12.8× brightness gap at identical HSL L=50%) contrasted across six pure hues (`order` Yellow > Cyan > Green > Magenta > Red > Blue) and linked to perceptual space alternatives (`contrast`: cylindrical HSL vs. uniform Munsell/CIELAB/OKLCH)
+- **Composition**: Reference — left 58% anchors the calibrated native column chart showing WCAG Relative Luminance (`%`) of six pure hues all set to identical HSL `S=100%, L=50%` (Yellow 92.8% down to Blue 7.2%); right 42% pairs the native Office Math relative luminance equation with concise guidance on why designers switch to Munsell, CIELAB, or OKLCH for predictable lightness.
+- **Title**: Identical HSL Lightness Hides a 12.8× Brightness Gap
+- **Core message**: HSL places yellow and blue at the exact same `L=50%`, yet WCAG relative luminance weights green nearly 10× heavier than blue—making yellow 12.8× brighter and proving legibility rides on luminance, not hue.
+- **Content**:
+  - HSL Geometry (W3C CSS Color 4): Hue angle 0–360° (Red 0°, Green 120°, Blue 240°), Saturation 0–100%, Lightness 0% black / 50% pure tone / 100% white.
+  - Native Chart Proof (computed directly from WCAG sRGB luminance F012 at HSL S=100%, L=50%): Yellow `#FFFF00` `92.8%`, Cyan `#00FFFF` `78.7%`, Green `#00FF00` `71.5%`, Magenta `#FF00FF` `28.5%`, Red `#FF0000` `21.3%`, Blue `#0000FF` `7.2%`.
+  - Relative Luminance Equation (WCAG 2.1): `L = 0.2126R + 0.7152G + 0.0722B` (gamma-linearized sRGB).
+  - Practical Takeaway: Two colors can differ wildly in hue and still fail legibility if their luminance matches; perceptual spaces (Munsell, CIELAB, OKLCH in CSS Color 4) align equal numerical steps with equal human brightness.
+- **Mathematical content**: `L = 0.2126R + 0.7152G + 0.0722B`
+- **Visualization**: `hsl-luminance-disparity` (`chart/column_chart`): 6 vertical bars plotting exact WCAG relative luminance (%) of pure primary/secondary hues at HSL L=50% — Yellow `92.8`, Cyan `78.7`, Green `71.5`, Magenta `28.5`, Red `21.3`, Blue `7.2`
+- **Native-ready**: `hsl-luminance-disparity=yes`
+- **Fact IDs**: F010, F011, F012, F025
+- **Motion suggestion**: Swatch specimen marker (`morph-specimen-swatch`) acts as Morph source candidate transitioning into the Simultaneous Contrast proof stage on Slide 07.
 
-### Part 3: The rule you can check
+#### Slide 07 - Simultaneous Contrast: Live Optical Illusion
 
-#### Slide 07 - The numbers you actually have to hit
+- **Audience move**: Believes a fixed HEX code looks identical wherever it sits → experiences firsthand that identical mid-gray squares shift dramatically in apparent brightness and warmth depending on their surround
+- **Relationships**: Direct paired optical proof (`contrast`: identical `#8A857C` center squares inside dark charcoal `#1D2024` vs. pale warm paper `#EAE6DC` surrounds, resolved by a single continuous `#8A857C` proof bridge; plus warm/cool hue-shift pair on cobalt vs. amber grounds)
+- **Composition**: Reference — uncluttered breathing studio gallery layout occupying 65% of the slide with two large side-by-side optical surround plates and identical center squares, a click-revealed continuous proof bar spanning between both centers, and a compact lower band showing secondary hue-shift induction plus the Bauhaus/contextual takeaway.
+- **Title**: Your Eye Never Reads a Hex Code in Isolation—Only Its Contrast
+- **Core message**: Both center squares are pixel-identical `#8A857C`, yet the dark surround pushes the left square luminous and the pale surround pulls the right square dark—proving context shifts every palette choice.
+- **Content**:
+  - Live Experiment A (Value Induction): Left surround `#1D2024` vs. Right surround `#EAE6DC`, each containing an identical `#8A857C` center square. Facilitator prompt: "Which center square is lighter?" → Click reveal: continuous `#8A857C` proof bridge connecting both squares seamlessly.
+  - Live Experiment B (Chromatic Induction): Identical neutral warm-gray `#948F86` bars over Optical Cobalt `#1D4ED8` (appears warmer/amber-tinted) vs. Warm Amber `#D97706` (appears cooler/slate-tinted).
+  - Studio Takeaway (Itten / Hard & Sivik): Never approve a swatch floating on white—always inspect colors inside their real neighboring surfaces and dark/light theme surrounds.
+- **Fact IDs**: F024, F026
+- **Motion suggestion**: Morph destination (`morph-specimen-swatch`) opens the optical proof stage; facilitator click reveals the `#8A857C` connecting proof bridge (`simultaneous-proof-bridge`) after audience voting, followed by Experiment B.
 
-- **Audience move**: Knows "4.5:1" as a slogan → can look up the exact threshold for their case, including large text and non-text elements, and knows what counts as large
-- **Relationships**: Two conformance levels against three element classes form a grid of required minimums; the definition of large text is a qualifier attached to one row; the ratio formula is the shared method beneath the whole grid
-- **Composition**: Reference-card density under a strict grid — the table dominant and centred, the formula and the large-text definition as flanking asides, lookup optimised over reading order
-- **Title**: The numbers you actually have to hit
-- **Core message**: There are five numbers in the whole rule, and you can check any of them in about ten seconds.
-- **Content**: Contrast ratio is `(L1 + 0.05) / (L2 + 0.05)` using the lighter and darker relative luminances, ranges from `1:1` to `21:1`, and must not be rounded before it is compared with a threshold `RULE` · large text means at least 18 pt, or at least 14 pt bold, or an equivalent visual size for CJK — roughly 24 px and 18.5 px `RULE` · SC 1.4.11 puts a `3:1` floor on user-interface components and on graphical objects needed to understand the content, which is what governs your icons and your chart lines `RULE` · reference card: keep this page, it is the one you will come back to
-- **Visualization**: `wcag-thresholds` — comparison matrix; rows are Normal text, Large text, Non-text and UI components; columns are Level AA and Level AAA; cells hold `4.5:1`, `7:1`, `3:1`, `4.5:1`, `3:1`, and `3:1 (no higher AAA requirement)`; each cell also carries the governing success criterion number
-- **Native-ready**: `wcag-thresholds`=yes
+#### Slide 08 - Palette Harmony & Visual Weight: Specimen Study
+
+- **Audience move**: Treats complementary/triadic wheel rules as scientific laws → recognizes harmony wheels as historical teaching conventions and learns to extract real palettes by proportion and value weight
+- **Relationships**: Contrast between historical convention and contextual perception (`contrast`: Itten 1961 wheel vs. Munsell & Hard/Sivik 2001) grounded in a worked artwork extraction (`parent` → `membership`: Hokusai *The Great Wave* decomposed into 5 pixel-measured swatches and proportional weight shares)
+- **Composition**: Reference — left 56% frames Hokusai's complete uncropped *The Great Wave* woodblock print above a full-width 5-swatch pixel-extracted proportional weight bar with exact HEX values; right 44% separates `CONVENTION (Itten / Munsell)` from `WORKED EXTRACTION` lessons in crisp editorial hierarchy.
+- **Title**: Harmony Wheels Are Conventions—Proportion and Value Carry Real Works
+- **Core message**: Itten's complementary and triadic wheels are useful Bauhaus teaching heuristics, not physical laws; masterful palettes work through disciplined area weight and luminance contrast, as seen in Hokusai's *The Great Wave*.
+- **Content**:
+  - Specimen Artwork: Katsushika Hokusai, *Under the Wave off Kanagawa* ("The Great Wave"), c. 1830–32, Edo period, The Metropolitan Museum of Art (Open Access CC0, 2017).
+  - Pixel-Measured 5-Swatch Extraction Bar: Five exact dominant HEX colors and measured area percentages derived directly from the specimen image pixels (dominant warm paper/sky neutral, deep Prussian blue, mid indigo-slate, muted tan boat/horizon, dark ink contour).
+  - Claim Discipline (`CONVENTION` vs. `FACT`): Johannes Itten's 12-hue wheel (*The Art of Color*, 1961; 1920s Bauhaus) catalogued contrasts as teaching conventions; Albert Munsell's perceptual system produces different complements; Hard & Sivik (2001) argue fixed harmony formulas cannot govern millions of distinguishable colors.
+  - Practical Extraction Method: Sample the quiet dominant ground first (~50–60%), then structural midtones, then one dark anchor and one bright highlight.
+- **Images**: `hokusai_great_wave.jpg` (authentic public-domain specimen from Wikimedia Commons / Met CC0 with visible inline attribution credit)
+- **Fact IDs**: F024, F025, F026, F029, F030
+- **Motion suggestion**: Reveal artwork first, then reveal the 5-swatch pixel-extracted proportion bar beneath it, then right-side Claim Discipline synthesis.
+
+#### Slide 09 - Workshop Exercise 1: Diagnose & Fix a Broken Palette
+
+- **Audience move**: Passive observer of color theory → active studio practitioner applying luminance, perceptual ordering, and hierarchy to repair a failing chart/slide specimen
+- **Relationships**: Structured practice workflow (`order`: 1 Inspect broken specimen → 2 Name 3 root causes → 3 Compare against target fix) structured as a direct before-and-after comparison (`contrast`: rainbow/low-contrast failure vs. perceptually ordered accessible repair)
+- **Composition**: Reference — visually distinct Workshop Lab frame with top architectural cobalt studio-lab banner (`STUDIO LAB 01 · 10 MIN · PAIRS`), left half showing the live "Broken Dashboard Specimen" with three deliberate defects (rainbow ordered scale, pale yellow label on cream, red/green-only status dots), and right half showing the numbered 3-step prompt above a click-revealed "Target Studio Fix" panel.
+- **Title**: Lab 1 · Diagnose and Repair a Failing Dashboard Palette
+- **Core message**: In 10 minutes with a partner, spot why this stakeholder palette fails physics and perception—and replace it with a single-hue luminance ramp, high-contrast labels, and dual-coded status cues.
+- **Content**:
+  - Lab Header: `STUDIO LAB 01 · 10 MIN · WORK IN PAIRS`
+  - Broken Specimen (Scenario Demo): (1) Rainbow heatmap bar encoding 0→100% revenue growth (false yellow luminance spike at 60%), (2) Yellow `#EAB308` KPI note on `#FAF8F4` paper (~1.8:1 contrast fail), (3) Red `#DC2626` vs. Green `#16A34A` dots with no shape or text labels.
+  - Your 3 Tasks: 1. Flag which chart encoding creates false visual bands (Borland & Taylor 2007). 2. Measure which text fails luminance separation (WCAG SC 1.4.3). 3. Propose a CVD-safe replacement palette and verify the hierarchy.
+  - Facilitator Debrief / Click-Reveal Fix: (1) Replace rainbow with perceptually monotonic sequential ramp (Crameri et al. 2020); (2) Darken text to deep ink `#1D2024` or high-contrast accent (≥4.5:1); (3) Pair blue/orange hue shift with checkmark/warning icons and explicit labels.
+- **Fact IDs**: F011, F027, F028
+- **Data class: scenario**: Broken dashboard specimen revenue ramp (0–100%) and demo defect pairings are illustrative workshop exercise scenarios.
+- **Motion suggestion**: Display lab header, broken specimen, and 3 tasks immediately for the 10-minute work window; facilitator click reveals the Target Studio Fix panel (`lab1-solution-reveal`) during debrief.
+
+### Part 3: Accessibility & Inclusive Engineering
+
+#### Slide 10 - Color Vision Deficiency (CVD)
+
+- **Audience move**: Assumes color blindness is rare and only means "seeing in black and white" → understands ~8% of men have inherited red-green shifts (5% deuteranomaly alone) and adopts dual-coding by default
+- **Relationships**: Quantitative population prevalence breakdown (`order` across CVD subtypes in men and women) linked to a concrete before/after design simulation (`contrast`: red/green failure under deuteranopia vs. safe dual-coded blue/vermilion + shape + text)
+- **Composition**: Reference — left 54% carries the calibrated native horizontal bar chart of worldwide red-green CVD prevalence by subtype (men 5% / 1% / 1% / 1% = 8% total; women 0.5%) plus the rare tritan/achromatopsia footnote; right 46% displays a two-tier pure-vector Safe-Coding Simulation Lab comparing red/green collapse vs. accessible blue/vermilion + icons + labels.
+- **Title**: 1 in 12 Men Have Red-Green CVD—Never Encode Meaning by Hue Alone
+- **Core message**: Because M and L cones overlap closely, inherited red-green deficiency affects ~8% of men (~1 in 12) and ~0.5% of women (~1 in 200)—making redundant shape, luminance, and label cues mandatory.
+- **Content**:
+  - Headline Stat (NEI/NIH & Colour Blind Awareness): ~1 in 12 men (8%, rising to 10–11% in some Northern European populations) and ~1 in 200 women (0.5%) have red-green CVD; blue-yellow (tritan) and total color blindness (achromatopsia) are far rarer (~1 in 30,000–50,000).
+  - Native Chart Data (Worldwide Red-Green Prevalence %): Deuteranomaly (Men) `5.0%`, Deuteranopia (Men) `1.0%`, Protanomaly (Men) `1.0%`, Protanopia (Men) `1.0%`, All Red-Green (Women) `0.5%`.
+  - Safe-Coding Simulation Proof: Top strip (Fails CVD) shows red `#DC2626` vs. green `#16A34A` collapsing into nearly identical olive-brown tones under deuteranopia; Bottom strip (Passes CVD) pairs luminance-separated Cobalt `#2563EB` + Vermilion `#D9532F` with distinct circle/triangle markers and explicit text tags (`PASS` / `RISK`).
+- **Visualization**: `cvd-prevalence-chart` (`chart/horizontal_bar_chart`): 5 horizontal bars showing worldwide red-green CVD prevalence (%) — Deuteranomaly (Men) `5.0`, Deuteranopia (Men) `1.0`, Protanomaly (Men) `1.0`, Protanopia (Men) `1.0`, Red-Green (Women) `0.5`
+- **Native-ready**: `cvd-prevalence-chart=yes`
+- **Fact IDs**: F020, F021, F022, F023
+- **Motion suggestion**: Reveal prevalence chart first, then reveal the deuteranopia failure simulation, then reveal the dual-coded accessible fix.
+
+#### Slide 11 - WCAG Contrast Engineering
+
+- **Audience move**: Guesses whether text "looks readable enough" → applies exact WCAG 2.1/2.2 contrast math, strict non-rounding rules, and AA/AAA thresholds across text and UI graphics
+- **Relationships**: Exact mathematical definition (`link`: contrast ratio formula → strict non-rounding threshold check) mapped onto a structured compliance lookup table (`membership`: SC 1.4.3, SC 1.4.6, SC 1.4.11) and verified live swatch specimens (`order`: 2.6:1 FAIL → 4.6:1 AA → 15.6:1 AAA)
+- **Composition**: Reference — top-left hosts the native Office Math WCAG contrast formula and no-rounding rule (`4.499:1` fails `4.5:1`), top-right renders three live mathematically verified contrast swatch specimens on `#FAF8F4` (`2.61:1 FAIL`, `4.60:1 AA`, `15.59:1 AAA`), and the lower 58% presents the crisp native WCAG 2.1/2.2 Reference Table for post-workshop lookup.
+- **Title**: WCAG Contrast Rules Measure Luminance Ratios, Not Taste
+- **Core message**: Contrast runs from 1:1 to 21:1 via `(L1 + 0.05) / (L2 + 0.05)` with zero rounding up—4.5:1 is the AA floor for normal text, 3:1 covers large text and UI graphics, and 7:1 defines AAA.
+- **Content**:
+  - Formula & Strict Rule: `CR = (L1 + 0.05) / (L2 + 0.05)` (1:1 to 21:1); never round up—a computed `4.499:1` fails a `4.5:1` AA threshold.
+  - Verified Live Swatch Specimens (exact contrast measured against `#FAF8F4`): `#9A9A9A` = `2.61:1` (FAIL), `#71717A` = `4.60:1` (AA Normal Pass), `#1D2024` = `15.59:1` (AAA Pass).
+  - Native Semantic Reference Table (5 rows × 5 columns):
+    - `SC 1.4.3` | Normal text (<18pt / <14pt bold) | `Level AA` | `≥ 4.5 : 1` | Body copy, buttons, form labels
+    - `SC 1.4.3` | Large text (≥18pt or ≥14pt bold) | `Level AA` | `≥ 3.0 : 1` | Headings (~24px reg / ~18.5px bold)
+    - `SC 1.4.11` | Non-text UI & graphics | `Level AA` | `≥ 3.0 : 1` | Icons, input borders, focus rings, chart lines
+    - `SC 1.4.6` | Normal text (enhanced) | `Level AAA` | `≥ 7.0 : 1` | Long-form reading & low-vision comfort
+    - `SC 1.4.6` | Large text (enhanced) | `Level AAA` | `≥ 4.5 : 1` | High-contrast display & signage headers
+- **Mathematical content**: `\text{CR} = \frac{L_1 + 0.05}{L_2 + 0.05}`
+- **Visualization**: `wcag-reference-table` (`table/record_table`): 5 rows × 5 columns WCAG 2.1/2.2 contrast threshold lookup table
+- **Native-ready**: `wcag-reference-table=yes`
 - **Fact IDs**: F013, F014, F015, F016, F017, F018, F019
+- **Motion suggestion**: Live WCAG pass/fail badge strip (`morph-wcag-badge`) serves as Morph source candidate transitioning into the Live UI Audit Lab on Slide 12.
 
-### Part 4: Worked demonstration
+#### Slide 12 - Workshop Exercise 2: Accessible UI Audit
 
-#### Slide 08 - Demonstration, step 1: pull five colours off one print
+- **Audience move**: Knows WCAG numbers in the abstract → actively audits a realistic UI card, identifies 4 concrete contrast and CVD failures, and verifies the repaired values
+- **Relationships**: Direct structured comparison (`contrast`: Before Failing UI Card with 4 measured defects vs. After Accessible UI Card meeting AA/AAA and CVD safety) linked by numbered defect tags (`link`: tags 1–4 mapping defects directly to their WCAG criteria)
+- **Composition**: Reference — visually distinct Workshop Lab frame with top architectural cobalt studio-lab banner (`STUDIO LAB 02 · 12 MIN · AUDIT & REPAIR`), left half displaying an enlarged realistic interactive-style UI form/metric card with 4 numbered callout pins (`1` pale input border, `2` washed-out placeholder text, `3` low-contrast teal button text, `4` red/green-only status dot), and right half showing the 4-item audit prompt plus click-revealed Repaired Accessible Card with verified ratios.
+- **Title**: Lab 2 · Audit and Fix Four Accessibility Bugs in a Live UI Card
+- **Core message**: Spot all four WCAG and CVD violations on this product widget in 12 minutes—then verify every fix hits ≥3:1 for UI chrome, ≥4.5:1 for body text, and zero hue-only status encoding.
+- **Content**:
+  - Lab Header: `STUDIO LAB 02 · 12 MIN · INDIVIDUAL AUDIT + GROUP DEBRIEF`
+  - Left — Failing UI Card Specimen (4 numbered pins, exact ratios against `#FFFFFF` card):
+    - Pin 1: Input border `#D1D5DB` on `#FFFFFF` = `1.48:1` (Fails SC 1.4.11 ≥3:1)
+    - Pin 2: Helper caption `#A1A1AA` on `#FFFFFF` = `2.58:1` (Fails SC 1.4.3 ≥4.5:1)
+    - Pin 3: White text on bright cyan button `#06B6D4` = `2.53:1` (Fails SC 1.4.3 ≥4.5:1)
+    - Pin 4: Bare red `#DC2626` / green `#16A34A` dots with no shape or label (Fails CVD & color-alone)
+  - Right — Click-Reveal Repaired Accessible Card:
+    - Fix 1: Darkened border `#737882` on `#FFFFFF` = `4.46:1` (Passes SC 1.4.11 ≥3:1)
+    - Fix 2: Charcoal secondary caption `#575C66` on `#FFFFFF` = `6.66:1` (Passes AA ≥4.5:1)
+    - Fix 3: Optical cobalt button `#1D4ED8` with `#FFFFFF` text = `6.70:1` (Passes AA ≥4.5:1)
+    - Fix 4: Dual-coded badges (`#1F7A4D` + check `PASS`, `#B91C1C` + alert `ACTION`) legible in grayscale and CVD
+- **Fact IDs**: F013, F018, F019, F021
+- **Data class: scenario**: Mock SaaS UI card and its four before/after defect hex pairings are constructed workshop audit scenarios whose contrast ratios are mathematically computed using the exact F012/F019 WCAG formula.
+- **Motion suggestion**: Morph destination (`morph-wcag-badge`) enters the Lab 2 audit frame; failing card and audit prompts stay visible for the 12-minute lab; facilitator click reveals the Repaired Accessible Card (`lab2-repaired-card`) during debrief.
 
-- **Audience move**: Has never sampled a palette from an image in a defensible way → has watched the whole extraction done once, including the unglamorous part
-- **Relationships**: One source image yields five sampled colours; each swatch links back to a named region of the print; the five together form an ordered set from darkest to lightest
-- **Composition**: The complete print held on the left as the specimen; the five swatches building down the right as a column, each with its sampled region named and its hex value set in monospace
-- **Title**: Demonstration — five colours out of one print
-- **Core message**: A palette is a set of samples taken from something real, with the sampling decisions visible.
-- **Content**: The specimen: Hokusai, *Under the Wave off Kanagawa*, from *Thirty-six Views of Mount Fuji*, colour woodblock print, c. 1830–32, The Metropolitan Museum of Art, released under the Met's Open Access programme (launched 7 February 2017) as CC0 · the method, stated as steps: sample the largest area first, then the darkest, then the lightest, then two accents from regions that carry meaning rather than area · every swatch keeps the region it came from written next to it · the unglamorous step said out loud: the raw samples are not yet a palette, because nothing has been measured
-- **Images**: `great_wave_fit.jpg`
-- **Motion suggestion**: The print is in place first; each swatch then leaves its region and settles into the column in sampling order, so the origin of every colour is seen once
-- **Fact IDs**: F029, F030
+### Part 4: Production Systems & Closing Toolkit
 
-#### Slide 09 - Demonstration, step 2: measure it, then repair the one that fails
+#### Slide 13 - 60-30-10 & Semantic Color Rules
 
-- **Audience move**: Assumes a palette that looks harmonious is usable → has watched a real pair fail a real threshold and be repaired by moving lightness only
-- **Relationships**: The same five colours from the previous page are tested pairwise against one threshold; each pair carries a pass or fail state; exactly one failing pair is then changed, and the change is on the lightness dial only
-- **Composition**: The five swatches carried across in the same order, now laid out as a small pairwise grid of results; the failing pair lifted out and shown before and after in direct correspondence, the repaired swatch ringed as the changed element
-- **Title**: Now measure it — and repair the one pair that fails
-- **Core message**: Measuring turns a palette argument into a two-minute edit, and the edit is almost always a lightness edit.
-- **Content**: Test each pair you intend to actually put together against the `4.5:1` body-text threshold `RULE` · the grid: which pairs pass, which fail, with the computed ratios shown · the failing pair, isolated, with its ratio · the repair: hold the hue, hold the saturation, move the lightness until the ratio clears — and show the new ratio · what did not happen: no hue was changed, so the palette still reads as the same palette · honest note: a palette that passes is not automatically good, it is only usable `PREFERENCE`
-- **Motion suggestion**: The five swatches are already present and do not re-enter; only the pair results, then the isolated failing pair, then its repaired state arrive
-- **Fact IDs**: F013, F019
+- **Audience move**: Still wonders how to assemble colors across a full deck or product systematically → leaves with a repeatable 60-30-10 spatial discipline, perceptually uniform data-ramp standard, and four shipping checks
+- **Relationships**: Hierarchical area allocation (`parent` → `membership`: 60% quiet canvas / 30% structural surface / 10% semantic accent) paired with a side-by-side data-scale proof (`contrast`: misleading rainbow scale vs. perceptually uniform sequential scale) and four parallel shipping rules (`order`)
+- **Composition**: Reference — top architectural proportional band visualizing the 60% / 30% / 10% spatial split directly in true scale, middle comparison rail contrasting a broken rainbow bar against a perceptually uniform single-hue sequential scale (citing Borland & Taylor 2007 and Crameri et al. 2020), and bottom four-column shipping checklist.
+- **Title**: Ship Reliable Palettes with 60-30-10 Proportion and Uniform Ramps
+- **Core message**: Keep 90% of every canvas calm and neutral so your 10% semantic accents actually signal meaning—and never use rainbow scales for ordered data where luminance jumps distort truth.
+- **Content**:
+  - 60-30-10 Studio Heuristic (Convention, not physics): 60% quiet dominant canvas (`#FAF8F4`), 30% structural mid-surface & dark ink framing (`#F0EDE6` + `#1D2024`), 10% functional semantic signal (`#2563EB` / `#D9532F` / pass-fail states).
+  - Data Scale Proof (Borland & Taylor 2007; Crameri, Shephard & Heron 2020, *Nature Communications*): Rainbow maps lack perceptual ordering, create false luminance bands, and break under CVD → switch to perceptually uniform sequential or diverging scientific colour maps.
+  - Four Pre-Ship Checks: (1) Test in grayscale—does hierarchy survive on luminance alone? (2) Run WCAG contrast—4.5:1 normal, 3:1 large & UI? (3) Simulate deuteranopia—are states dual-coded? (4) Check surround context—does dark/light surface shift your accent?
+- **Fact IDs**: F011, F013, F018, F027, F028
+- **Data class: scenario**: 60-30-10 proportion percentages represent a widely taught studio layout heuristic (explicitly labeled as convention, not a physical constant).
+- **Motion suggestion**: Reveal 60-30-10 proportional bar first, then rainbow-vs-uniform ramp comparison, then the 4 pre-ship rules.
 
-### Part 5: Your turn
+#### Slide 14 - Workshop Toolkit & Key Takeaways
 
-#### Slide 10 - Guided practice: 12 minutes
-
-- **Audience move**: Has watched the task done → does the same task on their own material with a stated success condition and a stated escape route
-- **Relationships**: One task decomposed into four ordered steps; one success condition; one escape route; the steps depend on each other in sequence
-- **Composition**: The exercise page must look unlike a teaching page at a glance — recessed ground, the task and its success condition boxed and dominant, explanation reduced to a single line, timing and the escape route on a quiet rail
-- **Title**: Your turn — 12 minutes
-- **Core message**: Build a five-colour palette from an image you brought, then prove one pair of it passes.
-- **Content**: Task: open any image you own, sample five colours by the order used in the demonstration, then measure the pair you would actually use for body text on background · Starting point: your own image, and the contrast checker from the last page of this deck · Success condition, stated exactly: five hex values written down, one measured ratio, and that ratio at or above `4.5:1` · If you get stuck: stop sampling for meaning and sample by area, largest first · Time: 12 minutes, then we compare three of them out loud
-- **Motion suggestion**: The four steps enter in order and stay; nothing else on the page moves once the task is up
-
-### Part 6: What goes wrong
-
-#### Slide 11 - Mistake 1: saturation is not contrast
-
-- **Audience move**: Reaches for a more saturated colour when text is hard to read → recognises that move as the mistake and knows the correction is on a different dial
-- **Relationships**: One incorrect state placed in direct correspondence with one corrected state; the cause links to the rule established on P06; the tempting reason is named beside the error rather than after it
-- **Composition**: A hard before/after pairing at equal size and equal position so only the treatment differs, with the actual cause set between them and an arrow pointing at the one thing that changed
-- **Title**: Mistake 1 — turning up the saturation
-- **Core message**: Saturation makes a colour louder; it does not make it more readable, because the rule never looks at saturation.
-- **Content**: What it looks like: a caption that is hard to read, "fixed" by pushing the accent to full chroma · Why it is tempting: the colour genuinely does look stronger, and on a large bright monitor it may even look fine to you `PREFERENCE` · The actual cause: relative luminance barely moved, so the measured ratio barely moved — shown with both ratios · The correction: change the lightness, keep the hue, re-measure `RECOMMENDATION` · both states shown in greyscale beneath, where the failure is obvious without any measurement
-- **Motion suggestion**: The incorrect state is present first and stays; the corrected state arrives beside it, and only then the pointer to the single property that changed
-- **Fact IDs**: F011, F013
-
-#### Slide 12 - Mistake 2: a rainbow ramp for ordered data
-
-- **Audience move**: Uses a spectral colour map because it looks rich and uses the whole range → can give three concrete reasons it distorts and knows who it locks out
-- **Relationships**: One incorrect encoding against one corrected encoding; three named defects of the incorrect one; a separate population fact that compounds every hue-only encoding — the two link as cause and multiplier
-- **Composition**: Before/after ramp pairing across the top in the same frame the previous page used, with the horizontal prevalence chart carrying the lower band and one arrow tying the chart back to the ramp
-- **Title**: Mistake 2 — a rainbow ramp for ordered data
-- **Core message**: A rainbow ramp has no perceptual order, and the people it fails hardest are already about one in twelve of the men in the room.
-- **Content**: Three documented defects, from Borland & Taylor (2007): it lacks perceptual ordering, so equal-looking colour steps are not equal data steps; its uncontrolled luminance variation across hues obscures the data; and it can create gradients unrelated to anything in the data `RULE` · Crameri, Shephard & Heron (2020, *Nature Communications*) find rainbow-like and red-green maps still common in published science, visually distorting data and unreadable to people with colour-vision deficiency, and propose perceptually uniform maps instead `RECOMMENDATION` · about 1 in 12 men have a colour vision deficiency (US National Eye Institute); worldwide, red-green deficiency runs about 8% of men and 0.5% of women, rising to roughly 10–11% of men in some Northern European populations · blue-yellow deficiency and total colour blindness are far rarer, on the order of 1 in 30,000–50,000 · the correction: a ramp that increases monotonically in lightness, so it survives greyscale and survives being read by anyone
-- **Visualization**: `cvd-types` — horizontal bar chart, four categories (Deuteranomaly, Deuteranopia, Protanomaly, Protanopia), one series, values 5 / 1 / 1 / 1 in percent of men, each bar labelled directly with its value, with the 8% total stated as an annotation rather than a fifth bar
-- **Native-ready**: `cvd-types`=yes
-- **Motion suggestion**: The rainbow ramp and its replacement hold the same frame as the previous page's before/after; the four bars then grow in order from the most common
-- **Fact IDs**: F020, F021, F022, F023, F027, F028
-
-### Part 7: Close
-
-#### Slide 13 - Check for understanding
-
-- **Audience move**: Believes they followed along → tests that belief against three questions that require applying the rule rather than recalling it
-- **Relationships**: Three independent application questions, each traceable to one earlier objective; each has a verifiable answer the learner can check themselves; the answers are separated from the prompts
-- **Composition**: Recessed ground like the exercise page so it is findable later; the three questions dominant and evenly weighted; the verifiable answers held apart in a quiet band at the bottom rather than beside their questions
-- **Title**: Check yourself — three questions
-- **Core message**: If you can answer these three from the page, the session did its job.
-- **Content**: Q1 — you have two colours with a measured ratio of `3.8:1` and you must use them for 16 px body text: what exactly do you change, and why that and not the hue? · Q2 — a colleague says a palette is "harmonious because it is triadic": which part of that is a rule and which part is a convention? · Q3 — you have a sequential heat map in a rainbow ramp: name two things that go wrong before you consider anyone's vision at all · Answers, verifiable against this deck: `4.5:1` is the AA threshold for that text size, so lightness must move until the measured ratio clears it, because the formula has no hue term · none of it is a rule — triadic is an angular convention on one dial, and harmony is not a measurable property · no perceptual ordering, and uncontrolled luminance variation across hues
-- **Motion suggestion**: The three questions arrive together and hold; the answer band arrives only once, as a single later state, so the questions can be read alone first
-- **Fact IDs**: F013, F015, F027
-
-#### Slide 14 - Recap and where to go next
-
-- **Audience move**: Holds four new capabilities and no idea where to continue → leaves with the four capabilities restated against the opening contract and six named destinations they can open immediately
-- **Relationships**: The four recap points map one-to-one back onto the four opening objectives; six external destinations, each linked to the specific capability it extends
-- **Closing impact**: The binding takeaway is the core message stated once as a working instruction — separate hue from lightness, measure the lightness, then argue. Composition is a Reference: the recap mirrors the P02 objective list so progress is visible, with the destinations as a linked rail
-- **Composition**: Two-column close — the recap on the left in the exact shape of the P02 contract, the six destinations on the right as an ordered linked list with what each one is for
-- **Title**: What you can do now, and where to go next
-- **Core message**: Separate hue from lightness, measure the lightness, and argue about what is left.
-- **Content**: Four recap points mirroring the four opening objectives, each phrased as the action now available · six destinations with live links: WebAIM Contrast Checker (compute a ratio and read AA/AAA pass-fail) `https://webaim.org/resources/contrastchecker/` · W3C How to Meet WCAG quick reference (every success criterion and technique, filterable) `https://www.w3.org/WAI/WCAG22/quickref/` · Coblis (upload an image and see it under each type of colour vision deficiency) `https://www.color-blindness.com/coblis-color-blindness-simulator/` · ColorBrewer (choose sequential, diverging and qualitative schemes properly) `https://colorbrewer2.org/` · Adobe Color (build themes, including the harmony generators from P05) `https://color.adobe.com` · CVRL at the UCL Institute of Ophthalmology (the primary cone-fundamentals data behind P03) `http://www.cvrl.org/` · one honest closing note naming what this session simplified: the cone curves overlap far more than three columns suggest, and contrast ratio is a floor, not a measure of quality
-- **Motion suggestion**: The recap points arrive in the same order as the P02 objectives so the two lists visibly correspond; the destination rail is already in place
+- **Audience move**: Finished learning concepts → equipped to verify every future color decision independently with three durable mental models and six bookmarked free tools
+- **Relationships**: Three synthesized workshop takeaways (`membership`, mirroring Modules 1–4) paired with six categorized external verification utilities (`link` via live hyperlinks to primary web tools and databases) and a calm studio object visual anchor
+- **Closing impact**: Binding takeaway — "Let luminance carry legibility, let context guide testing, and measure contrast instead of trusting your eye," anchored by six clickable studio tools participants can open immediately. Composition Reference: left 36% pairs the three bold takeaway pillars with the floating studio color-deck plate; right 64% presents a clean 2×3 architectural directory of six hyperlinked verification tools with concise use-case notes.
+- **Title**: Your Color Studio Toolkit & Three Rules to Keep
+- **Core message**: Take three physics-and-perception habits back to your team tomorrow—and bookmark six free, authoritative tools to measure every palette before it ships.
+- **Content**:
+  - Three Durable Takeaways:
+    1. **Luminance carries legibility** — Test value before hue; WCAG ratios measure luminance, not aesthetic preference.
+    2. **Context overrides hex codes** — Check every swatch inside its real surround and simulate red-green CVD.
+    3. **Separate fact from convention** — Physics and WCAG thresholds bind; wheels and 60-30-10 are flexible studio heuristics.
+  - Six Verified Free Tools (Live Hyperlinks):
+    - **WebAIM Contrast Checker** — Compute exact WCAG AA/AAA text contrast ratios instantly (`https://webaim.org/resources/contrastchecker/`)
+    - **W3C WCAG 2.2 Quick Reference** — Filterable official guide to every contrast and accessibility criterion (`https://www.w3.org/WAI/WCAG22/quickref/`)
+    - **Coblis CVD Simulator** — Preview images and UI screens under deuteranopia, protanopia, and tritanopia (`https://www.color-blindness.com/coblis-color-blindness-simulator/`)
+    - **ColorBrewer 2.0** — Choose perceptually uniform, CVD-safe sequential and diverging data ramps (`https://colorbrewer2.org/`)
+    - **Adobe Color** — Build, extract, and test rule-based harmony palettes and contrast pairings (`https://color.adobe.com`)
+    - **UCL CVRL Database** — Download primary Stockman & Sharpe (2000) cone fundamentals and CIE tables (`http://www.cvrl.org/`)
+- **Hyperlinks**:
+  - WebAIM Contrast Checker → `https://webaim.org/resources/contrastchecker/`
+  - W3C WCAG 2.2 Quick Reference → `https://www.w3.org/WAI/WCAG22/quickref/`
+  - Coblis CVD Simulator → `https://www.color-blindness.com/coblis-color-blindness-simulator/`
+  - ColorBrewer 2.0 → `https://colorbrewer2.org/`
+  - Adobe Color → `https://color.adobe.com`
+  - UCL CVRL Database → `http://www.cvrl.org/`
+- **Images**: `studio_color_deck_plate.png` (transparent-ground optical studio swatch fan and loupe)
 - **Fact IDs**: F031, F032, F033, F034, F035, F036
+- **Motion suggestion**: Reveal the three takeaway pillars, then the six-tool verification directory.
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: Written for a facilitator running this live for the first time. Each page's notes give the transition in from the previous page, the one thing to say that the slide deliberately does not print, the question the learner is most likely to ask at that moment with its answer, and — on the two exercise-adjacent pages — the exact timing call and what to do if the room is behind. Every number stated in the notes is one already sourced on the page; the notes introduce no fact that is not in the research pair. Where the deck simplifies, the notes say what the simplification is so a facilitator asked a harder question can answer honestly.
-- **Total duration**: 90 minutes total session; approximately 55 minutes of presented material across the 14 pages, with 12 minutes of guided practice at P10 and the remainder in discussion and comparison
-- **Notes style**: Conversational and patient, in the instructional register — define before using, analogy then principle, signpost every transition
-- **Presentation purpose**: Teach first, then persuade — deliver the minimum model, get it applied live in two exercises, and keep published rules distinct from inherited conventions
+- **Filename**: match each SVG filename under `notes/` (`notes/total.md` split into `notes/01_*.md` … `notes/14_*.md`)
+- **Content**: Grounded in each slide's finalized SVG visual elements and cited sources; include explicit workshop timing cues (summing to 90 minutes), live facilitator scripts, audience polling prompts (especially on Slide 02 warm-up, Slide 07 simultaneous-contrast reveal, Slide 09 Lab 1 debrief, and Slide 12 Lab 2 debrief), click-animation timing markers, and clean module transitions.
+- **Total duration**: 90 minutes (hands-on interactive workshop including two timed labs)
+- **Notes style**: Interactive workshop facilitator guide — clear, encouraging, practically paced, anticipating participant questions and explicitly naming where simplifications end.
+- **Presentation purpose**: Teach the practical mechanics of color—from light physics and retinal physiology to perceptual color spaces, simultaneous contrast, color-vision deficiency, and WCAG contrast engineering—through worked optical demonstrations and two hands-on studio exercises so participants can diagnose and build accessible palettes unaided.
