@@ -7,65 +7,65 @@
 
 ## communication
 - primary_language: en-US
-- audience: Riverbend Unified board of education plus the superintendent's cabinet and two site principals — skeptical of consultant promises, focused on cost, staff load, and what changes by June
-- objective: Establish chronic absenteeism as a measured structural condition, persuade the board that a district-run three-tier system is the right response, and succeed only if the board can separate evidence from proposal and votes to fund Phase 1 with named owners
-- core_message: Attendance is an operating system, not a motivation problem — fund Phase 1 of a three-tier attendance system now, because the year that changes the trend is the cheapest year to start
+- audience: Superintendent, Deputy Superintendent of Student Services, CFO, and Board of Education trustees of Riverbend Unified School District (illustrative client)
+- objective: Ground post-pandemic chronic absenteeism in verifiable NYC DOE, ESSA (ERIC ED617466), and UK DfE evidence, present a signable three-tier recovery system with transparent illustrative commercial terms, and secure board authorization for Option B Phase 1 launch.
+- core_message: Post-pandemic urban chronic absenteeism jumped to 40.2% and stayed at 36.3% in NYC (2022–23); authorize Option B ($390K illustrative, 12-month rollout) to deploy early warning, family outreach, and health-aligned Tier 1–3 supports across Riverbend Unified.
 - consumption_mode: balanced
 
 ## mode
 - mode: custom
 - mode_references: pyramid
-- mode_behavior: Situation in the client's terms, then an evidence arc proving the condition is structural and unevenly distributed, then one dominant recommendation, then only what makes that recommendation credible — mechanism, sequence, scope boundary, price, projected effect and its assumptions — closing on one action with an owner and a date. Every title states what the district gets or learns; every page carries one commitment, one component of the approach, or one piece of proof; every claim is visibly typed as measured evidence, proposed commitment, or illustrative assumption.
+- mode_behavior: Conclusion-first solution-proposal pyramid: establish verifiable client reality and empirical benchmarks first, state the three-tier recovery recommendation upfront and at the P07 pivot, then prove tiered mechanics, shared governance, 12-month rollout gates, costed scope options, modeled recovery assumptions, risk safeguards, and a single signable board motion.
 
 ## visual_style
 - visual_style: custom
 - visual_style_references: soft-rounded, editorial
-- visual_style_behavior: soft-rounded owns containers and rhythm — 16 px radii, low soft elevation, generous gutters, white cards on a warm paper field. editorial owns the evidence pages — hairline rules under titles and above source lines, a strict left-aligned column grid, small-caps eyebrow labels, and a visible source line under every chart and table. Density is deliberately unequal: argument and decision pages breathe, scope and pricing pages carry real detail under one grid. Decoration stays calm — no gradient banners, no heavy corporate ornament, no full-bleed decorative imagery.
+- visual_style_behavior: Warm civic editorial proposal on a daylight ivory field combining soft-rounded 12px card containers, subtle surface lift, and semantic pill tags with editorial Cambria serif headlines, Segoe UI sans body and tabular data, crisp hairline dividers, running section kickers, and explicit source-versus-illustrative footers.
 
 ## colors
-- background: #FFFFFF
-- secondary_bg: #F4F1EC
-- primary: #1F4B57
-- accent: #E07A3F
-- secondary_accent: #6A9AA8
-- body_text: #23282D
-- secondary_text: #5A6368
-- divider: #DDD8D0
-- surface: #FAF8F5
-- grid: #EAE5DD
-- positive: #2E7D32
-- warning: #B0722B
-- negative: #C62828
+- background: #FAF8F4
+- secondary_bg: #F1EDE4
+- primary: #173B47
+- accent: #C87A19
+- secondary_accent: #2C6E58
+- risk: #C44536
+- body_text: #1E2A2F
+- secondary_text: #52636B
+- divider: #DDD6C8
+- surface: #FFFFFF
 - image_rendering: custom
-- image_rendering_references: vector-illustration, editorial
-- image_rendering_behavior: Restrained editorial vector illustration — flat shapes, one confident outline weight, no gradients and no photographic texture, built from the deck anchors with a single warm light source per image; subjects are ordinary school-morning objects seen from a middle distance, figures absent or distant silhouettes, and no lettering, signage, numeral, or interface text anywhere in the artwork.
+- image_rendering_references: corporate-photo
+- image_rendering_behavior: Natural golden-hour morning editorial daylight photography of authentic school and community spaces with shallow depth of field, tactile timber, brick, plaster, and glass materials, restrained color grading harmonizing ivory #FAF8F4, slate-teal #173B47, sunrise amber #C87A19, and sage #2C6E58, and strictly zero readable text or stock-photo stiffness.
 
 ## typography
-- font_family: Calibri, sans-serif
-- title_family: Trebuchet MS, sans-serif
-- body_family: Calibri, sans-serif
-- data_family: Calibri, sans-serif
-- cover_title_family: Trebuchet MS, sans-serif
-- hero_number_family: Trebuchet MS, sans-serif
-- body: 24
-- title: 40
-- subtitle: 32
-- lead: 28
-- cover_title: 88
-- hero_number: 72
-- data: 20
-- annotation: 18
-- footnote: 16
+- font_family: Segoe UI, sans-serif
+- title_family: Cambria, serif
+- body_family: Segoe UI, sans-serif
+- cover_title_family: Cambria, serif
+- hero_number_family: Cambria, serif
+- data_family: Segoe UI, sans-serif
+- cover_title: 54
+- hero_number: 46
+- title: 32
+- subtitle: 24
+- lead: 22
+- body: 22
+- card_body: 17
+- table_cell: 15
+- annotation: 16
+- chart_label: 14
+- kicker: 14
+- footnote: 13
 
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: icons/tabler-outline/calendar-event.svg, icons/tabler-outline/clock.svg, icons/tabler-outline/flag.svg, icons/tabler-outline/target.svg, icons/tabler-outline/checks.svg, icons/tabler-outline/alert-triangle.svg, icons/tabler-outline/shield-check.svg, icons/tabler-outline/users.svg, icons/tabler-outline/user-check.svg, icons/tabler-outline/home.svg, icons/tabler-outline/phone-call.svg, icons/tabler-outline/message-circle.svg, icons/tabler-outline/bus.svg, icons/tabler-outline/stethoscope.svg, icons/tabler-outline/school.svg, icons/tabler-outline/heart-handshake.svg, icons/tabler-outline/clipboard-check.svg, icons/tabler-outline/report.svg, icons/tabler-outline/chart-line.svg, icons/tabler-outline/currency-dollar.svg, icons/tabler-outline/arrow-narrow-right.svg
+- inventory: tabler-outline/calendar-check, tabler-outline/school, tabler-outline/users-group, tabler-outline/heart-handshake, tabler-outline/stethoscope, tabler-outline/shield-check, tabler-outline/alert-triangle, tabler-outline/chart-line, tabler-outline/clipboard-check, tabler-outline/target-arrow, tabler-outline/message-circle, tabler-outline/bulb, tabler-outline/circle-check, tabler-outline/report-money, tabler-outline/scale, tabler-outline/file-check, tabler-outline/home-heart, tabler-outline/apple, tabler-outline/stack-3, tabler-outline/flag
 
 ## images
-- p01: images/cover_classroom_first_light.jpg | source=ai | crop=adaptive
-- p06: images/morning_threshold.jpg | source=ai | crop=adaptive
-- p14: images/open_entrance.jpg | source=ai | crop=adaptive
+- p01: images/cover_sunlit_classroom.jpg | source=ai | crop=adaptive
+- p07: images/school_morning_threshold.jpg | source=ai | crop=adaptive
+- p14: images/family_community_welcome.jpg | source=ai | crop=adaptive
 
 ## page_rhythm
 - P01: anchor
@@ -73,8 +73,8 @@
 - P03: dense
 - P04: dense
 - P05: dense
-- P06: breathing
-- P07: anchor
+- P06: dense
+- P07: breathing
 - P08: dense
 - P09: dense
 - P10: dense
@@ -86,10 +86,11 @@
 ## page_visualizations
 - P03: chart/line_chart
 - P04: chart/column_chart
-- P05: chart/area_chart
-- P11: table/feature_matrix
-- P12: table/hierarchical_table
-- P13: chart/waterfall_chart
+- P05: chart/stacked_bar_chart
+- P08: table/comparison_matrix
+- P10: table/record_table
+- P11: table/comparison_matrix
+- P12: chart/waterfall_chart
 
 ## pptx_structure
 - mode: flat
@@ -98,5 +99,3 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- no text inside images (user)
-- never fill display text with a scene or gradient (user)

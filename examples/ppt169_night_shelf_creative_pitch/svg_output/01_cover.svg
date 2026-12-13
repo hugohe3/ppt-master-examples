@@ -1,29 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Arial, sans-serif" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="cover"
+     font-family="Segoe UI, sans-serif" font-size="22">
   <defs>
-    <linearGradient id="coverFade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0E0E10" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0E0E10" stop-opacity="1"/>
+    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C1018" stop-opacity="0.94"/>
+      <stop offset="36%" stop-color="#141A26" stop-opacity="0.82"/>
+      <stop offset="58%" stop-color="#141A26" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#141A26" stop-opacity="0.04"/>
     </linearGradient>
+    <linearGradient id="amberBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D99B38"/>
+      <stop offset="100%" stop-color="#8C5A0B"/>
+    </linearGradient>
+    <filter id="amberGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feFlood flood-color="#D99B38" flood-opacity="0.45" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0E0E10"/>
-  <g id="cover-hero" data-pptx-bounds="0 0 396 720">
-    <svg id="cover-hero-crop" x="0" y="0" width="396" height="720" viewBox="0 0.22 0.24 0.78" preserveAspectRatio="none" overflow="hidden">
-      <image href="../images/hero_night_shelf.jpg" x="0" y="0" width="1" height="1" preserveAspectRatio="none"/>
-    </svg>
-    <rect x="246" y="0" width="150" height="720" fill="url(#coverFade)"/>
+
+  <rect id="p01-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#141A26"/>
+  <image id="p01-hero-bg" data-pptx-role="background" href="../images/hero_night_shelf.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="p01-scrim" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#coverScrim)"/>
+
+  <g id="p01-kicker" data-pptx-bounds="72 52 660 40">
+    <text x="72" y="78" font-family="Consolas, monospace" font-size="16" fill="#D99B38">CREATIVE CAMPAIGN PITCH · LATE AUTUMN · FOG &amp; FERN BOOKS</text>
   </g>
-  <g id="cover-mark" data-pptx-bounds="468 172 132 49">
-    <g id="p01-mark-moon" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="moon" data-pptx-frame="468 172 36 46" fill="#E9C877" stroke="none">
-<path d="M 504 218 A 36 23 0 0 1 504 172 A 45 28.75 0 0 0 504 218 Z"/>
-</g>
-    <rect x="468" y="218" width="132" height="3" fill="#EDEAE3"/>
+
+  <g id="p01-crescent-mark" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="moon" data-pptx-frame="72 132 62 62" data-pptx-av-adj="val 48000" fill="#D99B38" stroke="none" filter="url(#amberGlow)">
+  <path d="M 134 194 A 62 31 0 0 1 134 132 A 75.74 37.87 0 0 0 134 194 Z"/>
   </g>
-  <g id="cover-lockup" data-pptx-bounds="468 246 684 166" font-family="Georgia, serif">
-    <text x="468" y="320" font-size="84" fill="#EDEAE3">The Night Shelf</text>
-    <text x="468" y="396" font-size="38" font-style="italic" fill="#E9C877">Give the night back to reading.</text>
+
+  <g id="p01-title-block" data-pptx-bounds="72 216 540 288">
+    <text x="72" y="282" font-family="Georgia, serif" font-size="64" font-weight="bold" fill="#EFE8DA">The Night
+      <tspan x="72" dy="76">Shelf</tspan>
+    </text>
+    <rect x="72" y="384" width="96" height="3" fill="url(#amberBar)"/>
+    <text x="72" y="434" font-family="Georgia, serif" font-size="28" fill="#EFE8DA">Giving the last hour before sleep
+      <tspan x="72" dy="38">back to print.</tspan>
+    </text>
   </g>
-  <g id="cover-attribution" data-pptx-bounds="468 482 690 128">
-    <text x="468" y="506" font-size="24" fill="#EDEAE3">Fog &amp; Fern Books — late autumn campaign</text>
-    <text x="468" y="574" font-size="18" fill="#A29E97">Example pitch. Fog &amp; Fern Books, its figures, constraints and this campaign are<tspan x="468" dy="26">fictional; every research finding cited is real and sourced.</tspan></text>
+
+  <g id="p01-disclosure" data-pptx-bounds="72 544 624 128">
+    <line x1="72" y1="556" x2="640" y2="556" stroke="#2F3A4F" stroke-width="1"/>
+    <text x="72" y="592" font-size="18" fill="#EFE8DA">Agency Pitch for <tspan font-weight="bold">Fog &amp; Fern Books</tspan> · <tspan fill="#9BA5B8">Late-Autumn Flagship Proposal</tspan></text>
+    <rect x="72" y="614" width="604" height="38" rx="4" fill="#1D2536" stroke="#D99B38" stroke-width="1" stroke-opacity="0.55"/>
+    <text x="88" y="638" font-family="Consolas, monospace" font-size="14" fill="#D99B38">FICTIONAL CLIENT &amp; ILLUSTRATIVE CAMPAIGN · PUBLIC RESEARCH GROUNDED</text>
   </g>
 </svg>

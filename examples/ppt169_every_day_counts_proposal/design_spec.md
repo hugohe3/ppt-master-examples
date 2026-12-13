@@ -1,32 +1,32 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# Every Day Counts - Design Spec
+# Every Day Counts — District-Wide Chronic Absenteeism Recovery Proposal - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | Every Day Counts — Riverbend Unified Attendance Proposal |
+| Project Name | Every Day Counts — District-Wide Chronic Absenteeism Recovery Proposal |
 | Canvas Format | PPT 16:9 (1280×720) |
 | Page Count | 14 |
 | Primary Language | en-US |
-| Target Audience | The Riverbend Unified board of education plus the superintendent's cabinet (CFO, student services director) and two site principals. They already accept that attendance is bad; they are skeptical of consultant promises, and they care about cost, staff load, and what visibly changes by next June. |
-| Communication Intent | First establish that chronic absenteeism is a measured, structural condition with known drivers; then persuade the board that a tiered, data-driven attendance system is the right response for this district; then obtain a decision to fund Phase 1. |
-| Desired Audience Outcome | The board can separate real evidence from proposal, accepts the tier logic and the escalation boundary, and votes to fund Phase 1 with named owners at the next regular meeting. |
-| Core Message / Ask / Action | Attendance is an operating system, not a motivation problem — fund Phase 1 of a three-tier attendance system now, because the year that changes the trend is the cheapest year to start. |
-| Delivery Context | Primary: a presenter-led 25-minute proposal in a public board meeting with questions. Secondary: read alone afterward by the cabinet and the business office as an approval document. |
-| Artifact Afterlife | Board approval record, procurement and scope reference, and the hand-off document for the district's attendance team. |
+| Target Audience | Superintendent, Deputy Superintendent of Student Services, Chief Financial Officer, and Board of Education trustees of Riverbend Unified School District (illustrative public-district client) — senior education leaders seeking empirical grounding and a signable 12-month operating plan |
+| Communication Intent | First establish the severity, grade profile, school-level dispersion, and health/climate root causes of chronic absenteeism using verifiable NYC DOE, U.S. ESSA (ERIC ED617466), and UK DfE statutory attendance sources; next recommend Lantern Education Partners' three-tier, problem-solving attendance system; then enable the superintendent and board to evaluate costed options, governance roles, modeled recovery assumptions, and risk safeguards to authorize Phase 1 launch |
+| Desired Audience Outcome | Leadership accepts that chronic absenteeism is a solvable early-warning and whole-child support challenge rather than a punitive compliance problem, aligns on the three-tier ESSA/GOV.UK governance model, compares the three illustrative investment options with explicit scope boundaries, and approves Option B Phase 1 kickoff |
+| Core Message / Ask / Action | Post-pandemic urban chronic absenteeism surged past pre-pandemic baselines (NYC peaking at 40.2% in 2021–22 and remaining at 36.3% in 2022–23); authorize Option B ($390K illustrative, 12-month rollout) to establish early warning, family outreach, and health-aligned Tier 1–3 supports across Riverbend Unified |
+| Delivery Context | Primary: presenter-led 25-minute executive proposal briefing to the Superintendent and Board of Education committee; Secondary: offline board-packet leave-behind for trustees, finance staff, and principals auditing exact evidence, pricing options, and ESSA compliance alignment |
+| Artifact Afterlife | Board decision packet record, traceable baseline for finalizing a 12-month Statement of Work and Title I / ESSA alignment checklist, and reference orientation brief for participating school leaders |
 | Reading Mode | balanced |
-| Content Strategy | Stay close to the sources for every real figure — definitions and the intervention frame follow the ERIC/ESSA framework, and every benchmark number is recomputed from the NYC open-data files with its grouping stated. The proposal wrapped around that evidence is newly constructed and is labeled illustrative on every page that carries it; nothing fictional is presented as measured. |
-| Design Style | Warm-but-accountable proposal: soft-rounded containers and generous rhythm on argument pages, editorial hairlines and visible source lines on evidence pages; one lantern-amber accent reserved for the client's outcome and the decision points. |
+| Content Strategy | Balanced synthesis: strictly preserve every external empirical figure, student-weighted NYC aggregate, ERIC ED617466 citation, and GOV.UK statutory responsibility rule from the imported sources, while clearly separating and labeling all fictional vendor (Lantern Education Partners), client (Riverbend Unified), pricing, staffing, timeline, and modeled recovery figures as Illustrative |
+| Design Style | Warm Civic Editorial Proposal — solution-proposal method on a warm daylight stone/ivory canvas pairing soft-rounded card structure with editorial serif-display / sans-body hierarchy and restrained documentary daylight photography |
 | AI Image Acquisition Path | auto |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — final Stage-2 proactive policy (presenter-led board meeting plus offline reading) |
-| Custom Animations | enabled — explicit user instruction for this run (custom animations required) |
-| Narration Audio | disabled — final Stage-2 proactive policy |
-| Created Date | 2026-09-10 |
+| Speaker Notes | enabled — explicit user instruction |
+| Custom Animations | enabled — explicit user instruction and continuity-aware whole-solution Morph plan |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-13 |
 
-- **Template Application**: Adopt the installed solution-proposal Style as the deck's method: run the argument in its order — the client's situation in the client's own terms, then the recommended approach, then the mechanism, plan, scope, price, and risk that make it signable — and keep its claim discipline visible by labeling every line as real evidence, proposed commitment, or illustrative assumption. Take its page-role vocabulary as the roster's backbone (situation understanding, recommended approach, solution architecture, delivery plan, commercial terms, assumptions, next step), keep its native-editability rule for pricing, scope, and schedule objects, and keep its scope-encoding rule that inclusion status never rests on color alone. Keep its preferred pyramid method and soft-rounded visual defaults; replace its preferred corporate-photo rendering with a restrained editorial vector illustration for the reason recorded in §III, and honor its instruction to avoid full-bleed decorative imagery by giving every image a contained frame beside solid-color type. The Style supplies no canvas, prototype, or identity, so structure and palette stay this project's decisions.
+- **Template Application**: Adopt the installed `solution-proposal` Style workspace (`templates/design_spec.style.solution-proposal.md`) for client-first pyramid argument flow, outcome-led page titles, strict separation of verified evidence from illustrative commitments/assumptions/exclusions, native editability of pricing/scope/schedule tables and benchmark charts, calm soft-rounded framing, and offline board-packet legibility; compose all 14 slides flat in free design with current-project Warm Civic identity.
 
 ## II. Canvas Specification
 
@@ -35,8 +35,8 @@
 | Format | PPT 16:9 |
 | Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | 64 px left/right, 56 px top, 56 px bottom |
-| Content Area | x 64–1216, y 56–664 (1152 × 608) |
+| Margins | Top 40px, Right 56px, Bottom 42px, Left 56px |
+| Content Area | x: 56–1224 (1168px wide), y: 40–678 (638px tall) |
 
 ## III. Visual Theme
 
@@ -44,38 +44,35 @@
 
 - **Mode**: custom
 - **Mode References**: pyramid
-- **Mode Behavior**: Run the proposal in the installed Style's order rather than a pure conclusion-first stack: one page of the client's situation in their own terms, an evidence arc that establishes the problem is structural and unevenly distributed, then the recommendation stated as a single dominant commitment, and after it only material that makes that commitment credible — mechanism, sequence, scope boundary, price, projected effect and its assumptions — closing on one action with an owner and a date. Every page title states what the district gets or learns, never a capability name; each page carries exactly one commitment, one component of the approach, or one piece of proof; and every claim is visibly typed as measured evidence, proposed commitment, or illustrative assumption.
+- **Mode Behavior**: Conclusion-first proposal pyramid anchored in `solution-proposal`: lead with Riverbend Unified's problem context grounded in verifiable national, ESSA, UK statutory, and NYC empirical benchmarks; state the three-tier recommendation immediately on P02 and pivot visually on P07; then substantiate architecture, shared governance, 12-month rollout, costed scope options, modeled recovery assumptions, risk safeguards, and a single signable board action. Every slide title states either an empirical finding or a client outcome.
 - **Visual style**: custom
 - **Visual Style References**: soft-rounded, editorial
-- **Visual Style Behavior**: soft-rounded owns the deck's containers and rhythm — 16 px radii, low soft elevation, generous gutters, a warm paper field behind white cards — so a two-year ask reads as approachable rather than austere. editorial owns the evidence pages: hairline rules under titles and above source lines, a strict left-aligned column grid, small-caps eyebrow labels, and a visible source line under every chart and table. Density is deliberately unequal: argument and decision pages breathe, while scope, pricing, and traceability pages carry real detail under one grid without dropping below legible scale. Decoration stays professional and calm — no gradient banners, no heavy corporate ornament, nothing that looks more expensive than the work being proposed.
-- **Theme**: A district's school day rebuilt as a system that notices. The recurring motif is the lantern arc — a single thin amber arc that appears at the corner of anchor pages and becomes the connective line of the tier diagram and the roadmap, carrying the identity of Lantern Education Partners without a logo wall.
-- **Tone**: Direct, respectful of the board's time, unsentimental about the evidence, and explicit about what is not yet proven.
+- **Visual Style Behavior**: Warm civic proposal language combining `soft-rounded` approachable rounded containers (12px radius), pill status tags, and gentle surface lift with `editorial` magazine-grade hierarchy — serif display titles paired with humanist sans body, running section eyebrows, crisp hairline rules, tabular financial/metric columns, and disciplined source/illustrative disclosure footers. Use warm stone/ivory fields so data, tables, and daylight photography carry authority without heavy ornament.
+- **Theme**: Warm Civic Daylight — anchored by a recurring quiet editorial motif: a slender slate-teal vertical bookmark rule (`4px`) paired with a compact sunrise-amber eyebrow tag and structured top hairline framing each slide's conclusion, shifting to a warm sunrise band on structural anchor/pivot slides (P01, P07, P14).
+- **Tone**: Calm, evidence-rigorous, empathetic to students and families, commercially transparent, and decision-ready for public school-board governance.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FFFFFF | Page field for evidence and detail pages; card surfaces everywhere |
-| Secondary background | #F4F1EC | Warm paper field for anchor and breathing pages, and for grouped-commitment bands |
-| Primary | #1F4B57 | Titles, tier-3 weight, chart primary series, table headers |
-| Accent | #E07A3F | Reserved for the district's outcome and the decision points — the ask, the gate, the projected effect, the next step |
-| Secondary accent | #6A9AA8 | Benchmark series, tier-2 weight, supporting geometry |
-| Body text | #23282D | Body copy and table cells |
-| Secondary text | #5A6368 | Captions, source lines, annotations, footnotes |
-| Divider | #DDD8D0 | Rules, card borders, hairlines |
-| Surface | #FAF8F5 | Panel lift inside a card on a white field |
-| Grid | #EAE5DD | Chart gridlines, lighter than dividers |
-| Positive | #2E7D32 | Included scope, achieved-state labels |
-| Warning | #B0722B | Optional scope, dependency and assumption labels |
-| Negative | #C62828 | Excluded scope, risk labels |
+| Background | `#FAF8F4` | Primary warm daylight ivory canvas |
+| Secondary background | `#F1EDE4` | Warm linen band, sidebar, and soft container backing |
+| Primary | `#173B47` | Deep civic slate-teal for headlines, structural headers, primary series, and recommended-option emphasis |
+| Accent | `#C87A19` | Warm sunrise amber for intervention levers, opportunity highlights, Tier 2 markers, and active phase accents |
+| Secondary accent | `#2C6E58` | Sage recovery green for Tier 1 universal strength, target outcomes, positive recovery bars, and included-scope checks |
+| Risk | `#C44536` | Urgent terracotta for chronic-absenteeism risk, post-pandemic surge peaks, Tier 3 alerts, and high-severity thresholds |
+| Body text | `#1E2A2F` | High-contrast deep ink charcoal for body prose and table cells |
+| Secondary text | `#52636B` | Muted slate for subtitles, axis ticks, captions, and source/illustrative footnotes |
+| Divider | `#DDD6C8` | Warm stone hairlines, chart gridlines, and table rules |
+| Surface | `#FFFFFF` | Crisp elevated card and chart/table plot background over the warm ivory field |
 
 ### AI Image Strategy
 
 - **Image Rendering**: custom
-- **Image Rendering References**: vector-illustration, editorial
-- **Image Rendering Behavior**: Restrained editorial vector illustration — clean flat shapes with a single weight of confident outline, no gradients and no photographic texture, built from the deck's own anchors (deep teal-slate structure, warm paper ground, one lantern-amber light source per image) with quiet mid-tone shading for depth. Subjects are the ordinary objects of a school morning seen from a middle distance; figures are absent or reduced to distant silhouettes, and no lettering, signage, numeral, or interface text appears anywhere in the artwork.
-- **Visual**: Flat vector scenes of school-day objects and thresholds — a classroom at first light, a front door and a waiting bus at the edge of a neighborhood morning, an open school entrance — drawn in the deck's palette with one warm light source.
-- **Mood**: Calm, early, unresolved but not bleak — the visual register of a well-made public-service report cover rather than a stock education photograph.
+- **Image Rendering References**: corporate-photo
+- **Image Rendering Behavior**: Authentic architectural and environmental editorial daylight photography shot in natural early-morning golden light with shallow depth of field, tactile wood, brick, plaster, and glass materials, and restrained warm-civic color grading echoing ivory `#FAF8F4`, deep slate-teal `#173B47`, sunrise amber `#C87A19`, and sage `#2C6E58`. Calm, unposed documentary school and community environments with generous negative space and strictly zero readable signage, text, or stock-photo stiffness.
+- **Visual**: Sunlit K–12 classroom, welcoming school morning entrance, and warm parent-educator community table photographed with editorial architectural framing and soft golden morning shadows.
+- **Mood**: Hopeful, grounded, civic stewardship — like a feature photo-essay in an education policy monograph or architectural journal.
 
 ## IV. Typography System
 
@@ -83,42 +80,43 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | Humanist sans with rounded terminals — professional but not cold | Trebuchet MS | — | sans-serif |
-| Body | Neutral reading sans with tabular lining figures | Calibri | — | sans-serif |
-| Data | Same neutral sans as body, used for aligned figures in charts and tables | Calibri | — | sans-serif |
-| Cover title | Humanist sans with rounded terminals, at display scale | Trebuchet MS | — | sans-serif |
-| Hero number | Humanist sans with rounded terminals, at hero-figure scale | Trebuchet MS | — | sans-serif |
+| Title | Authoritative editorial serif with lining figures | Cambria | — | serif |
+| Body | Clean, approachable humanist sans with tabular clarity | Segoe UI | — | sans-serif |
+| Display | Editorial serif for cover headline and hero KPI numerals (lining figures) | Cambria | — | serif |
+| Data | High-legibility humanist sans for charts, tables, and numeric columns | Segoe UI | — | sans-serif |
 
-- **Title stack**: Trebuchet MS, sans-serif
-- **Body stack**: Calibri, sans-serif
-- **Data stack**: Calibri, sans-serif
-- **Cover title stack**: Trebuchet MS, sans-serif
-- **Hero number stack**: Trebuchet MS, sans-serif
-- **Role rationale**: Data reuses the body family deliberately — pricing, effort, and rate figures must align in tabular columns, and Calibri's lining tabular figures already do that, so the role exists to pin one deck-wide figure size rather than to add a fourth family.
+- **Title stack**: `Cambria, serif`
+- **Body stack**: `Segoe UI, sans-serif`
+- **Display stack**: `Cambria, serif`
+- **Data stack**: `Segoe UI, sans-serif`
+- **Role rationale**: `Display` inherits Cambria so oversized cover titles and KPI callouts share editorial serif authority with crisp lining digits (avoiding Georgia's old-style figures); `Data` locks Segoe UI across all four native charts and three semantic tables so tabular numbers and compact labels align cleanly in PowerPoint and print.
 
 ### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 24 |
-| Cover title | 88 |
-| Title | 40 |
-| Subtitle | 32 |
-| Lead | 28 |
-| Hero number | 72 |
-| Data | 20 |
-| Annotation | 18 |
-| Footnote | 16 |
+| Cover title | 54 |
+| Hero number | 46 |
+| Title | 32 |
+| Subtitle | 24 |
+| Lead | 22 |
+| Body | 22 |
+| Card body | 17 |
+| Table cell | 15 |
+| Annotation | 16 |
+| Chart label | 14 |
+| Kicker | 14 |
+| Footnote | 13 |
 
 ## V. Layout Principles
 
 ### Deck-wide Direction
 
-- **Hierarchy direction**: Attention enters at the page title, which always states the takeaway, drops to one dominant object (a chart, a diagram, a table, or a single commitment block), and exits at the source line or the labeled boundary at the foot of the page.
-- **Composition tendency**: Keep one stable position for the commitment line and one stable position for supporting evidence so the deck navigates by position when it is read offline; let the recommendation, commercial, and next-step pages hold open space, and let architecture, scope, and pricing pages carry structured density under the same grid.
-- **Cross-page continuity**: The lantern arc recurs at the corner of anchor pages and becomes the connective geometry of the tier diagram and the roadmap; the tier color ramp (light teal → teal → deep slate) means the same thing on every page it appears; every evidence page ends with a source line in the same position; every page carrying invented figures shows the same illustrative label in the same corner.
-- **Spacing posture**: Variable by page rhythm — anchor and breathing pages open, evidence and scope pages dense within one grid.
-- **Spacing anchors**: page margin 64, block gap 32, column gutter 32, corner radius 16, body leading 34.
+- **Hierarchy direction**: Top-left editorial kicker and assertion title state the client outcome or empirical conclusion immediately; primary evidence (chart, table, diagnostic grid, or framed daylight photograph) commands the center 65–72% of the canvas; right-hand or bottom takeaway callout translates evidence into board action; single-line source and Illustrative disclosure footer anchors the base.
+- **Composition tendency**: Vary macro compositions deliberately across neighbors — split editorial photo anchors on P01/P07/P14, chart + side takeaway split on P03/P05/P12, wide column chart + bottom causal chain on P04, 4-quadrant diagnostic + ESSA strip on P06, Morph ribbon + full-width native tables on P08/P10, recommended-column commercial matrix on P11, and asymmetric risk-vs-assumptions split on P13.
+- **Cross-page continuity**: Consistent `56px` side margins, top kicker + hairline header rhythm, recurring warm linen/white soft-rounded cards, consistent semantic hue coding (slate-teal = primary/recommended, amber = intervention/opportunity, terracotta = chronic-absence risk, sage = recovery/included), and three planned focal-subject Morph handoffs (P02→P03 hero benchmark card, P07→P08 three-tier ribbon, P09→P10 four-phase operating rail).
+- **Spacing posture**: Balanced and calm with generous breathing room inside cards and clear gutters around native chart/table frames; P01, P07, and P14 open into spacious editorial anchor/breathing compositions to pace the analytical sections.
+- **Spacing anchors**: Page margin `56px`, block gap `20px`, column gutter `24px`, corner radius `12px`, body leading `1.35×`.
 
 ## VI. Icon Usage Specification
 
@@ -127,214 +125,320 @@
 
 | Icon Path | Suitable Scenarios |
 | --- | --- |
-| icons/tabler-outline/calendar-event.svg | Phase, term, and date markers |
-| icons/tabler-outline/clock.svg | Duration, timing, early-warning windows |
-| icons/tabler-outline/flag.svg | Milestones and decision gates |
-| icons/tabler-outline/target.svg | Goals and success criteria |
-| icons/tabler-outline/checks.svg | Included scope, completed commitments |
-| icons/tabler-outline/alert-triangle.svg | Risk, exclusion, escalation limits |
-| icons/tabler-outline/shield-check.svg | Mitigation and safeguards |
-| icons/tabler-outline/users.svg | Families, cohorts, team roles |
-| icons/tabler-outline/user-check.svg | Named accountability |
-| icons/tabler-outline/home.svg | Home visits and household barriers |
-| icons/tabler-outline/phone-call.svg | Outreach and family contact |
-| icons/tabler-outline/message-circle.svg | Messaging campaigns and communication |
-| icons/tabler-outline/bus.svg | Transport barriers |
-| icons/tabler-outline/stethoscope.svg | Health-related absence |
-| icons/tabler-outline/school.svg | Site-level work and school climate |
-| icons/tabler-outline/heart-handshake.svg | Community partners and wrap-around care |
-| icons/tabler-outline/clipboard-check.svg | Needs assessment and case review |
-| icons/tabler-outline/report.svg | Report cards, accountability reporting |
-| icons/tabler-outline/chart-line.svg | Trend and measurement |
-| icons/tabler-outline/currency-dollar.svg | Investment and payment triggers |
-| icons/tabler-outline/arrow-narrow-right.svg | Sequence and escalation direction |
+| `tabler-outline/calendar-check` | Daily attendance habits, kickoff timing, routine cadence |
+| `tabler-outline/school` | School campuses, classroom climate, district buildings |
+| `tabler-outline/users-group` | Student cohorts, family partnerships, cross-functional attendance teams |
+| `tabler-outline/heart-handshake` | Supportive problem-solving, community & family trust |
+| `tabler-outline/stethoscope` | School nurses, chronic health conditions, asthma management |
+| `tabler-outline/shield-check` | Risk safeguards, data privacy, non-punitive protections |
+| `tabler-outline/alert-triangle` | High-risk thresholds, aversions, early-warning triggers |
+| `tabler-outline/chart-line` | Longitudinal attendance trends, early-warning analytics |
+| `tabler-outline/clipboard-check` | ESSA needs assessment, statutory compliance, decision gates |
+| `tabler-outline/target-arrow` | Target recovery goals, measurable board outcomes |
+| `tabler-outline/message-circle` | Two-way family communication, disengagement outreach |
+| `tabler-outline/bulb` | Dispelling attendance myths, reframing mindset |
+| `tabler-outline/circle-check` | Included scope items, verified deliverables |
+| `tabler-outline/report-money` | Commercial pricing, Title I funding eligibility |
+| `tabler-outline/scale` | Statutory accountability, equitable district allocation |
+| `tabler-outline/file-check` | Statement of work, board resolution, documentation |
+| `tabler-outline/home-heart` | Medical home linkage, wrap-around family support |
+| `tabler-outline/apple` | School breakfast participation and nutrition access |
+| `tabler-outline/stack-3` | Three-tier MTSS/ESSA support framework |
+| `tabler-outline/flag` | Phase milestones, implementation decision gates |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P03 | chart | line_chart | Show the benchmark chronic-absenteeism rate changing across five school years |
-| P04 | chart | column_chart | Show how far apart districts sit in the same city and the same year |
-| P05 | chart | area_chart | Show chronic absenteeism rising at both ends of the K–12 span |
-| P11 | table | feature_matrix | State which deliverables are included, optional, or excluded in each phase |
-| P12 | table | hierarchical_table | Break the investment into phase subtotals and one total with payment triggers |
-| P13 | chart | waterfall_chart | Connect the illustrative baseline to the illustrative target through each tier's modeled contribution |
+| P03 | chart | line_chart | Compare NYC student-weighted chronic absenteeism across 7 school years (2016–17 to 2022–23) via both 33-district and school-level citywide series |
+| P04 | chart | column_chart | Compare NYC student-weighted chronic absenteeism by grade band between 2018–19 and 2022–23 to expose early-childhood and Grade 12 peaks |
+| P05 | chart | stacked_bar_chart | Show the structural shift in NYC school-level chronic absenteeism severity distribution (<10% through 40%+) across 2018–19, 2021–22, and 2022–23 |
+| P08 | table | comparison_matrix | Structure the Three-Tier ESSA & GOV.UK Intervention Matrix across cohort scope, early-warning triggers, evidence-based practices, owners, and cadence |
+| P10 | table | record_table | Detail the illustrative 12-month four-phase implementation milestones, Lantern deliverables, Riverbend dependencies, and board sign-off gates |
+| P11 | table | comparison_matrix | Compare the three illustrative commercial options across price, included/optional/excluded scope, staffing, payment triggers, and validity |
+| P12 | chart | waterfall_chart | Illustrate the modeled 12-month chronic absenteeism recovery bridge from a 36.0% benchmarked baseline down to a 24.5% target rate |
 
 ## VIII. Image Resource List
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_classroom_first_light.jpg | 1376×768 | 16:9 | Cover image carrying the deck's register — a school day about to begin | Illustration | Contained cover band under solid-color type: the image holds the lower or right zone of the cover inside a rounded frame while the title sits on the solid warm field, never a full-bleed backdrop behind text | adaptive | ai | Generated | An empty elementary classroom at first light seen from the doorway — rows of small chairs, one window wall with early sun, a clock on the far wall with no readable numerals, no people; quiet, orderly, waiting. Deep teal-slate structure, warm paper ground, one amber light source from the window | none | local |
-| morning_threshold.jpg | 1024×1024 | 1:1 | Atmosphere for the causes page — the moment absence is decided | Illustration | Contained square panel beside the four cause groups, framed and captioned, never behind text | adaptive | ai | Generated | A neighborhood morning threshold seen from the sidewalk — an open front door, a backpack on the step, a school bus stopped further down the street, bare trees; no people's faces, no signage, no text; the same flat vector language and one amber light source | none | local |
-| open_entrance.jpg | 1024×1024 | 1:1 | Closing image beside the decision ask — the district's own door, open | Illustration | Quiet supporting panel on the closing page beside the action block, clearly secondary to the type | adaptive | ai | Generated | A school's main entrance from outside, doors propped open with morning light falling through into the corridor, empty steps, no people, no signage or lettering; calm and forward-facing in the same flat vector language | none | local |
+| `cover_sunlit_classroom.jpg` | 864×1152 | 3:4 | P01 cover visual grounding — quiet sunlit K–12 classroom before morning bell evoking every open seat | Editorial Photo | Framed right-side editorial photo anchor balancing left-side proposal headline and disclosure badge | adaptive | ai | Generated | Quiet sunlit K–12 public school classroom before the morning bell, warm golden sunrise light streaming across tidy oak desks and empty chairs beside tall windows, calm cream plaster walls and muted slate-teal trim, shallow depth of field, quiet vertical upper zone for visual poise, no people, no posters or readable text | none | local |
+| `school_morning_threshold.jpg` | 864×1152 | 3:4 | P07 solution-pivot visual grounding — welcoming sunlit school entrance symbolizing shift from blame to welcome | Editorial Photo | Framed left-side vertical photo panel opposing the right-side three-tier architecture stack | adaptive | ai | Generated | Welcoming modern public school main entrance and sunlit limestone courtyard steps at golden sunrise, glass doors catching warm amber morning reflections, lush sage courtyard trees framing the walkway, architectural editorial photography, clean composition with no signage or readable text | none | local |
+| `family_community_welcome.jpg` | 864×1152 | 3:4 | P14 closing visual grounding — warm school community room prepared for parent-educator partnership | Editorial Photo | Framed right-side editorial photo complementing the left-side board authorization next steps | adaptive | ai | Generated | Warm sunlit school library and family partnership room set for a morning parent-educator meeting, natural timber table with closed notebooks and warm ceramic mugs, soft green indoor plants, cream walls and subtle slate-teal shelving bathed in golden morning daylight, shallow depth of field, no people, no readable text | none | local |
 
 ## IX. Content Outline
 
-### Part 1: The situation
+### Part 1: Client Reality & Empirical Evidence
 
-#### Slide 01 - Cover
+#### Slide 01 - Cover: Every Day Counts Proposal
 
-- **Audience move**: Board members arrive expecting another vendor pitch → they see the subject named in the district's own terms and know exactly what is real and what is illustrative in this document.
-- **Relationships**: The deck title, the two-year commitment, the proposing party, and the illustrative-example disclosure are one identity block; the disclosure qualifies every other unit on the page (parent).
-- **Composition**: One focal claim on a warm solid field, with the classroom image held inside a rounded frame in the lower or right zone; solid-color type only, never set over the image.
+- **Audience move**: Uncommitted board member entering a vendor review → Engaged civic leader recognizing a grounded, student-centered recovery proposal with transparent disclosure
+- **Relationships**: Title commitment and client-vendor disclosure paired with sunlit classroom visual anchor; real NYC benchmark proof point separated from illustrative engagement metadata (`contrast` between verified benchmark and illustrative proposal terms)
+- **Cover impact**: Binding hook — "36.3% of NYC students remained chronically absent in 2022–23; turning attendance around requires a welcoming system, not punitive compliance." Composition Reference: warm ivory editorial split with bold Cambria serif cover title and disclosure card on left, framed vertical sunlit classroom photo on right.
+- **Composition**: Asymmetric editorial cover — left 56% carries slate-teal eyebrow, Cambria serif title, subtitle, compact external-benchmark proof bar, and explicit Illustrative vendor/client disclosure block; right 42% displays `cover_sunlit_classroom.jpg` in a clean rounded vertical editorial frame with subtle sunrise-amber accent tab.
 - **Title**: Every Day Counts
-- **Core message**: A two-year plan to cut chronic absenteeism at Riverbend Unified, built on measured evidence and priced as illustrative.
-- **Content**: Deck title "Every Day Counts" · subtitle "A two-year plan to reduce chronic absenteeism at Riverbend Unified" · Prepared by Lantern Education Partners for the Riverbend Unified Board of Education, September 2026 · illustrative-example disclosure: Lantern Education Partners and Riverbend Unified are fictional, and every price, headcount, date, and projected effect in this deck is illustrative; the problem evidence is real and sourced on the page where it appears
-- **Cover impact**: The hook is the phrase every board already uses about attendance, turned into the document's promise — and immediately under it, the unusual honesty of a proposal that labels its own numbers as illustrative.
-- **Images**: cover_classroom_first_light.jpg as a contained frame; the title never sits over it.
-- **Motion suggestion**: The title block settles first and the disclosure line arrives after it, so the audience reads the promise and then the boundary; the image frame holds still.
-- **Data class: scenario** — the client name, the vendor name, and the September 2026 date are illustrative.
+- **Core message**: A 12-month, three-tier attendance recovery proposal grounded in empirical urban data, ESSA whole-child evidence, and statutory shared governance — built for Riverbend Unified (Illustrative).
+- **Content**:
+  - Kicker: DISTRICT ATTENDANCE RECOVERY PROPOSAL · ILLUSTRATIVE ENGAGEMENT
+  - Title: Every Day Counts
+  - Subtitle: Turning Early-Warning Data, Student Health, and Family Partnership Into Measurable Attendance Recovery
+  - Client & Vendor Disclosure Box: Prepared for Riverbend Unified School District Board of Education (Illustrative Client) · Presented by Lantern Education Partners (Illustrative Vendor) · December 2026
+  - Empirical Anchor Strip: Built on verified NYC DOE 2016–2023 attendance records, U.S. ESSA / ERIC ED617466 guidance, and UK DfE statutory attendance principles
+- **Images**: `cover_sunlit_classroom.jpg` — framed right-side editorial photo anchor
+- **Data class: scenario**: Lantern Education Partners (vendor), Riverbend Unified School District (client), and engagement date are illustrative proposal framing; NYC DOE / ERIC ED617466 / GOV.UK references are real sources.
 
-#### Slide 02 - What "chronically absent" actually counts
+#### Slide 02 - Executive Summary & Recommended Approach
 
-- **Audience move**: Believes absence means truancy and a discipline problem → understands the measure counts excused, unexcused, and suspension days alike, and that Riverbend's own number is an operating figure, not a judgment.
-- **Relationships**: The federal definition and the report-card definition are two ways of counting the same condition (link); excused, unexcused, and suspended days are members of one count (membership); the illustrative district baseline is an instance of that definition applied locally (parent).
-- **Composition**: Dominant hero number with the definition beside it, and the three absence types as one banded row underneath.
-- **Title**: A student can be chronically absent without ever being truant
-- **Core message**: Chronic absenteeism is a measured condition — missing a tenth of the school year for any reason — which is why it can be managed like any other operating metric.
-- **Content**: Hero number 18 days — 10% of a 180-day year (arithmetic shown) · definition block: chronic absenteeism is most commonly defined as missing 10 percent or more of school days for any reason — excused, unexcused, or suspension (Framework for Action, ERIC ED617466, 2017) · second counting rule: the U.S. Department of Education's report-card measure is 15 days or more in a school year, and ESSA requires the rate on state and local report cards (same source) · three-part band: excused · unexcused · suspension, all counted · illustrative Riverbend baseline: 31% of students chronically absent in 2025-26, about 3,100 of 10,000 enrolled, labeled illustrative · closing line: the measure is already collected, so nothing new has to be invented to manage it
-- **Mathematical content**: 0.10 \times 180 = 18
-- **Data class: scenario** — the 31% baseline, the 3,100 students, and the 10,000 enrollment are illustrative; the definitions and the ESSA reporting requirement are sourced.
+- **Audience move**: Seeing chronic absenteeism as a diffuse post-pandemic frustration → Understanding both the measurable scale of the problem and the concrete three-tier recommendation upfront
+- **Relationships**: Left executive situation + recommendation (`parent` thesis) supported by three quantitative evidence/proposal proof anchors on the right (`membership`), with the lead NYC benchmark metric card positioned as the focal subject handing off to P03 (`link`)
+- **Composition**: Pyramid conclusion-first layout — left 56% states Situation (verified national + NYC urban scale) and Recommended System (3-tier ESSA/health model + Option B overview); right 40% stacks three high-clarity proof cards led by the focal terracotta/slate hero metric card (`40.2%` peak / `36.3%` persistent NYC chronic absence) that serves as Morph 1 source.
+- **Title**: Chronic Absence Is Solvable Within 12 Months Using a Three-Tier System
+- **Core message**: Post-pandemic urban chronic absence remains nearly 10 points above pre-pandemic norms, but a three-tier problem-solving system anchored in early warning, health, and family trust delivers signable recovery.
+- **Content**:
+  - Left — The Situation (Verified Evidence): Chronic absenteeism (missing ≥10% of school days for any reason — excused, unexcused, or suspension) already affected 6.8M U.S. students (14%) in 2013–14 OCR reporting before post-pandemic rates surged across major urban systems (NYC peaking at 40.2% in 2021–22 and holding at 36.3% in 2022–23).
+  - Left — Recommended Approach (Illustrative Proposal): Lantern Education Partners proposes a 12-month, three-tier attendance operating system for Riverbend Unified (Option B, $390K illustrative) integrating weekly early-warning tracking, non-punitive family outreach, and school health/climate supports aligned to ESSA Title I and GOV.UK governance principles.
+  - Right Focal Hero Card (Morph 1 source): `36.3%` NYC citywide chronic absenteeism in 2022–23 (`+9.8 pp` above 2018–19's `26.4%`, after a `40.2%` peak in 2021–22; 323,670 chronically absent students across 1,554 schools).
+  - Right Proof Card 2 (Verified): `14%` Pre-pandemic U.S. baseline (6.8M students: 19% high school, 11% elementary; ERIC ED617466 / OCR 2013–14).
+  - Right Proof Card 3 (Illustrative): `12 Months · $390K` Recommended Option B full district rollout — 4 phases, explicit board gates, and modeled `-11.5 pp` illustrative recovery.
+- **Motion suggestion**: Focal hero metric card (`36.3% / 40.2% peak` NYC benchmark card) visibly continues from P02 to P03 as a Morph candidate, compacting beside the 7-year trend chart.
+- **Data class: scenario**: Lantern Education Partners, Riverbend Unified, Option B $390K price, 12-month timeline, and -11.5 pp modeled recovery are explicitly labeled Illustrative; NYC DOE and ERIC/OCR metrics are verified source facts.
 
-#### Slide 03 - The problem did not end when school reopened
+#### Slide 03 - Multi-Year Urban Trend: NYC Benchmark (2016–2023)
 
-- **Audience move**: Assumes the attendance crisis was a pandemic episode now closing → sees a real five-year benchmark series in which the rate is still far above where it started.
-- **Relationships**: Five school years form one ordered series (order); the 2018-19 rate and the 2022-23 rate stand in direct contrast; the 2021-22 peak and the partial recovery are linked points in that series.
-- **Composition**: Wide chart dominant with the takeaway stated above it and the source line beneath.
-- **Title**: Four years later, the rate is still ten points above where it started
-- **Core message**: In the largest district with published data, chronic absenteeism rose by half and has only partly come back — this is a structural condition, not a one-year shock.
-- **Content**: Chart of the citywide rate by school year: 2018-19 26.4% · 2019-20 24.9% · 2020-21 29.2% · 2021-22 40.2% · 2022-23 36.3% · takeaway: the peak was 2021-22 and the recovery since has closed less than half the gap · grouping statement: computed from the NYC DOE end-of-year attendance file by summing chronically absent students and students contributing 10+ total days across all "All Grades" school rows in each year, then dividing — a student-weighted citywide rate, not an average of school rates · benchmark caution: New York City is used as a published reference series, not as Riverbend's own numbers · source line: NYC Open Data, End-of-Year Attendance and Chronic Absenteeism (sgsi-66kk), 2018-19 to 2022-23
-- **Visualization**: citywide-trend — a five-point series of the citywide chronic-absenteeism rate by school year, percent labels on every point, explicit axis titles for school year and percent of students chronically absent. Native-ready: citywide-trend=yes
-- **Motion suggestion**: The series builds left to right so the 2021-22 peak lands before the partial recovery; the axis frame is present from the start.
+- **Audience move**: Assuming attendance naturally rebounded after school reopenings → Recognizing that chronic absenteeism remains structurally elevated nearly 10 percentage points above 2018–19
+- **Relationships**: Seven-year chronological trajectory (`order`) comparing two overlapping student-weighted NYC datasets across 2016–17 to 2022–23, paired with the carried-over focal benchmark callout card and three key analytical observations (`link`)
+- **Composition**: Left 66% holds the calibrated native line chart (`nyc-citywide-trend-chart`) on a crisp white rounded plot panel; right 30% holds the compacted Morph 1 target hero metric card at top plus two concise insight blocks below explaining the 2019–20 spring dip and 2022–23 structural plateau.
+- **Title**: Urban Chronic Absenteeism Jumped +13.8 pp Post-Pandemic and Stayed Elevated
+- **Core message**: Across roughly 900K NYC students, chronic absenteeism surged from 26.4% in 2018–19 to 40.2% in 2021–22 and remained at 36.3% in 2022–23 — proving passive recovery is not enough.
+- **Content**:
+  - Chart data (student-weighted All Grades, All Students):
+    - NYC 33-District Series (2016–17 to 2020–21, 0 suppressed rows): `25.7%`, `27.3%`, `27.0%`, `25.5%`, `29.9%` (null for 2021–22, 2022–23).
+    - NYC School-Level Citywide Series (2018–19 to 2022–23, 1,526–1,554 schools, 0 suppressed rows): null for 2016–17, 2017–18; `26.4%`, `24.9%`, `29.2%`, `40.2%`, `36.3%`.
+  - Morph 1 Target Hero Card (top right): `36.3%` in 2022–23 (`+9.8 pp` vs. 2018–19; `323,670` of `892,776` students; `14.92M` absent days).
+  - Analytical Note 1: `2019–20` dipped artificially (`24.9%` school-level / `25.5%` district-level) because pandemic closures truncated the school calendar to 8.2M–8.7M recorded absent days.
+  - Analytical Note 2: Even after reopening stabilized in `2022–23`, citywide attendance (`89.7%`) stayed `2.2 pp` below `2018–19` (`91.9%`), keeping more than 1 in 3 students chronically absent.
+  - Grouping Footnote: Student-weighted aggregates computed as Σ(# Chronically Absent) ÷ Σ(# Contributing 10+ Days), All Grades, All Students; Sources: `nyc_district_attendance_2016_2021.csv` (33 districts) & `nyc_citywide_attendance_2016_2023.csv` (1,526–1,554 schools).
+- **Visualization**: `nyc-citywide-trend-chart` (`chart/line_chart`, two series across 7 years with explicit null breaks)
+- **Native-ready**: `nyc-citywide-trend-chart=yes`
+- **Motion suggestion**: Focal hero metric card continues from P02 into the top-right callout slot on P03 as Morph Pair 1.
 
-#### Slide 04 - The average hides the schools that need help
+#### Slide 04 - Grade-Level Risk Profile & Academic Impact Chain
 
-- **Audience move**: Thinks a district-wide rate is the number to manage → sees a threefold spread inside one city in one year and accepts that resources must follow the distribution, not the mean.
-- **Relationships**: Thirty-two districts form one ranked distribution (order); the lowest and highest districts stand in contrast; the median marks the midpoint of the same set (membership).
-- **Composition**: Full-width sorted distribution with only the extremes and the midpoint annotated; everything else stays unlabeled.
-- **Title**: In the same city, in the same year, district rates ran from 16% to 46%
-- **Core message**: Chronic absenteeism concentrates — a district average is an accounting figure, and the plan has to be aimed at the tail.
-- **Content**: Chart of all 32 geographic community school districts, 2018-19, sorted low to high · annotated points: lowest 15.5% (District 20), median 28.9%, highest 46.2% (District 23) · eight of the 32 districts sat at or above 35% while six sat at or below 20% · exclusion note: District 75, the citywide special-education district, is excluded from this comparison at 51.5% because its population is not comparable to a geographic district · grouping statement: the published "All Grades / All Students" rate for each district in 2018-19, taken as reported · benchmark caution repeated: reference series, not Riverbend's numbers · source line: NYC Open Data, End-of-Year Attendance and Chronic Absenteeism by District (hags-jh3e), 2016-17 to 2020-21
-- **Visualization**: district-spread — 32 sorted category columns of percent chronically absent with the lowest, median, and highest annotated, explicit axis titles for community school district and percent of students chronically absent. Native-ready: district-spread=yes
+- **Audience move**: Treating absenteeism as solely a high-school truancy problem → Seeing the sharp U-shaped surge in Pre-K/Kindergarten and Grade 12 and its proven causal link to third-grade reading and dropout
+- **Relationships**: Six ordered grade bands (`order`) contrasting pre-pandemic 2018–19 vs. 2022–23 (`contrast`), directly linked below to a three-milestone developmental consequence chain from ERIC ED617466 (`order` + `link`)
+- **Composition**: Top 62% carries a clean wide clustered column chart (`nyc-grade-disparity-chart`) showing the U-shaped risk curve across all 6 grade bands; bottom 28% presents a horizontal three-stage Research Impact Strip linking Early Grades → Grade 6 → High School dropout outcomes.
+- **Title**: Early Childhood and Senior Year Carry the Steepest Attendance Risk
+- **Core message**: Chronic absenteeism forms a sharp U-curve — hitting 58.3% in Pre-K, 45.6% in Kindergarten (+13.6 pp), and 45.2% in Grade 12 — threatening third-grade literacy and graduation pipelines.
+- **Content**:
+  - Chart data (NYC student-weighted unsuppressed school rows, 2018–19 vs. 2022–23):
+    - Pre-K (in K–12 schools): `43.7%` → `58.3%` (`+14.6 pp`)
+    - Kindergarten (0K): `32.0%` → `45.6%` (`+13.6 pp`)
+    - Grades 1–5: `22.3%` → `32.8%` (`+10.5 pp`)
+    - Grades 6–8: `21.0%` → `31.6%` (`+10.6 pp`)
+    - Grades 9–11: `29.9%` → `35.1%` (`+5.2 pp`)
+    - Grade 12: `41.0%` → `45.2%` (`+4.2 pp`)
+  - Research Impact Chain (ERIC ED617466):
+    1. Kindergarten & Grade 1: Children chronically absent in both K and 1st grade are much less likely to read at grade level by 3rd grade (UChicago Consortium).
+    2. Grade 3 Literacy Cliff: Students not reading at grade level by 3rd grade are **4× more likely** to drop out of high school (Annie E. Casey Foundation).
+    3. Grade 6 & High School: By 6th grade, chronic absence is a leading dropout predictor; by high school, attendance predicts dropout better than test scores (Balfanz et al.).
+  - Grouping Footnote: Student-weighted unsuppressed school rows by grade band (`nyc_citywide_attendance_2016_2023.csv`); academic impact citations from ERIC ED617466 (p. 3).
+- **Visualization**: `nyc-grade-disparity-chart` (`chart/column_chart`, clustered 2-series comparison across 6 grade bands)
+- **Native-ready**: `nyc-grade-disparity-chart=yes`
 
-#### Slide 05 - It starts in kindergarten and ends in senior year
+#### Slide 05 - School Severity Shift & Equity Dispersion
 
-- **Audience move**: Assumes the problem belongs to high school → sees both ends of the K-12 span carrying the highest rates and understands why the plan starts in the early grades as well as the last one.
-- **Relationships**: Thirteen grade levels form one ordered span (order); the kindergarten and grade-12 rates stand together against the grade-5 trough (contrast); early-grade absence and later dropout risk are linked by the framework's evidence (link).
-- **Composition**: Wide curve dominant, with the two peaks called out in the takeaway and the framework's consequence stated as a short block beside or beneath the chart.
-- **Title**: The curve has two peaks, and one of them is five-year-olds
-- **Core message**: Absence is worst at the entry to school and at the exit from it, so an attendance system that only watches high school is watching one end of the problem.
-- **Content**: Chart of the 2022-23 citywide rate by grade: K 45.6% · 1 38.7% · 2 34.7% · 3 31.7% · 4 30.3% · 5 29.1% · 6 29.4% · 7 31.5% · 8 33.5% · 9 34.9% · 10 35.8% · 11 34.4% · 12 45.2% · takeaway: the lowest grade in the span still sits near 29% · why the early peak matters: students chronically absent in both kindergarten and first grade are much less likely to be reading at grade level by third grade, and students not reading at grade level by third grade are four times more likely to drop out of high school; by sixth grade chronic absenteeism becomes one of the leading indicators that a student will drop out, and by high school attendance is a better dropout indicator than test scores (Framework for Action, ERIC ED617466, 2017) · grouping statement: student-weighted rate per grade, summing chronically absent students and contributing students across all school rows for that grade in 2022-23 · source line: NYC Open Data (sgsi-66kk), 2022-23
-- **Visualization**: grade-curve — a filled series across the ordered K-12 grade axis with percent labels at both peaks and the trough, explicit axis titles for grade and percent of students chronically absent. Native-ready: grade-curve=yes
+- **Audience move**: Thinking one uniform district campaign suffices → Seeing that nearly half of urban schools face extreme ≥40% chronic absence and that district/subgroup disparities demand tiered resource allocation
+- **Relationships**: Three school years compared across five severity bands (`order` + `contrast`), flanked by a geographic/subgroup equity evidence column (`membership`) showing 3.1× inter-district dispersion and national OCR gaps
+- **Composition**: Left 60% displays the 100%-normalized stacked horizontal/vertical bar chart (`nyc-school-severity-shift-chart`) across 2018–19, 2021–22, and 2022–23; right 36% displays two crisp equity proof panels (NYC 33-District 2020–21 spread + U.S. OCR subgroup disparity multipliers from ERIC ED617466).
+- **Title**: Nearly Half of Urban Schools Exceed 40% Chronic Absence, Demanding Tiered Triage
+- **Core message**: Schools with ≥40% chronic absenteeism nearly doubled from 26.4% to 48.7% (757 of 1,554 schools), while district and subgroup gaps exceed 3× — proving one-size-fits-all outreach fails.
+- **Content**:
+  - Chart data (% share of NYC schools by All-Grades chronic absenteeism band, `nyc_citywide_attendance_2016_2023.csv`):
+    - `2018–19` (n=1,526): `<10%` 9.1% (139), `10–19.9%` 21.6% (329), `20–29.9%` 22.2% (339), `30–39.9%` 20.7% (316), `40%+` 26.4% (403).
+    - `2021–22` (n=1,529): `<10%` 1.6% (24), `10–19.9%` 8.0% (122), `20–29.9%` 13.3% (204), `30–39.9%` 17.6% (269), `40%+` 59.5% (910).
+    - `2022–23` (n=1,554): `<10%` 1.7% (27), `10–19.9%` 8.1% (126), `20–29.9%` 17.0% (264), `30–39.9%` 24.5% (380), `40%+` 48.7% (757).
+  - Right Panel 1 — NYC 33-District Dispersion (`2020–21`, `nyc_district_attendance_2016_2021.csv`): Geographic Districts 1–32 spanned **3.1×** from `16.5%` (District 26) to `50.4%` (District 5), median `32.1%`; citywide special-education District 75 reached `54.8%` (13,856 / 25,277 students).
+  - Right Panel 2 — U.S. Equity Multipliers (ERIC ED617466 / OCR 2013–14): Compared to White peers, American Indian & Pacific Islander students are `>50%` more likely, African American students `30%` more likely, and Hispanic students `9%` more likely to be chronically absent; students with disabilities face elevated rates.
+- **Visualization**: `nyc-school-severity-shift-chart` (`chart/stacked_bar_chart`, 100% stacked column across 3 benchmark years by 5 severity bands)
+- **Native-ready**: `nyc-school-severity-shift-chart=yes`
 
-#### Slide 06 - Four reasons, and only one of them is "won't"
+#### Slide 06 - Root-Cause Diagnosis & ESSA Accountability Fit
 
-- **Audience move**: Frames absence as families not caring → holds four named causes, three of which are conditions the district can act on directly.
-- **Relationships**: Barriers, aversions, disengagement, and myths are four members of one cause set (membership); each pairs with the district lever that answers it (link); the popular explanation stands in contrast to all four.
-- **Composition**: Four equal cause groups in one band with the illustration held in a framed panel to one side; deliberately lower density than the pages around it.
-- **Title**: Students miss school for four kinds of reasons
-- **Core message**: Researchers group the causes as barriers, aversions, disengagement, and myths — which is why the answer is a system of supports rather than a message about caring more.
-- **Content**: Barriers — unmanaged chronic health conditions such as asthma, diabetes, obesity and related illness, seizure disorders, mental health and anxiety, and vision problems; transport and household instability · Aversions — bullying, undiagnosed disabilities, overly punitive discipline · Disengagement — negative school climate or the absence of a supportive relationship at school · Myths — fears such as lice, and the belief that an excused absence does not count · one health scale marker: the Environmental Protection Agency estimates 10.5 million school days are missed each year because of asthma · framing line: three of the four are conditions a district can change; none of the four is solved by a letter home · source line: Framework for Action, ERIC ED617466, 2017
-- **Images**: morning_threshold.jpg in a framed panel beside the cause groups, captioned as an illustration rather than a photograph of any school.
+- **Audience move**: Attributing absences to student apathy or truancy → Understanding the four evidence-based root-cause categories (especially health & climate) and why ESSA already tracks the metric without added reporting burden
+- **Relationships**: Four root-cause categories (`membership`: Barriers, Aversions, Disengagement, Myths) grouped above an ESSA accountability & Title I compliance bridge (`link`) establishing why district investment is both compliant and fundable
+- **Composition**: Top 66% uses a crisp 2×2 soft-rounded diagnostic grid (four color-coded accents with `tabler-outline` icons and concrete ERIC ED617466 evidence metrics); bottom 22% spans a slate-teal editorial banner summarizing ESSA Title I & CRDC compliance readiness (99.5% school reporting coverage, 7 Attendance Works indicator criteria, Title I report card & needs-assessment mandate).
+- **Title**: Attendance Breaks Down Across Four Root Causes — Health and Climate Lead
+- **Core message**: Research groups absences into Barriers, Aversions, Disengagement, and Myths — with unmanaged health and climate gaps leading — while ESSA already embeds chronic absence in state accountability and Title I reporting.
+- **Content**:
+  - Quadrant 1 — Barriers (Health & Basic Needs): Unmanaged asthma (`10.5M` school days missed/year per EPA), diabetes, dental/vision/mental health, anxiety, transportation, and nutrition gaps (only `~50%` of eligible students eat free school breakfast per FRAC).
+  - Quadrant 2 — Aversions (Safety & Discipline): Bullying, harassment, undiagnosed disabilities, and overly punitive suspension/discipline policies that push struggling students out of school.
+  - Quadrant 3 — Disengagement (Climate & Relationships): Negative school climate, weak student-adult belonging, and lack of supportive classroom relationships or engaging wrap-around programming.
+  - Quadrant 4 — Myths (Misconceptions): Belief that excused absences or early-grade absences do not harm learning, plus avoidable family fears (e.g., lice) that keep children home unnecessarily.
+  - Bottom ESSA Alignment Band (ERIC ED617466): `99.5%` of U.S. public schools already report chronic absence via CRDC (≥15 days ED definition / ≥10% common standard); Title I requires chronic absence on state/local report cards and comprehensive needs assessments; indicator meets all 7 Attendance Works ESSA validity/reliability criteria without adding reporting burden.
 
-### Part 2: The recommendation
+### Part 2: Recommended Three-Tier System & Shared Governance
 
-#### Slide 07 - Our recommendation
+#### Slide 07 - Recommended Pivot: Problem-Solving Three-Tier Architecture
 
-- **Audience move**: Waiting to hear what is actually being proposed → holds one sentence: a three-tier attendance system, built in two school years, run by district staff.
-- **Relationships**: The three tiers are nested levels of one system (parent), applied in order of escalating need (order); each tier's population is a subset of the one below it (membership).
-- **Composition**: The recommendation sentence dominant at the top, the three tiers appearing as one nested figure beneath it, with the tier ramp introduced here and reused for the rest of the deck.
-- **Title**: Build one attendance system with three tiers, and staff it inside the district
-- **Core message**: Prevention for everyone, early intervention for the students slipping, and coordinated case support for the students in crisis — one system, three intensities, run by Riverbend staff with Lantern building it.
-- **Content**: The recommendation in one sentence · Tier 1, universal prevention, all students — attendance expectations, positive messaging, climate, and daily data visible to every teacher · Tier 2, early intervention, students approaching 10% — early-warning triggers, family contact, and a named adult · Tier 3, intensive support, students already chronically absent — case review, home visit, and community partner referral · why tiers: the framework's most effective approach is a comprehensive multi-tiered system of supports combining prevention with early and consistent interventions (ERIC ED617466, 2017) · what Lantern does versus what Riverbend does, stated as one line each · illustrative marker on the staffing figures
-- **Motion suggestion**: The recommendation sentence is present first; the three tiers arrive from Tier 1 outward to Tier 3 so the nesting is read as escalation, and the figure holds its position for the next page.
-- **Data class: scenario** — the staffing split between Lantern and Riverbend is illustrative.
+- **Audience move**: Ready to move from diagnosis to solution → Embracing the shift from punitive truancy enforcement to a welcoming, multi-tiered system of supports (MTSS/ESSA + GOV.UK support-first)
+- **Relationships**: Left welcoming architectural visual anchor (`contrast` against punitive framing) paired with right hierarchical three-tier pyramid stack (`parent` + `order`: Tier 1 Universal → Tier 2 Early-Warning Targeted → Tier 3 Intensive Health & Wrap-Around), establishing the exact three-tier visual map that morphs into P08
+- **Composition**: Breathing editorial pivot — left 36% frames `school_morning_threshold.jpg` vertically with an inset policy principle quote; right 58% presents the three large stacked rounded Tier bands (`Tier 1`, `Tier 2`, `Tier 3` — **Morph 2 source**!) stacked cleanly with progressive width/emphasis and concise purpose copy.
+- **Title**: Shift From Punitive Compliance to a Problem-Solving, Three-Tier System
+- **Core message**: Both ESSA research and UK statutory guidance agree: legal enforcement is a last resort — sustainable attendance recovery begins with welcoming Tier 1 prevention and escalates support proportionately.
+- **Content**:
+  - Left Editorial Anchor: `school_morning_threshold.jpg` + Policy Grounding Callout — "Use a problem-solving, rather than blaming, approach; legal action should be used only as a very last resort." (ERIC ED617466 & GOV.UK DfE Statutory Guidance, updated July 2026).
+  - Right Tier Stack (**Morph 2 source** — three distinct rounded tier bands):
+    - **Tier 1 · Universal Prevention** (Sage `#2C6E58`): Whole-school welcoming climate, daily habit nudges, universal school breakfast access, clean/asthma-friendly school environments, and myth-busting family communication for 100% of students.
+    - **Tier 2 · Early-Warning & Targeted Outreach** (Amber `#C87A19`): Weekly early-warning data flags (5–9% missed days), non-punitive family phone/home outreach, attendance mentors, and barrier troubleshooting before patterns harden.
+    - **Tier 3 · Intensive Health & Wrap-Around Support** (Terracotta `#C44536`): Individualized chronic-disease/asthma action plans, school nurse & mental-health clinician linkages, medical-home referrals, and cross-agency wrap-around case management (≥10%–20%+ absence).
+- **Images**: `school_morning_threshold.jpg` — framed left-side vertical editorial photo
+- **Motion suggestion**: The three rounded Tier 1 / Tier 2 / Tier 3 bands visibly continue from P07 into the compact top tier-header ribbon on P08 as Morph Pair 2.
 
-#### Slide 08 - What each tier actually does, and where it stops
+#### Slide 08 - Solution Architecture: Three-Tier ESSA & Health Matrix
 
-- **Audience move**: Accepts the tier idea in principle → can name the trigger, the owner, and the escalation boundary for each tier, including the point at which the district does not escalate.
-- **Relationships**: Each tier pairs a trigger, an action, and an owner (link); the three tiers stay ordered by intensity (order); the legal boundary sits outside all three as an explicit limit (contrast).
-- **Composition**: The same tier figure as the previous page, now expanded so each tier carries its trigger, action, and owner; the escalation boundary stated as a separate marked block.
-- **Title**: Every tier has a trigger, an owner, and a stopping point
-- **Core message**: The system escalates on data, not on frustration — and support is the response at every tier, with legal action treated as a very last resort.
-- **Content**: Tier 1 — trigger: enrolled; action: attendance expectations set at enrollment, positive attendance messaging, daily attendance visible to every teacher; owner: site principal · Tier 2 — trigger: a student passes the early-warning threshold or misses a set number of days in a rolling window; action: same-week family contact, a named adult, a barrier check covering health, transport, and housing; owner: site attendance lead · Tier 3 — trigger: already chronically absent or referred by the team; action: case review, home visit, community partner referral, attendance plan with the family; owner: district attendance coordinator · the boundary: legal action is used only as a very last resort (ERIC ED617466, 2017) · comparative note: England's statutory guidance takes the same shape — schools and local authorities support first, and legal interventions apply only where attendance support does not work, is not engaged with, or is not appropriate (Department for Education, Working together to improve school attendance, first published 6 May 2022) · illustrative marker on the thresholds and role titles
-- **Motion suggestion**: The tier figure carries over unchanged from the previous page and only the trigger, action, and owner lines resolve inside it; the boundary block arrives last.
-- **Data class: scenario** — the thresholds, role titles, and response times are illustrative.
+- **Audience move**: Approving the three-tier concept in principle → Verifying exact triggers, evidence-based interventions, owners, and operational cadence across every tier
+- **Relationships**: Carried-over three-tier visual ribbon at top (`parent` legend) directly indexing the structured 3-tier × 5-attribute native matrix table below (`membership`)
+- **Composition**: Top band holds the compacted 3-tier Morph 2 target ribbon (`Tier 1 Universal · Tier 2 Targeted · Tier 3 Intensive`); main 74% holds the clean native `essa-tiered-intervention-table` with color-coded left tier accents and crisp scannable cells grounded in ERIC ED617466 and GOV.UK guidance.
+- **Title**: Each Tier Matches Student Risk Signals to Concrete Health and Family Actions
+- **Core message**: Clear entry triggers, evidence-based school-health and climate interventions, named owners, and review cadences ensure no at-risk student slips between universal campaigns and crisis response.
+- **Content**:
+  - Morph 2 Target Ribbon (top): Compact 3-pill horizontal summary bar (`Tier 1: Universal (All Students)` · `Tier 2: Early Risk (5–9% Missed)` · `Tier 3: Chronic/Severe (≥10% Missed)`).
+  - Native Table (`essa-tiered-intervention-table`, `table/comparison_matrix`):
+    - Columns: `Tier & Scope` | `Trigger Signal` | `Evidence-Based Core Actions (ERIC / GOV.UK)` | `Primary Owners` | `Review Cadence`
+    - Row 1 (`Tier 1 Universal`): All enrolled K–12 students | Day-1 enrollment & monthly school climate/breakfast tracking | Responsive Classroom / PBIS climate, restorative practices, school breakfast access, EPA green cleaning & IPM asthma control, positive family messaging | Principals, Teachers, Facilities, Nutrition Staff | Monthly schoolwide & report-card cycle
+    - Row 2 (`Tier 2 Targeted`): At-risk cohorts (5–9% missed or 2+ early absences) | Weekly Early Warning System (EWS) flag disaggregated by grade & subgroup | Warm non-punitive parent calls/letters (GOV.UK toolkit), mentor check-ins, transportation/barrier removal, needs-assessment barrier mapping | Attendance Team, Counselors, Family Liaisons | Biweekly EWS huddle & caseload tracking
+    - Row 3 (`Tier 3 Intensive`): Chronically or severely absent (≥10%–20%+ missed) | Persistent absence, unmanaged chronic illness, trauma/avoidance, or suspension | Shared asthma/chronic-disease action plans, school nurse & mental-health clinical linkage, medical-home referral, community wrap-around care; legal notice only as last resort | School Nurses, Social Workers, District Lead, Public Health Partners | Weekly multi-agency case conference
+- **Visualization**: `essa-tiered-intervention-table` (`table/comparison_matrix`, native `ppt-master.semantic-table.v2`)
+- **Native-ready**: `essa-tiered-intervention-table=yes`
+- **Motion suggestion**: The three Tier 1/2/3 bands morph from P07's right-hand stack into P08's compact top legend ribbon (Morph Pair 2; never targets the native table group).
 
-#### Slide 09 - Year one: build the system that notices
+#### Slide 09 - Shared Governance, Statutory Roles & Community Ecosystem
 
-- **Audience move**: Wonders whether year one is discovery theatre → sees four dated phases, each ending in something the district can inspect.
-- **Relationships**: Four phases run in sequence (order); each phase depends on the previous one's output (link); every phase has a district-side dependency (parent).
-- **Composition**: One horizontal timeline across the page with four phase nodes connected in sequence, deliverables under each node, and the district's own obligations on a second line beneath.
-- **Title**: Year one ends with an early-warning system Riverbend runs itself
-- **Core message**: Four phases in ten months: baseline, build, pilot at three sites, then district-wide Tier 1 and Tier 2 — each phase ending in a deliverable the board can see.
-- **Content**: Phase 1, Sep-Nov 2026, Baseline and root cause — attendance data audit, barrier survey, site interviews; deliverable: a baseline report with a root-cause profile per site · Phase 2, Dec 2026-Feb 2027, Design and build — early-warning thresholds, the teacher-facing dashboard specification, the family contact playbook; deliverable: the attendance operating manual · Phase 3, Mar-May 2027, Pilot at three schools — Tier 1 and Tier 2 live, weekly case review; deliverable: pilot results against the baseline · Phase 4, Jun-Aug 2027, District-wide rollout preparation — training all site attendance leads; deliverable: trained leads at every site · district dependencies named under each phase: data access, released staff time, a single executive sponsor · illustrative marker on every date and deliverable
-- **Motion suggestion**: The timeline spine is present first, then the four phase nodes arrive in order along it; the spine keeps its position for the next page.
-- **Data class: scenario** — every date, phase, and deliverable is illustrative.
+- **Audience move**: Worrying that principals and attendance clerks will carry the entire burden alone → Seeing an accountable four-stage operating cycle and explicit role boundaries uniting families, schools, board governance, and public-health partners
+- **Relationships**: Top four-step operating cycle rail (`order`: Measure → Diagnose → Intervene → Govern — Morph 3 source) governing four parallel stakeholder accountability pillars below (`membership`: Parents & Carers · Schools · Governing Board & District · Health & Community Partners)
+- **Composition**: Top 24% displays a horizontal four-node operating cycle rail using Office preset chevron/pill connectors (**Morph 3 source**); bottom 64% presents four clean vertical soft-rounded accountability columns with `tabler-outline` header icons separating statutory GOV.UK/ESSA responsibilities from illustrative Lantern/Riverbend joint staffing.
+- **Title**: Shared Governance Unites District Data, School Nurses, Families, and Partners
+- **Core message**: Attendance improves when schools never work alone — linking daily register accuracy, Title I needs assessments, board oversight, and local health/community partners under clear role boundaries.
+- **Content**:
+  - Top Operating Cycle Rail (**Morph 3 source**): `01 Measure` (Daily registers & disaggregated EWS) → `02 Diagnose` (Root-cause & CDC/EPA health needs scan) → `03 Intervene` (Tier 1–3 actions & warm outreach) → `04 Govern` (Monthly board scorecard & PD review).
+  - Column 1 — Parents & Carers (GOV.UK & ERIC): Build daily routines, communicate health/transport barriers early, co-design chronic-disease plans, and engage in supportive attendance plans.
+  - Column 2 — Schools & Staff (ESSA PD + GOV.UK): Maintain accurate daily admission/attendance registers, lead positive climate/PBIS, deploy school nurses & counselors, and run biweekly EWS huddles.
+  - Column 3 — District & Board (Riverbend Unified — Illustrative + ESSA/GOV.UK): Designate executive attendance sponsor, publish disaggregated report cards, align Title I needs assessments & PD budgets, and review quarterly gates.
+  - Column 4 — Health & Community Partners (ERIC ED617466 + Lantern — Illustrative): Children's hospitals, ACOs/health plans, pediatricians, public health departments, PTA/NASN chapters for wrap-around care; Lantern Education Partners (Illustrative) supplies analytics setup, coaching, and playbook transfer.
+- **Motion suggestion**: The 4-node Operating Cycle rail (`01 Measure → 02 Diagnose → 03 Intervene → 04 Govern`) visibly continues into P10's 4-phase rollout bar (`Phase 1 → Phase 2 → Phase 3 → Phase 4`) as Morph Pair 3.
+- **Data class: scenario**: Riverbend Unified executive sponsor and Lantern Education Partners coaching/transfer allocation are Illustrative; GOV.UK statutory roles and ERIC ED617466 community-partner categories are verified source facts.
 
-#### Slide 10 - Year two, and the point where you can stop
+### Part 3: Delivery Roadmap, Commercial Terms, Impact & Risk
 
-- **Audience move**: Fears an open-ended engagement → sees the same timeline extended once, with a decision gate the board itself owns and a defined exit.
-- **Relationships**: Year two continues the same ordered sequence (order); the gate sits between the two years and governs whether year two proceeds (parent); the hand-off endpoint contrasts with an open-ended retainer.
-- **Composition**: The same timeline extended to the right into year two, with the decision gate marked in the accent at the boundary and the hand-off state at the end.
-- **Title**: In June 2027 the board decides whether year two happens
-- **Core message**: Year two is district-wide operation and hand-off — and it is conditional on a gate the board controls, with a defined end rather than a renewal.
-- **Content**: The gate, June 2027 — the board reviews pilot results against the baseline and decides to continue, adjust, or stop; Lantern's year-two fee is not committed until that vote · Phase 5, Sep-Dec 2027, District-wide operation — all three tiers live at every site, monthly case review · Phase 6, Jan-Apr 2028, Tier 3 depth — community partner agreements, home-visit protocol, health-barrier referral path · Phase 7, May-Jun 2028, Hand-off — the district runs the system, Lantern reviews and leaves; deliverable: a signed operating manual and a trained district team · the endpoint: no ongoing retainer is proposed · illustrative marker on the gate date and the phases
-- **Motion suggestion**: The year-one spine holds its position while the timeline extends to the right; the gate marker appears at the boundary before the year-two phases resolve.
-- **Data class: scenario** — the gate date, the phases, and the hand-off terms are illustrative.
+#### Slide 10 - Illustrative 12-Month Delivery Roadmap & Decision Gates
 
-### Part 3: The commitment
+- **Audience move**: Asking "how does this actually get built without overwhelming schools?" → Seeing a sequenced four-phase 12-month rollout with clear deliverables, client dependencies, and board decision gates
+- **Relationships**: Carried-over four-phase top progression rail (`order` — Morph 3 target) aligned column/row-wise with the native 4-phase milestone record table below (`membership` + `link` between vendor deliverables and district dependencies)
+- **Composition**: Top 20% shows the compacted 4-phase Morph 3 target bar (`Phase 1 M1–2 · Phase 2 M3–5 · Phase 3 M6–9 · Phase 4 M10–12`) plus an explicit amber `ILLUSTRATIVE PROPOSAL SCHEDULE` badge; bottom 68% presents the crisp native `implementation-milestones-table` (`table/record_table`).
+- **Title**: A 12-Month Four-Phase Rollout Reaches Full Coverage With Clear Gates
+- **Core message**: Sequencing discovery, early-warning launch, Tier 2/3 health integration, and district handoff across four gated phases limits school disruption while keeping the board in control (Illustrative).
+- **Content**:
+  - Morph 3 Target Rail (top): `Phase 1 (M1–2): Baseline & Audit` → `Phase 2 (M3–5): EWS & Tier 1 Launch` → `Phase 3 (M6–9): Tier 2/3 & Health Hubs` → `Phase 4 (M10–12): Scale & Handoff`.
+  - Native Table (`implementation-milestones-table`, `table/record_table`, explicitly marked Illustrative):
+    - Columns: `Phase & Window` | `Lantern Deliverables (Illustrative)` | `Riverbend Dependencies (Illustrative)` | `Board Decision Gate`
+    - Row 1 (`Phase 1 · Months 1–2`): Disaggregated 3-yr attendance & grade audit, CDC/EPA health & climate needs assessment, EWS data spec | SIS historical export by Day 15; named Deputy Supt. sponsor & 4 pilot principals | Gate 1 (Day 45): Approve baseline & Tier 1–3 targets
+    - Row 2 (`Phase 2 · Months 3–5`): Live weekly EWS dashboard, Tier 1 climate & breakfast playbook, non-punitive family communication toolkit, principal/staff PD | IT SSO/SIS weekly feed; release time for 2 half-day PD workshops | Gate 2 (Month 5): Validate EWS accuracy & pilot adoption
+    - Row 3 (`Phase 3 · Months 6–9`): Tier 2 mentor workflows, nurse/counselor chronic-disease action-plan templates, local hospital/ACO referral MOUs | Nurse & social-worker caseload calibration; community partner convening | Gate 3 (Month 9): Review mid-year recovery & equity gap
+    - Row 4 (`Phase 4 · Months 10–12`): District-wide scale to all campuses, internal trainer certification, Title I report-card packet & Year-2 sustainability playbook | Budget integration for internal attendance leads; annual board packet review | Gate 4 (Month 12): Final impact audit & ownership handoff
+- **Visualization**: `implementation-milestones-table` (`table/record_table`, native `ppt-master.semantic-table.v2`)
+- **Native-ready**: `implementation-milestones-table=yes`
+- **Motion suggestion**: The 4-node Operating Cycle rail from P09 morphs cleanly into P10's 4-phase rollout bar above the native table (Morph Pair 3; never targets the table group).
+- **Data class: scenario**: All phases, durations, deliverables, client dependencies, and board gate dates are explicitly marked Illustrative; ESSA needs-assessment, PD, and CDC/EPA framework items ground the workstreams in ERIC ED617466.
 
-#### Slide 11 - What is included, what is optional, what is not
+#### Slide 11 - Illustrative Commercial Options & Scope Boundaries
 
-- **Audience move**: Assumes a proposal hides its exclusions → can read inclusion status from a label and a position, not a color, and knows what the district must supply.
-- **Relationships**: Deliverables form rows against phase columns (parent); each cell holds one of three states — included, optional, or not included (membership); the district's own dependencies stand beside the vendor's commitments (contrast).
-- **Composition**: One dominant scope grid holding the page, with the district-dependency block set beneath it under the same grid.
-- **Title**: The boundary of what we are proposing
-- **Core message**: Nine deliverables, each explicitly included, optional at additional cost, or out of scope — and four things only Riverbend can supply.
-- **Content**: Scope grid with deliverable rows against Phase 1 (year one) and Phase 2 (year two), each cell carrying a word as well as a color: Attendance data audit · Root-cause barrier survey · Early-warning threshold design · Teacher dashboard specification · Family contact playbook · Site attendance lead training · Home-visit protocol · Community partner agreements · Student information system integration build · optional items marked as available at additional cost, excluded items marked as not included with a one-line reason · district dependencies: data access within two weeks of start, a named executive sponsor, released time for site leads, and family contact consent under district policy · validity note: the scope stated here is illustrative and would be fixed in a statement of work
-- **Visualization**: scope-matrix — deliverable rows against two phase columns with an included/optional/not-included state in each cell, the state written as a word in the cell as well as encoded by color. Native-ready: scope-matrix=yes
-- **Data class: scenario** — every deliverable, phase assignment, and status is illustrative.
+- **Audience move**: Wondering what the program costs, what is included vs. excluded, and how it fits district budgets → Comparing three clearly scoped options with explicit pricing, exclusions, payment triggers, and Title I funding pathways
+- **Relationships**: Three commercial tiers compared across six decision criteria (`contrast` across Option A, Recommended Option B, and Option C), paired with a concise bottom Title I / payment-validity callout strip (`link`)
+- **Composition**: Top 72% holds the high-clarity native `investment-options-table` (`table/comparison_matrix`) with Option B highlighted in deep slate-teal/soft-ivory emphasis and explicit text tags (`INCLUDED` / `OPTIONAL` / `EXCLUDED`) so scope never relies on color alone; bottom 16% provides a compact two-part commercial footer box (Payment Milestones & 90-Day Validity + ESSA Title I PD & Needs-Assessment Funding Alignment per ERIC ED617466).
+- **Title**: Three Costed Options Fit Riverbend's Budget With Explicit Scope Boundaries
+- **Core message**: Option B ($390K illustrative, fixed-fee across 12 months) delivers full district Tier 1–3 execution while keeping optional add-ons, exclusions, and payment gates unambiguous.
+- **Content**:
+  - Disclosure Header Tag: `ILLUSTRATIVE COMMERCIAL TERMS · VALID 90 DAYS`
+  - Native Table (`investment-options-table`, `table/comparison_matrix`, explicitly marked Illustrative):
+    - Columns: `Commercial Dimension` | `Option A: Foundation ($185K)` | `Option B: Full 3-Tier ★ Recommended ($390K)` | `Option C: Multi-Year Hub ($540K)`
+    - Row 1 (`Duration & Scale`): 6 months · Pilot (4 schools) | 12 months · Full District (all K–12 campuses) | 18 months · Full District + Community Hubs
+    - Row 2 (`EWS Analytics & Tier 1`): INCLUDED: Baseline audit, EWS setup, Tier 1 toolkit | INCLUDED: Full EWS, Tier 1 climate/breakfast, staff PD | INCLUDED: Everything in Option B + longitudinal analytics
+    - Row 3 (`Tier 2/3 & Health Integration`): EXCLUDED: No Tier 2 coaching or health MOUs | INCLUDED: Tier 2 mentor playbooks, nurse/health MOUs | INCLUDED: Dedicated wrap-around coordinator coaching
+    - Row 4 (`Optional Add-Ons`): OPTIONAL (+$45K): Family SMS multilingual translation | OPTIONAL (+$35K): Summer bridge & K-readiness campaign | INCLUDED: Multilingual SMS + Summer K-readiness
+    - Row 5 (`Dedicated Team (Illustrative)`): 1 Engagement Lead + 1 Data Analyst (1.2 FTE) | 1 Director + 1 Data Lead + 2 School Coaches (2.8 FTE) | 1 Director + 1 Data Lead + 3 Coaches + Health Lead (3.8 FTE)
+    - Row 6 (`Payment Triggers`): 40% Kickoff · 30% Gate 1 · 30% Gate 2 | 25% Kickoff · 25% Gate 1 · 25% Gate 2 · 25% Gate 4 | Quarterly milestone invoicing tied to 6 board gates
+  - Bottom Left Callout: **Explicit Exclusions (All Options — Illustrative)**: Direct clinical medical care, student transportation fleet costs, third-party SIS software licenses, and legal/truancy court representation remain outside scope.
+  - Bottom Right Callout: **ESSA Funding Alignment (ERIC ED617466)**: Title I supports comprehensive needs assessments, evidence-based interventions, and ESSA professional development for school climate, SEL, family engagement, and facilities health.
+- **Visualization**: `investment-options-table` (`table/comparison_matrix`, native `ppt-master.semantic-table.v2`)
+- **Native-ready**: `investment-options-table=yes`
+- **Data class: scenario**: All option prices ($185K/$390K/$540K), FTE counts, payment milestones, add-on prices, and 90-day validity are explicitly labeled Illustrative; ESSA Title I funding uses cite ERIC ED617466.
 
-#### Slide 12 - What it costs and what triggers payment
+#### Slide 12 - Illustrative Modeled Recovery Bridge & Assumptions
 
-- **Audience move**: Waiting for the number → sees the number with its basis, its phase breakdown, its payment triggers, and its validity date in one place.
-- **Relationships**: Line items roll up into phase subtotals and one total (parent); each phase links to its payment trigger (link); the year-two subtotal is conditional on the gate (contrast).
-- **Composition**: One dominant costed table with subtotals and total, and the price basis and validity stated immediately beside the number rather than in a footnote.
-- **Title**: $312,000 over two school years, and year two is conditional
-- **Core message**: The price is fixed-fee by phase, payable on deliverable acceptance, and the year-two portion is not committed until the June 2027 gate.
-- **Content**: Costed table with phase groups, line items, and subtotals: Year one — baseline and root cause, design and build, pilot support, rollout preparation; Year two — district-wide operation, Tier 3 depth, hand-off · subtotals per year and one total · price basis: fixed fee per phase, inclusive of travel, exclusive of any software license the district chooses to buy · payment trigger: on written acceptance of each phase deliverable · validity: the quotation is valid for 90 days from the proposal date · conditionality: the year-two subtotal is released only by the June 2027 board vote · illustrative marker on the whole table
-- **Visualization**: investment-schedule — grouped phase rows with line-item amounts, per-year subtotals, and one total, amounts right-aligned in a single currency column. Native-ready: investment-schedule=yes
-- **Data class: scenario** — every amount, subtotal, total, and payment term is illustrative.
+- **Audience move**: Skeptical CFO/trustee asking "how do the tiers add up to a realistic attendance target, and what assumptions drive it?" → Inspecting a transparent, step-by-step modeled recovery waterfall explicitly separated from empirical baselines
+- **Relationships**: Sequential additive decomposition (`order`) stepping from a 36.0% benchmarked baseline through four intervention levers to a 24.5% Year-1 modeled rate, anchored beside an explicit Modeling Assumptions & Evidence Basis panel (`link` + `contrast` between measured NYC benchmark and illustrative scenario)
+- **Composition**: Left 64% displays the calibrated native ChartEx waterfall chart (`illustrative-recovery-waterfall`) showing exact step contributions (`36.0%`, `-3.5`, `-4.0`, `-2.5`, `-1.5`, `24.5%`) with prominent `"ILLUSTRATIVE SCENARIO MODEL"` banner inside the plot zone; right 32% presents a crisp Assumptions & Evidence Basis card detailing what drives each lever and what conditions must hold.
+- **Title**: Illustrative Scenario: Option B Models an 11.5 pp Attendance Recovery
+- **Core message**: Starting from an urban-benchmarked 36.0% chronic-absence baseline, coordinated Tier 1–3 execution and weekly governance model a return to 24.5% within 12 months — subject to explicit operating assumptions.
+- **Content**:
+  - Chart data (`illustrative-recovery-waterfall`, `chart/waterfall_chart` ChartEx, explicitly labeled Illustrative Scenario Model):
+    - `Baseline (Benchmarked)` (total/start): `36.0%` (indexed to NYC 2022–23 36.3% empirical rate)
+    - `Tier 1 Climate & Breakfast`: `-3.5` pp
+    - `Tier 2 EWS & Outreach`: `-4.0` pp
+    - `Tier 3 Health & Wrap-Around`: `-2.5` pp
+    - `Weekly Governance Cadence`: `-1.5` pp
+    - `Year-1 Modeled Target` (total): `24.5%` (net `-11.5 pp` illustrative reduction)
+  - Right Panel — Explicit Modeling Assumptions (Illustrative — Required per `solution-proposal` §IV):
+    1. **Baseline separation**: `36.0%` is an illustrative Riverbend starting assumption benchmarked to NYC's measured `36.3%` (2022–23); actual Year-1 targets recalibrate at Gate 1 using Riverbend's live SIS export.
+    2. **Evidence-backed levers**: Modeled steps assume ≥85% weekly EWS review adherence, breakfast participation lift toward FRAC benchmarks, shared nurse asthma plans (ERIC ED617466), and warm non-punitive family outreach (GOV.UK).
+    3. **No guarantee of external shocks**: Severe winter respiratory surges, housing displacement, or delayed SIS feeds shift recovery timelines and are managed via P13 safeguards.
+- **Visualization**: `illustrative-recovery-waterfall` (`chart/waterfall_chart`, native ChartEx waterfall)
+- **Native-ready**: `illustrative-recovery-waterfall=yes`
+- **Data class: scenario**: Baseline 36.0%, all four lever contributions (-3.5/-4.0/-2.5/-1.5 pp), and 24.5% Year-1 target are explicitly labeled Illustrative Scenario Model; NYC 36.3% reference and ERIC/FRAC/GOV.UK evidence mechanisms are verified source facts.
 
-#### Slide 13 - What we project, and what that projection rests on
+#### Slide 13 - Risk Safeguards, Client Dependencies & Explicit Exclusions
 
-- **Audience move**: Suspects a benefit curve with no assumptions → sees the modeled contribution of each tier, the assumptions that generate it, and the three ways it could fail.
-- **Relationships**: Baseline, three tier contributions, and the end state form one sequential accumulation (order); each contribution links to the tier that produces it (link); each risk pairs with its mitigation and owner (link); the modeled figures contrast with the measured evidence earlier in the deck.
-- **Composition**: The modeled sequence dominant with its assumptions stated on the same page, and three risk-and-response pairs held in a lower band.
-- **Title**: A modeled nine-point reduction — and the assumptions it depends on
-- **Core message**: The projection is a model, not a measurement: it assumes full data access, staffed Tier 2 contact, and no change in the school calendar, and it fails first at staffing.
-- **Content**: Modeled sequence from an illustrative 31% baseline through Tier 1 universal prevention, Tier 2 early intervention, and Tier 3 intensive support to an illustrative 22% end state at June 2028 · label stating that these values are modeled and illustrative, not measured, and are not derived from the NYC benchmark series · assumptions on the page: attendance data access from month one; one trained attendance lead released at every site; family contact within the same week of a Tier 2 trigger; no change to the school calendar or bell schedule · Risk: site staff time is not released — mitigation: the phase gate holds rollout until leads are named; owner: executive sponsor · Risk: data access slips past month one — mitigation: baseline narrows to the four largest sites; owner: district data lead · Risk: Tier 3 partner capacity is short — mitigation: partner agreements move into Phase 2 and Tier 3 stays at pilot sites; owner: Lantern engagement lead
-- **Visualization**: projected-effect — a sequential accumulation from the illustrative baseline through three tier contributions to the illustrative end state, percentage-point contributions labeled, explicit axis title for percent of students chronically absent. Native-ready: projected-effect=yes
-- **Data class: scenario** — the baseline, every tier contribution, the end state, and the risk owners are illustrative and modeled.
+- **Audience move**: Stress-testing what could derail execution after contract signing → Seeing four realistic risks paired with named mitigations and owners alongside an unvarnished list of client dependencies and scope boundaries
+- **Relationships**: Left four-row Risk → Safeguard → Owner structure (`link`) contrasted with right Assumptions, Client Dependencies & Exclusions governance ledger (`contrast` + `membership`)
+- **Composition**: Asymmetric two-column governance spread — left 58% presents four crisp rounded horizontal risk strips (each carrying risk icon, severity pill, concrete mitigation, and joint owner); right 38% holds a warm linen-backed "Assumptions, Dependencies & Boundaries" ledger with unmistakable numbered client obligations and exclusions (`solution-proposal` §III mandatory page).
+- **Title**: Four Delivery Risks Pair With Concrete Safeguards and Clear Boundaries
+- **Core message**: Naming operational risks, Riverbend's client dependencies, and out-of-scope boundaries upfront prevents mid-year scope drift and protects family trust (Illustrative).
+- **Content**:
+  - Left — Key Delivery Risks & Mitigations (Illustrative):
+    1. **SIS Data Latency & Privacy** (`Med Likelihood · High Impact`): Automated weekly anonymized SFTP feeds, FERPA/student-privacy DPA signed before Day 15; *Owner: District IT + Lantern Data Lead*.
+    2. **Principal & Nurse Bandwidth** (`High Likelihood · High Impact`): Phased 4-school pilot before district scale; brief 20-min EWS huddle templates and nurse action-plan checklists; *Owner: Deputy Supt. + Lantern Coaches*.
+    3. **Punitive Perception Eroding Family Trust** (`Med Likelihood · High Impact`): Co-brand all family outreach as supportive care; audit letters against GOV.UK supportive tone; legal escalation strictly last resort; *Owner: Family Engagement Lead*.
+    4. **Seasonal Illness & Winter Surge** (`High Likelihood · Med Impact`): Pre-winter asthma/immunization clinic referrals with local pediatricians & EPA green-cleaning walkthroughs before Month 6; *Owner: Health Lead + Facilities*.
+  - Right — Client Dependencies & Exclusions (Illustrative):
+    - **Required Client Dependencies**: (1) Designate executive sponsor with cross-campus authority; (2) Deliver 3-year historical SIS attendance feed by Day 15; (3) Protect 2 half-day staff PD blocks per semester; (4) Convene local public-health/hospital leaders by Month 4.
+    - **Explicit Out-of-Scope Boundaries**: Clinical medical diagnosis/treatment, school bus routing/capital repairs, SIS vendor license fees, and truancy court legal counsel.
+- **Data class: scenario**: All risk owners, timelines (Day 15, Month 4, Month 6), and Riverbend/Lantern contractual dependencies are explicitly labeled Illustrative; FERPA-aligned data governance, non-punitive GOV.UK tone, and EPA/asthma preventive strategies reflect ERIC ED617466 and GOV.UK principles.
 
-#### Slide 14 - The next step
+#### Slide 14 - Decision Ask & Immediate 30-Day Launch Plan
 
-- **Audience move**: Persuaded but unclear what happens now → knows the single decision, who moves it, and by when, and can reach every source in this deck.
-- **Relationships**: One decision links to one owner and one date (link); the four sources stand as the evidence base under the whole deck (parent).
-- **Composition**: One dominant action block on the warm field with the owner and date attached to it, the source list held in a quieter band beneath, and the closing image contained beside it.
-- **Title**: One vote, on 8 October 2026
-- **Core message**: Approve Phase 1 and name the executive sponsor at the October board meeting; work starts within two weeks of that vote.
-- **Content**: The action: the board approves Phase 1 funding and names the executive sponsor at the regular meeting on 8 October 2026 · owner: the superintendent brings the item; the board votes · what happens next: data access request issued within two weeks, baseline report delivered in November · what we need from you before then: one named data contact · illustrative marker on the date and the ask · sources used in this deck, each as a live link: Framework for Action: Addressing Chronic Absenteeism through ESSA Implementation (ERIC ED617466) — https://eric.ed.gov/?id=ED617466 · NYC Open Data, End-of-Year Attendance and Chronic Absenteeism (sgsi-66kk) — https://data.cityofnewyork.us/d/sgsi-66kk · NYC Open Data, End-of-Year Attendance and Chronic Absenteeism by District (hags-jh3e) — https://data.cityofnewyork.us/d/hags-jh3e · Department for Education, Working together to improve school attendance — https://www.gov.uk/government/publications/working-together-to-improve-school-attendance · closing disclosure line repeating that the client, vendor, prices, dates, and projections are illustrative
-- **Closing impact**: The binding takeaway is that the whole two-year proposal reduces to one vote on one date with one named owner; the composition should let that sentence hold the page rather than sharing weight with the source list.
-- **Images**: open_entrance.jpg as a contained supporting panel, clearly secondary to the action block.
-- **Data class: scenario** — the meeting date, the owner, and the follow-on dates are illustrative.
+- **Audience move**: Informed and convinced by the evidence, plan, pricing, and safeguards → Ready to approve a clear, dated board motion launching Option B Phase 1
+- **Relationships**: Left executive decision ask (`parent`) driving three ordered immediate actions with named owners and target dates (`order`), paired with right sunlit family-partnership visual anchor and full real-vs-illustrative provenance footer (`link`)
+- **Closing impact**: Binding takeaway — "Approve Option B ($390K illustrative, 12-month rollout) tonight to launch Phase 1 baseline audit within 15 days and bring Riverbend's first early-warning cohorts online before next term." Composition Reference: asymmetric editorial closing echoing P01's daylight poise — crisp decision card and 3-step launch timeline on left, warm framed `family_community_welcome.jpg` on right.
+- **Composition**: Left 58% leads with a prominent slate-teal/amber Decision Ask card, followed by three clean numbered next-step action rows (Action · Named Owner · Target Window) and a compact Source & Disclosure Provenance box; right 38% displays `family_community_welcome.jpg` in a clean rounded vertical editorial frame.
+- **Title**: Authorize Option B Phase 1 Launch to Put Every Student Back on Track
+- **Core message**: A single board resolution unlocks Day-15 data discovery, Day-45 baseline approval, and full three-tier readiness for the coming school year (Illustrative).
+- **Content**:
+  - Primary Decision Ask (Illustrative): **Approve Option B — Full District Three-Tier Attendance Recovery ($390K Illustrative Fixed Fee · 12 Months)**, authorizing the Superintendent to execute the Statement of Work and align Title I needs-assessment and PD funds.
+  - Immediate Launch Sequence (Illustrative):
+    1. **Board Resolution & SOW Signature** — *Owner: Board of Education & Superintendent* · **Target: This Meeting / Week 1**
+    2. **SIS Data Export & Steering Kickoff** — *Owner: District IT Lead & Lantern Director* · **Target: Day 15**
+    3. **Baseline Audit & Gate 1 Target Approval** — *Owner: Joint Attendance Steering Committee* · **Target: Day 45**
+  - Transparent Provenance & Citation Footer:
+    - **Verified External Sources**: NYC DOE Attendance Data (`nyc_citywide_attendance_2016_2023.csv`, `nyc_district_attendance_2016_2021.csv`); Healthy Schools Campaign / Attendance Works / Alliance for a Healthier Generation (`ERIC ED617466`); UK Department for Education (*Working together to improve school attendance*, updated July 2026).
+    - **Illustrative Disclosure**: Lantern Education Partners, Riverbend Unified School District, pricing, staffing, timelines, and modeled recovery figures are illustrative proposal terms.
+- **Images**: `family_community_welcome.jpg` — framed right-side vertical editorial photo
+- **Data class: scenario**: Option B approval motion, $390K fee, Lantern/Riverbend owners, and Week 1 / Day 15 / Day 45 milestones are explicitly labeled Illustrative; source citations list verified imported materials.
 
 ## X. Speaker Notes Requirements
 
 - **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: Each page's note carries what the presenter says over that page and nothing the page already states — the interpretation of the number, the transition into the next page, and the answer to the objection that page invites. Every note that touches a figure names whether that figure is measured evidence with its source or an illustrative proposal value, so the distinction survives when the deck is presented by someone else. Notes never introduce a fact absent from the sources or the page.
-- **Total duration**: about 25 minutes of presentation across 14 pages, with the evidence arc (P03-P05) and the commercial pages (P11-P12) carrying the longest notes.
-- **Notes style**: Formal and plain — a professional presenting to a public board, no rhetorical build-up, no vendor superlatives.
-- **Presentation purpose**: Establish that chronic absenteeism is a measured, structural condition; persuade the board that a tiered district-run system is the right response; obtain a decision to fund Phase 1.
+- **Filename**: match each SVG filename under `notes/` (`01_cover.md` through `14_decision_next_step.md`, generated by splitting `notes/total.md`)
+- **Content**: Ground every slide's notes strictly in its finalized SVG content and verified source facts; state conclusions first in flowing spoken English, distinguish verified NYC/ESSA/GOV.UK evidence cleanly from illustrative proposal terms, and include smooth bridges across the three Morph transitions (P02→P03, P07→P08, P09→P10)
+- **Total duration**: 25 minutes (~1.5–2 minutes per slide, with extra time on P03 trend data, P08 intervention matrix, P11 commercial options, and P14 decision ask)
+- **Notes style**: Composed, authoritative, conclusion-first public-sector executive briefing voice tailored for a superintendent and school board
+- **Presentation purpose**: First establish the severity, grade profile, school-level dispersion, and health/climate root causes of chronic absenteeism using verifiable NYC DOE, U.S. ESSA (ERIC ED617466), and UK DfE statutory attendance sources; next recommend Lantern Education Partners' three-tier, problem-solving attendance system; then enable the superintendent and board to evaluate costed options, governance roles, modeled recovery assumptions, and risk safeguards to authorize Phase 1 launch

@@ -2,93 +2,94 @@
 # Execution Lock
 
 ## canvas
-- viewBox: 0 0 1280 720
 - format: PPT 16:9
+- viewBox: 0 0 1280 720
 
 ## communication
 - primary_language: en-US
-- audience: The owner and four-person team of Fog & Fern Books, a fictional independent bookstore, judging the work by whether it sounds like their shop
-- objective: Make the team feel one idea and believe its audience truth, then align them on scope so they approve the late-autumn campaign — success is that they can repeat the campaign line exactly and agree to go into production
-- core_message: The last hour of the day is the only reading time still available and a screen already owns it; The Night Shelf takes it back
-- consumption_mode: presentation
+- audience: Owner and core team of Fog & Fern Books (fictional independent bookstore) evaluating a late-autumn flagship creative campaign
+- objective: Ground "The Night Shelf" in verified reading and bedtime-screen evidence, prove its creative range across street, bedside, and storefront rituals, and secure approval on an illustrative 6-week rollout, $16,000 production budget, and observable store-owned metrics
+- core_message: People have not stopped loving books—screens simply took the night; "The Night Shelf" gives the last hour before sleep back to print, turning Fog & Fern Books into a nightly neighborhood ritual
+- consumption_mode: balanced
 
 ## mode
-- mode: showcase
+- mode: custom
+- mode_references: showcase, narrative
+- mode_behavior: Combine narrative tension-and-turn persuasion in Act 1 with showcase visual-led impact in Act 2, then shift cleanly into plain factual client-decision clarity in Act 3 before a warm nocturnal closing ask.
 
 ## visual_style
-- visual_style: photo-editorial
+- visual_style: custom
+- visual_style_references: photo-editorial, editorial
+- visual_style_behavior: Pair photo-editorial full-bleed nocturnal campaign spreads (generous quiet margins, subtle scrims only where overlay text requires legibility, zero competing agency frames) with editorial typographic discipline on evidence and production pages (literary serif headlines, clean sans body, monospace metadata, hairline structural rules, and plain factual parchment tables).
 
 ## colors
-- background: #0E0E10
-- secondary_bg: #F4F1EA
-- primary: #E9C877
-- accent: #7FA69B
-- secondary_accent: #C4553F
-- body_text: #EDEAE3
-- secondary_text: #A29E97
-- divider: #2E2E33
-- ink: #141416
-- scrim: #08080A
-- grid: #3A3A40
+- background: #141A26
+- secondary_bg: #F6F0E4
+- primary: #1D2536
+- accent: #D99B38
+- secondary_accent: #4D6E5C
+- body_text: #EFE8DA
+- secondary_text: #9BA5B8
+- divider: #2F3A4F
+- ink_text: #1B212C
+- parchment_muted: #5A5449
+- parchment_surface: #EAE1D0
+- parchment_divider: #D8CEBC
+- amber_ink: #8C5A0B
+- scrim: #0C1018
 - image_rendering: custom
-- image_rendering_references: corporate-photo, warm-scene, screen-print
-- image_rendering_behavior: Photograph the world at night and print the campaign onto it. Edges are photographic except on campaign surfaces, where they become stencil-cut and slightly misregistered; texture is real material grain plus halftone confined to printed surfaces and a light overall film grain; depth is true optical depth with a sharp foreground, a falling-off middle ground and genuinely unlit background, while printed surfaces stay perfectly flat inside it; material is paper, glass, wood and skin under one warm practical light; mood is quiet and contemplative, cold outside the light. No text appears inside any generated image.
+- image_rendering_references: warm-scene, editorial
+- image_rendering_behavior: Merge warm-scene nocturnal tungsten lighting, deep midnight navy-espresso shadows, and tactile paper-and-wood warmth with editorial documentary framing, honest architectural scale, natural depth of field, and zero synthetic text or logos.
 
 ## typography
-- font_family: Arial, sans-serif
+- font_family: Segoe UI, sans-serif
 - title_family: Georgia, serif
-- body_family: Arial, sans-serif
-- display_family: Arial, sans-serif
-- cover_title_family: Georgia, serif
-- idea_line_family: Georgia, serif
-- body: 30
-- title: 48
-- subtitle: 38
-- cover_title: 84
-- idea_line: 72
-- display: 96
-- lead: 36
-- annotation: 24
-- footnote: 18
+- body_family: Segoe UI, sans-serif
+- display_family: Segoe UI, sans-serif
+- annotation_family: Consolas, monospace
+- body: 22
+- title: 38
+- subtitle: 28
+- lead: 26
+- annotation: 16
+- footnote: 14
+- chapter_title: 50
+- cover_title: 64
+- hero_number: 72
 
 ## icons
 - library: tabler-outline
 - stroke_width: 2
-- inventory: tabler-outline/printer, tabler-outline/device-mobile, tabler-outline/building-store, tabler-outline/calendar-event, tabler-outline/bookmark, tabler-outline/book, tabler-outline/bulb
+- inventory: tabler-outline/book-2, tabler-outline/moon, tabler-outline/lamp, tabler-outline/device-mobile-off, tabler-outline/bookmark, tabler-outline/building-store, tabler-outline/map-pin, tabler-outline/calendar, tabler-outline/clock, tabler-outline/users, tabler-outline/info-circle, tabler-outline/sparkles
 
 ## images
-- p01: images/hero_night_shelf.jpg | source=ai | crop=adaptive
-- p03: images/element_moon.png | source=slice | crop=no-crop
-- p05: images/hero_grey.jpg | source=ai | crop=adaptive
-- p08a: images/poster_artwork.jpg | source=ai | crop=adaptive
-- p08b: images/social_artwork.jpg | source=ai | crop=adaptive
-- p08c: images/element_bookmark.png | source=slice | crop=no-crop
-- p09a: images/hero_dim.jpg | source=ai | crop=adaptive
-- p09b: images/element_fern.png | source=slice | crop=no-crop
-- p09c: images/element_lamp.png | source=slice | crop=no-crop
-- p10a: images/hero_blur.jpg | source=ai | crop=adaptive
-- p10b: images/element_mug.png | source=slice | crop=no-crop
-- p11: images/instore_scene.jpg | source=ai | crop=adaptive
-- p12: images/element_book.png | source=slice | crop=no-crop
-
-## page_visualizations
-- P02: chart/grouped_bar_chart
-- P12: table/record_table
+- hero_night_shelf: images/hero_night_shelf.jpg | source=ai | crop=adaptive
+- hero_night_shelf_dim: images/hero_night_shelf_dim.png | source=ai | crop=adaptive
+- transit_poster_night: images/transit_poster_night.jpg | source=ai | crop=adaptive
+- social_night_ritual: images/social_night_ritual.jpg | source=ai | crop=adaptive
+- store_window_dusk: images/store_window_dusk.jpg | source=ai | crop=adaptive
 
 ## page_rhythm
 - P01: anchor
-- P02: dense
+- P02: breathing
 - P03: dense
-- P04: breathing
+- P04: dense
 - P05: breathing
 - P06: anchor
-- P07: anchor
-- P08: dense
+- P07: breathing
+- P08: breathing
 - P09: dense
 - P10: breathing
-- P11: anchor
+- P11: dense
 - P12: dense
 - P13: anchor
+- P14: dense
+
+## page_visualizations
+- P03: chart/grouped_bar_chart
+- P04: chart/horizontal_bar_chart
+- P11: table/record_table
+- P12: table/metric_table
 
 ## pptx_structure
 - mode: flat
@@ -97,7 +98,5 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- every title is solid-colour type with clear contrast against its ground (user)
-- a text picture fill, if used at all, goes on one short decorative word with a near-uniform texture and never on the cover or a page title (user)
-- Never use a real bookstore's or publisher's name or branding. (user)
-- No text inside generated images — all copy is editable native text placed over the artwork. (user)
+- Every title is solid-colour native text (no text picture fills) (user)
+- NEVER low-contrast gold body text on light (user)

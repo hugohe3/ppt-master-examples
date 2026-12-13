@@ -1,75 +1,81 @@
 # 01_cover
 
-Thank you for making the time. Before anything else, one piece of housekeeping: Fog and Fern Books is a fictional shop, and every commercial figure in this deck — footfall, budget, staffing, print quantities — is illustrative. The research is not. Every number about reading and sleep is real and linked at the back. What you are about to see is a late autumn campaign called The Night Shelf, and the whole thing rests on a single idea: give the night back to reading.
+Good afternoon, everyone, and thank you for gathering around the back table at Fog and Fern Books. Before we begin, let us be completely transparent up front: Fog and Fern Books, this campaign proposal, and the commercial schedules and budgets you will see later in this deck are fictional agency pitch constructs, while every single reading, time-use, and sleep statistic we build our strategy on comes directly from verified public research. Today we are pitching one late-autumn idea designed to fit an independent bookstore's soul and budget: The Night Shelf—giving the last hour before sleep back to print.
 
 ---
 
-# 02_audience_truth
+# 02_audience_truth_night
 
-Here is the truth the work is built on, and it is a truth about time, not about taste. The Bureau of Labor Statistics measures how Americans actually spend a day, and in the 2025 averages, reading for personal interest comes to about sixteen minutes. Television comes to two hours and thirty-seven. That is the same day. Look at how the gap changes with age. Among fifteen to twenty-four year olds it is ten minutes of reading against one hour forty-six of television. Among people sixty-five and over, reading more than triples, but television nearly doubles as well. Nobody in this room has to argue that people should love books more. They already do. What they do not have is room.
-
----
-
-# 03_the_last_hour
-
-So where is the room? There is exactly one place left, and something else is already sitting in it. The American Academy of Sleep Medicine surveyed two thousand US adults last June: half of them use a screen in bed every single day, another third most days of the week, and a quarter openly say they choose the phone over the sleep they know they need. And that hour has a measurable price. A Norwegian study of forty-five thousand students, published in Frontiers in Psychiatry in March, found that each additional hour of screen time after getting into bed raised the odds of insomnia symptoms by fifty-nine percent and cost twenty-four minutes of sleep. Now here is the part that turns a problem into a campaign. Reading in bed is the one behaviour that has been tested the other way. In a randomised trial of nine hundred and ninety-one people, forty-two percent of those who read a book in bed said their sleep improved, against twenty-eight percent who did not. The bookshop is not selling a nicer habit. It is selling a better one, and it can say so with a straight face.
+Every great campaign begins with a human truth rather than a marketing slogan, and ours starts after dinner. The night is already spoken for. In a June 2025 American Academy of Sleep Medicine survey of just over two thousand U.S. adults, half reported using a screen in bed every single night, and another third do so most or several nights a week—eighty-three percent overall—while more than a quarter openly admit they prioritize phone time over recommended sleep. Separately, a large Norwegian university study of more than forty-five thousand young adults published in Frontiers in Psychiatry in March 2025 found that each extra hour of screen use after going to bed is associated with fifty-nine percent higher odds of insomnia symptoms and twenty-four minutes less sleep. These are two distinct national studies that we keep strictly separate, yet together they point to the same opening: we do not need to invent a brand-new reading hour—bedtime is already a daily habit, it just belongs to glass.
 
 ---
 
-# 04_the_task
+# 03_time_gap_chart
 
-Which gives the work a very specific job. Make Fog and Fern the shop a reader thinks of at nine in the evening. Not the shop they visit on a Saturday afternoon — the one that owns the last hour of their day. And it has to happen inside three constraints, all of which are illustrative for this example client but realistic for a shop your size. No paid media at all beyond the frontage and the channels you already own. One season, six weeks from the first paste-up to the last event. And five people, every one of whom is already working a full shift.
+If we want the sharpest proof that this is a time problem rather than a love-of-books problem, we turn from self-reported surveys to observed daily diaries. The U.S. Bureau of Labor Statistics American Time Use Survey for 2025 tracks how people actually spend their waking hours. Across all Americans aged fifteen and older, television takes two point six one hours a day while reading for personal interest takes just zero point two seven hours—roughly sixteen minutes, a nearly ten-to-one gap. Among readers sixty-five and older, reading reaches just over half an hour against more than four hours of television. And among fifteen- to twenty-four-year-olds—the exact next-generation audience an independent bookstore most wants through its door—personal reading shrinks to point one six hours, about ten minutes a day, against an hour and three-quarters of television. Fog and Fern does not have to convince people that books matter; it simply has to help them reclaim one evening hour.
 
 ---
 
-# 05_strategic_thought
+# 04_reading_format_decline
 
-The bridge is one sentence long, and it is the reason the constraints stop being a problem. Reading is not competing with the day. It is competing with the last hour. Stop arguing for reading in general and go and own bedtime. That single move makes a no-budget campaign winnable, because it tells you exactly where the work has to appear — the street at seven, the shelf at eight, the bedside at ten — and it tells you what it has to sound like.
+The format picture gives a physical bookstore two remarkable advantages alongside an honest warning. In Pew Research Center's October 2025 survey of more than eight thousand U.S. adults, three-quarters still touched at least one book in the past year, and print remains more than twice as popular as e-books at sixty-four percent versus thirty-one percent, with audiobooks at twenty-six percent. Yet depth is thin: a quarter of adults read zero books all year, thirty-eight percent read only one to five, and only seven percent participated in a book club—ten percent of women and five percent of men—leaving communal reading almost completely untapped. Looking at separate national trend instruments, the National Endowment for the Arts 2022 survey found literary reading down to thirty-eight percent and overall book engagement easing from fifty-five to fifty-two percent over five years, with an important caveat we state honestly: audiobook listening cushions much of that drop, meaning attention shifted surfaces rather than abandoning stories altogether. Across the Atlantic in early 2025, the UK National Literacy Trust's survey of nearly one hundred fifteen thousand young people aged eight to eighteen recorded a twenty-year low in reading enjoyment at thirty-two point seven percent and daily free-time reading under one in five at eighteen point seven percent. We never pool U.S. and UK data together, yet both instruments show why defending the daily habit matters right now.
+
+---
+
+# 05_sleep_proof_and_task
+
+So what happens when a reader actually swaps the phone for a book in bed? Rather than leaning on folklore, we can point to randomised evidence from The People's Trial, published in Trials in 2021 with nine hundred ninety-one participants. Forty-two percent of people assigned to read a book in bed felt their sleep improved, compared with twenty-eight percent of those who did not—a fourteen percentage-point difference with a ninety-five percent confidence interval of eight to twenty-two points. We frame that honestly: it is a modest, self-reported benefit, not a medical cure, and our campaign gains credibility by never overclaiming the science. At the same time, Fog and Fern is stepping forward inside a thriving independent sector: the American Booksellers Association supports over three thousand seven hundred member bookstores—a trade membership count rather than a full national census, yet clear proof this is a living cultural movement. All of this crystallizes our creative task: turn Fog and Fern from a daytime errand into a nightly neighborhood ritual, inviting readers with warm craft rather than preaching against phones, and keeping every piece realistic for an independent store's budget.
 
 ---
 
 # 06_the_idea
 
-The Night Shelf. The last hour belongs to a book. That is the whole idea, and it is deliberately something a customer can repeat without being told twice. The shelf is real — a physical shelf in the shop, restocked every week with books chosen for the hour before sleep, staff-picked and short enough to finish. And the shop stays open into that hour, which is the part nobody else on the street is doing.
+Everything we just looked at leads to one simple, repeatable sentence that anyone leaving this room can remember word for word. Give the night back to reading. Our campaign platform is called The Night Shelf—a late-autumn neighborhood ritual turning a phone-lit bedside into a lamp-lit chapter for Fog and Fern Books.
 
 ---
 
 # 07_hero_execution
 
-This is the work. One lamp, one shelf, one open book, and the rest of the room left dark. I am not going to explain it.
+Here is how that idea feels before a single word of explanation interrupts it. One hour. One lamp. One chapter. Notice how the hero artwork lets spun brass, warm tungsten light, cream paper, and a sage ribbon bookmark do all the persuasion against midnight darkness. There is no scolding finger wagging at smartphones—just a tactile invitation you can almost hear turn a page. As noted in the corner, this concept key visual combines an AI-generated text-free base with editable native campaign typography for our fictional pitch; on approval, we would shoot the final print plate locally with real store stock.
 
 ---
 
-# 08_range_and_extension
+# 08_ooh_transit_poster
 
-It is a platform, not a poster, and here is the proof — four surfaces, four different moments of the same evening. The street poster catches the walk home, printed two colours on uncoated stock so it looks like something the shop made. The phone post arrives when the screen is already in your hand, which is the honest place to interrupt it. The window lightbox is the panel you already own, running the same picture at full width so someone crossing the road can read it. And the bookmark leaves with the book and shows up at the bedside, which is where the idea finally lands. All four are mockups of proposed executions, and none of them assumes a placement you do not already control.
-
----
-
-# 09_identity_in_use
-
-This is the system underneath, and it is small enough that you can keep running it yourself after we have gone. One type voice: a bookish serif for everything the campaign says, and a quiet sans for everything the shop adds later, so your own notices never look like they are shouting. Four colours, each doing exactly one job. Night ink is always the ground. Lamplight is the light in the picture and the mark — it is never used for type, which is the rule that keeps everything legible. Paper cream is anything a reader physically touches. Fern is only ever your own signature, so a customer learns to read it as the shop speaking rather than the campaign. And the crescent on the shelf rule works from a poster down to a bookmark without redrawing it. The one prohibition worth remembering: red only ever appears when we are talking about a screen.
+An idea only becomes a campaign when it leaves the studio and meets real people in real weather. At five-thirty on a wet autumn evening, commuters stand under cold transit LEDs scrolling their phones on the walk home. In our illustrative out-of-home rollout, twelve illuminated neighborhood bus-shelter vitrines within a mile and a half of Fog and Fern glow warm tungsten amber for the first four weeks of the campaign. Stripping the poster down to a single glowing lamp and an open book lets it register effortlessly through rain and passing traffic. Again, this street scene is an AI-generated concept mockup shown at honest pedestrian scale—no transit media buy or municipal partnership is implied.
 
 ---
 
-# 10_tone_and_craft
+# 09_social_bookmark_ritual
 
-A word about how the finished thing should feel, because that is easier to lose than the idea. Unhurried. Warm, printed, and made by the shop rather than bought by it. In practice that means three decisions. Uncoated cream stock, two inks, no laminate — it should feel like paper, not packaging. The photography happens at night in your shop with the lights you already have, not lit as a studio set. And every line gets written to be read aloud in one breath, because half of these will be spoken by a bookseller before anyone reads them.
-
----
-
-# 11_environment
-
-And this is the only test that actually matters for a shop with no media budget. At real size, from the pavement on the far side of the street, seen at ordinary standing height — does the poster still read? It does, because the composition is one shape and four words. This is a mockup, but it is at the window's real dimensions and at honest eye level. Nothing here assumes a site you do not already have.
+From the five-thirty commute, the campaign follows the reader all the way to the nightstand at nine-thirty. Rather than shouting into daytime social feeds, Fog and Fern posts eighteen dark-ground night-mode cards across six weeks strictly at nine-thirty in the evening—one quiet prompt designed to end the scroll rather than extend it. And because a digital post alone disappears when the screen locks, we pair it with a physical object tucked into every counter bag and local delivery: three thousand letterpress botanical-sage bookmarks featuring a simple seven-night tally of fifteen-minute reading sessions. Bring a completed bookmark back to the counter for an illustrative five-dollar credit toward your next Night Shelf paperback. Every quantity and voucher mechanic here is illustrative for the pitch, paired with an AI-generated bedside still life.
 
 ---
 
-# 12_production_reality
+# 10_instore_dusk_window
 
-Now the unglamorous half, and I want to be straightforward about it. Six weeks: brief, artwork, print, paste-up, launch, then the event run. Seven deliverables across four channel classes, two print suppliers, and no paid media anywhere. Every quantity, lead time and owner on this page is illustrative for this fictional client and none of it is a quotation — but the shape is right, and the shape says this is buildable by five people who are already busy. The two things that genuinely constrain the timeline are the poster and the lightbox panel, both at three weeks, so artwork has to be signed off in week two or the whole run slides.
+The evening arc culminates right at your own front door. At five o'clock sharp every afternoon, an automatic timer flips on three hanging brass pendant lamps above a tiered cedar Night Shelf inside your front window, turning the storefront into a warm amber neighborhood lantern stocked exclusively with slim, absorbing paperbacks built for a one-hour bedtime read. Then, from weeks two through six, we open Friday Night Shelf from seven to nine in the evening: extended quiet browsing, warm herbal tea, handwritten bookseller night cards, and zero-pressure reading tables. Remember Pew's finding that only seven percent of U.S. adults currently join a formal book club—Friday Night Shelf captures that huge untapped appetite for shared reading without homework or awkward icebreakers. Both the storefront concept photograph and the programming schedule are illustrative pitch materials.
 
 ---
 
-# 13_close
+# 11_touchpoint_rollout_matrix
 
-Finally, how you will know it worked, using only something you can already count. If the shop is busier between eight and ten in the evening in week six than it was in week one, the idea worked. No panel, no tracking study, no attribution model — just your own door in your own hour. So the ask is simple: approve The Night Shelf for late autumn. Everything on the research side is listed here and every link is live, and to say it once more plainly, Fog and Fern Books and every figure attached to it are fictional and exist only as an example.
+Now let us step out of the nocturnal mood and into plain daylight operational reality. This editable rollout matrix maps all five touchpoints across an illustrative six-week late-autumn schedule from October through November. Out-of-home posters anchor weeks one through four to spark dusk awareness; the illuminated window display, nine-thirty social prompts, and letterpress bedside bookmarks run continuously across all six weeks; and Friday Night Shelf builds neighborhood habit across weeks two through six. Practically speaking, print mechanicals and cedar window fixtures lock two weeks ahead of launch, and every design template hands directly over to Fog and Fern in editable native format for future autumn seasons. Every quantity, timing window, and owner shown here is an illustrative operational assumption for our fictional client plan.
+
+---
+
+# 12_budget_measurement
+
+Transparency matters even more when we look at cost and how we judge success. On the left is an illustrative sixteen-thousand-dollar production budget in U.S. dollars, valid for thirty days and explicitly excluding paid transit media placement and local sales tax. Over half of the budget goes straight into durable physical craft—four thousand eight hundred dollars for poster prints and three thousand letterpress bookmarks, and three thousand six hundred dollars for the reusable cedar shelf, brass lamps, and dusk timer—alongside three thousand two hundred for social photography and dark templates, two thousand four hundred for Friday evening staffing stipends and hospitality, and two thousand for creative direction and local press checks. On the right, we deliberately refuse to invent inflated revenue multiples. Instead, we judge The Night Shelf by four observable counts your team already sees at the door and register: Friday seven-to-nine footfall versus prior autumn Fridays, completed bookmark returns, Night Shelf paperback basket share, and repeat Friday visitors and newsletter sign-ups. All figures and metrics here remain fictional illustrative estimates.
+
+---
+
+# 13_closing_approval
+
+Let us return to the feeling we want your neighborhood to carry home this autumn. Let us light the first shelf this October. Giving the night back to reading does not take a massive media conglomerate—it takes three practical illustrative sign-offs: approving the campaign line, twenty-four-book curated list, and bookmark mechanics three weeks out; releasing local letterpress, poster, and cedar window quotes two weeks out; and flipping the dusk switch in weeks one and two. Thank you for sitting with us—we would love to hear your thoughts and refine the first shelf list together.
+
+---
+
+# 14_appendix_sources_disclosure
+
+Finally, for your post-meeting leave-behind review, this appendix records every verified public study cited in the pitch—fact IDs F001 through F013—with dates, sample sizes, domains, and methodological boundaries kept intact: Pew Research Center from October 2025, the U.S. Bureau of Labor Statistics American Time Use Survey for 2025, the National Endowment for the Arts 2022 survey with its audiobook nuance, the UK National Literacy Trust 2025 youth survey, Norway's SHOT2022 study alongside the U.S. American Academy of Sleep Medicine survey, The People's Trial randomised controlled trial, and the American Booksellers Association membership count. On the right sits our formal creative disclosure: Fog and Fern Books, The Night Shelf campaign, the six-week rollout, the sixteen-thousand-dollar budget, and the five-dollar bookmark credit are fictional illustrative pitch constructs; all four visual plates and the dimmed closing backdrop are AI-generated concept artwork pending client-approved production photography; and no transit media placement or third-party endorsement is implied.
