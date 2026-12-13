@@ -874,7 +874,9 @@
             }
             try {
                 const data = await loadExamplesData();
-                projects = data.projects || [];
+                projects = (data.projects || []).slice().sort((a, b) =>
+                    String(b.generatedAt || '').localeCompare(String(a.generatedAt || ''))
+                );
                 benchmarksData = data.benchmarks || {};
                 updateStats(data.stats);
                 updateFilterCounts();

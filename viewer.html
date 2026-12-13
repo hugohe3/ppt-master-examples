@@ -743,7 +743,9 @@
             }
             const data = await response.json();
             benchmarksMeta = data.benchmarks || {};
-            return (data.projects || []).map(project => ({
+            return (data.projects || []).slice().sort((a, b) =>
+                String(b.generatedAt || '').localeCompare(String(a.generatedAt || ''))
+            ).map(project => ({
                 ...project,
                 slides: project.slides || [],
                 cover: project.cover || project.slides?.[0]?.file || ''
