@@ -1,549 +1,210 @@
 {
   "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.35,
+      "stagger": 0.08
+    }
+  },
   "slides": {
-    "01_封面": {
+    "01_cover": {
       "groups": {
-        "cover-title": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.7
-        }
+        "cover-hero": { "effect": "entrance_fade", "order": 1, "duration": 0.45 },
+        "cover-meta": { "effect": "entrance_fade", "order": 2, "duration": 0.35, "delay": 0.1 }
       }
     },
-    "02_目录": {
-      "groups": {
-        "toc-item-1": {
-          "effect": "entrance_wipe",
-          "order": 1,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "toc-item-2": {
-          "effect": "entrance_wipe",
-          "order": 2,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "toc-item-3": {
-          "effect": "entrance_wipe",
-          "order": 3,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "toc-item-4": {
-          "effect": "entrance_wipe",
-          "order": 4,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "toc-item-5": {
-          "effect": "entrance_wipe",
-          "order": 5,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        }
-      }
-    },
-    "03_出台背景": {
-      "groups": {
-        "context-2023-07": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.5
-        },
-        "notice-screenshot": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        },
-        "context-2023-09": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.5
-        }
-      }
-    },
-    "04_政策依据": {
-      "groups": {
-        "basis-list": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "evidence-gov": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.45
-        },
-        "evidence-mnr": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.45
-        },
-        "evidence-flk": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.45
-        }
-      }
-    },
-    "05_主体框架": {
-      "groups": {
-        "chapter-1": {
-          "effect": "entrance_wipe",
-          "order": 1,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "chapter-2": {
-          "effect": "entrance_wipe",
-          "order": 2,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "chapter-3": {
-          "effect": "entrance_wipe",
-          "order": 3,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "chapter-4": {
-          "effect": "entrance_wipe",
-          "order": 4,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "chapter-5": {
-          "effect": "entrance_wipe",
-          "order": 5,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "chapter-6": {
-          "effect": "entrance_wipe",
-          "order": 6,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "chapter-7": {
-          "effect": "entrance_wipe",
-          "order": 7,
-          "duration": 0.35,
-          "effect_options": {
-            "direction": "left"
-          }
-        }
-      }
-    },
-    "06_第六条_项目入库流程": {
-      "groups": {
-        "step-1-preliminary": {
-          "effect": "entrance_wipe",
-          "order": 1,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "step-2-onsite": {
-          "effect": "entrance_wipe",
-          "order": 2,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "step-3-review": {
-          "effect": "entrance_wipe",
-          "order": 3,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "step-4-adjust": {
-          "effect": "entrance_wipe",
-          "order": 4,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        }
-      },
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
+    "02_toc": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "05_主体框架",
+        "from": "01_cover",
         "pairs": {
-          "chapter-tag": {
-            "from": "chapter-3",
-            "to": "chapter-tag"
-          }
-        }
-      }
-    },
-    "07_第七八条_职责与原则": {
-      "groups": {
-        "article-7-duties": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.5
-        },
-        "article-8-principle": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        }
-      }
-    },
-    "08_第九条_勘查单位职责": {
-      "groups": {
-        "survey-duty-1": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "survey-duty-2": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "survey-duty-3": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        },
-        "survey-duty-4": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.4
-        }
-      }
-    },
-    "09_第十条_设计单位职责": {
-      "groups": {
-        "design-duty-1": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "design-duty-2": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "design-duty-3": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        },
-        "design-duty-4": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.4
-        },
-        "design-duty-5": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.4
-        }
-      }
-    },
-    "10_第十一至十三条_设计要求": {
-      "groups": {
-        "article-11": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "article-12": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.45
-        },
-        "article-13": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.45
-        }
-      }
-    },
-    "11_第十四条_施工单位职责": {
-      "groups": {
-        "build-duty-1": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.35
-        },
-        "build-duty-2": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.35
-        },
-        "build-duty-3": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.35
-        },
-        "build-duty-4": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.35
-        },
-        "build-duty-5": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.35
-        },
-        "build-duty-6": {
-          "effect": "entrance_fade",
-          "order": 6,
-          "duration": 0.35
-        }
-      }
-    },
-    "12_第十五十六条_施工其它要求": {
-      "groups": {
-        "article-15": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "subcontract-figure": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.45
-        },
-        "article-16": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.45
-        }
-      }
-    },
-    "13_第十七条_监理单位职责": {
-      "groups": {
-        "supervise-plan": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "supervise-review": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "supervise-inspect": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        },
-        "supervise-onsite": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.4
-        }
-      }
-    },
-    "14_第十八至二十条": {
-      "groups": {
-        "article-18": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "article-19": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.45
-        },
-        "article-20": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.45
-        }
-      }
-    },
-    "15_第二十一条_验收四阶段": {
-      "groups": {
-        "stage-1-self-check": {
-          "effect": "entrance_wipe",
-          "order": 1,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "stage-2-preliminary": {
-          "effect": "entrance_wipe",
-          "order": 2,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "stage-3-completion": {
-          "effect": "entrance_wipe",
-          "order": 3,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
-        },
-        "stage-4-archive": {
-          "effect": "entrance_wipe",
-          "order": 4,
-          "duration": 0.45,
-          "effect_options": {
-            "direction": "left"
-          }
+          "org-brand": { "from": "morph-org-brand", "to": "morph-org-brand" }
         }
       },
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
+      "groups": {
+        "toc-item-1": { "effect": "entrance_fade", "order": 1, "duration": 0.25 },
+        "toc-item-2": { "effect": "entrance_fade", "order": 2, "duration": 0.25 },
+        "toc-item-3": { "effect": "entrance_fade", "order": 3, "duration": 0.25 },
+        "toc-item-4": { "effect": "entrance_fade", "order": 4, "duration": 0.25 },
+        "toc-item-5": { "effect": "entrance_fade", "order": 5, "duration": 0.25 }
+      }
+    },
+    "03_background": {
+      "groups": {
+        "p03-narrative": { "effect": "entrance_fade", "order": 1, "duration": 0.35 },
+        "p03-evidence-frame": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.08 }
+      }
+    },
+    "04_policy_basis": {
+      "groups": {
+        "p04-statute-list": { "effect": "entrance_fade", "order": 1, "duration": 0.35 },
+        "p04-evidence-gov": { "effect": "entrance_fade", "order": 2, "duration": 0.28 },
+        "p04-evidence-mnr": { "effect": "entrance_fade", "order": 3, "duration": 0.28 },
+        "p04-evidence-flk": { "effect": "entrance_fade", "order": 4, "duration": 0.28 }
+      }
+    },
+    "05_framework": {
+      "groups": {
+        "p05-overview": { "effect": "entrance_fade", "order": 1, "duration": 0.32 },
+        "p05-ch1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "duration": 0.22 },
+        "p05-ch2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.22 },
+        "p05-ch3": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "duration": 0.22 },
+        "p05-ch4": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "duration": 0.22 },
+        "p05-ch5": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "duration": 0.22 },
+        "p05-ch6": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 7, "duration": 0.22 },
+        "p05-ch7": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 8, "duration": 0.22 }
+      }
+    },
+    "06_project_repository": {
+      "groups": {
+        "p06-intro": { "effect": "entrance_fade", "order": 1, "duration": 0.3 },
+        "p06-step1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "duration": 0.28 },
+        "p06-step2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.28 },
+        "p06-step3": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "duration": 0.28 },
+        "p06-step4": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "duration": 0.28 }
+      }
+    },
+    "07_dept_duties_principles": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "14_第十八至二十条",
+        "from": "06_project_repository",
         "pairs": {
-          "chapter-tag": {
-            "from": "chapter-tag",
-            "to": "chapter-tag"
-          }
-        }
-      }
-    },
-    "16_验收资料清单": {
-      "groups": {
-        "checklist-left": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.5
-        },
-        "checklist-right": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        }
-      }
-    },
-    "17_第二十二条_运行管护": {
-      "groups": {
-        "warranty": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "maintenance-duty": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "maintenance-strengthen": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        },
-        "maintenance-writeoff": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.4
+          "ch3-pill-06-07": { "from": "morph-chapter-pill", "to": "morph-chapter-pill" }
         }
       },
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
+      "groups": {
+        "p07-art7": { "effect": "entrance_fade", "order": 1, "duration": 0.35 },
+        "p07-art8": { "effect": "entrance_fade", "order": 2, "duration": 0.35, "delay": 0.08 }
+      }
+    },
+    "08_survey_duties": {
+      "groups": {
+        "p08-duty-1": { "effect": "entrance_fade", "order": 1, "duration": 0.28 },
+        "p08-duty-2": { "effect": "entrance_fade", "order": 2, "duration": 0.28 },
+        "p08-duty-3": { "effect": "entrance_fade", "order": 3, "duration": 0.28 },
+        "p08-duty-4": { "effect": "entrance_fade", "order": 4, "duration": 0.28 }
+      }
+    },
+    "09_design_duties": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "16_验收资料清单",
+        "from": "08_survey_duties",
         "pairs": {
-          "chapter-tag": {
-            "from": "chapter-tag",
-            "to": "chapter-tag"
-          }
+          "ch3-pill-08-09": { "from": "morph-chapter-pill", "to": "morph-chapter-pill" }
         }
+      },
+      "groups": {
+        "p09-duty-01": { "effect": "entrance_fade", "order": 1, "duration": 0.26 },
+        "p09-duty-02": { "effect": "entrance_fade", "order": 2, "duration": 0.26 },
+        "p09-duty-03": { "effect": "entrance_fade", "order": 3, "duration": 0.26 },
+        "p09-duty-04": { "effect": "entrance_fade", "order": 4, "duration": 0.26 },
+        "p09-duty-05": { "effect": "entrance_fade", "order": 5, "duration": 0.26 }
       }
     },
-    "18_第七章_附则": {
+    "10_design_other_rules": {
       "groups": {
-        "article-27": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.5
-        },
-        "article-28": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5
-        }
-      },
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
+        "p10-art11": { "effect": "entrance_fade", "order": 1, "duration": 0.32 },
+        "p10-art12": { "effect": "entrance_fade", "order": 2, "duration": 0.32 },
+        "p10-art13": { "effect": "entrance_fade", "order": 3, "duration": 0.32 }
+      }
+    },
+    "11_construction_duties": {
+      "groups": {
+        "p11-duty-01": { "effect": "entrance_fade", "order": 1, "duration": 0.24 },
+        "p11-duty-02": { "effect": "entrance_fade", "order": 2, "duration": 0.24 },
+        "p11-duty-03": { "effect": "entrance_fade", "order": 3, "duration": 0.24 },
+        "p11-duty-04": { "effect": "entrance_fade", "order": 4, "duration": 0.24 },
+        "p11-duty-05": { "effect": "entrance_fade", "order": 5, "duration": 0.24 },
+        "p11-duty-06": { "effect": "entrance_fade", "order": 6, "duration": 0.24 }
+      }
+    },
+    "12_construction_other_rules": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "17_第二十二条_运行管护",
+        "from": "11_construction_duties",
         "pairs": {
-          "chapter-tag": {
-            "from": "chapter-tag",
-            "to": "chapter-tag"
-          }
+          "ch3-pill-11-12": { "from": "morph-chapter-pill", "to": "morph-chapter-pill" }
         }
+      },
+      "groups": {
+        "p12-art15": { "effect": "entrance_fade", "order": 1, "duration": 0.32 },
+        "p12-art16": { "effect": "entrance_fade", "order": 2, "duration": 0.32 },
+        "p12-diagram": { "effect": "entrance_fade", "order": 3, "duration": 0.35 }
       }
     },
-    "19_主要特点": {
+    "13_supervision_duties": {
       "groups": {
-        "feature-precise": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "feature-standard": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.45
-        },
-        "feature-routine": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.45
+        "p13-hub": { "effect": "entrance_fade", "order": 1, "duration": 0.3 },
+        "p13-duty-1": { "effect": "entrance_fade", "order": 2, "duration": 0.28 },
+        "p13-duty-2": { "effect": "entrance_fade", "order": 3, "duration": 0.28 },
+        "p13-duty-3": { "effect": "entrance_fade", "order": 4, "duration": 0.28 },
+        "p13-duty-4": { "effect": "entrance_fade", "order": 5, "duration": 0.28 }
+      }
+    },
+    "14_implementation_general": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
+      "morph": {
+        "from": "13_supervision_duties",
+        "pairs": {
+          "ch3-pill-13-14": { "from": "morph-chapter-pill", "to": "morph-chapter-pill" }
         }
+      },
+      "groups": {
+        "p14-art18": { "effect": "entrance_fade", "order": 1, "duration": 0.3 },
+        "p14-art19": { "effect": "entrance_fade", "order": 2, "duration": 0.3 },
+        "p14-art20": { "effect": "entrance_fade", "order": 3, "duration": 0.3 }
+      }
+    },
+    "15_acceptance_stages": {
+      "groups": {
+        "p15-stage-01": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.3 },
+        "p15-stage-02": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "duration": 0.3 },
+        "p15-stage-03": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.3 },
+        "p15-stage-04": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "duration": 0.3 }
+      }
+    },
+    "16_acceptance_checklist": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
+      "morph": {
+        "from": "15_acceptance_stages",
+        "pairs": {
+          "ch4-pill-15-16": { "from": "morph-chapter-pill", "to": "morph-chapter-pill" }
+        }
+      },
+      "groups": {
+        "p16-acceptance-checklist": { "effect": "entrance_fade", "order": 1, "duration": 0.4 }
+      }
+    },
+    "17_operation_maintenance": {
+      "groups": {
+        "p17-warranty": { "effect": "entrance_fade", "order": 1, "duration": 0.32 },
+        "p17-handover": { "effect": "entrance_fade", "order": 2, "duration": 0.28 },
+        "p17-upkeep": { "effect": "entrance_fade", "order": 3, "duration": 0.28 },
+        "p17-deregister": { "effect": "entrance_fade", "order": 4, "duration": 0.28 }
+      }
+    },
+    "18_supplementary": {
+      "groups": {
+        "p18-art27": { "effect": "entrance_fade", "order": 1, "duration": 0.35 },
+        "p18-art28": { "effect": "entrance_fade", "order": 2, "duration": 0.35, "delay": 0.08 }
+      }
+    },
+    "19_key_features": {
+      "groups": {
+        "p19-pillar-1": { "effect": "entrance_fade", "order": 1, "duration": 0.32 },
+        "p19-pillar-2": { "effect": "entrance_fade", "order": 2, "duration": 0.32 },
+        "p19-pillar-3": { "effect": "entrance_fade", "order": 3, "duration": 0.32 }
+      }
+    },
+    "20_closing": {
+      "groups": {
+        "p20-closing-brand": { "effect": "entrance_fade", "order": 1, "duration": 0.45 }
       }
     }
   }
