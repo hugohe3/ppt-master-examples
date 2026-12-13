@@ -1,20 +1,19 @@
-# typst_series_banners
+# wechat_typst_series_banners
 
-- Canvas format: wechat (900×383, article header)
-- Created: 20260923
-- Runtime: Default Generate from five `.typ` chapters of the typst-doc-cn tutorial (Apache-2.0; `sources/LICENSE_head.*`)
-- Mode / visual style: custom series-identity set / custom "proof table" on a Swiss grid — crop marks, a hairline baseline grid, proofreader-red insert cursor, ink-black code strips in monospace, serif display titles; flat, no images
-- Six headers: a series cover, one banner per chapter (introduction, markup, math, Chinese typesetting) with a verbatim source snippet beside its typeset result, and a follow call-to-action closing the four-part route
-- Native objects: the math banner carries its formula as a native PowerPoint equation
-- Object animations and ten Morph pairs on two keys (the series name shrinks from display size to a running head, and the red cursor becomes the chapter-rail marker that moves forward banner by banner); Chinese speaker notes
+- Canvas format: wechat
+- Created: 20261213
 
 ## Directories
 
-- `svg_output/`, `svg_final/`, `notes/`, `sources/`, `animations.json`, `design_spec.md`, `spec_lock.md`, `exports/` as in the other examples; no images or icons
-
-## Regenerate the PPTX
-
-```bash
-python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --json
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
-```
+- `svg_output/`: raw SVG output
+- `svg_final/`: self-contained SVG visual preview; may be inserted manually as an SVG image, but PowerPoint Convert to Shape is unsupported
+- `images/`: runtime image pool; converter assets keep their original short filenames when possible
+- `icons/`: project icon set — selected library icons copied in (via icon_sync.py) plus any custom icons you add; embedded from here at export
+- `notes/`: speaker notes
+- `templates/`: project templates
+- `live_preview/`: browser preview runtime files and history (lock.json, server.log, edits.jsonl, annotations.jsonl)
+- `sources/`: source materials and normalized markdown
+- `analysis/`: machine-extracted intermediate analysis (PPTX intake, image_analysis.csv) — the pipeline's canonical must-read source/asset facts
+- `validation/`: cold workflow audit log, SVG quality reports, and PPTX postflight audit reports
+- `exports/`: final native DrawingML pptx deliverables only (timestamped); `_native_charts_tables.pptx` name with `--native-charts-and-tables`, `_narrated.pptx` name when narration audio is embedded
+- `backup/<timestamp>/`: svg_output/ archive (always written in default-flow mode; safe to delete old timestamps)
