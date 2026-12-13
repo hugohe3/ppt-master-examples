@@ -1,46 +1,146 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" lang="zh-CN"
-  font-family="Arial, Microsoft YaHei"
+<svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="1080" height="1080" viewBox="0 0 1080 1080"
+  font-family="Microsoft YaHei, Arial"
   data-pptx-master="moments_square_master" data-pptx-master-name="Moments Square"
-  data-pptx-layout="two_column" data-pptx-layout-name="Two Column">
+  data-pptx-layout="title_content" data-pptx-layout-name="Title and Content">
+  <defs>
+    <filter id="moonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+      <feFlood flood-color="#F2C97D" flood-opacity="0.4" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
   <rect id="master-background" x="0" y="0" width="1080" height="1080" fill="#0B1026"
     data-pptx-layer="master" data-pptx-editable="false"/>
-  <rect id="two-column-left-panel" x="100" y="380" width="420" height="500" rx="20" fill="#151C3A"
-    stroke="#2A3560" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="two-column-right-panel" x="560" y="380" width="420" height="500" rx="20" fill="#151C3A"
-    stroke="#2A3560" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="two-column-title-slot" data-pptx-placeholder="title"
-    data-pptx-bounds="100 110 880 210">
-    <text id="two-column-title-carrier" data-pptx-carrier="true"
-      x="100" y="220" fill="#F3EFE2" font-size="54" font-weight="bold">中秋夜 vs 最圆时<tspan x="100" dy="64" fill="#A9B3D1" font-size="30" font-weight="normal">相差两天，肉眼看差别很小</tspan></text>
+  <line id="title-content-rule" x1="100" y1="340" x2="980" y2="340" stroke="#28335C"
+    stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="title-content-title-slot" data-pptx-placeholder="title" data-pptx-bounds="100 110 880 210">
+    <text id="title-content-title-carrier" data-pptx-carrier="true"
+      x="100" y="196" fill="#F5F2E9" font-size="48" font-weight="700">十五夜已亮 98%<tspan x="100" dy="68" fill="#F2C97D">vs 十七的真正「望」</tspan></text>
   </g>
-  <g id="two-column-left-slot" data-pptx-placeholder="object" data-pptx-idx="1"
-    data-pptx-bounds="132 412 356 436">
-    <text id="two-column-left-carrier" data-pptx-carrier="true"
-      x="132" y="462" fill="#F3EFE2" font-size="30"><tspan font-weight="bold">9月25日 · 十五</tspan><tspan x="132" dy="48" fill="#A9B3D1">中秋夜，月面被照亮</tspan><tspan x="132" dy="48">已超过 <tspan fill="#F2C66D" font-weight="bold">98%</tspan></tspan><tspan x="132" dy="48" fill="#A9B3D1">左侧有少许缺痕</tspan></text>
+  <g id="title-content-body-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="100 380 880 500">
+    <text id="title-content-body-carrier" data-pptx-carrier="true"
+      x="100" y="422" fill="#A6B3CF" font-size="26">八月十五夜照亮已超 <tspan fill="#F2C97D" font-weight="700">98%</tspan>，肉眼接近满月；连赏三夜各有看点。</text>
   </g>
-  <g id="two-column-right-slot" data-pptx-placeholder="object" data-pptx-idx="2"
-    data-pptx-bounds="592 412 356 436">
-    <text id="two-column-right-carrier" data-pptx-carrier="true"
-      x="592" y="462" fill="#F3EFE2" font-size="30"><tspan font-weight="bold">9月27日 · 十七</tspan><tspan x="592" dy="48" fill="#A9B3D1">凌晨 0:49 到达</tspan><tspan x="592" dy="48"><tspan fill="#F2C66D" font-weight="bold">“望”</tspan>：一个月里</tspan><tspan x="592" dy="48" fill="#A9B3D1">月相最圆的时刻</tspan></text>
+  <g id="title-content-footer-slot" data-pptx-placeholder="footer" data-pptx-idx="2" data-pptx-bounds="100 940 880 56">
+    <text id="title-content-footer-carrier" data-pptx-carrier="true"
+      x="100" y="978" fill="#7D8EB3" font-size="22">来源：中国科学院紫金山天文台 · 南京日报 · 北京古观象台  |  4/8</text>
   </g>
-  <g id="two-column-footer-slot" data-pptx-placeholder="footer" data-pptx-idx="3"
-    data-pptx-bounds="100 940 880 56">
-    <text id="two-column-footer-carrier" data-pptx-carrier="true"
-      x="100" y="978" fill="#7C86AB" font-size="20">来源：紫金山天文台（中国新闻网 2026-09-22）；南京日报（光明网 2026-09-22）</text>
+
+  <g id="lunar-beacon" data-pptx-bounds="834 124 146 146">
+    <circle cx="907" cy="197" r="68" fill="none" stroke="#28335C" stroke-width="1.5"/>
+    <circle cx="907" cy="197" r="57" fill="none" stroke="#F2C97D" stroke-opacity="0.75" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <image href="../images/phase_full.png" x="857" y="147" width="100" height="100" preserveAspectRatio="xMidYMid meet" filter="url(#moonGlow)"/>
+    <circle cx="907" cy="129" r="3" fill="#F2C97D"/>
+    <circle cx="975" cy="197" r="3" fill="#F2C97D"/>
+    <circle cx="907" cy="265" r="3" fill="#F2C97D"/>
+    <circle cx="839" cy="197" r="3" fill="#F2C97D"/>
   </g>
-  <g id="left-moon" data-pptx-bounds="225 690 150 150">
-    <image href="../images/phase_full.png" x="225" y="690" width="150" height="150"
-      preserveAspectRatio="xMidYMid meet"/>
-    <g id="p04-left-moon-shadow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="moon" data-pptx-frame="237 702 63 126" data-pptx-av-adj="val 18000" fill="#0B1026" stroke="none" fill-opacity="0.72">
-<path d="M 300 828 A 63 63 0 0 1 300 702 A 64.24 64.24 0 0 0 300 828 Z"/>
-</g>
-  </g>
-  <g id="moon-hero" data-pptx-bounds="695 690 150 150">
-    <image href="../images/phase_full.png" x="695" y="690" width="150" height="150"
-      preserveAspectRatio="xMidYMid meet"/>
-  </g>
-  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="880 1016 100 36">
-    <text x="980" y="1042" text-anchor="end" fill="#7C86AB" font-size="20">4 / 8</text>
+
+  <g id="midautumn-three-nights-table" data-pptx-replace-with="table" data-pptx-bounds="100 462 880 420" data-pptx-fallback-sha256="8c417b98ec64e033c72163bb5f25fc578b4ae1ad42a5450369f52471042c918a">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "midautumn-three-nights-table",
+        "x": 100,
+        "y": 462,
+        "width": 880,
+        "height": 420,
+        "header_rows": 1,
+        "strict_grid": true,
+        "column_widths": [196, 204, 232, 248],
+        "row_heights": [68, 118, 110, 124],
+        "defaults": {
+          "cell": {
+            "align": "l",
+            "valign": "middle",
+            "padding": 14,
+            "borders": {
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "top": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#28335C", "width": 1}
+            }
+          }
+        },
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "font_size": 22,
+          "header_font_size": 22,
+          "header_fill": "#1B2447",
+          "header_text": "#F2C97D",
+          "body_fill": "#141B38",
+          "body_text": "#F5F2E9",
+          "band_row": false,
+          "valign": "middle",
+          "lang": "zh-CN"
+        },
+        "columns": [
+          {"text": "日期节点", "align": "l", "bold": true},
+          {"text": "月相状态", "align": "l", "bold": true},
+          {"text": "月面亮面与观感", "align": "l", "bold": true},
+          {"text": "实测观月亮点", "align": "l", "bold": true}
+        ],
+        "rows": [
+          [
+            {"text": "农历八月十五（9月25日）", "fill": "#141B38", "bold": true, "color": "#F5F2E9"},
+            {"text": "中秋节正日", "fill": "#141B38", "color": "#F5F2E9"},
+            {"text": "已照亮超 98%，肉眼接近满月", "fill": "#141B38", "color": "#F5F2E9"},
+            {"text": "左侧有少许缺痕，左下方可见土星", "fill": "#141B38", "color": "#A6B3CF"}
+          ],
+          [
+            {"text": "农历八月十六（9月26日）", "fill": "#0F1630", "bold": true, "color": "#F5F2E9"},
+            {"text": "盈凸趋近满月", "fill": "#0F1630", "color": "#F5F2E9"},
+            {"text": "比十五夜更接近圆满", "fill": "#0F1630", "color": "#F5F2E9"},
+            {"text": "接近圆满，入夜即可从容赏月", "fill": "#0F1630", "color": "#A6B3CF"}
+          ],
+          [
+            {"text": "农历八月十七（9月27日）", "fill": "#1E284D", "bold": true, "color": "#F2C97D"},
+            {"text": "凌晨 0:49 真正「望」", "fill": "#1E284D", "bold": true, "color": "#F2C97D"},
+            {"text": "今年中秋月最圆时刻", "fill": "#1E284D", "bold": true, "color": "#F5F2E9"},
+            {"text": "2026–2035 十年唯一一次十七圆", "fill": "#1E284D", "color": "#F5F2E9"}
+          ]
+        ]
+      }
+    </metadata>
+
+    <rect x="100" y="462" width="880" height="68" fill="#1B2447"/>
+    <rect x="100" y="530" width="880" height="118" fill="#141B38"/>
+    <rect x="100" y="648" width="880" height="110" fill="#0F1630"/>
+    <rect x="100" y="758" width="880" height="124" fill="#1E284D"/>
+
+    <g id="table-rules" stroke="#28335C" stroke-width="1">
+      <line x1="100" y1="530" x2="980" y2="530"/>
+      <line x1="100" y1="648" x2="980" y2="648"/>
+      <line x1="100" y1="758" x2="980" y2="758"/>
+      <line x1="100" y1="882" x2="980" y2="882"/>
+    </g>
+
+    <g id="table-headers" font-size="22" font-weight="700" fill="#F2C97D">
+      <text x="116" y="504">日期节点</text>
+      <text x="312" y="504">月相状态</text>
+      <text x="516" y="504">月面亮面与观感</text>
+      <text x="748" y="504">实测观月亮点</text>
+    </g>
+
+    <g id="table-body" font-size="22" fill="#F5F2E9">
+      <text x="116" y="582" font-weight="700">农历八月十五<tspan x="116" dy="32">（9月25日）</tspan></text>
+      <text x="312" y="598">中秋节正日</text>
+      <text x="516" y="582">已照亮超 98%，<tspan x="516" dy="32">肉眼接近满月</tspan></text>
+      <text x="748" y="582" fill="#A6B3CF">左侧有少许缺痕，<tspan x="748" dy="32">左下方可见土星</tspan></text>
+
+      <text x="116" y="696" font-weight="700">农历八月十六<tspan x="116" dy="32">（9月26日）</tspan></text>
+      <text x="312" y="712">盈凸趋近满月</text>
+      <text x="516" y="696">比十五夜<tspan x="516" dy="32">更接近圆满</tspan></text>
+      <text x="748" y="696" fill="#A6B3CF">接近圆满，<tspan x="748" dy="32">入夜即可从容赏月</tspan></text>
+
+      <text x="116" y="812" font-weight="700" fill="#F2C97D">农历八月十七<tspan x="116" dy="32">（9月27日）</tspan></text>
+      <text x="312" y="812" font-weight="700" fill="#F2C97D">凌晨 0:49 <tspan x="312" dy="32">真正「望」</tspan></text>
+      <text x="516" y="812" font-weight="700">今年中秋月<tspan x="516" dy="32">最圆时刻</tspan></text>
+      <text x="748" y="812">2026–2035 十年<tspan x="748" dy="32">唯一一次十七圆</tspan></text>
+    </g>
   </g>
 </svg>

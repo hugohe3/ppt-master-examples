@@ -1,37 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" lang="zh-CN"
-  font-family="Arial, Microsoft YaHei"
+<svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="1080" height="1080" viewBox="0 0 1080 1080"
+  font-family="Microsoft YaHei, Arial"
   data-pptx-master="moments_square_master" data-pptx-master-name="Moments Square"
   data-pptx-layout="statement" data-pptx-layout-name="Statement">
+  <defs>
+    <filter id="moonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="b"/>
+      <feFlood flood-color="#F2C97D" flood-opacity="0.38" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="timeGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+      <feFlood flood-color="#F2C97D" flood-opacity="0.28" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
   <rect id="master-background" x="0" y="0" width="1080" height="1080" fill="#0B1026"
     data-pptx-layer="master" data-pptx-editable="false"/>
-  <rect id="statement-accent" x="490" y="340" width="100" height="8" rx="4" fill="#F2C66D"
+  <rect id="statement-accent" x="490" y="340" width="100" height="8" rx="4" fill="#F2C97D"
     data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="statement-message-slot" data-pptx-placeholder="title"
-    data-pptx-bounds="100 400 880 300">
+
+  <g id="statement-starfield" data-pptx-role="decoration" data-pptx-bounds="80 52 920 800">
+    <line x1="160" y1="188" x2="396" y2="188" stroke="#28335C" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="684" y1="188" x2="920" y2="188" stroke="#28335C" stroke-width="1" stroke-dasharray="4,4"/>
+    <circle cx="540" cy="188" r="144" fill="none" stroke="#28335C" stroke-opacity="0.45" stroke-width="1"/>
+    <g fill="#F5F2E9" fill-opacity="0.55">
+      <circle cx="148" cy="126" r="2"/>
+      <circle cx="284" cy="94" r="1.6"/>
+      <circle cx="796" cy="96" r="1.8"/>
+      <circle cx="924" cy="136" r="2.2"/>
+      <circle cx="132" cy="488" r="1.8"/>
+      <circle cx="948" cy="512" r="2"/>
+    </g>
+  </g>
+
+  <g id="statement-message-slot" data-pptx-placeholder="title" data-pptx-bounds="100 400 880 300">
     <text id="statement-message-carrier" data-pptx-carrier="true"
-      x="540" y="494" text-anchor="middle" fill="#F3EFE2"
-      font-size="60" font-weight="bold">今年月亮最圆的时刻<tspan x="540" dy="96" fill="#F2C66D">9月27日 0:49</tspan></text>
+      x="540" y="494" text-anchor="middle" fill="#F5F2E9" font-size="58" font-weight="700" filter="url(#timeGlow)">今年最圆在八月十七<tspan x="540" dy="120" fill="#F2C97D" font-size="96">凌晨 0:49</tspan></text>
   </g>
-  <g id="statement-support-slot" data-pptx-placeholder="body" data-pptx-idx="1"
-    data-pptx-bounds="140 760 800 100">
+  <g id="statement-support-slot" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="140 760 800 100">
     <text id="statement-support-carrier" data-pptx-carrier="true"
-      x="540" y="800" text-anchor="middle" fill="#F3EFE2"
-      font-size="30">农历八月十七凌晨（北京时间）<tspan x="540" dy="46" fill="#A9B3D1">据南京日报、广州市五羊天象馆 2026-09-22 发布</tspan></text>
+      x="540" y="800" text-anchor="middle" fill="#A6B3CF" font-size="28">北京时间 2026 年 9 月 27 日 0 时 49 分（望）<tspan x="540" dy="44" fill="#7D8EB3" font-size="22">据南京日报、广州市五羊天象馆（紫金山天文台亦称 27 日凌晨）  |  2/8</tspan></text>
   </g>
-  <g id="star-field" data-pptx-role="decoration" data-pptx-bounds="0 0 1080 1080" fill="#F3EFE2">
-    <circle cx="120" cy="140" r="2" fill-opacity="0.6"/>
-    <circle cx="262" cy="80" r="1.5" fill-opacity="0.5"/>
-    <circle cx="828" cy="120" r="2.5" fill-opacity="0.7"/>
-    <circle cx="960" cy="260" r="1.5" fill-opacity="0.5"/>
-    <circle cx="86" cy="930" r="2" fill-opacity="0.45"/>
-    <circle cx="996" cy="960" r="1.5" fill-opacity="0.45"/>
+
+  <g id="lunar-beacon" data-pptx-bounds="432 80 216 216">
+    <circle cx="540" cy="188" r="102" fill="none" stroke="#28335C" stroke-width="1.5"/>
+    <circle cx="540" cy="188" r="88" fill="none" stroke="#F2C97D" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <image href="../images/phase_full.png" x="462" y="110" width="156" height="156" preserveAspectRatio="xMidYMid meet" filter="url(#moonGlow)"/>
+    <circle cx="540" cy="86" r="4" fill="#F2C97D"/>
+    <circle cx="642" cy="188" r="4" fill="#F2C97D"/>
+    <circle cx="540" cy="290" r="4" fill="#F2C97D"/>
+    <circle cx="438" cy="188" r="4" fill="#F2C97D"/>
   </g>
-  <g id="moon-hero" data-pptx-bounds="470 160 140 140">
-    <image href="../images/phase_full.png" x="470" y="160" width="140" height="140"
-      preserveAspectRatio="xMidYMid meet"/>
-  </g>
-  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="440 1010 200 40">
-    <text x="540" y="1040" text-anchor="middle" fill="#7C86AB" font-size="20">2 / 8</text>
+
+  <g id="date-timeline" data-pptx-bounds="92 892 896 104">
+    <rect x="92" y="896" width="256" height="96" rx="14" fill="#141B38" stroke="#28335C" stroke-width="1.5"/>
+    <g text-anchor="middle">
+      <text x="220" y="934" fill="#A6B3CF" font-size="20">9 月 25 日 · 十五</text>
+      <text x="220" y="970" fill="#F5F2E9" font-size="22" font-weight="700">中秋夜 · 亮超 98%</text>
+    </g>
+
+    <g id="p02-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="362 932 34 24" fill="#4B5D8E" stroke="none">
+      <path d="M 362 938 L 384 938 L 384 932 L 396 944 L 384 956 L 384 950 L 362 950 Z"/>
+    </g>
+
+    <rect x="410" y="896" width="256" height="96" rx="14" fill="#141B38" stroke="#28335C" stroke-width="1.5"/>
+    <g text-anchor="middle">
+      <text x="538" y="934" fill="#A6B3CF" font-size="20">9 月 26 日 · 十六</text>
+      <text x="538" y="970" fill="#F5F2E9" font-size="22" font-weight="700">盈凸渐近圆满</text>
+    </g>
+
+    <g id="p02-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="680 932 34 24" fill="#F2C97D" stroke="none">
+      <path d="M 680 938 L 702 938 L 702 932 L 714 944 L 702 956 L 702 950 L 680 950 Z"/>
+    </g>
+
+    <g id="p02-peak-card" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="728 892 260 104" fill="#1B2447" stroke="#F2C97D" stroke-width="2">
+      <path d="M 728 892 L 970.67 892 L 988 909.33 L 988 996 L 988 996 L 745.33 996 L 728 978.67 L 728 892 Z"/>
+    </g>
+    <g text-anchor="middle" font-weight="700">
+      <text x="858" y="934" fill="#F2C97D" font-size="20">9 月 27 日 · 十七</text>
+      <text x="858" y="972" fill="#F5F2E9" font-size="22">0:49 真正「望」</text>
+    </g>
   </g>
 </svg>

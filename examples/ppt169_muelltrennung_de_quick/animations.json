@@ -1,327 +1,128 @@
 {
   "version": 1,
   "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
     "animation": {
-      "trigger": "after-previous",
-      "duration": 0.5,
-      "stagger": 0.15
+      "effect": "none"
     }
   },
   "slides": {
-    "01_titel": {
-      "groups": {
-        "titelbild": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "up"
-          },
-          "order": 1,
-          "duration": 0.9
-        },
-        "titelblock": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.6
-        },
-        "titel-kennzahl": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.5,
-          "delay": 0.2
-        }
-      }
-    },
     "02_ueberblick": {
-      "animation": {
-        "effect": "entrance_wipe",
-        "effect_options": {
-          "direction": "right"
-        },
-        "duration": 0.3,
-        "stagger": 0.08
-      },
       "groups": {
-        "seitentitel": {
-          "effect": "entrance_fade",
+        "roadmap-stages": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
           "order": 1,
-          "duration": 0.5
-        }
-      }
-    },
-    "03_rechtsgrundlagen": {
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "hierarchie": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 2,
-          "duration": 0.8
-        }
-      }
-    },
-    "04_wege_ueberblick": {
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 3,
-          "duration": 0.9
-        }
-      }
-    },
-    "05_restmuell_biotonne": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
+          "duration": 0.45,
+          "trigger": "after-previous"
         },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "04_wege_ueberblick",
-        "pairs": {
-          "wegeleiste": {
-            "from": "tonnen-leiste",
-            "to": "tonnen-leiste"
-          }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "none"
-        }
+        "step-1": { "effect": "entrance_fade", "order": 2, "duration": 0.3, "trigger": "after-previous" },
+        "step-2": { "effect": "entrance_fade", "order": 3, "duration": 0.3, "trigger": "after-previous" },
+        "step-3": { "effect": "entrance_fade", "order": 4, "duration": 0.3, "trigger": "after-previous" },
+        "step-4": { "effect": "entrance_fade", "order": 5, "duration": 0.3, "trigger": "after-previous" },
+        "takeaway-band": { "effect": "entrance_fade", "order": 6, "duration": 0.35, "trigger": "after-previous" }
       }
     },
     "06_gelbe_tonne": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.7
       },
       "morph": {
         "from": "05_restmuell_biotonne",
         "pairs": {
-          "wegeleiste": {
-            "from": "tonnen-leiste",
-            "to": "tonnen-leiste"
+          "route-indicator": {
+            "from": "route-active-pill",
+            "to": "route-active-pill"
           }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "none"
         }
       }
     },
     "07_altpapier_altglas": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.7
       },
       "morph": {
         "from": "06_gelbe_tonne",
         "pairs": {
-          "wegeleiste": {
-            "from": "tonnen-leiste",
-            "to": "tonnen-leiste"
+          "route-indicator": {
+            "from": "route-active-pill",
+            "to": "route-active-pill"
           }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "none"
         }
       }
     },
     "08_pfand": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.7
       },
       "morph": {
         "from": "07_altpapier_altglas",
         "pairs": {
-          "wegeleiste": {
-            "from": "tonnen-leiste",
-            "to": "tonnen-leiste"
+          "route-indicator": {
+            "from": "route-active-pill",
+            "to": "route-active-pill"
           }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "none"
-        },
-        "pfand-einweg": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 2,
-          "duration": 0.6
-        },
-        "pfand-mehrweg": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "left"
-          },
-          "order": 3,
-          "duration": 0.6
         }
       }
     },
     "09_elektro_batterien": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.7
       },
       "morph": {
         "from": "08_pfand",
         "pairs": {
-          "wegeleiste": {
-            "from": "tonnen-leiste",
-            "to": "tonnen-leiste"
+          "route-indicator": {
+            "from": "route-active-pill",
+            "to": "route-active-pill"
           }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "none"
         }
       }
     },
     "10_sperrmuell_wertstoffhof": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.7
       },
       "morph": {
         "from": "09_elektro_batterien",
         "pairs": {
-          "wegeleiste": {
-            "from": "tonnen-leiste",
-            "to": "tonnen-leiste"
+          "route-indicator": {
+            "from": "route-active-pill",
+            "to": "route-active-pill"
           }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "tonnen-leiste": {
-          "effect": "none"
-        }
-      }
-    },
-    "11_quoten": {
-      "transition": {
-        "effect": "push",
-        "effect_options": {
-          "direction": "up"
-        },
-        "duration": 0.5
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "verwertungsquoten": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 3,
-          "duration": 0.9
         }
       }
     },
     "12_fehlwuerfe": {
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
       "groups": {
-        "fehl-merksatz": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 4,
-          "duration": 0.6
-        }
+        "fehlwurf-1": { "effect": "entrance_fade", "order": 1, "duration": 0.3, "trigger": "after-previous" },
+        "fehlwurf-2": { "effect": "entrance_fade", "order": 2, "duration": 0.3, "trigger": "after-previous" },
+        "fehlwurf-3": { "effect": "entrance_fade", "order": 3, "duration": 0.3, "trigger": "after-previous" },
+        "fehlwurf-4": { "effect": "entrance_fade", "order": 4, "duration": 0.3, "trigger": "after-previous" },
+        "fehlwurf-5": { "effect": "entrance_fade", "order": 5, "duration": 0.3, "trigger": "after-previous" }
       }
     },
     "13_merkseite": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "12_fehlwuerfe",
-        "pairs": {
-          "merksatz": {
-            "from": "fehl-merksatz",
-            "to": "merksatz"
-          }
-        }
-      },
-      "animation": {
-        "effect": "entrance_fade",
-        "duration": 0.45
-      },
       "groups": {
-        "merksatz": {
-          "effect": "none"
-        }
+        "regel-1": { "effect": "entrance_fade", "order": 1, "duration": 0.3, "trigger": "after-previous" },
+        "regel-2": { "effect": "entrance_fade", "order": 2, "duration": 0.3, "trigger": "after-previous" },
+        "regel-3": { "effect": "entrance_fade", "order": 3, "duration": 0.3, "trigger": "after-previous" },
+        "regel-4": { "effect": "entrance_fade", "order": 4, "duration": 0.3, "trigger": "after-previous" },
+        "regel-5": { "effect": "entrance_fade", "order": 5, "duration": 0.3, "trigger": "after-previous" },
+        "closing-banner": { "effect": "entrance_fade", "order": 6, "duration": 0.35, "trigger": "after-previous" }
       }
     }
   }

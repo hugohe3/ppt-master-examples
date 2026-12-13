@@ -3,9 +3,9 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: muelltrennung_de_quick_ppt169_20260917
-> Generated: 2026-09-17
-> Color scheme: Background #FAF8F4 | Secondary_bg #FFFFFF | Primary #1C1C1A | Accent #12525C | Secondary_accent #57574F | Body_text #1C1C1A
+> Project: ppt169_muelltrennung_de_quick_ppt169_20261213
+> Generated: 2026-12-13
+> Color scheme: Background #F6F7F5 | Secondary_bg #EAECE8 | Primary #12525C | Accent #D49B1A | Secondary_accent #2A6E4E | Body_text #1A2426
 > Deck Rendering: editorial
 
 ---
@@ -14,19 +14,21 @@
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover hero field (Slide 01) - German residential bin station |
-| Page role | hero_page |
+| Purpose | Cover editorial architectural illustration of a tidy German residential courtyard waste-bin station (Slide 01) |
+| Type | scene |
+| Page role | local |
 | Text policy | none |
-| Aspect ratio | 16:9 |
+| Aspect ratio | 4:5 |
 | Image size | 2K |
+| Model | gemini-nano-banana-3 |
 | Status | Generated |
 
 **Prompt**:
 
-Magazine-style editorial illustration with sophisticated visual hierarchy and confident negative space. Elements are arranged with editorial pacing - one dominant focal area, deliberate alignment to invisible columns, generous gutters between blocks. Color is restrained and balanced. Geometric forms are simple but rendered with editorial confidence: bold blocks, refined dividers, accent rules. Flat with intentional layering, no shadows, refined thin precise rules as dividers and clean filled shapes, a very subtle paper grain at 8% opacity. Overall mood is intelligent, premium, restrained. The breathing field is a warm off-white paper tone #FAF8F4 and the ink tone #1C1C1A carries outlines and dark forms; a single restrained accent in dark petrol #12525C appears only as one thin horizontal rule low in the composition. Composition: one dominant focal group placed in the right two thirds of the canvas, with the left third left deliberately calm and empty for a text overlay. The focal group is a neat row of five upright European wheelie bins standing side by side on a paved courtyard strip against a plain low wall, drawn in clean flat editorial vector shapes, each bin with its own lid colour reading clearly from left to right: a dark anthracite grey bin, a brown bin, a yellow bin, a blue bin and a green bin; the bin bodies are simplified rounded rectangles with two small castor wheels and a simple hinged lid, no branding and no markings of any kind on them. Behind the row a calm horizontal band suggests a residential courtyard wall in a lighter neutral tone, with two simplified leafless tree forms as thin ink lines at the far right edge. A thin dark petrol rule runs horizontally beneath the bins connecting them like a baseline. Composed as a 1280x720 full-bleed hero field for hero_page use, with the left third kept calm for an SVG title overlay. NO text of any kind anywhere in the image - no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #FAF8F4) and color names are rendering guidance only - do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. The image must not depict identifiable logos, trademarks, or product likenesses.
+Magazine-style editorial architectural print illustration with sophisticated visual hierarchy, thin precise architectural line work, clean matte flat color planes, subtle paper grain at 6% opacity, and flat intentional layering without heavy drop shadows. Warm off-white paper #F6F7F5 and pale stone #EAECE8 establish a calm breathing field, deep petrol #12525C carries the primary architectural canopy and accents, slate ink #1A2426 defines crisp geometric details, and muted semantic bin tones mark the focal subjects. Three-layer residential courtyard scene: foreground on pale paved courtyard stone shows four clean German wheeled municipal waste bins aligned neatly side by side beneath a minimalist deep petrol #12525C steel-and-slat shelter — charcoal-grey bin #3F474A, earth-brown bin #6E4E2E, signal ochre-yellow bin #D49B1A, and cobalt-blue bin #1E5B88 — each with clean rectangular geometry, hinged lids, and subtle matte tonal facets; middle ground shows an orderly light-plaster German apartment courtyard facade in #F6F7F5 and #EAECE8 with clean rectilinear windows trimmed in deep petrol #12525C and a low stone garden border; background opens into calm paper-white #F6F7F5 sky framed at the upper right by graceful bottle-green #2A6E4E birch leaves. Crisp morning side light casts clean flat geometric shadows across the courtyard paving. Composed as a 1040x1300px vertical editorial illustration panel for local use. NO text of any kind anywhere in the image — no letters, numbers, words, signs, labels, stickers, recycling logos, pictograms, watermarks, or written symbols on the bins, walls, or sky. Color values (HEX codes like #12525C) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
 
 **Alt Text**:
-> Editorial illustration of five colour-coded German wheelie bins in a residential courtyard
+> Editorial architectural illustration of four color-coded German waste bins neatly arranged under a petrol-teal courtyard shelter
 
 ---
 
@@ -34,18 +36,20 @@ Magazine-style editorial illustration with sophisticated visual hierarchy and co
 
 | Attribute | Value |
 |---|---|
-| Purpose | Wertstoffhof / Sperrmuell page visual (Slide 09) |
+| Purpose | Municipal recycling yard (Wertstoffhof) editorial architectural illustration (Slide 10) |
+| Type | scene |
 | Page role | local |
 | Text policy | none |
 | Aspect ratio | 3:2 |
-| Image size | 1K |
+| Image size | 2K |
+| Model | gemini-nano-banana-3 |
 | Status | Generated |
 
 **Prompt**:
 
-Magazine-style editorial illustration with sophisticated visual hierarchy and confident negative space, editorial pacing, deliberate alignment to invisible columns, generous gutters. Color restrained and balanced. Geometric forms simple but rendered with editorial confidence: bold blocks, refined dividers, accent rules. Flat with intentional layering, no shadows, refined thin precise rules, very subtle paper grain at 8% opacity. Mood intelligent, premium, restrained. The field is warm off-white paper #FAF8F4, ink #1C1C1A carries contours and dark forms, and one muted plum accent #7A3B62 appears only as a single thin rule or one small marker, under 5% of the canvas. Composition: a calm wide scene with one dominant focal area slightly left of centre. The scene is a municipal recycling yard - three large open-top roll-off containers of different heights standing in a row on an open paved yard, each container a simple flat rectangular block form with a shallow ramp edge; beside them a small flat-roofed attendant cabin with one window, and a low barrier rail running along the front of the yard. Two simplified human figures, drawn as calm flat editorial silhouettes without facial detail, carry a flat rectangular object and a small crate toward the nearest container. A simple flat estate car with an open tailgate is parked at the left edge. The horizon is a single thin ink rule with two simplified conifer shapes behind the yard. Containers are neutral steel grey and muted olive; nothing is branded or marked. Composed as a 1200x800 local image block. NO text of any kind anywhere in the image - no letters, numbers, signs, watermarks, labels, or written symbols. Color values (HEX codes like #FAF8F4) and color names are rendering guidance only - do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. The image must not depict identifiable logos, trademarks, or product likenesses.
+Magazine-style editorial architectural print illustration with sophisticated visual hierarchy, thin precise architectural line work, clean matte flat color planes, subtle paper grain at 6% opacity, and flat intentional layering without photorealistic glare. Warm off-white paper #F6F7F5 and pale concrete #EAECE8 form the calm architectural field, deep petrol #12525C anchors the municipal steel canopy and structural posts, slate ink #1A2426 defines crisp outlines, and restrained semantic tones distinguish the sorting bays. Three-layer municipal recycling yard scene: foreground shows a clean paved access lane and tidy low curb leading up to a raised concrete drop-off ramp; middle ground displays an orderly row of large rectangular municipal roll-off containers docked cleanly below the ramp — a deep petrol #12525C steel frame shelter, a cobalt #1E5B88 wooden-furniture container holding clean geometric wooden chair and timber plank forms, a bottle-green #2A6E4E scrap-metal container, and a sheltered ochre #D49B1A electrical-goods bay with simple geometric small-appliance silhouettes — alongside one minimalist stylized flat-editorial figure carrying a small wooden stool up the ramp; background features a clean low municipal pavilion roofline in deep petrol #12525C, restrained bottle-green #2A6E4E trees, and generous calm off-white #F6F7F5 sky across the upper third. Composed as a 1120x746px horizontal editorial illustration for local use. NO text of any kind anywhere in the image — no letters, numbers, words, signs, bay numbers, container labels, license plates, watermarks, or written symbols anywhere. Color values (HEX codes like #12525C) and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image.
 
 **Alt Text**:
-> Editorial illustration of a municipal recycling yard with roll-off containers and people delivering bulky items
+> Editorial architectural illustration of an orderly German municipal recycling yard with roll-off sorting bays
 
 ---

@@ -1,57 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" lang="zh-CN"
-  font-family="Arial, Microsoft YaHei"
+<svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="1080" height="1080" viewBox="0 0 1080 1080"
+  font-family="Microsoft YaHei, Arial"
   data-pptx-master="moments_square_master" data-pptx-master-name="Moments Square"
-  data-pptx-layout="title_content" data-pptx-layout-name="Title and Content">
+  data-pptx-layout="three_row" data-pptx-layout-name="Three Row">
   <defs>
-    <marker id="trackArrow" orient="auto" markerWidth="10" markerHeight="10" refX="8" refY="5">
-      <polygon points="0,0 10,5 0,10" fill="#2A3560"/>
-    </marker>
+    <filter id="moonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feFlood flood-color="#F2C97D" flood-opacity="0.38" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
+
   <rect id="master-background" x="0" y="0" width="1080" height="1080" fill="#0B1026"
     data-pptx-layer="master" data-pptx-editable="false"/>
-  <line id="title-content-rule" x1="100" y1="340" x2="980" y2="340" stroke="#2A3560"
-    stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="title-content-title-slot" data-pptx-placeholder="title"
-    data-pptx-bounds="100 110 880 210">
-    <text id="title-content-title-carrier" data-pptx-carrier="true"
-      x="100" y="250" fill="#F3EFE2" font-size="54" font-weight="bold">月相走一圈：平均 <tspan fill="#F2C66D">29.53 天</tspan></text>
+  <rect id="three-row-one" x="100" y="380" width="880" height="148" rx="16" fill="#141B38"
+    stroke="#28335C" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="three-row-two" x="100" y="556" width="880" height="148" rx="16" fill="#1B2447"
+    stroke="#F2C97D" stroke-opacity="0.55" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="three-row-three" x="100" y="732" width="880" height="148" rx="16" fill="#141B38"
+    stroke="#28335C" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="three-row-marker-one" cx="168" cy="454" r="28" fill="#1B2447" stroke="#28335C" stroke-width="1.5"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="three-row-marker-two" cx="168" cy="630" r="28" fill="#F2C97D"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="three-row-marker-three" cx="168" cy="806" r="28" fill="#1B2447" stroke="#28335C" stroke-width="1.5"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="three-row-digit-one" x="168" y="464" text-anchor="middle" fill="#F2C97D"
+    font-size="26" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">1</text>
+  <text id="three-row-digit-two" x="168" y="640" text-anchor="middle" fill="#0B1026"
+    font-size="26" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">2</text>
+  <text id="three-row-digit-three" x="168" y="816" text-anchor="middle" fill="#F2C97D"
+    font-size="26" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">3</text>
+
+  <g id="three-row-title-slot" data-pptx-placeholder="title" data-pptx-bounds="100 110 880 210">
+    <text id="three-row-title-carrier" data-pptx-carrier="true"
+      x="100" y="204" fill="#F5F2E9" font-size="50" font-weight="700">月相一轮：朔望月 29.53 天<tspan x="100" dy="62" fill="#A6B3CF" font-size="26" font-weight="400">起点为「朔」、满月为「望」，平均周期 29.53 天</tspan></text>
   </g>
-  <g id="title-content-body-slot" data-pptx-placeholder="body" data-pptx-idx="1"
-    data-pptx-bounds="100 380 880 500">
-    <text id="title-content-body-carrier" data-pptx-carrier="true"
-      x="100" y="430" fill="#F3EFE2" font-size="30">月亮从“朔”（几乎看不见）走到“望”（最圆），<tspan x="100" dy="48">再回到“朔”，一个朔望月平均 <tspan fill="#F2C66D" font-weight="bold">29.53 天</tspan>。</tspan><tspan x="100" dy="48">所以满月最常落在农历<tspan fill="#F2C66D" font-weight="bold">十五或十六</tspan>。</tspan></text>
+  <g id="three-row-one-slot" data-pptx-placeholder="object" data-pptx-idx="1" data-pptx-bounds="220 404 736 100">
+    <text id="three-row-one-carrier" data-pptx-carrier="true"
+      x="220" y="444" fill="#F5F2E9" font-size="28" font-weight="700">从「朔」渐盈至上弦<tspan x="220" dy="40" fill="#A6B3CF" font-size="24" font-weight="400">初一合朔不可见，亮面由右渐增</tspan></text>
   </g>
-  <g id="title-content-footer-slot" data-pptx-placeholder="footer" data-pptx-idx="2"
-    data-pptx-bounds="100 940 880 56">
-    <text id="title-content-footer-carrier" data-pptx-carrier="true"
-      x="100" y="978" fill="#7C86AB" font-size="20">来源：中国科学院紫金山天文台（中国新闻网 2026-09-22）· 月相示意为整理</text>
+  <g id="three-row-two-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-bounds="220 580 736 100">
+    <text id="three-row-two-carrier" data-pptx-carrier="true"
+      x="220" y="620" fill="#F2C97D" font-size="28" font-weight="700">过半周期迎「望」满月<tspan x="220" dy="40" fill="#F5F2E9" font-size="24" font-weight="400">半周期约 14.77 天，多落十五或十六</tspan></text>
   </g>
-  <g id="phase-row-waxing" data-pptx-bounds="100 624 432 112">
-    <line x1="110" y1="680" x2="530" y2="680" stroke="#2A3560" stroke-width="2"/>
-    <image href="../images/phase_new.png" x="112" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
-    <image href="../images/phase_wax_crescent.png" x="222" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
-    <image href="../images/phase_first_quarter.png" x="332" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
-    <image href="../images/phase_wax_gibbous.png" x="442" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
+  <g id="three-row-three-slot" data-pptx-placeholder="object" data-pptx-idx="3" data-pptx-bounds="220 756 736 100">
+    <text id="three-row-three-carrier" data-pptx-carrier="true"
+      x="220" y="796" fill="#F5F2E9" font-size="28" font-weight="700">「望」后渐亏回落残月<tspan x="220" dy="40" fill="#A6B3CF" font-size="24" font-weight="400">满月后亮面收窄，再迎下一轮合朔</tspan></text>
   </g>
-  <g id="moon-hero" data-pptx-bounds="536 620 120 120">
-    <image href="../images/phase_full.png" x="536" y="620" width="120" height="120"
-      preserveAspectRatio="xMidYMid meet"/>
+  <g id="three-row-footer-slot" data-pptx-placeholder="footer" data-pptx-idx="4" data-pptx-bounds="100 940 880 56">
+    <text id="three-row-footer-carrier" data-pptx-carrier="true"
+      x="100" y="978" fill="#7D8EB3" font-size="22">来源：中国科学院紫金山天文台（2026-09-22）  |  3/8</text>
   </g>
-  <g id="phase-row-waning" data-pptx-bounds="660 624 320 112">
-    <line x1="662" y1="680" x2="976" y2="680" stroke="#2A3560" stroke-width="2" marker-end="url(#trackArrow)"/>
-    <image href="../images/phase_wan_gibbous.png" x="662" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
-    <image href="../images/phase_last_quarter.png" x="772" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
-    <image href="../images/phase_wan_crescent.png" x="882" y="637" width="86" height="86" preserveAspectRatio="xMidYMid meet"/>
+
+  <g id="lunar-beacon" data-pptx-bounds="852 134 128 128">
+    <circle cx="916" cy="198" r="60" fill="none" stroke="#28335C" stroke-width="1.5"/>
+    <circle cx="916" cy="198" r="50" fill="none" stroke="#F2C97D" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <image href="../images/phase_full.png" x="872" y="154" width="88" height="88" preserveAspectRatio="xMidYMid meet" filter="url(#moonGlow)"/>
+    <circle cx="916" cy="138" r="2.5" fill="#F2C97D"/>
+    <circle cx="976" cy="198" r="2.5" fill="#F2C97D"/>
+    <circle cx="916" cy="258" r="2.5" fill="#F2C97D"/>
+    <circle cx="856" cy="198" r="2.5" fill="#F2C97D"/>
   </g>
-  <g id="phase-labels" data-pptx-bounds="100 762 880 80" font-size="26" text-anchor="middle" fill="#A9B3D1">
-    <text x="155" y="796">朔</text>
-    <text x="375" y="796">上弦</text>
-    <text x="596" y="796" fill="#F2C66D" font-weight="bold">望</text>
-    <text x="815" y="796">下弦</text>
-    <text x="540" y="834" fill="#7C86AB" font-size="20">从左到右：一个朔望月里月相的变化（示意）</text>
+
+  <g id="phases-waxing" data-pptx-bounds="656 392 308 124">
+    <image href="../images/phase_new.png" x="668" y="396" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/phase_wax_crescent.png" x="770" y="396" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/phase_first_quarter.png" x="872" y="396" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <g text-anchor="middle" fill="#A6B3CF" font-size="18">
+      <text x="706" y="502">朔 · 新月</text>
+      <text x="808" y="502">蛾眉月</text>
+      <text x="910" y="502">上弦月</text>
+    </g>
   </g>
-  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="880 1016 100 36">
-    <text x="980" y="1042" text-anchor="end" fill="#7C86AB" font-size="20">3 / 8</text>
+
+  <g id="phases-full" data-pptx-bounds="714 568 250 124">
+    <image href="../images/phase_wax_gibbous.png" x="738" y="572" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <circle cx="894" cy="610" r="44" fill="none" stroke="#F2C97D" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <image href="../images/phase_full.png" x="854" y="570" width="80" height="80" preserveAspectRatio="xMidYMid meet" filter="url(#moonGlow)"/>
+    <g text-anchor="middle" font-size="18">
+      <text x="776" y="678" fill="#A6B3CF">盈凸月</text>
+      <text x="894" y="678" fill="#F2C97D" font-weight="700">望 · 满月</text>
+    </g>
+  </g>
+
+  <g id="phases-waning" data-pptx-bounds="656 744 308 124">
+    <image href="../images/phase_wan_gibbous.png" x="668" y="748" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/phase_last_quarter.png" x="770" y="748" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/phase_wan_crescent.png" x="872" y="748" width="76" height="76" preserveAspectRatio="xMidYMid meet"/>
+    <g text-anchor="middle" fill="#A6B3CF" font-size="18">
+      <text x="706" y="854">亏凸月</text>
+      <text x="808" y="854">下弦月</text>
+      <text x="910" y="854">残月</text>
+    </g>
   </g>
 </svg>

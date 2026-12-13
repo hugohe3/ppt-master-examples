@@ -1,44 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" lang="zh-CN"
-  font-family="Arial, Microsoft YaHei"
+<svg xmlns="http://www.w3.org/2000/svg" lang="zh-CN" width="1080" height="1080" viewBox="0 0 1080 1080"
+  font-family="Microsoft YaHei, Arial"
   data-pptx-master="moments_square_master" data-pptx-master-name="Moments Square"
-  data-pptx-layout="image_center" data-pptx-layout-name="Centered Image">
+  data-pptx-layout="image_full" data-pptx-layout-name="Full-Bleed Image">
+  <defs>
+    <linearGradient id="leftScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1026" stop-opacity="0.88"/>
+      <stop offset="68%" stop-color="#0B1026" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#0B1026" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bandTopRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F2C97D" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#28335C" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#28335C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
   <rect id="master-background" x="0" y="0" width="1080" height="1080" fill="#0B1026"
     data-pptx-layer="master" data-pptx-editable="false"/>
-  <rect id="image-center-panel" x="290" y="330" width="500" height="500" rx="24" fill="#151C3A"
-    stroke="#2A3560" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="image-center-title-slot" data-pptx-placeholder="title"
-    data-pptx-bounds="100 110 880 180">
-    <text id="image-center-title-carrier" data-pptx-carrier="true"
-      x="540" y="226" text-anchor="middle" fill="#F3EFE2"
-      font-size="54" font-weight="bold">今年是超级月亮吗？<tspan fill="#F2C66D">不是</tspan></text>
-  </g>
-  <g id="image-center-picture-slot" data-pptx-placeholder="picture" data-pptx-idx="1"
-    data-pptx-bounds="290 330 500 500">
-    <image id="image-center-picture-carrier" data-pptx-carrier="true"
-      x="290" y="330" width="500" height="500" preserveAspectRatio="xMidYMid meet"
+  <rect id="image-full-caption-band" x="0" y="820" width="1080" height="260" fill="#141B38"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="image-full-picture-slot" data-pptx-placeholder="picture" data-pptx-idx="1" data-pptx-bounds="0 0 1080 820">
+    <image id="image-full-picture-carrier" data-pptx-carrier="true"
+      x="0" y="0" width="1080" height="820" preserveAspectRatio="xMidYMid slice"
       href="../images/fullmoon_disc.jpg"/>
   </g>
-  <g id="image-center-caption-slot" data-pptx-placeholder="body" data-pptx-idx="2"
-    data-pptx-bounds="140 870 800 70">
-    <text id="image-center-caption-carrier" data-pptx-carrier="true"
-      x="540" y="916" text-anchor="middle" fill="#F3EFE2"
-      font-size="26">NASA：满月时离地球够近（近地点 90% 以内）才叫超级月亮</text>
+
+  <g id="supermoon-scrim" data-pptx-role="decoration" data-pptx-bounds="0 0 1080 822">
+    <rect x="0" y="0" width="600" height="820" fill="url(#leftScrim)"/>
+    <rect x="0" y="820" width="1080" height="2" fill="url(#bandTopRule)"/>
   </g>
-  <g id="size-note" data-pptx-bounds="40 420 240 300" font-size="26" fill="#A9B3D1">
-    <text x="48" y="460">超级月亮<tspan x="48" dy="38">看起来最多比</tspan><tspan x="48" dy="38">“微月”</tspan></text>
-    <text x="48" y="588" fill="#F2C66D" font-size="34" font-weight="bold">大 14%<tspan x="48" dy="46">亮 30%</tspan></text>
-    <text x="48" y="672" font-size="20" fill="#7C86AB">微月：一年中<tspan x="48" dy="26">最暗的满月</tspan></text>
+
+  <g id="image-full-title-slot" data-pptx-placeholder="title" data-pptx-bounds="100 860 880 80">
+    <text id="image-full-title-carrier" data-pptx-carrier="true"
+      x="100" y="918" fill="#F5F2E9" font-size="44" font-weight="700">今年不是超级月亮</text>
   </g>
-  <g id="date-note" data-pptx-bounds="800 420 240 300" font-size="26" fill="#A9B3D1">
-    <text x="812" y="460">2026 年的<tspan x="812" dy="38">超级月亮在</tspan></text>
-    <text x="812" y="588" fill="#F3EFE2" font-size="34" font-weight="bold">11月24日<tspan x="812" dy="46">12月24日</tspan></text>
-    <text x="812" y="672" font-size="20" fill="#7C86AB">世界时（UTC）<tspan x="812" dy="26">9 月不在其中</tspan></text>
+  <g id="image-full-caption-slot" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="100 950 880 70">
+    <text id="image-full-caption-carrier" data-pptx-carrier="true"
+      x="100" y="996" fill="#A6B3CF" font-size="22">9 月满月未入列 · 来源：NASA Science（2026-02-12）  |  7/8</text>
   </g>
-  <g id="source-note" data-pptx-bounds="140 960 800 40">
-    <text x="540" y="988" text-anchor="middle" fill="#7C86AB" font-size="20">来源：NASA Science《Supermoons》（页面日期 2026-02-12）· 月亮图为 AI 示意</text>
+
+  <g id="supermoon-kicker" data-pptx-bounds="64 76 416 144">
+    <use data-icon="tabler-outline/telescope" x="64" y="84" width="32" height="32" fill="#F2C97D" stroke-width="2"/>
+    <text x="108" y="110" fill="#F2C97D" font-size="24" font-weight="700">NASA 口径澄清</text>
+    <text x="64" y="160" fill="#F5F2E9" font-size="24">非正式天文术语，通常指<tspan x="64" dy="38">距近地点 <tspan fill="#F2C97D" font-weight="700">90% 以内</tspan>发生的满月</tspan></text>
   </g>
-  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="880 1016 100 36">
-    <text x="980" y="1042" text-anchor="end" fill="#7C86AB" font-size="20">7 / 8</text>
+
+  <g id="supermoon-metrics" data-pptx-bounds="64 248 396 224">
+    <g id="p07-metric-plaque" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="64 248 396 224" fill="#141B38" stroke="#F2C97D" fill-opacity="0.92" stroke-width="1.5">
+      <path d="M 64 248 L 422.67 248 L 460 285.33 L 460 472 L 460 472 L 101.33 472 L 64 434.67 L 64 248 Z"/>
+    </g>
+    <text x="96" y="298" fill="#A6B3CF" font-size="22">最近满月 vs 最暗「微月」</text>
+    <g font-size="48" font-weight="700" fill="#F2C97D">
+      <text x="96" y="378">+14%</text>
+      <text x="284" y="378">+30%</text>
+    </g>
+    <line x1="258" y1="326" x2="258" y2="434" stroke="#28335C" stroke-width="1.5"/>
+    <g font-size="22" fill="#F5F2E9">
+      <text x="96" y="424">看起来更大</text>
+      <text x="284" y="424">看起来更亮</text>
+    </g>
+  </g>
+
+  <g id="supermoon-2026-dates" data-pptx-bounds="64 504 396 204">
+    <g id="p07-dates-plaque" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="64 504 396 204" fill="#141B38" stroke="#28335C" fill-opacity="0.92" stroke-width="1.5">
+      <path d="M 64 504 L 426 504 L 460 538 L 460 708 L 64 708 Z"/>
+    </g>
+    <use data-icon="tabler-outline/calendar-event" x="94" y="534" width="28" height="28" fill="#F2C97D" stroke-width="2"/>
+    <text x="134" y="558" fill="#A6B3CF" font-size="22" font-weight="700">2026 后续超级月亮（UTC）</text>
+    <text x="94" y="622" fill="#F5F2E9" font-size="28" font-weight="700">11月24日 · 12月24日</text>
+    <text x="94" y="672" fill="#F2C97D" font-size="22">9 月中秋满月不在此列</text>
   </g>
 </svg>
