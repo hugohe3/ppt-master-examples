@@ -619,7 +619,7 @@
                 emptySubheading: '请先添加示例配置',
                 loadErrTitle: '无法加载示例列表',
                 loadErrDesc: '请通过本地 Web 服务打开，或检查 examples/examples.json。',
-                backToGallery: '返回全部示例',
+                backToGallery: '返回画廊',
                 slideIndex: '页面索引',
                 currentSlide: '当前页',
                 overview: '全页总览',
@@ -640,6 +640,8 @@
         };
 
         // State
+        const galleryFilter = new URLSearchParams(window.location.search).get('filter');
+        const filteredGallery = galleryFilter === 'benchmark' || galleryFilter === 'deepseek-flash';
         let collections = [];
         let benchmarksMeta = {};
         let currentCollection = null;
@@ -732,8 +734,8 @@
 
                 // Check URL for collection parameter
                 const urlParams = new URLSearchParams(window.location.search);
-                if (urlParams.get('filter') === 'deepseek-flash') {
-                    document.getElementById('galleryLink').href = 'index.html?filter=deepseek-flash';
+                if (filteredGallery) {
+                    document.getElementById('galleryLink').href = `index.html?filter=${galleryFilter}`;
                 }
                 const collectionId = urlParams.get('project');
                 if (collectionId) {
@@ -987,8 +989,10 @@
 
             // Update URL
             const url = new URL(window.location);
-            url.searchParams.set('project', collection.id);
-            window.history.pushState({}, '', url);
+            if (url.searchParams.get('project') !== collection.id) {
+                url.searchParams.set('project', collection.id);
+                window.history.pushState({}, '', url);
+            }
 
             // Update UI
             document.getElementById('libraryView').classList.add('hidden');
@@ -1034,6 +1038,10 @@
 
         // Back to library
         function backToLibrary() {
+            if (filteredGallery) {
+                document.getElementById('galleryLink').click();
+                return;
+            }
             currentCollection = null;
 
             const url = new URL(window.location);

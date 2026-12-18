@@ -1151,6 +1151,14 @@
             panel.classList.remove('hidden');
         }
 
+        function benchmarkBadge(run, t) {
+            const details = [run.version, run.runtime, run.durationText];
+            if (run.credits != null) {
+                details.push(`${run.credits.toFixed(2)} cr (${t.periods[run.period]})`);
+            }
+            return `<span class="run-badge">${escapeHtml(details.join(' · '))}</span>`;
+        }
+
         // Render projects
         function renderProjects(filter = 'all') {
             const t = I18N[currentLang];
@@ -1166,7 +1174,7 @@
                 const card = document.createElement('a');
                 card.className = meta ? 'showcase-link' : 'project-card';
                 card.href = `viewer.html?project=${encodeURIComponent(project.id)}`;
-                if (filter === 'deepseek-flash') card.href += '&filter=deepseek-flash';
+                if (filter === 'deepseek-flash' || filter === 'benchmark') card.href += `&filter=${filter}`;
 
                 const tags = project.tags || [];
                 const pages = project.slides?.length || 0;
@@ -1201,6 +1209,7 @@
                             <span>${escapeHtml(project.styleName)}</span>
                         </div>
                         ${meta ? `<span class="run-badge">${escapeHtml(meta.platform)} · ${escapeHtml(meta.model)} · ${meta.credits.toFixed(2)} ${t.credits} (${t.periods[meta.period]})</span>` : ''}
+                        ${filter === 'benchmark' && project.benchmarkMeta ? benchmarkBadge(project.benchmarkMeta, t) : ''}
                         <p class="card-desc">${escapeHtml(projectDescription(project))}</p>
                         <div class="card-tags">
                             <span class="tag category-tag">${escapeHtml(meta ? t.filters[project.style] : project.styleName)}</span>

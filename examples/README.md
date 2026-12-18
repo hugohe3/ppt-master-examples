@@ -4,7 +4,7 @@
 
 > Example artifacts are frozen snapshots of the workflow and capability boundary that generated them. Their `design_spec.md` and `spec_lock.md` files may retain rules that were later relaxed; they are historical evidence, not current SVG authoring authority. Use [`shared-standards.md`](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/references/shared-standards.md) for current required, forbidden, and conditional rules.
 
-**[Browse all examples online](https://hugohe3.github.io/ppt-master-examples/)** — the canonical catalog, powered by [`examples.json`](./examples.json). The JSON file is the source of truth for project metadata, generation dates, tags, and slide listings; this README only documents folder structure.
+**[Browse all 85 decks and 1,150 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 75 decks with 975 slides. The other 10 decks and 175 slides live in [`benchmarks/`](../benchmarks/).
 
 `projects[].generatedAt` records the date when the final PPTX export was generated, using the ISO `YYYY-MM-DD` format. It is distinct from the repository import date and the catalog-level `updated` date.
 
@@ -27,6 +27,23 @@ Each example follows this layout:
 ```
 
 The [DeepSeek-Flash Showcase](https://hugohe3.github.io/ppt-master-examples/?filter=deepseek-flash) includes both a standard shape-based PPTX and the original `_native_charts_tables.pptx` with embedded Excel data. Each deck includes its unmodified brief in `sources/source.md` and its prompt in `sources/prompt.txt`. Only the local path to the brief has changed. The catalog records each run in `deepseekMeta` and summarizes all ten in `showcases.deepseek_flash`. The `showcase` field is independent of the topic in `style`.
+
+## [Pritzker 2026 model benchmark](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)
+
+The collection has nine Default runs and one Quick run. The eight Default decks added on 2026-12-18 used PPT Master **v7.3.0**. Each of their 147 slides has speaker notes. Follow a model link to inspect the files.
+
+| Model (effort) | Runtime | Slides | Time | Peak credits | Charts | Tables | Shapes | Morph | Images |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Claude Sonnet 5.5 (high)](../benchmarks/ppt169_pritzker_2026_claude_sonnet55/) | Antigravity CLI | 21 | 28m34s | — | 2 | 0 | 70 | 1 | 64 |
+| [GPT-6.3-Astra (max)](../benchmarks/ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | 16 | 22m13s | — | 0 | 1 | 7 | 2 | 26 |
+| [GPT-6.2-Sol (max)](../benchmarks/ppt169_pritzker_2026_gpt62_sol/) | Codex CLI | 14 | 24m33s | — | 0 | 1 | 17 | 1 | 26 |
+| [DeepSeek-Flash (max)](../benchmarks/ppt169_pritzker_2026_deepseek_flash/) | Qoder CLI | 24 | 22m41s | 58.67 | 0 | 1 | 11 | 0 | 25 |
+| [Kimi-K3.1-Pro (max)](../benchmarks/ppt169_pritzker_2026_kimi_k31_pro/) | Qoder CLI | 20 | 55m34s | 514.14 | 0 | 1 | 45 | 3 | 55 |
+| [Qwen4-Max (xhigh)](../benchmarks/ppt169_pritzker_2026_qwen4_max/) | Qoder CLI | 13 | 31m29s | 150.42 | 0 | 1 | 0 | 0 | 25 |
+| [MiniMax-M4 (max)](../benchmarks/ppt169_pritzker_2026_minimax_m4/) | Qoder CLI | 18 | 39m53s | 210.78 | 0 | 0 | 0 | 0 | 31 |
+| [GLM-5.4 (max)](../benchmarks/ppt169_pritzker_2026_glm54/) | Qoder CLI | 21 | 46m49s | 971.16 | 0 | 0 | 0 | 0 | 24 |
+
+`benchmarkMeta` records the runtime, duration, peak Qoder credits where applicable, native Excel charts, native tables, non-rectangular native shapes, Morph slides, embedded image files and notes. These runs each have a single original export in `pptx`. The separate `pptxNative` field points to a second download only when both variants exist.
 
 ## Preview locally
 

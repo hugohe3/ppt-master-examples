@@ -1,6 +1,6 @@
 # Model Benchmarks（多模型评测对比）
 
-本目录专门用于存放不同 AI 模型在 **PPT Master** 下同题生成的评测对比 PPT，并在在线示例站的 **「模型评测 / Model Benchmarks」** 分类中集中展示。
+[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **85 套、1,150 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题作品 **10 套、175 页**，其中 Default 跨模型对比 9 套、162 页，Quick 对照 1 套、13 页。
 
 ## 基准题与标准提示词（`pritzker_2026`）
 
@@ -23,7 +23,24 @@
 
 > 命中 `quick-generate` 无交互直出运行时，测单线快速生成与无锁质检质量。
 
-## 当前收录样本
+## v7.3.0 新增的 8 套 Default 作品
+
+2026-12-18 的 8 次运行共生成 **147 页**，每页均附讲稿。点击模型名可查看项目目录，下载原始 PPTX 或查阅逐页 SVG。
+
+| 模型（档位） | 运行时 | 页数 | 用时 | 高峰积分 | 原生图表 | 原生表格 | 非矩形形状 | Morph 页 | 媒体图 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Claude Sonnet 5.5 (high)](./ppt169_pritzker_2026_claude_sonnet55/) | Antigravity CLI | 21 | 28m34s | — | 2 | 0 | 70 | 1 | 64 |
+| [GPT-6.3-Astra (max)](./ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | 16 | 22m13s | — | 0 | 1 | 7 | 2 | 26 |
+| [GPT-6.2-Sol (max)](./ppt169_pritzker_2026_gpt62_sol/) | Codex CLI | 14 | 24m33s | — | 0 | 1 | 17 | 1 | 26 |
+| [DeepSeek-Flash (max)](./ppt169_pritzker_2026_deepseek_flash/) | Qoder CLI | 24 | 22m41s | 58.67 | 0 | 1 | 11 | 0 | 25 |
+| [Kimi-K3.1-Pro (max)](./ppt169_pritzker_2026_kimi_k31_pro/) | Qoder CLI | 20 | 55m34s | 514.14 | 0 | 1 | 45 | 3 | 55 |
+| [Qwen4-Max (xhigh)](./ppt169_pritzker_2026_qwen4_max/) | Qoder CLI | 13 | 31m29s | 150.42 | 0 | 1 | 0 | 0 | 25 |
+| [MiniMax-M4 (max)](./ppt169_pritzker_2026_minimax_m4/) | Qoder CLI | 18 | 39m53s | 210.78 | 0 | 0 | 0 | 0 | 31 |
+| [GLM-5.4 (max)](./ppt169_pritzker_2026_glm54/) | Qoder CLI | 21 | 46m49s | 971.16 | 0 | 0 | 0 | 0 | 24 |
+
+高峰积分为 Qoder credits，保留两位小数，其他运行时用「—」表示。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计。非矩形形状按本轮原生预设形状口径计数，Morph 按使用该转场的页数统计。媒体图按 PPTX 中的图片文件计数，同一图片的多次引用只计一次。
+
+## 已有的 2 套对照作品
 
 | 目录 | 赛道 | 模型 / 运行时 | 页数 | 日期 |
 |---|---|---|---|---|
@@ -38,21 +55,21 @@
   - `svg_final/` — 在线画廊渲染用的自包含页面（图片已内嵌）；
   - `exports/` — 导出的可编辑 `.pptx`（供下载核验）；
   - `benchmarks/_thumbs/<project_id>.webp` — 首页封面缩略图；
-- **建议保留（轻量纯文本，合计通常 < 400 KB）**：
-  - `README.md`、`design_spec.md`、`spec_lock.md`、`animations.json`、`notes/`、`svg_output/`（便于复查策略、讲稿、动效和 SVG 代码）；
+- **本轮随附的创作材料**：
+  - `README.md`、`design_spec.md`、`spec_lock.md`、`animations.json`、`notes/`、`svg_output/` 与 `analysis/image_analysis.csv`，可复查设计、讲稿、动效与页面源文件。
+  - `images/` 保留源 SVG 引用的压缩图片、衍生图所需底图与来源记录，`icons/` 按设计规格随附。在线预览使用自包含的 `svg_final/`，旧样本维持原有目录结构。
 - **无需入库（禁止重复存储大文件）**：
   - `sources/`（所有模型共享同一源链接，已在本文与 `examples.json` 的 `sourceUrl` 登记）；
-  - `images/`（图片已内嵌于 `svg_final/` 与 `exports/*.pptx`，在线预览不读取 `images/`）；
-  - `validation/`、`backup/`、`.preview/` 等临时工作目录。
+  - 预览 PNG、PDF、历史导出、运行日志及 `validation/`、`backup/`、`.preview/` 等临时工作目录。
 
 ## 新增模型评测入库步骤
 
 1. 在全新干净会话中发送 `prompt_default.txt` 或 `prompt_quick.txt`，全程零人工干预跑完；
-2. 按上方轻量化规范清理 `sources/`、`images/`、`validation/`、`backup/` 后，将项目目录放入 `benchmarks/<project_id>/`（并把封面缩略图放到 `benchmarks/_thumbs/<project_id>.webp`）；
+2. 按上方清单将成品复制到 `benchmarks/<project_id>/`，检查源 SVG 图片相对路径，并将 640×360 封面放到 `benchmarks/_thumbs/<project_id>.webp`。
 3. 在 `examples/examples.json` 的 `projects` 数组中新增条目，设置：
    - `"style": "benchmark"`
    - `"root": "benchmarks"`
    - `"benchmarkCase": "pritzker_2026"`
    - `"benchmarkRoute": "default"` 或 `"quick"`
-   - `"pptx"` 指向 `benchmarks/<project_id>/exports/<file>.pptx`
-   - 在 `tags` 和描述中标明模型名称、推理档位与日期。
+   - 单版导出用 `pptx` 指向 `benchmarks/<project_id>/exports/<project_id>.pptx`。若另有独立的原生图表表格版，用 `pptxNative` 指向 `<project_id>_native_charts_tables.pptx`。
+   - 标题与中英文简介写明模型、推理档位与视觉特点，`benchmarkMeta` 记录运行时、版本、耗时、积分及成品对象统计。按最终 SVG 页序填写 `slides`，同步更新 `generatedAt`、索引日期与全站统计。

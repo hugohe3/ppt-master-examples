@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "defaults": {
+    "animation": {"effect": "none", "duration": 0.52, "trigger": "after-previous"}
+  },
+  "slides": {
+    "01_从河岸到庭院": {
+      "groups": {
+        "cover-title": {"effect": "entrance_fade", "order": 1, "duration": 0.62},
+        "cover-lead": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.32}
+      }
+    },
+    "03_把园林的路引上屋顶": {
+      "groups": {
+        "riverside": {"effect": "entrance_fade", "order": 1},
+        "walk": {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 2, "trigger": "with-previous", "duration": 1.05},
+        "passage": {"effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.32},
+        "terrace": {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "delay": 0.64},
+        "garden-reading": {"effect": "entrance_fade", "order": 5}
+      }
+    },
+    "04_从展厅望向苏州河": {
+      "groups": {
+        "petal-study": {"effect": "entrance_fade", "order": 1, "duration": 0.56},
+        "view-out": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.3}
+      }
+    },
+    "05_看台的弧线延伸到街边": {
+      "groups": {
+        "arena-reading": {"effect": "entrance_fade", "order": 1}
+      }
+    },
+    "06_三道金属环之间的光": {
+      "transition": {"effect": "morph", "duration": 0.8, "effect_options": {"morph_by": "object"}},
+      "morph": {"from": "05_看台的弧线延伸到街边", "pairs": {"milan-street": {"from": "arena-approach", "to": "arena-scale"}}},
+      "groups": {
+        "glass-detail": {"effect": "entrance_fade", "order": 1, "delay": 0.1}
+      }
+    },
+    "07_顺着斜索找到桥塔": {
+      "groups": {
+        "bridge-cables": {"effect": "entrance_fade", "order": 1, "duration": 0.55},
+        "asymmetry": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.3}
+      }
+    },
+    "08_夕阳穿过斜索": {
+      "transition": {"effect": "fade", "duration": 0.7},
+      "groups": {
+        "rhythm-reading": {"effect": "entrance_fade", "order": 1, "duration": 0.6, "delay": 0.1}
+      }
+    },
+    "09_一座美术馆两种轮廓": {
+      "groups": {
+        "combined-street": {"effect": "entrance_fade", "order": 1, "duration": 0.6},
+        "new-caption": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "duration": 0.6}
+      }
+    },
+    "10_从模型的接缝走进新翼": {
+      "transition": {"effect": "morph", "duration": 0.78, "effect_options": {"morph_by": "object"}},
+      "morph": {"from": "09_一座美术馆两种轮廓", "pairs": {"museum-extension": {"from": "combined-street", "to": "reference-street"}}},
+      "groups": {
+        "new-wing-facts": {"effect": "entrance_fade", "order": 1, "delay": 0.08}
+      }
+    },
+    "11_展厅横跨威尔希尔大道": {
+      "groups": {
+        "gallery-locator": {"effect": "entrance_fade", "order": 1},
+        "ground": {"effect": "entrance_fade", "order": 2, "delay": 0.16},
+        "raised-floor": {"effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.3}
+      }
+    },
+    "12_走到窗边城市又出现了": {
+      "transition": {"effect": "fade", "duration": 0.65},
+      "groups": {
+        "gallery-interpretation": {"effect": "entrance_fade", "order": 1},
+        "curation": {"effect": "entrance_fade", "order": 2}
+      }
+    },
+    "13_沙漠里的金属表面": {
+      "groups": {
+        "solar-control": {"effect": "entrance_fade", "order": 1}
+      }
+    },
+    "14_土砖墙让风穿过庭院": {
+      "groups": {
+        "airflow": {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 1, "duration": 0.62},
+        "climate-reading": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.33},
+        "courtyard-reading": {"effect": "entrance_fade", "order": 3}
+      }
+    },
+    "15_哪里让人愿意坐下来": {
+      "transition": {"effect": "fade", "duration": 0.7},
+      "groups": {
+        "gathering": {"effect": "entrance_fade", "order": 1, "duration": 0.6, "delay": 0.1}
+      }
+    }
+  }
+}
