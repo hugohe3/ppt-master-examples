@@ -17,12 +17,16 @@ Each example follows this layout:
 ├── design_spec.md       # Design specification (human-readable)
 ├── spec_lock.md         # Machine-readable execution contract
 ├── images/              # Image assets
+├── icons/               # Local icons when used
+├── animations.json      # Object animations and slide transitions
+├── exports/             # PowerPoint downloads
+├── sources/             # Source materials when included
 ├── notes/               # Speaker notes per page
 ├── svg_output/          # Original SVGs (with placeholders)
 └── svg_final/           # Self-contained preview SVGs (icons + images embedded)
 ```
 
-> Examples deliberately omit `sources/` (original PDFs / DOCX) and `exports/` (PPTX output) to keep repo size small. Real projects under `projects/` will have both.
+The [DeepSeek-Flash Showcase](https://hugohe3.github.io/ppt-master-examples/?filter=deepseek-flash) includes both a standard shape-based PPTX and the original `_native_charts_tables.pptx` with embedded Excel data. Each deck includes its unmodified brief in `sources/source.md` and its prompt in `sources/prompt.txt`. Only the local path to the brief has changed. The catalog records each run in `deepseekMeta` and summarizes all ten in `showcases.deepseek_flash`. The `showcase` field is independent of the topic in `style`.
 
 ## Preview locally
 

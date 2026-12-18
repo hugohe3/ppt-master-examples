@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Microsoft YaHei" font-size="22" data-pptx-page-role="content">
+  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F2F1EB" />
+
+  <g id="page-head" data-pptx-bounds="64 48 1152 84">
+    <text x="64" y="64" font-size="13" font-weight="bold" letter-spacing="1.8" fill="#B83A18">§ 06 · 推理成本</text>
+    <text x="1216" y="64" font-family="Consolas, Microsoft YaHei" font-size="12" letter-spacing="1.4" fill="#5C696C" text-anchor="end">INFERENCE COST MIX / PREFILL × DECODE × KV CACHE × SANDBOX</text>
+    <text x="64" y="114" font-size="40" font-weight="bold" fill="#111A1F">推理成本结构：Decode 占 46%，是最大降本区</text>
+  </g>
+  <rect id="head-rule" data-pptx-role="decoration" x="64" y="134" width="1152" height="1" fill="#C9C6BA" />
+
+  <g id="cost-lead" data-pptx-bounds="64 144 1152 34">
+    <text x="64" y="166" font-size="20" fill="#1D2A2F">线上高并发推理服务的四项核心成本（按阶段占比，合计 100%）与各自对应的降本杠杆。</text>
+  </g>
+
+  <g id="inference-cost-mix" data-pptx-bounds="64 198 620 392" font-size="14" fill="#111A1F" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" data-pptx-fallback-sha256="71806174203b0026d1dee6f76c5983a00d510d7613941f507829fd88a31d87ca"><metadata type="application/json">{"style":{"colors":["#111A1F"],"font_family":"Microsoft YaHei","axis_font_size":14,"axis_title_font_size":14,"legend_font_size":14},"categories":["Decode 自回归生成","Prefill 首字计算","KV Cache 显存换入换出","沙箱与网络调度"],"plot_area":{"x":285.96,"y":210.6,"width":354.74,"height":347.9},"axes":{"category":{"label_position":"low","color":"#111A1F"},"value":{"minimum":0.0,"maximum":50.0,"major_unit":10.0,"number_format":"0\"%\"","label_position":"high","major_gridlines":false,"color":"#5C696C","cross_between":"between"}},"type":"bar","grouping":"clustered","gap_width":80,"overlap":-12,"series":[{"name":"阶段成本占比","values":[46,28,18,8]}],"data_labels":{"show_value":true,"number_format":"0\"%\"","position":"outside_end","font_size":14,"color":"#111A1F","bold":true},"x":64,"y":198,"width":620,"height":392,"name":"inference-cost-mix"}</metadata><g id="inference-cost-mix-chartArea"><!-- chart-plot-area: object=inference-cost-mix x=285.96 y=210.6 width=354.74 height=347.9 --><g id="inference-cost-mix-value-axis"><text x="285.96" y="580.9" text-anchor="middle" fill="#5C696C">0%</text><line x1="285.96" x2="285.96" y1="210.6" y2="558.5" stroke="#5C696C" stroke-width="1.35" /><text x="356.91" y="580.9" text-anchor="middle" fill="#5C696C">10%</text><text x="427.86" y="580.9" text-anchor="middle" fill="#5C696C">20%</text><text x="498.8" y="580.9" text-anchor="middle" fill="#5C696C">30%</text><text x="569.75" y="580.9" text-anchor="middle" fill="#5C696C">40%</text><text x="640.7" y="580.9" text-anchor="middle" fill="#5C696C">50%</text></g><g id="inference-cost-mix-grid" /><g id="inference-cost-mix-categories"><text x="64" y="257.59">Decode 自回归生成</text><text x="64" y="344.56">Prefill 首字计算</text><text x="64" y="431.54">KV Cache 显存换入换出</text><text x="64" y="518.51">沙箱与网络调度</text></g><g id="inference-cost-mix-bars"><rect x="285.96" y="229.93" width="326.36" height="48.32" /><rect x="285.96" y="316.9" width="198.65" height="48.32" /><rect x="285.96" y="403.88" width="127.7" height="48.32" /><rect x="285.96" y="490.85" width="56.76" height="48.32" /><text x="619.32" y="257.59" font-weight="bold">46%</text><text x="491.61" y="344.56" font-weight="bold">28%</text><text x="420.67" y="431.54" font-weight="bold">18%</text><text x="349.72" y="518.51" font-weight="bold">8%</text></g></g></g>
+
+  <g id="cost-levers" data-pptx-bounds="720 196 496 400">
+    <rect x="720" y="196" width="496" height="2" fill="#111A1F" />
+    <text x="720" y="220" font-family="Consolas, Microsoft YaHei" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#5C696C">COST LEVERS / 四项成本的降本杠杆</text>
+
+    <rect x="720" y="234" width="496" height="90" fill="#FBEFE9" />
+    <rect x="720" y="234" width="4" height="90" fill="#E4572E" />
+    <text x="738" y="282" font-family="Consolas, Microsoft YaHei" font-size="34" font-weight="bold" fill="#E4572E">46%</text>
+    <text x="738" y="302" font-size="12" font-weight="bold" fill="#B83A18">最大降本区</text>
+    <text x="842" y="260" font-size="17" font-weight="bold" fill="#111A1F">Decode 自回归逐字生成</text>
+    <text x="842" y="282" font-size="14" fill="#5C4035">受限于显存带宽</text>
+    <text x="842" y="308" font-size="14" font-weight="bold" fill="#B83A18">降本杠杆：FP8 量化 + 投机采样</text>
+    <line x1="720" y1="324" x2="1216" y2="324" stroke="#C9C6BA" stroke-width="1" />
+
+    <text x="738" y="374" font-family="Consolas, Microsoft YaHei" font-size="34" font-weight="bold" fill="#111A1F">28%</text>
+    <text x="738" y="392" font-size="12" fill="#4F5D60">首字计算</text>
+    <text x="842" y="350" font-size="17" font-weight="bold" fill="#111A1F">Prefill 提示词首字计算</text>
+    <text x="842" y="372" font-size="14" fill="#4F5D60">提示词前缀可在请求间复用</text>
+    <text x="842" y="396" font-size="14" font-weight="bold" fill="#0B625B">Prefix Caching 可压降 60%+</text>
+
+    <text x="738" y="464" font-family="Consolas, Microsoft YaHei" font-size="34" font-weight="bold" fill="#111A1F">18%</text>
+    <text x="738" y="482" font-size="12" fill="#4F5D60">架构战场</text>
+    <text x="842" y="440" font-size="17" font-weight="bold" fill="#111A1F">KV Cache 显存占用与换入换出</text>
+    <text x="842" y="462" font-size="14" fill="#4F5D60">显存驻留与换页开销</text>
+    <text x="842" y="486" font-size="14" font-weight="bold" fill="#111A1F">MLA / GQA 压缩架构关键战场</text>
+
+    <text x="738" y="554" font-family="Consolas, Microsoft YaHei" font-size="34" font-weight="bold" fill="#111A1F">8%</text>
+    <text x="738" y="572" font-size="12" fill="#4F5D60">外部开销</text>
+    <text x="842" y="530" font-size="17" font-weight="bold" fill="#111A1F">沙箱工具调用与网络调度</text>
+    <text x="842" y="552" font-size="14" fill="#4F5D60">独立于主模型计算的外部开销</text>
+    <text x="842" y="576" font-size="14" font-weight="bold" fill="#111A1F">调度与网络开销优化</text>
+    <line x1="720" y1="594" x2="1216" y2="594" stroke="#C9C6BA" stroke-width="1" />
+  </g>
+
+  <g id="cost-takeaway" data-pptx-bounds="64 606 1152 40">
+    <rect x="64" y="606" width="1152" height="38" fill="#111A1F" />
+    <rect x="64" y="606" width="4" height="38" fill="#E4572E" />
+    <text x="84" y="631" font-family="Consolas, Microsoft YaHei" font-size="11" font-weight="bold" letter-spacing="1.4" fill="#FFB454">LEVERS</text>
+    <text x="172" y="632" font-size="16" fill="#F4F1E8">先打 Decode（FP8 + 投机采样），再用 Prefix Caching 压 Prefill，KV Cache 交给 MLA / GQA 架构。</text>
+  </g>
+
+  <g id="footer" data-pptx-bounds="64 664 1152 38">
+    <line x1="64" y1="668" x2="1216" y2="668" stroke="#C9C6BA" stroke-width="1" />
+    <text x="64" y="692" font-size="12" fill="#5C696C">数据：线上高并发推理服务四项核心成本占比（原稿）· 合计 28 + 46 + 18 + 8 = 100% · 占比按阶段 · Prefix Caching 可压降 60%+</text>
+    <text x="1216" y="692" font-family="Consolas, Microsoft YaHei" font-size="12" fill="#5C696C" text-anchor="end">08 / 12</text>
+  </g>
+</svg>

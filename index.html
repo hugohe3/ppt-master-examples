@@ -268,7 +268,7 @@
             background: transparent;
             border: 1px solid transparent;
             color: var(--text-muted);
-            padding: 7px 16px;
+            padding: 7px 10px;
             border-radius: 8px;
             cursor: pointer;
             font-size: 0.9rem;
@@ -521,10 +521,6 @@
             .projects-grid {
                 grid-template-columns: 1fr;
             }
-
-            .benchmark-prompts {
-                grid-template-columns: 1fr;
-            }
         }
 
         /* Benchmark specification banner (shown when Model Benchmarks filter is active) */
@@ -574,7 +570,7 @@
 
         .benchmark-prompts {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
             gap: 14px;
         }
 
@@ -627,6 +623,64 @@
             user-select: all;
         }
 
+        .showcase-summary strong, .run-badge {
+            color: var(--primary-light);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .showcase-summary .benchmark-desc { max-width: none; color: #b5b5c0; }
+        .showcase-summary .benchmark-prompts { margin-bottom: 14px; }
+        .showcase-summary .benchmark-prompt-top { flex-wrap: wrap; }
+        .showcase-period { gap: 3px; font-size: 0.85rem; }
+        .showcase-period b { font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+        .showcase-period small, .showcase-note { color: #aaaab5; font-size: 0.78rem; }
+        .showcase-note { margin-top: 10px; }
+        .showcase-summary .benchmark-copy-btn, #materials .benchmark-copy-btn { color: var(--primary-light); }
+        .showcase-card { display: flex; flex-direction: column; min-width: 0; }
+        .showcase-card > a { flex: 1; color: inherit; text-decoration: none; }
+        .showcase-card .card-content { padding-bottom: 14px; }
+        .showcase-card .card-meta { flex-wrap: wrap; gap: 4px 10px; }
+        .showcase-card .card-desc { color: #aaaab5; }
+        .run-badge {
+            display: inline-block;
+            font-size: 0.76rem;
+            border-radius: 14px;
+            padding: 4px 10px;
+            margin-bottom: 10px;
+            background: rgba(91, 141, 239, 0.11);
+        }
+        .materials-btn {
+            border: 0;
+            border-top: 1px solid var(--border);
+            background: transparent;
+            color: var(--primary-light);
+            text-align: left;
+            font-size: 0.85rem;
+            padding: 12px 20px;
+            cursor: pointer;
+        }
+        .materials-btn:hover { background: var(--surface-hover); }
+        #materials {
+            width: min(760px, 94vw);
+            max-height: 86vh;
+            margin: auto;
+            color: var(--text);
+            overscroll-behavior: contain;
+        }
+        #materials::backdrop { background: rgba(0, 0, 0, 0.7); }
+        #materials .benchmark-prompt-card { margin-top: 12px; }
+        #materials .benchmark-prompt-text { white-space: pre-wrap; user-select: text; }
+        #materials .source-text { max-height: 32vh; overflow: auto; }
+
+        @media (max-width: 768px) {
+            .nav { padding: 10px 8px; }
+            .nav-btn { font-size: 0.8rem; padding: 6px 8px; }
+            .main { padding: 20px 12px 48px; }
+            .benchmark-panel { padding: 16px; }
+            .benchmark-prompt-top { flex-wrap: wrap; }
+            .showcase-period b { font-size: 1.02rem; }
+        }
+
         /* Hidden class for filtering */
         .hidden {
             display: none !important;
@@ -676,6 +730,7 @@
     <nav class="nav">
         <div class="nav-content">
             <button class="nav-btn active" data-filter="all">All</button>
+            <button class="nav-btn" data-filter="deepseek-flash">DeepSeek-Flash Showcase</button>
             <button class="nav-btn" data-filter="business">Business</button>
             <button class="nav-btn" data-filter="technology">Technology</button>
             <button class="nav-btn" data-filter="education">Science &amp; Education</button>
@@ -688,11 +743,14 @@
     </nav>
 
     <main class="main">
+        <section class="benchmark-panel showcase-summary hidden" id="showcase-panel" aria-live="polite"></section>
         <section class="benchmark-panel hidden" id="benchmark-panel" aria-live="polite"></section>
         <div class="projects-grid" id="projects-grid">
             <!-- Projects will be inserted here by JavaScript -->
         </div>
     </main>
+
+    <dialog class="benchmark-panel" id="materials" aria-labelledby="materials-title"></dialog>
 
     <footer class="footer">
         <div class="footer-links">
@@ -720,6 +778,7 @@
                 templates: 'Templates',
                 filters: {
                     all: 'All',
+                    'deepseek-flash': 'DeepSeek-Flash Showcase',
                     business: 'Business',
                     technology: 'Technology',
                     education: 'Science & Education',
@@ -730,6 +789,23 @@
                     benchmark: 'Model Benchmarks'
                 },
                 benchmarkSource: 'Source article',
+                periods: { 'off-peak': 'Off-Peak', peak: 'Peak' },
+                credits: 'credits',
+                perDeck: 'credits/deck',
+                perTurn: 'credits/turn',
+                average: 'average',
+                rateNote: 'Peak runs used ~2× as many credits per turn as off-peak runs. Each rate averages five runs in the same time window (China Standard Time).',
+                showcaseIntro: s => `In this blind test, ${s.platform} CLI ran ${s.model} on PPT Master ${s.version}. Each run started with a brief and a prompt. No flagship model, internal tool hints or manual edits.`,
+                showcaseCounts: s => `${s.decks} decks in ${s.decks} styles · ${s.slides} slides · ${s.nativeCharts} native Excel charts · ${s.nativeTables} native tables · ${s.animations} animations`,
+                total: s => `${s.totalCredits.toFixed(2)} credits across ${s.decks} decks`,
+                promptTemplate: 'Standard Prompt Template',
+                filesNote: 'Each deck includes sources/prompt.txt and the unchanged brief in sources/source.md. Only the local brief path was replaced in the prompt.',
+                runInfo: m => `${m.turns} turns · ${m.creditsPerTurn.toFixed(3)} credits/turn · ${m.durationMin} min`,
+                materials: 'View prompt & source',
+                copySource: 'Copy Markdown',
+                copyFailed: 'Select text to copy',
+                sourceError: 'Open source.md to view the brief.',
+                close: 'Close',
                 copyPrompt: 'Copy prompt',
                 copiedPrompt: 'Copied',
                 generated: d => `Generated ${d}`,
@@ -754,16 +830,34 @@
                 templates: '模板',
                 filters: {
                     all: '全部',
-                    business: '商业汇报',
-                    technology: '科技工程',
+                    'deepseek-flash': 'DeepSeek-Flash 专项实测',
+                    business: '商业',
+                    technology: '科技',
                     education: '科普教育',
-                    data: '数据简报',
-                    culture: '人文生活',
-                    design: '艺术设计',
-                    formats: '社媒与印刷画幅',
-                    benchmark: '模型评测'
+                    data: '数据',
+                    culture: '文化',
+                    design: '设计美学',
+                    formats: '社媒与印刷',
+                    benchmark: '多模型评测'
                 },
                 benchmarkSource: '评测原文',
+                periods: { 'off-peak': '错峰', peak: '高峰' },
+                credits: '积分',
+                perDeck: '积分/套',
+                perTurn: '积分/轮',
+                average: '平均',
+                rateNote: '高峰每轮消耗约为错峰的 2 倍。时间均为北京时间。每个时段先算出各套的每轮消耗，再取 5 套的平均值。',
+                showcaseIntro: s => `在 PPT Master ${s.version} 上，用 ${s.platform} CLI 和 ${s.model} 进行盲测。每套只给任务书和提示词，全程未用旗舰模型，未提示内部工具，成稿未经人工修改。`,
+                showcaseCounts: s => `${s.decks} 套 · ${s.decks} 种风格 · ${s.slides} 页 · ${s.nativeCharts} 个原生 Excel 图表 · ${s.nativeTables} 张原生表格 · ${s.animations} 个动画`,
+                total: s => `${s.decks} 套共 ${s.totalCredits.toFixed(2)} 积分`,
+                promptTemplate: '标准提示词模板',
+                filesNote: '每套均附 sources/prompt.txt 和原始任务书 sources/source.md。提示词仅将本机的任务书路径替换为随附文件的相对路径。',
+                runInfo: m => `${m.turns} 轮 · ${m.creditsPerTurn.toFixed(3)} 积分/轮 · ${m.durationMin} 分钟`,
+                materials: '查看提示词与原始材料',
+                copySource: '复制 Markdown',
+                copyFailed: '请选中文字复制',
+                sourceError: '请打开 source.md 查看任务书。',
+                close: '关闭',
                 copyPrompt: '复制提示词',
                 copiedPrompt: '已复制',
                 generated: d => `生成于 ${d}`,
@@ -780,15 +874,13 @@
 
         let projects = [];
         let benchmarksData = {};
+        let showcase;
         let activeFilter = detectInitialFilter();
         let currentLang = detectInitialLang();
 
         function detectInitialFilter() {
             const f = new URLSearchParams(window.location.search).get('filter');
-            if (f && document.querySelector(`.nav-btn[data-filter="${CSS.escape(f)}"]`)) {
-                return f;
-            }
-            return 'all';
+            return Array.from(document.querySelectorAll('.nav-btn')).some(btn => btn.dataset.filter === f) ? f : 'all';
         }
 
         function projectRoot(project) {
@@ -874,13 +966,19 @@
             }
             try {
                 const data = await loadExamplesData();
-                projects = (data.projects || []).slice().sort((a, b) =>
-                    String(b.generatedAt || '').localeCompare(String(a.generatedAt || ''))
-                );
+                // Keep the featured runs in catalog order, then show the rest newest first.
+                projects = (data.projects || []).slice().sort((a, b) => {
+                    if (a.showcase || b.showcase) return Number(!!b.showcase) - Number(!!a.showcase);
+                    return String(b.generatedAt || '').localeCompare(String(a.generatedAt || ''));
+                });
+                showcase = data.showcases?.deepseek_flash;
                 benchmarksData = data.benchmarks || {};
                 updateStats(data.stats);
                 updateFilterCounts();
                 renderProjects(activeFilter);
+                if (activeFilter === showcase?.id && window.scrollY === 0) {
+                    document.querySelector('.nav').scrollIntoView?.();
+                }
             } catch (error) {
                 showLoadError(error);
             }
@@ -915,12 +1013,11 @@
             return !SLIDE_CANVASES.has(project.id.split('_')[0]);
         }
 
-        // Each example has one purpose category in `style`; the format filter
-        // cuts across categories by canvas.
+        // Showcase membership and canvas format are independent of the topic.
         function matchesFilter(project, filter) {
             if (filter === 'all') return true;
             if (filter === 'formats') return isSocialOrPrintFormat(project);
-            return project.style === filter;
+            return project.style === filter || project.showcase === filter;
         }
 
         function updateFilterCounts() {
@@ -931,6 +1028,94 @@
                 const count = projects.filter(p => matchesFilter(p, btn.dataset.filter)).length;
                 btn.textContent = `${label} ${count}`;
             });
+        }
+
+        function promptCard(label, text, { file, source = false, route } = {}) {
+            const t = I18N[currentLang];
+            const heading = file
+                ? `<a class="benchmark-source-link" href="${escapeHtml(file)}" target="_blank" rel="noopener">${escapeHtml(label)} ↗</a>`
+                : `<span class="benchmark-prompt-label">${escapeHtml(label)}</span>`;
+            return `<div class="benchmark-prompt-card">
+                <div class="benchmark-prompt-top">
+                    ${heading}
+                    <button type="button" class="benchmark-copy-btn"${route ? ` data-copy-route="${route}"` : ''}${source ? ' disabled' : ''}>${source ? t.copySource : t.copyPrompt}</button>
+                </div>
+                <div class="benchmark-prompt-text${source ? ' source-text' : ''}">${escapeHtml(text)}</div>
+            </div>`;
+        }
+
+        document.addEventListener('click', async event => {
+            const button = event.target.closest('.benchmark-copy-btn');
+            if (!button) return;
+            const t = I18N[currentLang];
+            const text = button.closest('.benchmark-prompt-card').querySelector('.benchmark-prompt-text');
+            const label = button.textContent;
+            button.disabled = true;
+            try {
+                await navigator.clipboard.writeText(text.textContent);
+                button.textContent = t.copiedPrompt;
+            } catch {
+                window.getSelection().selectAllChildren(text);
+                button.textContent = t.copyFailed;
+            }
+            setTimeout(() => { button.textContent = label; button.disabled = false; }, 1600);
+        });
+
+        async function showMaterials(project) {
+            const dialog = document.getElementById('materials');
+            const t = I18N[currentLang];
+            const m = project.deepseekMeta;
+            dialog.innerHTML = `
+                <div class="benchmark-header">
+                    <h2 class="benchmark-title" id="materials-title">${escapeHtml(project.title)}</h2>
+                    <form method="dialog"><button class="materials-btn">${t.close} ×</button></form>
+                </div>
+                <p class="benchmark-desc">${escapeHtml(m.periodTimeCst)} · ${t.runInfo(m)}</p>
+                ${promptCard('prompt.txt', m.prompt, { file: m.promptFile })}
+                ${promptCard('source.md', '…', { file: m.sourceFile, source: true })}
+                <p class="showcase-note">${t.filesNote}</p>`;
+            const source = dialog.querySelector('.source-text');
+            dialog.showModal();
+            dialog.scrollTop = 0;
+            try {
+                const response = await fetch(m.sourceFile);
+                if (!response.ok) throw new Error(response.status);
+                source.textContent = await response.text();
+                source.parentElement.querySelector('button').disabled = false;
+            } catch {
+                source.textContent = t.sourceError;
+            }
+        }
+
+        function renderShowcasePanel(filter) {
+            const panel = document.getElementById('showcase-panel');
+            const visible = showcase && filter === showcase.id;
+            panel.classList.toggle('hidden', !visible);
+            if (!visible) {
+                panel.innerHTML = '';
+                return;
+            }
+            const t = I18N[currentLang];
+            const template = currentLang === 'zh' ? showcase.promptTemplate : showcase.promptTemplateEn;
+            const prices = Object.entries(showcase.periods).map(([key, p]) => `
+                <div class="benchmark-prompt-card showcase-period">
+                    <div class="benchmark-prompt-top">
+                        <strong>${t.periods[key]} · ${escapeHtml(p.decks)}</strong>
+                        <small>${escapeHtml(p.timeCst)}</small>
+                    </div>
+                    <b>${p.minCredits.toFixed(2)} – ${p.maxCredits.toFixed(2)} ${t.perDeck}</b>
+                    <span>${t.average} ${p.avgCredits.toFixed(1)} ${t.credits} · <strong>${p.avgCreditsPerTurn.toFixed(3)} ${t.perTurn}</strong></span>
+                </div>`).join('');
+            panel.innerHTML = `
+                <div class="benchmark-header">
+                    <h2 class="benchmark-title">${t.filters[filter]}</h2>
+                    <strong>${t.total(showcase)}</strong>
+                </div>
+                <p class="benchmark-desc">${escapeHtml(t.showcaseIntro(showcase))}<br>${t.showcaseCounts(showcase)}</p>
+                <div class="benchmark-prompts">${prices}</div>
+                <p class="benchmark-desc">${t.rateNote}</p>
+                ${promptCard(t.promptTemplate, template)}
+                <p class="showcase-note">${t.filesNote}</p>`;
         }
 
         function renderBenchmarkPanel(filter) {
@@ -959,37 +1144,17 @@
                     ${routes.map(key => {
                         const item = bench.prompts[key];
                         const label = isZh ? (item.labelZh || item.label) : (item.label || item.labelZh);
-                        return `
-                            <div class="benchmark-prompt-card">
-                                <div class="benchmark-prompt-top">
-                                    <span class="benchmark-prompt-label">${escapeHtml(label)}</span>
-                                    <button type="button" class="benchmark-copy-btn" data-copy-route="${escapeHtml(key)}">${escapeHtml(t.copyPrompt)}</button>
-                                </div>
-                                <div class="benchmark-prompt-text">${escapeHtml(item.text)}</div>
-                            </div>
-                        `;
+                        return promptCard(label, item.text, { route: key });
                     }).join('')}
                 </div>
             `;
             panel.classList.remove('hidden');
-
-            panel.querySelectorAll('.benchmark-copy-btn').forEach(btn => {
-                btn.addEventListener('click', async () => {
-                    const key = btn.dataset.copyRoute;
-                    const text = bench.prompts?.[key]?.text || '';
-                    if (!text) return;
-                    try {
-                        await navigator.clipboard.writeText(text);
-                        btn.textContent = t.copiedPrompt;
-                        setTimeout(() => { btn.textContent = t.copyPrompt; }, 1600);
-                    } catch (_) {}
-                });
-            });
         }
 
         // Render projects
         function renderProjects(filter = 'all') {
             const t = I18N[currentLang];
+            renderShowcasePanel(filter);
             renderBenchmarkPanel(filter);
             const grid = document.getElementById('projects-grid');
             grid.innerHTML = '';
@@ -997,9 +1162,11 @@
             const filtered = projects.filter(p => matchesFilter(p, filter));
 
             filtered.forEach(project => {
+                const meta = project.deepseekMeta;
                 const card = document.createElement('a');
-                card.className = 'project-card';
+                card.className = meta ? 'showcase-link' : 'project-card';
                 card.href = `viewer.html?project=${encodeURIComponent(project.id)}`;
+                if (filter === 'deepseek-flash') card.href += '&filter=deepseek-flash';
 
                 const tags = project.tags || [];
                 const pages = project.slides?.length || 0;
@@ -1027,16 +1194,17 @@
                         ${project.generatedAt ? `<time class="card-badge" datetime="${project.generatedAt}">${t.generated(project.generatedAt)}</time>` : ''}
                     </div>
                     <div class="card-content">
-                        <h3 class="card-title">${project.title}</h3>
+                        <h3 class="card-title">${escapeHtml(project.title)}</h3>
                         <div class="card-meta">
                             <span>${t.pageCount(pages)}</span>
                             <span>·</span>
-                            <span>${project.styleName}</span>
+                            <span>${escapeHtml(project.styleName)}</span>
                         </div>
-                        <p class="card-desc">${projectDescription(project)}</p>
+                        ${meta ? `<span class="run-badge">${escapeHtml(meta.platform)} · ${escapeHtml(meta.model)} · ${meta.credits.toFixed(2)} ${t.credits} (${t.periods[meta.period]})</span>` : ''}
+                        <p class="card-desc">${escapeHtml(projectDescription(project))}</p>
                         <div class="card-tags">
-                            <span class="tag category-tag">${project.styleName}</span>
-                            ${tags.map(t => `<span class="tag">${t}</span>`).join('')}
+                            <span class="tag category-tag">${escapeHtml(meta ? t.filters[project.style] : project.styleName)}</span>
+                            ${tags.map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}
                         </div>
                     </div>
                 `;
@@ -1045,7 +1213,18 @@
                 const preview = card.querySelector('.card-preview');
                 preview.insertBefore(img, preview.firstChild);
 
-                grid.appendChild(card);
+                if (!meta) {
+                    grid.appendChild(card);
+                    return;
+                }
+                const wrapper = document.createElement('article');
+                wrapper.className = 'project-card showcase-card';
+                const button = document.createElement('button');
+                button.className = 'materials-btn';
+                button.textContent = `#${project.id.split('_')[2]} · ${t.materials} →`;
+                button.addEventListener('click', () => showMaterials(project));
+                wrapper.append(card, button);
+                grid.appendChild(wrapper);
             });
         }
 
@@ -1060,7 +1239,13 @@
                 document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
                 activeFilter = btn.dataset.filter;
+                const url = new URL(window.location.href);
+                if (activeFilter === 'all') url.searchParams.delete('filter');
+                else url.searchParams.set('filter', activeFilter);
+                history.replaceState(null, '', url);
                 renderProjects(activeFilter);
+                const navTop = document.querySelector('.header').offsetHeight;
+                if (window.scrollY > navTop) window.scrollTo({ top: navTop });
             });
         });
 
