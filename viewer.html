@@ -594,6 +594,7 @@
                 downloadNative: 'PPTX with native charts & tables',
                 downloadNarrated: 'Narrated PPTX (embedded audio, auto-advance)',
                 downloadSource: 'Original PPTX (before beautify)',
+                downloadDesignSpec: 'Download Design Spec (.md)',
                 sourceArticle: 'Source Article',
                 benchmarkPrompt: 'Benchmark Prompt',
                 runBadge: m => `${m.platform} · ${m.model} · ${m.credits.toFixed(2)} credits (${m.period === 'peak' ? 'Peak' : 'Off-Peak'})`,
@@ -629,6 +630,7 @@
                 downloadNative: '原生可编辑图表与表格版 PPTX',
                 downloadNarrated: '带语音旁白自动播放版 PPTX',
                 downloadSource: '美化前原始 PPTX',
+                downloadDesignSpec: '下载设计规范 (.md)',
                 sourceArticle: '原始资料',
                 benchmarkPrompt: '评测提示词',
                 runBadge: m => `${m.platform} · ${m.model} · ${m.credits.toFixed(2)} 积分（${m.period === 'peak' ? '高峰' : '错峰'}）`,
@@ -783,9 +785,9 @@
                 .replace(/'/g, '&#39;');
         }
 
-        function downloadLink(href, label) {
-            const name = href.split('/').pop();
-            return `<a href="${href}" download="${name}" class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium transition-colors" style="color: var(--text); background: var(--surface); border: 1px solid var(--border);" onmouseover="this.style.borderColor='var(--text-muted)'" onmouseout="this.style.borderColor='var(--border)'"><i class="fas fa-download mr-2"></i>${label}</a>`;
+        function downloadLink(href, label, downloadName) {
+            const name = downloadName || href.split('/').pop();
+            return `<a href="${escapeHtml(href)}" download="${escapeHtml(name)}" class="inline-flex items-center px-4 py-2 rounded-lg text-sm font-medium transition-colors" style="color: var(--text); background: var(--surface); border: 1px solid var(--border);" onmouseover="this.style.borderColor='var(--text-muted)'" onmouseout="this.style.borderColor='var(--border)'"><i class="fas fa-download mr-2"></i>${escapeHtml(label)}</a>`;
         }
 
         function sourceLink(href, label, title) {
@@ -851,6 +853,9 @@
             }
             if (collection.pptxSource) {
                 links.push(downloadLink(collection.pptxSource, t.downloadSource));
+            }
+            if (collection.designSpec) {
+                links.push(downloadLink(collection.designSpec, t.downloadDesignSpec, `${collection.id}_design_spec.md`));
             }
             const run = collection.deepseekMeta;
             if (run) {
