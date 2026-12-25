@@ -1,69 +1,151 @@
 {
   "version": 1,
   "defaults": {
-    "transition": { "effect": "fade", "duration": 0.4 },
-    "animation": { "effect": "none", "duration": 0.45, "stagger": 0.2, "trigger": "after-previous" }
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous"
+    }
   },
   "slides": {
-    "03_section_foundation": { "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.5 } },
-    "06_section_emerging": { "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.5 } },
-    "08_section_intelligence": { "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.5 } },
-    "11_section_frontiers": { "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.5 } },
-    "04_kpi_overview": {
+    "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.5 },
       "groups": {
-        "kpi-revenue": { "effect": "entrance_fade", "order": 1 },
-        "kpi-service": { "effect": "entrance_fade", "order": 2 },
-        "kpi-ebitda": { "effect": "entrance_fade", "order": 3 },
-        "kpi-profit": { "effect": "entrance_fade", "order": 4 },
-        "capex-cashflow": { "effect": "entrance_fade", "order": 5 },
-        "kpi-takeaway": { "effect": "entrance_fade", "order": 6, "duration": 0.6 }
+        "cover-kpi-strip": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" }
       }
     },
-    "05_dual_drive": {
+    "02_toc": {
+      "transition": { "effect": "fade", "duration": 0.45 },
       "groups": {
-        "field-basic": { "effect": "entrance_fade", "order": 1 },
-        "field-digital": { "effect": "entrance_fade", "order": 2 },
-        "dual-takeaway": { "effect": "entrance_fade", "order": 3, "duration": 0.6 }
+        "agenda-header-subtitle": { "effect": "none" },
+        "agenda-core-thesis": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.1, "trigger": "with-previous" },
+        "agenda-desc-1": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.25, "trigger": "with-previous" },
+        "agenda-desc-2": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.4, "trigger": "with-previous" },
+        "agenda-desc-3": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.55, "trigger": "with-previous" },
+        "agenda-desc-4": { "effect": "entrance_fade", "order": 5, "duration": 0.45, "delay": 0.7, "trigger": "with-previous" }
       }
     },
-    "07_emerging_revenue": {
+    "03_section_01": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.65 },
       "groups": {
-        "emerging-revenue": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.8 },
-        "growth-callouts": { "effect": "entrance_fade", "order": 2 }
+        "sec01-preview-metrics": { "effect": "entrance_fade", "order": 1, "duration": 0.5, "delay": 0.2, "trigger": "with-previous" }
       }
     },
-    "09_five_layers": {
+    "04_financial_overview": {
+      "transition": { "effect": "fade", "duration": 0.45 },
       "groups": {
-        "layer-spine": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 1, "duration": 0.7 },
-        "layer-compute": { "effect": "entrance_fade", "order": 2 },
-        "layer-platform": { "effect": "entrance_fade", "order": 3 },
-        "layer-data": { "effect": "entrance_fade", "order": 4 },
-        "layer-model": { "effect": "entrance_fade", "order": 5 },
-        "layer-application": { "effect": "entrance_fade", "order": 6 },
-        "core-summary": { "effect": "entrance_fade", "order": 7, "duration": 0.6 }
+        "morph-fin-badge": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p04-financial-table": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.15, "trigger": "with-previous" },
+        "p04-signal-1": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.35, "trigger": "with-previous" },
+        "p04-signal-2": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.55, "trigger": "with-previous" },
+        "p04-signal-3": { "effect": "entrance_fade", "order": 5, "duration": 0.45, "delay": 0.75, "trigger": "with-previous" }
       }
     },
-    "10_ai_scale": {
+    "05_dual_engines": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
+      "morph": {
+        "from": "04_financial_overview",
+        "pairs": {
+          "fin-anchor": { "from": "morph-fin-badge", "to": "morph-fin-badge" }
+        }
+      },
       "groups": {
-        "field-internal": { "effect": "entrance_fade", "order": 1 },
-        "field-external": { "effect": "entrance_fade", "order": 2 },
-        "value-path": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.8 }
+        "morph-fin-badge": { "effect": "none" },
+        "p05-chart-card": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.05, "trigger": "with-previous" },
+        "p05-dual-engine-chart": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.1, "trigger": "with-previous" },
+        "p05-basic-card": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.35, "trigger": "with-previous" },
+        "p05-id-card": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.55, "trigger": "with-previous" }
       }
     },
-    "12_growth_tracks": {
+    "06_profit_capex": {
+      "transition": { "effect": "fade", "duration": 0.45 },
       "groups": {
-        "track-quantum": { "effect": "entrance_fade", "order": 1 },
-        "track-low-altitude": { "effect": "entrance_fade", "order": 2 },
-        "track-ai-security": { "effect": "entrance_fade", "order": 3 },
-        "track-infrastructure": { "effect": "entrance_fade", "order": 4 }
+        "p06-chart-card": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p06-profit-cash-chart": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.1, "trigger": "with-previous" },
+        "p06-formula-panel": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.3, "trigger": "with-previous" },
+        "p06-ebitda-formula": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.35, "trigger": "with-previous" },
+        "p06-capex-formula": { "effect": "entrance_fade", "order": 5, "duration": 0.45, "delay": 0.45, "trigger": "with-previous" },
+        "p06-capex-shift": { "effect": "entrance_fade", "order": 6, "duration": 0.45, "delay": 0.6, "trigger": "with-previous" }
       }
     },
-    "13_token_mainline": {
+    "07_section_02": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.65 },
       "groups": {
-        "token-chain": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.8 },
-        "strategy-line": { "effect": "entrance_fade", "order": 2 },
-        "conclusions-left": { "effect": "entrance_fade", "order": 3 },
-        "conclusions-right": { "effect": "entrance_fade", "order": 4 }
+        "sec02-preview-metrics": { "effect": "entrance_fade", "order": 1, "duration": 0.5, "delay": 0.2, "trigger": "with-previous" }
+      }
+    },
+    "08_emerging_engines": {
+      "transition": { "effect": "fade", "duration": 0.45 },
+      "groups": {
+        "morph-cloud-core": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p08-scale-card": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.15, "trigger": "with-previous" },
+        "p08-emerging-scale-chart": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.2, "trigger": "with-previous" },
+        "p08-growth-card": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.4, "trigger": "with-previous" },
+        "p08-frontier-growth-chart": { "effect": "entrance_fade", "order": 5, "duration": 0.5, "delay": 0.45, "trigger": "with-previous" }
+      }
+    },
+    "09_five_in_one_cloud": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
+      "morph": {
+        "from": "08_emerging_engines",
+        "pairs": {
+          "cloud-core": { "from": "morph-cloud-core", "to": "morph-cloud-core" }
+        }
+      },
+      "groups": {
+        "morph-cloud-core": { "effect": "none" },
+        "p09-five-layer-architecture": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "duration": 0.6, "delay": 0.1, "trigger": "with-previous" },
+        "p09-token-goal-banner": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.5, "trigger": "with-previous" }
+      }
+    },
+    "10_section_03": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.65 },
+      "groups": {
+        "sec03-preview-metrics": { "effect": "entrance_fade", "order": 1, "duration": 0.5, "delay": 0.2, "trigger": "with-previous" }
+      }
+    },
+    "11_ai_plus_scale": {
+      "transition": { "effect": "fade", "duration": 0.45 },
+      "groups": {
+        "morph-frontier-pill": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p11-internal-wing": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.15, "trigger": "with-previous" },
+        "p11-external-wing": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.35, "trigger": "with-previous" },
+        "p11-value-card": { "effect": "entrance_fade", "order": 4, "duration": 0.4, "delay": 0.5, "trigger": "with-previous" },
+        "p11-value-path": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "duration": 0.55, "delay": 0.55, "trigger": "with-previous" }
+      }
+    },
+    "12_future_tracks": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
+      "morph": {
+        "from": "11_ai_plus_scale",
+        "pairs": {
+          "frontier-bridge": { "from": "morph-frontier-pill", "to": "morph-frontier-pill" }
+        }
+      },
+      "groups": {
+        "morph-frontier-pill": { "effect": "none" },
+        "p12-quantum": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.05, "trigger": "with-previous" },
+        "p12-low-alt": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.22, "trigger": "with-previous" },
+        "p12-ai-security": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.39, "trigger": "with-previous" },
+        "p12-sat-vision": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.56, "trigger": "with-previous" }
+      }
+    },
+    "13_infra_and_2026_token": {
+      "transition": { "effect": "fade", "duration": 0.45 },
+      "groups": {
+        "p13-compute-infra": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.05, "trigger": "with-previous" },
+        "p13-network-infra": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.25, "trigger": "with-previous" },
+        "p13-token-mainline": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "duration": 0.6, "delay": 0.45, "trigger": "with-previous" }
+      }
+    },
+    "14_closing": {
+      "transition": { "effect": "fade", "duration": 0.6 },
+      "groups": {
+        "closing-summary-pillars": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" }
       }
     }
   }
