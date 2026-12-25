@@ -3,79 +3,24 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.5
+      "effect_options": {
+        "style": "smoothly"
+      },
+      "duration": 0.45
     },
     "animation": {
-      "effect": "none",
-      "trigger": "after-previous",
-      "stagger": 0.12
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous"
     }
   },
   "slides": {
     "01_cover": {
-      "transition": {
-        "effect": "doors",
-        "effect_options": {
-          "orientation": "vertical"
-        },
-        "duration": 0.85
-      },
       "groups": {
-        "cover-kicker": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 1,
-          "duration": 0.4
-        },
-        "cover-lettering": {
-          "effects": [
-            {
-              "effect": "entrance_faded_zoom",
-              "effect_options": {
-                "direction": "in"
-              },
-              "order": 2,
-              "trigger": "with-previous",
-              "delay": 0.15,
-              "duration": 0.65,
-              "decelerate": 0.6
-            },
-            {
-              "effect": "emphasis_shimmer",
-              "order": 6,
-              "trigger": "after-previous",
-              "delay": 0.15,
-              "duration": 0.75
-            }
-          ]
-        },
-        "cover-title": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "trigger": "with-previous",
-          "delay": 0.35,
-          "duration": 0.55
-        },
-        "cover-caifen-scale": {
-          "effect": "entrance_stretch",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 4,
-          "trigger": "after-previous",
-          "delay": 0.08,
-          "duration": 0.55
-        },
-        "cover-anchors": {
-          "effect": "entrance_rise_up",
-          "order": 5,
-          "trigger": "after-previous",
-          "delay": 0.1,
-          "duration": 0.6,
-          "decelerate": 0.5
-        }
+        "cover-hero-title": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.55 },
+        "seal-stamp": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.45 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.35, "duration": 0.5 },
+        "cover-pillars": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.55 }
       }
     },
     "02_structural_philosophy": {
@@ -89,714 +34,80 @@
       "morph": {
         "from": "01_cover",
         "pairs": {
-          "caifen-scale": {
-            "from": "cover-caifen-scale",
-            "to": "p02-caifen-scale"
-          }
+          "seal-stamp": { "from": "seal-stamp", "to": "seal-stamp" },
+          "deck-axis-rule": { "from": "deck-axis-rule", "to": "deck-axis-rule" }
         }
       },
       "groups": {
-        "p02-force-diagram": {
-          "effects": [
-            {
-              "effect": "entrance_expand",
-              "order": 1,
-              "duration": 0.6,
-              "decelerate": 0.5
-            },
-            {
-              "effect": "emphasis_teeter",
-              "order": 6,
-              "trigger": "after-previous",
-              "delay": 0.12,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 105
-              },
-              "auto_reverse": true,
-              "trigger": "on-click",
-              "trigger_shape": "p02-kpi-strip",
-              "duration": 0.5
-            },
-            {
-              "effect": "emphasis_teeter",
-              "trigger": "on-click",
-              "trigger_shape": "p02-law-2",
-              "duration": 0.6
-            }
-          ]
-        },
-        "p02-law-1": {
-          "effect": "entrance_peek",
-          "effect_options": {
-            "direction": "left"
-          },
-          "order": 2,
-          "delay": 0.12,
-          "duration": 0.45,
-          "after_effect": {
-            "type": "dim",
-            "color": "#C7BDA8"
-          }
-        },
-        "p02-law-2": {
-          "effect": "entrance_peek",
-          "effect_options": {
-            "direction": "left"
-          },
-          "order": 3,
-          "delay": 0.1,
-          "duration": 0.45,
-          "after_effect": {
-            "type": "dim",
-            "color": "#C7BDA8"
-          }
-        },
-        "p02-law-3": {
-          "effect": "entrance_peek",
-          "effect_options": {
-            "direction": "left"
-          },
-          "order": 4,
-          "delay": 0.1,
-          "duration": 0.45
-        },
-        "p02-kpi-strip": {
-          "effects": [
-            {
-              "effect": "entrance_rise_up",
-              "order": 5,
-              "delay": 0.14,
-              "duration": 0.55,
-              "decelerate": 0.5
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 108
-              },
-              "auto_reverse": true,
-              "order": 7,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.55
-            }
-          ]
-        }
+        "seal-stamp": { "effect": "none" },
+        "deck-axis-rule": { "effect": "none" },
+        "p02-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "west-masonry-panel": { "effect": "entrance_fade", "order": 2, "delay": 0.25, "duration": 0.5 },
+        "east-timber-panel": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.5 },
+        "three-layer-header": { "effect": "entrance_fade", "order": 4, "delay": 0.75, "duration": 0.4 },
+        "mech-01": { "effect": "entrance_fade", "order": 5, "delay": 0.9, "duration": 0.45 },
+        "mech-02": { "effect": "entrance_fade", "order": 6, "delay": 1.15, "duration": 0.45 },
+        "mech-03": { "effect": "entrance_fade", "order": 7, "delay": 1.4, "duration": 0.45 }
       }
     },
     "03_four_classic_joints": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "02_structural_philosophy",
-        "pairs": {
-          "caifen-scale": {
-            "from": "p02-caifen-scale",
-            "to": "p03-caifen-scale"
-          }
-        }
-      },
       "groups": {
-        "p03-specimen-1": {
-          "effect": "entrance_faded_zoom",
-          "effect_options": {
-            "direction": "in"
-          },
-          "order": 1,
-          "delay": 0.08,
-          "duration": 0.45
-        },
-        "p03-plaque-1": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.22,
-          "duration": 0.45
-        },
-        "p03-specimen-2": {
-          "effects": [
-            {
-              "effect": "entrance_peek",
-              "effect_options": {
-                "direction": "right"
-              },
-              "order": 3,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.45
-            },
-            {
-              "effect": "path_right",
-              "effect_options": {
-                "relative": true
-              },
-              "auto_reverse": true,
-              "accelerate": 0.25,
-              "decelerate": 0.45,
-              "order": 4,
-              "trigger": "after-previous",
-              "delay": 0.06,
-              "duration": 0.75
-            }
-          ]
-        },
-        "p03-plaque-2": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 5,
-          "trigger": "after-previous",
-          "delay": 0.05,
-          "duration": 0.45
-        },
-        "p03-specimen-3": {
-          "effect": "entrance_faded_zoom",
-          "effect_options": {
-            "direction": "in"
-          },
-          "order": 6,
-          "trigger": "after-previous",
-          "delay": 0.1,
-          "duration": 0.45
-        },
-        "p03-plaque-3": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 7,
-          "trigger": "with-previous",
-          "delay": 0.24,
-          "duration": 0.45
-        },
-        "p03-dougong-specimen": {
-          "effects": [
-            {
-              "effect": "entrance_rise_up",
-              "order": 8,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.5,
-              "decelerate": 0.5
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 112
-              },
-              "auto_reverse": true,
-              "order": 10,
-              "trigger": "after-previous",
-              "delay": 0.12,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 112
-              },
-              "auto_reverse": true,
-              "trigger": "on-click",
-              "trigger_shape": "p03-plaque-4",
-              "duration": 0.55
-            }
-          ]
-        },
-        "p03-plaque-4": {
-          "effect": "entrance_split",
-          "effect_options": {
-            "direction": "horizontal_out"
-          },
-          "order": 9,
-          "trigger": "with-previous",
-          "delay": 0.24,
-          "duration": 0.45
-        }
+        "p03-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.45 },
+        "specimen-dovetail": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.5 },
+        "specimen-batten": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.5 },
+        "specimen-mitered": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.5 },
+        "specimen-dougong": { "effect": "entrance_fade", "order": 6, "delay": 1.05, "duration": 0.55 }
       }
     },
-    "04_dougong_load_transfer": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "03_four_classic_joints",
-        "pairs": {
-          "caifen-scale": {
-            "from": "p03-caifen-scale",
-            "to": "p04-caifen-scale"
-          },
-          "dougong-specimen": {
-            "from": "p03-dougong-specimen",
-            "to": "p04-dougong-specimen"
-          }
-        }
-      },
+    "04_dougong_mechanics": {
       "groups": {
-        "p04-lettering": {
-          "effects": [
-            {
-              "effect": "entrance_faded_zoom",
-              "effect_options": {
-                "direction": "in"
-              },
-              "order": 1,
-              "duration": 0.55,
-              "decelerate": 0.5
-            },
-            {
-              "effect": "emphasis_shimmer",
-              "order": 6,
-              "trigger": "after-previous",
-              "delay": 0.12,
-              "duration": 0.7
-            }
-          ]
-        },
-        "p04-mechanics": {
-          "effect": "entrance_peek",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 2,
-          "delay": 0.12,
-          "duration": 0.55,
-          "decelerate": 0.4
-        },
-        "p04-caifen-box": {
-          "effects": [
-            {
-              "effect": "entrance_float",
-              "order": 3,
-              "delay": 0.12,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 106
-              },
-              "auto_reverse": true,
-              "order": 5,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.5
-            }
-          ]
-        },
-        "p04-callouts": {
-          "effects": [
-            {
-              "effect": "entrance_expand",
-              "order": 4,
-              "delay": 0.12,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_flash_bulb",
-              "trigger": "on-click",
-              "trigger_shape": "p04-mechanics",
-              "duration": 0.55
-            }
-          ]
-        },
-        "p04-dougong-specimen": {
-          "effects": [
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 115
-              },
-              "auto_reverse": true,
-              "trigger": "on-click",
-              "trigger_shape": "p04-caifen-box",
-              "duration": 0.55
-            }
-          ]
-        }
+        "p04-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.45 },
+        "dougong-missions": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.55 },
+        "dougong-callouts": { "effect": "entrance_fade", "order": 4, "delay": 0.6, "duration": 0.55 },
+        "caifen-module-box": { "effect": "entrance_fade", "order": 5, "delay": 0.9, "duration": 0.5 },
+        "caifen-formula": { "effect": "entrance_fade", "order": 6, "delay": 0.95, "duration": 0.5 }
       }
     },
-    "05_seismic_damping_chart": {
-      "transition": {
-        "effect": "uncover",
-        "effect_options": {
-          "direction": "left"
-        },
-        "duration": 0.65
-      },
+    "05_seismic_damping": {
       "groups": {
-        "seismic-damping-chart": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.6
-        },
-        "p05-pavilion-plate": {
-          "effects": [
-            {
-              "effect": "entrance_expand",
-              "order": 2,
-              "delay": 0.14,
-              "duration": 0.55,
-              "decelerate": 0.5
-            },
-            {
-              "effect": "emphasis_teeter",
-              "order": 4,
-              "trigger": "after-previous",
-              "delay": 0.12,
-              "duration": 0.6
-            },
-            {
-              "effect": "emphasis_teeter",
-              "trigger": "on-click",
-              "trigger_shape": "p05-dissipation-breakdown",
-              "duration": 0.6
-            }
-          ]
-        },
-        "p05-dissipation-breakdown": {
-          "effects": [
-            {
-              "effect": "entrance_rise_up",
-              "order": 3,
-              "delay": 0.14,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_flash_bulb",
-              "order": 5,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 106
-              },
-              "auto_reverse": true,
-              "trigger": "on-click",
-              "trigger_shape": "p05-pavilion-plate",
-              "duration": 0.5
-            }
-          ]
-        }
+        "p05-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.45 },
+        "seismic-damping-comparison": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.55 },
+        "damping-insight-strip": { "effect": "entrance_fade", "order": 4, "delay": 0.6, "duration": 0.5 },
+        "pavilion-cutaway-plate": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.5 },
+        "dissipation-ledger": { "effect": "entrance_fade", "order": 6, "delay": 1.05, "duration": 0.55 }
       }
     },
-    "06_timber_systems_matrix": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "05_seismic_damping_chart",
-        "pairs": {
-          "caifen-scale": {
-            "from": "p05-caifen-scale",
-            "to": "p06-caifen-scale"
-          }
-        }
-      },
+    "06_five_timber_systems": {
       "groups": {
-        "timber-systems-matrix": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.6
-        },
-        "p06-synthesis": {
-          "effects": [
-            {
-              "effect": "entrance_split",
-              "effect_options": {
-                "direction": "vertical_out"
-              },
-              "order": 2,
-              "delay": 0.18,
-              "duration": 0.6
-            },
-            {
-              "effect": "emphasis_bold_flash",
-              "order": 3,
-              "trigger": "after-previous",
-              "delay": 0.15,
-              "duration": 0.6
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 105
-              },
-              "auto_reverse": true,
-              "trigger": "on-click",
-              "trigger_shape": "p06-header",
-              "duration": 0.5
-            }
-          ]
-        }
+        "p06-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.45 },
+        "timber-systems-matrix": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.55 },
+        "ecological-consensus": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.5 }
       }
     },
-    "07_modulus_and_craft_workflow": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "06_timber_systems_matrix",
-        "pairs": {
-          "caifen-scale": {
-            "from": "p06-caifen-scale",
-            "to": "p07-caifen-scale"
-          }
-        }
-      },
+    "07_caifen_and_prefab": {
       "groups": {
-        "p07-lettering": {
-          "effects": [
-            {
-              "effect": "entrance_faded_zoom",
-              "effect_options": {
-                "direction": "in"
-              },
-              "order": 1,
-              "duration": 0.5
-            },
-            {
-              "effect": "emphasis_shimmer",
-              "order": 10,
-              "trigger": "after-previous",
-              "delay": 0.15,
-              "duration": 0.7
-            }
-          ]
-        },
-        "p07-modulus-band": {
-          "effects": [
-            {
-              "effect": "entrance_expand",
-              "order": 2,
-              "delay": 0.12,
-              "duration": 0.55
-            },
-            {
-              "effect": "emphasis_flash_bulb",
-              "order": 3,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.55
-            }
-          ]
-        },
-        "p07-step-1": {
-          "effects": [
-            {
-              "effect": "entrance_wipe",
-              "effect_options": {
-                "direction": "right"
-              },
-              "order": 4,
-              "delay": 0.1,
-              "duration": 0.4
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 108
-              },
-              "auto_reverse": true,
-              "trigger": "on-click",
-              "trigger_shape": "p07-modulus-band",
-              "duration": 0.5
-            }
-          ]
-        },
-        "p07-step-2": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 5,
-          "delay": 0.08,
-          "duration": 0.4
-        },
-        "p07-step-3": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 6,
-          "delay": 0.08,
-          "duration": 0.4
-        },
-        "p07-step-4": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 7,
-          "delay": 0.08,
-          "duration": 0.4
-        },
-        "p07-step-5": {
-          "effects": [
-            {
-              "effect": "entrance_wipe",
-              "effect_options": {
-                "direction": "right"
-              },
-              "order": 8,
-              "delay": 0.08,
-              "duration": 0.4
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 106
-              },
-              "auto_reverse": true,
-              "order": 9,
-              "trigger": "after-previous",
-              "delay": 0.1,
-              "duration": 0.5
-            }
-          ]
-        }
+        "p07-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.45 },
+        "caifen-modulus-spectrum": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.55 },
+        "caifen-core-value": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.5 },
+        "prefab-section-title": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.4 },
+        "prefab-workflow": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "delay": 0.95, "duration": 0.65 }
       }
     },
-    "08_modern_design_renaissance": {
-      "transition": {
-        "effect": "split",
-        "effect_options": {
-          "orientation": "vertical",
-          "direction": "out"
-        },
-        "duration": 0.7
-      },
+    "08_contemporary_legacy": {
       "groups": {
-        "p08-pillar-1": {
-          "effect": "entrance_unfold",
-          "order": 1,
-          "delay": 0.1,
-          "duration": 0.5
-        },
-        "p08-bridge-1": {
-          "effects": [
-            {
-              "effect": "entrance_wipe",
-              "effect_options": {
-                "direction": "right"
-              },
-              "order": 2,
-              "trigger": "after-previous",
-              "delay": 0.05,
-              "duration": 0.3
-            },
-            {
-              "effect": "path_right",
-              "effect_options": {
-                "relative": true
-              },
-              "auto_reverse": true,
-              "accelerate": 0.2,
-              "decelerate": 0.5,
-              "order": 3,
-              "trigger": "after-previous",
-              "delay": 0.04,
-              "duration": 0.65
-            }
-          ]
-        },
-        "p08-pillar-2": {
-          "effect": "entrance_unfold",
-          "order": 4,
-          "trigger": "after-previous",
-          "delay": 0.04,
-          "duration": 0.5
-        },
-        "p08-bridge-2": {
-          "effects": [
-            {
-              "effect": "entrance_wipe",
-              "effect_options": {
-                "direction": "right"
-              },
-              "order": 5,
-              "trigger": "after-previous",
-              "delay": 0.05,
-              "duration": 0.3
-            },
-            {
-              "effect": "path_right",
-              "effect_options": {
-                "relative": true
-              },
-              "auto_reverse": true,
-              "accelerate": 0.2,
-              "decelerate": 0.5,
-              "order": 6,
-              "trigger": "after-previous",
-              "delay": 0.04,
-              "duration": 0.65
-            }
-          ]
-        },
-        "p08-pillar-3": {
-          "effect": "entrance_unfold",
-          "order": 7,
-          "trigger": "after-previous",
-          "delay": 0.04,
-          "duration": 0.5
-        },
-        "p08-manifesto": {
-          "effects": [
-            {
-              "effect": "entrance_float",
-              "order": 8,
-              "trigger": "after-previous",
-              "delay": 0.14,
-              "duration": 0.65,
-              "decelerate": 0.5
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": {
-                "size": 106
-              },
-              "auto_reverse": true,
-              "order": 9,
-              "trigger": "after-previous",
-              "delay": 0.14,
-              "duration": 0.6
-            },
-            {
-              "effect": "emphasis_shimmer",
-              "trigger": "on-click",
-              "trigger_shape": "p08-pillar-3",
-              "duration": 0.7
-            }
-          ]
-        }
+        "p08-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "seal-stamp": { "effect": "entrance_fade", "order": 2, "delay": 0.05, "duration": 0.5 },
+        "deck-axis-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.15, "duration": 0.45 },
+        "future-pillar-01": { "effect": "entrance_fade", "order": 4, "delay": 0.35, "duration": 0.5 },
+        "future-pillar-02": { "effect": "entrance_fade", "order": 5, "delay": 0.6, "duration": 0.5 },
+        "future-pillar-03": { "effect": "entrance_fade", "order": 6, "delay": 0.85, "duration": 0.5 },
+        "closing-inscription": { "effect": "entrance_fade", "order": 7, "delay": 1.15, "duration": 0.6 },
+        "closing-seal": { "effect": "entrance_fade", "order": 8, "delay": 1.25, "duration": 0.5 }
       }
     }
   }
