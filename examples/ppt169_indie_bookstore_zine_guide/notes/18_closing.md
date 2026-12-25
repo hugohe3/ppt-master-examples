@@ -1,0 +1,1 @@
+最后，想把这六个字送给每一位翻完这本指南的朋友：印一份，送一份，换一份。A Zine is the world's smallest publishing house — and it can also be yours. 感谢大家的聆听与翻阅，祝你早日印出属于自己的第一本 Zine。
