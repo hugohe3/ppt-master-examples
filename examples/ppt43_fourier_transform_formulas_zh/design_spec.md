@@ -1,362 +1,310 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# fourier_transform_formulas_zh_v2 - Design Spec
+# 傅里叶变换：把信号拆成频率 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | fourier_transform_formulas_zh_v2 |
+| Project Name | 16_rebuild_fourier_transform_43_20261225 |
 | Canvas Format | PPT 4:3 (1024×768) |
+| Outline Mode | planned |
 | Page Count | 15 |
 | Primary Language | zh-CN |
-| Target Audience | 有高中数学基础的大学新生，以及做信号/图像/通信工程的开发者；会用正弦、积分与复数记号，需要系统打通傅里叶变换的直觉、推导与工程落地 |
-| Communication Intent | 先教会：用一节 45 分钟公开课沿「直觉→级数→连续变换→变换对与性质→卷积→DFT/FFT→应用→总结」把时域与频域讲通；其次让所有公式、图表与表格成为 PowerPoint 原生可编辑对象，课后可直接复制编辑与复用 |
-| Desired Audience Outcome | 听众能说清傅里叶变换在做什么、读懂并复述常见变换对与卷积定理、解释 Cooley–Tukey FFT 为何把复杂度从 O(N²) 降到 O(N log N)，并在自己领域指认一个傅里叶工程应用 |
-| Core Message / Ask / Action | 傅里叶变换是一本可逆的字典：把「随时间怎么变」翻译成「由哪些频率组成」，难的部分是记号，不是思想 |
-| Delivery Context | 有主讲人的 45 分钟高校与技术公开课现场投影（传统 4:3 投影仪；free_design 自由设计，Default 三阶段流程，Stage 1 与 Stage 2 确认由任务委派方显式授权代理完成）；次要用于课后自学、公式复用与课堂交互点击展开 |
-| Artifact Afterlife | 课后自学讲义、PowerPoint 原生可编辑公式/图表/表格素材来源、带可点击学术参考链接的延伸阅读索引 |
+| Target Audience | 有高中数学基础的大学新生与工程技术人员 |
+| Communication Intent | 公开课讲授傅里叶变换的直觉、数学推导、快速算法与工程应用，以 PowerPoint 原生可编辑公式为主角 |
+| Desired Audience Outcome | 理解波形分解为频率分量的物理与几何直觉，掌握级数、连续变换、卷积定理、DFT 与 FFT 核心公式及四大工程映射 |
+| Core Message / Ask / Action | 傅里叶变换用正交投影把信号拆成频率，借卷积定理化滑动积分为逐点相乘，并借 FFT 成为现代数字工程的底层引擎 |
 | Reading Mode | balanced |
-| Content Strategy | 平衡默认：所有历史日期、公式定义、复杂度量级与标准参数均严格来源于 `sources/fourier_transform_research.md` 与 `.facts.json` 并标出处，教学推导、整理算例与视觉编排由本卷整理 |
-| Design Style | 科学期刊 / 大学讲义 4:3（free_design）— 纸白底面、浅灰公式带状区配 3 px 普鲁士蓝左竖条、细规则线、衬线标题配黑体正文与 Cambria Math 公式、0 px 硬边直角、零阴影零圆角卡片 |
-| AI Image Acquisition Path | not applicable |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction（要求完整 15 页简体中文公开课讲稿，含 total.md 与 15 份拆分讲稿） |
-| Custom Animations | enabled — explicit user instruction（要求全谱教学原生动效：≥4 组确定性跨页 Morph、方向擦除、重点强调、dim 淡化与 ≥4 处交互点击触发） |
-| Narration Audio | disabled — workflow default（未要求音频旁白） |
-| Created Date | 2026-12-12 |
+| Speaker Notes | enabled — user |
+| Custom Animations | enabled — user |
+| Narration Audio | disabled — default |
+| Required Coverage | 和弦叠加直觉与热传导历史起源（1807/1811/1822）；正交投影系数、方波吉布斯现象与 T→∞ 连续极限；连续变换对、五大经典变换对、三大运算性质与卷积定理；香农采样定理、DFT 与 Cooley-Tukey FFT 复杂度跃迁与蝶形分解；JPEG/MRI/Wi-Fi/音频均衡四大工程应用与权威公开文献 |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 4:3 |
-| Dimensions | 1024 × 768 |
 | viewBox | `0 0 1024 768` |
-| Margins | 上下 56 px，左右 64 px |
-| Content Area | x 64–960（896 px 版面宽），y 56–712 |
 
 ## III. Visual Theme
 
 ### Theme Style
-
-- **Mode**: custom
-- **Mode References**: instructional, briefing
-- **Mode Behavior**: 以教学阶梯为主干：每页一个可验证的理解台阶，页标题写成陈述句（「求和变成积分」），上一页的结论是下一页的前提；`instructional` 负责概念分解、推导顺序与点击展开互动，`briefing` 负责变换对参考表与四领域工程应用矩阵的中性、可扫读均权陈列。每个小节先给直觉，再给公式，再给工程读法。
+- **Mode**: instructional
 - **Visual style**: custom
-- **Visual Style References**: swiss-minimal, editorial, data-journalism
-- **Visual Style Behavior**: 科学期刊与大学讲义跨页语言：`swiss-minimal` 定 12 栅格、0 px 硬边直角与克制留白；`editorial` 提供细规则线、边注栏、括号/大括号注记、小节序号与衬线/黑体互文层级；`data-journalism` 负责原生图表、原生语义表格与底部来源行、刻度注记。公式独占浅灰底带状区（secondary_bg）并以左侧 3 px 主色竖条起头；全卷零阴影、零圆角 SaaS 卡片，用细线、带状区、边注括号与锐利原生几何承载全部结构。
-- **Theme**: 一本摊开的科学讲义：公式带状区为全卷识别母题，普鲁士蓝为结构骨架，青碧标时域，朱红标频域
-- **Tone**: 克制、精确、学术透明、可被复制编辑；像排得极好的大学讲义而不是发布会
+- **Visual Style References**: editorial, swiss-minimal
+- **Visual Style Behavior**: Scientific-journal and university lecture handout aesthetic on crisp projection white, structured by fine hairline dividers, pale ledger formula bands anchored by a 3px Prussian blue left accent bar, sharp rectangular geometry, serif display headings paired with crisp sans-serif annotations, and restrained semantic teal (time domain) vs brick-red (frequency domain) color coding.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FFFFFF | 页面底色，4:3 投影下最大对比度 |
-| Secondary background | #F2F4F7 | 公式带状区、表头、边注栏与浅底面板 |
-| Primary | #123B63 | 标题、3 px 公式左竖条、坐标轴与结构主线 |
-| Accent | #C2452D | 频域侧强调：谐波峰、结论标记、复杂度警示与重点项 |
-| Secondary accent | #2E7D7B | 时域侧第二色：原始波形、对照序列与高效 FFT 标识 |
-| Body text | #1B2027 | 正文与公式文字 |
-| Secondary text | #5A6472 | 边注、刻度、小节索引与来源脚注 |
-| Divider | #D6DBE1 | 细规则线、表格水平分隔线与栅格辅助线 |
+| Background | #FFFFFF | Crisp projection white canvas |
+| Secondary background | #F2F4F7 | Pale ledger formula bands and structured data strips |
+| Primary | #123B63 | Prussian blue primary structural color and 3px left formula accent bar |
+| Accent | #C2452D | Brick-red frequency-domain highlight and spectral accent |
+| Secondary accent | #2E7D7B | Teal time-domain waveform and signal highlight |
+| Body text | #1B2027 | High-contrast ink body copy |
+| Secondary text | #5A6472 | Muted slate annotations, labels, and source lines |
+| Divider | #D6DBE1 | Fine hairline rules and academic table borders |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | 衬线/教科书体，笔画有起收，承担讲义性格 | SimSun | Cambria | serif |
-| Body | 无衬线/黑体，投影清晰，长句不糊 | Microsoft YaHei | Cambria | sans-serif |
-| Formula | 数学排版体，与导出的原生 OMML 公式同族 | Cambria Math | Cambria Math | serif |
-| Annotation | 黑体小字，边注、表内文字与坐标刻度 | Microsoft YaHei | Cambria | sans-serif |
-| Footnote | 黑体极小字，底部来源行与页码 | Microsoft YaHei | Cambria | sans-serif |
-| Display | 衬线大字，封面主标题、年代数字与量级英雄数字 | SimSun | Cambria | serif |
-
 - **Title stack**: SimSun, Cambria, serif
-- **Body stack**: Microsoft YaHei, Cambria, sans-serif
-- **Formula stack**: Cambria Math, serif
-- **Annotation stack**: Microsoft YaHei, Cambria, sans-serif
-- **Footnote stack**: Microsoft YaHei, Cambria, sans-serif
-- **Display stack**: SimSun, Cambria, serif
-- **Role rationale**: `formula` 角色使 SVG 预览回退与导出后的原生 Office Math 共用 Cambria Math；`display` 角色用于封面标题、历史年份与 N² / N log₂N 量级数字，与标题同属衬线族。
-
-### Font Size Hierarchy
+- **Body stack**: Microsoft YaHei, Arial, sans-serif
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 24 |
-| Title | 42 |
-| Subtitle | 32 |
-| Formula | 28 |
-| Annotation | 18 |
-| Footnote | 16 |
-| Display | 60 |
+| Body | 18 |
+| Title | 30 |
+| Subtitle | 20 |
+| Annotation | 15 |
+| Footnote | 13 |
 
 ## V. Layout Principles
 
-### Deck-wide Direction
-
-- **Hierarchy direction**: 自上而下——小节眉标 → 陈述句页标题 → 核心视觉/公式带状区/图表表格 → 边注读法与结论 → 底部来源行
-- **Composition tendency**: 讲义主栏 + 边注栏 / 上图下式 / 交互式左键右注的多样化 4:3 学术版式；不重复单调的均分卡片墙
-- **Cross-page continuity**: 每页左上角有 28×3 px 朱红眉标线 + 小节名；浅灰底配 3 px 竖条的公式带状区全卷统一；时域始终青碧（#2E7D7B）、频域始终朱红（#C2452D）；相邻推导页通过独立推导锚牌承接 Morph 连续性
-- **Spacing posture**: variable by page rhythm——推导与数据页 dense，引入与极限过渡页 breathing，封面与收束页 anchor
-- **Spacing anchors**: 页边距 64 px，块间距 28 px，栏间距 24 px，圆角 0 px，正文行距 1.5
+- Maintain balanced 4:3 academic cadence across all 15 slides: section eyebrow + declarative sentence title, concise intuition/context, prominent native OMML formula ledger band (`#F2F4F7` with `3px` `#123B63` left bar), visual derivation/waveform/chart/table evidence, engineering reading, and clean bottom academic source line without floating sparse boxes or dead whitespace voids.
+- Enforce sharp-cornered print discipline (`0px` corner radius) and flat elevation without drop shadows or glossy cards; encode time domain consistently in teal `#2E7D7B` and frequency domain in brick-red `#C2452D`.
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: tabler-outline
-- **Stroke Width**: 2
+- **Stroke Width**: 1.5
 
-| Icon Path | Suitable Scenarios |
+| Icon Path | Meaning |
 | --- | --- |
-| icons/tabler-outline/wave-sine.svg | 时域波形、单频正弦分量 |
-| icons/tabler-outline/math-function.svg | 公式推导、函数与数学映射 |
-| icons/tabler-outline/chart-histogram.svg | 频谱柱列、幅度分布 |
-| icons/tabler-outline/photo.svg | JPEG 图像压缩应用 |
-| icons/tabler-outline/wifi.svg | Wi-Fi OFDM 无线通信应用 |
-| icons/tabler-outline/activity-heartbeat.svg | MRI 医学成像应用 |
-| icons/tabler-outline/music.svg | 音频频谱与均衡器应用 |
-| icons/tabler-outline/clock.svg | 时间轴、采样与时移 |
-| icons/tabler-outline/repeat.svg | 周期、递归拆分与可逆往返 |
-| icons/tabler-outline/book.svg | 历史文献与课程延伸阅读 |
-| icons/tabler-outline/bulb.svg | 直觉提示、核心小结与动手实践 |
-| icons/tabler-outline/arrows-right-left.svg | 时域与频域互逆成对关系 |
-| icons/tabler-outline/external-link.svg | 可点击外部学术与开源文献链接 |
-| icons/tabler-outline/click.svg | 课堂交互点击展开提示标识 |
+| tabler-outline/music | 和弦与声学直觉 |
+| tabler-outline/wave-sine | 纯正弦波与连续时域信号 |
+| tabler-outline/wave-square | 方波合成与奇次谐波 |
+| tabler-outline/flame | 热传导物理起源 |
+| tabler-outline/math-function | 函数变换与算子 |
+| tabler-outline/math-pi | 周期、角频率与数学常数 |
+| tabler-outline/chart-bar | 频谱柱图与复杂度数据对比 |
+| tabler-outline/book | 权威教材与学术参考文献 |
+| tabler-outline/cpu | 离散计算与数字信号处理器 |
+| tabler-outline/bolt | FFT 快速分治加速 |
+| tabler-outline/photo | JPEG 图像分块压缩 |
+| tabler-outline/brain | MRI 医学成像与 k 空间 |
+| tabler-outline/wifi | Wi-Fi OFDM 多载波通信 |
+| tabler-outline/adjustments | 音频均衡器与频域滤波 |
+| tabler-outline/click | 交互式点击推导提示 |
+| tabler-outline/layers-linked | 卷积与时频域对偶映射 |
+| tabler-outline/link | 外部学术文献可点击超链接 |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P05 | chart | column_chart | 展示方波前五个奇次谐波的相对幅度按 1/k 递减 |
-| P08 | table | record_table | 五对经典连续傅里叶变换对的时域式、频域式与工程读法 |
-| P12 | chart | grouped_bar_chart | 对比直接 DFT N² 与 FFT N·log₂N 随 N 增长的复数乘加次数 |
-| P14 | table | record_table | 图像 JPEG、医学 MRI、无线 OFDM、音频均衡四领域工程应用矩阵 |
+| P05 | chart | chart/column_chart | 方波前五阶奇次谐波幅度柱状图（k=1,3,5,7,9） |
+| P08 | table | table/record_table | 五大经典连续傅里叶变换对三线学术表 |
+| P12 | chart | chart/grouped_bar_chart | 直接 DFT 与 FFT 在 N=256/512/1024 下的复数乘加次数对比图 |
+| P14 | table | table/comparison_matrix | JPEG/MRI/Wi-Fi/音频均衡四大工程应用参数与机理矩阵表 |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_wave_band.jpg | 1024x434 | 2.36:1 | 封面主视觉：一条复合波向右分解为单频正弦并收成频率竖线 | Illustration | 横贯封面下半的通栏带状插图，标题压在上方纸白留白处，波形不穿过标题 | adaptive | user | Existing | 沿用既有封面分解插图（按 1024×434 适配 4:3 封面通栏） | none | local |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| cover_wave_band.jpg | 复杂时域波形经正弦分量拆解为离散频谱的三联科学横幅插画 | no-crop | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: 从耳朵开始
+### Part 1: 直觉与历史起点
 
-#### Slide 01 - 封面：把信号拆成频率
+#### Slide 01 - 傅里叶变换：把信号拆成频率
 
-- **Audience move**: 以为「傅里叶变换」只是考试里的抽象积分公式 → 愿意把它当成一次直觉清晰的语言翻译练习
-- **Relationships**: 标题、钩子提问、主视觉插图与公开课信息之间无源给定关系（none）
-- **Cover impact**: 钩子（binding）——「一个和弦里有几个正弦波？把它数出来的那套数学，就是这节课」
-- **Composition**: 上半留白排布眉标、衬线主标题与钩子提问，下半通栏铺设分解波带插图并用顶部渐隐白罩承载副标题与原生公式说明
+- **Audience move**: 建立公开课的问题悬念与严谨学术基调，让听众一眼看懂“波形→正弦→频谱”的核心主题。
+- **Relationships**: order: 复合时域波形 → 正弦分量拆解 → 频域幅值谱
+- **Rhythm**: anchor
 - **Title**: 傅里叶变换：把信号拆成频率
-- **Core message**: 时域与频域是同一份信息的两种写法
-- **Content**: 眉标「公开课 · 45 分钟 · 面向大一新生与工程师」 · 主标题「傅里叶变换 / 把信号拆成频率」 · 钩子「一个和弦里有几个正弦波？」 · 副标题「一节课读懂级数、变换、FFT 与它们的公式」 · 说明「页面上的每一条公式、图表与表格均可在 PowerPoint 中原生编辑」
-- **Images**: 使用 §VIII 的 `cover_wave_band.jpg` 作为下半通栏主视觉
-- **Motion suggestion**: 主标题、钩子提问与下半分解插图按阅读顺序依次出现，插图自左向右擦除展开以呼应「波形→频率」方向
-- **page_rhythm**: anchor
+- **Core message**: 一段复杂信号背后的秘密，隐藏在它所包含的各个正弦频率分量之中。
+- **Cover impact**: 顶部展示清晰三联科学波形-正弦-频谱横幅 `cover_wave_band.jpg`，下方以普鲁士蓝重线引出大字宋体主标题、副标题“一个和弦里有几个正弦波？”及原生可编辑公式/图表讲义标注。
+- **Images (binding)**: cover_wave_band.jpg
+- **Content**: 主标题“傅里叶变换：把信号拆成频率”；副标题“一个和弦里有几个正弦波？”；公开课标签“数学与信号处理公开课讲义 · 4:3 原生公式版”；导读条说明全卷采用 PowerPoint 原生可编辑公式、原生图表与三线学术表，贯穿直觉、推导、算法与工程应用四段主线。
+- **Composition**: 上半区无裁切呈现 `cover_wave_band.jpg` 并配以极细学术上下框线；下半区非对称双栏：左侧大字主副标题与普鲁士蓝竖条，右侧四阶段课程路线索引（直觉起源 / 级数与变换 / 性质与卷积 / FFT 与工程）。
 
-#### Slide 02 - 一个和弦，拆成三条正弦
+#### Slide 02 - 一个和弦里有几个正弦波？
 
-- **Audience move**: 觉得「波形」只是屏幕上抖动的一条线 → 接受它是若干单频正弦波的线性叠加
-- **Relationships**: 复合波形与三条单频分量之间是 parent（整体）与 membership（成分）关系；三条分量之间是 order（频率由低到高）
-- **Composition**: 左侧上方一条青碧复合波形，经向下箭头展开为下方三条逐级加密的单频正弦，右侧用大括号汇总到边注说明，底部横贯公式带状区
-- **Title**: 听到的是一条波，里面是好几条
-- **Core message**: 叠加是听觉的常识，傅里叶只是把「有哪些分量」反算出来
-- **Content**: 合成波（空气中传到耳朵的一条波）与拆开后的三条单频分量（频率由低到高，彼此以加号叠合） · 右侧边注「三条加起来，就是上面那条波」 · 正文解读：同时按下三个琴键，耳朵听到一个和弦；每条分量只需交代幅度 A_n、频率 f_n 与初相 φ_n · 底部公式带展示有限项正弦叠加式
-- **Mathematical content**: x(t) = \sum_{n=1}^{N} A_n \sin(2\pi f_n t + \varphi_n)
-- **Motion suggestion**: 先呈合成波，再自左向右擦出三条单频分量与大括号注记，最后浮现叠加公式带
-- **page_rhythm**: breathing
+- **Audience move**: 从日常听觉经验切入，把“听到的混合声波”直观翻译成“正弦线性叠加”与“离散频谱柱”。
+- **Relationships**: membership: 混合和弦波形由三个不同频率的纯正弦分量组成，并一一对应右侧三条频谱线
+- **Rhythm**: breathing
+- **Title**: 复杂波形可分解为若干纯正弦波的线性叠加
+- **Core message**: 时域看到的是上下起伏的合成波形，频域看到的则是每个纯音的频率位置与振幅高度。
+- **Content**: 以三音和弦作直觉引入（公开课教学直觉模型，不作严格收敛定理陈述，Data class: scenario）：给定基频 f1、二次谐音 f2、三次谐音 f3 三个纯正弦波，叠加形成复杂合成波；右栏用三根砖红色频谱谱线标出各频率振幅，底部对比“时域视角（时间轴上的起伏）”与“频域视角（频率轴上的配方）”。
+- **Mathematical content**: s(t) = A_1\sin(2\pi f_1 t + \varphi_1) + A_2\sin(2\pi f_2 t + \varphi_2) + A_3\sin(2\pi f_3 t + \varphi_3) ; s(t) = \sum_{k=1}^{3} A_k \sin(\omega_k t + \varphi_k) ; \omega_k = 2\pi f_k
+- **Composition**: 顶部声明式标题 + 公式账本带；主体三段水平拆解流程（左：青绿色复合波形图；中：三层纵向堆叠纯正弦分量图并用花括号联结；右：砖红色三根离散频谱线）；底部两栏总结时域与频域的等价读法。
 
-### Part 2: 傅里叶级数
+#### Slide 03 - 历史起源：1807→1811→1822 与热传导方程
 
-#### Slide 03 - 这套级数是从热方程里逼出来的
+- **Audience move**: 打破“傅里叶级数只是工程技巧”的误解，展示它从物理热传导偏微分方程中自然诞生的历史脉络。
+- **Relationships**: order: 1807 手稿遇阻 → 1811 悬赏获奖 → 1822 出版《热的解析理论》；link: 热传导方程分离变量直接导出三角级数展开
+- **Rhythm**: dense
+- **Title**: 傅里叶级数不是工程技巧，而是解热传导方程解出来的
+- **Core message**: 傅里叶为求解金属杆温度分布提出无穷三角级数，高频空间波动在热扩散中按指数率先衰减。
+- **Content**: 傅里叶（Jean-Baptiste Joseph Fourier, 1768–1830）研究热传导时提出无穷三角级数展开函数：1807 年 12 月向法兰西研究院提交《Sur la propagation de la chaleur》手稿，因拉格朗日质疑三角级数处理方式未获发表；1811 年以修订稿赢得法国科学院热扩散悬赏；1822 年正式出版《Théorie analytique de la chaleur》（《热的解析理论》）。展示一维热传导方程与三角级数展开式，以及高频分量随时间加速抹平的温度演化图。Fact IDs: F001, F002
+- **Mathematical content**: \frac{\partial u}{\partial t} = \alpha \frac{\partial^2 u}{\partial x^2} ; f(x) = \frac{a_0}{2} + \sum_{n=1}^{\infty}\left(a_n \cos\frac{n\pi x}{L} + b_n \sin\frac{n\pi x}{L}\right) ; u_n(x,t) \propto e^{-\alpha(n\pi/L)^2 t}\sin\frac{n\pi x}{L} ; \omega_n = \frac{n\pi}{L}
+- **Composition**: 上部横向三节点历史时间轴（1807 / 1811 / 1822）配锐利箭头与史实摘要；中左双层原生公式账本（热方程 + 傅里叶三角级数）；中右展示 t=0 初始阶梯温度曲线向 t>0 平滑余弦衰减的物理示意图；底部学术出处行。
+- **Motion suggestion**: Morph anchor connecting P02 sum structure to P03 infinite series ledger.
 
-- **Audience move**: 以为傅里叶级数是信号处理发明的工程技巧 → 知道它源自 1807–1822 年的热传导物理研究
-- **Relationships**: 1807 提交手稿、1811 赢得悬赏、1822 出版专著构成 order（时间演进）；热传导物理动机与三角级数展开之间是 link（因果）
-- **Composition**: 上方三段箭头化历史年表（1807 → 1811 → 1822），中段推导锚牌衔接全宽级数公式带，下方左正文右括号边注交代物理动机
-- **Title**: 级数不是技巧，是热方程解出来的
-- **Core message**: 傅里叶的动机是解固体热扩散方程，三角级数是随之而来的数学语言
-- **Content**: 1807 年 12 月向法兰西研究院提交热传导手稿，因拉格朗日反对未获发表 · 1811 年修订稿赢得科学院悬赏，评审仍批评不够严格 · 1822 年《Théorie analytique de la chaleur》（热的解析理论）出版，级数正式进入数学 · 级数展开式与读法：任何周期为 T 的函数都可用基频 2π/T 整数倍的正余弦叠加 · 边注：他要解的是「热怎么在固体里扩散」，比现代信号处理早了一百多年
-- **Mathematical content**: f(x) = \frac{a_0}{2} + \sum_{n=1}^{\infty} \left( a_n \cos \frac{2\pi n x}{T} + b_n \sin \frac{2\pi n x}{T} \right)
-- **Motion suggestion**: 历史时间线自左向右展开；中段「级数展开」推导锚牌作为 Morph 起点，下一页平滑过渡到系数积分推导
-- **Fact IDs**: F001, F002
-- **page_rhythm**: dense
+#### Slide 04 - 正交投影与积分系数
 
-#### Slide 04 - 系数怎么算出来：用积分把一条分量挑出来
+- **Audience move**: 回答“系数 a_n, b_n, c_n 怎么算出来”的核心疑问，把抽象积分公式转化为几何上的“正交筛选/向量投影”。
+- **Relationships**: link: 不同频率三角基函数内积为零 → 积分相乘仅保留同频分量 → 导出实数系数与复指数系数
+- **Rhythm**: dense
+- **Title**: 正交性就像频率筛子，积分投影一次只留住一个谐波系数
+- **Core message**: 利用不同频率正余弦函数在一周期内积为零的正交性，把信号与目标基函数相乘积分即可唯一求出对应系数。
+- **Content**: 给出三角函数系在周期 [-T/2, T/2] 上的正交关系，说明 m≠n 时乘积正负面积完全抵消、仅 m=n 时贡献 T/2；由此写出直流项 a_0、余弦系数 a_n、正弦系数 b_n 以及借欧拉公式统一而成的复指数形式 c_n（ω_0 = 2π/T）。右侧绘制“同频相乘恒非负（面积累加）vs 异频相乘正负抵消（积分为零）”的对比波形示意图。
+- **Mathematical content**: \int_{-T/2}^{T/2} \cos(m\omega_0 t)\cos(n\omega_0 t)\,dt = \frac{T}{2}\delta_{mn} ; a_0 = \frac{2}{T}\int_{-T/2}^{T/2} f(t)\,dt ; a_n = \frac{2}{T}\int_{-T/2}^{T/2} f(t)\cos(n\omega_0 t)\,dt ; b_n = \frac{2}{T}\int_{-T/2}^{T/2} f(t)\sin(n\omega_0 t)\,dt ; c_n = \frac{1}{T}\int_{-T/2}^{T/2} f(t)e^{-in\omega_0 t}\,dt
+- **Composition**: 左侧 58% 纵向排布正交基恒等式与三组实系数 + 复指数系数账本块，用花括号将实数系数归并至复指数 c_n；右侧 38% 上下对照“同频共振积分 > 0”与“异频抵消积分 = 0”几何面积图，底部附欧拉公式统一说明。
+- **Motion suggestion**: Morph partner to P05 periodic harmonic spectrum.
 
-- **Audience move**: 看到 a_n、b_n 积分公式不知从何而来 → 明白它是一次利用正交性的「内积筛选」
-- **Relationships**: a_n 与 b_n 两条系数公式之间是 contrast（余弦与正弦镜像成对）；系数公式与正交筛选读法之间是 link（含义解释）
-- **Composition**: 顶部承接上一页的推导锚牌，中上两行公式带分别放 a_n 与 b_n 并以左右大括号归组为镜像对，下方左列逐符号解读、右列尖角标注强调周期 T 的离散约束
-- **Title**: 想知道某个频率有多少，就与它做积分
-- **Core message**: 三角函数的正交性让每个频率的分量都可以被单独称重
-- **Content**: 两条镜像系数公式：余弦系数 a_n（普鲁士蓝）与正弦系数 b_n（青碧色） · 逐符号读法：∫₀ᵀ 是在一个周期上求平均，cos(2πnx/T) 是第 n 条已知频率的「尺子」；信号贴着尺子乘积积分后，其余频率相互抵消，只剩目标分量 · 一句话总结：先固定频率，再做一次积分 · 标注提醒：周期 T 决定了可用频率只能是基频整数倍，中间取不到
-- **Mathematical content**: a_n = \frac{2}{T} \int_{0}^{T} f(x) \cos \frac{2\pi n x}{T}\, dx \quad,\quad b_n = \frac{2}{T} \int_{0}^{T} f(x) \sin \frac{2\pi n x}{T}\, dx
-- **Motion suggestion**: 从 Slide 03 经确定性 Morph 承接推导锚牌进入本页，再依次呈现 a_n、b_n 公式带与正交性解读
-- **page_rhythm**: dense
+### Part 2: 从级数到连续变换
 
-#### Slide 05 - 方波：只剩奇次谐波，幅度按 1/k 衰减
+#### Slide 05 - 方波合成与吉布斯现象
 
-- **Audience move**: 觉得级数只是抽象符号 → 看到一条具体方波被拆成可逐项检查的频率清单
-- **Relationships**: 方波展开式各项与柱状图各柱之间是 link（同一组系数的代数与图形对照）；k=1,3,5,7,9 五柱之间是 order（谐波次数递增）
-- **Composition**: 左上原生柱状图绘制前五个奇次谐波幅度，右上左右中括号框出读法要点，中下横贯方波展开式公式带，底行给出总结与整理注记
-- **Title**: 一条方波的频率清单
-- **Core message**: 级数把「形状」换成了一串可以逐项核对、按 1/k 衰减的数
-- **Content**: 前五个奇次谐波（k=1, 3, 5, 7, 9）的相对幅度依次为 1.00、0.33、0.20、0.14、0.11 · 读法要点：偶次项系数全为零，只剩奇次谐波；第 k 项幅度正比于 1/k 迅速衰减；项数越多拐角越方，但跳变处永远留有一点过冲 · 方波展开式与总括句
-- **Mathematical content**: f(t) = \frac{4}{\pi} \sum_{k=1,3,5,\dots} \frac{1}{k} \sin(k\omega t)
-- **Visualization**: 幅度谱柱状图 `square-harmonics`（k=1,3,5,7,9 相对幅度 1, 0.33, 0.2, 0.14, 0.11，由本页展开式直接算出整理）；`Native-ready` square-harmonics=yes
-- **Motion suggestion**: 柱状图自下而上擦除出现，随后切入右侧读法与下方展开公式带
-- **page_rhythm**: dense
+- **Audience move**: 用最经典的方波算例验证傅里叶级数的重建能力，并揭示不连续跳变点处不可消除的吉布斯过冲现象。
+- **Relationships**: link: 奇次谐波 1/k 幅度衰减（左原生柱图）→ 有限项叠加逐步逼近方波但在跳变沿保留 ~9% 过冲（右几何曲线）
+- **Rhythm**: dense
+- **Title**: 方波只需奇次谐波叠加，但在跳变沿必然留下约 9% 的吉布斯过冲
+- **Core message**: 奇对称方波的偶次谐波全为零，奇次谐波振幅按 4/(kπ) 缓慢衰减，使截断叠加在间断点附近始终保留约 8.95% 过冲。
+- **Native-ready**: harmonic-amplitudes=yes
+- **Content**: 展示单位方波的奇次谐波傅里叶级数展开，前五阶奇次谐波幅度（k=1: 1.273, k=3: 0.424, k=5: 0.255, k=7: 0.182, k=9: 0.141，按 4/(kπ) 整理计算）以原生柱状图呈现；右侧叠加绘制 N=1、N=3、N=9 三条部分和逼近曲线对比理想方波，并标注跳变沿 ~9% 吉布斯过冲与“增加项数仅压缩过冲宽度、不消除峰值高度”的结论。
+- **Mathematical content**: f_{\text{sq}}(t) = \frac{4}{\pi}\sum_{k=1,3,5,\dots}^{\infty}\frac{\sin(k\omega_0 t)}{k} ; A_k = \frac{4}{k\pi}\;(k=1,3,5,7,9) ; \Delta_{\text{Gibbs}} = \frac{1}{\pi}\int_{0}^{\pi}\frac{\sin x}{x}\,dx - \frac{1}{2} \approx 8.95\%
+- **Composition**: 顶部原生公式账本带；主体左右双栏等高布局：左栏放置原生可编辑柱状图 `harmonic-amplitudes`（5 根奇次谐波柱）；右栏放置自定义精细矢量波形图（理想方波虚线 + N=1/3/9 实线叠加 + 过冲放大标注）；底部工程启示条（窗函数平滑与振铃效应）。
+- **Motion suggestion**: Morph pair from P05 discrete odd-harmonic stems into P06 T→∞ continuous spectrum limit.
 
-### Part 3: 从级数到变换
+#### Slide 06 - 从级数到积分：当周期 T → ∞
 
-#### Slide 06 - 让周期变长到无穷：求和即将变成积分
+- **Audience move**: 完成本课程最关键的一次概念跃迁：解释为什么非周期信号也能拥有频谱，以及求和号为何自然演变为积分号。
+- **Relationships**: order: 周期 T=T_0（稀疏离散谱线）→ T=4T_0（加密谱线）→ T→∞（连续频谱密度包络）
+- **Rhythm**: breathing
+- **Title**: 当周期趋向无穷大，离散谱线无限加密并汇成连续频谱密度
+- **Core message**: 非周期信号可视为周期 T→∞ 的极限；谱线间距 Δω=2π/T 趋近微分 dω，傅里叶级数求和自然化为傅里叶积分。
+- **Content**: 用单脉冲信号周期延拓的三阶段演化图直观展示 T 增大如何把相邻频率间隔 Δω=2π/T 压密：从稀疏谱线到密集梳状谱，最终贴合为一条连续光滑的包络曲线 F(ω)。配三步代数过渡公式，展示 c_n·T 趋于 F(ω)、求和 ∑ 变为积分 ∫，并提前预告教材间的归一化常数约定差异。Fact ID: F011
+- **Mathematical content**: \Delta\omega = \frac{2\pi}{T} \xrightarrow{T\to\infty} d\omega ; T c_n = \int_{-T/2}^{T/2} f(t)e^{-in\omega_0 t}\,dt \to F(\omega) ; f(t) = \sum_{n=-\infty}^{\infty} (T c_n) e^{in\omega_0 t}\frac{\Delta\omega}{2\pi} ; f(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty} F(\omega)e^{i\omega t}\,d\omega
+- **Composition**: 上半区三联递进演化面板（左 T=T_0 / 中 T=4T_0 / 右 T→∞），每 panel 上方小图画时域脉冲序列（青绿），下方画对应频谱（砖红），以锐利水平箭头串联；下半区两栏：左为四步极限推导原生 OMML 账本，右为“级数 vs 变换”核心对照摘要。
 
-- **Audience move**: 以为傅里叶级数只能处理周期信号 → 预期到「周期 T → ∞」如何把离散谱线压成连续频谱
-- **Relationships**: 周期 T、2T、4T 递增与频率间隔 Δf=1/T 缩密之间是 link（因果）与 order（极限步进）；离散求和与连续积分之间是 contrast
-- **Composition**: 上半三行等距频率梳状示意图辅以向下演进箭头（T → 2T → 4T），中段全宽复指数系数公式带，下方推理文字与朱红右向过渡桥牌指向下一页
-- **Title**: 周期越长，频率排得越密
-- **Core message**: 周期趋于无穷时，间隔 1/T 缩向零，离散频率清单变成连续频谱
-- **Content**: 可用频率间隔为 Δf = 1/T：依次对比周期 T、2T、4T 的谱线密度 · 复指数级数系数式 c_n · 推演读法：积分区间扩向全实轴，相邻谱线紧挨成连续曲线 · 底部朱红极限桥牌「T → ∞ · 离散求和变成连续积分」衔接下一页
-- **Mathematical content**: c_n = \frac{1}{T} \int_{-T/2}^{T/2} f(t)\, e^{-i 2\pi n t / T}\, dt
-- **Motion suggestion**: 三层频率梳逐步呈现，底部「T → ∞」桥牌作为 Morph 起点，在下一页变形为正逆变换中间的双向字典桥
-- **page_rhythm**: breathing
+#### Slide 07 - 连续傅里叶变换对与高斯自对偶
 
-#### Slide 07 - 求和变积分：连续傅里叶变换对
+- **Audience move**: 正式定锚全卷采用的连续傅里叶变换约定，并用“高斯↔高斯”的完美对称直观建立时频不确定性直觉。
+- **Relationships**: contrast: 正变换（时域→频域，e^{-iωt}）与逆变换（频域→时域，带 1/(2π) 与 e^{+iωt}）；contrast: 窄时域高斯 ↔ 宽频域高斯
+- **Rhythm**: dense
+- **Title**: 正变换拆出频谱、逆变换还原波形，高斯脉冲在两域中互为镜像
+- **Core message**: 先明确角频率归一化约定，再掌握正逆变换的完全对称结构以及“时域越窄、频域越宽”的倒易规律。
+- **Content**: 明确声明本讲义采用 NIST DLMF 与主流工程教材常用的角频率 ω 非对称约定（正变换无前置系数，逆变换带 1/(2π)，同时提示对称 1/√(2π) 与频率 f 写法仅差常数标度，不改变物理结论）。并列呈现正变换、逆变换与高斯函数自对偶公式，底部用双曲线对照展示窄高斯脉冲（大 a）对应宽平频谱、宽高斯脉冲（小 a）对应尖锐频谱，点出时频测不准下界。Fact IDs: F010, F011, F012
+- **Mathematical content**: F(\omega) = \int_{-\infty}^{\infty} f(t)e^{-i\omega t}\,dt ; f(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty} F(\omega)e^{i\omega t}\,d\omega ; \mathcal{F}\left\{e^{-at^2}\right\} = \sqrt{\frac{\pi}{a}}\,e^{-\omega^2/(4a)}\;(a>0) ; \Delta t \cdot \Delta\omega \ge \frac{1}{2}
+- **Composition**: 顶部细长深蓝左竖条约定声明带；中段左右双联大号原生 OMML 账本块（左青绿标签“正变换 · 分析” vs 右砖红标签“逆变换 · 综合”，中间以双向水平预设箭头联结）；下段左侧高斯自对偶公式与不确定性不等式，右侧双组宽/窄高斯曲线直观对照图。
+- **Motion suggestion**: Morph anchor bridging P07 transform pair notation into P08 five-pair catalog table.
 
-- **Audience move**: 把傅里叶变换当成全新陌生公式 → 认出它正是上一页系数公式在 T → ∞ 时的极限形态
-- **Relationships**: 正变换 F(ω) 与逆变换 f(t) 之间是 link（可逆互译）；与上一页系数式之间是 order（极限推导下一步）
-- **Composition**: 顶部正变换公式带（普鲁士蓝），居中双向变换桥牌承接上一页 Morph，下方逆变换公式带（青碧色），底部左栏可逆字典解读、右栏括号标注 NIST DLMF 约定提醒
-- **Title**: 同一条式子，换成积分
-- **Core message**: 正变换与逆变换是一本可逆字典的两个方向，来回都不丢信息
-- **Content**: 正变换把时域 f(t) 读成频率分布 F(ω)；逆变换把 F(ω) 读回 f(t) · 同一份信息两种写法，通过 e^{-iωt} 同时记录幅度与相位 · 约定声明（NIST DLMF §1.14）：1/(2π) 放哪一侧、指数写 e^{-iωt} 还是 e^{-2πift} 各教材不同，换书先核对约定
-- **Mathematical content**: F(\omega) = \int_{-\infty}^{\infty} f(t)\, e^{-i\omega t}\, dt \quad,\quad f(t) = \frac{1}{2\pi} \int_{-\infty}^{\infty} F(\omega)\, e^{i\omega t}\, d\omega
-- **Motion suggestion**: 经确定性 Morph 将 Slide 06 底部极限桥牌平滑升入两行公式带之间成为双向字典桥，随后依次呈现逆变换公式与约定说明
-- **Fact IDs**: F010, F011
-- **page_rhythm**: dense
+#### Slide 08 - 五大经典傅里叶变换对
 
-#### Slide 08 - 五对要记住的经典变换对
+- **Audience move**: 为听众提供一张可随手查阅的“频谱字典”，记住五组基元对即可心算绝大多数工程信号的频谱轮廓。
+- **Relationships**: contrast: 五组时域原函数 f(t) 与其频域像函数 F(ω) 及核心直觉特性一一对照
+- **Rhythm**: dense
+- **Title**: 记住五组经典变换对，就能直觉预判绝大多数信号的频谱形态
+- **Core message**: 冲激、常数、矩形脉冲、高斯与单边指数构成信号分析的“元素周期表”，集中体现时域局部化与频域展宽的倒易律。
+- **Native-ready**: transform-pairs-table=yes
+- **Content**: 以三线学术原生表格系统对照五组经典变换对：1. 单位冲激 δ(t) ↔ 1（瞬间冲击包含全频段等幅白谱）；2. 直流常数 1 ↔ 2πδ(ω)（永不变化的信号能量全聚在零频）；3. 矩形门脉冲 rect(t/τ) ↔ τ·sinc(ωτ/2)（陡峭截断产生无限延伸旁瓣）；4. 高斯脉冲 e^{-at²} ↔ √(π/a)·e^{-ω²/(4a)}（唯一形状自对偶、无旁瓣振铃）；5. 单边指数衰减 e^{-at}u(t) ↔ 1/(a+iω)（一阶 RC 低通系统冲激响应）。下方补充五组高排版精度原生 OMML 速查条。Fact IDs: F010, F012
+- **Mathematical content**: \delta(t) \leftrightarrow 1 ; 1 \leftrightarrow 2\pi\delta(\omega) ; \operatorname{rect}\!\left(\frac{t}{\tau}\right) \leftrightarrow \tau\,\operatorname{sinc}\!\left(\frac{\omega\tau}{2}\right) ; e^{-at^2} \leftrightarrow \sqrt{\frac{\pi}{a}}\,e^{-\omega^2/(4a)} ; e^{-at}u(t) \leftrightarrow \frac{1}{a+i\omega}\;(a>0) ; f(t) \xleftrightarrow{\mathcal{F}} F(\omega)
+- **Composition**: 上中区 62% 放置清晰宽松的三线原生学术表格 `transform-pairs-table`（4 列：信号名称 / 时域 f(t) / 频域 F(ω) / 物理与工程直觉）；下区 26% 以 5 格等宽精细 OMML 公式条与迷你波形缩略图标呼应表格，实现原生表格可编辑性与原生公式排版精度的双重满足。
 
-- **Audience move**: 面对每个新信号都从头算积分 → 掌握五对可直接查表套用的高频样板
-- **Relationships**: 五行变换对之间是 membership（同属经典样板表）；每行时域与频域之间是 link（互逆一对）；矩形↔sinc 与高斯↔高斯、δ(t)↔1 与 1↔2πδ(ω) 之间是 contrast（对偶与不变性）
-- **Composition**: 主栏上方一张 5 行 3 列原生学术细线语义表（时域 f(t) | 频域 F(ω) | 直觉读法），下方配高斯自对偶原生公式带与双向对偶规律总结
-- **Title**: 五对变换，记住就能用
-- **Core message**: 常见信号的频域长相可以查表套用，核心直觉是「时域越窄，频域越宽」
-- **Content**: 五对经典变换对（按本课 NIST ω 约定）：rect(t) ↔ sinc(ω/2π)（窗越窄频谱越宽）；e^(-t²/2) ↔ √(2π) e^(-ω²/2)（变过去仍是高斯）；δ(t) ↔ 1（一瞬间含所有频率）；1 ↔ 2πδ(ω)（常量能量全聚零频）；cos(ω₀t) ↔ π[δ(ω−ω₀)+δ(ω+ω₀)]（单频只在两处有值） · 底部原生公式带突出高斯不变性与对偶规律 · 来源：Stanford EE261
-- **Mathematical content**: e^{-t^2/2} \longleftrightarrow \sqrt{2\pi}\, e^{-\omega^2/2}
-- **Visualization**: 经典变换对参考表 `transform-pairs`（5 行 3 列：时域 f(t)、频域 F(ω)、直觉读法，纯文本学术细线原生语义表）；`Native-ready` transform-pairs=yes
-- **Motion suggestion**: 原生语义表自上而下擦除展开，随后呈现下方高斯自对偶公式带与对偶洞察
-- **Fact IDs**: F012
-- **page_rhythm**: dense
+### Part 3: 运算性质与卷积定理
 
-### Part 4: 三条性质与卷积
+#### Slide 09 - 三大核心运算性质：线性、时移与调制
 
-#### Slide 09 - 线性、时移、调制：三条最常用的性质
+- **Audience move**: 说明傅里叶变换为什么好用——时域里的加权叠加、延时与载波搬移在频域都变成极简代数运算。
+- **Relationships**: contrast: 线性（叠加保真）、时移（只改相位不改幅值）、调制（频谱整体搬移）三条核心性质并列展开
+- **Rhythm**: dense
+- **Title**: 线性、时移与调制三条性质，搭起通信与滤波的频域代数骨架
+- **Core message**: 线性允许拆解后分别计算，时移仅引入线性相位旋转，调制则把基带频谱精准搬运到指定载波频道。
+- **Content**: 纵向三行结构化账本带分别呈现线性、时移、调制（频移）三条性质的原生 OMML 公式；右侧对应放置三个可点击交互的直觉揭秘按钮与解析卡片（演示时点击各性质标签按钮触发对应直觉与工程读法显现：线性→多路信号互不干扰；时移→延迟 t_0 不改变振幅谱 |e^{-iωt_0}|=1，仅按斜率 -t_0 线性旋转相位；调制→乘以载波把低频语音/数据搬到高频无线信道，避免频道撞车）。Fact ID: F012
+- **Mathematical content**: \mathcal{F}\{af(t)+bg(t)\} = aF(\omega)+bG(\omega) ; \mathcal{F}\{f(t-t_0)\} = e^{-i\omega t_0}F(\omega) ; \left|e^{-i\omega t_0}\right| = 1 ; \mathcal{F}\{f(t)e^{i\omega_0 t}\} = F(\omega-\omega_0) ; \mathcal{F}\{f(t)\cos(\omega_0 t)\} = \frac{1}{2}\left[F(\omega-\omega_0)+F(\omega+\omega_0)\right]
+- **Composition**: 左列 58% 排布三条带普鲁士蓝左竖条的原生 OMML 性质账本；右列 38% 对应三条可点击交互卡组（顶部学术索引点击按钮 + 对应几何小图与工程读法区，作为 `trigger_shape` 交互目标）。
+- **Motion suggestion**: Interactive click triggers (`trigger_shape`) on the 3 property index buttons revealing each property's intuition & engineering card.
 
-- **Audience move**: 信号稍一变化就重算积分 → 学会用三条基本性质把新信号化归到已知变换对
-- **Relationships**: 线性、时移、调制三条性质是 membership（同属化归工具）；时移与调制之间是 contrast（时域平移改相位 vs 时域乘载波搬频谱）
-- **Composition**: 左列三枚锐角标签牌作为课堂交互点击按钮，中列三条等高公式带放原生 OMML 表达式，右列三块工程直觉注释区支持点击各自标签触发展开，底部锚牌衔接卷积定理
-- **Title**: 会用性质，就不用重算积分
-- **Core message**: 性质负责把新信号拆解、平移或搬移，化归成上一页表里已有的样板
-- **Content**: 线性：a f(t)+b g(t) ↔ a F(ω)+b G(ω)，分开算再相加 · 时移：f(t−t₀) ↔ e^{-iωt₀} F(ω)，延迟不改变幅度谱，只引入相位因子 · 调制：f(t) e^{iω₀t} ↔ F(ω−ω₀)，乘载波把整段频谱整体搬到 ω₀（调幅广播与上变频） · 底部引导：点击左侧三个性质标签可分别展开对应工程直觉；性质之后，最核心的一条是下一页的卷积定理
-- **Mathematical content**: a f(t) + b g(t) \leftrightarrow a F(\omega) + b G(\omega), \quad f(t-t_0) \leftrightarrow e^{-i\omega t_0} F(\omega), \quad f(t)\, e^{i\omega_0 t} \leftrightarrow F(\omega - \omega_0)
-- **Motion suggestion**: 三条公式带顺次入场；点击左侧「线性」「时移」「调制」标签分别触发对应右侧工程直觉卡展开（3 处 trigger_shape）；底部「性质→卷积」桥牌作为 Morph 起点连向 Slide 10
-- **page_rhythm**: dense
+#### Slide 10 - 卷积定理：把滑动积分变成逐点相乘
 
-#### Slide 10 - 卷积定理：滤波在频域只是一次乘法
+- **Audience move**: 推向全卷理论高潮——揭示傅里叶变换之所以主宰信号与系统领域的核心定理：卷积定理。
+- **Relationships**: link: 时域卷积 (f*g)(t) 经正向傅里叶变换等价于频域逐点相乘 F(ω)·G(ω)，再经逆变换返回时域输出
+- **Rhythm**: breathing
+- **Title**: 卷积定理把时域里繁琐的滑动积分，变成频域里的逐点相乘
+- **Core message**: 任何线性时不变滤波或音频均衡过程，在频域只需把信号频谱与传递函数逐频点相乘即可完成。
+- **Content**: 依据 NIST DLMF §1.14 给出卷积积分与卷积定理权威表述：若 f(t) 与 g(t) 在 (-∞, ∞) 上绝对可积，则 (f*g)(t) 亦绝对可积且其傅里叶变换等于 F(ω)·G(ω)。构建经典“时域↔频域”可交换矩形闭环图：直接走上路径需做复杂反转平移积分，绕行下路径只需“正变换 → 逐点相乘 → 逆变换”。补充对偶形式及音频均衡器/LTI 系统传递函数 Y(ω)=H(ω)X(ω) 的工程解释。Fact ID: F010
+- **Mathematical content**: (f * g)(t) = \int_{-\infty}^{\infty} f(\tau)\,g(t-\tau)\,d\tau ; \mathcal{F}\{f * g\}(\omega) = F(\omega)\cdot G(\omega) ; Y(\omega) = H(\omega)\,X(\omega) ; \mathcal{F}\{f\cdot g\}(\omega) = \frac{1}{2\pi}(F * G)(\omega)
+- **Composition**: 中央突出一个大幅“时域—频域交换图”（顶部青绿框为时域卷积，底部砖红框为频域乘法，左右用粗实原生箭头标出 F 与 F^{-1}）；图表正中嵌普鲁士蓝重边定理焦点公式块；底部双栏分别给出对偶性质公式与音频均衡工程读法。
+- **Motion suggestion**: Focal emphasis pulse on central Convolution Theorem banner; Morph transition connecting frequency-domain multiplication to P11 discrete computation.
 
-- **Audience move**: 把滤波与卷积当成难算的积分 → 理解滤波、均衡与模糊在频域都是逐点乘法
-- **Relationships**: 时域卷积积分与频域乘积之间是 link（定理等价）；变到频域 → 乘传递函数 → 变回时域构成 order（工程三步流程）
-- **Composition**: 顶部承接上一页性质桥牌，主区居中高亮卷积定理公式带，中段三枚密接 V 形箭头（chevron）配乘号标记构成三步滤波流程，下方定理前提与均衡器日常读法
-- **Title**: 时域卷积，频域相乘
-- **Core message**: 一切「滤波」「均衡」「模糊」在频域里都简化为乘上一条传递函数
-- **Content**: 卷积定理（NIST DLMF §1.14）：若 f、g 绝对可积，则 (f*g)(t) 的变换等于 F(ω)·G(ω) · 三步工程管线：① 变到频域 → ② 乘传递函数 G(ω) → ③ 变回时域 · 均衡器直觉：推子高低就是 G(ω) 的形状，调音色与频域相乘是同一件事
-- **Mathematical content**: (f * g)(t) = \int_{-\infty}^{\infty} f(t-s)\, g(s)\, ds \;\longleftrightarrow\; F(\omega)\, G(\omega)
-- **Motion suggestion**: 经 Morph 承接 Slide 09 桥牌进入；卷积定理公式带入场后施加焦点强调（emphasis_grow_shrink），再自左向右擦出三步流程箭头与均衡器读法
-- **Fact IDs**: F010
-- **page_rhythm**: dense
+### Part 4: 离散化与快速算法
 
-### Part 5: 离散与快速
+#### Slide 11 - 采样定理与离散傅里叶变换（DFT）
 
-#### Slide 11 - 计算机只有采样点：积分变回有限求和
+- **Audience move**: 把连续数学拉进数字计算机世界：先用香农采样定理证明离散采样不丢信息，再写出有限长序列的 DFT 公式。
+- **Relationships**: order: 连续带限信号 f(t) → 满足 f_s ≥ 2W 均匀采样得 x[n] → 有限 N 点 DFT 得离散频谱 X[k]
+- **Rhythm**: dense
+- **Title**: 采样定理保证离散化不丢信息，DFT 让计算机能直接算频谱
+- **Core message**: 只要采样率不低于信号最高带宽的两倍，连续波形就可无损化为 N 点序列，进而用有限求和 DFT 求出离散频谱。
+- **Content**: 引述香农 1949 年《Communication in the Presence of Noise》采样定理：带宽限于 W 的信号可由每秒 2W 个采样完全确定，这是连续变换过渡到离散变换的合法性依据。展示连续曲线经采样脉冲梳变为离散点列 x[n]=f(nT_s) 的示意图；下方以双联账本给出 N 点正向 DFT 与逆向 IDFT 的原生 OMML 公式，并指出直接按定义对每个 k 求 N 项和需要 N² 次复数乘加，埋下 P12 算法瓶颈伏笔。Fact ID: F009
+- **Mathematical content**: f_s \ge 2W \quad \left(T_s \le \frac{1}{2W}\right) ; x[n] = f(nT_s),\; n=0,1,\dots,N-1 ; X[k] = \sum_{n=0}^{N-1} x[n]\,e^{-i\frac{2\pi}{N}kn} ; x[n] = \frac{1}{N}\sum_{k=0}^{N-1} X[k]\,e^{i\frac{2\pi}{N}kn}
+- **Composition**: 上半区左文右图阐述香农采样定理（左为定理要点与 f_s≥2W 公式，右为青绿连续波形+采样点列+频谱周期延拓不混叠示意图）；下半区并排双账本展示正/逆 DFT 原生公式，右侧配 O(N²) 运算量警示标签衔接下一页。
+- **Motion suggestion**: Morph pair transitioning P11 O(N²) DFT cost badge into P12 complexity comparison.
 
-- **Audience move**: 怀疑连续积分无法在计算机上运行 → 知道香农采样定理给出离散化的数学合法性
-- **Relationships**: 采样定理与 DFT 定义之间是 link（前提与导出）；连续积分与 N 项有限求和之间是 contrast
-- **Composition**: 上左香农采样定理框配向下推导箭头，上右「DFT 离散化」锚牌作为三页 Morph 链起点，中段全宽 DFT 公式带，下方左列对比解读、右列括号框标出 N 输入 ↔ N 输出守恒
-- **Title**: 采样让积分变成有限求和
-- **Core message**: 离散傅里叶变换（DFT）是连续变换在离散采样点上的可计算版本
-- **Content**: 采样定理（Shannon, 1949）：带宽限于 W 的信号可由每秒 2W 个采样完全确定，不丢信息 · N 点 DFT 定义式：积分变 N 项求和，连续频率 ωt 变离散频点 2πkn/N · 守恒观：N 个复数进去、N 个复数出来，信息不增不减，只是换了频率坐标 · 追问：这条公式在机器上算起来贵不贵？
-- **Mathematical content**: X_k = \sum_{n=0}^{N-1} x_n\, e^{-i 2\pi k n / N}, \quad k = 0, 1, \dots, N-1
-- **Motion suggestion**: 采样定理与向下箭头先现，随后展开 DFT 公式带；右上 DFT 锚牌作为三页 Morph 链首节点连向 Slide 12
-- **Fact IDs**: F009
-- **page_rhythm**: dense
+#### Slide 12 - 复杂度跃迁：直接 DFT vs 快速 FFT
 
-#### Slide 12 - 直接算要 N² 次：为何朴素 DFT 算不动
+- **Audience move**: 用震撼的数量级对比证明 FFT 为何被誉为改变现代工程的伟大算法，并还原高斯 1805 至 Cooley–Tukey 1965 的学术史。
+- **Relationships**: contrast: 直接 DFT O(N²) 与 FFT O(N log_2 N) 在 N=256/512/1024 下的复数乘加量级悬殊对比
+- **Rhythm**: dense
+- **Title**: 当 N=1024 时，FFT 把百万次乘加压缩至一万次，提速约 102 倍
+- **Core message**: Cooley–Tukey 分治算法把 DFT 复杂度从 O(N²) 降至 O(N log₂N)，使实时频谱分析与高速通信成为现实。
+- **Native-ready**: dft-fft-complexity=yes
+- **Content**: 给出 Cooley & Tukey (1965) 经典论文出处与高斯约 1805 年手稿史前史（Heideman, Johnson, Burrus 1984 考证）。左栏以原生分组柱状图对比 N=256、512、1024 时的复数乘加次数（单位：千次，由复杂度公式整理计算）：N=256 为 65.5 对 2.0（约 32 倍）；N=512 为 262.1 对 4.6（约 57 倍）；N=1024 为 1048.6 对 10.2（约 102 倍）；并附 N=4096 时 1677.7 万对 4.9 万（约 341 倍）的延伸注释。右栏上下对比直接 DFT 的 O(N²) 瓶颈与 FFT 的 O(N log₂N) 跃迁公式。Fact IDs: F003, F004
+- **Mathematical content**: C_{\text{DFT}}(N) = O(N^2) \;\; \text{vs} \;\; C_{\text{FFT}}(N) = O(N\log_2 N) ; \frac{N^2}{N\log_2 N} = \frac{N}{\log_2 N} ; N=1024:\; \frac{1{,}048{,}576}{10{,}240} \approx 102.4\times
+- **Composition**: 左栏 58% 放置原生可编辑分组柱状图 `dft-fft-complexity`（标注整理计算口径与倍速标注）；右栏 38% 上段为直接 DFT O(N²) 瓶颈框（动画中配合 `after_effect: dim` 退暗），中段为 FFT O(N log₂N) 砖红高亮公式与倍速公式，下段为 1805 高斯→1965 Cooley–Tukey 史料条。
+- **Motion suggestion**: `after_effect: dim` on the brute-force O(N²) block after FFT highlight enters; Morph pair leading into P13 butterfly decomposition.
 
-- **Audience move**: 认为写出 DFT 就能直接上实时系统 → 看清 O(N²) 增长断崖与 FFT O(N log₂N) 的数量级鸿沟
-- **Relationships**: 直接 DFT N² 与 FFT N·log₂N 之间是 contrast（计算量悬殊对比）；N=256、512、1024 三组样本规模之间是 order（递增）
-- **Composition**: 顶部承接三页 Morph 链中的复杂度锚牌并配精简 DFT 求和代价公式带；下方左半放原生分组柱状图对比 N² 与 N·log₂N，右半上下两块切角对比卡分别呈现「朴素硬算 O(N²)」与「FFT 分治 O(N log₂N)」及按 N² 与 N log₂N 计算的约 102 倍 / 341 倍理论运算量差
-- **Title**: 每个频点都要遍历所有样本
-- **Core message**: 慢的不是数学定义，而是照定义硬算的 O(N²) 路径；FFT 把同一结果降到 O(N log₂N)
-- **Content**: DFT 求和代价：每个 k 遍历 N 个样本，N 个 k 共需 O(N²) 次复数乘加 · 对比数据（由量级公式整理）：N=256 时 65,536 对 2,048（32 倍）；N=512 时 262,144 对 4,608（57 倍）；N=1024 时 1,048,576 对 10,240（约 102 倍）；N=4096 时 16,777,216 对 49,152（约 341 倍） · 结论：1965 年 Cooley–Tukey 没改公式，只消除了重复计算的旋转因子
-- **Mathematical content**: \mathrm{cost}_{\mathrm{DFT}} = \mathcal{O}(N^2) \;\longrightarrow\; \mathrm{cost}_{\mathrm{FFT}} = \mathcal{O}(N \log_2 N)
-- **Visualization**: 复杂度对比分组柱状图 `dft-vs-fft-cost`（N=256、512、1024 下直接算 N² 与 FFT N·log₂N 的复数乘加千次数，由量级公式整理）；`Native-ready` dft-vs-fft-cost=yes
-- **Motion suggestion**: 经 Morph 承接 Slide 11 锚牌并继续传向 Slide 13；柱状图入场后，右上「朴素 O(N²)」块在展示后通过 after_effect dim 淡化退后，右下「FFT O(N log₂N) · 102×/341×」块施加焦点强调突出胜出
-- **Fact IDs**: F003
-- **page_rhythm**: dense
+#### Slide 13 - Cooley–Tukey 基-2 蝶形分解与旋转因子
 
-#### Slide 13 - Cooley–Tukey：奇偶拆分与蝶形递归
+- **Audience move**: 揭开 FFT 提速百倍的内部机械原理：把长度为 N 的序列按奇偶下标一分为二，借旋转因子的对称性让一对计算复用结果。
+- **Relationships**: parent: N 点总变换 X[k] 拆分为偶下标子变换 E[k] 与奇下标子变换 O[k]，经蝶形交叉节点同步输出上半谱与下半谱
+- **Rhythm**: dense
+- **Title**: 按奇偶下标二分并复用旋转因子，是蝶形单元省掉一半算力的秘密
+- **Core message**: 利用旋转因子 W_N^{k+N/2} = -W_N^k 的反对称性，一次复数乘法即可同时算出 X[k] 与 X[k+N/2] 两个频点。
+- **Content**: 展示基-2 时间抽取（DIT）的核心推导：把 x[n] 分为偶数项 x[2m] 与奇数项 x[2m+1]，分别做 N/2 点子 DFT 得 E[k] 与 O[k]；借旋转因子 W_N^k = e^{-i2πk/N} 的周期性与对称性，得到 X[k] = E[k] + W_N^k O[k] 与 X[k+N/2] = E[k] - W_N^k O[k]，递归 log₂N 层完成全部分解。绘制清晰的基-2 蝶形信号流图，并在右侧提供两个可点击触发按钮，点击分别展开偶序列 E[k] 与奇序列 O[k] 的完整子变换推导公式。Fact ID: F003
+- **Mathematical content**: X[k] = E[k] + W_N^k O[k] ; X[k + N/2] = E[k] - W_N^k O[k] ; W_N^k = e^{-i\frac{2\pi}{N}k},\;\; W_N^{k+N/2} = -W_N^k ; E[k] = \sum_{m=0}^{N/2-1} x[2m]\,W_{N/2}^{mk} ; O[k] = \sum_{m=0}^{N/2-1} x[2m+1]\,W_{N/2}^{mk}
+- **Composition**: 左上半区放核心蝶形公式双联账本；左下半区绘制高精度几何蝶形信号流图（青绿偶通道 E[k]、砖红奇通道 O[k]、旋转因子乘法节点、交叉信号线与原生加减号预设）；右栏上下设置两个交互式点击展开区（按钮 1：查看偶序列 E[k] 子变换；按钮 2：查看奇序列 O[k] 子变换；底部补充递归树深度 log₂N 结论）。
+- **Motion suggestion**: Interactive click triggers (`trigger_shape`) on the Even E[k] and Odd O[k] derivation tabs revealing their sub-transform OMML derivation panels.
 
-- **Audience move**: 把 FFT 当作神秘黑箱库函数 → 看懂按奇偶下标拆半、旋转因子合并并递归 log₂N 层的核心机制
-- **Relationships**: N 点输入分解为偶数项 E_k 与奇数项 O_k 构成 parent（拆分）与 link（经旋转因子 W_N^k 合并为 X_k）；逐层减半构成 order（log₂N 层递归）
-- **Composition**: 顶部承接三页 Morph 链终点并呈现合并公式带；中段绘制由原生几何（homePlate、chevron、diamond、leftBrace）组成的基-2 奇偶蝶形分治图，其中「偶数项 E[k]」与「奇数项 O[k]」为交互点击触发器；下方左右两栏为点击后分别展开的 E_k 与 O_k 详细公式与机制卡
-- **Title**: 拆成奇偶两半，再递归下去
-- **Core message**: 把一个长度为 N 的变换拆成两个 N/2 的子变换，每层 N 次、共 log₂N 层，总代价落到 O(N log₂N)
-- **Content**: 奇偶合并主公式：X_k = E_k + e^{-i2πk/N} O_k · 蝶形分治图：N 点序列 x[n] 按下标奇偶分流至偶数半程 E_k 与奇数半程 O_k，经旋转因子菱形节点 W_N^k 合回 X_k，对 N/2 递归 log₂N 层 · 交互展开（点击「偶数项 E[k]」与「奇数项 O[k]」）：分别揭示偶数子变换 E_k 与奇数子变换 O_k 的完整求和式及周期减半逻辑 · 史实出处：Cooley & Tukey (1965)；高斯约 1805 年手稿已有等价做法（Heideman 等, 1984）
-- **Mathematical content**: X_k = E_k + e^{-i 2\pi k / N} O_k, \quad E_k = \sum_{m=0}^{N/2-1} x_{2m}\, e^{-i 2\pi k m / (N/2)}, \quad O_k = \sum_{m=0}^{N/2-1} x_{2m+1}\, e^{-i 2\pi k m / (N/2)}
-- **Motion suggestion**: 经 Morph 完成 P11→P12→P13 三页连续链；蝶形主图先现，点击「偶数项 E[k]」与「奇数项 O[k]」分别触发下方对应详细推导卡展开（2 处 trigger_shape）
-- **Fact IDs**: F003, F004
-- **page_rhythm**: dense
+### Part 5: 工程落地与延伸文献
 
-### Part 6: 用在哪里，以及下一步
+#### Slide 14 - 四大工程应用矩阵：JPEG、MRI、Wi-Fi 与音频均衡
 
-#### Slide 14 - 你每天都在用的四个傅里叶
+- **Audience move**: 将前面十三页的数学公式落地到听众每天接触的四类真实技术系统中，建立“同一个数学引擎驱动万千工程”的全局认知。
+- **Relationships**: contrast: JPEG、MRI、Wi-Fi 与音频均衡四类工程场景在标准出处、数学核心、频域操作与关键参数上的横向对照
+- **Rhythm**: dense
+- **Title**: 从 JPEG 压缩到 Wi-Fi 通信，傅里叶思想已嵌入四类现代数字基建
+- **Core message**: 无论是舍弃人眼不敏感的高频分量，还是直接在频域采集或调制子载波，四大工程应用本质上都是时频变换的变体。
+- **Native-ready**: engineering-applications-table=yes
+- **Content**: 以三线学术原生矩阵表横向对比四大工程应用：1. JPEG 图像压缩（ITU-T Rec. T.81, 1992 / ISO 10918-1）：8×8 不重叠分块做二维离散余弦变换（DCT），量化高频系数后之字形扫描与熵编码；2. MRI 磁共振成像（Twieg, Medical Physics, 1983）：在傅里叶空间（k 空间）沿梯度轨迹直接采样，再做二维逆傅里叶变换重建解剖图像；3. Wi-Fi 无线通信（IEEE Std 802.11a-1999）：non-HT 20 MHz OFDM 采用 64 点 FFT、20 MHz 采样率，含 48 数据子载波与 4 导频子载波（子载波间隔 312.5 kHz 为 20 MHz/64 整理结果）；4. 音频均衡与频谱分析（卷积定理 + FFT）：均衡器按频段增减增益等价于频域乘传递函数 H(ω) 再逆变换回时域。表下给出基线 JPEG 二维 8×8 DCT 原生 OMML 公式及 MRI/OFDM 核心表达式。Fact IDs: F003, F005, F006, F007, F008, F010
+- **Mathematical content**: F(u,v) = \frac{1}{4}C(u)C(v)\sum_{x=0}^{7}\sum_{y=0}^{7} f(x,y)\cos\frac{(2x+1)u\pi}{16}\cos\frac{(2y+1)v\pi}{16} ; I(x,y) = \iint S(k_x,k_y)\,e^{i2\pi(k_x x+k_y y)}\,dk_x\,dk_y ; \Delta f = \frac{f_s}{N_{\text{FFT}}} = \frac{20\,\text{MHz}}{64} = 312.5\,\text{kHz}
+- **Composition**: 上中区 58% 放置高可读性三线原生学术矩阵表 `engineering-applications-table`（5 列：工程场景 / 权威标准与出处 / 变换核 / 关键参数 / 频域核心操作），搭配四枚细线 `tabler-outline` 领域图标；下区 30% 双栏账本展示 JPEG 二维 8×8 DCT 核心公式与 MRI k 空间 / OFDM 子载波公式。
+- **Motion suggestion**: Morph pair carrying the 4-domain synthesis cadence into P15 closing synthesis ribbon.
 
-- **Audience move**: 把变换当成黑板上的考题 → 认出照片压缩、医院核磁、路由器 Wi-Fi 与耳机均衡器都在跑它
-- **Relationships**: 图像 JPEG、医学 MRI、无线 Wi-Fi、音频均衡四领域构成 membership（同属已落地的工业标准）；每个领域与其物理信号、频域操作和标准出处构成 link
-- **Composition**: 左侧窄图标栏对齐右侧四行四列原生学术语义表格（应用领域 | 物理信号 | 频域操作与参数 | 标准与出处），下方横贯 JPEG 8×8 二维 DCT 原生公式带与括号读法
-- **Title**: 图像、医学、无线、声音
-- **Core message**: 频域思想早已写进国际标准，支撑着每天接触的影像、医疗与通信设备
-- **Content**: 四领域应用矩阵：JPEG 图像压缩（8×8 块做 DCT，量化与熵编码，ITU-T T.81, 1992）；MRI 医学成像（沿 k 空间轨迹采样后逆变换重建，Twieg, 1983）；Wi-Fi 无线通信（20 MHz OFDM 用 64 点 FFT、48 数据+4 导频子载波、间隔 312.5 kHz 整理，IEEE 802.11a-1999）；音频均衡（频域乘传递函数 G(ω) 再逆变换，卷积定理 NIST §1.14） · 下方展示基线 JPEG 的二维 8×8 DCT 原生公式
-- **Mathematical content**: S_{vu} = \frac{1}{4} C_u C_v \sum_{x=0}^{7} \sum_{y=0}^{7} s_{yx} \cos\frac{(2x+1)u\pi}{16} \cos\frac{(2y+1)v\pi}{16}
-- **Visualization**: 四领域工程应用矩阵 `applications-matrix`（4 行 4 列纯文本学术细线原生语义表）；`Native-ready` applications-matrix=yes
-- **Motion suggestion**: 图标轨与原生语义表协同自上而下展开，随后呈现下方二维 DCT 公式带与总结注记
-- **Fact IDs**: F005, F006, F007, F008, F010
-- **page_rhythm**: dense
+#### Slide 15 - 知识主线总览与权威延伸文献
 
-#### Slide 15 - 带走三句话，和三条延伸路径
+- **Audience move**: 帮听众把 15 页内容压缩成一条可带走记忆的四步公式路线图，并提供三份可直接点击访问的权威学术开源入口。
+- **Relationships**: order: 01 正弦叠加与级数 → 02 连续变换与对偶 → 03 卷积与采样桥梁 → 04 FFT 与数字工程
+- **Rhythm**: anchor
+- **Title**: 一条四步主线串起傅里叶全景，附三份权威公开延伸文献
+- **Core message**: 从物理直觉到工程基建，傅里叶变换始终在做同一件事：换到频率坐标系，把复杂运算变简单。
+- **Hyperlinks**: Stanford EE261 公开课 -> https://see.stanford.edu/Course/EE261 ; NIST DLMF §1.14 积分变换手册 -> https://dlmf.nist.gov/1.14 ; Cooley & Tukey (1965) FFT 原始论文 -> https://ui.adsabs.harvard.edu/abs/1965MaCom..19..297C
+- **Content**: 上半区四步阶梯知识路线图，每步配一句核心口诀与一枚关键原生 OMML 里程碑公式（级数展开、连续变换积分、卷积定理、FFT 复杂度）；下半区三条精排学术文献索引卡，内嵌 PowerPoint 原生可点击外部超链接：Stanford EE261《The Fourier Transform and its Applications》（Brad Osgood）、NIST《Digital Library of Mathematical Functions》§1.14 Integral Transforms、Cooley & Tukey (1965)《An algorithm for the machine calculation of complex Fourier series》（Mathematics of Computation 19(90):297–301）。底部以一句结语收束全卷。Fact IDs: F003, F010, F012
+- **Mathematical content**: f(t) = \sum_{n=-\infty}^{\infty} c_n e^{in\omega_0 t} ; F(\omega) = \int_{-\infty}^{\infty} f(t)e^{-i\omega t}\,dt ; \mathcal{F}\{f*g\} = F\cdot G ; O(N^2) \xrightarrow{\text{FFT}} O(N\log_2 N)
+- **Composition**: 上半区 4 列等宽带顶线编号的递进路线带（以原生右箭头串联四枚核心公式）；下半区三条横向学术书目行（每行左标序号与图书图标、中放文献题名与导读说明、右置可点击普鲁士蓝超链接锚点与外链图标）；底部细线结语栏。
 
-- **Audience move**: 听完一节 45 分钟公开课 → 带走三条可复述的核心心法与三处权威可点击的原始文献/课程入口
-- **Relationships**: 三条核心结论与全卷各节构成 parent-membership；三条可点击参考入口与动手实践构成并列延伸路径（membership / contrast）
-- **Closing impact**: 收束（binding）——「记号是门槛，思想不是：傅里叶变换只是把『怎么变』翻译成『由哪些频率组成』」，配全卷最后一条朱红左竖条公式带
-- **Composition**: 上方三条浅灰细条带归纳全课三句核心结论，中段左右两张锐角切角面板分别提供「权威文献与公开课（含 3 处可点击原链）」与「课后动手检验」，底部以可逆变换公式带与收束句落幕
-- **Title**: 三句话，和继续走下去的路
-- **Core message**: 会读变换对、会用卷积定理、讲清 FFT 为何变快，这节课就真正到位了
-- **Content**: 三句带走结论：一、时域与频域是同一份信息的两种写法，靠一对积分互译；二、滤波、均衡与模糊在频域都是一次乘法（卷积定理）；三、FFT 没换数学，只换了算路（O(N²) → O(N log N)） · 权威延伸阅读（可点击超链接）：Stanford EE261 公开课、NIST DLMF §1.14 积分变换手册、Cooley & Tukey 1965 原始论文 · 动手检验：自己手写一个 8 点 DFT，并与标准库逐项核对 · 收束公式与结语
-- **Mathematical content**: f(t) \xrightarrow{\;\mathcal{F}\;} F(\omega) \xrightarrow{\;\mathcal{F}^{-1}\;} f(t)
-- **Hyperlinks**: Stanford EE261 课程 → https://see.stanford.edu/Course/EE261 ; NIST DLMF §1.14 → https://dlmf.nist.gov/1.14 ; Cooley & Tukey (1965) 论文 → https://ui.adsabs.harvard.edu/abs/1965MaCom..19..297C
-- **Motion suggestion**: 三条核心结论依次亮出，随后呈现延伸文献与动手建议面板，最后落脚在可逆变换公式带与收束语
-- **Fact IDs**: F003, F010, F012
-- **page_rhythm**: anchor
+## Forbidden
 
-## X. Speaker Notes Requirements
-
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: 每页一段连贯流畅的公开课口语讲稿：开篇一句自然承接上一页，中段逐符号把页面上的公式、图表与表格读成直觉人话（点出交互页如何点击展开与对比页的重点停顿），结尾一句点明本页带走结论或引出下一页问题；历史年份、论文出处与标准参数在讲稿中自然口述核对，不杜撰页面外的新数字，不写入任何 Markdown 列表标记或舞台提示标签
-- **Total duration**: 约 45 分钟（15 页，平均每页 2.5–3.5 分钟，核心推导与交互页略长）
-- **Notes style**: 讲授式口语，面向大一新生与工程师的清晰解释度，自然融入课堂提问互动
-- **Presentation purpose**: 先教会时域→频域这条路径，再让公式、图表与表格成为可带走复用的原生素材
+- No internal fact IDs (F001-F099) or source filenames in slide SVGs or speaker notes (user)
+- No rounded corners (rx="0" strictly) (user)
+- No drop shadows or glossy SaaS cards (user)
+- No AI-generated images (user)

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#C2452D" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2E7D7B" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="1.5" markerHeight="1.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#123B63" />
+    </marker>
+  </defs>
+  <rect width="1024" height="768" fill="#FFFFFF" />
+  <g id="p13-header" data-pptx-bounds="46.75 21 929.75 68.25">
+    <text x="48" y="33.9" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#123B63">04 · 离散化与快速算法｜Cooley–Tukey 基-2 分解核心</text>
+    <use data-icon="tabler-outline/click" x="682" y="21" size="16" fill="#C2452D" stroke-width="1.5" />
+    <text x="976" y="33.9" font-size="14" text-anchor="end" font-weight="bold" font-style="normal" fill="#C2452D">放映时点击右侧按钮查看偶/奇子推导</text>
+    <text x="48" y="69.8" font-size="28" font-family="SimSun, Cambria, serif" text-anchor="start" font-weight="bold" font-style="normal" fill="#1B2027">按奇偶下标二分并复用旋转因子，是蝶形单元省掉一半算力的秘密</text>
+    <line x1="48" y1="88" x2="976" y2="88" fill="none" stroke="#D6DBE1" stroke-width="1" stroke-opacity="1" />
+    <line x1="48" y1="88" x2="112" y2="88" fill="none" stroke="#123B63" stroke-width="2.5" stroke-opacity="1" />
+  </g>
+  <g id="p13-butterfly-ledger" data-pptx-bounds="48 104 516 178">
+    <rect x="48" y="104" width="516" height="178" fill="#F2F4F7" stroke="none" />
+    <rect x="48" y="104" width="3" height="178" fill="#123B63" stroke="none" />
+    <text x="66" y="129.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#123B63">基-2 蝶形合并方程与旋转因子对称性</text>
+    <line x1="66" y1="198" x2="546" y2="198" fill="none" stroke="#D6DBE1" stroke-width="1" stroke-opacity="1" />
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="60 142 496 50" data-pptx-x="60" data-pptx-y="142" data-pptx-width="496" data-pptx-height="50" id="p13-eq-butterfly">
+    <metadata type="application/json">{"latex":"X[k] = E[k] + W_N^k O[k],\\quad X\\!\\left[k+\\frac{N}{2}\\right] = E[k] - W_N^k O[k]","display":"block","font_size":18,"color":"#123B63","align":"center"}</metadata>
+    <text x="308" y="171.47608932" font-size="17.90435729" text-anchor="middle" fill="#123B63">X[k] = E[k] + W_N^k O[k],   X[k+N/2] = E[k] − W_N^k O[k]</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="62 208 492 62" data-pptx-x="62" data-pptx-y="208" data-pptx-width="492" data-pptx-height="62" id="p13-eq-twiddle">
+    <metadata type="application/json">{"latex":"W_N^k = e^{-i\\frac{2\\pi}{N}k},\\qquad W_N^{k+N/2} = -W_N^k","display":"block","font_size":20,"color":"#A2341F","align":"center"}</metadata>
+    <text x="308" y="243.88094327" font-size="19.52377306" text-anchor="middle" fill="#A2341F">W_N^k = exp(−i 2πk / N),    W_N^(k+N/2) = −W_N^k</text>
+  </g>
+  <g id="p13-butterfly-diagram" data-pptx-bounds="47.5 299.5 517 405">
+    <rect x="48" y="300" width="516" height="404" fill="#FFFFFF" stroke="#D6DBE1" stroke-width="1" />
+    <rect x="48" y="300" width="516" height="38" fill="#EEF6F5" stroke="none" />
+    <rect x="48" y="300" width="516" height="3" fill="#2E7D7B" stroke="none" />
+    <text x="64" y="323.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E605E">基-2 蝶形运算单元（一次复数乘法产出两个频点）</text>
+    <rect x="68" y="390" width="96" height="48" fill="#EEF6F5" stroke="#2E7D7B" stroke-width="2" id="bf-ek" />
+    <text x="116" y="421.5" font-size="20" font-family="SimSun, Cambria, serif" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1E605E">E[k]</text>
+    <rect x="68" y="530" width="96" height="48" fill="#FBF0EE" stroke="#C2452D" stroke-width="2" id="bf-ok" />
+    <text x="116" y="561.5" font-size="20" font-family="SimSun, Cambria, serif" text-anchor="middle" font-weight="bold" font-style="normal" fill="#A2341F">O[k]</text>
+    <line x1="164" y1="554" x2="198" y2="554" fill="none" stroke="#C2452D" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="202 532 82 44" fill="#C2452D" stroke="none">
+      <path d="M 202 532 L 276.67 532 L 284 539.33 L 284 576 L 284 576 L 209.33 576 L 202 568.67 L 202 532 Z" />
+    </g>
+    <text x="243" y="560.375" font-size="17" font-family="SimSun, Cambria, serif" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">× Wₙᵏ</text>
+    <line x1="164" y1="414" x2="298" y2="414" fill="none" stroke="#2E7D7B" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="284" y1="554" x2="298" y2="554" fill="none" stroke="#C2452D" stroke-width="2.4" stroke-opacity="1" />
+    <line x1="298" y1="414" x2="388" y2="414" fill="none" stroke="#2E7D7B" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="298" y1="554" x2="388" y2="554" fill="none" stroke="#C2452D" stroke-width="2.4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="298" y1="414" x2="388" y2="546" fill="none" stroke="#2E7D7B" stroke-width="2.2" stroke-dasharray="4 4" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="298" y1="554" x2="388" y2="422" fill="none" stroke="#C2452D" stroke-width="2.2" stroke-dasharray="4 4" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <rect x="328" y="564" width="38" height="24" fill="#FFFFFF" stroke="#C2452D" stroke-width="1.2" />
+    <text x="347" y="581.625" font-size="15" text-anchor="middle" font-weight="bold" font-style="normal" fill="#C2452D">−1</text>
+    <rect x="392" y="392" width="44" height="44" fill="#123B63" stroke="none" />
+    <g id="preset-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="mathPlus" data-pptx-frame="403 403 22 22" fill="#FFFFFF" stroke="none">
+      <path d="M 405.92 411.41 L 411.41 411.41 L 411.41 405.92 L 416.59 405.92 L 416.59 411.41 L 422.08 411.41 L 422.08 416.59 L 416.59 416.59 L 416.59 422.08 L 411.41 422.08 L 411.41 416.59 L 405.92 416.59 Z" />
+    </g>
+    <rect x="392" y="532" width="44" height="44" fill="#C2452D" stroke="none" />
+    <g id="preset-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="mathMinus" data-pptx-frame="403 543 22 22" fill="#FFFFFF" stroke="none">
+      <path d="M 405.92 551.41 L 422.08 551.41 L 422.08 556.59 L 405.92 556.59 Z" />
+    </g>
+    <line x1="436" y1="414" x2="456" y2="414" fill="none" stroke="#123B63" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-3)" />
+    <text x="462" y="416.15" font-size="19" font-family="SimSun, Cambria, serif" text-anchor="start" font-weight="bold" font-style="normal" fill="#123B63">X[k]</text>
+    <line x1="436" y1="554" x2="456" y2="554" fill="none" stroke="#C2452D" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <text x="462" y="555.3" font-size="18" font-family="SimSun, Cambria, serif" text-anchor="start" font-weight="bold" font-style="normal" fill="#C2452D">X[k+N/2]</text>
+    <rect x="64" y="616" width="484" height="72" fill="#F2F4F7" stroke="none" />
+    <rect x="64" y="616" width="3" height="72" fill="#123B63" stroke="none" />
+    <text x="78" y="641.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1B2027" data-pptx-reflow-width="460">递归二分 log₂N 层，每层仅 N/2 个蝶形单元，<tspan x="78" dy="25.56" data-paragraph-join-space="0">总复杂度因此从 N² 坍缩至 N log₂N。</tspan></text>
+  </g>
+  <g id="p13-trig-even" data-pptx-bounds="584 104 392 40">
+    <g id="preset-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="584 104 392 40" fill="#2E7D7B" stroke="none">
+      <path d="M 584 104 L 969.33 104 L 976 110.67 L 976 144 L 584 144 Z" />
+    </g>
+    <use data-icon="tabler-outline/click" x="598" y="114" size="20" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="626" y="130.75" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">点击展开 · 偶序列子变换 E[k]</text>
+  </g>
+  <g id="p13-reveal-even" data-pptx-bounds="583.5 155.5 393 211">
+    <rect x="584" y="156" width="392" height="210" fill="#FFFFFF" stroke="#D6DBE1" stroke-width="1" />
+    <rect x="584" y="156" width="3" height="210" fill="#2E7D7B" stroke="none" />
+    <rect x="600" y="170" width="360" height="74" fill="#F2F4F7" stroke="none" />
+    <text x="600" y="273.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1B2027" data-pptx-reflow-width="360">抽取全部偶数下标 x[0], x[2], …, x[N−2] 构<tspan x="600" dy="26.1" data-paragraph-join-space="0">成长度 N/2 的子 DFT，指数底数恰好平</tspan><tspan x="600" dy="26.1" data-paragraph-join-space="0">方化为 W_(N/2)，与原问题完全同构。</tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="604 176 352 62" data-pptx-x="604" data-pptx-y="176" data-pptx-width="352" data-pptx-height="62" id="p13-eq-even">
+    <metadata type="application/json">{"latex":"E[k] = \\sum_{m=0}^{N/2-1} x[2m]\\,W_{N/2}^{mk}","display":"block","font_size":20,"color":"#1E605E","align":"center"}</metadata>
+    <text x="780" y="211.52706941" font-size="18.10827762" text-anchor="middle" fill="#1E605E">E[k] = Σₘ₌₀^(N/2-1) x[2m] W_(N/2)^(mk)</text>
+  </g>
+  <g id="p13-trig-odd" data-pptx-bounds="584 386 392 40">
+    <g id="preset-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="584 386 392 40" fill="#C2452D" stroke="none">
+      <path d="M 584 386 L 969.33 386 L 976 392.67 L 976 426 L 584 426 Z" />
+    </g>
+    <use data-icon="tabler-outline/click" x="598" y="396" size="20" fill="#FFFFFF" stroke-width="1.5" />
+    <text x="626" y="412.75" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">点击展开 · 奇序列子变换 O[k]</text>
+  </g>
+  <g id="p13-reveal-odd" data-pptx-bounds="583.5 437.5 393 207">
+    <rect x="584" y="438" width="392" height="206" fill="#FFFFFF" stroke="#D6DBE1" stroke-width="1" />
+    <rect x="584" y="438" width="3" height="206" fill="#C2452D" stroke="none" />
+    <rect x="600" y="452" width="360" height="74" fill="#F2F4F7" stroke="none" />
+    <text x="600" y="555.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#1B2027" data-pptx-reflow-width="360">抽取奇数下标 x[1], x[3], …, x[N−1]，<tspan x="600" dy="26.1" data-paragraph-join-space="0">把公共相位偏移 W_N^k 提到求和号外，</tspan><tspan x="600" dy="26.1" data-paragraph-join-space="0">剩下部分同样是 N/2 点子 DFT。</tspan></text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="604 458 352 62" data-pptx-x="604" data-pptx-y="458" data-pptx-width="352" data-pptx-height="62" id="p13-eq-odd">
+    <metadata type="application/json">{"latex":"O[k] = \\sum_{m=0}^{N/2-1} x[2m+1]\\,W_{N/2}^{mk}","display":"block","font_size":20,"color":"#A2341F","align":"center"}</metadata>
+    <text x="780" y="493.23031895" font-size="16.92127578" text-anchor="middle" fill="#A2341F">O[k] = Σₘ₌₀^(N/2-1) x[2m+1] W_(N/2)^(mk)</text>
+  </g>
+  <g id="p13-recursion-note" data-pptx-bounds="584 660 392 44">
+    <rect x="584" y="660" width="392" height="44" fill="#ECF1F6" stroke="none" />
+    <rect x="584" y="660" width="3" height="44" fill="#123B63" stroke="none" />
+    <text x="598" y="688.75" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#123B63">分治到底：N/2 子变换反复二分直至单点</text>
+  </g>
+  <g id="p13-footer" data-pptx-role="footer" data-pptx-bounds="47.5 723.5 929 25.1">
+    <line x1="48" y1="724" x2="976" y2="724" fill="none" stroke="#D6DBE1" stroke-width="1" stroke-opacity="1" />
+    <text x="48" y="744.05" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A6472">出处：J. W. Cooley &amp; J. W. Tukey, Mathematics of Computation 19(90):297–301 (1965)；本页含 2 组原生点击推导交互</text>
+    <text x="976" y="744.05" font-size="13" font-family="SimSun, Cambria, serif" text-anchor="end" font-weight="bold" font-style="normal" fill="#123B63">13 / 15</text>
+  </g>
+</svg>

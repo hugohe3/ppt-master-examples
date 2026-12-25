@@ -3,116 +3,51 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4
+      "duration": 0.45
     },
     "animation": {
-      "effect": "none",
-      "trigger": "after-previous",
-      "duration": 0.4,
-      "stagger": 0.16
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous",
+      "stagger": 0.25
     }
   },
   "slides": {
     "01_cover": {
       "groups": {
-        "cover-arithmetic-hook": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.2,
-          "duration": 0.45
-        },
-        "cover-roadmap": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.4
-        }
+        "p01_scrims": { "effect": "none" },
+        "p01_eyebrow": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p01_title_block": { "effect": "entrance_rise_up", "delay": 0.15, "duration": 0.55, "order": 2 },
+        "p01_scale_anchor": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5, "order": 3 },
+        "p01_roadmap": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.75, "duration": 0.55, "order": 4 }
       }
     },
-    "02_sleep_by_age": {
+    "02_sleep_needs_by_age": {
       "groups": {
-        "consensus-callout": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.2,
-          "duration": 0.45
-        },
-        "third-of-life-note": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.4
-        }
+        "p02_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p02_chart_plate": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45, "order": 2 },
+        "sleep-needs-by-age": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.3, "duration": 0.6, "order": 3 },
+        "p02_adult_floor": { "effect": "entrance_rise_up", "delay": 0.65, "duration": 0.5, "order": 4 },
+        "p02_dev_note": { "effect": "entrance_fade", "delay": 0.9, "duration": 0.45, "order": 5 },
+        "p02_arithmetic_strip": { "effect": "entrance_fade", "delay": 1.15, "duration": 0.45, "order": 6 }
       }
     },
-    "03_sleep_gap_puzzle": {
+    "03_us_sleep_gap": {
       "groups": {
-        "cdc-trend-note": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.2,
-          "duration": 0.4
-        },
-        "puzzle-question-banner": {
-          "effects": [
-            {
-              "effect": "entrance_wipe",
-              "effect_options": { "direction": "right" },
-              "order": 2,
-              "delay": 0.2,
-              "duration": 0.45
-            },
-            {
-              "effect": "emphasis_grow_shrink",
-              "effect_options": { "size": 103 },
-              "auto_reverse": true,
-              "order": 3,
-              "delay": 0.1,
-              "duration": 0.35
-            }
-          ]
-        }
+        "p03_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p03_chart_plate": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45, "order": 2 },
+        "us-sleep-gap": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "delay": 0.3, "duration": 0.6, "order": 3 },
+        "p03_state_spread": { "effect": "entrance_rise_up", "delay": 0.65, "duration": 0.5, "order": 4 },
+        "p03_decade_plateau": { "effect": "entrance_fade", "delay": 0.9, "duration": 0.45, "order": 5 },
+        "p03_scope_honesty": { "effect": "entrance_fade", "delay": 1.15, "duration": 0.45, "order": 6 }
       }
     },
     "04_process_s_adenosine": {
       "groups": {
-        "process-s-step-1": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 1,
-          "duration": 0.35
-        },
-        "process-s-step-2": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 2,
-          "duration": 0.35
-        },
-        "process-s-step-3": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 3,
-          "duration": 0.35
-        },
-        "process-s-step-4": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 4,
-          "duration": 0.35
-        },
-        "process-s-glossary": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "delay": 0.15,
-          "duration": 0.4
-        },
-        "morph-process-s-bar": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 6,
-          "delay": 0.15,
-          "duration": 0.45
-        }
+        "p04_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p04_adenosine_hub": { "effect": "entrance_fade", "delay": 0.15, "duration": 0.45, "order": 2 },
+        "p04_pressure_curve": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.35, "duration": 0.65, "order": 3 },
+        "p04_causal_chain": { "effect": "entrance_rise_up", "delay": 0.75, "duration": 0.5, "order": 4 }
       }
     },
     "05_caffeine_half_life": {
@@ -124,64 +59,28 @@
       "morph": {
         "from": "04_process_s_adenosine",
         "pairs": {
-          "process-s-bar": {
-            "from": "morph-process-s-bar",
-            "to": "morph-process-s-bar"
-          }
+          "adenosine-hub": { "from": "p04_adenosine_hub", "to": "p05_adenosine_hub" }
         }
       },
       "groups": {
-        "receptor-blockade-panel": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.15,
-          "duration": 0.4
-        },
-        "p05-caffeine-decay-chart": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.2,
-          "duration": 0.45
-        }
+        "p05_adenosine_hub": { "effect": "none" },
+        "p05_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p05_chart_plate": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45, "order": 2 },
+        "caffeine-half-life": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.3, "duration": 0.6, "order": 3 },
+        "p05_receptor_panel": { "effect": "entrance_rise_up", "delay": 0.65, "duration": 0.5, "order": 4 },
+        "p05_clock_example": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.45, "order": 5 }
       }
     },
     "06_process_c_circadian": {
       "groups": {
-        "circadian-specimen": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "circadian-step-1": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.35
-        },
-        "circadian-step-2": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.35
-        },
-        "circadian-step-3": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.35
-        },
-        "circadian-step-4": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.35
-        },
-        "morph-process-c-wave": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 6,
-          "delay": 0.15,
-          "duration": 0.45
-        }
+        "p06_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p06_circadian_chip": { "effect": "entrance_fade", "delay": 0.15, "duration": 0.45, "order": 2 },
+        "p06_dial_stage": { "effect": "entrance_fade", "delay": 0.3, "duration": 0.55, "order": 3 },
+        "p06_pathway": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "delay": 0.6, "duration": 0.55, "order": 4 },
+        "p06_summary_strip": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.45, "order": 5 }
       }
     },
-    "07_two_process_analogy": {
+    "07_two_process_model": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
@@ -190,54 +89,27 @@
       "morph": {
         "from": "06_process_c_circadian",
         "pairs": {
-          "process-c-wave": {
-            "from": "morph-process-c-wave",
-            "to": "morph-process-c-wave"
-          }
+          "circadian-chip": { "from": "p06_circadian_chip", "to": "p07_circadian_chip" }
         }
       },
       "groups": {
-        "morph-process-s-bar": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        },
-        "two-process-schematic": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.45
-        },
-        "analogy-breaking-point": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 3,
-          "delay": 0.25,
-          "duration": 0.5
-        }
+        "p07_circadian_chip": { "effect": "none" },
+        "p07_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p07_analogies": { "effect": "entrance_rise_up", "delay": 0.25, "duration": 0.5, "order": 2 },
+        "p07_dual_curve": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.55, "duration": 0.6, "order": 3 },
+        "p07_breaking_point": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.5, "order": 4 }
       }
     },
     "08_sleep_stages_mix": {
       "groups": {
-        "stage-cards-n1-n2": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.15,
-          "duration": 0.4
-        },
-        "stage-card-n3": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        },
-        "stage-card-rem": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.4
-        }
+        "p08_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p08_chart_plate": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45, "order": 2 },
+        "sleep-stage-mix": { "effect": "entrance_fade", "delay": 0.3, "duration": 0.55, "order": 3 },
+        "p08_stage_dossiers": { "effect": "entrance_rise_up", "delay": 0.6, "duration": 0.5, "order": 4 },
+        "p08_stage_legend": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.9, "duration": 0.5, "order": 5 }
       }
     },
-    "09_night_cycles_hypnogram": {
+    "09_overnight_hypnogram": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
@@ -246,150 +118,93 @@
       "morph": {
         "from": "08_sleep_stages_mix",
         "pairs": {
-          "stage-legend": {
-            "from": "morph-stage-legend",
-            "to": "morph-stage-legend"
-          }
+          "stage-legend": { "from": "p08_stage_legend", "to": "p09_stage_legend" }
         }
       },
       "groups": {
-        "hypnogram-schematic": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 1,
-          "delay": 0.1,
-          "duration": 0.65
-        },
-        "early-night-card": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.4
-        },
-        "late-night-card": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.15,
-          "duration": 0.4
-        }
+        "p09_stage_legend": { "effect": "none" },
+        "p09_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p09_hypnogram": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.3, "duration": 0.65, "order": 2 },
+        "p09_cycle_notes": { "effect": "entrance_rise_up", "delay": 0.75, "duration": 0.5, "order": 3 }
       }
     },
     "10_memory_consolidation": {
       "groups": {
-        "memory-brain-specimen": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "consolidation-step-1": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.35
-        },
-        "p10-arrow-1": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "down" },
-          "order": 3,
-          "duration": 0.25
-        },
-        "consolidation-step-2": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.35
-        },
-        "p10-arrow-2": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "down" },
-          "order": 5,
-          "duration": 0.25
-        },
-        "consolidation-step-3": {
-          "effect": "entrance_fade",
-          "order": 6,
-          "duration": 0.35
-        },
-        "epistemic-note-p10": {
-          "effect": "entrance_fade",
-          "order": 7,
-          "delay": 0.15,
-          "duration": 0.4
-        }
+        "p10_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p10_epistemic_pill": { "effect": "entrance_fade", "delay": 0.15, "duration": 0.45, "order": 2 },
+        "p10_brain_stage": { "effect": "entrance_fade", "delay": 0.3, "duration": 0.55, "order": 3 },
+        "p10_consolidation_flow": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "delay": 0.6, "duration": 0.55, "order": 4 },
+        "p10_framework_note": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.45, "order": 5 }
       }
     },
-    "11_clearance_debate": {
-      "groups": {
-        "study-xie-2013": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "debate-scales-badge": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.3
-        },
-        "study-miao-2024": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.45
-        },
-        "clearance-boundary-ribbon": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 4,
-          "delay": 0.2,
-          "duration": 0.45
+    "11_brain_clearance_debate": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "10_memory_consolidation",
+        "pairs": {
+          "epistemic-pill": { "from": "p10_epistemic_pill", "to": "p11_epistemic_pill" }
         }
+      },
+      "groups": {
+        "p11_epistemic_pill": { "effect": "none" },
+        "p11_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p11_xie_2013": { "effect": "entrance_rise_up", "delay": 0.25, "duration": 0.5, "order": 2 },
+        "p11_vs_pivot": { "effect": "entrance_fade", "delay": 0.5, "duration": 0.4, "order": 3 },
+        "p11_miao_2024": { "effect": "entrance_rise_up", "delay": 0.6, "duration": 0.5, "order": 4 },
+        "p11_debate_takeaway": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.5, "order": 5 }
       }
     },
     "12_real_world_stakes": {
       "groups": {
-        "nhtsa-drowsy-driving": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "chronic-health-risks": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.2,
-          "duration": 0.45
-        }
+        "p12_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p12_nhtsa_acute": { "effect": "entrance_rise_up", "delay": 0.25, "duration": 0.55, "order": 2 },
+        "p12_chronic_risks": { "effect": "entrance_rise_up", "delay": 0.6, "duration": 0.55, "order": 3 }
       }
     },
-    "13_myths_vs_evidence": {
+    "13_myths_vs_lab_evidence": {
       "groups": {
-        "myths-takeaway": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.25,
-          "duration": 0.4
-        }
+        "p13_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p13_evidence_badge": { "effect": "entrance_fade", "delay": 0.15, "duration": 0.45, "order": 2 },
+        "sleep-myths-evidence": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.55, "order": 3 },
+        "p13_takeaways": { "effect": "entrance_rise_up", "delay": 0.75, "duration": 0.5, "order": 4 }
       }
     },
-    "15_closing_return": {
-      "groups": {
-        "closing-takeaway-1": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.35
-        },
-        "closing-takeaway-2": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.35
-        },
-        "closing-takeaway-3": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.35
-        },
-        "going-further-sources": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 0.15,
-          "duration": 0.4
+    "14_scientific_certainty_map": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "13_myths_vs_lab_evidence",
+        "pairs": {
+          "evidence-badge": { "from": "p13_evidence_badge", "to": "p14_evidence_badge" }
         }
+      },
+      "groups": {
+        "p14_evidence_badge": { "effect": "none" },
+        "p14_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p14_tier_strip": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.25, "duration": 0.5, "order": 2 },
+        "scientific-certainty-map": { "effect": "entrance_fade", "delay": 0.55, "duration": 0.55, "order": 3 },
+        "p14_reader_filter": { "effect": "entrance_fade", "delay": 0.9, "duration": 0.45, "order": 4 }
+      }
+    },
+    "15_closing_biology": {
+      "groups": {
+        "p15_paper_hills": { "effect": "none" },
+        "p15_header": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45, "order": 1 },
+        "p15_habits": { "effect": "entrance_rise_up", "delay": 0.25, "duration": 0.55, "order": 2 },
+        "p15_sources_heading": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.4, "order": 3 },
+        "p15_link_1": { "effect": "entrance_fade", "delay": 0.8, "duration": 0.4, "order": 4 },
+        "p15_link_2": { "effect": "entrance_fade", "delay": 0.9, "duration": 0.4, "order": 5 },
+        "p15_link_3": { "effect": "entrance_fade", "delay": 1.0, "duration": 0.4, "order": 6 },
+        "p15_link_4": { "effect": "entrance_fade", "delay": 1.1, "duration": 0.4, "order": 7 },
+        "p15_link_5": { "effect": "entrance_fade", "delay": 1.2, "duration": 0.4, "order": 8 },
+        "p15_link_6": { "effect": "entrance_fade", "delay": 1.3, "duration": 0.4, "order": 9 }
       }
     }
   }
