@@ -1,362 +1,299 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# 北斗卫星导航系统:从一颗星到全球组网 - Design Spec
+# 北斗：从一颗星到全球组网 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | 北斗卫星导航系统:从一颗星到全球组网 |
-| Canvas Format | ppt169 (1280 × 720) |
+| Project Name | 12_rebuild_beidou_navigation_20261225 |
+| Canvas Format | PPT 16:9 (1280×720) |
+| Outline Mode | planned |
 | Page Count | 14 |
 | Primary Language | zh-CN |
-| Target Audience | 科普展厅循环播放区的公众观众,含中小学生与陪同家长。他们每天用手机地图,但不知道手机里就有北斗,不了解卫星导航的原理、北斗的建设历程,也说不清"为什么中国要自己建一套"。停留时间短,随时可能中途加入观看。 |
-| Communication Intent | 先讲清楚"这是什么、为什么必须自己建",再用一条清晰的时间线讲"三步走怎么走完",然后把"三种轨道各自在做什么""定位原理""短报文为什么是北斗独有"三件事讲透,最后落到"它已经在你身边"和"下一步"。优先级:可信 > 易懂 > 自豪感;不喊口号,只用能标出处的事实说话。 |
-| Desired Audience Outcome | 观众离开时能用自己的话说出三件事:北斗走了三步、用三种轨道、能发短报文;并且知道自己手机里就有北斗。 |
-| Core Message / Ask / Action | 北斗不是"中国版GPS",而是一套按自己的路线走出来的时空基础设施——三步走完、三轨混合、导航与通信合一,而这条独创的路从第一颗星就已经定下。 |
-| Delivery Context | 录播/自动播放(recorded, self-running):科普展厅常设循环播放的讲解片,无现场讲解员,配逐字旁白音频、字幕与自动换页,全片5–7分钟;观众可能中途加入,因此每一场景自身要能读懂。次要用途:线上短视频与课堂播放。 |
-| Artifact Afterlife | 长期归档与复用:作为展厅常设素材反复播放,并可交付学校做课堂材料;需保留逐字旁白脚本与来源标注以备核查。 |
+| Target Audience | 面向公众与科普展厅的观众，期望直观理解北斗为何自主建设、如何实现全球组网及其对国家与生活的意义 |
+| Communication Intent | 以自运行配音科普讲解片形式，讲清北斗自主建设动因、三步走战略、有源到无源技术跃迁、三轨混合星座、四星伪距原理、性能与短报文、产业规模与2035愿景 |
+| Desired Audience Outcome | 能复述北斗三步走节点、理解混合星座与导通一体短报文优势、记住权威性能与产业刻度并认同自主时空体系价值 |
+| Core Message / Ask / Action | 三十年三步走，北斗从1颗试验星跃升至30颗三轨混合星座全球组网，以自主可控的定位授时与独创短报文服务全球，迈向2035国家综合时空体系 |
+| Delivery Context | 录屏/自运行配音科普讲解片（无讲解员在场，内嵌自动播放旁白语音与字幕锚定动效；兼顾常规静默版与原生可编辑图表表格版） |
+| Artifact Afterlife | 科普展厅自动播放、公众线上传播与二次编辑复用的原生 PPTX 档案 |
+| Content Divergence | stay close |
 | Reading Mode | presentation |
-| Content Strategy | 无现成文章可贴近,全部事实来自 topic-research 的权威事实卡片,因此叙事线由本方案自由重组;但每一个数字、每一个日期都必须回到 `sources/beidou_navigation_research.facts.json` 的某一条 fact_id,页面上标出来源名与年份。没有可追溯出处的数字一律不用。 |
-| Design Style | 深空仪表台(custom mode + custom visual style):近黑深蓝的太空场作底,信号蓝画轨道与结构,暖金只留给关键数字;页面像一台精密仪器的读数面板,而不是一叠卡片。 |
-| AI Image Acquisition Path | auto |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — 启用的 Narration Audio 依赖项;同时本片的逐字旁白就是备注内容 |
-| Custom Animations | enabled — 录播/自动播放交付,动效需与旁白 cue 对齐(video-design §4 的 narration-governed motion 分支) |
-| Narration Audio | enabled — 用户明确要求 MiniMax 逐字旁白全链路 |
-| Created Date | 2026-09-11 |
+| Speaker Notes | enabled — user request & Narration Audio dependency |
+| Custom Animations | enabled — user request |
+| Narration Audio | enabled — user request |
+| Required Coverage | 自主建设官方动因与八字原则；三步走精确节点与有源到无源跃迁；三轨混合星座参数与四星伪距通用原理；公开性能、短报文、七大服务、2024产业5758亿元及2035愿景 |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
-| Format | ppt169 |
-| Dimensions | 1280 × 720 |
+| Format | PPT 16:9 |
 | viewBox | `0 0 1280 720` |
-| Margins | 72 px 四边安全边 |
-| Content Area | x 72–1208, y 72–648(可用宽 1136,可用高 576);背景场、轨道弧线与整幅图像允许出血至画布边缘 |
 
 ## III. Visual Theme
 
 ### Theme Style
-
-- **Mode**: custom
-- **Visual style**: custom
-- **Theme**: 一台观测仪的读数面。全片共用一个"深空观测"心智地图:近黑深蓝的天场恒定不变,地球与轨道是反复出现的锚点,每一页只改变这台仪器正在读的那一个量。跨页母题是**一条贯穿页面的细水平基线**(y 固定),时间轴、轨道剖面、精度刻度、报文长度条都挂在这同一条线上——它是本片的"仪器横梁",让 14 个场景看起来是同一台设备的连续读数,而不是 14 张各自为政的幻灯片。
-- **Tone**: 克制、精确、有分量。解说的语气是"我把事实摆给你看",不是"你看我们多厉害"。
-- **Mode References**: instructional, narrative
-- **Mode Behavior**: 骨架用 instructional 的概念分解与分步推进(每一场景只推进一个理解台阶,前一台阶的结论是下一台阶的前提);但历史那一段(三步走)按 narrative 的张力走——起点是"只有一颗试验星、用户还得自己发信号",转折是"从有源到无源",收束是"提前半年,18箭30星"。两者的分工固定:凡是讲"怎么回事"的页用分解,凡是讲"怎么走过来"的页用故事推进。标题一律写成陈述句而非话题词,让中途加入的观众读标题就拿到该页的主张。
-- **Visual Style References**: dark-tech, blueprint, data-journalism
-- **Visual Style Behavior**: 近黑深蓝的连续天场(dark-tech 的暗场与发光强调),其上用 blueprint 的示意线语言——细实线、细虚线、刻度、引出线与标注,几何一律用原生形状画(圆、椭圆弧、连接线、预设形状),不用卡片网格承载概念;面板只在需要把读数与天场分开时出现,直角无圆角,靠一条 1px 分隔线而不是阴影抬起。数据页借 data-journalism 的纪律:每个数字下面必须有一条极小的来源行(来源名 + 年份),来源行是本片的视觉签名,出现在每一个有外部事实的页面。装饰密度低——除轨道弧线、刻度与那条仪器横梁外不加任何纯装饰元素;留白大面积留给天场本身,让发光的少数元素成为焦点。排版性格:标题用钝头黑体的方正力量对住天场,数字用等宽体排成仪表读数,两者的对比就是本片的字体戏剧。
+- **Mode**: narrative
+- **Visual style**: dark-tech
 
 ### Color Scheme
-
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #060B1A | 全片恒定的深空天场,所有页面的底 |
-| Secondary background | #0E1730 | 读数面板、表格底、图表绘图区的抬高层 |
-| Primary | #4EA8FF | 信号蓝:轨道线、结构线、连接线、图表主序列、页面主强调 |
-| Accent | #FFC24B | 暖金:关键数字、当前焦点标记、时间轴上的"现在"点;全片最稀缺的颜色,每页至多一处主用 |
-| Secondary accent | #35D0A5 | 青绿:第三类编码(MEO/全球服务/对照序列),只在需要三类并置时出现 |
-| Body text | #D8E0F0 | 正文与标题的单色实心字 |
-| Secondary text | #8FA0C0 | 说明、标签、坐标轴文字 |
-| Divider | #1E2B4A | 分隔线、面板描边、刻度细线 |
-| Surface | #111C38 | 图表/表格面板的实底(比 secondary background 再抬一层) |
-| Grid | #1A2747 | 网格与刻度发丝线,永远比 divider 更浅 |
-| Scrim | #060B1A | 图像之上的压暗层(以 alpha 施加),保证叠字对比 |
-
-### AI Image Strategy
-
-- **Image Rendering**: custom
-- **Visual**: 电影级夜景摄影的光与景深。极低照度,单一冷蓝主光,画面里只允许一处暖金点光源;真实大气、真实噪点、真实镜头景深,不是插画也不是三维渲染。每张图都必须留出一块大面积近黑的安静区供叠字,主体推到画面一侧。画面内不得出现任何文字、界面、标注、logo 或可识别的真实人物面孔。
-- **Mood**: 安静、辽阔、有人在值守的感觉。参照物是纪录片里的夜间观测镜头——不是宣传片的高饱和英雄镜头。
-- **Image Rendering Behavior**: 以真实摄影的线与质地为唯一基底:自然的镜头虚化、可见但克制的暗部噪点、冷蓝到近黑的连续影调过渡,材质靠光而不是靠描边表达;深度来自景深与大气透视,不来自投影或高光贴图;情绪是低照度纪录片的克制,不加任何风格化滤镜、渐变叠加或发光特效。
-- **Image Rendering References**: corporate-photo
+| Background | #0B1730 | Primary deep-space navy canvas |
+| Secondary background | #122344 | Elevated orbital telemetry surface |
+| Primary | #38BDF8 | Orbital sky blue structural accent |
+| Accent | #F5B041 | BeiDou gold focal highlight and active milestones |
+| Secondary accent | #34D399 | Telemetry emerald secondary highlight and data series |
+| Body text | #EAF2FF | High-contrast starlight primary copy |
+| Secondary text | #94A3B8 | Cool silver-slate annotations and source metadata |
+| Divider | #1E3A5F | Subtle deep-space grid hairlines and rules |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | 钝头黑体 / 方正、等宽感强、笔画末端平切,对住天场有分量 | SimHei | Arial | sans-serif |
-| Body | 人文黑体 / 字面大、开口开,投影距离下可读 | Microsoft YaHei | Arial | sans-serif |
-| Display | 钝头黑体放大 / 封面主词与章节大字,与 Title 同族但自成尺寸锚点 | SimHei | Arial | sans-serif |
-| Year | 等宽定宽数字放大 / 时间轴与对比表上的年份标记,与 Data 同族但自成尺寸锚点 | Consolas | Consolas | monospace |
-| Data | 等宽 / 定宽数字、等高衬线数码,排成仪表读数;所有外部事实数字、坐标轴、刻度、来源行都走这一族 | Consolas | Consolas | monospace |
-
-- **Title stack**: `SimHei, Arial, sans-serif`
-- **Body stack**: `Microsoft YaHei, Arial, sans-serif`
-- **Display stack**: `SimHei, Arial, sans-serif`
-- **Data stack**: `Consolas, Microsoft YaHei, monospace`
-- **Year stack**: `Consolas, Microsoft YaHei, monospace`
-- **Role rationale**: 增设 Data 一族是因为本片每一页都有外部事实数字、刻度或来源行(37 条 fact 全部带数字或日期),等宽定宽数字让跨页的读数纵向对齐、位数不跳动;这正是"仪表读数"这一身份的承重点,不是一次性装饰。另设 Year 40 是因为年份在 P03/P04/P05/P13/P14 五页反复出现且必须比普通数据标签更重,属于结构性复现角色,不能靠 Executor 的稀疏 display 例外承载。
-
-### Font Size Hierarchy
+- **Title stack**: Arial, Microsoft YaHei
+- **Body stack**: Arial, Microsoft YaHei
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Display(封面主词、章节大字) | 96 |
-| Hero number(关键数字,Data 族) | 88 |
-| Title(页面标题) | 52 |
-| Subtitle | 40 |
-| Year(时间轴/对比表年份,Data 族) | 40 |
-| Lead(导入句) | 36 |
-| Body | 30 |
-| Annotation(标注、标签,Data 或 Body 族) | 22 |
-| Data(坐标轴、刻度,Data 族) | 22 |
-| Footnote(来源行,Data 族) | 18 |
-
-## V. Layout Principles
-
-### Deck-wide Direction
-
-- **Hierarchy direction**: 先读标题(陈述句,一眼拿到主张)→ 再读页面上那一个被暖金标出的读数或焦点 → 最后读挂在仪器横梁上的结构与标注。中途加入的观众在两秒内应当拿到前两级。
-- **Composition tendency**: 每页只允许一个主体占据画面主导,其余元素退成结构与标注。避免把要点平均分进等宽格子——这是本片最需要躲开的失败模式。天场是连续的,构图靠"在这片天上把东西放在哪儿"决定,而不是靠给内容加边框。
-- **Cross-page continuity**: 那条仪器横梁(单条细水平基线)在需要挂载结构的页面上保持同一 y;地球与轨道环在 P06/P07/P09/P10 之间保持可辨认的同一身份与朝向,只改变被强调的那一层;来源行的位置与字号全片不变。封面、章节与收束页可以放掉横梁。
-- **Spacing posture**: variable by page rhythm——anchor 页大幅留白让天场说话,dense 页把结构收紧到横梁附近,breathing 页只放一个对象加一行字。
-- **Spacing anchors**: 页边距 72 px;块间距 32 px;分栏槽 40 px;圆角半径 0 px(直角,示意图与仪表台的语言);正文行高 1.6。
+| Body | 24 |
+| Title | 40 |
+| Subtitle | 28 |
+| Annotation | 18 |
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: tabler-outline
-- **Stroke Width**: 3
-- **Brand-logo library**: 不使用(本片内容不涉及任何公司或产品品牌标识)
+- **Stroke Width**: 2
 
-| Icon Path | Suitable Scenarios |
+| Icon Path | Meaning |
 | --- | --- |
-| `icons/tabler-outline/satellite.svg` | 卫星、星座、在轨对象 |
-| `icons/tabler-outline/world.svg` | 全球服务、覆盖范围 |
-| `icons/tabler-outline/clock.svg` | 授时、时延、时间基准 |
-| `icons/tabler-outline/broadcast.svg` | 信号播发、无源接收 |
-| `icons/tabler-outline/map-pin.svg` | 定位、位置解算结果 |
-| `icons/tabler-outline/message.svg` | 短报文通信 |
-| `icons/tabler-outline/ship.svg` | 渔业、海上应用 |
-| `icons/tabler-outline/plane.svg` | 航空应用 |
-| `icons/tabler-outline/tractor.svg` | 农业应用 |
-| `icons/tabler-outline/bolt.svg` | 电力调度应用 |
-| `icons/tabler-outline/device-mobile.svg` | 大众手机应用 |
-| `icons/tabler-outline/route.svg` | 交通运输、导航路径 |
-| `icons/tabler-outline/rocket.svg` | 发射、组网节点 |
-| `icons/tabler-outline/target.svg` | 精度、指标 |
-| `icons/tabler-outline/lifebuoy.svg` | 国际搜救、救灾减灾 |
-| `icons/tabler-outline/link.svg` | 星间链路 |
-| `icons/tabler-outline/antenna.svg` | 地面站、用户终端 |
-| `icons/tabler-outline/radar.svg` | 监测、测控 |
-| `icons/tabler-outline/mountain.svg` | 遮挡、低仰角环境 |
-| `icons/tabler-outline/map.svg` | 服务区、区域覆盖 |
+| tabler-outline/satellite | 导航卫星与空间段载荷 |
+| tabler-outline/rocket | 运载火箭发射与组网速度 |
+| tabler-outline/globe | 全球覆盖与混合星座空间视图 |
+| tabler-outline/world | 开放共享与国际合作服务 |
+| tabler-outline/compass | 自主导航与方向基准 |
+| tabler-outline/clock | 纳秒级高精度授时与原子钟 |
+| tabler-outline/message-circle | 双向短报文通信 |
+| tabler-outline/lifebuoy | 国际搜救与救灾减灾 |
+| tabler-outline/ship | 远洋渔业与海上航行 |
+| tabler-outline/truck | 交通运输与物流调度 |
+| tabler-outline/tractor | 农林渔业与精准农业 |
+| tabler-outline/bolt | 电力调度与电网同步 |
+| tabler-outline/shield | 国家安全、自主可控与公共安全 |
+| tabler-outline/device-mobile | 智能手机北斗定位终端 |
+| tabler-outline/broadcast | 通信基站授时与信号播发 |
+| tabler-outline/radar | 空间信号监测与星基增强 |
+| tabler-outline/target | 精密定位与坐标锁定 |
+| tabler-outline/link | 星间链路与兼容互操作 |
+| tabler-outline/droplet | 水文监测与水域管理 |
+| tabler-outline/cloud-storm | 气象测报与灾害预警 |
+| tabler-outline/gauge | 测速精度与动态性能 |
+| tabler-outline/sos | 紧急报警与遇险求救 |
+| tabler-outline/stars | 星空背景与北斗七星意象 |
+| tabler-outline/universe | 2035 国家综合时空体系 |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P05 | table | comparison_matrix | 三代北斗按同一组判据横向对比,让"每一步解决了上一步的什么问题"成为可读的网格 |
-| P08 | chart | donut_chart | 30 颗卫星按三种轨道的构成比,中心承载总数 |
-| P12 | chart | horizontal_bar_chart | 区域短报文与全球短报文的单次容量对比,长度差本身就是论据 |
+| Slide 04 | table | table/comparison_matrix | 北斗一号、二号、三号三步走关键维度全景对比表 |
+| Slide 05 | chart | chart/stacked_bar_chart | 北斗三代空间星座轨道构成堆叠柱状图（GEO/IGSO/MEO，3→14→30颗） |
+| Slide 09 | chart | chart/grouped_bar_chart | 北斗三号公开服务定位精度上限对比（全球平均 vs 最差位置，水平与垂直） |
+| Slide 13 | chart | chart/donut_chart | 2024年中国卫星导航与位置服务产业核心产值与关联产值占比环图 |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_orbit_earth.png | 2752x1536 | 16:9 | 封面主视觉的生成原片,仅用于派生,不直接上页 | Source | 原片保留完整画幅,不做任何页面构图承诺 | no-crop | ai | Generated | 从中地球轨道高度俯瞰的地球夜面弧线,大气层边缘一道极细冷蓝辉光,弧线上方是深空;左上大面积近黑安静区;画面右下一处极小暖金光点作为唯一暖色;无文字无界面无地名标注 | none | hero_page |
-| cover_orbit_earth_fit.jpg | 1280x714 | 16:9 | 封面实际置入件:把观众直接放到"从轨道上看地球"的位置,给全片定下深空场 | Background | 整幅出血作底,地球弧线压在画面下缘偏右,上方三分之二留作近黑安静区承载主词与副题;不做卡片式插入 | adaptive | ai | Generated | Derived from cover_orbit_earth.png; treatment=fit 1280x720; | none | hero_page |
-| scene_night_sea.png | 2752x1536 | 16:9 | P11 短报文场景的生成原片,仅用于派生,不直接上页 | Source | 原片保留完整画幅,不做任何页面构图承诺 | no-crop | ai | Generated | 夜间开阔海面上一艘小型渔船的远景剪影,驾驶舱一盏暖金小灯是画面唯一暖光源,海面反射极弱;天空占三分之二为深蓝到近黑;镜头远、景深浅、大气感强;无文字无船名无可辨认人脸 | none | local |
-| scene_night_sea_fit.jpg | 1280x714 | 16:9 | P11 实际置入件:让"没有信号的地方还能发出一句话"这件事有真实的重量 | Illustration | 主体推到画面右侧下三分之一,左半保持近黑海面与夜空供叠标题与指标;与页面横梁在同一水平带上交接 | adaptive | ai | Generated | Derived from scene_night_sea.png; treatment=fit 1280x720; | none | local |
-| app_scene_base.png | 2752x1536 | 16:9 | P13 应用场景的原始摄影底片,仅用于派生,不直接上页 | Source | 原片保留完整画幅,不做任何页面构图承诺 | no-crop | ai | Generated | 破晓前的沿海平原横向全景:远处港口塔吊与近处规整农田同处一个画面,几点冷白作业灯散布;天色是深蓝转灰的过渡;极低对比、极安静;无文字无品牌无可辨认人脸 | none | local |
-| app_scene_muted.jpg | 1280x714 | 16:9 | P13 实际置入件:压暗去饱和后作为页面下缘的标签带底,让应用领域标签能直接叠在图上而不失可读性 | Illustration | 作为页面下缘的整幅横带(在 SVG 里原生裁出下半带),应用标签沿横带排布并与图中元素位置呼应;图本身退为质地,不与文字争 | adaptive | ai | Generated | Derived from app_scene_base.png; treatment=desaturate 0.7 + brightness 0.72 + fit 1280x720; | none | local |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| cover_orbit_earth_fit.jpg | Deep-space Earth orbital horizon with cyan atmospheric limb and distant golden city glow | adaptive | user | Existing |
+| scene_night_sea_fit.jpg | Midnight ocean with a solitary illuminated fishing vessel reflecting warm light on dark water | adaptive | user | Existing |
+| app_scene_muted.jpg | Dusk muted landscape combining precision farmland furrows and distant port gantry cranes | adaptive | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: 为什么是北斗
+### Part 1: 自主起步与三步走蓝图
 
-#### Slide 01 - 封面:从一颗星到全球组网
+#### Slide 01 - 北斗：从一颗星到全球组网
 
-- **Audience move**: 刚走到屏幕前、不知道要看什么 → 知道这是关于北斗的片子,并被"一颗 → 30 颗"这个落差钩住。
-- **Relationships**: 两个数量状态(2000 年的 1 颗试验星 / 2020 年的 30 颗组网星)构成时间上的 order 与量级上的 contrast;标题与副题是 parent-child。
-- **Cover impact**: 钩子(binding)——"2000年10月31日,中国只有一颗试验星。二十年后,30颗。"这两个可核验的数字本身就是全片的悬念。
-- **Composition**: 整幅深空图出血作底,主词占据左上大面积安静区;两个数字以 Data 族排成一行低位读数,中间用一道细线连接,暗示这是一条要走二十年的路。
-- **Title**: 北斗:从一颗星到全球组网
-- **Core message**: 二十年,从 1 颗到 30 颗——这条路是怎么走完的。
-- **Content**: 主词"从一颗星到全球组网" · 副题"北斗卫星导航系统" · 低位读数行"2000-10-31 · 1颗试验星 → 2020-07-31 · 30颗全球组网"
-- **Images**: cover_orbit_earth_fit.jpg 整幅作底
-- **Fact IDs**: F003, F007, F008
-- **Motion suggestion**: 主词先到位,随后那行低位读数自左向右显现,最后暖金落在"30颗"上——对应旁白说到"二十年后"的那一刻。
-- **page_rhythm**: anchor
+- **Audience move**: 从浩瀚地球轨道视角切入，建立对北斗三十年跨越的庄重好奇与情感共鸣
+- **Relationships**: none
+- **Rhythm**: anchor
+- **Title**: 北斗：从一颗星到全球组网
+- **Core message**: 三十年“三步走”，中国自主建成了服务全球的 30 颗混合星座卫星导航系统
+- **Cover impact**: 全出血深空地球光弧背景叠加矢量北斗七星轨迹，以极简时空尺度拉开科普大幕
+- **Content**: 主标题“北斗：从一颗星到全球组网”；副标题“三十年‘三步走’，从 1 颗试验星到 30 颗混合星座的时空跃迁”；时间轴标尺“1994 启动 · 2000 首星 · 2012 亚太 · 2020 全球开通 · 面向 2035”；不使用页码与报告页眉（Fact IDs: F001, F002, F007, F031）
+- **Composition**: 全出血 `cover_orbit_earth_fit.jpg` 配左侧柔和深空渐变遮罩（保留右下地球蓝光弧线），左上至中左排版大标题与北斗七星矢量星轨
+- **Motion suggestion**: 标题与副标题依次从容淡入，北斗七星矢量连线与轨道弧随后浮现
 
-#### Slide 02 - 为什么必须自己建
+#### Slide 02 - 为什么中国要自主建设卫星导航？
 
-- **Audience move**: 默认"有GPS就够了" → 理解卫星导航是基础设施,而基础设施必须自己能开、自己能关。
-- **Relationships**: 定位/导航/授时三项能力是 membership(同属"时空基础设施"这一整体);四条建设原则(自主·开放·兼容·渐进)是并列 membership;"自主"与其余三条是 contrast(其余三条讲对外,自主讲对内)。
-- **Composition**: 左侧一句官方定性作为 lead,右侧"自主 开放 兼容 渐进"八个字排成一列大字阵,暖金只落在"自主"上;定位/导航/授时三项以三个小图标加标签挂在页面横梁上。
-- **Title**: 导航是基础设施,基础设施要自己能开
-- **Core message**: 北斗的官方定性只有一句——着眼于国家安全和经济社会发展需要,自主建设运行;八字原则里,"自主"是其余三条的前提。
-- **Content**: 定性引文(F001) · 定位/导航/授时三项能力 · 八字原则"自主 开放 兼容 渐进",自主=独立提供服务的能力(F026)
-- **Fact IDs**: F001, F026
-- **Motion suggestion**: 三项能力先挂上横梁,随后八字原则逐字落位,"自主"最后变暖金——与旁白念到"自主"同步。
-- **page_rhythm**: dense
+- **Audience move**: 理解卫星导航作为国家基础设施的战略价值，澄清官方定性与建设原则
+- **Relationships**: 自主建设使命（目标） → 自主、开放、兼容、渐进四原则（支柱，membership）
+- **Rhythm**: breathing
+- **Title**: 为什么中国要自主建设卫星导航？
+- **Core message**: 着眼于国家安全和经济社会发展需要，独立具备面向全球的全天候时空服务能力
+- **Content**: 官方定性“中国着眼于国家安全和经济社会发展需要，自主建设运行的全球卫星导航系统，为全球用户提供全天候、全天时、高精度的定位、导航和授时服务”（Fact IDs: F001）；建设八字原则：自主（独立建设、发展和运行，具备独立向全球提供服务的能力）、开放、兼容、渐进（Fact IDs: F026）
+- **Hyperlinks**: 北斗卫星导航系统官网 — 系统介绍 (`http://www.beidou.gov.cn/xt/xtjs/`)
+- **Composition**: 左侧深空子午线矢量徽标承托官方定性引语，右侧四条高精度遥测条带呈现八字原则与图标
+- **Motion suggestion**: 左侧官方使命定性先行出现，右侧四原则条带按字幕节拍逐条推入
 
-### Part 2: 三步走
+#### Slide 03 - 2000 年深秋：第一颗试验星划破西昌夜空
 
-#### Slide 03 - 三步走:路线定在三十年前
+- **Audience move**: 回到起步原点，感受从零到一发射首星并跻身世界第三的历史瞬间
+- **Relationships**: 1994 立项启动 → 2000-10-31 首星发射 → 2003-05-25 第3星建成北斗一号（order）
+- **Rhythm**: breathing
+- **Title**: 2000 年深秋，第一颗试验星划破夜空
+- **Core message**: 2000 年首星升空、2003 年三星建成，中国成为美俄之后第三个拥有卫星导航系统的国家
+- **Content**: 1994 年北斗一号建设正式启动（Fact IDs: F031）；2000 年 10 月 31 日西昌卫星发射中心成功发射第一颗北斗导航试验卫星，年底发射 2 颗 GEO 建成投入使用（Fact IDs: F003, F031）；2003 年 5 月 25 日发射第 3 颗试验卫星增强性能，北斗一号全面建成，中国成为继美、俄之后第三个建立卫星导航系统的国家（Fact IDs: F004, F031）；同步独创双向短报文通信基因（Fact IDs: F033）
+- **Composition**: 深空经纬坐标系上斜向升空的金色轨道弧线，大号焦点日期 `2000.10.31` 与三个发光节点沿弧线递进
+- **Motion suggestion**: 轨道轨迹先绘出，随后三个年份节点与里程碑标签按旁白顺序依次点亮
 
-- **Audience move**: 以为北斗是最近几年才有的 → 知道这是1994年就定下的三阶段路线,每一步都有明确的服务范围。
-- **Relationships**: 三步之间是严格的 order(一号→二号→三号)与 parent(同属一条"三步走"路线);三步的服务范围是逐级扩大的 link(中国→亚太→全球)。
-- **Composition**: 建立本片的仪器横梁——一条贯穿页宽的细水平时间轴,三个节点等距落在轴上,每个节点上方是年份(Data 族),下方是服务范围;地球缩略图在轴的右端待命,此刻只画中国那一小段弧。这是 Morph 组 A 的起始状态。
-- **Title**: 一条路线,三十年,分三步走
-- **Core message**: 2000年底到中国、2012年底到亚太、2020年到全球——这不是走一步看一步,是1994年就定下的路线。
-- **Content**: 三步走官方表述(F002) · 1994年北斗一号建设正式启动(F031) · 三个节点年份与服务范围
-- **Fact IDs**: F002, F031
-- **Motion suggestion**: 时间轴先画出,三个节点自左向右依次落位,与旁白逐个念出"第一步、第二步、第三步"同步;地球上的覆盖弧保持在"中国"这一段不动,留给下一页展开。
-- **page_rhythm**: anchor
+#### Slide 04 - 三步走战略：从中国、亚太到全球的三级跳
 
-#### Slide 04 - 三步走:每一步解决了上一步的什么问题
+- **Audience move**: 建立全片最核心的历史坐标系，一眼看透三代北斗在覆盖、规模与体制上的演进
+- **Relationships**: 北斗一号 vs 北斗二号 vs 北斗三号在时间、覆盖、星座、体制与突破维度的跨代对比（contrast, order）
+- **Rhythm**: dense
+- **Title**: 三步走战略：中国、亚太到全球三级跳
+- **Core message**: 从 3 颗试验星到 14 颗区域网，再到 30 颗全球网，每一步都完成体制与覆盖的双重跃迁
+- **Native-ready**: p04-three-steps-table=yes
+- **Content**: 顶部三阶段航标（中国 → 亚太 → 全球）；核心对比矩阵覆盖 5 维度：启动与建成节点（1994启动/2000建成·2003增强｜2004启动/2012-12-27区域开通｜2009启动/2020-06-23收官·07-31全球开通）、服务范围（中国及周边｜亚太大部分地区｜全球范围）、空间星座（3颗GEO｜14颗：5 GEO+5 IGSO+4 MEO及32个地面站｜30颗：3 GEO+3 IGSO+24 MEO）、定位体制（有源定位｜兼容有源+连续无源｜双体制继承+星间链路）、标志性突破（独创双向短报文｜突破容量与高动态瓶颈｜提前半年收官·提供全球与区域七大服务）（Fact IDs: F002, F005, F006, F007, F008, F019, F027, F031, F034, F035, F036）
+- **Hyperlinks**: 北斗官网《“数”说北斗：三步走》(`http://www.beidou.gov.cn/yw/xwzx/202006/t20200615_20649.html`)
+- **Composition**: 顶部三段航标条衔接下方全宽深空遥测风格原生对比表，底部精炼出处与官方链接
+- **Motion suggestion**: 三阶段顶部标尺与原生对比矩阵同步登场，突出三代跨越感
 
-- **Audience move**: 知道有三步 → 理解每一步的技术转折(从无到有 → 从有源到无源 → 全球组网靠星间链路),并记住收官那一天。
-- **Relationships**: 三步之间是 order 与因果 link(前一步的限制是后一步要解决的问题);三个技术转折与三步是一一对应的 parent;五个精确日期挂在同一条轴上是 order。
-- **Composition**: 承接 P03 的同一条时间轴(Morph 组 A 的终止状态):节点保持原位,但每个节点下方展开一行技术转折,地球上的覆盖弧从中国扩到亚太再扩到全球;轴的右端落一个暖金读数"18箭30星 / 两年半"。
-- **Title**: 从有源到无源,再到全球组网
-- **Core message**: 第一步解决"有没有",第二步解决"用户得自己发信号"这个限制,第三步用星间链路解决"全球组网要在全球布站"这个限制。
-- **Content**: 2000-10-31首星、2003-05-25一号建成、2012-12-27区域服务(14星:5GEO+5IGSO+4MEO)、2020-06-23 09:43第55星提前半年、2020-07-31正式开通 · 有源→无源→双体制+星间链路 · 18箭30星两年半
-- **Fact IDs**: F003, F004, F005, F006, F007, F019, F027, F032, F034, F035
-- **Motion suggestion**: 与 P03 同一条轴做 Morph;覆盖弧分三段扩张,每一段对应旁白讲到的那一步;"18箭30星"最后落位,对应旁白的收束句。
-- **page_rhythm**: dense
+#### Slide 05 - 两年半 18 箭 30 星：空间星座跨越式扩张
 
-#### Slide 05 - 三代同框:同一组判据看下来
+- **Audience move**: 通过精确数据直观感知星座规模跃迁与北斗三号密集组网的中国速度
+- **Relationships**: 三代北斗轨道数量构成随时间跨越增长（order, membership）
+- **Rhythm**: dense
+- **Title**: 两年半 18 箭 30 星：星座的跨越式扩张
+- **Core message**: 北斗三号以两年半 18 箭 30 星刷新世界导航组网纪录，比原计划提前半年收官
+- **Native-ready**: p05-constellation-growth=yes
+- **Content**: 左侧堆叠柱状图展示三代标称卫星构成：北斗一号（3 GEO，共 3 颗）、北斗二号（5 GEO + 5 IGSO + 4 MEO，共 14 颗）、北斗三号（3 GEO + 3 IGSO + 24 MEO，共 30 颗）（Fact IDs: F008, F027, F031, F034, F035）；右侧重点数据碑“18 箭 30 星”（两年半完成全球星座部署，创造世界导航卫星组网新纪录，2020 年 6 月 23 日 9 时 43 分第 55 颗导航卫星升空，提前半年全面完成）（Fact IDs: F006, F019）
+- **Composition**: 左 62% 原生堆叠柱状图，右 33% 组网纪录大字碑与底部迷你地球轨道徽标（作为衔接下页的 Morph 锚点 `morph-earth-core` / `morph-sat-geo`）
+- **Motion suggestion**: 柱状图与组网纪录碑按旁白分节揭示；右下角地球与 GEO 卫星为 P05→P06 Morph 起点
 
-- **Audience move**: 三步的印象还是线性的时间 → 能在一张网格里横向比出三代在体制、星座、服务范围上的真实差别。
-- **Relationships**: 三代系统是 comparison 的列,四条判据是行,交点是事实;"定位体制"一行三代之间是 order 与 contrast(有源 → 有源+无源 → 继承两种)。
-- **Composition**: 页面主体让给一张三列四行的读数表,直角、无圆角、靠一条 1px 分隔线分栏;表底用 surface 抬起一层与天场分开;"定位体制"那一行用暖金标出,因为它是本页真正的论点。
-- **Title**: 三代北斗,差别不在多了几颗星
-- **Core message**: 三代之间最本质的差别是定位体制——有源、增加无源、两种都继承,星座规模只是这个差别的结果。
-- **Content**: 表格行=建成时间/服务范围/定位体制/星座构成;列=北斗一号(2000年底·中国·有源·3颗GEO)、北斗二号(2012年底·亚太·兼容有源并增加无源·14颗=5GEO+5IGSO+4MEO)、北斗三号(2020·全球·继承两种体制+星间链路·30颗=3GEO+3IGSO+24MEO)
-- **Visualization**: `three-generation-comparison` — 三代 × 四判据的纯文字网格表,使用 `table/comparison_matrix`。`Native-ready`: three-generation-comparison=yes
-- **Fact IDs**: F002, F008, F031, F032, F034, F035
-- **page_rhythm**: dense
+### Part 2: 核心技术跃迁与太空骨架
 
-### Part 3: 它怎么工作
+#### Slide 06 - 关键一跃：从“有源问答”走向“无源静听”
 
-#### Slide 06 - 三种轨道:为什么不是一种就够
+- **Audience move**: 破解大众最容易混淆的技术概念，明白为何无源定位彻底打开了全民应用天花板
+- **Relationships**: 有源定位（双向问答，有时延/容量受限，但孕育短报文） vs 无源定位（单向静听，容量无限/高动态）+ 星间链路化解全球布站难题（contrast, link）
+- **Rhythm**: dense
+- **Title**: 关键一跃：从“有源问答”到“无源静听”
+- **Core message**: 从发射信号“问答”转为只收不发“静听”，一举化解容量与高动态瓶颈，并保留短报文基因
+- **Content**: 有源定位（北斗一号）：用户主动发射信号经卫星转发，存在时延、容量有限、难满足高动态，但由此独创导通一体双向短报文（Fact IDs: F032, F033）；无源定位（北斗二号新增、三号继承）：用户仅接收卫星播发信号即可自行解算，彻底解除用户容量限制并满足高动态需求（Fact IDs: F034）；星间链路（北斗三号）：卫星之间直接通信测距，解决“全球组网需要全球布站”的难题（Fact IDs: F035）
+- **Composition**: 左侧由 P05 Morph 延续而来的地球核心与 GEO 卫星居中锚定上下/左右双对比链路图，上方金色虚线示“有源双向往返”，下方星蓝实线示“无源单向广播+星间链路”
+- **Motion suggestion**: P05→P06 Morph 过渡使地球核与 GEO 卫星滑入舞台；随后有源回路、无源播发、星间链路三段分节显现
 
-- **Audience move**: 以为卫星都在"天上同一个地方" → 建立三层轨道的空间直觉,知道高轨与中轨的高度差是 14000 多公里。
-- **Relationships**: 三类轨道是 membership(同属一个混合星座)且在高度上是 order(GEO/IGSO 同高 → MEO 更低);三类与"混合星座"是 parent。
-- **Composition**: 全片的几何锚点在这里建立——地球置于画面左侧偏下,三条轨道以原生椭圆弧分层环绕,GEO 一条定点弧、IGSO 一条倾斜8字弧、MEO 一条更低更密的环;右侧以引出线标注三组高度与倾角(Data 族)。这是 Morph 组 B 的起始状态,地球与三条弧的位置、朝向在下一页保持不变。
-- **Title**: 三种轨道,一个星座
-- **Core message**: 北斗把三种轨道混在一个星座里,高轨卫星比别人多,所以在城市峡谷和低纬度这些最容易被挡住的地方反而更稳。
-- **Content**: GEO 35786km、定点东经80/110.5/140度 · IGSO 35786km、倾角55度 · MEO 21528km、倾角55度、Walker24/3/1 · 高轨多=抗遮挡强、低纬优势明显(F020)
-- **Fact IDs**: F008, F009, F020
-- **Motion suggestion**: 地球先在位,三条轨道弧由外向内依次画出,与旁白逐条介绍同步;标注随对应的弧出现。
-- **page_rhythm**: dense
+#### Slide 07 - 三轨混合星座：为什么北斗的高轨卫星更多？
 
-#### Slide 07 - 每一层轨道在替你做什么
+- **Audience move**: 看懂北斗区别于其他全球系统的标志性太空构型，理解三类轨道的精密分工
+- **Relationships**: 地球中心与 GEO、IGSO、MEO 三层轨道的同心/倾斜空间构成及服务分工（parent, membership）
+- **Rhythm**: dense
+- **Title**: 三轨混合星座：高轨抗遮挡的中国方案
+- **Core message**: 3 颗 GEO + 3 颗 IGSO + 24 颗 MEO 协同运行，高轨占比更高、低纬度与城市抗遮挡优势显著
+- **Content**: 标称空间星座 30 颗（Fact IDs: F008）：3 颗 GEO（高 35,786 km，定点东经 80°、110.5°、140°，提供 PPP-B2b 与星基增强）、3 颗 IGSO（高 35,786 km，倾角 55°，重点强化亚太高仰角覆盖）、24 颗 MEO（高 21,528 km，倾角 55°，Walker 24/3/1 星座覆盖全球，其中 6 颗搭载国际搜救载荷）（Fact IDs: F009, F016, F018）；混合星座高轨卫星更多，抗遮挡能力强，尤其低纬度地区优势更明显（Fact IDs: F020）
+- **Hyperlinks**: 《北斗卫星导航系统公开服务性能规范（3.0版）》(`http://www.beidou.gov.cn/xt/gfxz/202105/P020210526215541444683.pdf`)
+- **Composition**: 左 60% 大尺幅矢量三轨混合星座全景图（`morph-earth-core` 居中放大，金/蓝/绿三色精密绘出 GEO、IGSO 倾角轨与 MEO 轨道面），右 36% 三轨参数与抗遮挡优势卡片
+- **Motion suggestion**: P06→P07 Morph 过渡将地球核推至轨道图圆心、GEO 卫星落位静止轨道；随后 IGSO/MEO 轨圈与右侧参数分层浮现
 
-- **Audience move**: 知道有三层 → 知道每一层各自承担哪些服务,理解"轨道分工"不是几何趣味而是服务设计。
-- **Relationships**: 每类轨道与其承担的服务是 parent-child;GEO 的三项服务之间是 membership;搜救的6颗 MEO 与 24 颗 MEO 是 overlap(子集关系);全球服务与区域服务是 contrast(覆盖范围不同)。
-- **Composition**: 承接 P06 的同一张几何图(Morph 组 B 的终止状态):地球与三条弧保持原位,三条引出线从各自的弧延伸到右侧,展开成三组服务清单;当前被讲到的那一层用暖金点亮,其余两层退为 divider 色。
-- **Title**: 每一层轨道都在替你做一件具体的事
-- **Core message**: 三颗 GEO 管中国周边的高精度与区域短报文,MEO 管全球定位并有6颗带搜救载荷,IGSO 和 MEO 一起用星间链路把搜救回执送回来。
-- **Content**: GEO×3 → 星基增强、精密单点定位(PPP-B2b)、区域短报文 · MEO×24 → 全球定位导航授时,其中6颗带搜救载荷 · IGSO×3+MEO×24 → 搜救返向链路(星间链路支持) · 区域服务区=东经75–135度、北纬10–55度
-- **Fact IDs**: F016, F017, F018, F036
-- **Motion suggestion**: 与 P06 同一组几何做 Morph;三组服务清单按旁白讲述顺序依次接入,同时对应的轨道弧变暖金、上一层熄灭——一次只亮一层。
-- **page_rhythm**: dense
+#### Slide 08 - 四星交会：如何从微弱电波算出三维坐标？
 
-#### Slide 08 - 30颗怎么分
+- **Audience move**: 用最直白的几何直觉与核心方程，看懂卫星导航为何至少需要同时锁定 4 颗卫星
+- **Relationships**: 4 颗卫星已知坐标与测量伪距 → 联立求解三维位置 (x, y, z) 与接收机钟差 Δt（link）
+- **Rhythm**: dense
+- **Title**: 四星交会：微弱电波如何锁定三维坐标？
+- **Core message**: 确定空间位置不仅要解出经纬高三个坐标，还必须引入第 4 颗卫星消除接收机时钟偏差
+- **Mathematical content**: \rho_i = \sqrt{(x_i - x)^2 + (y_i - y)^2 + (z_i - z)^2} + c \cdot \Delta t
+- **Content**: 通用卫星导航原理（本页不放外部引用数字，不标来源角标）：每颗卫星播发精确位置与发播时刻，接收机通过信号传播时间乘光速得到“伪距”；空间定位含 3 个坐标未知数 (x, y, z) 加上 1 个接收机时钟偏差 Δt，共 4 个未知数，因此至少需要同时观测 4 颗卫星建立方程组联立求解
+- **Composition**: 左 52% 四星几何交会矢量图（由 P07 `morph-earth-core` 与 `morph-sat-meo-1` Morph 聚焦至地表接收点与四道交会弧线），右 44% 原生 OMML 伪距方程高亮展示区 + 下方两段变量图解（三维坐标 vs 钟差消除）
+- **Motion suggestion**: P07→P08 Morph 过渡聚焦地球曲面与 MEO 卫星，随后四道伪距弧、OMML 公式与未知数拆解逐拍揭示
 
-- **Audience move**: 对三层轨道有了功能理解 → 拿到确切的数量分配,把"30颗"这个封面数字落实。
-- **Relationships**: 三类卫星数量是 part-to-whole(同属30颗总数),三者之间是数量 contrast(24 与 3、3 的悬殊)。
-- **Composition**: 页面中央一个大环形图,中心留空承载暖金的"30";三段弧按 24/3/3 分配,MEO 那段用 primary,GEO 与 IGSO 用 secondary accent 与 divider 区分;右侧一列极简图例带数量。整页只做这一件事,是 P06/P07 密集之后的呼吸页。
-- **Title**: 30颗,24颗在中圆轨道上
-- **Core message**: 全球定位的活主要由 24 颗 MEO 干,GEO 和 IGSO 各 3 颗,负责的是中国周边那些别人没有的服务。
-- **Content**: MEO 24颗 · GEO 3颗 · IGSO 3颗 · 合计30颗 · 两年半18箭30星完成部署
-- **Visualization**: `constellation-composition` — 30颗按轨道类型的构成环形图,使用 `chart/donut_chart`。`Native-ready`: constellation-composition=yes
-- **Fact IDs**: F008, F019
-- **page_rhythm**: breathing
+### Part 3: 公开性能、导通一体与七大服务
 
-#### Slide 09 - 它是怎么知道你在哪儿的
+#### Slide 09 - 公开服务硬核指标：精度、速度与纳秒级时间
 
-- **Audience move**: 把定位当黑箱 → 理解定位就是"量距离 + 交会",并知道为什么需要不止三颗星。
-- **Relationships**: 卫星、距离、交会点三者是因果 link(测距 → 球面 → 交会);三颗星与第四颗星是 contrast(前者定位置,后者定时间);无源体制与有源体制是 contrast(是否需要用户发信号)。
-- **Composition**: 页面中央一个地面接收点,四颗卫星分布在上方不同方位,每颗向接收点画一条细实线(测距)并带一段圆弧(等距球面的剖面);交会区域此刻还是一片较大的模糊区。这是 Morph 组 C 的起始状态。注:本页讲的是通用卫星导航原理,官方文本中未检索到可直接引用的整句,因此**本页不设来源行**,也不放任何需要出处的数字。
-- **Title**: 量四个距离,解四个未知数
-- **Core message**: 卫星报时间,你算距离;三个距离定住位置,第四个距离用来消掉你手表的误差——而你什么都不用发。
-- **Content**: 信号里带发射时刻 → 接收端算传播时间 → 得到距离 · 三个距离交会出位置、第四个解算钟差 · 无源:用户不用发射信号,只靠接收就能定位(这正是北斗二号那一步的意义)
-- **Mathematical content**: (x-x_i)^2+(y-y_i)^2+(z-z_i)^2=(c\,(t_r-t_i)-c\,\delta t)^2,\quad i=1,2,3,4
-- **Fact IDs**: F028, F034
-- **Motion suggestion**: 卫星与测距线逐颗接入(一、二、三、四),每接入一颗交会区收缩一点——与旁白数到第几颗严格对齐。
-- **page_rhythm**: dense
+- **Audience move**: 用权威 3.0 性能规范实锤北斗的全球硬实力，建立从米级到分米级的精度刻度
+- **Relationships**: 公开服务定位精度上限对比（全球平均 vs 最差位置）与测速/授时/可用性/精密单点定位并列（contrast, membership）
+- **Rhythm**: dense
+- **Title**: 公开服务硬核指标：米级定位与纳秒授时
+- **Core message**: 全球平均水平定位优于 9 米、授时优于 20 纳秒、可用性超 99%，中国及周边 PPP 可达分米级
+- **Native-ready**: p09-accuracy-benchmark=yes
+- **Content**: 顶部三项全球平均 95% 指标：测速 ≤0.2 米/秒（Fact IDs: F011）、授时 ≤20 纳秒（Fact IDs: F012）、定位可用性 ≥99%（最差 ≥90%）（Fact IDs: F013），无源定位导航授时免费通过 B1C/B2a/B2b/B1I/B3I 播发（Fact IDs: F028, F029）；左下分组条形图对比 95% 定位精度上限：全球平均水平 ≤9m / 垂直 ≤10m，最差位置水平 ≤15m / 垂直 ≤22m，空间信号 SISRE ≤2m（Fact IDs: F010, F025）；右下 PPP-B2b 精密单点定位专卡：BDS 水平 ≤0.3m / 垂直 ≤0.6m，BDS+GPS 水平 ≤0.2m / 垂直 ≤0.4m，收敛 ≤30 分钟（Fact IDs: F016）
+- **Composition**: 顶部三联大号遥测 KPI 栏 + 下左 58% 原生分组水平条形图 + 下右 38% PPP 分米级高亮面板
+- **Motion suggestion**: 顶部三大核心数字先行落地，随后分组精度图与右下 PPP 增强卡按讲解节拍登场
 
-#### Slide 10 - 能准到什么程度
+#### Slide 10 - 独创短报文：没有地面信号时，天上能传话
 
-- **Audience move**: 知道原理 → 拿到官方公开的量化指标,并理解"9米"是全球平均的95%统计值而不是营销数字。
-- **Relationships**: 四项指标(定位/测速/授时/可用性)是 membership(同属公开服务性能规范);全球平均与最差位置是 contrast;每项指标与其约束条件(95%置信度)是 parent-child。
-- **Composition**: 承接 P09 的几何(Morph 组 C 的终止状态):四条测距线收束,交会区坍缩成一个明确的点,并在该点旁拉出一把刻度尺;四项指标以 Data 族大号读数横排在仪器横梁上,每个读数下方一行极小的来源行。
-- **Title**: 水平9米,授时20纳秒——而且写在公开规范里
-- **Core message**: 这些不是宣传口径,是《公开服务性能规范(3.0版)》里带约束条件的指标,任何人都可以去核。
-- **Content**: 水平定位≤9米、垂直≤10米(全球平均,95%) · 测速≤0.2米/秒 · 授时≤20纳秒 · 定位服务可用性全球平均≥99% · 最差位置水平≤15米、垂直≤22米 · 空间信号精度SISRE≤2米
-- **Fact IDs**: F010, F011, F012, F013, F025
-- **Motion suggestion**: 与 P09 同一组几何做 Morph,交会区坍缩为点;四项读数随旁白逐项点亮,数字用暖金。
-- **page_rhythm**: dense
+- **Audience move**: 通过深夜远海渔船的真实意象，切身感受“既知道你在哪，也能告诉别人你在哪”的生命价值
+- **Relationships**: 区域短报文（高容量高频） vs 全球短报文（全球可达）能力对比（contrast）
+- **Rhythm**: breathing
+- **Title**: 独创短报文：无信号海域的太空传话筒
+- **Core message**: 导通一体是北斗独创基因，没有手机基站的深海荒漠也能靠卫星发回多达 1000 个汉字
+- **Content**: 通信与导航一体化设计始于北斗一号（Fact IDs: F033）；区域短报文（中国及周边东经 75°–135°、北纬 10°–55°）：单次最大 ≤14,000 比特（约 1,000 个汉字，同一指标两种口径），成功率 ≥95%，平均时延优于 2 秒，频度平均 1 次/30 秒（Fact IDs: F014, F015, F017）；全球短报文：单次最大 560 比特（约 40 个汉字）（Fact IDs: F015）；无源定位免费，短报文需经北斗运营商注册申请（Fact IDs: F029）
+- **Composition**: 全出血 `scene_night_sea_fit.jpg` 配左侧柔和半透明深海藏青渐变遮罩（保留右侧暗夜孤舟与暖灯倒影），矢量金色双向弧线从渔船连向右上角 GEO 卫星（`morph-geo-relay`），左侧呈现区域/全球双层指标卡片
+- **Motion suggestion**: 左侧主标题与船-星通信光弧逐拍浮现，随后区域与全球短报文规格卡依次亮起；右上 `morph-geo-relay` 衔接 P11
 
-### Part 4: 它独有的一件事
+#### Slide 11 - 两层服务版图：全球三大基础 + 亚太四大增强
 
-#### Slide 11 - 短报文:能回话的导航
+- **Audience move**: 厘清北斗服务不是单一功能，而是“全球基础 + 区域增强”的七大立体服务体系
+- **Relationships**: 全球服务（3 项）与 中国及周边增强服务（4 项）的层级包含与覆盖差异（membership, contrast）
+- **Rhythm**: dense
+- **Title**: 两层服务版图：全球三项 + 区域四项增强
+- **Core message**: 面向全球提供定位授时、全球短报文与国际搜救，在中国及周边叠加四大高精度与高容量增强服务
+- **Content**: 全球服务（3 项）：定位导航授时（RNSS）、全球短报文通信、国际搜救（6 颗 MEO 接收报警 + 24 颗 MEO 与 3 颗 IGSO 经星间链路提供返向链路，搜救定位精度 ≤5 千米）（Fact IDs: F018, F036）；中国及周边增强服务（东经 75°–135°、北纬 10°–55°，4 项）：区域短报文通信、精密单点定位（PPP-B2b）、星基增强（3 颗 GEO）、地基增强（Fact IDs: F015, F016, F017, F036）
+- **Hyperlinks**: 国务院新闻办白皮书《新时代的中国北斗》(`https://www.gov.cn/zhengce/2022-11/04/content_5724523.htm`)
+- **Composition**: 左右双舱深空架构面板（左星蓝全球舱 3 项，右北斗金区域增强舱 4 项，顶部由 P10 Morph 延续的 `morph-geo-relay` 卫星锚点连接两层服务范围标尺）
+- **Motion suggestion**: P10→P11 Morph 使 GEO 卫星落位区域增强舱顶部；全球三项与区域四项按旁白左右依次展开
 
-- **Audience move**: 认为导航就是"告诉我在哪儿" → 知道北斗还能把一句话发出去,而且这是第一步就设计好的独创。
-- **Relationships**: "定位"与"通信"是本页的核心 contrast,又在北斗里被 link 成一体;北斗一号的双向短报文与北斗三号的短报文服务是 order(继承关系)。
-- **Composition**: 夜海渔船图占据页面下三分之二并向右出血,左上近黑区承载标题与主张;一条自船向上的极细信号线穿过标题区,把图与文缝在一起;右下角一行小指标读数。
-- **Title**: 没有信号的地方,它还能替你发出一句话
-- **Core message**: 别的导航系统只告诉你"你在哪儿";北斗从第一颗星起就把通信和导航做成了一体——官方原话:这是北斗的独创。
-- **Content**: 北斗一号即设计双向短报文,通信与导航一体化是北斗独创(F033) · 成功率≥95%、时延平均优于2秒、频度平均1次/30秒 · 无源定位导航授时免费,短报文需经运营商注册
-- **Images**: scene_night_sea_fit.jpg 作为本页主体图
-- **Fact IDs**: F014, F029, F033
-- **Motion suggestion**: 图先在位,标题落下,最后那条信号线自船体向上生长——与旁白说到"发出一句话"同步。
-- **page_rhythm**: dense
+### Part 4: 千行百业、产业刻度与 2035 愿景
 
-#### Slide 12 - 一次能发多少字
+#### Slide 12 - 看不见的时空底座：融入八大关键领域
 
-- **Audience move**: 知道能发消息 → 拿到确切容量,并理解区域与全球两种短报文是不同量级的两件事。
-- **Relationships**: 区域短报文与全球短报文是 contrast(容量差 25 倍)且是 membership(同属短报文服务);比特与汉字是同一事实的两种口径(link)。
-- **Composition**: 两条横向长条,长度严格按 14000 : 560 的真实比例画——差距本身就是论据,不做任何压缩或断轴;上条区域、下条全球,条末各接一个汉字数读数;下方一行注明区域服务区范围。
-- **Title**: 区域1000个汉字,全球40个
-- **Core message**: 在中国及周边,一次能发1000个汉字;在全球任意位置,一次40个汉字——都够把一件事说清楚。
-- **Content**: 区域短报文单次≤14000比特(1000个汉字) · 全球短报文单次560比特(40个汉字) · 区域服务区=东经75–135度、北纬10–55度 · 两者比例约25:1
-- **Visualization**: `short-message-capacity` — 区域与全球单次报文容量的横向条形对比(单位比特),使用 `chart/horizontal_bar_chart`。`Native-ready`: short-message-capacity=yes
-- **Fact IDs**: F014, F015, F017
-- **page_rhythm**: breathing
+- **Audience move**: 将视线从太空拉回地面，看见北斗如何在农业、港口、电网、气象与救援中静默运转
+- **Relationships**: 北斗时空基准 → 支撑 8 大国计民生重点领域（membership）
+- **Rhythm**: breathing
+- **Title**: 看不见的时空底座：融入八大关键领域
+- **Core message**: 北斗早已超越地图指路，成为交通、农林、电力、通信与救灾不可或缺的底层时间与空间基准
+- **Content**: 官方列举八大广泛应用领域：交通运输、农林渔业、水文监测、气象测报、通信授时、电力调度、救灾减灾、公共安全（Fact IDs: F021）；强调高精度定位与纳秒级授时共同服务国计民生（Fact IDs: F012, F021）
+- **Composition**: 全出血 `app_scene_muted.jpg`（暮色农田与港口吊机）配上方及左侧柔和深空渐变遮罩（保留下方农田垄线与右侧港机剪影），画面上中区以 2×4 通透细边遥测条格展示八大领域及 `tabler-outline` 图标
+- **Motion suggestion**: 顶部主标题先行，2×4 八大领域分两组平滑渐现，底部时空底座金句收束
 
-### Part 5: 今天与明天
+#### Slide 13 - 2024 产业刻度：5758 亿元生态与 98% 手机渗透
 
-#### Slide 13 - 它已经在你身边
+- **Audience move**: 用最新可核验产业白皮书数据证明北斗已形成庞大民生产业生态，就在每个人掌中
+- **Relationships**: 2024 年产业总体产值 5758 亿元拆分为核心产值与关联产值（membership），并列智能手机与终端普及规模
+- **Rhythm**: dense
+- **Title**: 2024 产业刻度：5758 亿元生态与全民普及
+- **Core message**: 2024 年我国卫星导航与位置服务产值达 5758 亿元，国内 98% 智能手机已内置北斗定位
+- **Native-ready**: p13-industry-output=yes
+- **Content**: 2024 年度产业总体产值 5,758 亿元，同比增长 7.39%；其中核心产值 1,699 亿元（占比 29.51%），关联产值 4,059 亿元（占比 70.49%）（Fact IDs: F022）；国内约 2.88 亿部智能手机支持北斗定位（占具有卫星导航定位功能手机出货量 2.94 亿部的 98%）；国内卫星导航定位终端产品总销量超过 4.1 亿台/套（Fact IDs: F023）
+- **Hyperlinks**: 新华网 2024 产业总产值报道 (`http://www.news.cn/politics/20250518/c81eaecabddd4ca79ffcfb1cb1ade4a7/c.html`)；中国卫星导航定位协会《2025中国卫星导航与位置服务产业发展白皮书》(`https://www.csgpc.org/detail/25204.html`)
+- **Composition**: 左 52% 原生圆环图突出核心/关联产值构成与环心 5,758 亿元总值，右 44% 上下两块高对比终端普及率数据面板（98% / 2.88 亿部智能手机；>4.1 亿台/套终端总销量）
+- **Motion suggestion**: 左侧产业圆环图与总产值先浮现，右侧 98% 手机渗透与 4.1 亿终端销量随后依次点亮
 
-- **Audience move**: 觉得北斗是"国家的事" → 知道自己口袋里的手机就在用北斗,并看到它已经是一个近六千亿的产业。
-- **Relationships**: 八个应用领域是 membership;"你的手机"与"国家基础设施"是 contrast 但被同一系统 link;产业总产值与核心/关联产值是 part-to-whole。
-- **Composition**: 页面下缘一条压暗去饱和的破晓平原横带作为质地,八个领域以图标加标签沿横带排布并与图中元素位置呼应;上方留给一个暖金 hero number——98%,以及那句"你手机里就有"。
-- **Title**: 98%的国产手机里,已经有北斗
-- **Core message**: 北斗不是遥远的国家工程——2024年国内约2.88亿部智能手机支持北斗定位,占比98%,你今天用地图的时候大概率就在用它。
-- **Content**: 交通运输/农林渔业/水文监测/气象测报/通信授时/电力调度/救灾减灾/公共安全八大领域(F021) · 2.88亿部手机支持北斗、占比98%(F023) · 2024年产业总产值5758亿元,同比增长7.39%;核心产值1699亿元、关联产值4059亿元(F022)
-- **Images**: app_scene_muted.jpg 作为页面下缘横带质地
-- **Fact IDs**: F021, F022, F023
-- **Motion suggestion**: 八个领域图标沿横带自左向右依次出现,与旁白逐项带过;"98%"最后落位并变暖金。
-- **page_rhythm**: dense
+#### Slide 14 - 面向 2035：更加泛在、更加融合、更加智能
 
-#### Slide 14 - 下一步:2035
+- **Audience move**: 回到最初的地球轨道视野，以 2035 国家综合时空体系的宏阔远景收束全片并留白回味
+- **Relationships**: 2000 首星 → 2012 区域 → 2020 全球 → 2035 国家综合时空体系（order）
+- **Rhythm**: anchor
+- **Title**: 面向 2035：国家综合时空体系
+- **Core message**: 以下一代北斗为核心，2035 年前建成更加泛在、更加融合、更加智能的国家综合时空体系
+- **Content**: 官方远景目标：2035 年前，以下一代北斗系统为核心，建设完善更加泛在、更加融合、更加智能的国家综合时空体系（Fact IDs: F024, F030, F037）；全片历程回望条带：2000 首星（1→3 颗）→ 2012 亚太（14 颗）→ 2020 全球（30 颗）→ 2035 综合时空体系（Fact IDs: F002, F007, F024）；结语页省略常规页码
+- **Hyperlinks**: 中国政府网 — 北斗三号全球卫星导航系统正式开通 (`https://www.gov.cn/xinwen/2020-07/31/content_5531676.htm`)
+- **Composition**: 呼应封面的全出血 `cover_orbit_earth_fit.jpg` 配柔和深空遮罩，地球蓝光弧线之上以三道同心矢量星环托出“更加泛在 · 更加融合 · 更加智能”三大远景支点与底部历程收束条
+- **Motion suggestion**: 2035 远景主命题先行升起，三道同心愿景节点依次亮起，底部三十年跨度收束条平稳落幕
 
-- **Audience move**: 拿到了完整的过去与现在 → 知道这条路还在往前走,并且拿到可以自己去核对的来源。
-- **Relationships**: 三步走与"下一步"是 order(第四阶段);2035 目标的三个定语(更加泛在/更加融合/更加智能)是 membership;四个来源与全片事实是 parent-child(出处关系)。
-- **Closing impact**: 收束句(binding)——"从一颗试验星到30颗组网星用了二十年;下一个二十年,这台仪器要变成一整套时空体系。"
-- **Composition**: 天场恢复到封面的空旷,P03 建立的那条时间轴最后一次出现并向右延伸出画面,末端标 2035;下方一条极细的来源带,四个来源名各自带原生超链接。
-- **Title**: 下一步,到2035年
-- **Core message**: 计划是到2035年建设完善更加泛在、更加融合、更加智能的国家综合时空体系——北斗从"一个导航系统"走向"一套时空体系"。
-- **Content**: 2035年国家综合时空体系,三个定语(F037/F024) · 收束句 · 来源带:中国卫星导航系统管理办公室官网、《北斗卫星导航系统公开服务性能规范(3.0版)》2021、国务院新闻办《新时代的中国北斗》白皮书2022、《2025中国卫星导航与位置服务产业发展白皮书》(经新华网)
-- **Hyperlinks**: "中国卫星导航系统管理办公室官网" → `http://www.beidou.gov.cn/xt/xtjs/`;"公开服务性能规范(3.0版)" → `http://www.beidou.gov.cn/xt/gfxz/202105/P020210526215541444683.pdf`;"《新时代的中国北斗》白皮书" → `https://www.gov.cn/zhengce/2022-11/04/content_5724523.htm`;"2024年产业产值(新华网)" → `http://www.news.cn/politics/20250518/c81eaecabddd4ca79ffcfb1cb1ade4a7/c.html`
-- **Fact IDs**: F024, F037
-- **Motion suggestion**: 时间轴自 P03 的三个节点延伸出第四段并淡出画面右缘;来源带最后整体淡入,不参与强调。
-- **page_rhythm**: anchor
+## X. Speaker Notes
 
-## X. Speaker Notes Requirements
+- **Narration mode**: Self-authored recorded/self-running Chinese science explainer (`video-design.md` §3). Write complete natural spoken narration to `notes/total.md` after `compile-lock` and before Step 6 SVG authoring, targeting ~5–7 minutes total spoken duration (~1,100–1,450 Chinese characters across 14 slides) with conversational narrative cadence, smooth slide-to-slide bridges, zero internal fact-ID citations, and exact factual consistency with every visible slide.
 
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: 备注即本片的逐字旁白脚本,由本方案在页面 roster 定稿并通过 Gate 2 之后、SVG 动笔之前一次性写入 `notes/total.md`(`# Slide N` + `---`),作为页面设计的输入而不是事后补写的解说。脚本按场景切分,一场景一段,每段只讲这一页能看见的东西;页面上出现而脚本没讲的主张,改页面或回到规划,不许事后改脚本凑画面(video-design §4)。脚本为本方案自撰(非用户提供的 final/literal script),因此允许在终检后、合成音频之前做一次基于最终 SVG 的校订。每个外部事实在旁白中口语化复述时,页面上必须有对应的来源行。
-- **Total duration**: 全片 5–7 分钟;14 个场景,平均每段约 90–130 字(按中文播音约 4.5 字/秒估算),封面与收束段偏短。
-- **Notes style**: 讲解式口语,陈述句为主,不用"大家好""让我们一起"这类主持腔;数字念完整(如"三万五千七百八十六公里"),年份念"二〇二〇年七月三十一日";每段最后一句留一个向下一场景的推进,但不说"下一页"。
-- **Presentation purpose**: 见 §I Communication Intent——先讲清为什么必须自己建,再用时间线讲三步走,然后讲透三种轨道、定位原理与短报文,最后落到身边应用与2035。
+## Forbidden
+
+- No AI image regeneration; strictly reuse the 3 provided images (user)
+- Never display internal .facts.json IDs (e.g. F001) or workspace source filenames (e.g. .md) in any visible SVG text (user)
+- Never cite external source footnotes or unverified numbers on Slide 08 positioning principle (user)

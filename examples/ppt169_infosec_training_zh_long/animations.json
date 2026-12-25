@@ -1,153 +1,341 @@
 {
   "version": 1,
   "defaults": {
-    "transition": { "effect": "fade", "duration": 0.4 },
-    "animation": { "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.4, "stagger": 0.25 }
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    },
+    "animation": {
+      "effect": "none",
+      "trigger": "with-previous",
+      "duration": 0.5
+    }
   },
   "slides": {
+    "01_cover": {
+      "groups": {
+        "cover-monolith": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "delay": 0.0,
+          "duration": 0.55
+        },
+        "cover-evidence-panel": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.55
+        }
+      }
+    },
     "02_toc": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "01_cover", "pairs": { "year-mark": { "from": "cover-year", "to": "toc-year" } } }
-    },
-    "03_ch1_cover": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "02_toc", "pairs": { "chapter-mark-01": { "from": "toc-row-1", "to": "chapter-num-01" } } }
-    },
-    "04_human_factor": {
       "groups": {
-        "breach-root-cause": { "effect": "entrance_wheel", "order": 2, "duration": 0.9 },
-        "human-factor-metric": { "effect": "entrance_fade", "order": 3, "duration": 0.5 },
-        "reading-note": { "effect": "entrance_fade", "order": 4, "delay": 0.2, "duration": 0.5 },
-        "takeaway": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "duration": 0.6 }
+        "toc-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "toc-item-1": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.4 },
+        "toc-item-2": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.4 },
+        "toc-item-3": { "effect": "entrance_fade", "delay": 0.5, "duration": 0.4 },
+        "toc-item-4": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.4 },
+        "toc-item-5": { "effect": "entrance_fade", "delay": 0.8, "duration": 0.4 },
+        "toc-item-6": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.4 },
+        "toc-statutory-basis": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5 }
       }
     },
-    "05_entry_paths": {
+    "03_ch1_divider": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
       "groups": {
-        "initial-access-vectors": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 2, "duration": 0.9 },
-        "vector-takeaway": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.5 }
+        "morph-chapter-anchor": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "ch1-hero": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.5 },
+        "ch1-syllabus": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5 }
       }
     },
-    "06_insider_cases": {
+    "04_breach_causes": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "03_ch1_divider",
+        "pairs": {
+          "ch1-anchor": { "from": "morph-chapter-anchor", "to": "morph-chapter-anchor" },
+          "ch1-rail": { "from": "archival-rail", "to": "archival-rail" }
+        }
+      },
       "groups": {
-        "case-judgment": { "effect": "entrance_fade", "order": 2, "duration": 0.5 },
-        "insider-cases": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 3, "duration": 0.9 },
-        "scale-note": { "effect": "entrance_fade", "order": 4, "delay": 0.2, "duration": 0.5 }
+        "p04-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p04-chart-header": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.45 },
+        "p04-breach-causes": { "effect": "entrance_fade", "delay": 0.4, "duration": 0.55 },
+        "p04-human-element": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.5 },
+        "p04-pii-targets": { "effect": "entrance_fade", "delay": 0.9, "duration": 0.5 },
+        "p04-takeaway": { "effect": "entrance_fade", "delay": 1.15, "duration": 0.5 }
       }
     },
-    "08_ch2_cover": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "07_ch1_takeaway", "pairs": { "chapter-mark-02": { "from": "next-chapter-02", "to": "chapter-num-02" } } }
-    },
-    "09_password_rules": {
+    "05_initial_vectors": {
       "groups": {
-        "password-rules-compare": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "duration": 1.0 },
-        "password-takeaway": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.6 }
+        "p05-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p05-chart-header": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45 },
+        "p05-initial-vectors": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.55 },
+        "p05-chart-note": { "effect": "entrance_fade", "delay": 0.6, "duration": 0.45 },
+        "p05-kev-gap": { "effect": "entrance_fade", "delay": 0.75, "duration": 0.5 },
+        "p05-ransomware-card": { "effect": "entrance_fade", "delay": 1.0, "duration": 0.5 }
       }
     },
-    "11_phish_email": {
+    "06_breach_cost": {
       "groups": {
-        "phish-mail-mock": { "effect": "entrance_fade", "order": 2, "duration": 0.6 },
-        "phish-tells": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 3, "duration": 0.9 },
-        "phish-action": { "effect": "entrance_fade", "order": 4, "delay": 0.2, "duration": 0.5 }
+        "p06-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p06-chart-header": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45 },
+        "p06-cost-by-vector": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.55 },
+        "p06-vector-costs": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.5 },
+        "p06-mobile-alert": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.5 }
       }
     },
-    "12_phish_channels": {
+    "07_domestic_enforcement": {
       "groups": {
-        "phish-cost-by-vector": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "duration": 0.9 },
-        "channel-takeaway": { "effect": "entrance_fade", "order": 6, "delay": 0.3, "duration": 0.5 }
+        "p07-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p07-didi-dossier": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.5 },
+        "p07-cnki-dossier": { "effect": "entrance_fade", "delay": 0.5, "duration": 0.5 },
+        "p07-routine-ledger": { "effect": "entrance_fade", "delay": 0.75, "duration": 0.55 }
       }
     },
-    "14_ch3_cover": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "13_ch2_takeaway", "pairs": { "chapter-mark-03": { "from": "next-chapter-03", "to": "chapter-num-03" } } }
-    },
-    "15_data_grades": {
+    "08_ch2_divider": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
       "groups": {
-        "escalation-scale": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "duration": 0.6 },
-        "grade-public": { "effect": "entrance_rise_up", "order": 3, "duration": 0.4 },
-        "grade-internal": { "effect": "entrance_rise_up", "order": 4, "duration": 0.4 },
-        "grade-sensitive": { "effect": "entrance_rise_up", "order": 5, "duration": 0.4 },
-        "grade-important": { "effect": "entrance_rise_up", "order": 6, "duration": 0.4 },
-        "legal-basis": { "effect": "entrance_fade", "order": 7, "delay": 0.3, "duration": 0.5 },
-        "compile-note": { "effect": "entrance_fade", "order": 8, "duration": 0.4 }
+        "morph-chapter-anchor": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "ch2-hero": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.5 },
+        "ch2-syllabus": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5 }
       }
     },
-    "16_removable_media": {
+    "09_csl_2025_mapping": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "08_ch2_divider",
+        "pairs": {
+          "ch2-anchor": { "from": "morph-chapter-anchor", "to": "morph-chapter-anchor" },
+          "ch2-rail": { "from": "archival-rail", "to": "archival-rail" }
+        }
+      },
       "groups": {
-        "removable-media-share": { "effect": "entrance_wheel", "order": 2, "duration": 0.9 },
-        "dwell-callout": { "effect": "entrance_fade", "order": 3, "delay": 0.2, "duration": 0.5 },
-        "dwell-metric": { "effect": "entrance_fade", "order": 4, "duration": 0.5 },
-        "dwell-reason": { "effect": "entrance_fade", "order": 5, "delay": 0.2, "duration": 0.5 },
-        "media-action": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "duration": 0.6 }
+        "p09-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p09-date-caveat": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.5 },
+        "p09-csl-mapping": { "effect": "entrance_fade", "delay": 0.55, "duration": 0.55 }
       }
     },
-    "19_ch4_cover": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "18_export_check", "pairs": { "chapter-mark-04": { "from": "next-chapter-04", "to": "chapter-num-04" } } }
-    },
-    "20_law_renumber": {
+    "10_four_laws_redlines": {
       "groups": {
-        "article-renumber": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 2, "duration": 1.1 },
-        "effective-date-trap": { "effect": "entrance_fade", "order": 3, "delay": 0.4, "duration": 0.6 }
+        "p10-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p10-law-matrix": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.55 },
+        "p10-motto-1": { "effect": "entrance_fade", "delay": 0.6, "duration": 0.45 },
+        "p10-motto-2": { "effect": "entrance_fade", "delay": 0.8, "duration": 0.45 },
+        "p10-motto-3": { "effect": "entrance_fade", "delay": 1.0, "duration": 0.45 }
       }
     },
-    "22_penalty_ladder": {
+    "11_fines_and_bans": {
       "groups": {
-        "penalty-matrix": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 2, "duration": 1.0 },
-        "penalty-verdict": { "effect": "entrance_fade", "order": 3, "delay": 0.4, "duration": 0.6 }
+        "p11-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p11-chart-header": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45 },
+        "p11-fine-ladder": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.55 },
+        "p11-enterprise-ladder": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.5 },
+        "p11-career-bans": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.5 }
       }
     },
-    "23_criminal_threshold": {
+    "12_criminal_threshold": {
       "groups": {
-        "threshold-track": { "effect": "entrance_fade", "order": 2, "duration": 0.35 },
-        "threshold-lodging": { "effect": "entrance_fade", "order": 3, "duration": 0.35 },
-        "threshold-other": { "effect": "entrance_fade", "order": 4, "duration": 0.35 },
-        "threshold-gain": { "effect": "entrance_fade", "order": 5, "duration": 0.35 },
-        "halving-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "delay": 0.3, "duration": 0.8 },
-        "case-didi": { "effect": "entrance_fade", "order": 7, "duration": 0.5 },
-        "case-cnki": { "effect": "entrance_fade", "order": 8, "duration": 0.5 }
+        "p12-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p12-quote-banner": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.5 },
+        "p12-ruler-headers": { "effect": "entrance_fade", "delay": 0.4, "duration": 0.4 },
+        "p12-tier-1": { "effect": "entrance_fade", "delay": 0.55, "duration": 0.45 },
+        "p12-tier-2": { "effect": "entrance_fade", "delay": 0.75, "duration": 0.45 },
+        "p12-tier-3": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.45 },
+        "p12-tier-4": { "effect": "entrance_fade", "delay": 1.15, "duration": 0.45 },
+        "p12-shear-line": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "delay": 1.35, "duration": 0.45 }
       }
     },
-    "24_ch5_cover": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": { "from": "23_criminal_threshold", "pairs": { "chapter-mark-05": { "from": "next-chapter-05", "to": "chapter-num-05" } } }
-    },
-    "25_first_four_hours": {
+    "13_ch3_divider": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
       "groups": {
-        "action-stop": { "effect": "entrance_fade", "order": 2, "duration": 0.45 },
-        "action-report": { "effect": "entrance_fade", "order": 3, "duration": 0.45 },
-        "action-record": { "effect": "entrance_fade", "order": 4, "duration": 0.45 },
-        "action-cooperate": { "effect": "entrance_fade", "order": 5, "duration": 0.45 },
-        "four-hour-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "delay": 0.3, "duration": 0.7 },
-        "compile-note": { "effect": "entrance_fade", "order": 7, "duration": 0.4 }
+        "morph-chapter-anchor": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "ch3-hero": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.5 },
+        "ch3-syllabus": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5 }
       }
     },
-    "26_report_channels": {
+    "14_silverfox_phishing": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "13_ch3_divider",
+        "pairs": {
+          "ch3-anchor": { "from": "morph-chapter-anchor", "to": "morph-chapter-anchor" },
+          "ch3-rail": { "from": "archival-rail", "to": "archival-rail" }
+        }
+      },
       "groups": {
-        "report-timing": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 2, "duration": 0.9 },
-        "report-precondition": { "effect": "entrance_fade", "order": 3, "delay": 0.2, "duration": 0.5 },
-        "channel-label": { "effect": "entrance_fade", "order": 4, "duration": 0.4 }
+        "p14-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p14-chart-header": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.45 },
+        "p14-silverfox-tld": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.55 },
+        "p14-kpis": { "effect": "entrance_fade", "delay": 0.55, "duration": 0.45 },
+        "p14-stage-1": { "effect": "entrance_fade", "delay": 0.75, "duration": 0.45 },
+        "p14-stage-2": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.45 },
+        "p14-stage-3": { "effect": "entrance_fade", "delay": 1.15, "duration": 0.45 }
       }
     },
-    "27_report_immunity": {
+    "15_vishing_mgm_chain": {
       "groups": {
-        "immunity-quote": { "effect": "entrance_fade", "order": 2, "duration": 0.7 },
-        "condition-protect": { "effect": "entrance_rise_up", "order": 3, "duration": 0.45 },
-        "condition-handle": { "effect": "entrance_rise_up", "order": 4, "duration": 0.45 },
-        "condition-report": { "effect": "entrance_rise_up", "order": 5, "duration": 0.45 },
-        "personal-takeaway": { "effect": "entrance_fade", "order": 6, "delay": 0.4, "duration": 0.7 }
+        "p15-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p15-attack-chain": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.25, "duration": 0.6 },
+        "p15-case-box": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.5 },
+        "p15-mobile-stats": { "effect": "entrance_fade", "delay": 0.9, "duration": 0.5 }
       }
     },
-    "28_quiz": {
-      "animation": { "trigger": "on-click", "effect": "entrance_fade", "duration": 0.4 },
+    "16_domestic_insider_cases": {
       "groups": {
-        "page-title": { "effect": "entrance_fade", "order": 1, "trigger": "after-previous", "duration": 0.4 },
-        "quiz-1": { "effect": "entrance_fade", "order": 2, "duration": 0.4 },
-        "quiz-2": { "effect": "entrance_fade", "order": 3, "duration": 0.4 },
-        "quiz-3": { "effect": "entrance_fade", "order": 4, "duration": 0.4 },
-        "quiz-4": { "effect": "entrance_fade", "order": 5, "duration": 0.4 },
-        "quiz-5": { "effect": "entrance_fade", "order": 6, "duration": 0.4 },
-        "compile-note": { "effect": "entrance_fade", "order": 7, "trigger": "after-previous", "duration": 0.4 }
+        "p16-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p16-case-1": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.45 },
+        "p16-case-2": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.45 },
+        "p16-case-3": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.45 },
+        "p16-case-4": { "effect": "entrance_fade", "delay": 0.85, "duration": 0.45 }
+      }
+    },
+    "17_four_step_verify": {
+      "groups": {
+        "p17-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p17-pillar-1": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.45 },
+        "p17-pillar-2": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.45 },
+        "p17-pillar-3": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.45 },
+        "p17-pillar-4": { "effect": "entrance_fade", "delay": 0.85, "duration": 0.45 },
+        "p17-pause-rule": { "effect": "entrance_fade", "delay": 1.1, "duration": 0.5 }
+      }
+    },
+    "18_ch4_divider": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
+      "groups": {
+        "morph-chapter-anchor": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "ch4-hero": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.5 },
+        "ch4-syllabus": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5 }
+      }
+    },
+    "19_nist_password_rules": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "18_ch4_divider",
+        "pairs": {
+          "ch4-anchor": { "from": "morph-chapter-anchor", "to": "morph-chapter-anchor" },
+          "ch4-rail": { "from": "archival-rail", "to": "archival-rail" }
+        }
+      },
+      "groups": {
+        "p19-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p19-password-rules": { "effect": "entrance_fade", "delay": 0.3, "duration": 0.55 },
+        "p19-axiom": { "effect": "entrance_fade", "delay": 0.7, "duration": 0.5 }
+      }
+    },
+    "20_phishing_resistant_mfa": {
+      "groups": {
+        "p20-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p20-tier-1": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.45 },
+        "p20-arrow-1": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.35 },
+        "p20-tier-2": { "effect": "entrance_fade", "delay": 0.6, "duration": 0.45 },
+        "p20-arrow-2": { "effect": "entrance_fade", "delay": 0.8, "duration": 0.35 },
+        "p20-tier-3": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.55 }
+      }
+    },
+    "21_data_classification": {
+      "groups": {
+        "p21-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p21-data-handling": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.55 },
+        "p21-pii-reminder": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.45 },
+        "p21-legal-anchor": { "effect": "entrance_fade", "delay": 0.85, "duration": 0.45 }
+      }
+    },
+    "22_usb_endpoint_ai": {
+      "groups": {
+        "p22-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p22-col-usb": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.5 },
+        "p22-col-endpoint": { "effect": "entrance_fade", "delay": 0.5, "duration": 0.5 },
+        "p22-col-ai": { "effect": "entrance_fade", "delay": 0.75, "duration": 0.5 }
+      }
+    },
+    "23_ch5_divider": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
+      "groups": {
+        "morph-chapter-anchor": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "ch5-hero": { "effect": "entrance_fade", "delay": 0.2, "duration": 0.5 },
+        "ch5-syllabus": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.5 }
+      }
+    },
+    "24_reporting_sla_channels": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "23_ch5_divider",
+        "pairs": {
+          "ch5-anchor": { "from": "morph-chapter-anchor", "to": "morph-chapter-anchor" },
+          "ch5-rail": { "from": "archival-rail", "to": "archival-rail" }
+        }
+      },
+      "groups": {
+        "p24-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p24-reporting-sla": { "effect": "entrance_fade", "delay": 0.3, "duration": 0.55 },
+        "p24-channels": { "effect": "entrance_fade", "delay": 0.7, "duration": 0.5 }
+      }
+    },
+    "25_five_step_response": {
+      "groups": {
+        "p25-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "p25-five-steps": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "delay": 0.25, "duration": 0.6 },
+        "p25-report-elements": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.5 },
+        "p25-safe-harbor": { "effect": "entrance_fade", "delay": 0.95, "duration": 0.55 }
+      }
+    },
+    "26_quiz_scenarios": {
+      "groups": {
+        "p26-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 },
+        "quiz-card-1": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.45 },
+        "quiz-card-2": { "effect": "entrance_fade", "delay": 0.45, "duration": 0.45 },
+        "quiz-card-3": { "effect": "entrance_fade", "delay": 0.65, "duration": 0.45 },
+        "quiz-card-4": { "effect": "entrance_fade", "delay": 0.85, "duration": 0.45 }
+      }
+    },
+    "27_quiz_answers": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "26_quiz_scenarios",
+        "pairs": {
+          "quiz-slot-1": { "from": "quiz-card-1", "to": "quiz-card-1" },
+          "quiz-slot-2": { "from": "quiz-card-2", "to": "quiz-card-2" },
+          "quiz-slot-3": { "from": "quiz-card-3", "to": "quiz-card-3" },
+          "quiz-slot-4": { "from": "quiz-card-4", "to": "quiz-card-4" }
+        }
+      },
+      "groups": {
+        "p27-title": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.45 }
+      }
+    },
+    "28_ten_point_charter": {
+      "transition": { "effect": "fade", "duration": 0.55 },
+      "groups": {
+        "closing-pledge": { "effect": "entrance_fade", "delay": 0.0, "duration": 0.55 },
+        "closing-toc-jump": { "effect": "entrance_fade", "delay": 0.35, "duration": 0.45 },
+        "closing-charter-header": { "effect": "entrance_fade", "delay": 0.25, "duration": 0.45 },
+        "closing-rules-left": { "effect": "entrance_fade", "delay": 0.5, "duration": 0.55 },
+        "closing-rules-right": { "effect": "entrance_fade", "delay": 0.75, "duration": 0.55 }
       }
     }
   }

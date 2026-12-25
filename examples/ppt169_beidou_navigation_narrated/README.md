@@ -1,21 +1,22 @@
 # ppt169_beidou_navigation_narrated
 
-- Source: topic-only input researched inside the Generate route (`sources/beidou_navigation_research.md` + `.facts.json`): the BeiDou system office site (beidou.gov.cn), the 2022 white paper *China's BeiDou Navigation Satellite System in the New Era*, Xinhua / People's Daily reports on the 2020-06-23 final launch and the 2020-07-31 commissioning; every figure carries its source and reference year on the page
-- Style: free design (no bundled Style); deep-space field, orbit and constellation geometry drawn natively (circles, ellipses, connectors), three derived AI images (cover Earth limb, night sea scene, muted application scene) as JPEG
-- **Delivery: recorded / self-running.** The first example built for unattended playback: the per-scene narration was written to `notes/total.md` before any page was drawn (video-design reference), then synthesized with MiniMax `speech-2.8-hd` / `presenter_male` into `audio/*.mp3` + word-timed `audio/*.srt` (14 pages, 6.97 min); `narration_timing.json` maps all 32 animated groups to the SRT cue that speaks about them and `narration_animations.json` is the derived click-free motion sidecar. `exports/*_narrated.pptx` embeds the narration, auto-advances every slide and carries speaker notes; `audio/total.srt` is the PPTX-timeline subtitle diagnostic
-- Language: Chinese throughout (slides, narration, design spec)
-- Canvas is determined during authoring and recorded in spec_lock.md (Default) or the first SVG (Quick).
-- Created: 20260911
-- Regenerate: `python3 skills/ppt-master/scripts/svg_quality_checker.py <this dir> --canonical-authoring --stage final --json`, then `python3 skills/ppt-master/scripts/svg_to_pptx.py <this dir>` (silent deck, `animations.json` motion); add `--native-charts-and-tables` for the two editable charts, the table and the formula; for the narrated deck run `python3 skills/ppt-master/scripts/svg_to_pptx.py <this dir> --recorded-narration audio --narration-start-floor 0.8 --narration-padding 0.5` (the `narration_animations.json` sidecar is picked up automatically). Re-synthesizing the audio needs a MiniMax key and re-running `narration_sync.py fingerprint` / `animations`
+- Canvas format: `ppt169` (1280×720)
+- Regenerated: 2026-12-25 (PPT Master `v8.1.0`, Guided Mode + `video-design.md` recorded/self-running delivery, Antigravity)
+- Source: BeiDou official system documentation (`beidou.gov.cn`), *China's BeiDou Navigation Satellite System in the New Era* (2022 White Paper), China Satellite Navigation Industry White Paper (2025), and Xinhua reports compiled in `sources/beidou_navigation_research.md` + `.facts.json`
+- Style: deep-space scientific explainer (`#0B1730` space navy, `#38BDF8` orbital cyan, `#F5B041` BeiDou gold) with native vector GEO/IGSO/MEO orbital diagrams, 3 reused deep-space/application scenes under soft scrims, and presentation-scale typography (`0%` text below `12 pt`, body median `18 pt`)
+- **Recorded / self-running narration**: 14-slide natural Chinese narration written to `notes/total.md` ahead of authoring and synthesized via `notes_to_audio.py` (`zh-CN-YunyangNeural`, 7.63 min total, 164 word-timed subtitle cues in `audio/*.srt` + `audio/total.srt`); `narration_sync.py` anchors 51 hero animation groups directly to their spoken subtitle cues in `narration_animations.json` (total narrated runtime 7.93 min, click-free auto-advance)
+- Native objects: 3 native charts with embedded Excel workbooks (constellation stacked bar, accuracy grouped bar, 5,758B industry donut), 1 native 3-step comparison matrix table, 1 native Office Math OMML pseudorange equation, 7 clickable official primary-source hyperlinks, 24 synced `tabler-outline` vector icons (43 placements), and 4 deterministic adjacent-page Morph pairs (`P05 → P06 → P07 → P08`, `P10 → P11`)
+- Three deliverables in `exports/`: silent DrawingML deck (`ppt169_beidou_navigation_narrated.pptx`), editable native charts/tables build (`_native_charts_tables.pptx`), and self-running narrated audio build (`_narrated.pptx`)
 
 ## Directories
 
-- `svg_output/`: raw SVG output
-- `svg_final/`: self-contained SVG visual preview; may be inserted manually as an SVG image, but PowerPoint Convert to Shape is unsupported
-- `images/`: runtime image pool (three derived AI images; raw generations are not shipped)
-- `icons/`: project icon set (tabler-outline)
-- `notes/`: per-page narration script (speaker notes) and `total.md`
-- `audio/`: per-page MiniMax narration (`.mp3`) with word-timed subtitles (`.srt`), plus `total.srt`
-- `sources/`: topic-research facts
-- `analysis/`: image_analysis.csv
-- `exports/`: final native DrawingML pptx deliverables (standard, `_native_charts_tables`, `_narrated`)
+- `design_spec.md`, `spec_lock.md`, `svg_output/`, `svg_final/`, `icons/`, `images/`, `notes/`, `audio/`, `sources/`, `analysis/`, `animations.json`, `narration_timing.json`, `narration_animations.json`, `exports/`
+
+## Regenerate the PPTX
+
+```bash
+python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --receipt json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --native-charts-and-tables
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --recorded-narration audio --narration-start-floor 0.8 --narration-padding 0.5 --animation-config narration_animations.json
+```

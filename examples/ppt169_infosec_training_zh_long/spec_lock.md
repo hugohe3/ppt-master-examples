@@ -7,53 +7,47 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 公司新入职员工（非安全专业岗），已签保密协议但尚未接触内部安全制度
-- objective: 让新员工承认个人日常操作即企业风险敞口，按账号、数据设备、合规红线、应急上报的顺序学会可执行动作，并当堂说出三条与自己相关的法律红线、指出仿冒邮件的破绽、说出发现异常后 4 小时内报给谁
-- core_message: 攻击者的首选入口是员工而不是系统，法律罚到个人、还能禁业；而及时上报是免责条款，不是追责起点
+- audience: 中国大陆企业新入职员工（非安全专业岗位），入职必修培训与日常合规速查
+- objective: 系统讲授 2026 年现行信息安全法规红线、社工钓鱼与内鬼威胁、日常办公安全规范及法定应急上报路径，促使员工守住底线并在突发事件时第一时间规范处置 / 理解个人日常行为即企业风险敞口，记住 2025 修正《网络安全法》现行条号与履职入罪门槛减半规则，掌握口令/MFA/数据分级/钓鱼核验与 4 小时内报动作，并通过随堂测验
+- core_message: 个人行为即企业风险敞口；守住法律与数据红线，发现异常立即断网留证并上报——及时上报是免责条款，不是追责起点
 - consumption_mode: balanced
 
+## project
+- outline_mode: planned
+- page_count: 28
+
 ## mode
-- mode: custom
-- mode_references: instructional, pyramid
-- mode_behavior: 以 instructional 的概念分解与固定教学顺序作为全卷骨架，同级概念用同样的深度与结构并列，最后用随堂自测检验；每章内部借 pyramid 的结论先行，标题写判断句而不是话题标签，证据与法条随后展开，每章末页用一句可执行的"你要做的"收束。
+- mode: instructional
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: editorial, swiss-minimal, data-journalism
-- visual_style_behavior: swiss-minimal 负责严格基线网格、非对称栏宽、大留白与方角单一线重；editorial 负责眉标、细规则线、边注栏、引块与超大编号的排版层级；data-journalism 负责证据页的密度组织——图表作为页面脊柱、全幅 hero 数字、每页底部一条来源行。层级靠规则线粗细与实色块拉开，不用阴影与发光；章节页整版反转为深墨实底承接超大编号。
+- visual_style_behavior: Print-archive editorial training courseware built on warm paper ground, deep ink-slate chapter transitions with oversized numerals, seal-red legal and risk accents, pine-teal compliance cues, hairline column dividers, and aligned running headers, vertical archival progress rail, and human-readable source footers across all 28 slides. Information hierarchy leans on crisp serif-sans contrast, high-precision native charts and tables, and disciplined structured vector diagrams without bitmap imagery.
+- visual_style_references: editorial, data-journalism
 
 ## colors
-- background: #F7F4EE
-- secondary_bg: #EBE6DC
+- bg: #F7F5F0
+- secondary_bg: #ECE8DF
 - primary: #1F2A37
-- accent: #C0392B
-- secondary_accent: #1D6A73
-- body_text: #232A31
-- secondary_text: #5A6068
-- divider: #D5CEC2
-- surface: #FFFFFF
-- grid: #E4DED3
-- block_shade: #E0D9CC
-- warning: #B26A00
+- accent: #B83B2A
+- secondary_accent: #2E6B62
+- text: #1F2933
+- secondary_text: #5A6572
+- divider: #D8D3C8
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
-- title_family: SimSun, Cambria, serif
-- body_family: Microsoft YaHei, Arial, sans-serif
-- body: 24
-- title: 44
-- subtitle: 32
-- annotation: 18
-- cover_title: 88
-- chapter_title: 56
-- chapter_numeral: 160
-- lead: 28
-- data: 64
-- footnote: 16
+- title_family: Times New Roman, SimSun
+- body_family: Arial, Microsoft YaHei
+- body: 18
+- title: 32
+- subtitle: 22
+- annotation: 14
+- chapter: 48
+- display: 188
+- font_family: Arial, Microsoft YaHei
 
 ## icons
 - library: chunk-filled
-- inventory: chunk-filled/envelope, chunk-filled/fish, chunk-filled/triangle-exclamation, chunk-filled/shield-check, chunk-filled/key, chunk-filled/keyhole, chunk-filled/user, chunk-filled/users, chunk-filled/building, chunk-filled/eye, chunk-filled/clock, chunk-filled/hourglass-half-top, chunk-filled/phone, chunk-filled/comment, chunk-filled/magnifying-glass, chunk-filled/laptop, chunk-filled/wifi, chunk-filled/mobile, chunk-filled/floppy-disk, chunk-filled/arrow-up-from-bracket, chunk-filled/database, chunk-filled/book, chunk-filled/bug, chunk-filled/link, chunk-filled/circle-x, chunk-filled/circle-checkmark, chunk-filled/megaphone, chunk-filled/clipboard, chunk-filled/trash
+- inventory: chunk-filled/shield, chunk-filled/shield-check, chunk-filled/lock-closed, chunk-filled/key, chunk-filled/triangle-exclamation, chunk-filled/ban, chunk-filled/book, chunk-filled/hammer, chunk-filled/envelope, chunk-filled/phone, chunk-filled/mobile, chunk-filled/laptop, chunk-filled/floppy-disk, chunk-filled/database, chunk-filled/user, chunk-filled/users, chunk-filled/clock, chunk-filled/clipboard, chunk-filled/magnifying-glass, chunk-filled/globe, chunk-filled/bug, chunk-filled/bell
 
 ## page_rhythm
 - P01: anchor
@@ -67,34 +61,35 @@
 - P09: dense
 - P10: dense
 - P11: dense
-- P12: dense
-- P13: breathing
-- P14: anchor
+- P12: breathing
+- P13: anchor
+- P14: dense
 - P15: dense
-- P16: breathing
-- P17: dense
-- P18: breathing
-- P19: anchor
-- P20: dense
+- P16: dense
+- P17: breathing
+- P18: anchor
+- P19: dense
+- P20: breathing
 - P21: dense
 - P22: dense
-- P23: dense
-- P24: anchor
+- P23: anchor
+- P24: dense
 - P25: dense
-- P26: dense
-- P27: breathing
+- P26: breathing
+- P27: dense
 - P28: anchor
 
 ## page_visualizations
-- P04: chart/pie_chart
-- P05: chart/column_chart
-- P06: table/record_table
+- P04: chart/donut_chart
+- P05: chart/horizontal_bar_chart
+- P06: chart/line_chart
 - P09: table/comparison_matrix
-- P12: chart/horizontal_bar_chart
-- P16: chart/donut_chart
-- P20: table/record_table
-- P22: table/metric_table
-- P26: table/record_table
+- P10: table/record_table
+- P11: chart/column_chart
+- P14: chart/pie_chart
+- P19: table/comparison_matrix
+- P21: table/record_table
+- P24: table/record_table
 
 ## pptx_structure
 - mode: flat
@@ -102,5 +97,7 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- 法规和标准只引用公开的正式文本（网络安全法、数据安全法、个人信息保护法、GB/T 22239 等级保护 2.0 等）并标出条款号和年份 (user)
-- 案例只用监管部门或 CERT 公开通报过的事件并标来源与年份 (user)
+- No bitmap or AI-generated images; pure vector only (user)
+- Never display internal .facts.json fact IDs (such as F001) or workspace source filenames (such as .md) in any visible slide text (user)
+- Never cite unverified GB/T 22239-2019 internal clause numbers, GB/T 35273-2020, or unverified 2017 emergency plan grading criteria (user)
+- Never present outdated 2016 Cybersecurity Law article numbers as current law or conflate the 2017 original effective date with the 2026.01.01 amendment effective date (user)
