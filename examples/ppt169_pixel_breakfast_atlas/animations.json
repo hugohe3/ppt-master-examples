@@ -1,170 +1,479 @@
 {
   "version": 1,
   "defaults": {
-    "transition": { "effect": "cut" }
+    "transition": {
+      "effect": "wipe",
+      "effect_options": { "direction": "left" },
+      "duration": 0.25
+    },
+    "animation": {
+      "effect": "entrance_appear",
+      "trigger": "after-previous",
+      "duration": 0.15,
+      "stagger": 0.2
+    }
   },
   "slides": {
     "01_cover": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.25
+      },
       "groups": {
-        "cover-title": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous", "sound": "sounds/kenney-interface/select_003.wav" },
-        "cover-native-title": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous", "delay": 0.2 },
-        "cover-hero-sprite": { "effect": "entrance_appear", "order": 3, "trigger": "after-previous", "delay": 0.2 }
+        "cover-edition-bar": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "cover-title-cluster": { "effect": "entrance_appear", "order": 2, "delay": 0.1 },
+        "cover-signboard": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "cover-steam-backdrop": { "effect": "entrance_appear", "order": 4, "trigger": "with-previous", "delay": 0.1 },
+        "cover-hero-stage": {
+          "effect": "entrance_appear",
+          "order": 5,
+          "sound": "sounds/kenney-interface/confirmation_002.wav"
+        }
       }
     },
-    "02_how_to_read": {
+    "02_overview": {
       "groups": {
-        "common-tile-1": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "trigger": "after-previous", "duration": 0.3 },
-        "p02-common-1": { "effect": "entrance_appear", "order": 1, "trigger": "with-previous" },
-        "common-tile-2": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 2, "trigger": "after-previous", "duration": 0.3 },
-        "p02-common-2": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.5 },
-        "common-tile-3": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.3 },
-        "p02-common-3": { "effect": "entrance_appear", "order": 3, "trigger": "with-previous", "delay": 0.5 },
-        "common-tile-4": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 4, "trigger": "after-previous", "duration": 0.3 },
-        "p02-common-4": { "effect": "entrance_appear", "order": 4, "trigger": "with-previous", "delay": 0.5 },
-        "p02-readguide": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "p02-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "trait-carb": {
+          "effect": "entrance_appear",
+          "order": 2,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "trait-soup": { "effect": "entrance_appear", "order": 3 },
+        "trait-fresh": { "effect": "entrance_appear", "order": 4 },
+        "trait-out": { "effect": "entrance_appear", "order": 5 },
+        "p02-chart-frame": { "effect": "entrance_appear", "order": 6 },
+        "p02-breakfast-types-chart": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 7,
+          "duration": 0.4
+        },
+        "p02-reading-guide": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "up" },
+          "order": 8,
+          "duration": 0.35
+        }
       }
     },
-    "03_no01_beijing_douzhi": {
+    "03_beijing_douzhi": {
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p03-header": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.0 },
+        "dish-stage": {
+          "effect": "entrance_appear",
+          "order": 3,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "p03-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.35
+        },
+        "p03-field-notes": { "effect": "entrance_appear", "order": 5 },
+        "p03-season-gauge": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 6,
+          "duration": 0.35
+        },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" }
       }
     },
-    "04_no02_tianjin_jianbing": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
+    "04_tianjin_jianbing": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75,
+        "sound": "sounds/kenney-ui/switch2.wav"
+      },
       "morph": {
-        "from": "03_no01_beijing_douzhi",
+        "from": "03_beijing_douzhi",
         "pairs": {
-          "hud-frame": { "from": "entry-hud", "to": "entry-hud" },
-          "atlas-bar": { "from": "atlas-progress", "to": "atlas-progress" }
+          "entry-badge": { "from": "entry-badge", "to": "entry-badge" },
+          "progress-cursor": { "from": "progress-cursor", "to": "progress-cursor" },
+          "player-walker": { "from": "player-walker", "to": "player-walker" }
         }
       },
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-notes": { "effect": "entrance_appear", "order": 3, "trigger": "after-previous" },
-        "step-1": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 4, "trigger": "after-previous", "duration": 0.25 },
-        "step-2": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.25 },
-        "step-3": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 6, "trigger": "after-previous", "duration": 0.25 },
-        "step-4": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 7, "trigger": "after-previous", "duration": 0.25 },
-        "step-5": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 8, "trigger": "after-previous", "duration": 0.25 }
+        "entry-badge": { "effect": "none" },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" },
+        "p04-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "dish-stage": { "effect": "entrance_appear", "order": 2 },
+        "p04-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p04-field-notes": { "effect": "entrance_appear", "order": 4 },
+        "p04-diameter-caliper": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.35
+        }
       }
     },
-    "05_no03_shanghai_sidajingang": {
-      "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
-      }
-    },
-    "06_no04_wuhan_reganmian": {
-      "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
-      }
-    },
-    "07_no05_guangzhou_changfen": {
-      "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
-      }
-    },
-    "08_no06_changsha_mifen": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
+    "05_shanghai_sidajingang": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75,
+        "sound": "sounds/kenney-ui/switch2.wav"
+      },
       "morph": {
-        "from": "07_no05_guangzhou_changfen",
+        "from": "04_tianjin_jianbing",
         "pairs": {
-          "hud-frame": { "from": "entry-hud", "to": "entry-hud" },
-          "atlas-bar": { "from": "atlas-progress", "to": "atlas-progress" }
+          "entry-badge": { "from": "entry-badge", "to": "entry-badge" },
+          "progress-cursor": { "from": "progress-cursor", "to": "progress-cursor" },
+          "player-walker": { "from": "player-walker", "to": "player-walker" }
         }
       },
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-notes": { "effect": "entrance_appear", "order": 3, "trigger": "after-previous" }
+        "entry-badge": { "effect": "none" },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" },
+        "p05-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "dish-stage": { "effect": "entrance_appear", "order": 2 },
+        "p05-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p05-squad-grid": { "effect": "entrance_appear", "order": 4 },
+        "p05-timeline-box": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.35
+        }
       }
     },
-    "09_no07_chongqing_xiaomian": {
+    "06_wuhan_reganmian": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75,
+        "sound": "sounds/kenney-ui/switch2.wav"
+      },
+      "morph": {
+        "from": "05_shanghai_sidajingang",
+        "pairs": {
+          "entry-badge": { "from": "entry-badge", "to": "entry-badge" },
+          "progress-cursor": { "from": "progress-cursor", "to": "progress-cursor" },
+          "player-walker": { "from": "player-walker", "to": "player-walker" }
+        }
+      },
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5, "sound": "sounds/kenney-ui/switch2.wav" },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "none" },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" },
+        "p06-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "dish-stage": { "effect": "entrance_appear", "order": 2 },
+        "p06-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p06-field-notes": { "effect": "entrance_appear", "order": 4 },
+        "p06-price-meter": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.35
+        }
       }
     },
-    "10_no08_xian_roujiamo": {
+    "07_guangzhou_changfen": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75,
+        "sound": "sounds/kenney-ui/switch2.wav"
+      },
+      "morph": {
+        "from": "06_wuhan_reganmian",
+        "pairs": {
+          "entry-badge": { "from": "entry-badge", "to": "entry-badge" },
+          "progress-cursor": { "from": "progress-cursor", "to": "progress-cursor" },
+          "player-walker": { "from": "player-walker", "to": "player-walker" }
+        }
+      },
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "none" },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" },
+        "p07-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "dish-stage": { "effect": "entrance_appear", "order": 2 },
+        "p07-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p07-legend-vs-fact": { "effect": "entrance_appear", "order": 4 },
+        "p07-teahouse-pace": { "effect": "entrance_appear", "order": 5 }
       }
     },
-    "11_no09_lanzhou_niuroumian": {
+    "08_changsha_mifen": {
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p08-header": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.0 },
+        "dish-stage": {
+          "effect": "entrance_appear",
+          "order": 3,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "p08-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.35
+        },
+        "p08-field-notes": { "effect": "entrance_appear", "order": 5 },
+        "p08-order-matrix": { "effect": "entrance_appear", "order": 6 },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" }
       }
     },
-    "12_no10_yunnan_xiaoguomixian": {
+    "09_chongqing_xiaomian": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75,
+        "sound": "sounds/kenney-ui/switch2.wav"
+      },
+      "morph": {
+        "from": "08_changsha_mifen",
+        "pairs": {
+          "entry-badge": { "from": "entry-badge", "to": "entry-badge" },
+          "progress-cursor": { "from": "progress-cursor", "to": "progress-cursor" },
+          "player-walker": { "from": "player-walker", "to": "player-walker" }
+        }
+      },
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "none" },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" },
+        "p09-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "dish-stage": { "effect": "entrance_appear", "order": 2 },
+        "p09-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p09-seasoning-grid": { "effect": "entrance_appear", "order": 4 },
+        "p09-price-ladder": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.35
+        }
       }
     },
-    "13_no11_xinjiang_kaobaozi": {
+    "10_xian_roujiamo": {
       "groups": {
-        "entry-sprite": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "entry-header": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "entry-hud": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "trigger": "after-previous", "duration": 0.5 },
-        "entry-notes": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "atlas-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p10-header": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.0 },
+        "dish-stage": {
+          "effect": "entrance_appear",
+          "order": 3,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "p10-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.35
+        },
+        "p10-baijimo-badges": { "effect": "entrance_appear", "order": 5 },
+        "p10-field-notes": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 6,
+          "duration": 0.35
+        },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" }
       }
     },
-    "14_disputes": {
+    "11_lanzhou_niuroumian": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75,
+        "sound": "sounds/kenney-ui/switch2.wav"
+      },
+      "morph": {
+        "from": "10_xian_roujiamo",
+        "pairs": {
+          "entry-badge": { "from": "entry-badge", "to": "entry-badge" },
+          "progress-cursor": { "from": "progress-cursor", "to": "progress-cursor" },
+          "player-walker": { "from": "player-walker", "to": "player-walker" }
+        }
+      },
       "groups": {
-        "p14-header": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "p14-center": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" },
-        "salty-bracket": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "trigger": "after-previous", "duration": 0.45 },
-        "p14-salty": { "effect": "entrance_appear", "order": 3, "trigger": "with-previous", "delay": 0.5 },
-        "sweet-bracket": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 4, "trigger": "after-previous", "duration": 0.45 },
-        "p14-sweet": { "effect": "entrance_appear", "order": 4, "trigger": "with-previous", "delay": 0.5 },
-        "p14-hulatang": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 5, "trigger": "after-previous", "duration": 0.4 }
+        "entry-badge": { "effect": "none" },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" },
+        "p11-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "dish-stage": { "effect": "entrance_appear", "order": 2 },
+        "p11-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p11-five-colors": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.4
+        },
+        "p11-price-gap": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.35
+        }
       }
     },
-    "15_atlas_table": {
+    "12_yunnan_xiaoguomixian": {
       "groups": {
-        "p15-header": { "effect": "entrance_appear", "order": 1, "trigger": "after-previous" },
-        "atlas-index": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous" }
+        "entry-badge": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p12-header": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.0 },
+        "dish-stage": {
+          "effect": "entrance_appear",
+          "order": 3,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "p12-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.35
+        },
+        "p12-copperpot-gauge": { "effect": "entrance_appear", "order": 5 },
+        "p12-heritage-track": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 6,
+          "duration": 0.4
+        },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" }
       }
     },
-    "16_atlas_complete": {
+    "13_xinjiang_kaobaozi": {
       "groups": {
-        "p16-progress": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "trigger": "after-previous", "duration": 0.9, "sound": "sounds/kenney-interface/confirmation_002.wav" },
-        "p16-lettering": { "effect": "entrance_appear", "order": 2, "trigger": "after-previous", "delay": 0.2 },
-        "p16-native-title": { "effect": "entrance_appear", "order": 3, "trigger": "after-previous" },
-        "finish-star-1": { "effect": "entrance_appear", "order": 4, "trigger": "after-previous" },
-        "finish-star-2": { "effect": "entrance_appear", "order": 4, "trigger": "with-previous", "delay": 0.5 },
-        "finish-star-3": { "effect": "entrance_appear", "order": 4, "trigger": "with-previous", "delay": 0.5 }
+        "entry-badge": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p13-header": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.0 },
+        "dish-stage": {
+          "effect": "entrance_appear",
+          "order": 3,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "p13-hud-stats": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "duration": 0.35
+        },
+        "p13-oven-meter": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.35
+        },
+        "p13-duo-craft": { "effect": "entrance_appear", "order": 6 },
+        "progress-cursor": { "effect": "none" },
+        "player-walker": { "effect": "none" }
+      }
+    },
+    "14_debates": {
+      "groups": {
+        "p14-header": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p14-center-arena": {
+          "effect": "entrance_appear",
+          "order": 2,
+          "sound": "sounds/kenney-ui/switch2.wav"
+        },
+        "p14-savory-wing": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35
+        },
+        "p14-sweet-wing": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 4,
+          "trigger": "with-previous",
+          "delay": 0.0,
+          "duration": 0.35
+        },
+        "p14-hulatang-band": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "up" },
+          "order": 5,
+          "duration": 0.35
+        }
+      }
+    },
+    "15_atlas_index_table": {
+      "groups": {
+        "hud-star-badge": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p15-header": { "effect": "entrance_appear", "order": 2, "trigger": "with-previous", "delay": 0.0 },
+        "p15-atlas-index-table": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 3,
+          "duration": 0.4,
+          "sound": "sounds/kenney-interface/select_003.wav"
+        },
+        "atlas-progress-bar": { "effect": "entrance_appear", "order": 4 }
+      }
+    },
+    "16_complete": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8,
+        "sound": "sounds/kenney-interface/confirmation_002.wav"
+      },
+      "morph": {
+        "from": "15_atlas_index_table",
+        "pairs": {
+          "hud-star-badge": { "from": "hud-star-badge", "to": "hud-star-badge" },
+          "atlas-progress-bar": { "from": "atlas-progress-bar", "to": "atlas-progress-bar" }
+        }
+      },
+      "groups": {
+        "hud-star-badge": { "effect": "none" },
+        "atlas-progress-bar": { "effect": "none" },
+        "p16-title-cluster": { "effect": "entrance_appear", "order": 1, "delay": 0.0 },
+        "p16-mantra-banner": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.4,
+          "sound": "sounds/kenney-interface/confirmation_002.wav"
+        },
+        "p16-summary-cards": { "effect": "entrance_appear", "order": 3 },
+        "p16-celebration-stage": { "effect": "entrance_appear", "order": 4 }
       }
     }
   }

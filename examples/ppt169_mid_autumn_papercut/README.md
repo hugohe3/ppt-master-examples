@@ -1,31 +1,21 @@
-# mid_autumn_papercut
+# ppt169_mid_autumn_papercut
 
-- Canvas format: ppt169 (1280×720)
-- Created: 20260902
-- Runtime: Default Generate (Strategist → Image_Generator → Executor), topic-only input with topic research
-- Mode / visual style: narrative / paper-cut (deep-indigo night ground instead of the preset's warm cream)
-- Image system: six AI illustration sheets and two full-canvas scenes generated in-pipeline, sliced into 33 transparent cut-paper layers, three tone-matched derivatives, four CJK lettering marks (中秋 / 月夕 / 月饼 / 团圆); the moon changes phase and position across the deck and is carried by three Morph transitions
-- Native objects: 9 preset shapes, 1 native-ready table (activated in the second export), inline emphasis, filters and gradients on the paper layers
-- Speaker notes on every slide; 46 entrance animations across 12 slides plus Morph on slides 2, 3 and 16
+- Canvas format: `ppt169` (1280×720)
+- Regenerated: 2026-12-25 (PPT Master `v8.1.0`, Guided Mode, Antigravity)
+- Source: Classical Chinese textual records (*Mengliang Lu*, *Dongjing Menghua Lu*, *Huainanzi*, *Lingxian*, *Youyang Zazu*, Su Shi 1076), GB/T 19855—2023 mooncake national standard, State Council ICH registry & holiday regulations, and 2024 tourism/industry data compiled in `sources/mid_autumn_research.md` + `.facts.json`
+- Style: 4-act layered paper-cut shadow-box on deep indigo night `#131A33` (`#1E2748`/`#26305A` raised paper layers, `#E8B04B` moonlight gold, `#D4453A` cinnabar red, `#7FA8C9` moonlight slate-blue, `#F2ECE0` rice paper) with a continuous waxing moon arc from `P01` crescent to `P16` centered full moon, soft outer drop-shadow filters, deep-night gradients, and all 36 reused cut-paper assets (zero AI re-generation)
+- Language: Chinese throughout (`zh-CN`, `KaiTi, Georgia` headings & classical quotes + `Microsoft YaHei, Arial` body + `Georgia` hero numerals)
+- Native objects: 1 native comparison matrix table (`P09` GB/T 19855—2023 five mooncake schools aligned with cut-paper mooncakes), 1 native horizontal bar chart with embedded Excel workbook (`P15` seven statutory holiday lengths), 1 Boolean `subtract` circular lunar shadow-box aperture (`P02`), and 100 native Office presets & bound connectors (`84` expressive presets + `16` connectors); `exports/` carries both the regular DrawingML build and `_native_charts_tables.pptx`
+- Motion & notes: 7 deterministic adjacent-page Morph transitions (`11` paired `!!` moon/cloud/mold layers gliding between scenes), gentle lantern-light animations (`animations.json`), and conversational Chinese storytelling speaker notes across all 16 slides (`notes/`)
 
 ## Directories
 
-- `svg_output/`: authored SVG slides (native-export source)
-- `svg_final/`: self-contained preview SVGs (images embedded; rendered by the gallery viewer)
-- `images/`: slide images compressed for distribution — cut-paper slices as PNG with alpha fitted to twice their rendered size, scenes as JPEG; the generation sheets themselves are not shipped, `image_prompts.json` records every generation request including the sheets
-- `notes/`: speaker notes
-- `sources/`: topic-research brief and fact provenance
-- `analysis/image_analysis.csv`: image inventory the plan read
-- `design_spec.md` / `spec_lock.md`: the confirmed plan and its lock
-- `animations.json`: transitions, Morph pairs, and per-object entrance choreography
-- `exports/`: exported PPTX — default shape-based export, plus a `_native_charts_tables` variant where the mooncake-schools table is a PowerPoint table object
-
-No icon library was used; the cut-paper slices carry every pictorial cue.
+- `design_spec.md`, `spec_lock.md`, `svg_output/`, `svg_final/`, `images/`, `notes/`, `sources/`, `analysis/`, `animations.json`, `exports/`
 
 ## Regenerate the PPTX
 
 ```bash
-python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --json
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --with-notes
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --with-notes --native-charts-and-tables
+python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --receipt json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --native-charts-and-tables
 ```
