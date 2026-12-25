@@ -1,413 +1,341 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# 千里江山图——十八岁少年的青绿山河 - Design Spec
+# 千里江山图·十八岁的青绿 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | qianli_jiangshan_scroll_2026 |
+| Project Name | 千里江山图·十八岁的青绿 |
 | Canvas Format | PPT 16:9 (1280×720) |
+| Outline Mode | planned |
 | Page Count | 14 |
 | Primary Language | zh-CN |
-| Target Audience | 对中国传统艺术、宋画与博物馆文化有兴趣的普通文化受众与展陈观众，多数人见过《千里江山图》片段却未完整读过全卷 |
-| Communication Intent | 先以近十二米长卷的真实尺幅与十八岁少年背景建立震撼与悬念，再带领观众自右向左逐段细读故宫真迹扫描、五遍矿物设色工艺与九百年递藏历程，最后呈现当下极少公开展出的珍贵性与当代文化再生，激发观众在下次真迹亮相时赴馆细赏的愿望 |
-| Desired Audience Outcome | 观众能清晰复述《千里江山图》的三组核心事实（18岁王希孟半年成画、11.9米青绿五层矿物叠色、2017年故宫首次全卷打开及46天后进入约三年休养期），并留下“下次全卷重展时走进展厅慢慢看”的心愿 |
-| Core Message / Ask / Action | 一卷近十二米的青绿山河，是十八岁少年半年心血与矿物重彩的奇迹，也是九百年来历代守护者的接力；它因珍贵而极少展开，每一次相见都值得驻足细读 |
-| Delivery Context | 主要为 15–20 分钟有主讲人导览的博物馆文化演讲 / 艺术分享会（现场大屏投影）；次要为会后可独立翻阅与留存的电子展陈画册 |
-| Artifact Afterlife | 作为文化沙龙讲稿、博物馆艺术导赏课件及高品位公开示范作品留存复用 |
+| Target Audience | 对中国古典绘画、文物史料、传统矿彩工艺与当代文化转译有兴趣的普通文化受众与展览观众 |
+| Communication Intent | 以叙事导览方式呈现北宋《千里江山图》的画卷尺度、十八岁创作考据、五层青绿矿彩工艺、九百年流传与当代回响，让观众真正“看见”这卷近十二米的青绿长卷 |
+| Desired Audience Outcome | 理解并记住《千里江山图》的历史脉络（清晰区分1113年蔡京题跋与清初梁清标定名）、五层矿物叠彩工艺、自右向左展卷节奏，并在演后愿意细赏长卷细节 |
+| Core Message / Ask / Action | 十八岁的希孟以半年心血与五层矿彩在近十二米绢帛上织出“众星之孤月”；留出一下午，慢慢把十二米青绿江山看完。 |
+| Delivery Context | 文化艺术专题叙事演讲（Narrative Keynote），展厅暗房与古绢导览双节奏，兼顾现场讲述与会后策展细读 |
+| Artifact Afterlife | 会后策展导览资料与藏品史料参考留存 |
 | Reading Mode | balanced |
-| Content Strategy | 严格忠于 19 条已核实来源事实（`sources/qianli_jiangshan_research.facts.json`），零臆造数字或未证实参数；在严格忠实史料的基础上按长卷展陈叙事重组章节与视觉节奏 |
-| Design Style | 青绿绢本·展厅长卷（已选方案 0，优于纯米纸素卷方案 1 与全暗室单色方案 2：以古绢浅底与博物馆暗室展柜交替，兼顾长文史料阅读舒适度与青绿真迹发光般的展陈沉浸感；已安装 `narrative-keynote` Style 方向） |
-| AI Image Acquisition Path | api |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
+| Template Application | Adopt the installed `narrative-keynote` Style workspace (`templates/design_spec.style.narrative-keynote.md`) for narrative cadence, claim discipline, quiet post-closing attribution, and restrained gallery hierarchy while composing all 14 slides flat (`pptx_structure.mode: flat`) in a Palace Museum dark-room gallery × aged-silk exhibition visual system. |
+| Template Reuse Scope | style |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction |
-| Custom Animations | enabled — explicit user instruction (object + Morph transitions) |
-| Narration Audio | disabled — workflow default |
-| Created Date | 2026-12-13 |
-
-- **Template Application**: 采用已安装的 `narrative-keynote` Style 方向——遵循“建立熟悉世界 → 尺幅张力 → 逐幕真迹证据 → 工艺与人间细节 → 克制卷尾转折 → 九百年回望与当代回响 → 结语召唤 → 卷后静默溯源”的叙事弧线，一页一个主导视觉焦点，克制装潢、拒绝重复卡片栅格，并将全部事实与影像溯源归置于结语之后的第 14 页；身份色彩、字族与页面版式自由设计，导出结构保持 `flat`。
+| Speaker Notes | enabled — user explicit |
+| Custom Animations | enabled — user explicit |
+| Narration Audio | disabled — default |
+| Required Coverage | 区分1113年蔡京题跋原文（仅称“希孟”，未记姓氏）与清初梁清标装裱外签确立“王希孟《千里江山图》”的史料脉络；呈现纵51.5×横1191.5厘米绢本尺度与自右向左展卷节奏；解析墨勾、赭石、两遍石绿、石青五层矿彩工艺；梳理1113–2017年九百年流传与2017年故宫特展46天展出/45天撤展休养及《只此青绿》当代回响；文末以洁净史料与公有领域图像致谢收束。 |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 16:9 |
-| Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | Top/Bottom 44–52px, Left/Right 56–64px（暗室全幅画卷视窗可按需横向出血至画布边缘） |
-| Content Area | `x=60..1220`（1160px 宽）, `y=48..672`（624px 高） |
 
 ## III. Visual Theme
 
 ### Theme Style
-
-- **Mode**: custom
-- **Mode References**: narrative
-- **Mode Behavior**: 以 `narrative` 的“情境—张力—证据—转折—回望—邀请”为唯一叙事骨架，结合 `narrative-keynote` 风格规范：P01 暗室开幕立境，P02 抛出十八岁无款少年悬念，P03 以近十二米尺幅制造震撼，P04–P05 暗室展柜分幕细读真迹，P06 揭示五遍矿物设色机理，P07–P08 统览全卷节奏与画中人烟，P09 以最克制的卷尾长幅完成转折，P10–P11 回望九百年递藏与珍稀公开展出，P12 映照当代《只此青绿》文化再生，P13 留下一句结语与赴展邀约，P14 静默收束文献与公版影像溯源。每页标题均为推进叙事的判断句或诗意短句。
-- **Visual style**: custom
-- **Visual Style References**: editorial, ink-wash
-- **Visual Style Behavior**: 融合 `editorial` 的博物馆出版物栅格、细装裱线与衬线/无衬线精微层级，以及 `ink-wash` 的古绢留白、极克制装饰与单点朱砂印记纪律，并以青绿重彩与暗室展柜重塑色彩气质：浅底页采用温润古绢（`#F5EFE2` / `#EAE1CE`），真迹细读、封面、卷尾与结语页切换为博物馆暗室展柜墨底（`#161D22`）令石青石绿真迹如展柜灯下发光；以细装裱线、非对称栏宽、大尺度真迹视窗与克制原生几何组织版面，杜绝密集圆角卡片矩阵与廉价装饰阴影；压图文字必用暗色渐变 scrim 或画面安静区保障高对比度。
-- **Theme**: 青绿绢本·展厅长卷（跨页延续母题：古绢装裱细线框、卷轴横贯定位带与单枚朱砂印记，在暗室展柜与古绢展签两种语境间自如呼应）
-- **Tone**: 温润厚重、典雅克制、兼具博物馆策展学术严谨与诗意叙事温度
+- **Mode**: narrative
+- **Visual style**: editorial
 
 ### Color Scheme
-
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | `#F5EFE2` | 古绢浅底主画布，用于史料解读、工艺拆解、数据图表与档案溯源页 |
-| Secondary background | `#161D22` | 博物馆暗室展柜墨底，用于封面、真迹分幕细读、卷尾转折、当代舞台与结语页 |
-| Primary | `#1B5E78` | 石青（Azurite），主视觉强调色、浅底章节主色与核心图表主系列 |
-| Accent | `#B53B2B` | 朱砂（Cinnabar），单点焦点印记、长卷定位框与关键转折高亮，严格克制使用 |
-| Secondary accent | `#2F7A67` | 石绿（Malachite），第二矿物色、次级图表系列与层次呼应 |
-| Body text | `#1E2422` | 徽墨深炭，浅底页正文与标题主色（暗底页反白使用浅绢白 `#F2ECE0` 与柔和暖灰 `#B7B0A2`） |
-| Secondary text | `#5E5A50` | 温润烟灰，浅底页图注、文献来源、图表坐标轴与页眉档案标签 |
-| Divider | `#D6CBB4` | 古绢装裱细线，浅底页分栏线、表框与尺幅标尺（暗底页用低透明暖线 `#344048`） |
-| Surface | `#EAE1CE` | 浅绢展签衬底，用于表头、引言浅托底与次级对比区块 |
-| Ochre | `#9E6B3E` | 天然赭石，远山暖韵、年份标尺、装饰金线与图表第三层次 |
-| Scrim | `#11171B` | 暗室渐变遮罩基底，确保暗底压图文字对比度远高于 4.5:1 |
-
-### AI Image Strategy
-
-- **Image Rendering**: custom
-- **Image Rendering References**: watercolor
-- **Image Rendering Behavior**: 宋代工笔博物图谱与矿物标本水彩质感——精细墨线与细腻矿物颗粒肌理并存，保留蓝铜矿、孔雀石、赭石粉末、宋式竹笔与寿山石印的真实器物光泽与温润矿物饱和度，边缘干脆利落、无背景投影、原生透明通道，服从本册石青 `#1B5E78`、石绿 `#2F7A67`、赭石 `#9E6B3E`、朱砂 `#B53B2B` 核心色锚，与故宫真迹扫描同框时宛如博物馆实物标本陈列。
-- **Visual**: 博物标本级透明底矿物与文房器物图谱，细腻矿石晶面、瓷碟颜料与温润古绢丝带质感
-- **Mood**: 静谧、考究、带有故宫文物修复室与宋代画案的真实触感
+| Background | #F4EFE4 | Primary aged-silk parchment canvas on curatorial study slides (P02, P03, P06, P07, P08, P10, P11, P12, P14) |
+| Secondary background | #EAE2D0 | Secondary warm silk panel and table header/band surface |
+| Primary | #1C5D7A | Azurite mineral blue structural anchor and primary emphasis |
+| Accent | #B83B2A | Cinnabar seal red focal highlight, locator frame, and curatorial callout |
+| Secondary accent | #2B7A62 | Malachite mineral green complementary accent and data series |
+| Body text | #1D222B | Primary dark ink text on aged-silk parchment |
+| Secondary text | #525B66 | Captions, metadata, axis labels, and curatorial notes on parchment |
+| Divider | #D5CBB8 | Subtle silk rules, table hairlines, and exhibition borders |
+| Dark background | #12161D | Museum dark-room obsidian canvas on gallery & bookend slides (P01, P04, P05, P09, P13) |
+| Dark surface | #1A202B | Dark exhibition vitrine surface and panel backing |
+| Dark text | #F2EDE2 | Primary warm ivory typography on dark-room gallery slides |
+| Dark secondary text | #B8B2A6 | Secondary exhibition caption text on dark-room gallery slides |
+| Azurite light | #3A8CAE | Luminous azurite blue accent for dark-room highlights and charts |
+| Malachite light | #4BA384 | Luminous malachite green accent for dark-room highlights and charts |
+| Silk gold | #C9A45C | Antique silk gold hairlines, colophon frames, and gallery accents |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | 典雅宋韵衬线 | SimSun | Cambria | serif |
-| Body | 现代清晰无衬线 | Microsoft YaHei | Arial | sans-serif |
-| Display | 展陈碑刻感大号衬线 | SimSun | Cambria | serif |
-| Quote | 题跋诗词古籍衬线 | SimSun | Cambria | serif |
-| Data | 博物馆文物编号与坐标等宽体 | Consolas | Microsoft YaHei | monospace |
-
-- **Title stack**: SimSun, Cambria, serif
-- **Body stack**: Microsoft YaHei, Arial, sans-serif
-- **Display stack**: SimSun, Cambria, serif
-- **Quote stack**: SimSun, Cambria, serif
-- **Data stack**: Consolas, Microsoft YaHei, monospace
-- **Role rationale**: 新增 `Display` 承接封面主标与巨幅尺幅/展陈数字、`Quote` 区分蔡京/溥光/乾隆等原典题跋、`Data` 以等宽字形呈现文物号（`新00146004`）、尺幅坐标（`51.5 × 1191.5 cm`）与纪年区间，强化博物馆档案质感。
-
-### Font Size Hierarchy
+- **Title stack**: Georgia, SimSun, serif
+- **Body stack**: Arial, Microsoft YaHei, sans-serif
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 22 |
-| Title | 40 |
-| Subtitle | 28 |
-| Lead | 26 |
-| Quote | 28 |
-| Display | 72 |
+| Display | 44 |
+| Title | 38 |
+| Subtitle | 26 |
+| Body | 20 |
 | Annotation | 16 |
-| Footnote | 14 |
-
-## V. Layout Principles
-
-### Deck-wide Direction
-
-- **Hierarchy direction**: 自上而下、自右向左呼应中国传统手卷观展秩序——先由大尺度真迹视窗、巨幅数字或题跋金句抓眼，再由精炼展签式文字与数据图表逐层展开，最后落于静默档案坐标。
-- **Composition tendency**: 遵循 `narrative-keynote` 极简留白与一页一焦点原则：暗室真迹页以横向宽幅展柜视窗主导画面，浅底解读页以非对称双栏（62/38 或 58/42）、装裱细线与单点朱砂印记构成博物馆画册秩序，图表页与表格页留足呼吸边距，绝不堆砌均等卡片网格。
-- **Cross-page continuity**: ① 底部/中部全卷缩略条（`scroll_strip.jpg`）与朱砂观察窗在 P03→P04→P05 连续左移，模拟展卷行走；② 细装裱边线与文物坐标眉标保持统一语汇；③ 古绢浅底（`#F5EFE2`）与暗室墨底（`#161D22`）按叙事张力有节奏交替。
-- **Spacing posture**: 随 `page_rhythm` 弹性变化——`anchor` 与 `breathing` 页保持 45% 以上留白，`dense` 页严格守住 60px 外边距与清晰行距，杜绝文字拥挤与触边。
-- **Spacing anchors**: `page_margin=60px, block_gap=24px, column_gutter=36px, corner_radius=4px, body_leading=1.5`
+| Footnote | 13 |
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: tabler-outline
 - **Stroke Width**: 1.5
 
-| Icon Path | Suitable Scenarios |
+| Icon Path | Meaning |
 | --- | --- |
-| `tabler-outline/ruler` | 尺幅比例、画面面积与全卷像素尺寸标注 |
-| `tabler-outline/clock` | 创作半年工期、展出天数与约三年休养周期标注 |
-| `tabler-outline/users` | 2017 年每日 2400 人限流接待与观众反响标注 |
-| `tabler-outline/building-arch` | 故宫午门展厅、武英殿及国家大剧院等展演场馆标注 |
-| `tabler-outline/book` | 蔡京/溥光题跋、文献录文与档案溯源标注 |
-| `tabler-outline/sparkles` | 矿物宝石光泽与当代《只此青绿》舞台回响标注 |
+| `tabler-outline/brush` | Painting craft, ink outline, brushwork |
+| `tabler-outline/mountain` | Blue-green landscape peaks and terrain |
+| `tabler-outline/compass` | Spatial direction, right-to-left unrolling |
+| `tabler-outline/clock` | Creation span, exhibition duration, time |
+| `tabler-outline/history` | Nine-century provenance and historical custody |
+| `tabler-outline/calendar` | Historical dates and exhibition schedule |
+| `tabler-outline/eye` | Exhibition viewing, close curatorial reading |
+| `tabler-outline/book` | Historical colophons, poetry, and bibliography |
+| `tabler-outline/archive` | Museum collection and conservation storage |
+| `tabler-outline/award` | Imperial praise and artistic peak |
+| `tabler-outline/feather` | Colophon inscription and literary tribute |
+| `tabler-outline/sparkles` | Mineral gemstone luster across centuries |
+| `tabler-outline/layers-union` | Five-layer mineral pigment stratification |
+| `tabler-outline/palette` | Mineral pigments (azurite, malachite, ochre) |
+| `tabler-outline/ruler` | Monumental scroll dimensions (51.5 × 1191.5 cm) |
+| `tabler-outline/map-pin` | Spatial pivots and national touring cities |
+| `tabler-outline/ticket` | Daily exhibition admission and visitor cap |
+| `tabler-outline/theater` | Contemporary stage dance-drama resonance |
+| `tabler-outline/building-bank` | Palace Museum and National Centre for the Performing Arts |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P06 | table | record_table | 呈现五遍设色由墨线勾勒至石青提神的层序、矿物来源与画面作用 |
-| P10 | chart | horizontal_bar_chart | 对比 1113–2017 年六大递藏阶段的存续跨度（年），揭示百年静藏与动荡节点 |
-| P11 | chart | donut_chart | 展示 2017 年故宫午门特展 91 天全期中真迹全卷展出 46 天与提前退场休养 45 天的占比 |
-| P14 | table | record_table | 汇总全册 19 条核心史实与 6 幅维基公版影像的权威文献来源及版权声明 |
+| P06 | table | table/record_table | 五层矿物设色工艺分层详表 |
+| P10 | chart | chart/horizontal_bar_chart | 1113–2017年九百年六时期流传跨度水平条形图 |
+| P11 | chart | chart/donut_chart | 2017年故宫特展91天展期展出46天与撤展休养45天占比环图 |
+| P14 | table | table/record_table | 策展核心史料与维基共享资源公有领域长卷扫描致谢表 |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| scroll_start.jpg | 1586×1080 | 1.47 | P01 封面暗室主画卷视窗、P04 展开第一幕卷首真迹细读 | Photo | 暗室展柜宽幅画卷视窗与左侧/下部渐变柔光融合 | adaptive | user | Existing | 故宫博物院藏北宋王希孟《千里江山图》卷首段 Wikimedia Commons 公有领域真迹扫描（无任何AI改绘） | none | hero_page |
-| scroll_strip.jpg | 2080×83 | 25.06 | P03/P04/P05/P07/P09 全卷 11.9 米真实比例缩略长带与展卷定位导航条 | Photo | 横贯全幅的超宽长卷缩略坐标带，配合朱砂观察窗标示阅读位置 | no-crop | user | Existing | 源自 Wikimedia Commons 全卷 39974×1600 公有领域扫描等比缩放的 25:1 全卷长带 | none | local |
-| scroll_section1.jpg | 3212×960 | 3.35 | P05 展开第二幕上联重峦叠翠真迹视窗、P08 画中人烟山林村舍细部参照 | Photo | 超宽展柜双联上卷横幅与细部局部视窗裁切 | adaptive | user | Existing | 故宫博物院藏《千里江山图》第一高潮段重峦叠翠 Wikimedia Commons CC0 公有领域真迹扫描 | none | hero_page |
-| scroll_bridge.jpg | 4498×960 | 4.69 | P05 展开第二幕下联长桥飞架真迹视窗、P07 全卷行旅放大锚点、P08 画中人烟长桥舟楫细部 | Photo | 超宽展柜双联下卷横幅与跨页推进放大的细节焦窗 | adaptive | user | Existing | 故宫博物院藏《千里江山图》长桥跨江与水村舟楫段 Wikimedia Commons 公有领域真迹扫描 | none | hero_page |
-| scroll_end.jpg | 4468×960 | 4.65 | P09 展开终幕卷尾全幅横扫真迹视窗 | Photo | 居中全幅出血横贯暗室画布的超宽长卷收势视窗 | adaptive | user | Existing | 故宫博物院藏《千里江山图》卷尾收势段 Wikimedia Commons 公有领域真迹扫描 | none | hero_page |
-| scroll_river1_faded.jpg | 1920×407 | 4.72 | P10 递藏页底部烟波意象带、P12 当代舞台页与 P13 结语页跨页延续江山长带 | Photo | 低饱和柔和烟波底部横幅，以低对比铺陈历史余韵并承载跨页 Morph 延续 | adaptive | user | Existing | 源自 Wikimedia Commons《千里江山图》江河烟波段公有领域扫描的柔和淡化派生图 | none | local |
-| mineral_azurite.png | 384×352 | 1.09 | P06 五遍设色石青蓝铜矿原矿标本切图 | Illustration | 透明悬浮博物标本配图，与五遍设色工艺表右侧并列 | no-crop | slice | Generated | Derived from mineral_tools_sheet.png; treatment=slice; 蓝铜矿石青原矿透明标本（母表提示词见 image_prompts.json） | none | local |
-| mineral_malachite.png | 384×335 | 1.15 | P06 五遍设色石绿孔雀石原矿标本切图 | Illustration | 透明悬浮博物标本配图，与五遍设色工艺表右侧并列 | no-crop | slice | Generated | Derived from mineral_tools_sheet.png; treatment=slice; 孔雀石石绿原矿透明标本（母表提示词见 image_prompts.json） | none | local |
-| pigment_ochre_dish.png | 384×277 | 1.39 | P06 五遍设色天然赭石瓷碟标本切图 | Illustration | 透明悬浮博物标本配图，与五遍设色工艺表右侧并列 | no-crop | slice | Generated | Derived from mineral_tools_sheet.png; treatment=slice; 天然赭石青瓷颜料碟透明标本（母表提示词见 image_prompts.json） | none | local |
-| song_brush.png | 384×379 | 1.01 | P02 少年画学与文书库页宋式毛笔点缀、P06 墨线勾勒工序呼应 | Illustration | 轻盈透明器物切片，置入古绢留白区呼应笔墨叙事 | no-crop | slice | Generated | Derived from mineral_tools_sheet.png; treatment=slice; 宋式竹管狼毫毛笔透明切图（母表提示词见 image_prompts.json） | none | local |
-| cinnabar_seal.png | 216×384 | 0.56 | P10 九百年递藏钤印意象、P12→P13 跨页延续印章焦点 | Illustration | 单枚透明印石焦点，呼应历代藏家钤印与结语落款 | no-crop | slice | Generated | Derived from mineral_tools_sheet.png; treatment=slice; 朱砂寿山石印章透明切图（母表提示词见 image_prompts.json） | none | local |
-| silk_scroll_roll.png | 384×238 | 1.61 | P03 尺幅对照卷轴器物与 P11 休养收卷保护意象 | Illustration | 轻盈透明卷轴切片，与展卷长带形成“收卷与展开”视觉对仗 | no-crop | slice | Generated | Derived from mineral_tools_sheet.png; treatment=slice; 卷起的绢本手卷透明切图（母表提示词见 image_prompts.json） | none | local |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| scroll_start.jpg | 千里江山图卷首与乾隆御题诗段（维基共享资源公有领域扫描） | adaptive | user | Existing |
+| scroll_section1.jpg | 千里江山图第一大段层峦叠嶂与虹桥水岸（公有领域扫描） | adaptive | user | Existing |
+| scroll_bridge.jpg | 千里江山图主峰集群与木构亭桥全景段（公有领域扫描） | adaptive | user | Existing |
+| scroll_river1_faded.jpg | 千里江山图江河烟波远山淡色背景衍生段（公有领域衍生） | adaptive | user | Existing |
+| scroll_end.jpg | 千里江山图卷尾淡远烟水与蔡京、溥光纸本题跋段（公有领域扫描） | adaptive | user | Existing |
+| scroll_strip.jpg | 千里江山图全卷近12米完整缩略长卷条（25:1公有领域衍生） | no-crop | user | Existing |
+| mineral_azurite.png | 蓝铜矿石青原矿晶体透明标本图 | no-crop | user | Existing |
+| mineral_malachite.png | 孔雀石石绿同心纹断面透明标本图 | no-crop | user | Existing |
+| pigment_ochre_dish.png | 青瓷颜料碟盛装赭石矿粉透明标本图 | no-crop | user | Existing |
+| song_brush.png | 宋式竹管兼毫毛笔透明标本图 | no-crop | user | Existing |
+| cinnabar_seal.png | 云龙钮石质朱泥印章透明标本图 | no-crop | user | Existing |
+| silk_scroll_roll.png | 锦带束缚古绢手卷透明标本图 | no-crop | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: 入画 · 十八岁少年与十二米长卷
+### Part 1: 展厅入卷 · 少年与尺度
 
-#### Slide 01 - 封面：十八岁少年的青绿山河
+#### Slide 01 - 千里江山图 · 十八岁的青绿
 
-- **Audience move**: 观众对《千里江山图》仅有模糊名画印象 → 立刻被暗室展柜下发光的卷首真迹与“十八岁、半年、近十二米”的强烈反差吸引入场
-- **Relationships**: 主标题（《千里江山图》）与核心副标（十八岁少年半年成画）构成主次引领；文物基础档案（1113 年、绢本设色、51.5×1191.5 cm、新00146004）作为底端落款支撑真实性
-- **Cover impact**: 绑定钩子——“十八岁少年王希孟，用半年画完一卷近十二米的青绿山河”；推荐构图：深色博物馆暗室展柜画布，卷首真迹 `scroll_start.jpg` 占据画幅中下部宽幅展窗并配柔和墨色过渡，上方大号宋体主标配一枚克制朱砂印章徽标与精炼馆藏档案坐标行
-- **Composition**: 暗室展柜开幕构图——顶部左侧极简馆藏眉标与大号宋体主标题，右侧单枚朱砂竖印平衡留白，中下部宽幅展示 `scroll_start.jpg` 真迹并由渐变暗幕托起底部文物号与尺寸信息
-- **Title**: 《千里江山图》
-- **Core message**: 一卷近十二米的北宋青绿长卷，出自十八岁少年王希孟半年心血
+- **Audience move**: 将观众瞬间带入故宫暗房展厅，以十八岁少年半年成卷的惊人反差确立全场凝视焦点
+- **Relationships**: none
+- **Rhythm**: anchor
+- **Cover impact**: 全幅暗房展柜质感中铺开《千里江山图》卷首真迹，配朱红竖排篆印徽记与“政和三年（1113）· 故宫博物院藏 · 纵 51.5 × 横 1191.5 cm”铭牌，直击“十八岁的青绿”视觉钩子
+- **Title**: 千里江山图 · 十八岁的青绿
+- **Core message**: 北宋政和三年，一位年仅十八岁的画学生徒在近十二米古绢上留下中国青绿山水孤峰
+- **Content**: 作品全称《千里江山图》卷，北宋王希孟作，绢本设色，纵 51.5 厘米、横 1191.5 厘米，现藏故宫博物院（文物号 新00146004）；成卷于政和三年（1113），得宋徽宗亲授，为其唯一传世真迹。Fact IDs: F001, F002, F004, F007
+- **Images (binding)**: scroll_start.jpg
+- **Composition**: 深黑展厅底色，右侧大画幅展示卷首青绿峰峦与御题局部，左侧以柔和深色遮罩承托衬线主标题、核心铭文与朱红竖式印章徽记
+
+#### Slide 02 - 十八岁的希孟：蔡京题跋与千年定名考
+
+- **Audience move**: 破除笼统传说，让观众分辨“同时代第一手题跋”与“五百年后清代定名”的史料边界
+- **Relationships**: 1113年蔡京题跋（一手记录：希孟十八岁、画学→文书库→徽宗亲授→不逾半岁成卷）与清初梁清标外签及宋荦诗（后世定名“王希孟”与早逝追记）构成史料对照与时间递进（contrast + order）
+- **Rhythm**: dense
+- **Title**: 十八岁的希孟：一手题跋与五百年后的定名
+- **Core message**: 画卷本身并无作者款印，1113年蔡京题跋只记“希孟”二字，“王希孟”之名与画名直至清初梁清标重裱外签才最终确立
 - **Content**:
-  - 主标题：《千里江山图》
-  - 副标题：十八岁少年王希孟，用半年画完一卷近十二米的青绿山河
-  - 馆藏档案眉标：北宋政和三年（1113） · 绢本设色 · 纵 51.5 厘米 × 横 1191.5 厘米 · 故宫博物院藏 新00146004
-- **Images**: `scroll_start.jpg`（暗室主画卷视窗）
-- **Fact IDs**: F001, F002, F004, F013
+  - 一手史料（政和三年/1113年蔡京纸本题跋原文）：“政和三年闰四月一日赐。希孟年十八岁，昔在画学为生徒，召入禁中文书库，数以画献，未甚工。上知其性可教，遂诲谕之，亲授其法，不逾半岁，乃以此图进。上嘉之，因以赐臣京，谓天下士在作之而已。”
+  - 半年成卷轨迹：翰林画学三年未入画院 → 召入禁中文书库从事档案登记 → 屡献画作得徽宗赏识亲授笔法 → 不逾半岁进呈长卷、御赐蔡京。
+  - 后世定名与追记（清初）：画卷无款印；清初藏家梁清标重裱时题外签“王希孟千里江山图”，姓氏与画名自此定型；清人宋荦《论画绝句》“进得一图身便死，空教肠断太师京”系后世追记，并非同时代实录。Fact IDs: F004, F006, F007, F009, F011
+- **Composition**: 古绢宣纸底色；上部以四步原生箭头链呈现半年成卷历程，下部左栏呈宋徽宗朝1113年蔡京题跋原文展签、右栏呈清初梁清标外签定名与宋荦追记辨析，朱红与石青双色区分史料层级
 
-#### Slide 02 - 少年希孟：画卷无款印，历史只留两百余字
+#### Slide 03 - 纵半米、横近十二米：25:1 全景与自右向左的观画秩序
 
-- **Audience move**: 以为王希孟是青史留名的宫廷大画师 → 惊讶地发现画卷本身无作者款印，所有身世线索几乎全系于蔡京一段题跋与后世考证
-- **Relationships**: 少年成长四阶段（翰林画学生徒 → 禁中文书库档案登记 → 徽宗亲授画法 → 不逾半岁进图）构成 `order` 时间递进；同时代实录（蔡京题跋仅写“希孟”）与后世定名/追记（梁清标外签确立“王希孟《千里江山图》”、清代宋荦绝句“早逝说”）构成 `contrast` 史料辨析
-- **Composition**: 古绢浅底非对称双栏编辑构图——左栏（56%）以竖向朱砂细线引出蔡京政和三年题跋核心原句与“无款印/梁清标定名”考据；右栏（44%）纵向串联少年四步轨迹，下方点缀透明 `song_brush.png` 宋式毛笔与宋荦追记辨析注脚
-- **Title**: 画卷不留名姓：十八岁“希孟”与唯一传世孤本
-- **Core message**: 蔡京题跋记下少年半年得徽宗亲授的奇迹，而“王希孟”与画名直到清初梁清标重装外签才得以确立
+- **Audience move**: 用真实的 25:1 全卷横幅与面积对照，让观众直观感受近十二米手卷的物理震慑与传统展卷方向
+- **Relationships**: 全卷 1191.5 cm 横展秩序（右端起首 → 中段群峰长桥 → 左端烟水收束 → 拖尾题跋）构成自右向左的线性空间序列（order）
+- **Rhythm**: breathing
+- **Title**: 纵半米、横近十二米：一座自右向左展开的青绿世界
+- **Core message**: 《千里江山图》长高比接近 25:1，画幅面积逾《清明上河图》两倍，必须顺着传统手卷自右向左逐段行游阅读
 - **Content**:
-  - 蔡京题跋核心引文（政和三年 1113 年）：“希孟年十八岁，昔在画学为生徒，召入禁中文书库，数以画献，未甚工。上知其性可教，遂诲谕之，亲授其法，不逾半岁，乃以此图进。”
-  - 四步创作轨迹：翰林画学三年未入画院 → 召入禁中文书库掌档案登记 → 数次献画得宋徽宗亲授笔法 → 仅用半年献上唯一传世孤本（生卒约 1096–1119）
-  - 史料辨析：画卷无作者款印，蔡京只写“希孟”；“王希孟”之名与《千里江山图》题名由清初梁清标重装外签确立；清·宋荦《论画绝句》“进得一图身便死”属后世追记而非同时代记录
-- **Images**: `song_brush.png`（宋式毛笔透明标本）
-- **Fact IDs**: F004, F006, F007, F009, F011
+  - 物理尺度：纵 51.5 厘米、横 1191.5 厘米（近 12 米），长高比约 23.1:1（全景扫描图约 25:1），绢本设色；画幅面积约为《清明上河图》的两倍多。
+  - 展卷秩序：传统手卷从右端起首徐徐向左展开，依次历经“卷首入画 → 峰峦起伏与长桥渡水 → 烟波浩淼渐远 → 纸本拖尾题跋”。Fact IDs: F001, F012, F016, F019
+- **Images (binding)**: scroll_strip.jpg
+- **Composition**: 古绢底色；顶部大号石青数字标尺对照“51.5 cm × 1191.5 cm · 逾《清明上河图》两倍面积”，中段全宽无裁切横置 `scroll_strip.jpg` 并配自右向左的石青/朱红展卷方向轴与四幕坐标标注
 
-#### Slide 03 - 尺幅震撼：横 1191.5 厘米，近十二米长卷全貌
+### Part 2: 暗房展卷 · 三幕行游与青绿匠心
 
-- **Audience move**: 习惯在手机屏看局部截屏 → 直观建立“纵 51.5 厘米 × 横 1191.5 厘米（约 23.1:1）”的物理尺幅震撼，看懂全卷从右至左的展读全景
-- **Relationships**: 三组核心物理指标（横 1191.5 cm / 纵 51.5 cm / 约 6.14 ㎡ 画面面积）与参照尺度（约为《清明上河图》面积两倍多、全卷公版高清扫描 39,974×1,600 px）构成 `membership` 尺幅证据群；中央全卷长带 `scroll_strip.jpg` 上标注从右至左四段观测窗口构成 `order` 展卷路线
-- **Composition**: 古绢浅底透气大尺度构图——上部左右分置超大宋体数字 `1191.5 cm` 与三项精炼尺幅参照（含透明 `silk_scroll_roll.png` 卷轴意象）；中部横贯完整 `scroll_strip.jpg` 全卷真实比例长带，配自右向左方向箭标与朱砂全卷观测框；底部简明注记四幕导览坐标
-- **Title**: 十一米九：展开面积超过《清明上河图》两倍的青绿长卷
-- **Core message**: 23.1:1 的极端长宽比决定了《千里江山图》不是一眼看尽的画幅，而是一场需要移步穿行的空间行旅
+#### Slide 04 - 第一幕 · 卷首入画：御题之下初见青绿
+
+- **Audience move**: 切换回故宫暗房展厅，让观众凝视全卷右端起首真迹，正式踏入自右向左的三幕导览
+- **Relationships**: 卷首近景真迹与底部全卷右侧定位框形成局部与整体的对应（membership）
+- **Rhythm**: breathing
+- **Title**: 第一幕 · 卷首入画：江山千里望无垠
+- **Core message**: 右端起首从古绢印鉴与乾隆御题下缓缓起势，青绿山峦初露端倪，拉开展卷序幕
 - **Content**:
-  - 巨幅主数据：横 `1191.5` 厘米（近 12 米） · 纵 `51.5` 厘米 · 宽纵比约 `23.1 : 1` · 画面总面积约 `6.14 ㎡`
-  - 尺度参照：面积约为《清明上河图》的两倍多；维基共享资源公版全卷扫描高达 `39,974 × 1,600` 像素
-  - 全卷自右向左四幕导览：`01 卷首初起` ← `02 重峦叠翠` ← `03 长桥烟波` ← `04 孤峰收势`
-- **Images**: `scroll_strip.jpg`（25:1 全卷真实比例长带）, `silk_scroll_roll.png`（卷起手卷透明标本）
-- **Motion suggestion**: 中央全卷长带（`scroll_strip.jpg`）与朱砂观察框作为跨页 Morph 起点，向 P04 底部展卷导航条平滑收缩并锁定至最右侧卷首段
-- **Fact IDs**: F001, F016, F019
+  - 卷首构图：右侧保留古锦装裱与历代藏印，上方为乾隆御题诗首句“江山千里望无垠”，下方石青石绿初起，松林坡岸引观者入画。
+  - 导览坐标：位于全卷最右端起首段落，视线由此启程向左推进。Fact IDs: F003, F010, F019
+- **Images (binding)**: scroll_start.jpg, scroll_strip.jpg
+- **Composition**: 暗房展厅底色；左侧展柜大图展示 `scroll_start.jpg`，右侧竖向导览说明与御题引文，底部全宽 `scroll_strip.jpg` 导航条上以朱红取景框（`scroll-locator`）锁定最右端卷首区
+- **Motion suggestion**: `scroll-locator` 从 P04 最右端平滑向左 Morph 滑动至 P05 中段主峰
 
-### Part 2: 游观 · 暗室展柜里的长卷细读与矿物密码
+#### Slide 05 - 第二幕 · 峰峦叠嶂与虹桥水岸
 
-#### Slide 04 - 展开第一幕（卷首）：赭岸引路，青绿初起
-
-- **Audience move**: 了解全卷尺寸后渴望贴近笔墨 → 在暗室展柜灯效中凝视故宫卷首真迹，读懂青绿山水如何以赭石铺陈起势、陡起山峰
-- **Relationships**: 左侧大尺度卷首真迹 `scroll_start.jpg` 作为视觉主证据，右侧三层读画观察（赭石坡岸引入、石绿石青层叠起峰、远水烟波留白）与之构成 `link` 图文互证；底部全卷导航带标识当前处于最右端卷首区
-- **Composition**: 暗室墨底画廊展柜构图——左侧至中右（62%）大尺度框定 `scroll_start.jpg` 保持 1.47 原生比例并配极细暖金装裱线；右侧（34%）静置博物馆墙签式说明；底部横贯缩小版 `scroll_strip.jpg` 导航带，朱砂框精准圈亮最右端卷首段
-- **Title**: 第一幕 · 卷首：从赭石坡岸起步，群峰骤起青绿
-- **Core message**: 王希孟以柔和赭石与淡墨水岸牵引目光入画，旋即抬起石绿石青主峰，奠定全卷峰峦起伏、烟波浩淼的宏大基调
+- **Audience move**: 推入全卷色彩与构图最炽烈的青绿高潮，感受石青石绿的浑厚与轻盈并置
+- **Relationships**: 首段层峦（`scroll_section1.jpg`）与中段主峰长桥（`scroll_bridge.jpg`）构成自右向左的连续高潮展段，并对应底部全卷中段定位框（order + membership）
+- **Rhythm**: dense
+- **Title**: 第二幕 · 峰峦叠嶂与虹桥水岸
+- **Core message**: 画卷中段群峰耸立、长桥跨水，石青石绿在浑厚与轻盈之间达到全卷视觉巅峰
 - **Content**:
-  - 卷首入画秩序：传统手卷自右向左展开，先以缓坡赭岸与低平水面稳住视线，再推起第一组苍翠青绿主峰
-  - 笔墨与色彩关系：“山石墨勾，青绿施重彩”，远山与水天交界多以赭色渲染，使浓重矿彩浑厚而不呆板
-  - 画面气象：一开卷便确立“峰峦起伏绵延，江河烟波浩淼”的整体气韵
-- **Images**: `scroll_start.jpg`（卷首真迹大视窗）, `scroll_strip.jpg`（底部导航定位条）
-- **Motion suggestion**: 承接 P03 全卷长带与朱砂观察框平滑 Morph 至本页底部展卷导航条并锁定最右卷首段，同时续传至 P05 向左平滑移动
-- **Fact IDs**: F003, F013, F019
+  - 画面气象：“峰峦起伏绵延，江河烟波浩淼”；左侧主峰重彩高耸，右侧木构亭桥飞架开阔水面，山水、建筑、舟楫与树木严丝合缝。
+  - 色彩节律：石青石绿或浑厚凝重、或轻盈明快，山脚与远岫间以赭色温和衬托。Fact IDs: F003, F019
+- **Images (binding)**: scroll_section1.jpg, scroll_bridge.jpg, scroll_strip.jpg
+- **Composition**: 暗房展厅底色；上下双幅宽景玻璃展柜错落呈现 `scroll_section1.jpg` 与 `scroll_bridge.jpg` 并配极简策展标牌，底部 `scroll_strip.jpg` 上朱红取景框（`scroll-locator`）自右向左滑至全卷中段
+- **Motion suggestion**: `scroll-locator` 承接 P04 Morph 向左滑动，并在后续滑向 P09 卷尾
 
-#### Slide 05 - 展开第二幕（中段高潮）：重峦叠翠与长桥飞架
+#### Slide 06 - 五层矿彩叠染：山石墨勾、青绿施重彩
 
-- **Audience move**: 看过开卷起势 → 在上下双联超宽真迹中感受近十二米长卷“密不透风的雄峰”与“豁然开朗的跨江长桥”之间的节奏张力
-- **Relationships**: 上联 `scroll_section1.jpg`（重峦叠翠、色彩浑厚）与下联 `scroll_bridge.jpg`（开阔烟波、长桥跨江、色彩轻盈）构成 `contrast` 疏密双联节奏对照；底部导航带同步左移至全卷中段
-- **Composition**: 暗室墨底双联超宽横幅展陈构图——上下两道等宽超宽画卷视窗分别按原生超宽比例展示 `scroll_section1.jpg`（上）与 `scroll_bridge.jpg`（下），每联上方配极简一行策展眉签与右侧简短评注；底部 `scroll_strip.jpg` 导航条上的朱砂观察窗滑移至中段
-- **Title**: 第二幕 · 中段：重峦叠翠的浑厚，与长桥跨江的轻盈
-- **Core message**: 雄峰层叠与开阔长桥交替出现，令近十二米长卷在厚重重彩与浩渺烟波之间形成呼吸感
+- **Audience move**: 暂离暗房回到研究台，拆解九百年后仍“散发宝石般光芒”的五层矿物设色工艺
+- **Relationships**: 五道工序（墨线勾底 → 赭石铺底 → 石绿头遍 → 石绿二遍 → 石青点巅）构成严格自下而上的叠层工艺顺序（order）
+- **Rhythm**: dense
+- **Title**: 五层矿彩叠染：九百年宝石光泽的工艺密码
+- **Core message**: 全卷恪守“山石墨勾、青绿施重彩”，自墨稿打底至石青收顶共叠五层矿物颜料，历经九百余年仍熠熠生辉
 - **Content**:
-  - 上卷真迹《重峦段》：连绵群峰叠嶂而起，大面积孔雀石绿与主峰石青层层加厚，呈现青绿重彩最浑厚饱满的视觉高潮
-  - 下卷真迹《长桥段》：长桥飞架浩渺江面，连接两岸村落与洲渚，以开阔水面与淡赭远山拉开视觉留白
-  - 色彩节律：印证故宫藏品定论——“色彩或浑厚，或轻盈，间以赭色为衬”
-- **Images**: `scroll_section1.jpg`（上联重峦超宽真迹）, `scroll_bridge.jpg`（下联长桥超宽真迹）, `scroll_strip.jpg`（底部导航定位条）
-- **Motion suggestion**: 承接 P04 底部全卷长带与朱砂观察窗，Morph 平滑向左滑移至全卷中段位置，展现自右向左的展卷行进感
-- **Fact IDs**: F003, F012, F019
+  - 五层设色工艺表：第1层墨线勾勒（定峰峦轮廓与屋宇细节）→ 第2层赭石铺底（暖调衬托绢底，远山及水天交界以赭色渲染）→ 第3层孔雀石石绿首遍（大面积敷染山体主调）→ 第4层孔雀石石绿二遍（加厚青绿层次与质感）→ 第5层蓝铜矿石青重彩（点染主峰山巅；唐以后蓝铜矿渐代青金石）。
+  - 工艺实证：全卷仅用半年完成，九百余年后青绿仍散发出宝石般的光芒。Fact IDs: F003, F012, F013
+- **Images (binding)**: song_brush.png, pigment_ochre_dish.png, mineral_malachite.png, mineral_azurite.png
+- **Native-ready**: pigment-layers-table=yes
+- **Composition**: 古绢底色；左侧精致原生语义表格呈现五层工序、矿物来源与视觉功用，右侧展陈四件透明工艺与矿物标本（宋笔、赭石瓷碟、孔雀石、蓝铜矿）配层级对应指示线
 
-#### Slide 06 - 五遍设色：历经九百余年仍发宝石光芒的矿物密码
+#### Slide 07 - 长卷节奏与四个空间枢纽
 
-- **Audience move**: 惊叹九百年前画卷为何今天依然翠绿湛蓝如宝石 → 清晰理解“墨线→赭石→石绿两遍→石青”五层矿物叠色工艺
-- **Relationships**: 五道设色工序（第一层墨线勾勒 → 第二层赭石铺底 → 第三层石绿初罩 → 第四层石绿二染 → 第五层石青提神）按严格工序形成 `order` 表格序列，右侧三枚矿物与瓷碟标本与对应行形成 `link` 实物对照
-- **Composition**: 古绢浅底专业展陈图谱构图——左侧（68%）放置结构清朗的原生语义表格（五遍设色矿物颜料工艺表，含色标圆点），右侧（28%）纵向排布三枚透明矿物标本切图（`mineral_azurite.png`、`mineral_malachite.png`、`pigment_ochre_dish.png`）与底部 `song_brush.png` 精巧呼应
-- **Title**: 五遍设色：蓝铜矿、孔雀石与赭石叠出九百年宝石光泽
-- **Core message**: 历经九百余年青绿不褪，奥秘在于以墨勾骨、以赭打底、两遍石绿厚罩再以石青提神的整整五层矿物重彩
+- **Audience move**: 退后一步鸟瞰 1191.5 cm 全局，看清十八岁少年如何用疏密开合控制近十二米的视觉呼吸
+- **Relationships**: 全卷四个空间枢纽（起势入画 → 群峰聚拢 → 长桥渡水 → 烟波收束）按自右向左顺序编排，长桥枢纽预览框与 P08 放大细节相连（order + link）
+- **Rhythm**: dense
+- **Title**: 十二米的视觉呼吸：四段疏密开合与长桥枢纽
+- **Core message**: 宏阔长卷并非平铺直叙，而是以高山群峰与开阔水岸交替起落，并以中段木构长桥收束空间转折
 - **Content**:
-  - 核心结论：整整五层矿物叠色，历经九百余年仍“散发出宝石般的光芒”，且全卷在半年内完成
-  - 五遍设色矿物颜料工艺表（5 行 × 4 列）：
-    - 第一层 | 墨线勾勒 | 徽墨（山石墨勾） | 线稿打底，定出山石、建筑、人物与舟楫轮廓
-    - 第二层 | 赭石铺底 | 天然赭石矿物 | 渲染远山与水天交界，作青绿重彩的暖色衬底
-    - 第三层 | 石绿初罩 | 孔雀石矿物颜料 | 大面积敷色，铺开连绵峰峦的葱郁主调
-    - 第四层 | 石绿二染 | 孔雀石二次叠色 | 加厚色层与体积层次，增强山体饱满质感
-    - 第五层 | 石青提神 | 蓝铜矿（唐后代青金石） | 重彩点染主峰高处，叠成深邃冷峻的宝石光彩
-- **Visualization**: `pigment-layers-table`（`table/record_table` — 五遍设色矿物颜料工艺表，5 行 × 4 列）
-- **Native-ready**: `pigment-layers-table=yes`
-- **Images**: `mineral_azurite.png`（蓝铜矿石青标本）, `mineral_malachite.png`（孔雀石石绿标本）, `pigment_ochre_dish.png`（赭石颜料碟标本）, `song_brush.png`（宋式毛笔标本）
-- **Fact IDs**: F003, F012, F013
+  - 四段节奏（自右向左）：① 起首疏朗坡岸引势入画；② 主峰群落高密度堆叠形成重彩核心；③ 木构亭桥横跨辽阔水域，完成由密转疏的空间转换；④ 远山平波留白收束，过渡至纸本拖尾题跋。
+  - 焦点预告：以朱红取景框标出中段亭桥核心区，引出下一页局部细读。Fact IDs: F003, F019
+- **Images (binding)**: scroll_strip.jpg, scroll_bridge.jpg
+- **Composition**: 古绢底色；上部全宽 `scroll_strip.jpg` 辅以四枚自右向左节奏节点与空间密度起伏折线，下部左侧简析四段开合逻辑、右侧呈现带朱红取景框（`bridge-frame`）的 `scroll_bridge.jpg` 焦点预告图
+- **Motion suggestion**: `bridge-frame` 从 P07 右下焦点框 Morph 放大至 P08 细节特写框
 
-#### Slide 07 - 全卷行旅：从右至左的移步观景与节奏全景
+#### Slide 08 - 咫尺万里：画中烟火与“众星之孤月”
 
-- **Audience move**: 读完局部与颜料机理后跳出细节 → 从全局把握近十二米长卷如何把四类风物与疏密节律编织成一气呵成的行旅
-- **Relationships**: 全卷横向带 `scroll_strip.jpg` 与下方四段节奏评析（卷首起势 ← 重峦推高 ← 长桥展宽 ← 卷尾归寂）构成 `order` 与 `parent` 映射；同时以一张嵌在长桥段下方的细节锚窗 `scroll_bridge.jpg` 预告下一页的画中人烟近观
-- **Composition**: 古绢浅底全景图谱构图——上半部横铺高清晰 `scroll_strip.jpg`（自右向左标注起承转合四区与细垂线坐标），下半部左侧为四段简洁无框纵栏注记（竖细线分隔，非卡片），右下角以带朱砂细框的 `scroll_bridge.jpg` 观察窗口作为推入下一幕的视觉引子
-- **Title**: 从右至左展卷：近十二米画幅如何一气贯通
-- **Core message**: 传统手卷以自右向左的渐进视窗展开，在浑厚山峰与轻盈江水之间交替推进，让十八岁少年仅用半年便驾驭整卷气韵
+- **Audience move**: 凑近画绢细看微观人间烟火，借元代高僧溥光九字评语凝练其历史高度
+- **Relationships**: 长桥亭阁特写与水岸村落舟楫细节并行互证（contrast），共同印证元代溥光“众星之孤月”的千载定评（link）
+- **Rhythm**: dense
+- **Title**: 咫尺万里：画中人间烟火与“众星之孤月”
+- **Core message**: 宏大江山之中遍藏亭桥、水榭、行旅与孤舟；元代高僧溥光赞其“在古今丹青小景中，自可独步千载，殆众星之孤月耳”
 - **Content**:
-  - 展卷方向提示：自右向左徐徐舒展（卷首 → 重峦 → 长桥 → 卷尾）
-  - 四段视觉韵律：
-    - ① 卷首起势：坡岸缓入、主峰骤起，快速确立青绿格局
-    - ② 重峦叠翠：大面积孔雀石绿与石青堆叠，形成全卷最密集的视觉高潮
-    - ③ 长桥烟波：阔水长桥拉开视距，远山以赭色轻染缓冲视觉重量
-    - ④ 孤峰收势：山势渐平归于苍茫水天，余韵绵长
-  - 细节推入引子：聚焦长桥与水岸地带——山河宏阔之外，更藏有北宋人间烟火
-- **Images**: `scroll_strip.jpg`（全幅全景长带）, `scroll_bridge.jpg`（右下角朱砂观察窗，承接推入 P08）
-- **Motion suggestion**: 右下角带朱砂细框的 `scroll_bridge.jpg` 观察窗口作为跨页 Morph 起点，向 P08 平滑放大推入成为主细读画幅
-- **Fact IDs**: F001, F003, F006, F013, F019
+  - 局部细读一（长桥段）：飞架烟波的木构长桥与桥心亭阁，勾连两岸山居院落。
+  - 局部细读二（山岸段）：层峦山麓间水村屋宇、松林竹影与江上小舟，山水、建筑、人物、植物浑然一体。
+  - 千载评语（元大德七年/1303年溥光题跋）：“在古今丹青小景中，自可独步千载，殆众星之孤月耳。” Fact IDs: F003, F005, F019
+- **Images (binding)**: scroll_bridge.jpg, scroll_section1.jpg
+- **Composition**: 古绢底色；上部双细节放大画幅（左侧承接 P07 `bridge-frame` Morph 聚焦长桥亭阁，右侧聚焦山村舟楫），下部以古碑引文版式醒目呈献溥光“众星之孤月”题跋全文
 
-#### Slide 08 - 画中人烟：山水、建筑、人物与植物的鲜活栖居
+#### Slide 09 - 第三幕 · 卷尾烟波与纸本题跋
 
-- **Audience move**: 以为青绿山水只是高冷仙境 → 贴近真迹放大视窗，看见山水间依坡而建的建筑、跨江木桥、行舟与林木，并借元代溥光题跋定格艺术高度
-- **Relationships**: 主细部视窗（`scroll_bridge.jpg` 长桥水岸）与次细部视窗（`scroll_section1.jpg` 山坳林舍）并列呈现四大门类（山水、建筑、人物、植物）构成 `membership` 细节证据；底部元代溥光题跋评语（1303 年）作历史高度总结构成 `link`
-- **Composition**: 古绢浅底博物图录细读构图——上半部左侧大视窗展示放大推入的 `scroll_bridge.jpg` 局部与右侧 `scroll_section1.jpg` 局部双细部对照，配简洁数字标引说明建筑、水岸行旅与草木林石；下半部以柔和浅绢衬带托起元代高僧溥光名评：“在古今丹青小景中，自可独步千载，殆众星之孤月耳。”
-- **Title**: 画中人烟：青绿峰峦间安放着建筑、舟楫与草木生机
-- **Core message**: 故宫藏品档案概括全卷兼融山水、建筑、人物、植物——宏大江山之中处处是可居可游的人间气象，赢得元代溥光“独步千载”之誉
+- **Audience move**: 再次回到暗房展厅，随长卷抵达 1191.5 cm 最左端，在淡远烟水与蔡京、溥光真迹题跋前静默收卷
+- **Relationships**: 卷尾真迹（烟波远岫与纸本拖尾题跋）与底部全卷最左端定位框一一对应（membership）
+- **Rhythm**: breathing
+- **Title**: 第三幕 · 卷尾烟波与纸本题跋
+- **Core message**: 喧腾重彩在卷尾化为清旷平远的江天烟波，紧接其后的蔡京与溥光纸本题跋成为后世识画的唯一钥匙
 - **Content**:
-  - 主细部观察（长桥水岸段）：跨水长桥联通两岸，水岸亭舍错落，江波舟楫点缀出流动的人间行旅
-  - 次细部观察（山坳林木段）：依山就势的屋宇村居嵌于青绿峰脚，松竹林木以石绿重彩与墨线精细点染
-  - 元代高僧溥光题跋（1303 年收藏评语）：“在古今丹青小景中，自可独步千载，殆众星之孤月耳。”
-- **Images**: `scroll_bridge.jpg`（承接 P07 放大推入的主细部视窗）, `scroll_section1.jpg`（右侧次细部视窗）
-- **Motion suggestion**: 承接 P07 右下角朱砂观察窗，Morph 平滑放大展开为本页主细部视窗 `scroll_bridge.jpg`
-- **Fact IDs**: F003, F005, F019
+  - 卷尾意境：层峰渐缓为辽阔江面与淡淡远山，为十二米青绿旅途留下悠长余韵。
+  - 拖尾双跋：画卷左端纸本拖尾依次保存 1113 年蔡京题跋与 1303 年溥光题跋，跨越百九十年共同守护画卷身世。Fact IDs: F004, F005, F008, F019
+- **Images (binding)**: scroll_end.jpg, scroll_river1_faded.jpg, scroll_strip.jpg
+- **Composition**: 暗房展厅底色；背景微透淡远 `scroll_river1_faded.jpg` 雾景，主展柜全幅呈现 `scroll_end.jpg`（重点标注左端蔡京、溥光纸本拖尾区），底部 `scroll_strip.jpg` 上朱红取景框（`scroll-locator`）抵达最左端终点
+- **Motion suggestion**: `scroll-locator` 承接前序 Morph 滑抵最左端卷尾
 
-#### Slide 09 - 展开终幕（卷尾）：江山千里望无垠，少年此后无音讯
+### Part 3: 九百年流转 · 当代回响与尾声
 
-- **Audience move**: 沉浸在丰沛山水与人烟之中 → 在全册最克制的暗室留白页里突然放慢呼吸，随着卷尾真迹归于烟波，感到十八岁绝响的苍凉与珍重
-- **Relationships**: 全幅横扫的卷尾真迹 `scroll_end.jpg` 为绝对视觉中心；上方乾隆题诗首句“江山千里望无垠”（1786 年）与下方少年“未留款印、唯一传世”的寂静史实构成 `contrast` 永恒画卷与短暂青春的对照
-- **Composition**: 暗室墨底极简转折页（全册最克制留白）——上方居左静置宋体大字与乾隆题诗首句；画幅正中 100% 满宽铺开 `scroll_end.jpg`（严格贴合 4.65 超宽原生比例，零裁切失真）；下方仅留两行素净说明与最左端已抵达卷尾的 `scroll_strip.jpg` 缩略条印记
-- **Title**: 终幕 · 卷尾：江山千里望无垠，而少年再无第二幅传世
-- **Core message**: 画卷在苍茫余山与烟波中从容收势，乾隆叹为“江山千里望无垠”；画成于政和三年后，史册中再无王希孟的第二件真迹
+#### Slide 10 - 九百零四年流传谱系（1113–2017）
+
+- **Audience move**: 用精确的年代跨度量化这卷绢画如何在靖康战火、王朝更迭与出宫流散中幸存九百年
+- **Relationships**: 1113 至 2017 年六个有史料确证的流传阶段按时间先后排列，跨度以真实年数驱动柱长（order）
+- **Rhythm**: dense
+- **Title**: 九百零四年流传谱系（1113–2017）
+- **Core message**: 从宋徽宗御赐蔡京、金兵掠夺、南宋缉熙殿复归到清宫递藏与 1953 年入藏故宫，这卷薄绢穿越六段历史跨度幸存至今
 - **Content**:
-  - 乾隆题诗首句（1786 年）：“江山千里望无垠”
-  - 卷尾余韵：全卷末段山势舒缓收束，远峰渐隐于赭色水天，留出漫长静默的画外空间
-  - 历史留白：政和三年（1113）进呈此卷后，画上不着款印，此作遂成十八岁少年王希孟（约 1096–1119）唯一传世孤本
-- **Images**: `scroll_end.jpg`（居中全幅横贯暗室真迹）, `scroll_strip.jpg`（底部已抵最左卷尾的静默定位条）
-- **Fact IDs**: F004, F007, F009, F010, F019
+  - 六时期真实跨度（合计 904 年，全部起止年份据史料确证）：
+    1. 北宋赐藏至靖康流散（1113–1127）：14 年（徽宗赐蔡京 → 1126 查抄 → 1127 金兵掠走）
+    2. 南宋复归至溥光题跋（1127–1303）：176 年（复归南宋内府钤“缉熙殿宝”印 → 1303 溥光收藏）
+    3. 元明流传至乾隆御题（1303–1786）：483 年（溥光藏后历经元明 → 清初梁清标重裱定名 → 1786 乾隆题诗钤印）
+    4. 清宫递藏至溥仪携出（1786–1922）：136 年（乾隆、嘉庆、宣统三朝钤印 → 1922 溥仪带出宫）
+    5. 流散过渡至拨交故宫（1922–1953）：31 年（出宫流散 → 1953 拨交故宫博物院）
+    6. 故宫永藏至全卷特展（1953–2017）：64 年（入藏故宫 → 2013 展一天 → 2017 首次全卷打开）Fact IDs: F008, F010, F014, F018
+- **Native-ready**: provenance-eras-chart=yes
+- **Composition**: 古绢底色；左侧宽幅原生水平条形图精确量化六段真实年数，右侧竖排关键鉴藏节点与钤印档案卡片对照解读
 
-### Part 3: 传世 · 九百年递藏、珍稀公展与当代回响
+#### Slide 11 - 珍稀的现身：2017 年故宫特展与古绢休养
 
-#### Slide 10 - 九百年递藏：从北宋宫廷到故宫博物院
-
-- **Audience move**: 感慨少年绝响之后好奇画卷如何穿越九百年战火存世 → 通过精确年份跨度图表与九手递藏脉络，看见历代藏家与故宫的接力守护
-- **Relationships**: 左侧原生横向条形图量化 1113–2017 年六大递藏阶段跨度（年），右侧九手递藏史实关键节点与之构成 `link` 数据与史实互证，底部淡化江水横幅 `scroll_river1_faded.jpg` 与 `cinnabar_seal.png` 托起历代钤印意象
-- **Composition**: 古绢浅底左图右档构图——左侧（58%）放置原生横向条形图（`provenance-span-chart`，清晰标示 13 / 177 / 483 / 136 / 31 / 64 年，突出 483 年元明流转与 136 年清宫典藏）；右侧（38%）以纵细线串起九手确切递藏年表，右上方点缀透明 `cinnabar_seal.png`；底边极浅淡铺开 `scroll_river1_faded.jpg`
-- **Title**: 九百零四年接力：九经易手，终归故宫博物院
-- **Core message**: 从 1113 年宋徽宗赐蔡京到 2017 年故宫首次全卷打开，整整 904 年间历经查抄、兵燹、僧藏与清宫三朝钤印，才得以完整传至今日
+- **Audience move**: 用 46 天展出与 45 天撤展的直观比例，让观众体会古绢矿彩的脆弱珍稀与一票难求的时代热度
+- **Relationships**: 2017 年故宫 91 天特展总展期拆分为“实展 46 天”与“换展撤下休养 45 天”的部分与整体关系（membership）
+- **Rhythm**: dense
+- **Title**: 珍稀的现身：91 天特展为何只展出 46 天
+- **Core message**: 矿物重彩厚敷古绢极易受损，2017 年故宫首次全卷打开仅展 46 天便提前撤展，随即进入约三年休养期
 - **Content**:
-  - 原生横向条形图数据（1113–2017 六大阶段跨度，合计 904 年）：
-    - 蔡京获赐至贬黜（1113–1126）：`13` 年
-    - 战乱流散至溥光收藏（1126–1303）：`177` 年
-    - 元明流转至乾隆题诗（1303–1786）：`483` 年
-    - 清宫内府三朝典藏（1786–1922）：`136` 年
-    - 宫外流转至入藏故宫（1922–1953）：`31` 年
-    - 故宫入藏至全卷首展（1953–2017）：`64` 年
-  - 九手关键递藏脉络：1113 徽宗赐蔡京 → 1126 贬黜查抄 → 1127 金兵掠走 → 复归南宋内府（宋理宗“缉熙殿宝”印）→ 1303 溥光收藏 → 清初梁清标定名外签 → 清宫内府（乾隆 1786 题诗、嘉庆/宣统钤印）→ 1922 溥仪带出宫 → 1953 拨交故宫博物院
-- **Visualization**: `provenance-span-chart`（`chart/horizontal_bar_chart` — 1113–2017 六大递藏阶段跨度，单位：年）
-- **Native-ready**: `provenance-span-chart=yes`
-- **Images**: `cinnabar_seal.png`（印章透明标本）, `scroll_river1_faded.jpg`（底部淡雅烟波条）
-- **Fact IDs**: F005, F008, F009, F010, F014
+  - 2017 年特展实录：2017 年 9 月 15 日至 12 月 14 日，“千里江山——历代青绿山水画特展”于故宫午门及东西雁翅楼 2800 ㎡ 展厅举办，共展文物 86 件套，《千里江山图》首次全卷打开。
+  - 保护与热度：10 月 30 日换展提前退场，共展出 46 天（占 91 天总展期 50.5%，余下 45 天撤展休养，随后进入约 3 年休养期）；展期内每日限接待 2400 名观众，开门半个多小时全天领票即发完。
+  - 此前现身极稀：1949 年后此前仅亮相两回；2013 年故宫历代书画展第六期于武英殿仅展出一天。Fact IDs: F014, F015, F018
+- **Native-ready**: exhibition-2017-donut=yes
+- **Composition**: 古绢底色；左侧大尺度原生环图直观呈现 46 天展出（石青）vs 45 天撤展休养（古绢暖灰）占比与中心“46 / 91天”核心数字，右侧三枚展陈实证指标卡（2800 ㎡ / 86 件套、每日 2400 人限流、2013 年武英殿仅展 1 天）
 
-#### Slide 11 - 为什么极少打开？46 天全卷绽放与三年休养
+#### Slide 12 - 当代回响：从故宫展柜到《只此青绿》
 
-- **Audience move**: 想知道现在能否随时去故宫看到真迹 → 从 2013 年仅展 1 天、2017 年首次全卷展 46 天即提前退场休养约三年的真实数字，体会真迹相见的极致珍贵
-- **Relationships**: 左侧原生环形图呈现 2017 午门特展 91 天全展期内“真迹全卷展出 46 天（50.5%）”与“提前退场休养 45 天（49.5%）”的 `contrast` 比例；右侧四组硬核展陈数字与收卷标本 `silk_scroll_roll.png` 构成 `membership` 珍稀证据
-- **Composition**: 古绢浅底左环右数构图——左侧（48%）放置原生环形图（`exhibition-2017-donut`，中央大数字 `46 天`）；右侧（48%）以细装裱横线分隔四条展陈硬数据（2013 仅展 1 天、2017 午门 2800 ㎡ / 86 件套首次全卷展开、每日限流 2400 人开门半小时票罄、10 月 30 日提前退场进入约三年休养期），右下角点缀透明 `silk_scroll_roll.png` 收卷意象
-- **Title**: 为什么极少相见？展出 46 天，便需休养约三年
-- **Core message**: 1949 年后至 2017 年前仅亮相两回；2017 年故宫首次全卷打开，日限 2400 人且半程提前退场进入约三年休养期，足见千年重彩绢卷之珍贵
+- **Audience move**: 将目光从脆弱的博物馆展柜转向活态当代舞台，展现九百年青绿美学如何跨越时空引发全民共鸣
+- **Relationships**: 2021 年大剧院首演 → 2022 年央视春晚破圈 → 2024 年 50 城近 400 场巡演构成当代传播的递进时间轴（order）
+- **Rhythm**: dense
+- **Title**: 当代回响：从深宫长卷到《只此青绿》
+- **Core message**: 即使真迹深藏休养，青绿山水仍经由舞蹈诗剧《只此青绿》走入五十座城市与四百余场舞台，成为当代文化符号
 - **Content**:
-  - 原生环形图数据（2017 年 9 月 15 日—12 月 14 日故宫午门特展，全期 91 天）：
-    - 真迹全卷展出（9 月 15 日—10 月 30 日）：`46` 天（`50.5%`）
-    - 换展提前退场（10 月 31 日—12 月 14 日）：`45` 天（`49.5%`）
-  - 珍稀公展实录四组数据：
-    - **此前仅展两回**：1949 年后至 2017 年前仅公开展出两回；2013 年武英殿历代书画展第六期仅展出 `1` 天
-    - **首次全卷打开**：2017 年午门及东西雁翅楼 `2800 ㎡` 展厅举办“千里江山”特展，共展文物 `86` 件套，此图首次全卷展开
-    - **半小时全天票罄**：展期内每日仅接待 `2400` 名观众，开门半个多小时全天参观券即发完
-    - **约三年休养期**：10 月 30 日换展提前退场，随后进入约 `3` 年休养期，守护历经九百余年的重彩绢本
-- **Visualization**: `exhibition-2017-donut`（`chart/donut_chart` — 2017 故宫特展 91 天全期真迹在展与提前退场占比）
-- **Native-ready**: `exhibition-2017-donut=yes`
-- **Images**: `silk_scroll_roll.png`（收卷手卷透明标本）
-- **Fact IDs**: F012, F014, F015, F018
+  - 创作与首演：舞蹈诗剧《只此青绿——舞绘〈千里江山图〉》（总编导周莉亚、韩真），2021 年 8 月于国家大剧院首演。
+  - 破圈与巡演：2022 年 1 月 31 日登上央视虎年春晚，引发全国关注；截至 2024 年 1 月，已走过全国 50 座城市、演出近 400 场。Fact IDs: F017
+- **Images (binding)**: silk_scroll_roll.png, cinnabar_seal.png
+- **Composition**: 古绢底色；左侧以三节点递进时间轴配大号指标（2021 首演 · 2022 春晚 · 50 城 / 近 400 场）勾勒传播曲线，右侧以沉静展台托举 `silk_scroll_roll.png` 与 `cinnabar_seal.png`（作为 P13 尾声收卷的 Morph 起点）
+- **Motion suggestion**: `closing-scroll` 与 `closing-seal` 从 P12 右侧平滑 Morph 过渡至 P13 暗房尾声视觉中心
 
-#### Slide 12 - 当代回响：从午门展厅走上春晚舞台与全国五十城
+#### Slide 13 - 尾声：留出一下午，慢慢把十二米看完
 
-- **Audience move**: 感受文物休养的静默之后 → 看见青绿美学并未沉睡在库房，而是在当代舞蹈诗剧与亿万观众眼中获得新的生命
-- **Relationships**: 三项时间里程碑（2021 年 8 月国家大剧院首演 → 2022 年 1 月 31 日央视虎年春晚 → 截至 2024 年 1 月走过全国 50 城、演出近 400 场）构成 `order` 当代传播曲线；与 2017 年展厅限流形成 `contrast` 跨时空共振
-- **Composition**: 暗室墨底舞台光韵构图——上方左侧石青/浅绢白大字主标与“总编导周莉亚、韩真”信息；中部以三组大号宋体里程碑数字（`2021.08` 首演、`50 座` 全国城市、`近 400 场` 演出）配合极细暖金时间轴横向铺陈；下部横铺淡化青绿江山长带 `scroll_river1_faded.jpg` 与右侧静立的透明 `cinnabar_seal.png`，为向 P13 结语平滑过渡埋下 Morph 锚点
-- **Title**: 从展柜到舞台：《只此青绿》走过五十座城、演出近四百场
-- **Core message**: 真迹虽在库房静养，舞蹈诗剧《只此青绿》却将青绿意象从国家大剧院带上央视春晚，走进全国五十座城市的当代公共记忆
+- **Audience move**: 熄暗全场灯光回归暗房余韵，用一句诚恳克制的邀约收束全场情绪，让观众记住少年与青绿
+- **Relationships**: none
+- **Rhythm**: anchor
+- **Title**: 留出一下午，慢慢把十二米看完
+- **Core message**: 九百年前十八岁少年用半年绘就的青绿江山，值得我们在快节奏的当下留出一下午，从卷首到卷尾慢慢看尽
 - **Content**:
-  - 作品全称与主创：舞蹈诗剧《只此青绿——舞绘〈千里江山图〉》（总编导：周莉亚、韩真）
-  - 当代传播三座里程碑：
-    - `2021 年 8 月`：于国家大剧院首演，以舞台语汇致敬宋代画卷与传世守护
-    - `2022 年 1 月 31 日`：登上央视虎年春晚，将一抹宋代青绿推向亿万荧屏观众
-    - `截至 2024 年 1 月`：巡演走过全国 `50` 座城市，累计演出近 `400` 场
-  - 文化接力意义：让在故宫限流 46 天方得一见的国宝气韵，以鲜活的当代艺术形式持续回响
-- **Images**: `scroll_river1_faded.jpg`（下部跨页延续江山长带）, `cinnabar_seal.png`（右侧跨页延续印章焦点）
-- **Motion suggestion**: 下部 `scroll_river1_faded.jpg` 江山长带与右侧 `cinnabar_seal.png` 印章作为跨页 Morph 起点，向 P13 结语页平滑移位升华
-- **Fact IDs**: F014, F015, F017
+  - 结语寄语：留出一下午，慢慢把十二米看完。
+  - 收卷铭记：北宋政和三年（1113）· 纵 51.5 × 横 1191.5 cm · 墨勾、赭石、两遍石绿、石青五层叠染 · 九百年后犹焕宝石光芒。Fact IDs: F001, F004, F012
+- **Images (binding)**: scroll_river1_faded.jpg, silk_scroll_roll.png, cinnabar_seal.png
+- **Composition**: 暗房展厅底色；上部柔和铺展淡远烟波 `scroll_river1_faded.jpg` 并叠宽幅暗房渐变遮罩，中央偏左留白处以大号宋楷主句收束，右下静置承接自 P12 Morph 的 `silk_scroll_roll.png` 与 `cinnabar_seal.png`
+- **Motion suggestion**: `closing-scroll` 与 `closing-seal` 承接 P12 Morph 落位收卷
 
-#### Slide 13 - 结语：少年把整座北宋山河留给了今天
+#### Slide 14 - 策展史料文献与公有领域图像致谢
 
-- **Audience move**: 经历完整长卷旅程与九百年历史洗礼 → 带走一句刻在心底的感悟与“下一次全卷重展时亲赴故宫慢慢看”的清晰约定
-- **Relationships**: 顶部核心主句与下方赴展邀请构成 `order` 情感收束，印章与卷轴江山长带作为静默落款承接全局
-- **Closing impact**: 绑定结语与召唤——“一卷近十二米的青绿，是十八岁少年半年的倾注，也是九百年来无数双手的接力；若下一次它在故宫全卷重展，请留出一下午，从卷首走到卷尾，慢慢看完。”推荐构图：深色博物馆暗室画布，顶部留出宽阔静谧空间呈现大号宋体诗意结语，左侧/旁侧承接 `cinnabar_seal.png` 落印，底部柔光铺陈 `scroll_river1_faded.jpg` 烟波画卷与一行素净馆藏落款
-- **Composition**: 暗室墨底纪念碑式收束构图——上部大面积静谧留白居中/偏左置放两段凝练宋体结语与邀请句，朱砂印石 `cinnabar_seal.png` 轻落右侧压阵，下部 `scroll_river1_faded.jpg` 横贯收束并叠印一行极轻文物号落款
-- **Title**: 少年把整座北宋山河，留给了今天的我们
-- **Core message**: 一卷近十二米的青绿，是十八岁少年半年的倾注，也是九百年来无数双手的接力；若下一次全卷重展，请亲自走进展厅慢慢看完
+- **Audience move**: 在尾声情绪完整落地之后，为希望进一步考据或回查高清晰扫描件的读者提供安静、完整、零内部编号污染的资料索引
+- **Relationships**: 藏品档案、史料文献与维基共享资源公有领域长卷图像构成平行的结构化出处清单（membership）
+- **Rhythm**: dense
+- **Title**: 策展史料文献与公有领域图像致谢
+- **Core message**: 本次导览全部历史事实与高清长卷图像均溯源至故宫博物院公开藏品档案、权威文博报道与维基共享资源公有领域扫描
 - **Content**:
-  - 结语主句：一卷近十二米的青绿，是十八岁少年半年的倾注，也是九百年来无数双手的接力。
-  - 赴展邀请：它极少打开——若下一次在故宫全卷重展，请留出一下午，从卷首走到卷尾，慢慢看完。
-  - 馆藏落款：北宋 · 王希孟《千里江山图》卷 · 政和三年（1113） · 纵 51.5 厘米 × 横 1191.5 厘米 · 故宫博物院藏 新00146004
-- **Images**: `scroll_river1_faded.jpg`（承接 P12 平滑 Morph 的江山长带）, `cinnabar_seal.png`（承接 P12 平滑 Morph 的朱砂落印）
-- **Motion suggestion**: 承接 P12 下部江山长带与朱砂印章平滑 Morph 至本页纪念碑式终局落位
-- **Fact IDs**: F001, F002, F004, F008, F013, F015
+  - 原生语义致谢表（零内部编号、零源文件名）：
+    1. 故宫博物院官网藏品档案 — 《王希孟千里江山图卷》（文物号 新00146004，尺寸、材质、设色与政和三年蔡京题跋概述）
+    2. 《国家人文历史》专题考证 — 蔡京与溥光题跋、清初梁清标外签定名、五层矿彩工艺与 1113–1953 年流传脉络
+    3. 《新京报》文博报道 — 蔡京题跋录文与清·宋荦《论画绝句》考述
+    4. 雅昌艺术网矿彩研究 — 蓝铜矿石青、孔雀石石绿与赭石铺底工艺解析
+    5. 《光明日报》与新浪收藏 — 2017 年故宫“千里江山”特展（2800 ㎡ / 86 件套 / 46 天展期 / 每日 2400 人）实录
+    6. 新华网文化报道 — 舞蹈诗剧《只此青绿》2021 首演、2022 春晚及 50 城近 400 场巡演数据
+    7. Wikimedia Commons 公有领域长卷扫描 — 《千里江山图》全卷扫描（39974×1600 px）及卷首、首段、长桥、江河、卷尾分段（北宋王希孟，Public Domain / CC0）Fact IDs: F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014, F015, F016, F017, F018, F019
+- **Native-ready**: curatorial-sources-table=yes
+- **Composition**: 古绢底色；克制安静的书目排版，主体为宽幅原生语义表格分列“来源类别 / 机构与文献 / 涵盖内容与授权说明”，底部一行极简策展版权声明
 
-#### Slide 14 - 权威文献与公版影像档案溯源
+## Forbidden
 
-- **Audience move**: 结束情感共鸣后的独立查阅阶段 → 一目了然核验全册 19 条史实出处与 6 幅公有领域真迹扫描版权，安心引用或留存
-- **Relationships**: 六组归类史料与公版影像记录在原生语义档案表中按编号/类别形成 `membership` 结构化溯源清单；底栏补充说明公版真迹与辅助标本的边界
-- **Composition**: 古绢浅底安静档案表构图（遵循 `narrative-keynote` 将参考文献置于结语之后）——主体铺开一张 6 行 × 3 列的原生语义表格（`provenance-sources-table`），清晰对照事实编号、权威来源机构与覆盖内容；底部一条极细装裱线下方静置公有领域扫描与透明标本使用说明
-- **Title**: 权威文献与公版影像溯源
-- **Core message**: 全册 19 条核心史实与 6 幅故宫真迹扫描均严格源自公开权威馆藏档案、主流媒体考据及 Wikimedia Commons 公有领域数字资源
-- **Content**:
-  - 权威文献与公版影像溯源表（6 行 × 3 列）：
-    - `F001–F004` | 故宫博物院官网藏品档案（文物号 新00146004） | 作品尺寸（51.5×1191.5 cm）、绢本青绿法及蔡京政和三年题跋纪年
-    - `F005, F008–F009, F012, F016, F018` | 《国家人文历史》专题考据文章 | 元代溥光评语、九百年递藏脉络、梁清标定名、五层设色及 2013 年武英殿展出
-    - `F006, F011` | 《新京报》史料录文报道 | 蔡京题跋完整录文及清·宋荦《论画绝句》后世追记（已标明非同时代史料）
-    - `F013` | 雅昌艺术网矿物颜料专题研究 | 蓝铜矿石青、孔雀石石绿、天然赭石铺底与半年成画技法解析
-    - `F014–F015, F017` | 《光明日报》· 新浪收藏 · 新华网 | 2017 年午门特展实录（2800 ㎡/86 件套/46 天/日限 2400 人/休养约三年）与《只此青绿》50 城近 400 场巡演
-    - `F007, F010, F019` | 维基百科 & Wikimedia Commons 公有领域 | 王希孟生卒、乾隆题诗首句与全卷（39974×1600 px）及分段公版高清扫描（Public Domain / CC0）
-  - 影像版权与素材边界声明：全册 6 幅《千里江山图》画卷影像均为 Wikimedia Commons 公有领域真迹扫描（无 AI 伪造画作）；6 枚矿物与画具透明切图为辅助博物标本（详见 `images/image_prompts.json`）
-- **Visualization**: `provenance-sources-table`（`table/record_table` — 权威文献与公版影像溯源总表，6 行 × 3 列）
-- **Native-ready**: `provenance-sources-table=yes`
-- **Fact IDs**: F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013, F014, F015, F016, F017, F018, F019
-
-## X. Speaker Notes Requirements
-
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`（同时生成合并源稿 `notes/total.md` 并在 Step 7.1 拆分为 14 份逐页讲稿）
-- **Content**: 严格立足最终 SVG 画面可见内容与 19 条已核实来源事实（F001–F019），不补充未核实参数；以博物馆金牌策展人现场导览口吻串联每一页的视觉焦点、长卷移动与情感转折，自然过渡至下一页
-- **Total duration**: 15–18 分钟（每页约 60–80 秒，结语与溯源页适当收短）
-- **Notes style**: 温润富有画面感的博物馆策展叙事口语（conversational museum-curator storytelling），兼顾现场演说停顿节奏与文化感染力
-- **Presentation purpose**: 先以近十二米长卷的真实尺幅与十八岁少年背景建立震撼与悬念，再带领观众自右向左逐段细读故宫真迹扫描、五遍矿物设色工艺与九百年递藏历程，最后呈现当下极少公开展出的珍贵性与当代文化再生，激发观众在下次真迹亮相时赴馆细赏的愿望
+- No AI-generated images (user)
+- Never print internal F001-F099 fact IDs or source filenames in any slide SVG, table cell, title, or speaker note (user)

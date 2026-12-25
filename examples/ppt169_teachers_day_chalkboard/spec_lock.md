@@ -7,74 +7,61 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 中小学师生、到校家长与关注教育的公众，以及校园教师节主题活动与黑板报策划组织者
-- objective: 以教室黑板报体例讲清我国教师节四次改期至 1985 年定于 9 月 10 日的立法脉络、全国 1870.10 万专任教师的统计面貌、世界教师日与古籍尊师原典，使听众能准确复述由来与口径并向一位具体老师表达具体谢意
-- core_message: 我国教师节历经四次改期，于 1985 年经第六届全国人民代表大会常务委员会第九次会议定于 9 月 10 日；2026 年迎来第 42 个教师节，全国 1870.10 万专任教师正托举 28040.43 万在校生
+- audience: 中小学与高校师生、家长及校园文化活动参与者，熟悉教师节日期但较少系统了解四次日期变迁、1985 年立法动议与全国教师队伍结构
+- objective: 以教室黑板报的温情叙事，沿“节日是怎么来的 → 今天有多少老师 → 尊师传统与致敬”三条主线讲清第 42 个教师节的历史脉络、教育部 2025 统计事实与古籍原典 / 观众读完能准确说出 9 月 10 日设节缘由与四次日期演变，看清全国 1,870.10 万专任教师的规模与学历口径，并在不放假的教师节用真诚日常小事致敬老师
+- core_message: 九月十日不是放假的日子，而是一代代师者与 1,870.10 万专任教师共同写下的校园节日；在日常课堂里用具体真诚的致谢守住尊师重教风尚
 - consumption_mode: balanced
 
+## project
+- outline_mode: planned
+- page_count: 13
+
 ## mode
-- mode: custom
-- mode_references: narrative, instructional
-- mode_behavior: 全卷叙事主轴循 narrative 起承转合推进，从设节悬念与四次改期步入 44 天立法接力，借“擦净旧板书”幕间页转入 2025 年 1870.10 万专任教师数据实像，再拓展至世界图谱、古籍原典与寄语收束；各内容页内部循 instructional 原则进行有序分解、分栏对照与口径显性标示。
+- mode: narrative
 
 ## visual_style
 - visual_style: chalkboard
 
 ## colors
-- background: #1B3127
-- secondary_bg: #14251E
-- primary: #F4F1E8
-- accent: #F2C864
-- secondary_accent: #8EC6D6
-- body_text: #F4F1E8
-- secondary_text: #C5D0C8
-- divider: #466155
-- chalk_coral: #E6867C
-- chalk_mint: #9FD0C0
-- surface: #233D31
-- grid: #314D40
-- block_shade: #172B22
-- image_rendering: chalkboard
+- bg: #1B3128
+- secondary_bg: #233D32
+- primary: #F2C96B
+- accent: #E88D72
+- secondary_accent: #89C4D8
+- text: #F3F1E6
+- secondary_text: #DDD9C8
+- divider: #4C6B5E
 
 ## typography
-- font_family: "Microsoft YaHei", Arial, sans-serif
-- title_family: KaiTi, Cambria, serif
-- body_family: "Microsoft YaHei", Arial, sans-serif
-- quote_family: KaiTi, "Times New Roman", serif
-- data_family: "Trebuchet MS", "Microsoft YaHei", sans-serif
-- annotation_family: "Microsoft YaHei", Arial, sans-serif
-- display_family: KaiTi, Cambria, serif
-- display: 68
-- data: 54
-- title: 40
-- subtitle: 28
-- quote: 28
-- lead: 26
-- body: 22
-- annotation: 18
-- footnote: 14
+- title_family: KaiTi, Georgia, serif
+- body_family: Microsoft YaHei, Arial, sans-serif
+- body: 20
+- title: 38
+- subtitle: 24
+- annotation: 16
+- font_family: Microsoft YaHei, Arial, sans-serif
 
 ## icons
 - library: tabler-outline
+- inventory: tabler-outline/calendar, tabler-outline/school, tabler-outline/book-2, tabler-outline/pencil, tabler-outline/bulb, tabler-outline/gavel, tabler-outline/award, tabler-outline/users, tabler-outline/chart-bar, tabler-outline/certificate, tabler-outline/world, tabler-outline/snowflake, tabler-outline/quote, tabler-outline/heart, tabler-outline/mail, tabler-outline/sparkles, tabler-outline/clock, tabler-outline/message-2
 - stroke_width: 2
-- inventory: tabler-outline/chalkboard-teacher, tabler-outline/school, tabler-outline/pencil, tabler-outline/book-2, tabler-outline/calendar-event, tabler-outline/quote, tabler-outline/award, tabler-outline/users-group, tabler-outline/star, tabler-outline/bulb, tabler-outline/world, tabler-outline/snowflake, tabler-outline/mail-heart, tabler-outline/scale, tabler-outline/certificate, tabler-outline/checklist
 
 ## images
-- p01_bg: images/cover_chalkboard_bg.jpg | source=ai | crop=adaptive
-- p01_podium: images/art_podium.png | source=slice | crop=no-crop
-- p06_lamp: images/art_desk_lamp.png | source=slice | crop=no-crop
-- p07_eraser: images/art_eraser_chalk.png | source=slice | crop=no-crop
-- p10_globe: images/art_globe_books.png | source=slice | crop=no-crop
-- p11_snow: images/art_snow_gate.png | source=slice | crop=no-crop
-- p13_carnation: images/art_carnation_card.png | source=slice | crop=no-crop
+- image_01: images/cover_chalkboard_bg.jpg | source=user | crop=adaptive
+- image_02: images/art_podium.png | source=user | crop=no-crop
+- image_03: images/art_eraser_chalk.png | source=user | crop=no-crop
+- image_04: images/art_desk_lamp.png | source=user | crop=no-crop
+- image_05: images/art_globe_books.png | source=user | crop=no-crop
+- image_06: images/art_snow_gate.png | source=user | crop=no-crop
+- image_07: images/art_carnation_card.png | source=user | crop=no-crop
 
 ## page_rhythm
 - P01: anchor
-- P02: breathing
+- P02: dense
 - P03: dense
 - P04: dense
 - P05: dense
-- P06: breathing
+- P06: dense
 - P07: anchor
 - P08: dense
 - P09: dense
@@ -87,7 +74,7 @@
 - P04: table/record_table
 - P08: chart/column_chart
 - P09: chart/horizontal_bar_chart
-- P10: table/record_table
+- P10: table/comparison_matrix
 
 ## pptx_structure
 - mode: flat
@@ -95,5 +82,7 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- Never invent figures or smooth over scope caveats (user)
-- NEVER target `data-pptx-replace-with="chart/table"` containers (user)
+- Never print internal fact IDs (F001–F099) or source filenames in any slide SVG, table cell, or speaker note (user)
+- Never generate or replace images with AI — reuse only the 7 existing chalkboard assets (user)
+- Never alter "受业" to "授业" when quoting Han Yu's 《师说》 (user)
+- Never merge preschool junior-college+ (96.05%) or secondary-vocational dual-qualified (57.49%) ratios into the 4-tier bachelor+ bar chart (user)

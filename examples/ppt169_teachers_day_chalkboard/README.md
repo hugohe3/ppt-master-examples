@@ -1,19 +1,21 @@
 # ppt169_teachers_day_chalkboard
 
-- **Route & Pipeline**: PPT Master v6.11.0 **Default Generate** (`16:9` `ppt169` `1280×720`, `zh-CN`, `free_design`, `pptx_structure.mode: flat`)
-- **Source**: Researched factual corpus (`sources/chalkboard_teachers_day_research.md` + `.facts.json`, 36 verified facts `F001–F036` from MOE, gov.cn, UNESCO, PIB, NEA, Thailand NOW, Korea.net, and classical editions of *Analects*, *Shi Shuo*, and *History of Song*)
-- **Style**: Classroom chalkboard editorial wall newspaper (`chalkboard` visual style + `chalkboard` AI rendering + custom `narrative` / `instructional` mode) — slate-green board (`#1B3127` / `#14251E`), warm chalk-white body (`#F4F1E8`), chalk-yellow (`#F2C864`), chalk-sky (`#8EC6D6`), chalk-coral (`#E6867C`), and chalk-mint (`#9FD0C0`)
-- **Visual Assets (`images/`)**: 1 bespoke atmospheric slate chalkboard hero backdrop (`cover_chalkboard_bg.jpg`) + 6 native-transparent hand-drawn chalk vignettes (`art_podium.png`, `art_desk_lamp.png`, `art_eraser_chalk.png`, `art_globe_books.png`, `art_snow_gate.png`, `art_carnation_card.png`) sliced via `slice_images.py --strict-alpha` from a single Gemini NB3 `2×3` transparent sheet (uncut master sheet removed; generation prompts preserved in `images/image_prompts.json` & `images/image_prompts.md`)
-- **Native Objects & Carriers**:
-  - 2 calibrated native PowerPoint charts (`0.0 px` via `svg_position_calculator.py`): P08 7-tier teacher headcount column chart (`tier-headcount-chart`), P09 same-scope bachelor+ degree horizontal bar chart (`bachelor-share-chart`)
-  - 2 native semantic tables (`ppt-master.semantic-table.v2`): P04 four-date history table (`four-dates-table`), P10 UNESCO & five-nation Teachers' Day table (`world-dates-table`)
-  - 33 native Office preset shapes (`preset_shape_svg.py`) + 35 embedded `tabler-outline` icons (`stroke-width: 2`)
-  - 3 semantic focal-subject Morph arcs (`animations.json`, validated 0 errors): `history-timeline` (P03 → P04), `hero-teacher-stat` (P07 → P08), `classical-seal-motif` (P11 → P12)
-  - Full Simplified Chinese speaker notes (`notes/total.md` + 13 per-slide `notes/*.md`)
-- **Deliverables (`exports/`)**:
-  - `exports/ppt169_teachers_day_chalkboard.pptx` (standard editable DrawingML)
-  - `exports/ppt169_teachers_day_chalkboard_native_charts_tables.pptx` (with native editable PowerPoint charts & semantic tables)
-- **Regenerate**:
-  - `python3 skills/ppt-master/scripts/svg_quality_checker.py <project_dir> --canonical-authoring --stage final --json`
-  - `python3 skills/ppt-master/scripts/svg_to_pptx.py <project_dir> -o <project_dir>/exports/ppt169_teachers_day_chalkboard.pptx`
-  - `python3 skills/ppt-master/scripts/svg_to_pptx.py <project_dir> --native-charts-and-tables -o <project_dir>/exports/ppt169_teachers_day_chalkboard_native_charts_tables.pptx`
+- Canvas format: `ppt169` (1280×720)
+- Regenerated: 2026-12-25 (PPT Master `v8.1.0`, Guided Mode, Antigravity)
+- Source: Ministry of Education *2025 National Education Development Statistical Bulletin* (`1,870.10 万` full-time teachers, `2.80 亿` students, `44.07 万所` schools), 1931–1985 historical archival records, UNESCO World Teachers' Day, *Analects* (`《论语》`), *History of Song* (`《宋史·杨时传》`), and Han Yu's *Shishuo* (`《师说》`, preserving original `受业`) compiled in `sources/chalkboard_teachers_day_research.md` + `.facts.json`
+- Style: tactile slate-green classroom chalkboard wall-newspaper (`#1B3128` / `#223C31` board ground, chalk white `#F3F1E6`, chalk yellow `#F2C96B`, chalk coral `#E88D72`, chalk sky-blue `#89C4D8`, dashed chalk frames), reusing all 7 existing chalkboard & transparent chalk-drawn vignette assets (`cover_chalkboard_bg.jpg`, `art_podium.png`, `art_eraser_chalk.png`, `art_desk_lamp.png`, `art_globe_books.png`, `art_snow_gate.png`, `art_carnation_card.png`) + 18 synced `tabler-outline` icons (48 placements)
+- Language: Simplified Chinese throughout (`zh-CN`)
+- Native objects: **2 calibrated native charts** with embedded Excel workbooks (`P08` 7-tier teacher scale column chart with explicit `0.68 万` residual note; `P09` 4-tier bachelor+ horizontal bar chart isolating non-comparable preschool/vocational definitions — both verified `< 0.009 px` drift), **2 dark-chalkboard native semantic tables** (`P04` 1931–1985 historical lineage; `P10` UNESCO & 5-country World Teachers' Day matrix — zero internal ID leaks), and **123 Office presets** (`111` expressive presets); `exports/` carries both the regular DrawingML build and `_native_charts_tables.pptx`
+- Motion & notes: 5 deterministic adjacent-page Morph transitions (`12` paired `morph.pairs`), crisp chalk-wipe entrances (`animations.json`), and complete Simplified Chinese classroom speaker notes across all 13 slides (`notes/`)
+
+## Directories
+
+- `design_spec.md`, `spec_lock.md`, `svg_output/`, `svg_final/`, `icons/`, `images/`, `notes/`, `sources/`, `analysis/`, `animations.json`, `exports/`
+
+## Regenerate the PPTX
+
+```bash
+python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --receipt json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --native-charts-and-tables
+```

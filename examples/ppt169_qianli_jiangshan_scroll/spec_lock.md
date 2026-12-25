@@ -7,77 +7,67 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 对中国传统艺术、宋画与博物馆文化有兴趣的普通文化受众与展陈观众，多数人见过《千里江山图》片段却未完整读过全卷
-- objective: 以近十二米长卷尺幅与十八岁少年身世立境设悬，借故宫真迹分幕细读、五遍矿物设色与九百年递藏历程，让观众记住三大核心史实并生出下一次全卷重展时亲赴展厅细赏的心愿
-- core_message: 一卷近十二米的青绿山河，是十八岁少年半年心血与矿物重彩的奇迹，也是九百年来历代守护者的接力；它因珍贵而极少展开，每一次相见都值得驻足细读
+- audience: 对中国古典绘画、文物史料、传统矿彩工艺与当代文化转译有兴趣的普通文化受众与展览观众
+- objective: 以叙事导览方式呈现北宋《千里江山图》的画卷尺度、十八岁创作考据、五层青绿矿彩工艺、九百年流传与当代回响，让观众真正“看见”这卷近十二米的青绿长卷 / 理解并记住《千里江山图》的历史脉络（清晰区分1113年蔡京题跋与清初梁清标定名）、五层矿物叠彩工艺、自右向左展卷节奏，并在演后愿意细赏长卷细节
+- core_message: 十八岁的希孟以半年心血与五层矿彩在近十二米绢帛上织出“众星之孤月”；留出一下午，慢慢把十二米青绿江山看完。
 - consumption_mode: balanced
 
+## project
+- outline_mode: planned
+- page_count: 14
+
 ## mode
-- mode: custom
-- mode_references: narrative
-- mode_behavior: 以 narrative 的情境—张力—证据—转折—回望—邀请为唯一叙事骨架并贯彻 narrative-keynote 节奏：P01 暗室开幕立境，P02 十八岁无款少年悬念，P03 近十二米尺幅震撼，P04–P05 暗室展柜双幕真迹细读，P06 五遍矿物设色工艺，P07–P08 全卷节奏与画中人烟，P09 全册最克制的卷尾暗室转折，P10–P11 九百年递藏与 46 天珍稀公展，P12 当代《只此青绿》文化回响，P13 结语与赴展邀约，P14 卷后静默档案溯源；每页标题均推进叙事节拍且一页一焦点。
+- mode: narrative
 
 ## visual_style
-- visual_style: custom
-- visual_style_references: editorial, ink-wash
-- visual_style_behavior: 融合 editorial 的博物馆出版物栅格、细装裱线与衬线/无衬线层级，以及 ink-wash 的古绢留白、极克制装饰与单点朱砂印记纪律，以青绿重彩与暗室展柜重塑气质：浅底页采用温润古绢，真迹细读、封面、卷尾、舞台与结语页切换博物馆暗室墨底使石青石绿真迹如展柜灯下发光；以细装裱线、非对称栏宽、大尺度真迹视窗与克制原生几何组织版面，杜绝密集圆角卡片矩阵；压图文字必以暗色渐变 scrim 或画面安静区保障可读性。
+- visual_style: editorial
 
 ## colors
-- background: #F5EFE2
-- secondary_bg: #161D22
-- primary: #1B5E78
-- accent: #B53B2B
-- secondary_accent: #2F7A67
-- body_text: #1E2422
-- secondary_text: #5E5A50
-- divider: #D6CBB4
-- surface: #EAE1CE
-- ochre: #9E6B3E
-- scrim: #11171B
-- image_rendering: custom
-- image_rendering_references: watercolor
-- image_rendering_behavior: 宋代工笔博物图谱与矿物标本水彩质感——精细墨线与细腻矿物颗粒肌理并存，保留蓝铜矿、孔雀石、赭石粉末、宋式竹笔与寿山石印的真实器物光泽与温润饱和度，边缘干脆利落、无背景投影、原生透明通道，服从本册石青、石绿、赭石、朱砂核心色锚，与故宫真迹扫描同框宛如博物馆实物标本。
+- bg: #F4EFE4
+- secondary_bg: #EAE2D0
+- primary: #1C5D7A
+- accent: #B83B2A
+- secondary_accent: #2B7A62
+- text: #1D222B
+- secondary_text: #525B66
+- divider: #D5CBB8
+- dark_background: #12161D
+- dark_surface: #1A202B
+- dark_text: #F2EDE2
+- dark_secondary_text: #B8B2A6
+- azurite_light: #3A8CAE
+- malachite_light: #4BA384
+- silk_gold: #C9A45C
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
-- title_family: SimSun, Cambria, serif
-- body_family: Microsoft YaHei, Arial, sans-serif
-- display_family: SimSun, Cambria, serif
-- quote_family: SimSun, Cambria, serif
-- data_family: Consolas, Microsoft YaHei, monospace
-- body: 22
-- title: 40
-- subtitle: 28
-- lead: 26
-- quote: 28
-- display: 72
+- title_family: Georgia, SimSun, serif
+- body_family: Arial, Microsoft YaHei, sans-serif
+- display: 44
+- title: 38
+- subtitle: 26
+- body: 20
 - annotation: 16
-- footnote: 14
+- footnote: 13
+- font_family: Arial, Microsoft YaHei, sans-serif
 
 ## icons
 - library: tabler-outline
+- inventory: tabler-outline/brush, tabler-outline/mountain, tabler-outline/compass, tabler-outline/clock, tabler-outline/history, tabler-outline/calendar, tabler-outline/eye, tabler-outline/book, tabler-outline/archive, tabler-outline/award, tabler-outline/feather, tabler-outline/sparkles, tabler-outline/layers-union, tabler-outline/palette, tabler-outline/ruler, tabler-outline/map-pin, tabler-outline/ticket, tabler-outline/theater, tabler-outline/building-bank
 - stroke_width: 1.5
-- inventory: tabler-outline/ruler, tabler-outline/clock, tabler-outline/users, tabler-outline/building-arch, tabler-outline/book, tabler-outline/sparkles
 
 ## images
-- scroll_start: images/scroll_start.jpg | source=user | crop=adaptive
-- scroll_strip: images/scroll_strip.jpg | source=user | crop=no-crop
-- scroll_section1: images/scroll_section1.jpg | source=user | crop=adaptive
-- scroll_bridge: images/scroll_bridge.jpg | source=user | crop=adaptive
-- scroll_end: images/scroll_end.jpg | source=user | crop=adaptive
-- scroll_river1_faded: images/scroll_river1_faded.jpg | source=user | crop=adaptive
-- mineral_azurite: images/mineral_azurite.png | source=slice | crop=no-crop
-- mineral_malachite: images/mineral_malachite.png | source=slice | crop=no-crop
-- pigment_ochre_dish: images/pigment_ochre_dish.png | source=slice | crop=no-crop
-- song_brush: images/song_brush.png | source=slice | crop=no-crop
-- cinnabar_seal: images/cinnabar_seal.png | source=slice | crop=no-crop
-- silk_scroll_roll: images/silk_scroll_roll.png | source=slice | crop=no-crop
-
-## page_visualizations
-- P06: table/record_table
-- P10: chart/horizontal_bar_chart
-- P11: chart/donut_chart
-- P14: table/record_table
+- image_01: images/scroll_start.jpg | source=user | crop=adaptive
+- image_02: images/scroll_section1.jpg | source=user | crop=adaptive
+- image_03: images/scroll_bridge.jpg | source=user | crop=adaptive
+- image_04: images/scroll_river1_faded.jpg | source=user | crop=adaptive
+- image_05: images/scroll_end.jpg | source=user | crop=adaptive
+- image_06: images/scroll_strip.jpg | source=user | crop=no-crop
+- image_07: images/mineral_azurite.png | source=user | crop=no-crop
+- image_08: images/mineral_malachite.png | source=user | crop=no-crop
+- image_09: images/pigment_ochre_dish.png | source=user | crop=no-crop
+- image_10: images/song_brush.png | source=user | crop=no-crop
+- image_11: images/cinnabar_seal.png | source=user | crop=no-crop
+- image_12: images/silk_scroll_roll.png | source=user | crop=no-crop
 
 ## page_rhythm
 - P01: anchor
@@ -95,10 +85,18 @@
 - P13: anchor
 - P14: dense
 
+## page_visualizations
+- P06: table/record_table
+- P10: chart/horizontal_bar_chart
+- P11: chart/donut_chart
+- P14: table/record_table
+
 ## pptx_structure
-- mode: flat
 - template_reuse_scope: style
+- mode: flat
 
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
+- No AI-generated images (user)
+- Never print internal F001-F099 fact IDs or source filenames in any slide SVG, table cell, title, or speaker note (user)

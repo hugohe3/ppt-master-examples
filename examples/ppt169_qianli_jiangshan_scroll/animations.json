@@ -3,288 +3,247 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "effect_options": { "style": "smoothly" },
-      "duration": 0.5
+      "duration": 0.45
     },
     "animation": {
-      "effect": "none",
-      "trigger": "after-previous",
-      "duration": 0.5
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous",
+      "stagger": 0.2
     }
   },
   "slides": {
     "01_cover": {
       "groups": {
-        "p01-vitrine": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.65, "trigger": "with-previous" }
-          ]
-        },
-        "p01-eyebrow": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.15, "trigger": "with-previous" }
-          ]
-        },
-        "p01-title-block": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 3, "duration": 0.55, "trigger": "after-previous" }
-          ]
-        },
-        "p01-hook": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 4, "duration": 0.5, "trigger": "after-previous" }
-          ]
-        },
-        "p01-meta": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 5, "duration": 0.45, "trigger": "with-previous", "delay": 0.2 }
-          ]
+        "p01-vitrine-corners": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p01-seal-badge": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
+        "p01-title-block": { "effect": "entrance_fade", "order": 3, "delay": 0.25, "duration": 0.65 },
+        "p01-metadata-band": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 4,
+          "delay": 0.65,
+          "duration": 0.55
         }
       }
     },
-    "02_boy_and_colophon": {
+    "02_colophon_attribution": {
       "groups": {
-        "p02-colophon": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.5, "trigger": "after-previous" }
-          ]
+        "p02-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p02-trajectory": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.65
         },
-        "p02-biography": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 2, "duration": 0.6, "trigger": "after-previous" }
-          ]
-        }
+        "p02-primary-colophon": { "effect": "entrance_fade", "order": 3, "delay": 0.55, "duration": 0.55 },
+        "p02-qing-attribution": { "effect": "entrance_fade", "order": 4, "delay": 0.85, "duration": 0.55 }
       }
     },
-    "03_scale_1191cm": {
+    "03_monumental_scale": {
       "groups": {
-        "p03-hero-scale": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.45, "trigger": "after-previous" }
-          ]
+        "p03-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p03-scale-metrics": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5 },
+        "p03-full-panorama": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 3,
+          "delay": 0.45,
+          "duration": 0.8
         },
-        "p03-benchmarks": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.45, "trigger": "with-previous", "delay": 0.15 }
-          ]
-        },
-        "p03-scroll-strip": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 3, "duration": 0.85, "trigger": "after-previous" }
-          ]
-        },
-        "p03-scroll-locator": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 4, "duration": 0.35, "trigger": "after-previous" }
-          ]
-        },
-        "p03-four-acts": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 5, "duration": 0.5, "trigger": "after-previous" }
-          ]
+        "p03-unrolling-axis": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 4,
+          "delay": 0.85,
+          "duration": 0.7
         }
       }
     },
-    "04_act1_scroll_start": {
+    "04_act1_opening": {
+      "groups": {
+        "p04-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p04-opening-vitrine": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.65 },
+        "p04-wall-label": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.55 },
+        "gallery-strip": { "effect": "entrance_fade", "order": 4, "delay": 0.65, "duration": 0.45 },
+        "scroll-locator": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.4 }
+      }
+    },
+    "05_act2_peaks_bridges": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 0.9
+        "duration": 0.85
       },
       "morph": {
-        "from": "03_scale_1191cm",
+        "from": "04_act1_opening",
         "pairs": {
-          "scroll-panorama": { "from": "p03-scroll-strip", "to": "p04-scroll-strip" },
-          "scroll-locator": { "from": "p03-scroll-locator", "to": "p04-scroll-locator" }
+          "gallery-strip": { "from": "gallery-strip", "to": "gallery-strip" },
+          "scroll-locator": { "from": "scroll-locator", "to": "scroll-locator" }
         }
       },
       "groups": {
-        "p04-scan-vitrine": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.55, "trigger": "after-previous" }
-          ]
+        "p05-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "p05-vitrine-top": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.65
         },
-        "p04-wall-label": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.45, "trigger": "after-previous" }
-          ]
-        }
+        "p05-vitrine-bottom": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 3,
+          "delay": 0.6,
+          "duration": 0.65
+        },
+        "gallery-strip": { "effect": "none" },
+        "scroll-locator": { "effect": "none" }
       }
     },
-    "05_act2_peaks_and_bridge": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.9
-      },
-      "morph": {
-        "from": "04_act1_scroll_start",
-        "pairs": {
-          "scroll-panorama": { "from": "p04-scroll-strip", "to": "p05-scroll-strip" },
-          "scroll-locator": { "from": "p04-scroll-locator", "to": "p05-scroll-locator" }
-        }
-      },
+    "06_five_layer_craft": {
       "groups": {
-        "p05-upper-peaks": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "duration": 0.65, "trigger": "after-previous" }
-          ]
+        "p06-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "pigment-layers-table": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.55 },
+        "p06-specimens": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "up" },
+          "order": 3,
+          "delay": 0.5,
+          "duration": 0.65
         },
-        "p05-lower-bridge": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 2, "duration": 0.65, "trigger": "after-previous" }
-          ]
-        }
+        "p06-craft-note": { "effect": "entrance_fade", "order": 4, "delay": 0.85, "duration": 0.45 }
       }
     },
-    "06_five_layer_pigments": {
+    "07_scroll_rhythm": {
       "groups": {
-        "p06-mineral-specimens": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.5, "trigger": "after-previous" }
-          ]
+        "p07-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p07-panorama-rhythm": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.75
         },
-        "p06-takeaway": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.45, "trigger": "after-previous" }
-          ]
-        }
-      }
-    },
-    "07_scroll_rhythm_panorama": {
-      "groups": {
-        "p07-panorama-map": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "duration": 0.75, "trigger": "after-previous" }
-          ]
-        },
-        "p07-rhythm-notes": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous" }
-          ]
-        },
-        "p07-detail-scan": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 3, "duration": 0.5, "trigger": "after-previous" }
-          ]
-        }
+        "p07-pivot-notes": { "effect": "entrance_fade", "order": 3, "delay": 0.55, "duration": 0.55 },
+        "p07-zoom-label": { "effect": "entrance_fade", "order": 4, "delay": 0.75, "duration": 0.4 },
+        "bridge-zoom-photo": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.5 },
+        "bridge-frame": { "effect": "entrance_fade", "order": 6, "delay": 0.9, "duration": 0.45 }
       }
     },
     "08_life_in_landscape": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 0.95
+        "duration": 0.85
       },
       "morph": {
-        "from": "07_scroll_rhythm_panorama",
+        "from": "07_scroll_rhythm",
         "pairs": {
-          "bridge-detail-frame": { "from": "p07-detail-scan", "to": "p08-detail-scan" }
+          "bridge-zoom-photo": { "from": "bridge-zoom-photo", "to": "bridge-zoom-photo" },
+          "bridge-frame": { "from": "bridge-frame", "to": "bridge-frame" }
         }
       },
       "groups": {
-        "p08-village-scan": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.5, "trigger": "after-previous" }
-          ]
-        },
-        "p08-puguang-quote": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.55, "trigger": "after-previous" }
-          ]
-        }
+        "p08-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "bridge-zoom-photo": { "effect": "none" },
+        "bridge-frame": { "effect": "none" },
+        "p08-village-detail": { "effect": "entrance_fade", "order": 2, "delay": 0.3, "duration": 0.55 },
+        "p08-detail-captions": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.4 },
+        "p08-puguang-quote": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.6 },
+        "gallery-strip": { "effect": "entrance_fade", "order": 5, "delay": 0.9, "duration": 0.4 },
+        "scroll-locator": { "effect": "entrance_fade", "order": 6, "delay": 0.95, "duration": 0.35 }
       }
     },
-    "09_act3_scroll_end": {
+    "09_act3_ending_colophons": {
       "transition": {
-        "effect": "fade",
-        "effect_options": { "style": "through_black" },
-        "duration": 0.75
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "08_life_in_landscape",
+        "pairs": {
+          "gallery-strip": { "from": "gallery-strip", "to": "gallery-strip" },
+          "scroll-locator": { "from": "scroll-locator", "to": "scroll-locator" }
+        }
       },
       "groups": {
-        "p09-scroll-end": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 1, "duration": 1.1, "trigger": "after-previous" }
-          ]
+        "p09-mist-backdrop": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "p09-header": { "effect": "entrance_fade", "order": 2, "delay": 0.05, "duration": 0.4 },
+        "p09-end-vitrine": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "left" },
+          "order": 3,
+          "delay": 0.3,
+          "duration": 0.75
         },
-        "p09-end-notes": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.5, "trigger": "after-previous" }
-          ]
-        }
+        "p09-end-readings": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.55 },
+        "gallery-strip": { "effect": "none" },
+        "scroll-locator": { "effect": "none" }
       }
     },
-    "10_provenance_900_years": {
+    "10_provenance_timeline": {
       "groups": {
-        "p10-custody-chain": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.55, "trigger": "after-previous" }
-          ]
-        },
-        "p10-river-base": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "duration": 0.45, "trigger": "with-previous", "delay": 0.2 }
-          ]
-        }
+        "p10-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "provenance-eras-chart": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.6 },
+        "p10-custody-milestones": { "effect": "entrance_fade", "order": 3, "delay": 0.55, "duration": 0.55 }
       }
     },
     "11_rare_exhibitions": {
       "groups": {
-        "p11-exhibition-facts": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.55, "trigger": "after-previous" }
-          ]
-        }
+        "p11-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "exhibition-2017-donut": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.6 },
+        "p11-conservation-note": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.45 },
+        "p11-exhibition-facts": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.55 }
       }
     },
     "12_contemporary_resonance": {
       "groups": {
-        "p12-milestone-1": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.45, "trigger": "after-previous" }
-          ]
+        "p12-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p12-resonance-timeline": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.65
         },
-        "p12-arrow-1": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "duration": 0.3, "trigger": "after-previous" }
-          ]
-        },
-        "p12-milestone-2": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 3, "duration": 0.45, "trigger": "with-previous", "delay": 0.15 }
-          ]
-        },
-        "p12-arrow-2": {
-          "effects": [
-            { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "duration": 0.3, "trigger": "after-previous" }
-          ]
-        },
-        "p12-milestone-3": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 5, "duration": 0.45, "trigger": "with-previous", "delay": 0.15 }
-          ]
-        }
+        "p12-tour-metrics": { "effect": "entrance_fade", "order": 3, "delay": 0.55, "duration": 0.5 },
+        "p12-artifact-plinth": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.5 },
+        "closing-scroll": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.5 },
+        "closing-seal": { "effect": "entrance_fade", "order": 6, "delay": 0.9, "duration": 0.45 }
       }
     },
-    "13_closing": {
+    "13_closing_reflection": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 1.0
+        "duration": 0.9
       },
       "morph": {
         "from": "12_contemporary_resonance",
         "pairs": {
-          "horizon-scroll": { "from": "p12-horizon-scroll", "to": "p13-horizon-scroll" },
-          "closing-seal": { "from": "p12-closing-seal", "to": "p13-closing-seal" }
+          "closing-scroll": { "from": "closing-scroll", "to": "closing-scroll" },
+          "closing-seal": { "from": "closing-seal", "to": "closing-seal" }
         }
       },
       "groups": {
-        "p13-closing-statement": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 1, "duration": 0.7, "trigger": "after-previous" }
-          ]
-        }
+        "p13-mist-horizon": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.65 },
+        "p13-gallery-corners": { "effect": "entrance_fade", "order": 2, "delay": 0.1, "duration": 0.45 },
+        "p13-closing-charge": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.7 },
+        "p13-colophon-seal": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.5 },
+        "p13-closing-dais": { "effect": "entrance_fade", "order": 5, "delay": 0.75, "duration": 0.45 },
+        "closing-scroll": { "effect": "none" },
+        "closing-seal": { "effect": "none" }
+      }
+    },
+    "14_curatorial_bibliography": {
+      "groups": {
+        "p14-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "curatorial-sources-table": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.55 },
+        "p14-attribution-summary": { "effect": "entrance_fade", "order": 3, "delay": 0.55, "duration": 0.45 }
       }
     }
   }
