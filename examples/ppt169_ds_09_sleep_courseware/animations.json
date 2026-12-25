@@ -1,109 +1,128 @@
 {
   "version": 1,
   "defaults": {
-    "transition": { "effect": "fade", "duration": 0.45 },
-    "animation": { "effect": "none" }
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "duration": 0.45,
+      "stagger": 0.18,
+      "trigger": "with-previous"
+    }
   },
   "slides": {
     "01_cover": {
-      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "cover-title": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.55 },
-        "cover-illustration": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.12, "duration": 0.65 },
-        "cover-subtitle": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.22, "duration": 0.45 },
-        "cover-hook": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.36, "duration": 0.5 },
-        "cover-routes": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.55, "duration": 0.45 }
+        "p01-top-tags": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p01-title": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.08, "duration": 0.6},
+        "p01-agenda-chips": {"effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.42, "duration": 0.45},
+        "p01-float-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.55, "duration": 0.5},
+        "p01-info-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 5, "delay": 0.68, "duration": 0.5}
       }
     },
     "02_opening_question": {
       "groups": {
-        "p02-cost-card": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0, "duration": 0.5 },
-        "p02-job-1": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.16, "duration": 0.45 },
-        "p02-job-2": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.3, "duration": 0.45 },
-        "p02-job-3": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.44, "duration": 0.45 },
-        "p02-prompt": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.6, "duration": 0.4 }
+        "p02-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.45},
+        "p02-core-claim": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.16, "duration": 0.5},
+        "p02-40-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.3, "duration": 0.55},
+        "p02-poll": {"effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.58, "duration": 0.45}
       }
     },
-    "03_sleep_architecture": {
+    "03_sleep_cycle": {
       "groups": {
-        "p03-chart-card": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.55 },
-        "p03-stage-n1": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.2, "duration": 0.42 },
-        "p03-stage-n2": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.34, "duration": 0.42 },
-        "p03-stage-n3": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.48, "duration": 0.42 },
-        "p03-stage-rem": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.62, "duration": 0.42 }
+        "p03-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p03-chart-card": {"effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.12, "duration": 0.4},
+        "p03-sleep-cycle-donut": {"effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.24, "duration": 0.5},
+        "p03-chart-foot": {"effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.42, "duration": 0.35},
+        "p03-stage-n1": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 5, "delay": 0.42, "duration": 0.45},
+        "p03-stage-n2": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 6, "delay": 0.55, "duration": 0.45},
+        "p03-stage-n3": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 7, "delay": 0.68, "duration": 0.45},
+        "p03-stage-rem": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 8, "delay": 0.81, "duration": 0.45}
       }
     },
-    "04_night_timeline": {
+    "04_memory_night_shift": {
       "groups": {
-        "p04-timeline": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.6 },
-        "p04-left-card": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.3, "duration": 0.45 },
-        "p04-right-card": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.44, "duration": 0.45 }
+        "p04-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p04-role-n2": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.15, "duration": 0.5},
+        "p04-role-n3": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.28, "duration": 0.5},
+        "p04-role-rem": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.41, "duration": 0.5},
+        "p04-night-timeline": {"effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.62, "duration": 0.5}
       }
     },
     "05_dual_process": {
       "groups": {
-        "p05-circadian-dual-axis": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.6 },
-        "p05-keypoints": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.28, "duration": 0.42 },
-        "p05-caffeine-mechanism": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.48, "duration": 0.45 },
-        "p05-caffeine-halflife": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.62, "duration": 0.45 }
+        "p05-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p05-chart-card": {"effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.14, "duration": 0.4},
+        "p05-adenosine-scn-chart": {"effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.26, "duration": 0.6},
+        "p05-chart-note": {"effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.48, "duration": 0.35},
+        "p05-rhythm-list": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 5, "delay": 0.44, "duration": 0.55}
       }
     },
-    "06_memory_retention": {
+    "06_caffeine_mechanism": {
       "groups": {
-        "p06-memory-retention-column": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.6 },
-        "p06-insight": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.35, "duration": 0.5 },
-        "p06-best-combo": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.5, "duration": 0.45 }
+        "p06-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p06-mechanism-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.14, "duration": 0.48},
+        "p06-half-life-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.27, "duration": 0.48},
+        "p06-quick-question": {"effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.42, "duration": 0.4},
+        "p06-chart-card": {"effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.32, "duration": 0.4},
+        "p06-caffeine-decay": {"effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 0.44, "duration": 0.55},
+        "p06-chart-foot": {"effect": "entrance_fade", "trigger": "with-previous", "order": 7, "delay": 0.66, "duration": 0.4}
       }
     },
-    "07_bedtime_loop": {
+    "07_memory_retention": {
       "groups": {
-        "p07-loop-hub": { "effect": "entrance_zoom", "effect_options": { "direction": "in_slightly" }, "trigger": "with-previous", "delay": 0, "duration": 0.5 },
-        "p07-step-1": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.12, "duration": 0.42 },
-        "p07-step-2": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.28, "duration": 0.42 },
-        "p07-step-3": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.44, "duration": 0.42 },
-        "p07-step-4": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.6, "duration": 0.42 },
-        "p07-step-5": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.76, "duration": 0.42 },
-        "p07-loop-arrows": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.98, "duration": 0.5 }
+        "p07-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p07-chart-card": {"effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.14, "duration": 0.4},
+        "p07-memory-retention-bars": {"effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.26, "duration": 0.6},
+        "p07-key-finding": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.5, "duration": 0.45},
+        "p07-gap-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 5, "delay": 0.44, "duration": 0.5},
+        "p07-groups-card": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 6, "delay": 0.58, "duration": 0.5}
       }
     },
-    "08_sleep_myths": {
-      "transition": { "effect": "fade", "duration": 0.35 },
+    "08_bedtime_loop": {
       "groups": {
-        "p08-sleep-myth-table": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.6 }
+        "p08-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p08-hub": {"effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.16, "duration": 0.5},
+        "p08-loop-arrows": {"effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.34, "duration": 0.45},
+        "p08-step-1": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.38, "duration": 0.45},
+        "p08-step-2": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 5, "delay": 0.52, "duration": 0.45},
+        "p08-step-3": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 6, "delay": 0.66, "duration": 0.45},
+        "p08-step-4": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 7, "delay": 0.8, "duration": 0.45},
+        "p08-step-5": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 8, "delay": 0.94, "duration": 0.45}
       }
     },
-    "09_learning_quadrant": {
+    "09_sleep_myths": {
       "groups": {
-        "p09-col-head-left": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.4 },
-        "p09-col-head-right": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.08, "duration": 0.4 },
-        "p09-row-head-top": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.12, "duration": 0.4 },
-        "p09-row-head-bottom": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.18, "duration": 0.4 },
-        "p09-quadrant-logic": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.26, "duration": 0.44 },
-        "p09-quadrant-create": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.4, "duration": 0.44 },
-        "p09-quadrant-skill": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.54, "duration": 0.44 },
-        "p09-quadrant-emotion": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.68, "duration": 0.44 },
-        "p09-center-badge": { "effect": "entrance_zoom", "effect_options": { "direction": "in_slightly" }, "trigger": "with-previous", "delay": 0.9, "duration": 0.45 }
+        "p09-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p09-myth-table": {"effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.18, "duration": 0.55}
       }
     },
-    "10_quick_quiz": {
+    "10_learning_quadrants": {
       "groups": {
-        "p10-card-1": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0, "duration": 0.45 },
-        "p10-card-2": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.16, "duration": 0.45 },
-        "p10-card-3": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.32, "duration": 0.45 },
-        "p10-feedback": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0.5, "duration": 0.4 },
-        "p10-answer-1": { "effect": "entrance_fade", "trigger": "on-click", "delay": 0, "duration": 0.35 },
-        "p10-answer-2": { "effect": "entrance_fade", "trigger": "on-click", "delay": 0, "duration": 0.35 },
-        "p10-answer-3": { "effect": "entrance_fade", "trigger": "on-click", "delay": 0, "duration": 0.35 }
+        "p10-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p10-quadrant-grid": {"effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.18, "duration": 0.6}
       }
     },
-    "11_closing_prescriptions": {
-      "transition": { "effect": "fade", "duration": 0.6 },
+    "11_scenario_workshop": {
       "groups": {
-        "p11-illustration": { "effect": "entrance_fade", "trigger": "with-previous", "delay": 0, "duration": 0.65 },
-        "p11-rx-1": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.18, "duration": 0.45 },
-        "p11-rx-2": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.32, "duration": 0.45 },
-        "p11-rx-3": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.46, "duration": 0.45 },
-        "p11-tonight": { "effect": "entrance_rise_up", "trigger": "with-previous", "delay": 0.65, "duration": 0.45 }
+        "p11-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p11-case-01": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.15, "duration": 0.5},
+        "p11-case-02": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.28, "duration": 0.5},
+        "p11-case-03": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.41, "duration": 0.5},
+        "p11-reveal": {"effect": "entrance_fade", "trigger": "on-click", "order": 5, "delay": 0.0, "duration": 0.45}
+      }
+    },
+    "12_takeaways": {
+      "transition": {"effect": "fade", "duration": 0.55, "sound": null},
+      "groups": {
+        "p12-heading": {"effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4},
+        "p12-prescription-01": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.15, "duration": 0.5},
+        "p12-prescription-02": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.28, "duration": 0.5},
+        "p12-prescription-03": {"effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.41, "duration": 0.5},
+        "p12-exit-ticket": {"effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.64, "duration": 0.45}
       }
     }
   }

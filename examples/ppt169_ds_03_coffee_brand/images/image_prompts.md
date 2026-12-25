@@ -3,18 +3,18 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: ds5_03_coffee_brand
-> Generated: 2026-12-17T14:40:00+08:00
-> Color scheme: Background #F5F0E6 | Secondary_bg #E8E0D0 | Primary #243B2F | Accent #C96B3C | Secondary_accent #8E9B6C | Body_text #26231F
+> Project: ds5_03_coffee_brand_ppt169_20261224
+> Generated: 2026-12-24T09:00:00Z
+> Color scheme: Background #F4EEE2 | Secondary_bg #E8DFCE | Primary #211812 | Accent #B2542C | Secondary_accent #5B6B4C | Body_text #2B211B
 > Deck Rendering: corporate-photo
 
 ---
 
-### Image 1: cover_valley_ritual.jpg
+### Image 1: cover_hero.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | P01 cover full-bleed hero still life (Slide 01) |
+| Purpose | Cover full-bleed hero visual (Slide 01) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 16:9 |
@@ -23,18 +23,18 @@
 
 **Prompt**:
 
-Editorial photography style with natural composition and professional color grading, captured as a premium magazine still-life spread. A single tactile coffee ritual commands the right two-thirds of a wide 16:9 frame: a matte stoneware pour-over dripper resting on a glass carafe with dark amber coffee, a hand-thrown ceramic cup with a thin ring of crema, scattered medium-roasted coffee beans on warm oatmeal linen, and one closed, completely blank forest-green coffee box with a subtle debossed two-peak mountain line and no printing whatsoever. Soft raking morning window light enters from the right, casting long gentle shadows and revealing bean oils, ceramic grain, and delicate rising steam; the background is a deep shadowed forest-green wall with a faint suggestion of misty valley depth rendered in soft bokeh. The left 38 percent of the frame falls into calm, dark, low-detail shadow with subtle linen folds so a native headline can sit over it cleanly. Color grading is warm and restrained, guided by deep forest green #243B2F, roasted terracotta #C96B3C, warm oat #F5F0E6 and antique gold #C59A5B, with shallow depth of field, fine film grain and authentic premium magazine quality. Composed as a 1792x1024 full-bleed hero page. NO text of any kind anywhere in the image — no letters, numbers, labels, logos, watermarks, signs or written symbols; the box and vessels are completely unbranded. Color values are rendering guidance only and must never appear as visible text.
+Authentic editorial lifestyle photography with natural textures and magazine-grade color grading harmonized to warm oat cream #F4EEE2 highlights, deep espresso #211812 shadows, terracotta #B2542C warmth, and valley moss #5B6B4C accents; real materials, honest light, candid quiet luxury, never stiff stock imagery or CGI gloss. A calm morning coffee still life beside a sunlit window: a matte ceramic pour-over dripper set over a stoneware cup on a rumpled natural linen tablecloth over a pale oak table, a small glass server and a few roasted coffee beans nearby, faint steam rising in soft morning side light. The dripper, cup, and a slender moss-green branch sit in the right half of the frame, while the left third falls into soft warm shadow across a plain plaster wall and draped linen, leaving a calm, uncluttered quiet zone for typography. Shallow depth of field, gentle film grain, warm oat and deep walnut tones with a restrained terracotta glow. Composed as a 1792x1024 full-bleed hero_page backdrop. NO text, letters, numbers, labels, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Warm morning editorial still life of pour-over coffee, stoneware cup, beans and an unlabeled forest-green box on oatmeal linen, with a calm dark left field
+> Morning light over a pour-over dripper, stoneware cup and linen tablecloth with a quiet left side
 
 ---
 
-### Image 2: p02_beans_macro.jpg
+### Image 2: valley_origin.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | P02 origin and roast portrait detail (Slide 02) |
+| Purpose | Origin valley editorial photograph (brand positioning page) |
 | Page role | local |
 | Text policy | none |
 | Aspect ratio | 4:5 |
@@ -43,49 +43,69 @@ Editorial photography style with natural composition and professional color grad
 
 **Prompt**:
 
-Editorial photography style with natural composition and professional color grading, captured as an intimate 4:5 portrait detail for a specialty coffee magazine. Two hands gently cupped together hold a small overflowing mound of freshly medium-roasted coffee beans, with three glossy red coffee cherries resting on top; the hands enter from the lower edge and stay softly lit without showing a face or body. The background is a deep forest-green linen drape falling into shadow, with a sliver of warm, sunlit, blurred valley foliage at the upper right. Raking natural window light from the side emphasizes the papery silver skin, oils and crevices of the beans, the sheen of the cherries, and honest skin texture; soft shadows and shallow depth of field separate the subject from the ground. Color grading is warm and restrained, guided by deep forest green #243B2F, roasted terracotta #C96B3C, warm oat #F5F0E6 and antique gold #C59A5B, with fine film grain and an authentic premium magazine quality. The composition keeps the hands and beans centered with quiet margin on all sides and a calm darker lower-left zone. Composed as a 1024x1280 portrait local detail image. NO text of any kind anywhere in the image — no letters, numbers, signs, logos, watermarks, labels or written symbols. Color values are rendering guidance only and must never appear as visible text.
+Authentic editorial lifestyle photography with natural textures and magazine-grade color grading harmonized to warm oat cream #F4EEE2 highlights, deep espresso #211812 shadows, terracotta #B2542C warmth, and valley moss #5B6B4C accents; real materials, honest light, candid quiet luxury, never stiff stock imagery or CGI gloss. A documentary-style editorial photograph of high-altitude coffee terraces in Baoshan, Yunnan at early morning: layered green coffee terraces receding into soft mist across a deep valley, warm golden side light grazing the hillsides. In the lower foreground, a pair of weathered hands (no face visible) gently holds freshly picked ripe red coffee cherries above a woven basket, dew still on the leaves. Moss green foliage, terracotta earth, and warm oat mist; natural grain and gentle contrast, quiet and reverent mood without travel-poster gloss. The upper third opens into pale misty valley light as a calm quiet zone. Composed as a 1024x1280 vertical local image. NO text, letters, numbers, labels, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Close-up editorial photograph of cupped hands holding freshly roasted coffee beans and red coffee cherries against deep green linen
+> High-altitude coffee terraces in morning mist with hands holding ripe red coffee cherries
 
 ---
 
-### Image 3: p04_formats_stilllife.jpg
+### Image 3: daily_ritual.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | P04 three daily coffee formats overhead still life (Slide 04) |
+| Purpose | Morning coffee ritual editorial photograph (strategy and audience pages) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:5 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial lifestyle photography with natural textures and magazine-grade color grading harmonized to warm oat cream #F4EEE2 highlights, deep espresso #211812 shadows, terracotta #B2542C warmth, and valley moss #5B6B4C accents; real materials, honest light, candid quiet luxury, never stiff stock imagery or CGI gloss. A quiet home-office morning ritual: on a pale oak desk beside a bright window, a matte stoneware cup sits under a steeping drip coffee bag, thin steam rising; beside it an open linen-covered notebook, a slim fountain pen, a small ceramic dish, and a sprig of green leaves in a glass bud vase. Soft diffused morning light from the left, warm oat wall and deep walnut shadows, a calm lived-in atmosphere, shallow depth of field with the cup sharp. The upper right area stays softly uncluttered and calm. Composed as a 1024x1280 vertical local image. NO text, letters, numbers, labels, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Drip coffee bag steeping over a stoneware cup on a bright desk with notebook and leaves
+
+---
+
+### Image 4: craft_pourover.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Pour-over craft close-up editorial photograph (principles page) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:5 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial lifestyle photography with natural textures and magazine-grade color grading harmonized to warm oat cream #F4EEE2 highlights, deep espresso #211812 shadows, terracotta #B2542C warmth, and valley moss #5B6B4C accents; real materials, honest light, candid quiet luxury, never stiff stock imagery or CGI gloss. Close-up editorial detail of pour-over coffee brewing: a thin steady stream of hot water arcs from the slim gooseneck spout of a matte black kettle into a paper-lined ceramic dripper, the coffee bed blooming and glistening, delicate steam catching warm backlight. Shallow depth of field focuses on the water stream and the blooming coffee bed, with a softly blurred warm oak counter and a small ceramic pitcher behind; warm espresso, caramel, and terracotta tones with a subtle moss-green reflection. The top fifth of the frame recedes into calm shadow. Composed as a 1024x1280 vertical local image. NO text, letters, numbers, labels, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Gooseneck kettle pouring a thin stream of water into a blooming pour-over dripper
+
+---
+
+### Image 5: closing_glow.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Closing full-bleed hero visual (Slide 12) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 4:5 |
+| Aspect ratio | 16:9 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Editorial photography style with natural composition and professional color grading, captured as a refined overhead flat-lay for a premium coffee lifestyle magazine. In a vertically composed 4:5 frame, three coffee formats for daily rituals are arranged along a relaxed diagonal across warm oatmeal linen: a completely blank frosted-glass jar filled with irregular dark freeze-dried coffee granules with its lid resting beside it, two plain blank kraft-paper drip-bag sachets next to a closed forest-green subscription box embossed only with a minimal two-peak mountain ridge line, and a clear glass of iced cold brew with large ice cubes beside a small terracotta ceramic cup and a matte pour-over cone. A few olive-green leaves, a folded linen napkin, and a scattering of roasted coffee beans add natural texture. Soft natural window light enters from the upper left, producing long gentle shadows and crisp material detail on glass, kraft paper, ice and ceramic. The lower third and edges remain calmer so the image crops safely to a tall panel; color grading is warm and restrained, guided by deep forest green #243B2F, roasted terracotta #C96B3C, warm oat #F5F0E6 and antique gold #C59A5B, with shallow depth, fine film grain and authentic magazine quality. Composed as a 1024x1280 hero still life. NO text of any kind anywhere in the image — no letters, numbers, logos, labels, watermarks, signs or written symbols; all packaging is completely unbranded. Color values are rendering guidance only and must never appear as visible text.
+Authentic editorial lifestyle photography with natural textures and magazine-grade color grading harmonized to warm oat cream #F4EEE2 highlights, deep espresso #211812 shadows, terracotta #B2542C warmth, and valley moss #5B6B4C accents; real materials, honest light, candid quiet luxury, never stiff stock imagery or CGI gloss. Dusk at a quiet corner café: two stoneware cups of coffee on a dark walnut window counter beside a small warm-glowing table lamp, a folded linen napkin and a single roasted coffee bean scattered nearby; beyond the window, a softly blurred twilight street with faint amber bokeh. The composition is weighted to the right side with the cups and lamp, while the left half recedes into deep espresso-brown wall and shadow, leaving a calm dark quiet zone for light typography. Warm terracotta lamplight against deep brown shadows, cinematic soft light, gentle film grain, intimate and understated. Composed as a 1792x1024 full-bleed hero_page backdrop. NO text, letters, numbers, labels, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX colors or color names as text.
 
 **Alt Text**:
-> Overhead editorial still life of three unlabeled coffee formats: freeze-dried jar, drip-bag sachets and box, and iced coffee on warm linen
-
----
-
-### Image 4: p12_pour_closing.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | P12 closing pour-over portrait photograph (Slide 12) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 4:5 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Editorial photography style with natural composition and professional color grading, captured as a quiet cinematic closing portrait for a premium coffee magazine. In a vertically composed 4:5 frame, a gooseneck kettle with a matte dark finish pours one thin continuous stream of hot water onto a blooming bed of coffee inside a paper-lined ceramic pour-over dripper; amber coffee drips into a clear glass server below. The pour-over apparatus sits slightly right of center in the lower two-thirds of the frame, with generous breathing room around it and a calmer dark lower-left corner. Behind it, a window reveals the soft, misty silhouette of a green mountain valley at dawn, rendered in gentle bokeh; a wisp of steam curls through side-back light. The palette is deep and warm, guided by deep forest green #243B2F, dark walnut and roasted terracotta #C96B3C, amber coffee highlights and a touch of antique gold #C59A5B, with shallow depth of field, delicate film grain and authentic magazine quality. Composed as a 1024x1280 full-height side image. NO text of any kind anywhere in the image — no letters, numbers, logos, labels, watermarks, signs or written symbols. Color values are rendering guidance only and must never appear as visible text.
-
-**Alt Text**:
-> Cinematic pour-over coffee being brewed beside a window overlooking a misty green valley
+> Two stoneware coffee cups and a warm lamp on a dusk café window counter with dark left space
 
 ---

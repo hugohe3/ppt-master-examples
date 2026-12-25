@@ -789,13 +789,13 @@
                     benchmark: 'Model Benchmarks'
                 },
                 benchmarkSource: 'Source article',
-                periods: { 'off-peak': 'Off-Peak', peak: 'Peak' },
+                periods: { 'off-peak': 'Off-Peak', peak: 'Peak', recorded: 'Recorded' },
                 credits: 'credits',
                 perDeck: 'credits/deck',
                 perTurn: 'credits/turn',
                 average: 'average',
-                rateNote: 'Peak runs used ~2× as many credits per turn as off-peak runs. Each rate averages five runs in the same time window (China Standard Time).',
-                showcaseIntro: s => `In this blind test, ${s.platform} CLI ran ${s.model} on PPT Master ${s.version}. Each run started with a brief and a prompt. No flagship model, internal tool hints or manual edits.`,
+                rateNote: 'Times are session starts in China Standard Time. Costs cover the selected runs only. Per-turn figures average the individual deck rates.',
+                showcaseIntro: s => `${s.platform} CLI ran ${s.model} on PPT Master ${s.version}. Open a card to inspect the run, brief and prompt. Images are compressed for download.`,
                 showcaseCounts: s => `${s.decks} decks in ${s.decks} styles · ${s.slides} slides · ${s.nativeCharts} native Excel charts · ${s.nativeTables} native tables · ${s.animations} animations`,
                 total: s => `${s.totalCredits.toFixed(2)} credits across ${s.decks} decks`,
                 promptTemplate: 'Standard Prompt Template',
@@ -841,13 +841,13 @@
                     benchmark: '多模型评测'
                 },
                 benchmarkSource: '评测原文',
-                periods: { 'off-peak': '错峰', peak: '高峰' },
+                periods: { 'off-peak': '错峰', peak: '高峰', recorded: '实测' },
                 credits: '积分',
                 perDeck: '积分/套',
                 perTurn: '积分/轮',
                 average: '平均',
-                rateNote: '高峰每轮消耗约为错峰的 2 倍。时间均为北京时间。每个时段先算出各套的每轮消耗，再取 5 套的平均值。',
-                showcaseIntro: s => `在 PPT Master ${s.version} 上，用 ${s.platform} CLI 和 ${s.model} 进行盲测。每套只给任务书和提示词，全程未用旗舰模型，未提示内部工具，成稿未经人工修改。`,
+                rateNote: '时间为北京时间的会话启动时间。总积分只统计入选的运行，每轮均值按各套的积分与轮数之比取平均。',
+                showcaseIntro: s => `${s.platform} CLI 使用 ${s.model} 和 PPT Master ${s.version} 生成。每套附有任务书、提示词和运行记录，下载版已压缩图片。`,
                 showcaseCounts: s => `${s.decks} 套 · ${s.decks} 种风格 · ${s.slides} 页 · ${s.nativeCharts} 个原生 Excel 图表 · ${s.nativeTables} 张原生表格 · ${s.animations} 个动画`,
                 total: s => `${s.decks} 套共 ${s.totalCredits.toFixed(2)} 积分`,
                 promptTemplate: '标准提示词模板',
@@ -1103,7 +1103,7 @@
                         <strong>${t.periods[key]} · ${escapeHtml(p.decks)}</strong>
                         <small>${escapeHtml(p.timeCst)}</small>
                     </div>
-                    <b>${p.minCredits.toFixed(2)} – ${p.maxCredits.toFixed(2)} ${t.perDeck}</b>
+                    <b>${p.minCredits === p.maxCredits ? p.minCredits.toFixed(2) : p.minCredits.toFixed(2) + " – " + p.maxCredits.toFixed(2)} ${t.perDeck}</b>
                     <span>${t.average} ${p.avgCredits.toFixed(1)} ${t.credits} · <strong>${p.avgCreditsPerTurn.toFixed(3)} ${t.perTurn}</strong></span>
                 </div>`).join('');
             panel.innerHTML = `
@@ -1152,7 +1152,7 @@
         }
 
         function benchmarkBadge(run, t) {
-            const details = [run.version, run.runtime, run.durationText];
+            const details = [run.version, run.runtime, run.mode, run.durationText].filter(Boolean);
             if (run.credits != null) {
                 details.push(`${run.credits.toFixed(2)} cr (${t.periods[run.period]})`);
             }
@@ -1208,7 +1208,7 @@
                             <span>·</span>
                             <span>${escapeHtml(project.styleName)}</span>
                         </div>
-                        ${meta ? `<span class="run-badge">${escapeHtml(meta.platform)} · ${escapeHtml(meta.model)} · ${meta.credits.toFixed(2)} ${t.credits} (${t.periods[meta.period]})</span>` : ''}
+                        ${meta ? `<span class="run-badge">${escapeHtml(meta.model)} · ${escapeHtml(meta.version)} · ${meta.credits.toFixed(2)} ${t.credits} (${t.periods[meta.period]})</span>` : ''}
                         ${filter === 'benchmark' && project.benchmarkMeta ? benchmarkBadge(project.benchmarkMeta, t) : ''}
                         <p class="card-desc">${escapeHtml(projectDescription(project))}</p>
                         <div class="card-tags">

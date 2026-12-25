@@ -14,4 +14,4 @@ Codex CLI · PPT Master v7.3.0 · 24m33s
 
 The [gallery preview](./svg_final/) embeds compressed photos. The [source slides](./svg_output/) use relative paths to [images](./images/). The PowerPoint download preserves the original export.
 
-[Design spec](./design_spec.md) · [Execution spec](./spec_lock.md) · [Speaker notes](./notes/total.md) · [Animations](./animations.json) · [Compare all ten decks](../README.md)
+[Design spec](./design_spec.md) · [Execution spec](./spec_lock.md) · [Speaker notes](./notes/total.md) · [Animations](./animations.json) · [Compare benchmark decks](../README.md)

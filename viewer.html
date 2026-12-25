@@ -597,7 +597,7 @@
                 downloadDesignSpec: 'Download Design Spec (.md)',
                 sourceArticle: 'Source Article',
                 benchmarkPrompt: 'Benchmark Prompt',
-                runBadge: m => `${m.platform} · ${m.model} · ${m.credits.toFixed(2)} credits (${m.period === 'peak' ? 'Peak' : 'Off-Peak'})`,
+                runBadge: m => `${m.platform} · ${m.model} · ${m.credits.toFixed(2)} credits (${m.period === 'recorded' ? m.version : m.period === 'peak' ? 'Peak' : 'Off-Peak'})`,
                 promptLabel: 'View prompt',
                 briefLabel: 'Source brief (.md)',
                 pathNote: 'Only the local brief path has been replaced.',
@@ -633,7 +633,7 @@
                 downloadDesignSpec: '下载设计规范 (.md)',
                 sourceArticle: '原始资料',
                 benchmarkPrompt: '评测提示词',
-                runBadge: m => `${m.platform} · ${m.model} · ${m.credits.toFixed(2)} 积分（${m.period === 'peak' ? '高峰' : '错峰'}）`,
+                runBadge: m => `${m.platform} · ${m.model} · ${m.credits.toFixed(2)} 积分（${m.period === 'recorded' ? m.version : m.period === 'peak' ? '高峰' : '错峰'}）`,
                 promptLabel: '查看提示词',
                 briefLabel: '原始任务书 (.md)',
                 pathNote: '仅替换了任务书的本机路径。',
@@ -885,7 +885,7 @@
                 } else if (routeObj && routeObj.text) {
                     const isZh = currentLang === 'zh';
                     const routeLabel = isZh ? (routeObj.labelZh || routeObj.label) : (routeObj.label || routeObj.labelZh);
-                    promptBox.innerHTML = `<div class="font-semibold mb-1" style="color: var(--primary-light);">${escapeHtml(t.benchmarkPrompt)} · ${escapeHtml(routeLabel)}</div><div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; word-break: break-word; user-select: all;">${escapeHtml(routeObj.text)}</div>`;
+                    promptBox.innerHTML = `<div class="font-semibold mb-1" style="color: var(--primary-light);">${escapeHtml(t.benchmarkPrompt)} · ${escapeHtml(routeLabel)}${collection.benchmarkMeta?.mode ? ' · ' + escapeHtml(collection.benchmarkMeta.mode) : ''}</div><div style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; word-break: break-word; user-select: all;">${escapeHtml(routeObj.text)}</div>`;
                     promptBox.classList.remove('hidden');
                 } else {
                     promptBox.innerHTML = '';

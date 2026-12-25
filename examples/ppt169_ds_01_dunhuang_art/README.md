@@ -1,10 +1,15 @@
 # ppt169_ds_01_dunhuang_art
 
-DeepSeek-Flash Showcase #01 · Qoder CLI · PPT Master v7.3.0 · 12 slides · 16:9
+DeepSeek-Flash Showcase #01 · 12 slides · 16:9
 
-The [prompt](sources/prompt.txt) reproduces the original request with only the local brief path changed to [sources/source.md](sources/source.md). The brief is unchanged.
+Qoder CLI · PPT Master v8.1.0-dev · Quick Mode · 2026-12-24 23:38 CST · 21m00s · 20.50 Qoder credits · max effort
 
-- [Native charts and tables](exports/ppt169_ds_01_dunhuang_art_native_charts_tables.pptx) is the original PowerPoint export with embedded Excel data.
-- [Standard PPTX](exports/ppt169_ds_01_dunhuang_art.pptx) uses editable shapes for charts and tables, exported from the same slides.
-- `svg_output/` holds the authored slides. The gallery reads the self-contained previews in `svg_final/`.
-- `notes/` and `animations.json` contain the speaker notes and motion settings. [Design spec](design_spec.md) and [execution lock](spec_lock.md) record the design decisions.
+Numbered cave details anchor a study of color and composition at Mogao. Four Excel charts and a native table support the discussion of conservation and digital access.
+
+The [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md). This is the second independent run of this brief.
+
+- [Native PowerPoint](exports/ppt169_ds_01_dunhuang_art_native_charts_tables.pptx) has 4 Excel charts and 1 native table.
+- [Standard PowerPoint](exports/ppt169_ds_01_dunhuang_art.pptx) uses editable shapes for chart and table graphics.
+- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
+
+[Image sources](images/image_sources.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)

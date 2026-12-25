@@ -1,0 +1,1 @@
+最后一页是资料出处与版权说明，供大家留存备查。本次分享的全部事实与数据均提炼自孙琬童的微信公众号原文《2026“普利兹克奖大师季”：8座新作，8种深耕》，左侧链接在联网环境下可以直接点击访问原文；原文列示的两篇参考资料也一并列出。右侧按项目逐一列出了八组影像的来源机构与摄影师署名，包括 H+美术馆、David Chipperfield Architects、Zaha Hadid Architects 与 Paddy Chao、Foster + Partners、OMA 与 Dean Kaufman 和 Jason O'Rear、Archdaily 与 Iwan Baan，以及 Gehry Partners 的效果图。所有建筑影像版权归原作者及机构所有，本课件仅限建筑美学学习与交流使用，原文末尾的图书推广内容未纳入分享。
