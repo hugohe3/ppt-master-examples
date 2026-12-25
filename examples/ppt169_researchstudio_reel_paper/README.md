@@ -1,20 +1,21 @@
 # ppt169_researchstudio_reel_paper
 
-- Source: arXiv:2607.04438 v2 (https://arxiv.org/abs/2607.04438); the 33 MB PDF is not bundled — `sources/researchstudio_reel.md` is its converted text and `sources/researchstudio_reel_files/` the extracted figures (large PNGs re-encoded as JPEG)
-- Canvas is determined during authoring and recorded in spec_lock.md (Default) or the first SVG (Quick).
-- Created: 20260905
+- Canvas format: `ppt169` (1280×720)
+- Regenerated: 2026-12-25 (PPT Master `v8.1.0`, Guided Mode + `templates/styles/academic-research`, Antigravity)
+- Source: arXiv:2607.04438 v2 (`https://arxiv.org/abs/2607.04438`); the 33 MB PDF is not bundled — `sources/researchstudio_reel.md` is its converted text and `sources/researchstudio_reel_files/` holds the extracted paper figures
+- Pages (18): Swiss-minimal light academic layout (`#F8FAFC` / `#FFFFFF` ground, `#1D4ED8` cobalt accent, dark navy `#0F172A` closing anchor) covering the three last-mile gaps, prior-work capability audit, 5-skill architecture (`Paper2Assets`, `Paper2Poster` + measured staged-fill loop, `Paper2Video`, `Paper2Blog`, `Paper2Reel`), full 15-column Paper2Poster benchmark (Table 1), aesthetic-vs-PaperQuiz frontier & judge agreement, Figure 10 six-panel qualitative transfer across Claude and Codex runtimes, Table 4 runtime & token cost profile, controlled sub-criterion ablations, three deployment scales, limitations/failure modes, and conclusions/reproducibility
+- Assets: 17 verbatim paper figures reused directly from the source bundle (zero AI-generated illustrations) + 15 synced `tabler-outline` vector icons
+- Native objects: 4 native charts with embedded Excel workbooks (aesthetic-vs-PaperQuiz scatter frontier, stage runtime & token cost bars, sub-criterion ablation grouped bars), 6 native semantic tables (including 15-column `semantic-table.v2` Table 1), and 5 clickable hyperlinks; `exports/` carries both the regular DrawingML build and `_native_charts_tables.pptx`
+- Motion & notes: 10 Morph transitions across five anchor groups + custom animations (`animations.json`); English speaker notes across all 18 slides (`notes/`)
 
 ## Directories
 
-- `svg_output/`: raw SVG output
-- `svg_final/`: self-contained SVG visual preview; may be inserted manually as an SVG image, but PowerPoint Convert to Shape is unsupported
-- `images/`: runtime image pool; converter assets keep their original short filenames when possible
-- `icons/`: project icon set — selected library icons copied in (via icon_sync.py) plus any custom icons you add; embedded from here at export
-- `notes/`: speaker notes
-- `templates/`: project templates
-- `live_preview/`: browser preview runtime files and history (lock.json, server.log, edits.jsonl, annotations.jsonl)
-- `sources/`: source materials and normalized markdown
-- `analysis/`: machine-extracted intermediate analysis (PPTX intake, image_analysis.csv) — the pipeline's canonical must-read source/asset facts
-- `validation/`: cold workflow audit log, SVG quality reports, and PPTX postflight audit reports
-- `exports/`: final native DrawingML pptx deliverables only (timestamped); `_native_charts_tables.pptx` name with `--native-charts-and-tables`, `_narrated.pptx` name when narration audio is embedded
-- `backup/<timestamp>/`: svg_output/ archive (always written in default-flow mode; safe to delete old timestamps)
+- `design_spec.md`, `spec_lock.md`, `templates/`, `svg_output/`, `svg_final/`, `icons/`, `images/`, `notes/`, `sources/`, `analysis/`, `animations.json`, `exports/`
+
+## Regenerate the PPTX
+
+```bash
+python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --receipt json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
+python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --native-charts-and-tables
+```
