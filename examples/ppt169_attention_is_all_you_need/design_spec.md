@@ -33,26 +33,30 @@
 ## III. Visual Theme
 
 ### Theme Style
-- **Mode**: instructional
-- **Visual style**: blueprint
+- **Mode**: custom
+- **Mode References**: instructional
+- **Mode Behavior**: Rigorous academic paper architectural walkthrough combining first-principles mechanism explanation, native OMML equations, quantitative empirical benchmarks, and reproducible training specifications across all 15 sheets.
+- **Visual style**: custom
+- **Visual Style References**: blueprint
+- **Visual Style Behavior**: Unified Prussian-Navy academic cyanotype drafting-sheet identity across all 15 slides (`#0B1F3A` deep navy ground, subtle transparent blueprint drafting grid, crisp thin hairline frames, coordinate registration ticks, open schematic breathing room, elevated `#15325A` formula/table bays, and restrained `#F5A623` amber-gold focal highlights).
 
 ### Color Scheme
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #F7F9FC | Crisp technical drafting paper for interior slides (P02–P14) |
-| Secondary background | #E8EEF5 | Subtle blueprint callout bands, schematic panels, and table striping |
-| Primary | #102845 | Prussian blueprint navy for structural ink, headers, and dark cover/closing ground paired with #0C1F38 |
-| Accent | #D98A1A | Technical drafting gold for attention highlights and Transformer emphasis (paired with #E8A838 on dark navy) |
-| Secondary accent | #1D8A99 | Signal cyan for Q/K/V routing paths and secondary series (paired with #22A6B3 on dark navy) |
-| Body text | #142233 | High-contrast navy-slate prose on light paper (paired with #F3F6FA on dark navy) |
-| Secondary text | #4B5D73 | Technical captions, coordinates, and axis labels (paired with #A8BCD4 on dark navy) |
-| Divider | #C9D6E5 | Precision hairline drafting rules and coordinate grids |
+| Background | #0B1F3A | Deep Prussian-Navy cyanotype drafting sheet ground across ALL 15 slides (P01–P15) |
+| Secondary background | #10284A | Secondary band and recessed blueprint panel (paired with #15325A elevated schematic plates, formula bays, and table headers) |
+| Primary | #7FB3D5 | Cyanotype structural ink for blueprint outlines, connectors, and schematic geometry |
+| Accent | #F5A623 | Warm amber-gold focal highlight reserved for key formulas, Transformer SOTA breakthroughs, and O(1) paths |
+| Secondary accent | #38BDF8 | Electric cyan secondary accent for Q/K/V routing paths and secondary data series |
+| Body text | #E8F1FA | High-contrast ice-white primary prose on dark Prussian navy |
+| Secondary text | #B4CBE0 | Readable slate-ice captions, coordinates, and axis labels (WCAG AA >= 4.5:1 on #0B1F3A and #15325A) |
+| Divider | #3C5A80 | Precision blueprint hairline rules and coordinate ticks (paired with #1D3E6B subtle grid, #4ADE80 positive, #F87171 negative/bottleneck) |
 
 ## IV. Typography System
 
-- **Title stack**: Arial
-- **Body stack**: Arial
-- **Code stack**: Consolas
+- **Title stack**: Cambria, serif
+- **Body stack**: Segoe UI, sans-serif
+- **Code stack**: Consolas, monospace
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
@@ -130,7 +134,7 @@
 - **Core message**: Follow the paper from the sequential RNN bottleneck through attention mechanics, complexity and WMT benchmarks, to training and legacy.
 - **Hyperlinks**: Part I card → `#slide-3`; Part II card → `#slide-5`; Part III card → `#slide-9`; Part IV card → `#slide-12`.
 - **Content**: Part I (Slides 03–04): Problem & Architecture — breaking O(n) recurrence and the N=6 Encoder–Decoder blueprint. Part II (Slides 05–08): Core Attention Mechanics — Scaled Dot-Product, Multi-Head h=8, Three Attention Uses, FFN & Sinusoidal PE. Part III (Slides 09–11): Complexity & Benchmarks — Table 1 bounds, WMT 2014 EN-DE/EN-FR BLEU, and FLOPs dominance. Part IV (Slides 12–15): Training, Ablations & Legacy — 8×P100 Noam schedule, ablations & WSJ parsing, and 250,000+ citation lineage. Fact IDs: F003, F004, F009, F012, F014, F018.
-- **Composition**: Crisp drafting-paper index with four asymmetric horizontal blueprint plates arranged in a 2×2 architectural grid with drafting-sheet coordinates and explicit `#slide-N` jump badges.
+- **Composition**: Unified Prussian-Navy cyanotype drafting-sheet index with four clean hairline blueprint plates arranged in a 2×2 architectural grid with coordinate indices and explicit `#slide-N` jump badges.
 - **Motion suggestion**: Morph rail and sheet badge from Slide 01.
 
 #### Slide 03 - Why Replace Recurrence? Breaking the O(n) Sequential Wall

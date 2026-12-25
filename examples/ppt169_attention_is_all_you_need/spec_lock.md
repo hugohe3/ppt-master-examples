@@ -17,31 +17,35 @@
 - page_count: 15
 
 ## mode
-- mode: instructional
+- mode: custom
+- mode_behavior: Rigorous academic paper architectural walkthrough combining first-principles mechanism explanation, native OMML equations, quantitative empirical benchmarks, and reproducible training specifications across all 15 sheets.
+- mode_references: instructional
 
 ## visual_style
-- visual_style: blueprint
+- visual_style: custom
+- visual_style_behavior: Unified Prussian-Navy academic cyanotype drafting-sheet identity across all 15 slides (`#0B1F3A` deep navy ground, subtle transparent blueprint drafting grid, crisp thin hairline frames, coordinate registration ticks, open schematic breathing room, elevated `#15325A` formula/table bays, and restrained `#F5A623` amber-gold focal highlights).
+- visual_style_references: blueprint
 
 ## colors
-- bg: #F7F9FC
-- secondary_bg: #E8EEF5
-- primary: #102845
-- accent: #D98A1A
-- secondary_accent: #1D8A99
-- text: #142233
-- secondary_text: #4B5D73
-- divider: #C9D6E5
+- bg: #0B1F3A
+- secondary_bg: #10284A
+- primary: #7FB3D5
+- accent: #F5A623
+- secondary_accent: #38BDF8
+- text: #E8F1FA
+- secondary_text: #B4CBE0
+- divider: #3C5A80
 
 ## typography
-- title_family: Arial
-- body_family: Arial
-- code_family: Consolas
+- title_family: Cambria, serif
+- body_family: Segoe UI, sans-serif
+- code_family: Consolas, monospace
 - body: 20
 - title: 38
 - subtitle: 26
 - annotation: 15
 - code: 16
-- font_family: Arial
+- font_family: Segoe UI, sans-serif
 
 ## icons
 - library: tabler-outline
