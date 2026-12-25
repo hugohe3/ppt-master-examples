@@ -1,0 +1,1 @@
+落到日常开发，整条工程生命周期只需要记住四条核心命令。uv init 初始化骨架，从 0.12.0 开始默认声明 uv_build 构建后端、src 目录布局与 .python-version；uv add 声明依赖的同时自动创建隔离环境并更新锁文件，原生支持 PEP 735 的 dev 分组与 Git 或路径源；uv lock 产出跨平台通用锁，支持按单包精准升级；uv run 与 uv sync 则在运行前自动核验锁状态，彻底告别手工 activate。三份核心产物职责分明：pyproject.toml 供人类维护，uv.lock 建议提交 Git 但严禁手改，.venv 随时可以毫秒重建。再衔接 uv build、uv publish 以及 Cargo 风格的多包 Workspaces，就构成了从开发到分发的完整闭环。

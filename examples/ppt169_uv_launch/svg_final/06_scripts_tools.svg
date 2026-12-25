@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Segoe UI, Microsoft YaHei">
+  <rect width="1280" height="720" fill="#0B0A12" />
+  <g id="s06-header" data-pptx-bounds="72 46 978.79 68" font-weight="bold" font-style="normal" text-anchor="start">
+    <text x="72" y="57.9" font-size="14" font-family="Consolas, Microsoft YaHei" letter-spacing="1.6" fill="#A78BFA">05 · SCRIPTS &amp; ISOLATED CLI TOOLS</text>
+    <text x="72" y="101.75" font-size="35" font-family="Arial, Microsoft YaHei" fill="#F4F4F8">不止工程项目：PEP 723 单文件脚本与 CLI 工具即时隔离</text>
+  </g>
+  <line x1="640" y1="140" x2="640" y2="646" fill="none" stroke="#463E70" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="s06-pep723-intro" data-pptx-bounds="71.5 139.5 515.66 124.38">
+    <rect x="72" y="140" width="198" height="30" rx="4" fill="#1D1A32" stroke="#38BDF8" stroke-width="1" />
+    <text x="171" y="160.25" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">SCRIPTS · PEP 723</text>
+    <text x="72" y="200.7" font-size="22" font-family="Arial, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F4F4F8">脚本自带内联依赖，告别 requirements.txt</text>
+    <text font-weight="normal" font-size="18" fill="#C4C0DA" font-style="normal" text-anchor="start" x="72" y="231.3">将依赖直接写入脚本头部元数据，运行即自动构建隔离环境，</text><text font-weight="normal" font-size="18" fill="#C4C0DA" font-style="normal" text-anchor="start" x="72" y="257.58">无需手工维护虚拟环境。</text></g>
+  <g id="s06-pep723-code" data-pptx-bounds="71.3 283.3 541.4 247.4">
+    <rect x="72" y="284" width="540" height="246" rx="8" fill="#0E0D18" stroke="#463E70" stroke-width="1.4" />
+    <rect x="73" y="285" width="538" height="34" rx="7" fill="#1D1A32" stroke="none" />
+    <rect x="73" y="304" width="538" height="15" fill="#1D1A32" stroke="none" />
+    
+  <g transform="translate(86, 291) scale(0.833333333333)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 13l-1 2l1 2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 13l1 2l-1 2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="114" y="306.625" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#C4C0DA">example.py — PEP 723 内联元数据与执行</text>
+    <text font-weight="normal" font-size="18" fill="#38BDF8" font-style="normal" text-anchor="start" font-family="Consolas, Microsoft YaHei" x="92" y="343.3"># /// script</text><text font-weight="normal" font-size="18" fill="#38BDF8" font-style="normal" text-anchor="start" font-family="Consolas, Microsoft YaHei" x="92" y="368.14"># dependencies = ["requests"]</text><text font-weight="normal" font-size="18" fill="#38BDF8" font-style="normal" text-anchor="start" font-family="Consolas, Microsoft YaHei" x="92" y="392.98"># ///</text><text font-weight="normal" font-size="18" fill="#38BDF8" font-style="normal" text-anchor="start" font-family="Consolas, Microsoft YaHei" x="92" y="417.82">import requests</text><line x1="88" y1="432" x2="596" y2="432" fill="none" stroke="#2B2645" stroke-width="1" stroke-opacity="1" />
+    <text font-weight="normal" font-size="20" fill="#1A1917" font-style="normal" text-anchor="start" x="92" y="459"><tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#D7FF64" font-size="18">$ </tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#F4F4F8" font-size="18">uv add --script example.py requests</tspan></tspan></text><text font-weight="normal" font-size="20" fill="#1A1917" font-style="normal" text-anchor="start" x="92" y="487"><tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#D7FF64" font-size="18">$ </tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#F4F4F8" font-size="18">uv run example.py</tspan></tspan></text><rect x="88" y="498" width="508" height="24" rx="3" fill="#1B2814" stroke="none" />
+    <text x="94" y="515.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#D7FF64">Installed 5 packages in 12ms</text>
+  </g>
+  <g id="s06-pep723-metric" data-pptx-bounds="72 552 492.36 77.6">
+    <text x="72" y="592" font-size="40" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#D7FF64">12 ms</text>
+    <text x="240" y="568.15" font-size="19" font-family="Arial, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F4F4F8">自动建隔离环境并装齐 5 包</text>
+    <text font-weight="normal" font-size="18" fill="#C4C0DA" font-style="normal" text-anchor="start" x="240" y="598.1">单文件即可独立分享复现，零项目脚手</text><text font-weight="normal" font-size="18" fill="#C4C0DA" font-style="normal" text-anchor="start" x="240" y="623.3">架开销。</text><rect x="222" y="552" width="4" height="73.1" fill="#D7FF64" stroke="none" />
+  </g>
+  <g id="s06-tools-intro" data-pptx-bounds="667.5 139.5 534.74 124.38">
+    <rect x="668" y="140" width="212" height="30" rx="4" fill="#1D1A32" stroke="#D7FF64" stroke-width="1" />
+    <text x="774" y="160.25" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#D7FF64">TOOLS · 取代 pipx</text>
+    <text x="668" y="200.7" font-size="22" font-family="Arial, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F4F4F8">CLI 工具两种隔离姿态，按频次取舍</text>
+    <text font-weight="normal" font-size="18" fill="#C4C0DA" font-style="normal" text-anchor="start" x="668" y="231.3">将开发命令行工具与业务依赖彻底解耦，兼顾临时尝鲜与高频常</text><text font-weight="normal" font-size="18" fill="#C4C0DA" font-style="normal" text-anchor="start" x="668" y="257.58">驻两种日常场景。</text></g>
+  <g id="s06-tool-uvx" data-pptx-bounds="667.4 283.4 541.2 169.2">
+    <rect x="668" y="284" width="540" height="168" rx="8" fill="#151324" stroke="#463E70" stroke-width="1.2" />
+    <rect x="668" y="284" width="5" height="168" rx="2" fill="#D7FF64" stroke="none" />
+    
+  <g transform="translate(690, 302) scale(1.08333333333)" fill="none" stroke="#D7FF64" stroke-width="2">
+    <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="724" y="317.85" font-size="21" font-family="Arial, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F4F4F8">临时一次 · 用完零残留</text>
+    <rect x="1012" y="300" width="176" height="28" rx="4" fill="#1D1A32" stroke="#D7FF64" stroke-width="1" />
+    <text x="1100" y="319.25" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="normal" font-style="normal" fill="#D7FF64">uv tool run 别名</text>
+    <rect x="690" y="342" width="496" height="38" rx="5" fill="#0E0D18" stroke="#2B2645" stroke-width="1" />
+    <text font-weight="normal" font-size="20" fill="#1A1917" font-style="normal" text-anchor="start" x="702" y="368.5"><tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#D7FF64" font-size="18">$ </tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#F4F4F8" font-size="18">uvx pycowsay 'hello world!'</tspan></tspan></text><text font-weight="normal" font-size="20" fill="#1A1917" font-style="normal" text-anchor="start" x="690" y="407"><tspan><tspan fill="#9893B5" font-size="18">实录：</tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#38BDF8" font-size="18">Resolved 167ms · Installed 9ms</tspan></tspan></text><text x="690" y="435.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#C4C0DA">隔离缓存即时运行，不污染项目依赖或系统 PATH。</text>
+  </g>
+  <g id="s06-tool-install" data-pptx-bounds="667.4 471.4 541.2 171.2">
+    <rect x="668" y="472" width="540" height="170" rx="8" fill="#151324" stroke="#463E70" stroke-width="1.2" />
+    <rect x="668" y="472" width="5" height="170" rx="2" fill="#A78BFA" stroke="none" />
+    
+  <g transform="translate(690, 490) scale(1.08333333333)" fill="none" stroke="#A78BFA" stroke-width="2">
+    <path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="724" y="505.85" font-size="21" font-family="Arial, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F4F4F8">高频常驻 · 暴露至 PATH</text>
+    <rect x="1012" y="488" width="176" height="28" rx="4" fill="#1D1A32" stroke="#A78BFA" stroke-width="1" />
+    <text x="1100" y="507.25" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="normal" font-style="normal" fill="#A78BFA">独立隔离环境</text>
+    <rect x="690" y="530" width="496" height="38" rx="5" fill="#0E0D18" stroke="#2B2645" stroke-width="1" />
+    <text font-weight="normal" font-size="20" fill="#1A1917" font-style="normal" text-anchor="start" x="702" y="556.5"><tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#D7FF64" font-size="18">$ </tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#F4F4F8" font-size="18">uv tool install ruff</tspan></tspan></text><text font-weight="normal" font-size="20" fill="#1A1917" font-style="normal" text-anchor="start" x="690" y="595"><tspan><tspan fill="#9893B5" font-size="18">实录：</tspan><tspan font-family="Consolas, Microsoft YaHei" font-weight="bold" fill="#A78BFA" font-size="17">Resolved 6ms · Installed 2ms (ruff 0.5.4)</tspan></tspan></text><text x="690" y="623.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#C4C0DA">为每个高频 CLI 维护独立环境，版本互不干扰。</text>
+  </g>
+  <line x1="72" y1="668" x2="1208" y2="668" fill="none" stroke="#2B2645" stroke-width="1" stroke-opacity="1" id="rule-2" data-pptx-role="decoration" />
+  <g id="footer-06" data-pptx-role="footer" data-pptx-bounds="72 678 1136 16.8" fill="#9893B5" font-size="14" font-weight="normal" font-style="normal">
+    <text x="72" y="689.9" text-anchor="start">来源：docs.astral.sh/uv Scripts &amp; Tools 官方文档（示例耗时未公布机型条件，未做本机复测）</text>
+    <text x="1208" y="689.9" font-family="Consolas, Microsoft YaHei" text-anchor="end">uv 0.12.10 · 06 / 12</text>
+  </g>
+</svg>
