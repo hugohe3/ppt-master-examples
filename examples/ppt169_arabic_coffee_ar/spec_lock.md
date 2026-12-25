@@ -7,85 +7,56 @@
 
 ## communication
 - primary_language: ar-SA
-- audience: جمهور عام يحضر محاضرة عامة باللغة العربية دون معرفة متخصصة
-- objective: تعريف الحاضرين بالقهوة العربية لغةَ ضيافة وشرح تحضيرها وآدابها واعترافها الدولي وبيانات إنتاجها، بحيث يستطيع الحاضر شرح رمزيتها وترتيب التقديم وإشارة هزّ الفنجان والتمييز بين إدراجي 2015 و2022
-- core_message: القهوة العربية ليست مشروباً فحسب، بل لغة ضيافة لكل خطوة فيها معنى؛ ولهذا صارت تراثاً إنسانياً
+- audience: جمهور محاضرة ثقافية عامة مهتم بالتراث العربي وفنون الضيافة
+- objective: تقديم عرض ثقافي موثّق للقهوة العربية من رمزية المجلس وطقوس التحضير وآداب التقديم إلى التراث غير المادي وزراعة البن الخولاني وإحصاءات الإنتاج السعودي / استيعاب الدلالة الحضارية للقهوة العربية، والتمييز بين أدواتها وآدابها وتنوعها الإقليمي وبياناتها الرسمية الموثّقة
+- core_message: القهوة العربية نظام ضيافة حي وتراث إنساني موثّق يجمع بين طقس المجلس ومهارة التحميص وعراقة المدرجات الجبلية
 - consumption_mode: balanced
 
+## project
+- outline_mode: unrestricted
+- page_count: 15
+
 ## mode
-- mode: custom
-- mode_references: narrative, instructional
-- mode_behavior: خطاف سردي في الافتتاح ثم شرح تعليمي متدرّج (المعنى، التحضير، الآداب، الاعتراف، الأرقام) بعناوين تقريرية تحمل حكماً واحداً لكل صفحة وخطوات متوازية البنية وإشارات انتقال في الملاحظات
+- mode: narrative
 
 ## visual_style
 - visual_style: custom
+- visual_style_behavior: Majlis Editorial — an RTL Arabic hospitality magazine aesthetic alternating deep roasted-espresso spreads and warm sand-paper pages anchored by a continuous hammered-brass vertical spine on the right edge, crisp editorial serif/sans hierarchy, quiet hairline rules, and full-bleed or arch/oval-framed low-light photography with soft translucent scrims.
 - visual_style_references: editorial, photo-editorial
-- visual_style_behavior: هيكل تحريري من اليمين إلى اليسار بمسطرة رأسية نحاسية رفيعة يتدلّى منها النص، عنوان نسخي كبير ومتن بلا زوائد وكيكر صغير، أعمدة غير متساوية؛ صور طبيعة صامتة دافئة في النصف الأيسر أو مجال كامل تُقصّ في قوس المجلس أو دائرة المقلاة؛ لا بطاقات مكرّرة ولا ظلال زخرفية، والتدرّج الوحيد ستارة لقراءة النص فوق الصورة
 
 ## colors
-- background: #F6EFE4
-- secondary_bg: #EADCC6
+- bg: #F6EFE6
+- secondary_bg: #231610
 - primary: #4A2C1D
-- accent: #B8862B
-- secondary_accent: #5E7D4F
-- body_text: #2B1D15
-- secondary_text: #6E5A4C
-- divider: #D6C3A5
-- scrim: #1E120B
-- image_rendering: custom
-- image_rendering_references: corporate-photo
-- image_rendering_behavior: تصوير طبيعة صامتة تحريري منخفض الإضاءة بضوء نافذة جانبي دافئ وخلفية بنية داكنة غير مركّزة وعمق ميدان ضحل ومواد حقيقية، مدرّج نحو البنّ المحمّص مع لمعات نحاسية ولمسة خضراء من الهيل، بلا نص ولا شعارات ولا وجوه
+- accent: #C49A45
+- secondary_accent: #7D5A14
+- text: #261811
+- secondary_text: #665041
+- divider: #D9C8B2
 
 ## typography
-- font_family: 'Segoe UI', sans-serif
-- title_family: 'Times New Roman', serif
-- body_family: 'Segoe UI', sans-serif
-- display_family: 'Times New Roman', serif
-- body: 26
-- title: 48
-- subtitle: 34
-- lead: 30
-- annotation: 20
-- footnote: 16
-- kicker: 20
-- display: 96
-- cover_title: 120
+- title_family: Times New Roman
+- body_family: Segoe UI
+- body: 20
+- title: 40
+- subtitle: 26
+- annotation: 15
+- font_family: Segoe UI
 
 ## icons
 - library: tabler-outline
+- inventory: tabler-outline/coffee, tabler-outline/flame, tabler-outline/users, tabler-outline/feather, tabler-outline/scale, tabler-outline/hand-grab, tabler-outline/award, tabler-outline/world, tabler-outline/mountain, tabler-outline/seedling, tabler-outline/tree, tabler-outline/leaf, tabler-outline/sun, tabler-outline/calendar, tabler-outline/map-pin, tabler-outline/external-link, tabler-outline/clock, tabler-outline/sparkles
 - stroke_width: 1.5
-- inventory: tabler-outline/coffee, tabler-outline/flame, tabler-outline/seedling, tabler-outline/mountain, tabler-outline/link, tabler-outline/world, tabler-outline/calendar, tabler-outline/users, tabler-outline/sun, tabler-outline/droplet, tabler-outline/hand-stop, tabler-outline/arrow-narrow-left, tabler-outline/chevron-left, tabler-outline/map-pin, tabler-outline/building-arch, tabler-outline/leaf, tabler-outline/certificate, tabler-outline/filter, tabler-outline/hourglass, tabler-outline/external-link, tabler-outline/grain
 
 ## images
-- dallah_hero: images/dallah_hero.jpg | source=ai | crop=adaptive
-- roasting_tawa: images/roasting_tawa.jpg | source=ai | crop=adaptive
-- three_dallahs: images/three_dallahs.jpg | source=ai | crop=adaptive
-- cardamom: images/cardamom.jpg | source=ai | crop=adaptive
-- finjan_hand: images/finjan_hand.jpg | source=ai | crop=adaptive
-- terraces: images/terraces.jpg | source=ai | crop=adaptive
-- terraces_duo: images/terraces_duo.jpg | source=ai | crop=adaptive
-- dallah_hero_blur: images/dallah_hero_blur.jpg | source=ai | crop=adaptive
-
-## page_visualizations
-- P07: table/comparison_matrix
-- P13: chart/horizontal_bar_chart
-
-## page_rhythm
-- P01: anchor
-- P02: dense
-- P03: dense
-- P04: breathing
-- P05: dense
-- P06: dense
-- P07: dense
-- P08: dense
-- P09: breathing
-- P10: dense
-- P11: dense
-- P12: anchor
-- P13: dense
-- P14: dense
-- P15: anchor
+- image_01: images/dallah_hero.jpg | source=user | crop=adaptive
+- image_02: images/dallah_hero_blur.jpg | source=user | crop=adaptive
+- image_03: images/finjan_hand.jpg | source=user | crop=adaptive
+- image_04: images/roasting_tawa.jpg | source=user | crop=adaptive
+- image_05: images/cardamom.jpg | source=user | crop=adaptive
+- image_06: images/three_dallahs.jpg | source=user | crop=adaptive
+- image_07: images/terraces.jpg | source=user | crop=adaptive
+- image_08: images/terraces_duo.jpg | source=user | crop=adaptive
 
 ## pptx_structure
 - mode: flat
@@ -93,3 +64,6 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
+- No AI-generated images — reuse only the 8 provided photos in `images/` (user)
+- Never print internal fact IDs (such as F001) or workspace source filenames (such as `.md` or `.facts.json`) in visible SVG text (user)
+- Never combine the Feb 2024 Jazan branch production metric (>1000 tons) and the Oct 2025 MEWA five-region pure-coffee metric (870 tons) inside the same chart (user)
