@@ -1,82 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" lang="en" data-pptx-page-role="cover" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="cover" font-family="Arial">
   <defs>
-    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#090E18" stop-opacity="0.96"/>
-      <stop offset="50%" stop-color="#090E18" stop-opacity="0.88"/>
-      <stop offset="76%" stop-color="#090E18" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#090E18" stop-opacity="0"/>
+    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
+      <stop offset="0%" stop-color="#070C14" stop-opacity="0.8" />
+      <stop offset="16%" stop-color="#070C14" stop-opacity="0.72" />
+      <stop offset="34%" stop-color="#070C14" stop-opacity="0.576" />
+      <stop offset="52%" stop-color="#070C14" stop-opacity="0.384" />
+      <stop offset="70%" stop-color="#070C14" stop-opacity="0.2" />
+      <stop offset="86%" stop-color="#070C14" stop-opacity="0.064" />
+      <stop offset="100%" stop-color="#070C14" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="coherenceGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#E2A84B"/>
-      <stop offset="55%" stop-color="#2DD4BF"/>
-      <stop offset="100%" stop-color="#60A5FA"/>
-    </linearGradient>
-    <filter id="coverTitleGlow" x="-20%" y="-25%" width="140%" height="150%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
-      <feFlood flood-color="#2DD4BF" flood-opacity="0.28" result="c"/>
-      <feComposite in="c" in2="b" operator="in" result="g"/>
-      <feMerge>
-        <feMergeNode in="g"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
-
-  <rect id="p01-bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#090E18"/>
-  <image id="p01-hero-image" data-pptx-role="background" href="../images/hero_qec_chandelier.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
-  <rect id="p01-hero-scrim" data-pptx-role="decoration" x="0" y="0" width="880" height="720" fill="url(#coverScrim)"/>
-
-  <g id="p01-kicker" data-pptx-bounds="72 92 344 34">
-    <g id="p01-kicker-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="72 92 344 34" data-pptx-av-adj="val 24000" fill="#111A2B" stroke="#E2A84B" stroke-width="1.2">
-      <path d="M 72 92 L 407.84 92 L 416 100.16 L 416 126 L 72 126 Z"/>
+  <rect width="1280" height="720" fill="#070C14" />
+  <image href="../images/hero_qec_chandelier.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" id="background-1" data-pptx-role="background" />
+  <rect x="0" y="0" width="880" height="720" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
+  <g id="p01-reticle-chrome" data-pptx-role="decoration" data-pptx-bounds="48 48 1184 48.75">
+    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="48 48 34 34" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 12000" fill="#E5A93C" stroke="none" fill-opacity="0.85">
+      <path d="M 48 48 L 82 48 L 77.92 52.08 L 52.08 52.08 L 52.08 77.92 L 48 82 Z" />
     </g>
-    <text x="88" y="114" font-family="Consolas, monospace" font-size="13" font-weight="bold" fill="#E2A84B" letter-spacing="1.2">QUANTUM COMPUTING · FAULT TOLERANCE</text>
+    <g id="preset-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="halfFrame" data-pptx-frame="1198 48 34 34" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 12000" fill="#38D4E8" stroke="none" fill-opacity="0.55" transform="rotate(90 1215 65)">
+      <path d="M 1198 48 L 1232 48 L 1227.92 52.08 L 1202.08 52.08 L 1202.08 77.92 L 1198 82 Z" />
+    </g>
+    <line x1="68" y1="96" x2="224" y2="96" fill="none" stroke="#E5A93C" stroke-width="1.5" stroke-opacity="0.65" />
   </g>
-
-  <g id="p01-title-block" data-pptx-bounds="72 152 630 278">
-    <text x="72" y="216" font-size="52" font-weight="bold" fill="#F1F5F9" filter="url(#coverTitleGlow)">Quantum Error
-      <tspan x="72" dy="60">Correction</tspan>
-    </text>
-    <text x="72" y="328" font-size="25" font-weight="bold" fill="#E2A84B">From Physical Qubits to Fault-Tolerant Computing</text>
-    <text x="72" y="372" font-size="17" fill="#CBD5E1">Closing the nine-order-of-magnitude reliability chasm through planar
-      <tspan x="72" dy="25">surface codes, sub-microsecond decoders, and high-rate qLDPC architectures.</tspan>
-    </text>
+  <g id="p01-eyebrow" data-pptx-bounds="68 56 442.6 22">
+    <use data-icon="tabler-outline/atom" x="68" y="56" size="22" fill="#E5A93C" stroke-width="2" />
+    <text x="100" y="69.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="2" font-weight="bold" font-style="normal" fill="#E5A93C">QUANTUM COMPUTING · TECHNICAL BRIEFING</text>
   </g>
-
-  <g id="p01-coherence-beacon" data-pptx-bounds="72 452 588 6">
-    <rect x="72" y="452" width="588" height="6" rx="3" fill="url(#coherenceGrad)"/>
+  <g id="p01-hero-title" data-pptx-bounds="68 122 601.59 308.96">
+    <text x="88" y="166.2" font-size="52" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F6FC" data-pptx-reflow-width="670">Quantum Error<tspan x="88" dy="58.24" data-paragraph-join-space="1">Correction</tspan></text>
+    <text x="88" y="278.44" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#38D4E8" data-pptx-reflow-width="660">From Physical Qubits to Fault-Tolerant<tspan x="88" dy="34.72" data-paragraph-join-space="1">Computing</tspan></text>
+    <rect x="68" y="122" width="5" height="193.96" fill="#E5A93C" stroke="none" />
+    <text x="88" y="363.96" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#BBD0E6" data-pptx-reflow-width="615">Bridging the nine-order-of-magnitude reliability chasm through<tspan x="88" dy="30" data-paragraph-join-space="1">stabilizer codes, real-time decoding, and scalable hardware</tspan><tspan x="88" dy="30" data-paragraph-join-space="1">architectures.</tspan></text>
   </g>
-
-  <g id="p01-anchor-gap" data-pptx-bounds="72 484 202 150">
-    <text x="72" y="522" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#2DD4BF">10<tspan baseline-shift="super" font-size="16">−3</tspan> → 10<tspan baseline-shift="super" font-size="16">−12</tspan></text>
-    <text x="72" y="550" font-size="14" font-weight="bold" fill="#F1F5F9">Reliability Chasm</text>
-    <text x="72" y="574" font-size="13.5" fill="#94A3B8">Physical 2Q gate error vs.
-      <tspan x="72" dy="19">utility-scale fault tolerance</tspan>
-      <tspan x="72" dy="19">(9 orders of magnitude)</tspan>
-    </text>
+  <g id="p01-telemetry-band" data-pptx-role="background" data-pptx-bounds="0 534.75 1280 135.25">
+    <rect x="0" y="536" width="1280" height="134" fill="#070C14" stroke="none" fill-opacity="0.88" />
+    <line x1="0" y1="536" x2="1280" y2="536" fill="none" stroke="#2B3F5E" stroke-width="1.2" stroke-opacity="1" />
+    <line x1="68" y1="536" x2="420" y2="536" fill="none" stroke="#E5A93C" stroke-width="2.5" stroke-opacity="1" />
+    <line x1="448" y1="558" x2="448" y2="648" fill="none" stroke="#2B3F5E" stroke-width="1" stroke-opacity="1" />
+    <line x1="848" y1="558" x2="848" y2="648" fill="none" stroke="#2B3F5E" stroke-width="1" stroke-opacity="1" />
   </g>
-
-  <g id="p01-anchor-threshold" data-pptx-bounds="294 484 196 150">
-    <line x1="294" y1="496" x2="294" y2="618" stroke="#23334F" stroke-width="1.2"/>
-    <text x="312" y="522" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#60A5FA">p &lt; p<tspan baseline-shift="sub" font-size="16">th</tspan> ≈ 1%</text>
-    <text x="312" y="550" font-size="14" font-weight="bold" fill="#F1F5F9">Surface-Code Threshold</text>
-    <text x="312" y="574" font-size="13.5" fill="#94A3B8">Circuit-level noise limit
-      <tspan x="312" dy="19">required for exponential</tspan>
-      <tspan x="312" dy="19">error suppression</tspan>
-    </text>
+  <g id="morph-gap-badge" data-pptx-bounds="67.25 559.25 303.9 93.15">
+    <g id="preset-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="68 560 26 26" fill="#F4645F" stroke="#F4645F" stroke-width="1.5" fill-opacity="0.22" stroke-opacity="0.22">
+      <path d="M 68 573 L 74.5 560 L 87.5 560 L 94 573 L 87.5 586 L 74.5 586 Z" />
+    </g>
+    <use data-icon="tabler-outline/alert-circle" x="72" y="564" size="18" fill="#F4645F" stroke-width="2" />
+    <text x="104" y="573.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.5" font-weight="bold" font-style="normal" fill="#F4645F">RELIABILITY CHASM</text>
+    <text x="68" y="615.5" font-size="30" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F6FC"><tspan x="68" dy="0"><tspan fill="#F4645F">10</tspan><tspan baseline-shift="super" font-size="20.4" fill="#F4645F">-3</tspan><tspan> → 10</tspan><tspan baseline-shift="super" font-size="20.4" fill="#34D399">-12</tspan></tspan></text>
+    <text x="68" y="646.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#BBD0E6">Nine-order physical-to-utility error gap</text>
   </g>
-
-  <g id="p01-anchor-lambda" data-pptx-bounds="510 484 218 150">
-    <line x1="510" y1="496" x2="510" y2="618" stroke="#23334F" stroke-width="1.2"/>
-    <text x="528" y="522" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#E2A84B">Λ = 2.14</text>
-    <text x="528" y="550" font-size="14" font-weight="bold" fill="#F1F5F9">Willow Suppression Factor</text>
-    <text x="528" y="574" font-size="13.5" fill="#94A3B8">Logical error halved per
-      <tspan x="528" dy="19">code-distance step (d=3→7,</tspan>
-      <tspan x="528" dy="19">Google Quantum AI, Nature '25)</tspan>
-    </text>
+  <g id="p01-kpi-threshold" data-pptx-bounds="471.25 559.25 341.15 93.15">
+    <g id="preset-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="472 560 26 26" fill="#38D4E8" stroke="#38D4E8" stroke-width="1.5" fill-opacity="0.22" stroke-opacity="0.22">
+      <path d="M 472 573 L 478.5 560 L 491.5 560 L 498 573 L 491.5 586 L 478.5 586 Z" />
+    </g>
+    <use data-icon="tabler-outline/shield-check" x="476" y="564" size="18" fill="#38D4E8" stroke-width="2" />
+    <text x="508" y="573.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.5" font-weight="bold" font-style="normal" fill="#38D4E8">THRESHOLD CONDITION</text>
+    <text x="472" y="615.5" font-size="30" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F6FC"><tspan x="472" dy="0"><tspan>p &lt; p</tspan><tspan baseline-shift="sub" font-size="20.4" fill="#38D4E8">th</tspan><tspan fill="#38D4E8"> ≈ 1%</tspan></tspan></text>
+    <text x="472" y="646.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#BBD0E6">Exponential scaling below circuit threshold</text>
   </g>
-
-  <g id="p01-footer" data-pptx-role="footer" data-pptx-bounds="72 666 1136 28">
-    <text x="72" y="685" font-family="Consolas, monospace" font-size="12" fill="#64748B">TECHNICAL BRIEFING · BENCHMARKS: GOOGLE QUANTUM AI (2023/2025) · HARVARD/QUERA (2024) · IBM QUANTUM (2024) · QUANTINUUM (2024)</text>
+  <g id="p01-kpi-willow" data-pptx-bounds="871.25 559.25 338.72 93.15">
+    <g id="preset-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="872 560 26 26" fill="#34D399" stroke="#34D399" stroke-width="1.5" fill-opacity="0.22" stroke-opacity="0.22">
+      <path d="M 872 573 L 878.5 560 L 891.5 560 L 898 573 L 891.5 586 L 878.5 586 Z" />
+    </g>
+    <use data-icon="tabler-outline/trending-down" x="876" y="564" size="18" fill="#34D399" stroke-width="2" />
+    <text x="908" y="573.9" font-size="14" font-family="Consolas" text-anchor="start" letter-spacing="1.3" font-weight="bold" font-style="normal" fill="#34D399">WILLOW BENCHMARK</text>
+    <text x="872" y="615.5" font-size="30" text-anchor="start" font-weight="bold" font-style="normal" fill="#34D399">Λ = 2.14 ± 0.02</text>
+    <text x="872" y="646.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#BBD0E6">Error halved per +2 surface-code distance</text>
+  </g>
+  <g id="p01-footer" data-pptx-role="footer" data-pptx-bounds="0 670 1280 50">
+    <rect x="0" y="670" width="1280" height="50" fill="#070C14" stroke="none" fill-opacity="0.95" />
+    <text x="68" y="697.05" font-size="13" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B2CE">Published QEC Benchmarks: Google Quantum AI (Nature 2023/2025) · Harvard/QuEra (Nature 2024) · Quantinuum/MS · IBM Quantum (Nature 2024)</text>
+    <text x="1216" y="697.05" font-size="13" font-family="Consolas" text-anchor="end" font-weight="bold" font-style="normal" fill="#E5A93C">01 / 08</text>
   </g>
 </svg>
