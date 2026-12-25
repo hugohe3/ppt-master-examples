@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <defs>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#161B22" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#C82333" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#FAF9F6" />
+  <g id="p06-header" data-pptx-bounds="64 26 997.7 58.8">
+    <rect x="64" y="32" width="48" height="4" fill="#C82333" stroke="none" />
+    <text x="124" y="38.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#C82333">06 // TECHNICAL ROOT-CAUSE MECHANISM</text>
+    <text x="64" y="74.65" font-size="29" text-anchor="start" font-weight="bold" font-style="normal" fill="#161B22">Missing SQL Schema Filter Doubled the File and Tripped FL2's Cap</text>
+  </g>
+  <g id="p06-causal-chain" data-pptx-bounds="63.12 99.92 1153.76 149.76">
+    <g id="node-s1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rect" data-pptx-frame="64 100.8 204 148" fill="#F2F0EA" stroke="#D6D3CA" stroke-width="1.75">
+      <path d="M 64 100.8 L 268 100.8 L 268 248.8 L 64 248.8 Z" />
+    </g>
+    <text x="76" y="129.7" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#616B78">01 · 11:05 UTC</text>
+    <text x="76" y="154.9" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#161B22">Explicit r0 Grant</text>
+    <text x="76" y="181.65" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#47515E" data-pptx-reflow-width="180">ClickHouse ACL<tspan x="76" dy="22.1" data-paragraph-join-space="1">exposed r0 shard</tspan><tspan x="76" dy="22.1" data-paragraph-join-space="1">metadata.</tspan></text>
+    <g id="node-s2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rect" data-pptx-frame="301 100.8 204 148" fill="#F2F0EA" stroke="#D6D3CA" stroke-width="1.75">
+      <path d="M 301 100.8 L 505 100.8 L 505 248.8 L 301 248.8 Z" />
+    </g>
+    <text x="313" y="140.75" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#616B78">02 · SQL QUERY</text>
+    <text x="313" y="165.95" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#161B22">Duplicate Rows</text>
+    <text x="313" y="192.7" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#47515E" data-pptx-reflow-width="180">system.columns read<tspan x="313" dy="22.1" data-paragraph-join-space="1">default + r0 schemas.</tspan></text>
+    <g id="node-s3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rect" data-pptx-frame="538 100.8 204 148" fill="#FDF4E7" stroke="#B45309" stroke-width="1.75">
+      <path d="M 538 100.8 L 742 100.8 L 742 248.8 L 538 248.8 Z" />
+    </g>
+    <text x="550" y="140.75" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#8F4207">03 · BUILDER</text>
+    <text x="550" y="165.95" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#161B22">&gt;2× File Size</text>
+    <text x="550" y="192.7" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#47515E" data-pptx-reflow-width="180">Feature file grew from<tspan x="550" dy="22.1" data-paragraph-join-space="1">~60 to &gt;200 items.</tspan></text>
+    <g id="node-s4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rect" data-pptx-frame="775 100.8 204 148" fill="#FCEEEF" stroke="#C82333" stroke-width="1.75">
+      <path d="M 775 100.8 L 979 100.8 L 979 248.8 L 775 248.8 Z" />
+    </g>
+    <text x="787" y="140.75" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#9E1B28">04 · EDGE LOAD</text>
+    <text x="787" y="165.95" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#9E1B28">200-Cap Breached</text>
+    <text x="787" y="192.7" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#161B22" data-pptx-reflow-width="180">Exceeded hardcoded<tspan x="787" dy="22.1" data-paragraph-join-space="1">preallocation limit.</tspan></text>
+    <g id="node-s5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="1012 100.8 204 148" fill="#141920" stroke="#C82333" stroke-width="1.75">
+      <path d="M 1012 100.8 L 1191.33 100.8 L 1216 125.47 L 1216 248.8 L 1012 248.8 Z" />
+    </g>
+    <text x="1024" y="140.75" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#FF8A96">05 · RUNTIME</text>
+    <text x="1024" y="165.95" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">FL2 Panic 5xx</text>
+    <text x="1024" y="192.7" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6ECF2" data-pptx-reflow-width="180">Unhandled unwrap()<tspan x="1024" dy="22.1" data-paragraph-join-space="1">crashed workers.</tspan></text>
+    <g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="268 174.8 33 0" data-pptx-start-shape-id="node-s1" data-pptx-start-site="3" data-pptx-end-shape-id="node-s2" data-pptx-end-site="1" fill="none" stroke="#161B22" stroke-width="2">
+      <path d="M 268 174.8 L 301 174.8" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="505 174.8 33 0" data-pptx-start-shape-id="node-s2" data-pptx-start-site="3" data-pptx-end-shape-id="node-s3" data-pptx-end-site="1" fill="none" stroke="#161B22" stroke-width="2">
+      <path d="M 505 174.8 L 538 174.8" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="742 174.8 33 0" data-pptx-start-shape-id="node-s3" data-pptx-start-site="3" data-pptx-end-shape-id="node-s4" data-pptx-end-site="1" fill="none" stroke="#C82333" stroke-width="2">
+      <path d="M 742 174.8 L 775 174.8" marker-end="url(#marker-2)" />
+    </g>
+    <g id="connector-4" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="979 174.8 33 0" data-pptx-start-shape-id="node-s4" data-pptx-start-site="3" data-pptx-end-shape-id="node-s5" data-pptx-end-site="2" fill="none" stroke="#C82333" stroke-width="2">
+      <path d="M 979 174.8 L 1012 174.8" marker-end="url(#marker-2)" />
+    </g>
+  </g>
+  <g id="p06-sql-forensics" data-pptx-bounds="64 272.8 576 359">
+    <rect x="64" y="272.8" width="576" height="359" fill="#141920" stroke="none" />
+    <rect x="64" y="272.8" width="576" height="4" fill="#C82333" stroke="none" />
+    <use data-icon="tabler-outline/database" x="84" y="290.8" size="20" fill="#A6B2C0" stroke-width="2" />
+    <text x="112" y="304.7" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#A6B2C0">VERBATIM CLICKHOUSE QUERY · BOT MANAGEMENT</text>
+    <text x="86" y="340.9" font-size="18" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve" fill="#FFFFFF">SELECT<tspan x="86" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">  name,</tspan><tspan x="86" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">  type</tspan><tspan x="86" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">FROM system.columns</tspan><tspan x="86" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">WHERE table = 'http_requests_features'</tspan><tspan x="86" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">order by name;</tspan></text>
+    <text x="86" y="505.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#FF8A96">Missing predicate: AND database = 'default'</text>
+    <line x1="86" y1="525.4" x2="618" y2="525.4" fill="none" stroke="#2E3846" stroke-width="1" stroke-opacity="1" />
+    <text x="86" y="552.7" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6ECF2" data-pptx-reflow-width="532">Why 11:05 changed grants: explicit r0 access let distributed<tspan x="86" dy="24.84" data-paragraph-join-space="1">subqueries run under initial user accounts with fine-grained</tspan><tspan x="86" dy="24.84" data-paragraph-join-space="1">limits.</tspan></text>
+  </g>
+  <g id="p06-rust-panic" data-pptx-bounds="667.5 272.8 549 385.25">
+    <rect x="668" y="272.8" width="548" height="120" fill="#141920" stroke="none" />
+    <rect x="668" y="272.8" width="5" height="120" fill="#C82333" stroke="none" />
+    <use data-icon="tabler-outline/terminal-2" x="690" y="290.8" size="20" fill="#FF8A96" stroke-width="2" />
+    <text x="718" y="304.7" font-size="14" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#FF8A96">VERBATIM FL2 RUST PANIC · UNHANDLED ERR</text>
+    <text x="692" y="338.9" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#FFFFFF">thread fl2_worker_thread panicked:<tspan x="692" dy="26.1" data-paragraph-soft-break="0" data-paragraph-line-break="1">called Result::unwrap() on an Err value</tspan></text>
+    <line x1="668" y1="418.8" x2="1216" y2="418.8" fill="none" stroke="#D6D3CA" stroke-width="1" stroke-opacity="1" />
+    <text x="668" y="447.55" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#C82333">MECHANISM TAKEAWAY // HARD CAP WITHOUT FALLBACK</text>
+    <text x="668" y="480.95" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#161B22" data-pptx-reflow-width="548">Bot Management preallocated memory for a fixed<tspan x="668" dy="27.55" data-paragraph-join-space="1">200-feature limit—over 3× the ~60 active features—without</tspan><tspan x="668" dy="27.55" data-paragraph-join-space="1">validating row uniqueness or rejecting oversized files</tspan><tspan x="668" dy="27.55" data-paragraph-join-space="1">gracefully.</tspan></text>
+    <text x="668" y="599.55" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#47515E" data-pptx-reflow-width="548">When duplicate r0 rows pushed the count past 200, FL2's Rust<tspan x="668" dy="26.1" data-paragraph-join-space="1">worker panicked directly via Result::unwrap(), turning an internal</tspan><tspan x="668" dy="26.1" data-paragraph-join-space="1">metadata query into global 5xx failures.</tspan></text>
+  </g>
+  <line x1="64" y1="676" x2="1216" y2="676" fill="none" stroke="#D6D3CA" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p06-footer" data-pptx-role="footer" data-pptx-bounds="64 686 1152 15.6" fill="#616B78" font-size="13" font-style="normal">
+    <text x="64" y="697.05" text-anchor="start" font-weight="normal">Source: Cloudflare postmortem (18 Nov 2025). SQL query and Rust panic text quoted verbatim from published engineering record.</text>
+    <text x="1216" y="697.05" font-family="Consolas" text-anchor="end" font-weight="bold">06 / 12</text>
+  </g>
+</svg>

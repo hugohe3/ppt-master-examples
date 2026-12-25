@@ -3529,6 +3529,102 @@
       ]
     },
     {
+      "id": "ppt169_cloudflare_outage_postmortem",
+      "title": "Cloudflare Outage Postmortem, 18 November 2025",
+      "description": "Cloudflare 2025 年 11 月 18 日全球故障瑞士极简英文复盘 12 页（PPT Master v8.2.0 Guided Mode 全面升级；零 AI 生图，100% 纯原生矢量、图表与表格）— 严格取材于 Matthew Prince（2025-11-18）与 John Graham-Cumming（2019-07-02）官方原刊复盘，完整还原 5h 38m（11:28–17:06 UTC）9 个官方时间点、6 大受损产品面（4 Critical / 2 Degraded）与次生延迟效应、FL2 Rust unwrap() 响亮 5xx vs FL1 静默 bot_score=0 分裂架构、ClickHouse 5 分钟分片振荡（明注 Scenario / Schematic Data）与三大假攻击干扰、原文 SQL 与 Rust panic 机制、真实布尔镂空四层瑞士奶酪无责系统模型、2019 vs 2025 跨事故对比（11.5× 诊断与 6.7× 主修复落差）、3 项有效防护控制、4×6 整改问责矩阵（12/12 治理格显式保留 NO DATA）及 5 项未决审计问题；彻底消除旧版 18 处空底卡片与小字堆砌，全册 12/12 零错零警告（正文 p50 = 13.5 pt），含 4 组精校原生 Excel 图表（≤0.009 px）、2 组原生语义表、24 枚预设与连接器、P01→P02 确定性 Morph、3 条原生可点击官方链接、全 12 页英文讲稿及双版 0 告警 PPTX",
+      "icon": "🟠",
+      "color": "#B4342C",
+      "style": "business",
+      "styleName": "Swiss-Minimal Blameless Postmortem",
+      "desc": "A twelve-page English Swiss-minimal blameless engineering postmortem of the 18 November 2025 Cloudflare global outage — upgraded on PPT Master v8.2.0 Guided Mode with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). Grounded strictly in Cloudflare's 18 Nov 2025 and 2 Jul 2019 primary accounts, covering all 9 published UTC timestamps across the 5h 38m outage window, all 6 product surfaces (4 Critical, 2 Degraded) plus observability CPU latency, FL2 loud Rust unwrap() HTTP 5xx panics vs. FL1 silent bot_score=0 drops, the 5-minute ClickHouse shard rollout oscillation (explicitly marked Scenario / Schematic Data) and 3 false-attack anomalies, verbatim SQL & panic code, a true boolean-subtracted 4-layer Swiss-Cheese failure stack, the 2019 vs. 2025 systemic blast-radius comparison, 3 protective controls, 4 corrective commitments explicitly preserving 12/12 NO DATA governance cells, and 5 open audit questions with 3 live clickable primary-source links. Eliminates all legacy card clutter and top-heavy whitespace, achieving 12/12 zero-error/zero-warning quality (body p50 = 13.5 pt) with 4 verified native Excel charts (≤ 0.009 px drift), 2 native semantic tables, 24 Office preset shapes & connectors, P01→P02 Morph, 12-page English presenter notes, and zero-warning dual PPTX exports.",
+      "tags": [
+        "Incident Review",
+        "English",
+        "SRE",
+        "Antigravity",
+        "Gemini 4 Neon",
+        "Default Route",
+        "Source Document",
+        "Pure Vector & Data",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
+      "generatedAt": "2026-12-25",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem.pptx",
+      "pptxNative": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem_native_charts_tables.pptx",
+      "sourceUrl": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "sourceTitle": "Cloudflare Outage on November 18, 2025",
+      "sourceTitleZh": "Cloudflare 2025 年 11 月 18 日故障官方复盘",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Cover · Cloudflare Incident Dossier",
+          "desc": "Swiss-minimal charcoal dossier spine and headline 18 Nov 2025 verdict (3m detect / 3h 02m core fix / 5h 38m restore)"
+        },
+        {
+          "file": "02_verdict_and_milestones.svg",
+          "title": "Executive Verdict & Elapsed Milestones",
+          "desc": "58× diagnosis-to-detection gap paired with native horizontal milestone chart from 11:28 UTC"
+        },
+        {
+          "file": "03_product_impact.svg",
+          "title": "Impact by Product Surface",
+          "desc": "Six affected surfaces (4 Critical, 2 Degraded) in native semantic table plus secondary observability CPU latency"
+        },
+        {
+          "file": "04_dual_proxy_asymmetry.svg",
+          "title": "Dual-Proxy Architecture Asymmetry",
+          "desc": "FL2 loud unwrap() HTTP 5xx panics vs. FL1 silent bot_score=0 drops and the unaffected bypass lifeline"
+        },
+        {
+          "file": "05_oscillation_and_false_attack.svg",
+          "title": "5-Min Oscillation & False Attack Clues",
+          "desc": "Schematic 5-minute ClickHouse shard oscillation area chart (Scenario data) and 3 misleading attack anomalies"
+        },
+        {
+          "file": "06_technical_root_cause.svg",
+          "title": "Technical Root-Cause Mechanism",
+          "desc": "5-stage causal chain with verbatim ClickHouse SQL query (missing database filter) and Rust worker panic"
+        },
+        {
+          "file": "07_blameless_swiss_cheese.svg",
+          "title": "Blameless Swiss-Cheese Systems Stack",
+          "desc": "True boolean-subtracted 4-layer failure alignment across 2 code assumptions and 2 operational gaps"
+        },
+        {
+          "file": "08_timeline_and_phases.svg",
+          "title": "Master Chronology & 338-Min Breakdown",
+          "desc": "All 9 published UTC milestones paired with native column chart accounting for every outage minute"
+        },
+        {
+          "file": "09_comparison_2019_vs_2025.svg",
+          "title": "Systemic Comparison: 2019 vs. 2025",
+          "desc": "Native grouped column comparing 2 Jul 2019 vs. 18 Nov 2025 (11.5× diagnosis, 6.7× main fix without kill switch)"
+        },
+        {
+          "file": "10_protective_controls.svg",
+          "title": "Three Protective Controls That Held",
+          "desc": "3-min synthetic alerting, 13:05 pre-diagnosis bypass, and FL1 non-5xx graceful degradation"
+        },
+        {
+          "file": "11_remediation_governance.svg",
+          "title": "Remediation Commitments & Governance",
+          "desc": "Native 4×6 corrective-action accountability matrix preserving 12/12 explicit NO DATA governance cells"
+        },
+        {
+          "file": "12_open_audit_and_imperatives.svg",
+          "title": "Open Audit Trail & Engineering Imperatives",
+          "desc": "Five unsettled audit questions paired with 3 closing imperatives and 3 live clickable primary-source links"
+        }
+      ],
+      "designSpec": "examples/ppt169_cloudflare_outage_postmortem/design_spec.md"
+    },
+    {
       "id": "ppt169_ds_01_dunhuang_art",
       "title": "敦煌色谱 · 莫高窟壁画与千年修复",
       "description": "从有洞窟编号的壁画局部看用色与构图，再用实窟预约和数字展馆的对照图讨论保护与开放。全稿含四张可编辑 Excel 图表和一张表格。",
@@ -7788,102 +7884,6 @@
       "benchmarkCase": "pritzker_2026",
       "benchmarkRoute": "default",
       "designSpec": "benchmarks/ppt169_pritzker_2026_masters/design_spec.md"
-    },
-    {
-      "id": "ppt169_cloudflare_outage_postmortem",
-      "title": "Cloudflare Outage Postmortem, 18 November 2025",
-      "description": "Cloudflare 2025 年 11 月 18 日全球故障英文复盘 12 页（Agent：Antigravity，Gemini 4 Neon XHigh；默认三阶段流程；零 AI 生图，100% 纯原生矢量、图表与全谱系原生动效）— 严格取材于 Cloudflare 官方博客两份原刊复盘（2025-11-18 与 2019-07-02 对照记录），完整还原 5h 38m（11:28–17:06 UTC）故障时间窗、6 大受损产品面（4 Critical + 2 Degraded）、FL2 Rust 代理显式 panic 与 FL1 静默 bot_score=0 双代分裂、ClickHouse 5 分钟分片轮询震荡伪装 DDoS 陷阱、3 分钟检测 vs 2h 53m 诊断落差、缺失 database=\"default\" 条件引发的 200 上限击穿机制、四重瑞士奶酪防御失效、2019 vs 2025 系统性复现对比，以及 4 项公开发布但显式标明 NO DATA 的整改责任追踪与 5 项未决开放问题；忠实延续并拔高原版瑞士极简无责事故档案美学（纯白纸面 × 首尾呼应 104px 深炭灰左侧建筑书脊 × 四态严重度色条 × 0–2px 锐利直角结构框，零暗黑看板味，Arial + Consolas），含 4 组 0.0 px 精校原生 PowerPoint 图表、2 组原生语义表、18 枚 Office 预设形状、38 处矢量与真实品牌图标、3 处原始出处超链接，以及全谱系原生动效（8 种页面转场、6 对确定性 Morph、8 种入场、5 类强调、3 条零碰撞因果路径、2 处状态退场替换、1 处暗退与 P07 三组点击触发器揭晓真相）、全 12 页英文讲稿及双版 PPTX",
-      "icon": "🟠",
-      "color": "#B4342C",
-      "style": "business",
-      "styleName": "Swiss-Minimal Blameless Postmortem",
-      "desc": "A twelve-page English forensic incident postmortem of the 18 November 2025 Cloudflare global edge outage, grounded strictly in Matthew Prince's published postmortem (18 Nov 2025) and John Graham-Cumming's 2 July 2019 comparison record — authored by Agent: Antigravity (Gemini 4 Neon XHigh) on the Default 3-stage route with zero AI image generation (100% pure native DrawingML vectors, charts, and tables). It reconstructs the 5h 38m (11:28–17:06 UTC) impact window, all 6 affected product surfaces (4 Critical, 2 Degraded), the FL2 Rust unwrap() panic versus FL1 silent bot_score=0 dual-proxy split, the 5-minute ClickHouse shard rollout oscillation that mimicked a DDoS attack, the 3-minute detection versus 2h 53m diagnosis gap, the missing SQL database predicate that doubled the ML feature file past its hardcoded 200-item preallocation cap, four-layer Swiss-Cheese defense alignment, a 2019 versus 2025 systemic blast-radius comparison, three controls that held alongside four corrective actions explicitly marking Owner/Due Date/Verification as NO DATA, and five open questions with live primary-source hyperlinks. Elevates the authentic bright Swiss-Minimal Blameless Postmortem visual system (crisp white paper field, 104 px deep charcoal-slate architectural left spine bookending Cover and Closing, disciplined four-state severity bars, sharp flat structural frames, zero dark-dashboard clutter, Arial + Consolas), featuring 4 native PowerPoint charts verified at 0.0 px error, 2 native semantic tables, 18 Office preset shapes, 38 synced icons, full-spectrum native PowerPoint animations (8 transitions, 6 deterministic Morph pairs, 8 entrances, 5 emphasis families, 3 zero-collision causal path_right flows, 2 exit-replacement state transitions, 1 contrast dim, and 3 interactive trigger_shape click-to-reveal forensic panels), English speaker notes, and dual standard and native-chart/table PPTX exports.",
-      "tags": [
-        "Incident Review",
-        "English",
-        "SRE",
-        "Antigravity",
-        "Gemini 4 Neon",
-        "Default Route",
-        "Source Document",
-        "Pure Vector & Data",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Full Motion"
-      ],
-      "isNew": true,
-      "folder": "ppt169_cloudflare_outage_postmortem/svg_final",
-      "generatedAt": "2026-12-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem.pptx",
-      "pptxNative": "examples/ppt169_cloudflare_outage_postmortem/exports/ppt169_cloudflare_outage_postmortem_native_charts_tables.pptx",
-      "sourceUrl": "https://blog.cloudflare.com/18-november-2025-outage/",
-      "sourceTitle": "Cloudflare Outage on November 18, 2025",
-      "sourceTitleZh": "Cloudflare 2025 年 11 月 18 日故障官方复盘",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "Cloudflare Outage Postmortem · 18 Nov 2025 (11:28–17:06 UTC, 5h 38m, verbatim non-attack verdict)"
-        },
-        {
-          "file": "02_incident_summary.svg",
-          "title": "incident summary",
-          "desc": "One doubled feature file breached a 200-limit for 5h 38m (4-chevron causal chain + elapsed milestones bar chart)"
-        },
-        {
-          "file": "03_impact_by_surface.svg",
-          "title": "impact by surface",
-          "desc": "Six surfaces: 4 failed, 2 degraded (native semantic impact matrix + secondary observability CPU latency effect)"
-        },
-        {
-          "file": "04_dual_proxy_split.svg",
-          "title": "dual proxy split",
-          "desc": "One bad file split customers into loud FL2 HTTP 5xx panics and silent FL1 bot_score=0 false positives"
-        },
-        {
-          "file": "05_five_minute_oscillation.svg",
-          "title": "five-minute oscillation",
-          "desc": "A 5-minute ClickHouse shard rollout mimicked a live attack (explicitly tagged schematic oscillation chart)"
-        },
-        {
-          "file": "06_forensic_timeline.svg",
-          "title": "forensic timeline",
-          "desc": "Chronology: 97 min wrong-layer triage, 6 min global fix (all 9 published UTC timestamps across two acts)"
-        },
-        {
-          "file": "07_detection_vs_diagnosis.svg",
-          "title": "detection vs diagnosis",
-          "desc": "3 min to detect, 2h 53m to diagnose: 338-min phase breakdown chart + 3 interactive click-to-reveal symptom truths"
-        },
-        {
-          "file": "08_root_cause_mechanism.svg",
-          "title": "root cause mechanism",
-          "desc": "Missing SQL database filter doubled features past the hardcoded 200-item cap into an unhandled Rust panic"
-        },
-        {
-          "file": "09_contributing_factors.svg",
-          "title": "contributing factors",
-          "desc": "Four defenses failed together: Swiss-Cheese alignment across 2 code assumptions and 2 process gaps"
-        },
-        {
-          "file": "10_systemic_2019_vs_2025.svg",
-          "title": "systemic 2019 vs 2025",
-          "desc": "2019 vs 2025: same unstaged global push mechanism, 6 years on (11.5x diagnosis, 6.7x main fix without kill switch)"
-        },
-        {
-          "file": "11_controls_and_actions.svg",
-          "title": "controls and actions",
-          "desc": "3 controls held; 4 published corrective actions lack owners, due dates, and verification (explicit NO DATA audit)"
-        },
-        {
-          "file": "12_open_questions_sources.svg",
-          "title": "open questions & sources",
-          "desc": "Five questions stay open — every figure traces to clickable primary Cloudflare records"
-        }
-      ],
-      "designSpec": "examples/ppt169_cloudflare_outage_postmortem/design_spec.md"
     },
     {
       "id": "ppt169_apple_fy2025_review",
