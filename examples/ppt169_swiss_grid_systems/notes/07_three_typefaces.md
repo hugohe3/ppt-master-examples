@@ -1,0 +1,1 @@
+理解瑞士风格，绕不开书写它的三款决定性无衬线字体。一八九六年柏林 Berthold 铸字行推出的 Akzidenz-Grotesk 比 Helvetica 早了整整六十一年，是瑞士学派早期的首选支柱，奠定了冷峻克制的无衬线美学基调。到了一九五七年，Max Miedinger 与 Eduard Hoffmann 合作推出原名 Neue Haas Grotesk 的 Helvetica，命名源自瑞士的拉丁文 Helvetia，凭借高度中性与易读性成为二十世纪传播最广的字体。同年，Adrian Frutiger 设计了 Univers，首创从三十九到八十三共二十一个字重的二维数字坐标编号体系，将字体家族、字重与宽度彻底工程化，开启了现代字体家族系统的先河。
