@@ -3,208 +3,452 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.5
+      "duration": 0.45
     },
     "animation": {
-      "effect": "none",
-      "trigger": "after-previous",
-      "duration": 0.45
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous",
+      "stagger": 0.2
     }
   },
   "slides": {
     "01_cover": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.5
+      },
       "groups": {
-        "lunar-beacon": {
-          "effect": "entrance_zoom",
-          "order": 1,
-          "duration": 0.65
-        },
-        "p01-star-left": {
+        "cover-hero-photo": {
           "effect": "entrance_fade",
-          "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.2,
-          "duration": 0.4
+          "order": 1,
+          "duration": 0.55,
+          "delay": 0.0
         },
-        "p01-star-right": {
+        "morph-moon-beacon": {
+          "effect": "entrance_zoom",
+          "effect_options": { "direction": "in_slightly" },
+          "order": 2,
+          "duration": 0.5,
+          "delay": 0.15
+        },
+        "cover-kicker": {
           "effect": "entrance_fade",
           "order": 3,
-          "trigger": "with-previous",
-          "delay": 0.2,
-          "duration": 0.4
+          "duration": 0.45,
+          "delay": 0.15
         },
-        "cover-date-pill": {
-          "effect": "entrance_fade",
+        "cover-headline": {
+          "effect": "entrance_rise_up",
           "order": 4,
-          "delay": 0.1,
-          "duration": 0.45
+          "duration": 0.55,
+          "delay": 0.25
+        },
+        "cover-teaser-label": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.4,
+          "delay": 0.55
+        },
+        "cover-teaser-1": {
+          "effect": "entrance_rise_up",
+          "order": 6,
+          "duration": 0.45,
+          "delay": 0.7
+        },
+        "cover-teaser-2": {
+          "effect": "entrance_rise_up",
+          "order": 7,
+          "duration": 0.45,
+          "delay": 0.95
+        },
+        "cover-teaser-3": {
+          "effect": "entrance_rise_up",
+          "order": 8,
+          "duration": 0.45,
+          "delay": 1.2
         }
       }
     },
-    "02_statement": {
+    "02_key_moment": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.9
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
       },
       "morph": {
         "from": "01_cover",
         "pairs": {
-          "lunar-beacon": {
-            "from": "lunar-beacon",
-            "to": "lunar-beacon"
+          "moon-beacon": {
+            "from": "morph-moon-beacon",
+            "to": "morph-moon-beacon"
           }
         }
       },
       "groups": {
-        "date-timeline": {
+        "p02-header": {
           "effect": "entrance_fade",
           "order": 1,
-          "delay": 0.15,
-          "duration": 0.55
-        }
-      }
-    },
-    "03_phase_cycle": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
+          "duration": 0.45,
+          "delay": 0.0
         },
-        "duration": 0.9
-      },
-      "morph": {
-        "from": "02_statement",
-        "pairs": {
-          "lunar-beacon": {
-            "from": "lunar-beacon",
-            "to": "lunar-beacon"
-          }
-        }
-      },
-      "groups": {
-        "phases-waxing": {
+        "morph-orbit-ring": {
           "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "phases-full": {
-          "effect": "entrance_zoom",
           "order": 2,
-          "duration": 0.5
+          "duration": 0.5,
+          "delay": 0.15
         },
-        "phases-waning": {
-          "effect": "entrance_fade",
+        "p02-orbit-core": {
+          "effect": "entrance_zoom",
+          "effect_options": { "direction": "in_slightly" },
           "order": 3,
-          "duration": 0.45
+          "duration": 0.55,
+          "delay": 0.25
+        },
+        "p02-moon-phases": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.6,
+          "delay": 0.5
+        },
+        "p02-date-comparison": {
+          "effect": "entrance_rise_up",
+          "order": 5,
+          "duration": 0.5,
+          "delay": 0.8
         }
       }
     },
-    "04_fifteen_vs_seventeen": {
+    "03_elliptical_orbit": {
       "transition": {
         "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
+        "effect_options": { "morph_by": "object" },
         "duration": 0.85
       },
       "morph": {
-        "from": "03_phase_cycle",
+        "from": "02_key_moment",
         "pairs": {
-          "lunar-beacon": {
-            "from": "lunar-beacon",
-            "to": "lunar-beacon"
+          "orbit-ring": {
+            "from": "morph-orbit-ring",
+            "to": "morph-orbit-ring"
           }
         }
       },
       "groups": {
-        "midautumn-three-nights-table": {
+        "p03-header": {
           "effect": "entrance_fade",
           "order": 1,
-          "delay": 0.1,
-          "duration": 0.5
-        }
-      }
-    },
-    "05_why_late": {
-      "groups": {
-        "decade-fullmoon-chart": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.15,
-          "duration": 0.55
-        }
-      }
-    },
-    "06_moonrise": {
-      "groups": {
-        "moonrise-time-card": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
+          "duration": 0.45,
+          "delay": 0.0
         },
-        "moonrise-dir-card": {
+        "p03-orbit-backdrop": {
           "effect": "entrance_fade",
           "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.12,
-          "duration": 0.4
+          "duration": 0.45,
+          "delay": 0.05
         },
-        "moonrise-saturn-card": {
-          "effect": "entrance_fade",
+        "p03-sunlight": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
           "order": 3,
-          "duration": 0.4
+          "duration": 0.5,
+          "delay": 0.2
         },
-        "moonrise-detail-card": {
+        "p03-orbit-bodies": {
           "effect": "entrance_fade",
           "order": 4,
-          "trigger": "with-previous",
-          "delay": 0.12,
-          "duration": 0.4
+          "duration": 0.55,
+          "delay": 0.4
+        },
+        "p03-metrics-label": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.4,
+          "delay": 0.65
+        },
+        "morph-seventeenth-badge": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "duration": 0.45,
+          "delay": 0.7
+        },
+        "p03-card-1": {
+          "effect": "entrance_rise_up",
+          "order": 7,
+          "duration": 0.45,
+          "delay": 0.85
+        },
+        "p03-card-2": {
+          "effect": "entrance_rise_up",
+          "order": 8,
+          "duration": 0.45,
+          "delay": 1.1
+        },
+        "p03-card-3": {
+          "effect": "entrance_rise_up",
+          "order": 9,
+          "duration": 0.45,
+          "delay": 1.35
         }
       }
     },
-    "07_supermoon": {
+    "04_three_nights_table": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "03_elliptical_orbit",
+        "pairs": {
+          "seventeenth-badge": {
+            "from": "morph-seventeenth-badge",
+            "to": "morph-seventeenth-badge"
+          }
+        }
+      },
       "groups": {
-        "supermoon-kicker": {
+        "p04-header": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.4
+          "duration": 0.45,
+          "delay": 0.0
         },
-        "supermoon-metrics": {
+        "morph-decade-badge": {
           "effect": "entrance_fade",
           "order": 2,
-          "duration": 0.45
+          "duration": 0.45,
+          "delay": 0.2
         },
-        "supermoon-2026-dates": {
+        "three-nights-comparison": {
           "effect": "entrance_fade",
           "order": 3,
-          "duration": 0.45
+          "duration": 0.55,
+          "delay": 0.35
+        },
+        "p04-takeaway-naked-eye": {
+          "effect": "entrance_rise_up",
+          "order": 4,
+          "duration": 0.5,
+          "delay": 0.7
+        },
+        "p04-takeaway-three-nights": {
+          "effect": "entrance_rise_up",
+          "order": 5,
+          "duration": 0.5,
+          "delay": 0.95
         }
       }
     },
-    "08_ending": {
+    "05_rarity_chart": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "04_three_nights_table",
+        "pairs": {
+          "decade-badge": {
+            "from": "morph-decade-badge",
+            "to": "morph-decade-badge"
+          }
+        }
+      },
       "groups": {
-        "ending-osmanthus": {
+        "p05-header": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.65
+          "duration": 0.45,
+          "delay": 0.0
         },
-        "p08-star-left": {
-          "effect": "entrance_fade",
+        "decade-midautumn-counts": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "up" },
           "order": 2,
-          "trigger": "with-previous",
-          "delay": 0.18,
-          "duration": 0.4
+          "duration": 0.6,
+          "delay": 0.2
         },
-        "p08-star-right": {
+        "p05-chart-callout": {
           "effect": "entrance_fade",
           "order": 3,
-          "trigger": "with-previous",
-          "delay": 0.18,
-          "duration": 0.4
+          "duration": 0.45,
+          "delay": 0.55
+        },
+        "p05-century-kpis": {
+          "effect": "entrance_rise_up",
+          "order": 4,
+          "duration": 0.5,
+          "delay": 0.8
+        },
+        "p05-rarity-timeline": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 5,
+          "duration": 0.55,
+          "delay": 1.05
+        }
+      }
+    },
+    "06_watch_guide": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.5
+      },
+      "groups": {
+        "p06-moonrise-scene": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.55,
+          "delay": 0.0
+        },
+        "p06-header": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.45,
+          "delay": 0.1
+        },
+        "p06-sky-annotations": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.5,
+          "delay": 0.4
+        },
+        "p06-guide-1": {
+          "effect": "entrance_rise_up",
+          "order": 4,
+          "duration": 0.45,
+          "delay": 0.65
+        },
+        "p06-guide-2": {
+          "effect": "entrance_rise_up",
+          "order": 5,
+          "duration": 0.45,
+          "delay": 0.9
+        },
+        "p06-guide-3": {
+          "effect": "entrance_rise_up",
+          "order": 6,
+          "duration": 0.45,
+          "delay": 1.15
+        }
+      }
+    },
+    "07_not_supermoon": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.5
+      },
+      "groups": {
+        "p07-header": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45,
+          "delay": 0.0
+        },
+        "p07-verdict": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.5,
+          "delay": 0.15
+        },
+        "p07-scale-compare": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.5,
+          "delay": 0.35
+        },
+        "morph-final-moon": {
+          "effect": "entrance_zoom",
+          "effect_options": { "direction": "in_slightly" },
+          "order": 4,
+          "duration": 0.55,
+          "delay": 0.45
+        },
+        "p07-perigee-gauge": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.5,
+          "delay": 0.65
+        },
+        "p07-schedule-label": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "duration": 0.4,
+          "delay": 0.85
+        },
+        "p07-date-1": {
+          "effect": "entrance_rise_up",
+          "order": 7,
+          "duration": 0.45,
+          "delay": 0.95
+        },
+        "p07-date-2": {
+          "effect": "entrance_rise_up",
+          "order": 8,
+          "duration": 0.45,
+          "delay": 1.2
+        },
+        "p07-date-3": {
+          "effect": "entrance_rise_up",
+          "order": 9,
+          "duration": 0.45,
+          "delay": 1.45
+        }
+      }
+    },
+    "08_closing": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "07_not_supermoon",
+        "pairs": {
+          "final-moon": {
+            "from": "morph-final-moon",
+            "to": "morph-final-moon"
+          }
+        }
+      },
+      "groups": {
+        "p08-osmanthus": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.6,
+          "delay": 0.2
+        },
+        "p08-closing-headline": {
+          "effect": "entrance_rise_up",
+          "order": 2,
+          "duration": 0.55,
+          "delay": 0.3
+        },
+        "p08-checklist-1": {
+          "effect": "entrance_rise_up",
+          "order": 3,
+          "duration": 0.45,
+          "delay": 0.6
+        },
+        "p08-checklist-2": {
+          "effect": "entrance_rise_up",
+          "order": 4,
+          "duration": 0.45,
+          "delay": 0.85
+        },
+        "p08-checklist-3": {
+          "effect": "entrance_rise_up",
+          "order": 5,
+          "duration": 0.45,
+          "delay": 1.1
+        },
+        "p08-attribution-panel": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "duration": 0.45,
+          "delay": 1.35
         }
       }
     }
