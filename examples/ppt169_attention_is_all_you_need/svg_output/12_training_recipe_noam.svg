@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#D4DFEC" stroke-width="0.5" stroke-opacity="0.35" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F9FC" />
+  <g id="blueprint-grid-backdrop" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+    <rect x="20" y="18" width="1240" height="684" fill="none" stroke="#C9D6E5" stroke-width="1" />
+  </g>
+  <g id="p12-header" data-pptx-bounds="55.4 38 1169.2 72.6">
+    <text x="56" y="50.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#854D0E">PART 04 · TRAINING, ABLATIONS &amp; LEGACY</text>
+    <text x="56" y="92.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">Training Recipe &amp; Noam Learning-Rate Schedule</text>
+    <line x1="56" y1="110" x2="1224" y2="110" fill="none" stroke="#C9D6E5" stroke-width="1.2" stroke-opacity="1" />
+  </g>
+  <g id="p12-eq-backing" data-pptx-bounds="55.4 125.4 687.2 119.2">
+    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="56 126 686 118" data-pptx-av-adj="val 6000" fill="#102845" stroke="#102845" stroke-width="1.2">
+      <path d="M 56 126 L 734.92 126 L 742 133.08 L 742 244 L 56 244 Z" />
+    </g>
+    <rect x="56" y="126" width="7" height="118" fill="#E8A838" stroke="none" />
+    <text x="78" y="150.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#E8A838">EQ. 3 · NOAM LEARNING-RATE SCHEDULE (warmup = 4,000)</text>
+  </g>
+  <g data-pptx-replace-with="formula" data-pptx-bounds="78 158 646 74" data-pptx-x="78" data-pptx-y="158" data-pptx-width="646" data-pptx-height="74" id="p12-noam-eq">
+    <metadata type="application/json">{"latex":"\\mathrm{lrate} = d_{\\mathrm{model}}^{-0.5} \\cdot \\min\\!\\left(\\mathrm{step}^{-0.5},\\; \\mathrm{step} \\cdot \\mathrm{warmup}^{-1.5}\\right)","display":"block","font_size":21,"color":"#FFFFFF","align":"center"}</metadata>
+    <text x="401" y="200.25" font-size="21" text-anchor="middle" fill="#FFFFFF">lrate = d_model⁻⁰·⁵ · min(step⁻⁰·⁵, step · warmup⁻¹·⁵)</text>
+  </g>
+  <g id="p12-chart-hdr" data-pptx-bounds="55.5 259.5 687 37">
+    <rect x="56" y="260" width="686" height="36" fill="#E8EEF5" stroke="#C9D6E5" stroke-width="1" />
+    <text x="72" y="281.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">NOAM SCHEDULE CURVE (lrate × 10⁻⁴ across steps)</text>
+  </g>
+  <g id="p12-noam-lr-chart" data-pptx-bounds="56 296 686 358" font-size="16" fill="#142233" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" data-pptx-fallback-sha256="859fb4e91ad7cc8b85ddb1b52cf2ed700d6f90c440e1d7b4d00032a03e93b361"><metadata type="application/json">{"x":56,"y":296,"width":686,"height":358,"style":{"colors":["#D98A1A","#136B77"],"font_family":"Arial","axis_font_size":16,"axis_title_font_size":16,"legend_font_size":16,"grid_color":"#C9D6E5"},"categories":["1k","2k","3k","4k","6k","10k","15k","25k","40k","60k","100k"],"show_legend":true,"legend_position":"top","axis_titles":{"value":"Learning Rate (× 10⁻⁴)"},"plot_area":{"x":113.43,"y":372.8,"width":612.57,"height":245.2},"axes":{"category":{"label_position":"low","color":"#142233"},"value":{"minimum":0.0,"maximum":8.0,"major_unit":2.0,"number_format":"0","label_position":"low","major_gridlines":true,"color":"#4B5D73","cross_between":"between"}},"type":"line","series":[{"name":"Base (d_model=512)","values":[1.75,3.49,5.24,6.99,5.71,4.42,3.61,2.8,2.21,1.8,1.4],"line_width":3,"data_labels":{"font_size":16,"number_format":"0.00","bold":true,"color":"#D98A1A","points":[{"idx":10,"position":"above","show_value":true}]}},{"name":"Big (d_model=1024)","values":[1.24,2.47,3.71,4.94,4.03,3.12,2.55,1.98,1.56,1.28,0.99],"line_width":3,"data_labels":{"font_size":16,"number_format":"0.00","bold":true,"color":"#136B77","points":[{"idx":10,"position":"below","show_value":true}]}}],"line_style":"lineMarker","marker_size":8,"name":"p12-noam-lr-chart"}</metadata><g id="p12-noam-lr-chart-chartArea"><!-- chart-plot-area: object=p12-noam-lr-chart x=113.43 y=372.8 width=612.57 height=245.2 --><g id="p12-noam-lr-chart-legend"><rect x="209.7" y="302.72" width="12.8" height="10.56" fill="#D98A1A" /><text x="229.7" y="312">Base (d_model=512)</text><rect x="414.12" y="302.72" width="12.8" height="10.56" fill="#136B77" /><text x="434.12" y="312">Big (d_model=1024)</text></g><g id="p12-noam-lr-chart-value-axis"><text x="56" y="343.2" fill="#D98A1A" font-weight="bold">Learning Rate (× 10⁻⁴)</text><text x="103.03" y="622" text-anchor="end" fill="#4B5D73">0</text><line x1="113.43" x2="726" y1="618" y2="618" stroke="#4B5D73" stroke-width="1.35" /><text x="103.03" y="560.7" text-anchor="end" fill="#4B5D73">2</text><text x="103.03" y="499.4" text-anchor="end" fill="#4B5D73">4</text><text x="103.03" y="438.1" text-anchor="end" fill="#4B5D73">6</text><text x="103.03" y="376.8" text-anchor="end" fill="#4B5D73">8</text></g><g id="p12-noam-lr-chart-grid" stroke="#C9D6E5"><line x1="113.43" x2="726" y1="556.7" y2="556.7" /><line x1="113.43" x2="726" y1="495.4" y2="495.4" /><line x1="113.43" x2="726" y1="434.1" y2="434.1" /><line x1="113.43" x2="726" y1="372.8" y2="372.8" /></g><g id="p12-noam-lr-chart-categories" text-anchor="middle"><text x="141.28" y="643.6">1k</text><text x="196.96" y="643.6">2k</text><text x="252.65" y="643.6">3k</text><text x="308.34" y="643.6">4k</text><text x="364.03" y="643.6">6k</text><text x="419.72" y="643.6">10k</text><text x="475.4" y="643.6">15k</text><text x="531.09" y="643.6">25k</text><text x="586.78" y="643.6">40k</text><text x="642.47" y="643.6">60k</text><text x="698.16" y="643.6">100k</text></g><g id="p12-noam-lr-chart-lines"><path d="M 141.28 564.36 L 196.96 511.03 L 252.65 457.39 L 308.34 403.76 L 364.03 442.99 L 419.72 482.53 L 475.4 507.35 L 531.09 532.18 L 586.78 550.26 L 642.47 562.83 L 698.16 575.09" stroke="#D98A1A" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="141.28" cy="564.36" r="4" fill="#D98A1A" /><circle cx="196.96" cy="511.03" r="4" fill="#D98A1A" /><circle cx="252.65" cy="457.39" r="4" fill="#D98A1A" /><circle cx="308.34" cy="403.76" r="4" fill="#D98A1A" /><circle cx="364.03" cy="442.99" r="4" fill="#D98A1A" /><circle cx="419.72" cy="482.53" r="4" fill="#D98A1A" /><circle cx="475.4" cy="507.35" r="4" fill="#D98A1A" /><circle cx="531.09" cy="532.18" r="4" fill="#D98A1A" /><circle cx="586.78" cy="550.26" r="4" fill="#D98A1A" /><circle cx="642.47" cy="562.83" r="4" fill="#D98A1A" /><circle cx="698.16" cy="575.09" r="4" fill="#D98A1A" /><path d="M 141.28 579.99 L 196.96 542.29 L 252.65 504.29 L 308.34 466.59 L 364.03 494.48 L 419.72 522.37 L 475.4 539.84 L 531.09 557.31 L 586.78 570.19 L 642.47 578.77 L 698.16 587.66" stroke="#136B77" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="141.28" cy="579.99" r="4" fill="#136B77" /><circle cx="196.96" cy="542.29" r="4" fill="#136B77" /><circle cx="252.65" cy="504.29" r="4" fill="#136B77" /><circle cx="308.34" cy="466.59" r="4" fill="#136B77" /><circle cx="364.03" cy="494.48" r="4" fill="#136B77" /><circle cx="419.72" cy="522.37" r="4" fill="#136B77" /><circle cx="475.4" cy="539.84" r="4" fill="#136B77" /><circle cx="531.09" cy="557.31" r="4" fill="#136B77" /><circle cx="586.78" cy="570.19" r="4" fill="#136B77" /><circle cx="642.47" cy="578.77" r="4" fill="#136B77" /><circle cx="698.16" cy="587.66" r="4" fill="#136B77" /><text x="698.16" y="559.09" text-anchor="middle" fill="#D98A1A" font-weight="bold">1.40</text><text x="698.16" y="608.4" text-anchor="middle" fill="#136B77" font-weight="bold">0.99</text></g></g></g>
+  <g id="p12-spec-hw" data-pptx-bounds="761.3 125.3 463.4 163.4">
+    <g id="preset-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="762 126 462 162" data-pptx-av-adj="val 7000" fill="#FFFFFF" stroke="#C9D6E5" stroke-width="1.4">
+      <path d="M 762 126 L 1212.66 126 L 1224 137.34 L 1224 288 L 762 288 Z" />
+    </g>
+    <rect x="762" y="126" width="7" height="162" fill="#D98A1A" stroke="none" />
+    <use data-icon="tabler-outline/clock" x="782" y="142" size="24" fill="#854D0E" stroke-width="2" />
+    <text x="814" y="156.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#854D0E">HARDWARE &amp; TRAINING TIME</text>
+    <line x1="782" y1="174" x2="1204" y2="174" fill="none" stroke="#C9D6E5" stroke-width="1" stroke-opacity="1" />
+    <text x="782" y="201.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#142233">Single machine · 8× NVIDIA P100 GPUs.<tspan x="782" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">Base: 0.4 s/step × 100,000 steps ≈ 12 hours.</tspan><tspan x="782" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">Big: 1.0 s/step × 300,000 steps ≈ 3.5 days.</tspan></text>
+  </g>
+  <g id="p12-spec-data" data-pptx-bounds="761.3 305.3 463.4 163.4">
+    <g id="preset-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="762 306 462 162" data-pptx-av-adj="val 7000" fill="#FFFFFF" stroke="#C9D6E5" stroke-width="1.4">
+      <path d="M 762 306 L 1212.66 306 L 1224 317.34 L 1224 468 L 762 468 Z" />
+    </g>
+    <rect x="762" y="306" width="7" height="162" fill="#1D8A99" stroke="none" />
+    <use data-icon="tabler-outline/table" x="782" y="322" size="24" fill="#0E5D68" stroke-width="2" />
+    <text x="814" y="336.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0E5D68">CORPORA &amp; TOKEN BATCHING</text>
+    <line x1="782" y1="354" x2="1204" y2="354" fill="none" stroke="#C9D6E5" stroke-width="1" stroke-opacity="1" />
+    <text x="782" y="381.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#142233">EN-DE: ~4.5M pairs, ~37k shared BPE vocab.<tspan x="782" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">EN-FR: 36M sentences, 32k word-piece vocab.</tspan><tspan x="782" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">Batches: ~25k source + ~25k target tokens.</tspan></text>
+  </g>
+  <g id="p12-spec-opt" data-pptx-bounds="761.3 485.3 463.4 153.4">
+    <g id="preset-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="762 486 462 152" data-pptx-av-adj="val 7000" fill="#FFFFFF" stroke="#C9D6E5" stroke-width="1.4">
+      <path d="M 762 486 L 1213.36 486 L 1224 496.64 L 1224 638 L 762 638 Z" />
+    </g>
+    <rect x="762" y="486" width="7" height="152" fill="#1D3B60" stroke="none" />
+    <use data-icon="tabler-outline/adjustments" x="782" y="502" size="24" fill="#102845" stroke-width="2" />
+    <text x="814" y="516.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">ADAM &amp; REGULARIZATION</text>
+    <line x1="782" y1="534" x2="1204" y2="534" fill="none" stroke="#C9D6E5" stroke-width="1" stroke-opacity="1" />
+    <text x="782" y="561.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#142233">Adam optimizer: β₁ = 0.9, β₂ = 0.98, ε = 10⁻⁹.<tspan x="782" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">Residual dropout: P_drop = 0.1 (0.3 Big EN-FR).</tspan><tspan x="782" dy="25.56" data-paragraph-soft-break="0" data-paragraph-line-break="1">Label smoothing: ε_ls = 0.1 (improves BLEU).</tspan></text>
+  </g>
+  <g id="p12-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 22.1">
+    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#C9D6E5" stroke-width="1" stroke-opacity="1" />
+    <text x="56" y="693.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">SHEET 12 / 15 · PART 04 · TRAINING, ABLATIONS &amp; LEGACY</text>
+    <text x="1224" y="693.05" font-size="13" text-anchor="end" font-weight="normal" font-style="normal" fill="#4B5D73">Source: Vaswani et al. (2017), Section 5 — Training Recipe &amp; Schedule</text>
+  </g>
+</svg>

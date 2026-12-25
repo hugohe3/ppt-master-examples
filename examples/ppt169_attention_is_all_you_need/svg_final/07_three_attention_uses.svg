@@ -1,185 +1,246 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Segoe UI', sans-serif" data-pptx-page-role="content">
-  <rect id="slide-bg" x="0" y="0" width="1280" height="720" fill="#0B1F3A" />
-  <path id="blueprint-grid" data-pptx-role="decoration" d="M80 20V700 M160 20V700 M240 20V700 M320 20V700 M400 20V700 M480 20V700 M560 20V700 M640 20V700 M720 20V700 M800 20V700 M880 20V700 M960 20V700 M1040 20V700 M1120 20V700 M1200 20V700 M24 100H1256 M24 180H1256 M24 260H1256 M24 340H1256 M24 420H1256 M24 500H1256 M24 580H1256 M24 660H1256" fill="none" stroke="#1D3E6B" stroke-width="0.75" stroke-opacity="0.5" />
-  <rect id="blueprint-border" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#3C5A80" stroke-width="1" />
-  <line id="bay-div-1" data-pptx-role="decoration" x1="440" y1="204" x2="440" y2="628" stroke="#3C5A80" stroke-width="1" stroke-dasharray="4,4" />
-  <line id="bay-div-2" data-pptx-role="decoration" x1="840" y1="204" x2="840" y2="628" stroke="#3C5A80" stroke-width="1" stroke-dasharray="4,4" />
-
-  <g id="slide-header" data-pptx-bounds="56 36 1168 78">
-    <text x="56" y="56" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5" letter-spacing="1.5">PART II · ATTENTION TOPOLOGIES</text>
-    <text x="56" y="98" font-family="'Cambria', serif" font-size="34" font-weight="bold" fill="#E8F1FA">Three Uses of Attention: Routing Q, K, and V</text>
-    <line x1="56" y1="112" x2="1224" y2="112" stroke="#3C5A80" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#D4DFEC" stroke-width="0.5" stroke-opacity="0.35" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#F7F9FC" />
+  <g id="blueprint-grid-backdrop" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+    <rect x="20" y="18" width="1240" height="684" fill="none" stroke="#C9D6E5" stroke-width="1" />
   </g>
-
-  <g id="qkv-anchor" data-pptx-bounds="56 126 1168 58">
-    <rect x="56" y="126" width="1168" height="58" rx="4" fill="#15325A" stroke="#38BDF8" stroke-width="1.5" />
+  <g id="p07-header" data-pptx-bounds="55.4 38 1169.2 72.6">
+    <text x="56" y="50.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0E5D68">PART 02 · CORE ATTENTION MECHANICS</text>
+    <text x="56" y="92.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">Three Attention Uses: Routing Q, K, and V Across the Stack</text>
+    <line x1="56" y1="110" x2="1224" y2="110" fill="none" stroke="#C9D6E5" stroke-width="1.2" stroke-opacity="1" />
+  </g>
+  <g id="p07-morph-qkv-bus" data-pptx-bounds="55.5 125.5 1169 53">
+    <rect x="56" y="126" width="1168" height="52" fill="#102845" stroke="#102845" stroke-width="1" />
+    <rect x="56" y="126" width="7" height="52" fill="#E8A838" stroke="none" />
+    <text x="80" y="153.45" font-size="17" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#E8A838">ONE PRIMITIVE · THREE ROUTING TOPOLOGIES</text>
+    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="648 136 174 32" data-pptx-av-adj="val 22000" fill="#E8A838" stroke="#D98A1A" stroke-width="1">
+      <path d="M 648 143.04 A 7.04 7.04 0 0 1 655.04 136 L 814.96 136 A 7.04 7.04 0 0 1 822 143.04 L 822 160.96 A 7.04 7.04 0 0 1 814.96 168 L 655.04 168 A 7.04 7.04 0 0 1 648 160.96 Z" />
+    </g>
+    <text x="735" y="158.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0C1F38">Q : Query</text>
+    <g id="preset-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="838 136 184 32" data-pptx-av-adj="val 22000" fill="#136B77" stroke="#22A6B3" stroke-width="1">
+      <path d="M 838 143.04 A 7.04 7.04 0 0 1 845.04 136 L 1014.96 136 A 7.04 7.04 0 0 1 1022 143.04 L 1022 160.96 A 7.04 7.04 0 0 1 1014.96 168 L 845.04 168 A 7.04 7.04 0 0 1 838 160.96 Z" />
+    </g>
+    <text x="930" y="158.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">K, V : Key/Val</text>
+    <g id="preset-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1038 136 166 32" data-pptx-av-adj="val 22000" fill="#A63324" stroke="#C94A38" stroke-width="1">
+      <path d="M 1038 143.04 A 7.04 7.04 0 0 1 1045.04 136 L 1196.96 136 A 7.04 7.04 0 0 1 1204 143.04 L 1204 160.96 A 7.04 7.04 0 0 1 1196.96 168 L 1045.04 168 A 7.04 7.04 0 0 1 1038 160.96 Z" />
+    </g>
+    <text x="1121" y="158.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">−∞ : Masked</text>
+  </g>
+  <g id="p07-lane-enc" data-pptx-bounds="55.3 197.3 369.4 461.4">
+    <g id="preset-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="56 198 368 460" data-pptx-av-adj="val 6000" fill="#FFFFFF" stroke="#C9D6E5" stroke-width="1.4">
+      <path d="M 56 198 L 401.92 198 L 424 220.08 L 424 658 L 56 658 Z" />
+    </g>
+    <rect x="56" y="198" width="368" height="6" fill="#1D8A99" stroke="none" />
     
-  <g transform="translate(78, 141) scale(1.16667)" fill="none" stroke="#38BDF8" stroke-width="2">
-    <path d="M21 17h-8l-3.5 -5h-6.5" />
-    <path d="M21 7h-8l-3.495 5" />
-    <path d="M18 10l3 -3l-3 -3" />
-    <path d="M18 20l3 -3l-3 -3" />
+  <g transform="translate(76, 220) scale(1.16666666667)" fill="none" stroke="#0E5D68" stroke-width="2">
+    <path d="M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6 9h12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 20h7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 20h7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 15v3" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="118" y="161" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#E8F1FA">ONE MULTI-HEAD ENGINE · THREE ROUTINGS:  <tspan fill="#F5A623">Q (Query)</tspan>  ·  <tspan fill="#38BDF8">K (Key)</tspan>  ·  <tspan fill="#4ADE80">V (Value)</tspan></text>
-    <text x="1202" y="161" text-anchor="end" font-family="'Consolas', monospace" font-size="14" fill="#B4CBE0">SAME ENGINE · DIFFERENT INPUTS</text>
-  </g>
-
-  <g id="bay-1-encoder-self" data-pptx-bounds="56 202 368 428">
-    <text x="64" y="226" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#7FB3D5">01 · ENCODER SELF-ATTENTION</text>
-    <text x="64" y="256" font-size="22" font-weight="bold" fill="#E8F1FA">Bidirectional Full Mesh</text>
-
-    <rect x="64" y="274" width="352" height="168" rx="4" fill="#10284A" stroke="#7FB3D5" stroke-width="1.25" />
-    <g stroke="#7FB3D5" stroke-width="1.25" stroke-opacity="0.55">
-      <line x1="112" y1="316" x2="112" y2="400" />
-      <line x1="112" y1="316" x2="196" y2="400" />
-      <line x1="112" y1="316" x2="280" y2="400" />
-      <line x1="112" y1="316" x2="364" y2="400" />
-      <line x1="196" y1="316" x2="112" y2="400" />
-      <line x1="196" y1="316" x2="196" y2="400" />
-      <line x1="196" y1="316" x2="280" y2="400" />
-      <line x1="196" y1="316" x2="364" y2="400" />
-      <line x1="280" y1="316" x2="112" y2="400" />
-      <line x1="280" y1="316" x2="196" y2="400" />
-      <line x1="280" y1="316" x2="280" y2="400" />
-      <line x1="280" y1="316" x2="364" y2="400" />
-      <line x1="364" y1="316" x2="112" y2="400" />
-      <line x1="364" y1="316" x2="196" y2="400" />
-      <line x1="364" y1="316" x2="280" y2="400" />
-      <line x1="364" y1="316" x2="364" y2="400" />
+    <text x="114" y="228.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0E5D68">SITE 01</text>
+    <text x="76" y="271.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">Encoder Self-Attention</text>
+    <rect x="76" y="294" width="328" height="178" fill="#F7F9FC" stroke="#C9D6E5" stroke-width="1" />
+    <line x1="125" y1="416" x2="125" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="125" y1="416" x2="201" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="125" y1="416" x2="277" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="125" y1="416" x2="353" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="201" y1="416" x2="125" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="201" y1="416" x2="201" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="201" y1="416" x2="277" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="201" y1="416" x2="353" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="277" y1="416" x2="125" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="277" y1="416" x2="201" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="277" y1="416" x2="277" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="277" y1="416" x2="353" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="353" y1="416" x2="125" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="353" y1="416" x2="201" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="353" y1="416" x2="277" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <line x1="353" y1="416" x2="353" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.4" stroke-opacity="0.55" />
+    <g id="preset-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="100 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 100 326 A 6 6 0 0 1 106 320 L 144 320 A 6 6 0 0 1 150 326 L 150 344 A 6 6 0 0 1 144 350 L 106 350 A 6 6 0 0 1 100 344 Z" />
     </g>
-    <g font-family="'Consolas', monospace" font-size="14" font-weight="bold" text-anchor="middle">
-      <circle cx="112" cy="308" r="14" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="112" y="313" fill="#E8F1FA">e₁</text>
-      <circle cx="196" cy="308" r="14" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="196" y="313" fill="#E8F1FA">e₂</text>
-      <circle cx="280" cy="308" r="14" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="280" y="313" fill="#E8F1FA">e₃</text>
-      <circle cx="364" cy="308" r="14" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="364" y="313" fill="#E8F1FA">e₄</text>
-
-      <circle cx="112" cy="408" r="14" fill="#15325A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="112" y="413" fill="#E8F1FA">e₁</text>
-      <circle cx="196" cy="408" r="14" fill="#15325A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="196" y="413" fill="#E8F1FA">e₂</text>
-      <circle cx="280" cy="408" r="14" fill="#15325A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="280" y="413" fill="#E8F1FA">e₃</text>
-      <circle cx="364" cy="408" r="14" fill="#15325A" stroke="#7FB3D5" stroke-width="1.5" />
-      <text x="364" y="413" fill="#E8F1FA">e₄</text>
+    <text x="125" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">z1</text>
+    <g id="preset-6" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="100 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 100 422 A 6 6 0 0 1 106 416 L 144 416 A 6 6 0 0 1 150 422 L 150 440 A 6 6 0 0 1 144 446 L 106 446 A 6 6 0 0 1 100 440 Z" />
     </g>
-
-    <rect x="64" y="458" width="352" height="44" rx="3" fill="#15325A" stroke="#3C5A80" stroke-width="1" />
-    <text x="80" y="486" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#7FB3D5">Q, K, V ← Previous Encoder Layer</text>
-
-    <text font-size="18" fill="#E8F1FA" x="64" y="534">Every encoder position attends to</text><text font-size="18" fill="#E8F1FA" x="64" y="560"><tspan><tspan fill="#7FB3D5" font-weight="bold">all positions</tspan> in the previous layer,</tspan></text><text font-size="18" fill="#E8F1FA" x="64" y="586">capturing full left-and-right context</text><text font-size="18" fill="#E8F1FA" x="64" y="612">in parallel.</text></g>
-
-  <g id="bay-2-masked-decoder" data-pptx-bounds="456 202 368 258">
-    <text x="464" y="226" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#F87171">02 · MASKED DECODER SELF-ATTN</text>
-    <text x="464" y="256" font-size="22" font-weight="bold" fill="#E8F1FA">Causal Lower-Triangular Mask</text>
-
-    <rect x="464" y="274" width="352" height="178" rx="4" fill="#10284A" stroke="#F87171" stroke-width="1.5" />
-    <g font-family="'Consolas', monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#B4CBE0">
-      <text x="546" y="298">t₁</text>
-      <text x="608" y="298">t₂</text>
-      <text x="670" y="298">t₃</text>
-      <text x="732" y="298">t₄</text>
-      <text x="498" y="330">t₁</text>
-      <text x="498" y="364">t₂</text>
-      <text x="498" y="398">t₃</text>
-      <text x="498" y="432">t₄</text>
+    <text x="125" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e1</text>
+    <g id="preset-7" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="176 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 176 326 A 6 6 0 0 1 182 320 L 220 320 A 6 6 0 0 1 226 326 L 226 344 A 6 6 0 0 1 220 350 L 182 350 A 6 6 0 0 1 176 344 Z" />
     </g>
-
-    <g stroke="#3C5A80" stroke-width="1">
-      <rect x="520" y="308" width="54" height="30" fill="#15325A" />
-      <rect x="582" y="308" width="54" height="30" fill="#0B1F3A" stroke="#F87171" stroke-dasharray="3,2" />
-      <rect x="644" y="308" width="54" height="30" fill="#0B1F3A" stroke="#F87171" stroke-dasharray="3,2" />
-      <rect x="706" y="308" width="54" height="30" fill="#0B1F3A" stroke="#F87171" stroke-dasharray="3,2" />
-
-      <rect x="520" y="342" width="54" height="30" fill="#15325A" />
-      <rect x="582" y="342" width="54" height="30" fill="#15325A" />
-      <rect x="644" y="342" width="54" height="30" fill="#0B1F3A" stroke="#F87171" stroke-dasharray="3,2" />
-      <rect x="706" y="342" width="54" height="30" fill="#0B1F3A" stroke="#F87171" stroke-dasharray="3,2" />
-
-      <rect x="520" y="376" width="54" height="30" fill="#15325A" />
-      <rect x="582" y="376" width="54" height="30" fill="#15325A" />
-      <rect x="644" y="376" width="54" height="30" fill="#15325A" />
-      <rect x="706" y="376" width="54" height="30" fill="#0B1F3A" stroke="#F87171" stroke-dasharray="3,2" />
-
-      <rect x="520" y="410" width="54" height="30" fill="#15325A" />
-      <rect x="582" y="410" width="54" height="30" fill="#15325A" />
-      <rect x="644" y="410" width="54" height="30" fill="#15325A" />
-      <rect x="706" y="410" width="54" height="30" fill="#15325A" />
+    <text x="201" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">z2</text>
+    <g id="preset-8" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="176 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 176 422 A 6 6 0 0 1 182 416 L 220 416 A 6 6 0 0 1 226 422 L 226 440 A 6 6 0 0 1 220 446 L 182 446 A 6 6 0 0 1 176 440 Z" />
     </g>
-
-    <g font-family="'Consolas', monospace" font-size="14" font-weight="bold" text-anchor="middle">
-      <text x="547" y="328" fill="#4ADE80">✓</text>
-      <text x="609" y="328" fill="#F87171">−∞</text>
-      <text x="671" y="328" fill="#F87171">−∞</text>
-      <text x="733" y="328" fill="#F87171">−∞</text>
-
-      <text x="547" y="362" fill="#4ADE80">✓</text>
-      <text x="609" y="362" fill="#4ADE80">✓</text>
-      <text x="671" y="362" fill="#F87171">−∞</text>
-      <text x="733" y="362" fill="#F87171">−∞</text>
-
-      <text x="547" y="396" fill="#4ADE80">✓</text>
-      <text x="609" y="396" fill="#4ADE80">✓</text>
-      <text x="671" y="396" fill="#4ADE80">✓</text>
-      <text x="733" y="396" fill="#F87171">−∞</text>
-
-      <text x="547" y="430" fill="#4ADE80">✓</text>
-      <text x="609" y="430" fill="#4ADE80">✓</text>
-      <text x="671" y="430" fill="#4ADE80">✓</text>
-      <text x="733" y="430" fill="#4ADE80">✓</text>
+    <text x="201" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e2</text>
+    <g id="preset-9" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="252 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 252 326 A 6 6 0 0 1 258 320 L 296 320 A 6 6 0 0 1 302 326 L 302 344 A 6 6 0 0 1 296 350 L 258 350 A 6 6 0 0 1 252 344 Z" />
     </g>
-  </g>
-
-  <g id="causal-mask-trigger" data-pptx-bounds="456 468 368 54">
-    <g id="p07-trigger-btn" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="464 472 352 46" data-pptx-av-adj="val 20000" fill="#15325A" stroke="#F5A623" stroke-width="1.75">
-      <path d="M 464 472 L 806.8 472 L 816 481.2 L 816 518 L 464 518 Z" />
+    <text x="277" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">z3</text>
+    <g id="preset-10" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="252 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 252 422 A 6 6 0 0 1 258 416 L 296 416 A 6 6 0 0 1 302 422 L 302 440 A 6 6 0 0 1 296 446 L 258 446 A 6 6 0 0 1 252 440 Z" />
     </g>
+    <text x="277" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e3</text>
+    <g id="preset-11" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="328 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 328 326 A 6 6 0 0 1 334 320 L 372 320 A 6 6 0 0 1 378 326 L 378 344 A 6 6 0 0 1 372 350 L 334 350 A 6 6 0 0 1 328 344 Z" />
+    </g>
+    <text x="353" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">z4</text>
+    <g id="preset-12" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="328 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 328 422 A 6 6 0 0 1 334 416 L 372 416 A 6 6 0 0 1 378 422 L 378 440 A 6 6 0 0 1 372 446 L 334 446 A 6 6 0 0 1 328 440 Z" />
+    </g>
+    <text x="353" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e4</text>
+    <text x="240" y="462.45" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0E5D68">All-to-all bidirectional</text>
+    <rect x="76" y="488" width="328" height="38" rx="3" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.1" />
+    <text x="240" y="513.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0E5D68">Q, K, V ← Previous Encoder Layer</text>
+    <text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="76" y="551.3">Every source position attends freely to</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="76" y="575.42">every other source position in a single</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="76" y="599.54">parallel layer — full bidirectional</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="76" y="623.66">context.</text></g>
+  <g id="p07-lane-dec" data-pptx-bounds="455.3 197.3 369.4 461.4">
+    <g id="preset-13" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="456 198 368 460" data-pptx-av-adj="val 6000" fill="#FFFFFF" stroke="#C9D6E5" stroke-width="1.4">
+      <path d="M 456 198 L 801.92 198 L 824 220.08 L 824 658 L 456 658 Z" />
+    </g>
+    <rect x="456" y="198" width="368" height="6" fill="#C94A38" stroke="none" />
     
-  <g transform="translate(480, 481) scale(1.08333)" fill="none" stroke="#F5A623" stroke-width="2">
-    <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" />
-    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
-    <path d="M8 11v-4a4 4 0 1 1 8 0v4" />
+  <g transform="translate(476, 220) scale(1.16666666667)" fill="none" stroke="#9B2C1F" stroke-width="2">
+    <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M8 11v-4a4 4 0 1 1 8 0v4" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="518" y="501" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#F5A623">INSPECT CAUSAL MASK (−∞)</text>
-  </g>
-
-  <g id="causal-mask-detail" data-pptx-bounds="456 528 368 104">
-    <rect x="464" y="530" width="352" height="98" rx="4" fill="#10284A" stroke="#F87171" stroke-width="1" />
-    <text font-size="17" fill="#E8F1FA" x="478" y="556"><tspan font-weight="bold" fill="#F87171">Q, K, V ← Prev. Decoder:</tspan> Masking</text><text font-size="17" fill="#E8F1FA" x="478" y="580">future positions to −∞ blocks leftward</text><text font-size="17" fill="#E8F1FA" x="478" y="604">flow and preserves auto-regression.</text></g>
-
-  <g id="bay-3-cross-attn" data-pptx-bounds="856 202 368 428">
-    <text x="864" y="226" font-family="'Consolas', monospace" font-size="16" font-weight="bold" fill="#38BDF8">03 · ENCODER-DECODER ATTN</text>
-    <text x="864" y="256" font-size="22" font-weight="bold" fill="#E8F1FA">Cross-Sequence Alignment</text>
-
-    <rect x="864" y="274" width="352" height="168" rx="4" fill="#10284A" stroke="#38BDF8" stroke-width="1.25" />
-    <rect x="886" y="294" width="114" height="128" rx="3" fill="#0B1F3A" stroke="#7FB3D5" stroke-width="1.5" />
-    <text x="943" y="324" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="bold" fill="#7FB3D5">ENCODER</text>
-    <text x="943" y="352" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#E8F1FA">Final</text>
-    <text x="943" y="372" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" fill="#E8F1FA">Output</text>
-    <text x="943" y="406" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">K, V</text>
-
-    <g id="p07-cross-arr" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1016 290 48 22" fill="#38BDF8" stroke="none">
-      <path d="M 1016 295.5 L 1053 295.5 L 1053 290 L 1064 301 L 1053 312 L 1053 306.5 L 1016 306.5 Z" />
+    <text x="514" y="228.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#9B2C1F">SITE 02</text>
+    <text x="476" y="271.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">Masked Decoder Self-Attn</text>
+    <rect x="476" y="294" width="328" height="178" fill="#F7F9FC" stroke="#C9D6E5" stroke-width="1" />
+    <line x1="525" y1="416" x2="525" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="525" y1="416" x2="601" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="525" y1="416" x2="677" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="525" y1="416" x2="753" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="601" y1="416" x2="525" y2="350" fill="none" stroke="#C94A38" stroke-width="1.3" stroke-dasharray="1 3" stroke-opacity="0.48" />
+    <line x1="601" y1="416" x2="601" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="601" y1="416" x2="677" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="601" y1="416" x2="753" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="677" y1="416" x2="525" y2="350" fill="none" stroke="#C94A38" stroke-width="1.3" stroke-dasharray="1 3" stroke-opacity="0.48" />
+    <line x1="677" y1="416" x2="601" y2="350" fill="none" stroke="#C94A38" stroke-width="1.3" stroke-dasharray="1 3" stroke-opacity="0.48" />
+    <line x1="677" y1="416" x2="677" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="677" y1="416" x2="753" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <line x1="753" y1="416" x2="525" y2="350" fill="none" stroke="#C94A38" stroke-width="1.3" stroke-dasharray="1 3" stroke-opacity="0.48" />
+    <line x1="753" y1="416" x2="601" y2="350" fill="none" stroke="#C94A38" stroke-width="1.3" stroke-dasharray="1 3" stroke-opacity="0.48" />
+    <line x1="753" y1="416" x2="677" y2="350" fill="none" stroke="#C94A38" stroke-width="1.3" stroke-dasharray="1 3" stroke-opacity="0.48" />
+    <line x1="753" y1="416" x2="753" y2="350" fill="none" stroke="#1D3B60" stroke-width="1.6" stroke-opacity="0.72" />
+    <g id="preset-14" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="500 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 500 326 A 6 6 0 0 1 506 320 L 544 320 A 6 6 0 0 1 550 326 L 550 344 A 6 6 0 0 1 544 350 L 506 350 A 6 6 0 0 1 500 344 Z" />
     </g>
-    <line x1="1000" y1="358" x2="1080" y2="358" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4,3" />
-    <line x1="1000" y1="396" x2="1080" y2="358" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4,3" />
-
-    <rect x="1080" y="294" width="116" height="128" rx="3" fill="#15325A" stroke="#F5A623" stroke-width="1.5" />
-    <text x="1138" y="324" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="bold" fill="#F5A623">DECODER</text>
-    <text x="1138" y="356" text-anchor="middle" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#F5A623">Q (Query)</text>
-    <text x="1138" y="396" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" fill="#B4CBE0">All Source</text>
-    <text x="1138" y="412" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" fill="#B4CBE0">Positions</text>
-
-    <rect x="864" y="458" width="352" height="44" rx="3" fill="#15325A" stroke="#3C5A80" stroke-width="1" />
-    <text x="880" y="486" font-family="'Consolas', monospace" font-size="15" font-weight="bold" fill="#38BDF8">Q ← Decoder  |  K, V ← Encoder</text>
-
-    <text font-size="18" fill="#E8F1FA" x="864" y="534">Mirrors classic seq2seq alignment:</text><text font-size="18" fill="#E8F1FA" x="864" y="560"><tspan>each target position <tspan fill="#F5A623" font-weight="bold">queries</tspan> the</tspan></text><text font-size="18" fill="#E8F1FA" x="864" y="586">entire encoded source sentence</text><text font-size="18" fill="#E8F1FA" x="864" y="612">directly in one step.</text></g>
-
-  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="56 648 1168 36" font-family="'Consolas', monospace" font-size="14" fill="#7FB3D5">
-    <text x="56" y="672">FACT ID: F024 · INTERACTIVE CLICK TRIGGER BOUND TO CAUSAL MASK CONTROL</text>
-    <text x="1224" y="672" text-anchor="end">AIAYN · 2017 | SHEET 07 / 15</text>
+    <text x="525" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">d1</text>
+    <g id="preset-15" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="500 416 50 30" data-pptx-av-adj="val 20000" fill="#FCECE9" stroke="#C94A38" stroke-width="1.3">
+      <path d="M 500 422 A 6 6 0 0 1 506 416 L 544 416 A 6 6 0 0 1 550 422 L 550 440 A 6 6 0 0 1 544 446 L 506 446 A 6 6 0 0 1 500 440 Z" />
+    </g>
+    <text x="525" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">y1</text>
+    <g id="preset-16" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="576 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 576 326 A 6 6 0 0 1 582 320 L 620 320 A 6 6 0 0 1 626 326 L 626 344 A 6 6 0 0 1 620 350 L 582 350 A 6 6 0 0 1 576 344 Z" />
+    </g>
+    <text x="601" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">d2</text>
+    <g id="preset-17" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="576 416 50 30" data-pptx-av-adj="val 20000" fill="#FCECE9" stroke="#C94A38" stroke-width="1.3">
+      <path d="M 576 422 A 6 6 0 0 1 582 416 L 620 416 A 6 6 0 0 1 626 422 L 626 440 A 6 6 0 0 1 620 446 L 582 446 A 6 6 0 0 1 576 440 Z" />
+    </g>
+    <text x="601" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">y2</text>
+    <g id="preset-18" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="652 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 652 326 A 6 6 0 0 1 658 320 L 696 320 A 6 6 0 0 1 702 326 L 702 344 A 6 6 0 0 1 696 350 L 658 350 A 6 6 0 0 1 652 344 Z" />
+    </g>
+    <text x="677" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">d3</text>
+    <g id="preset-19" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="652 416 50 30" data-pptx-av-adj="val 20000" fill="#FCECE9" stroke="#C94A38" stroke-width="1.3">
+      <path d="M 652 422 A 6 6 0 0 1 658 416 L 696 416 A 6 6 0 0 1 702 422 L 702 440 A 6 6 0 0 1 696 446 L 658 446 A 6 6 0 0 1 652 440 Z" />
+    </g>
+    <text x="677" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">y3</text>
+    <g id="preset-20" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="728 320 50 30" data-pptx-av-adj="val 20000" fill="#102845" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 728 326 A 6 6 0 0 1 734 320 L 772 320 A 6 6 0 0 1 778 326 L 778 344 A 6 6 0 0 1 772 350 L 734 350 A 6 6 0 0 1 728 344 Z" />
+    </g>
+    <text x="753" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">d4</text>
+    <g id="preset-21" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="728 416 50 30" data-pptx-av-adj="val 20000" fill="#FCECE9" stroke="#C94A38" stroke-width="1.3">
+      <path d="M 728 422 A 6 6 0 0 1 734 416 L 772 416 A 6 6 0 0 1 778 422 L 778 440 A 6 6 0 0 1 772 446 L 734 446 A 6 6 0 0 1 728 440 Z" />
+    </g>
+    <text x="753" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">y4</text>
+    <text x="640" y="462.45" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#9B2C1F">Lower-triangular causal</text>
+    <rect x="476" y="488" width="328" height="38" rx="3" fill="#FCECE9" stroke="#C94A38" stroke-width="1.1" />
+    <text x="640" y="513.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#9B2C1F">Q, K, V ← Previous Decoder Layer</text>
+    <text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="476" y="551.3">Each target position attends only up to</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="476" y="575.42">itself; upper-triangular −∞ masking</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="476" y="599.54">blocks leftward flow to preserve</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="476" y="623.66">auto-regression.</text></g>
+  <g id="p07-lane-cross" data-pptx-bounds="855.3 197.3 369.4 461.4">
+    <g id="preset-22" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="856 198 368 460" data-pptx-av-adj="val 6000" fill="#FFFFFF" stroke="#C9D6E5" stroke-width="1.4">
+      <path d="M 856 198 L 1201.92 198 L 1224 220.08 L 1224 658 L 856 658 Z" />
+    </g>
+    <rect x="856" y="198" width="368" height="6" fill="#D98A1A" stroke="none" />
+    
+  <g transform="translate(876, 220) scale(1.16666666667)" fill="none" stroke="#854D0E" stroke-width="2">
+    <path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M7 8l0 8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M9 18h6a2 2 0 0 0 2 -2v-5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 14l3 -3l3 3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="914" y="228.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#854D0E">SITE 03</text>
+    <text x="876" y="271.85" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">Encoder–Decoder Cross-Attn</text>
+    <rect x="876" y="294" width="328" height="178" fill="#F7F9FC" stroke="#C9D6E5" stroke-width="1" />
+    <line x1="925" y1="416" x2="925" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="925" y1="416" x2="1001" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="925" y1="416" x2="1077" y2="350" fill="none" stroke="#D98A1A" stroke-width="2.2" stroke-opacity="0.9" />
+    <line x1="925" y1="416" x2="1153" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1001" y1="416" x2="925" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1001" y1="416" x2="1001" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1001" y1="416" x2="1077" y2="350" fill="none" stroke="#D98A1A" stroke-width="2.2" stroke-opacity="0.9" />
+    <line x1="1001" y1="416" x2="1153" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1077" y1="416" x2="925" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1077" y1="416" x2="1001" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1077" y1="416" x2="1077" y2="350" fill="none" stroke="#D98A1A" stroke-width="2.2" stroke-opacity="0.9" />
+    <line x1="1077" y1="416" x2="1153" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1153" y1="416" x2="925" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1153" y1="416" x2="1001" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <line x1="1153" y1="416" x2="1077" y2="350" fill="none" stroke="#D98A1A" stroke-width="2.2" stroke-opacity="0.9" />
+    <line x1="1153" y1="416" x2="1153" y2="350" fill="none" stroke="#1D8A99" stroke-width="1.2" stroke-opacity="0.42" />
+    <g id="preset-23" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="900 320 50 30" data-pptx-av-adj="val 20000" fill="#E8A838" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 900 326 A 6 6 0 0 1 906 320 L 944 320 A 6 6 0 0 1 950 326 L 950 344 A 6 6 0 0 1 944 350 L 906 350 A 6 6 0 0 1 900 344 Z" />
+    </g>
+    <text x="925" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0C1F38">q1</text>
+    <g id="preset-24" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="900 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 900 422 A 6 6 0 0 1 906 416 L 944 416 A 6 6 0 0 1 950 422 L 950 440 A 6 6 0 0 1 944 446 L 906 446 A 6 6 0 0 1 900 440 Z" />
+    </g>
+    <text x="925" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e1</text>
+    <g id="preset-25" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="976 320 50 30" data-pptx-av-adj="val 20000" fill="#E8A838" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 976 326 A 6 6 0 0 1 982 320 L 1020 320 A 6 6 0 0 1 1026 326 L 1026 344 A 6 6 0 0 1 1020 350 L 982 350 A 6 6 0 0 1 976 344 Z" />
+    </g>
+    <text x="1001" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0C1F38">q2</text>
+    <g id="preset-26" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="976 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 976 422 A 6 6 0 0 1 982 416 L 1020 416 A 6 6 0 0 1 1026 422 L 1026 440 A 6 6 0 0 1 1020 446 L 982 446 A 6 6 0 0 1 976 440 Z" />
+    </g>
+    <text x="1001" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e2</text>
+    <g id="preset-27" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1052 320 50 30" data-pptx-av-adj="val 20000" fill="#E8A838" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 1052 326 A 6 6 0 0 1 1058 320 L 1096 320 A 6 6 0 0 1 1102 326 L 1102 344 A 6 6 0 0 1 1096 350 L 1058 350 A 6 6 0 0 1 1052 344 Z" />
+    </g>
+    <text x="1077" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0C1F38">q3</text>
+    <g id="preset-28" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1052 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 1052 422 A 6 6 0 0 1 1058 416 L 1096 416 A 6 6 0 0 1 1102 422 L 1102 440 A 6 6 0 0 1 1096 446 L 1058 446 A 6 6 0 0 1 1052 440 Z" />
+    </g>
+    <text x="1077" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e3</text>
+    <g id="preset-29" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1128 320 50 30" data-pptx-av-adj="val 20000" fill="#E8A838" stroke="#1D3B60" stroke-width="1.1">
+      <path d="M 1128 326 A 6 6 0 0 1 1134 320 L 1172 320 A 6 6 0 0 1 1178 326 L 1178 344 A 6 6 0 0 1 1172 350 L 1134 350 A 6 6 0 0 1 1128 344 Z" />
+    </g>
+    <text x="1153" y="341.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0C1F38">q4</text>
+    <g id="preset-30" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1128 416 50 30" data-pptx-av-adj="val 20000" fill="#E6F4F6" stroke="#1D8A99" stroke-width="1.3">
+      <path d="M 1128 422 A 6 6 0 0 1 1134 416 L 1172 416 A 6 6 0 0 1 1178 422 L 1178 440 A 6 6 0 0 1 1172 446 L 1134 446 A 6 6 0 0 1 1128 440 Z" />
+    </g>
+    <text x="1153" y="437.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#102845">e4</text>
+    <text x="1040" y="462.45" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#854D0E">Decoder Q → Encoder K,V</text>
+    <rect x="876" y="488" width="328" height="38" rx="3" fill="#FBF3E4" stroke="#D98A1A" stroke-width="1.1" />
+    <text x="1040" y="513.375" font-size="17" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#854D0E">Q ← Decoder · K, V ← Encoder</text>
+    <text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="876" y="551.3">Decoder queries attend over all</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="876" y="575.42">encoded source keys and values,</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="876" y="599.54">aligning every target token with the full</text><text fill="#142233" font-size="18" font-weight="normal" font-style="normal" text-anchor="start" x="876" y="623.66">source.</text></g>
+  <g id="p07-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 22.1">
+    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#C9D6E5" stroke-width="1" stroke-opacity="1" />
+    <text x="56" y="693.05" font-size="13" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#102845">SHEET 07 / 15 · PART 02 · CORE ATTENTION MECHANICS</text>
+    <text x="1224" y="693.05" font-size="13" text-anchor="end" font-weight="normal" font-style="normal" fill="#4B5D73">Vaswani et al., NeurIPS 2017 · Attention Is All You Need</text>
   </g>
 </svg>

@@ -1,87 +1,87 @@
 # 01_cover
 
-Welcome to this architectural walkthrough of Attention Is All You Need, the landmark paper first submitted to arXiv in June 2017 and published at the 31st NeurIPS conference in December 2017 by eight researchers at Google: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. Its title playfully echoes the Beatles song All You Need Is Love, and its engineering thesis is just as bold: you can build a state-of-the-art sequence transduction architecture based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. By doing so, the authors reached 28.4 BLEU on WMT 2014 English-to-German and 41.8 BLEU on English-to-French in just three and a half days on eight NVIDIA P100 GPUs.
+Welcome to this technical architecture walkthrough of Attention Is All You Need, published by Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Lukasz Kaiser, and Illia Polosukhin at Google for the thirty-first NeurIPS conference in December 2017. Before this paper, state-of-the-art sequence transduction depended on recurrent or convolutional encoder-decoder networks coupled with an attention bridge. The authors proposed a much simpler design called the Transformer, built exclusively on parallel multi-head self-attention without any recurrence or convolution. That single architectural shift delivered 28.4 BLEU on WMT 2014 English-to-German and 41.8 BLEU on English-to-French after just three and a half days of training on eight NVIDIA P100 GPUs.
 
 ---
 
-# 02_agenda
+# 02_blueprint_index
 
-Before diving into equations, let us orient ourselves with a four-part roadmap of this blueprint. In Part One, we examine the sequential bottleneck of recurrent neural networks and unpack the complete six-layer Encoder-Decoder architecture. Part Two zooms directly into the mathematics: scaled dot-product attention with its one-over-square-root-of-d-k stabilizer, parallel multi-head projections, the three ways attention wires the model together, position-wise feed-forward networks, and sinusoidal positional encoding. Part Three turns from design to proof, walking through Paper Table 1 complexity bounds, the WMT 2014 translation benchmarks, compute efficiency in FLOPs, and the exact eight-GPU training recipe. Finally, Part Four reviews the paper's ablations, generalization to English constituency parsing, and the architectural legacy spanning more than 250,000 citations.
-
----
-
-# 03_problem_bottleneck
-
-To understand why the Transformer mattered so much in 2017, start with the bottleneck it removed. Classic recurrent models such as RNNs and LSTMs compute each hidden state h sub t as a function of the previous state h sub t minus 1. That inherent sequential dependency requires O of n sequential operations along a sentence of length n, which prevents parallelization within a single training example and forces long-range signals to travel across O of n steps. The Transformer dispenses with recurrence and convolutions entirely, letting every token attend directly to every other token in a single parallel pass: O of 1 sequential operations and O of 1 maximum path length. Even better for machine translation, self-attention layers are faster per layer than recurrent layers whenever sentence length n is smaller than representation dimensionality d, which is the everyday case for word-piece and byte-pair-encoded sentences at d equal to 512.
+We will inspect the paper across four engineering plates, and each card on this blueprint index links directly to its chapter opening. Part one examines why sequential recurrence hits a hardware and optimization wall, then lays out the full six-layer encoder-decoder blueprint for both Base and Big configurations. Part two zooms into the core attention equations: scaled dot-product attention, eight-head parallel subspaces, the three routing topologies across the stack, and the feed-forward and sinusoidal positional layers. Part three evaluates Paper Table 1 complexity bounds alongside WMT 2014 BLEU scores and training FLOPs efficiency. Finally, part four covers the eight-GPU Noam training recipe, architectural ablations, constituency parsing transfer, and the Transformer lineage through 2026.
 
 ---
 
-# 04_architecture
+# 03_why_replace_recurrence
 
-Here is the complete Transformer blueprint. On the left, the Encoder stacks six identical layers, each containing two sub-layers: Multi-Head Self-Attention and a Position-wise Feed-Forward Network. On the right, the Decoder also stacks six identical layers, inserting a third Encoder-Decoder cross-attention sub-layer that takes queries from the decoder and keys and values from the final encoder output, while masking its own self-attention to preserve auto-regressive generation. Every sub-layer across both stacks produces vectors of the same width d model and is wrapped by a residual connection followed by layer normalization, written LayerNorm of x plus Sublayer of x. The paper evaluates two scales: the Base model at about 65 million parameters with d model 512, 8 heads, key and value dimension 64, and feed-forward width 2,048, and the Big model at roughly 213 million parameters with d model 1,024, 16 heads, and feed-forward width 4,096. Next, let us zoom inside that highlighted attention sub-layer.
-
----
-
-# 05_scaled_attention
-
-At the heart of the Transformer sits Scaled Dot-Product Attention. Queries Q, Keys K of dimension d sub k, and Values V of dimension d sub v are packed into matrices so the entire attention operation executes via highly optimized matrix multiplication. First we multiply Q by K transpose to score every query against every key, then divide by the square root of d sub k, optionally apply a minus-infinity mask in the decoder, normalize rows with softmax, and finally multiply by V to compute the weighted output. Why is that scaling factor of one over the square root of d sub k essential? When d sub k is large, raw dot products grow large in magnitude and push the softmax function into flat regions with extremely small gradients. For d sub k equal to 64, dividing by 8 counteracts that variance growth and keeps gradients healthy throughout training.
+Let us start with the bottleneck that motivated the entire design. Recurrent networks such as LSTMs compute each hidden state sequentially from the previous state, which means a sentence of length n requires order n serial steps that cannot be parallelized across tokens inside a batch. Just as critically, learning dependencies between distant words forces gradients to travel across order n sequential hops. Self-attention removes both obstacles at once: every token attends directly to every other token in a single parallel matrix operation, collapsing both sequential operations and maximum path length to constant order one. Moreover, whenever sequence length n is smaller than representation dimension d — which holds for typical byte-pair and word-piece translation sentences — self-attention is also faster per layer than recurrence.
 
 ---
 
-# 06_multi_head
+# 04_transformer_architecture
 
-Rather than running a single attention pass across all 512 dimensions, the Transformer splits representation space into multiple parallel heads. Queries, Keys, and Values are linearly projected h times using learned parameter matrices into reduced dimensions d sub k equal to d sub v equal to d model divided by h, which is 64 in the Base model. All eight scaled dot-product heads execute simultaneously, allowing the network to attend jointly to distinct representation subspaces at different positions—syntax in one subspace, coreference in another. Their outputs are concatenated back to 512 dimensions and projected once more through W superscript O. Because each head operates in one-eighth the dimensionality, the total computational cost stays comparable to full-dimensional single-head attention.
+With recurrence removed, the Transformer builds sequence transduction from two symmetrical towers of six identical layers each. Inside the encoder, every layer pairs multi-head self-attention with a position-wise feed-forward network expanding from 512 to 2,048 dimensions and back. Inside the decoder, a third sub-layer sits between masked self-attention and the feed-forward block to perform cross-attention using keys and values from the top encoder output before feeding a linear and softmax projection. Every sub-layer is wrapped in a uniform residual connection followed by layer normalization, LayerNorm of x plus Sublayer of x, keeping all internal outputs at dimension d_model. The paper evaluates two sizes: the 65-million-parameter Base model with d_model 512 and eight heads, and the 213-million-parameter Big model with d_model 1,024, sixteen heads, and 4,096 feed-forward width.
+
+---
+
+# 05_scaled_dot_product_attention
+
+Zooming directly into the attention primitive reveals a five-stage pipeline: multiply queries Q against transposed keys K, divide by the square root of d_k, apply an optional causal mask, normalize with row-wise softmax, and weight the value vectors V. That one-over-square-root-of-d_k factor is mathematically essential. When query and key coordinates have unit variance, their dot product grows to variance d_k — sixty-four in the Base model — pushing softmax logits into flat saturation regions where gradients almost vanish. Dividing by eight restores unit variance and keeps optimization well conditioned. In the decoder, clicking the interactive mask inspector reveals how setting upper-triangular future logits to negative infinity drives their softmax weights to zero, enforcing strict auto-regressive generation without leftward leakage.
+
+---
+
+# 06_multi_head_attention
+
+Rather than running a single attention function across all 512 dimensions, the Transformer linearly projects queries, keys, and values into eight parallel subspaces of dimension sixty-four each, runs scaled dot-product attention independently in every head, concatenates the eight outputs back to 512, and mixes them with a final output projection W_O. Running multiple heads lets the model attend simultaneously to different syntactic and semantic relationships at different positions without averaging them into one blurred weight map. Because each head operates on one-eighth of the dimensionality, the total computational cost of eight-head attention stays nearly identical to single-head attention at full model width.
 
 ---
 
 # 07_three_attention_uses
 
-One of the cleanest engineering insights in the paper is that the exact same Multi-Head Attention engine serves three distinct architectural roles simply by changing where Q, K, and V originate. In Encoder Self-Attention, Q, K, and V all come from the previous encoder layer, so every position attends bidirectionally across the entire source input. In Masked Decoder Self-Attention, Q, K, and V come from the previous decoder layer, and an upper-triangular causal mask sets illegal rightward logits to minus infinity before softmax so future tokens receive zero weight, blocking leftward information flow and preserving auto-regression. Finally, in Encoder-Decoder Cross-Attention, queries come from the previous decoder layer while keys and values arrive from the final encoder output, letting every target position attend across the complete encoded source sentence.
+One of the cleanest engineering properties of the Transformer is that the exact same multi-head primitive fulfills three distinct roles simply by changing where Q, K, and V originate. In encoder self-attention, queries, keys, and values all come from the previous encoder layer, allowing full bidirectional context across the entire source sentence. In masked decoder self-attention, all three inputs come from the previous decoder layer, but the negative-infinity causal barrier prevents each target position from peeking at future tokens. Finally, in encoder-decoder cross-attention, queries arrive from the decoder while keys and values arrive from the top encoder stack, enabling every target token to align dynamically across all encoded source positions.
 
 ---
 
-# 08_ffn_positional_encoding
+# 08_ffn_and_positional_encoding
 
-Two additional mechanisms complete each recurrence-free Transformer layer. First, after attention mixes information across positions, a Position-wise Feed-Forward Network applies two linear transformations with a ReLU activation identically and independently to each token, expanding width fourfold from 512 to 2,048 and back to 512, using separate weights from layer to layer. Second, because pure attention has no built-in notion of token order, the authors add fixed sinusoidal positional encodings to the input and output embeddings. Using sine for even dimensions and cosine for odd dimensions, the wavelengths form a geometric progression from 2 pi to 10,000 times 2 pi. Learned positional embeddings yielded nearly identical translation accuracy, yet the authors favored sinusoids because for any fixed offset k, the encoding at position plus k is a linear function of the encoding at position, aiding relative-position learning and potential extrapolation to longer sequences.
+Two additional mechanisms complete each Transformer block. First, every encoder and decoder layer includes a position-wise feed-forward network — two linear transformations separated by a ReLU activation — expanding from 512 to 2,048 dimensions in Base and 1,024 to 4,096 in Big, applied identically and independently to each position. Second, because removing recurrence eliminates any built-in notion of token order, the authors inject sinusoidal positional encodings whose wavelengths form a geometric progression from two pi to ten thousand times two pi. Although learned positional embeddings achieved nearly identical translation quality, sinusoids allow any fixed offset PE of pos plus k to be expressed as a linear function of PE of pos, helping the network reason about relative positions and extrapolate to longer sequences.
 
 ---
 
 # 09_complexity_table
 
-Paper Table 1 summarizes why pure self-attention beats recurrent and convolutional alternatives on theoretical grounds. Comparing four layer types across three criteria, Self-Attention incurs O of n squared times d compute per layer while achieving O of 1 sequential operations and O of 1 maximum path length between any pair of positions. Recurrent layers require O of n times d squared compute, but pay O of n sequential operations and O of n maximum path length. Convolutional layers with kernel width k parallelize in O of 1 steps yet still need O of log base k of n path length to connect distant tokens, while window-restricted self-attention trades O of 1 path length for O of n over r. Because sentence length n is typically smaller than d in machine translation using BPE or word-piece vocabularies, unrestricted self-attention wins on both per-layer speed and constant long-range gradient paths.
+Paper Table 1 summarizes the theoretical case for pure self-attention across four layer families. Comparing per-layer complexity, sequential operations, and maximum path length side by side shows why self-attention stands apart. Recurrent layers pay order n in both sequential depth and path length; convolutional layers achieve order one sequential depth but still need logarithmic path length and larger kernel cost; restricted window self-attention trims per-layer work at the expense of linear path growth. Standard self-attention is the only architecture delivering both constant order one sequential operations and constant order one maximum signal path length, while beating recurrent per-layer complexity whenever sentence length n stays below representation width d.
 
 ---
 
-# 10_wmt_benchmarks
+# 10_wmt2014_benchmarks
 
-Turning from complexity theory to empirical proof, Paper Table 2 evaluates WMT 2014 machine translation on newstest2014. On English-to-German, even the 65-million-parameter Transformer Base reaches 27.3 BLEU—already outperforming every previous single model and ensemble, including ConvS2S Ensemble at 26.36 and GNMT plus RL Ensemble at 26.30. Scaling up to Transformer Big pushes English-to-German to 28.4 BLEU, more than two full BLEU points ahead of the best prior results including ensembles. On the much larger English-to-French benchmark, Transformer Big establishes a new single-model state of the art of 41.8 BLEU after just three and a half days of training on eight GPUs, surpassing both single baselines and massive ensembles such as ConvS2S Ensemble at 41.29.
-
----
-
-# 11_compute_efficiency
-
-The BLEU gains become even more striking when plotted against training compute on a logarithmic FLOPs scale. On WMT 2014 English-to-German, Transformer Base and Transformer Big sit cleanly on the upper-left Pareto frontier—higher accuracy for dramatically less compute. Transformer Base achieves 27.3 BLEU using only 3.3 times 10 to the 18th FLOPs, which is more than 23 times less compute than ConvS2S Ensemble at 7.7 times 10 to the 19th FLOPs and over 54 times less compute than GNMT plus RL Ensemble at 1.8 times 10 to the 20th FLOPs. Meanwhile, Transformer Big matches the exact FLOPs budget of a single GNMT plus RL model at 2.3 times 10 to the 19th FLOPs while scoring 3.8 BLEU higher. On English-to-French, prior ensembles consumed over 10 to the 21st FLOPs, whereas Transformer Big achieved 41.8 BLEU in three and a half days on eight P100 GPUs.
+Turning from asymptotic theory to empirical benchmarks on WMT 2014 newstest2014 confirms the architectural advantage decisively. On English-to-German, Transformer Base reaches 27.3 BLEU, already beating every prior single model and multi-model ensemble including ConvS2S Ensemble at 26.36 and GNMT plus RL Ensemble at 26.30. Scaling up to Transformer Big pushes English-to-German to 28.4 BLEU — more than two full BLEU points above the strongest prior ensemble. On the much larger English-to-French benchmark, Transformer Big establishes a new single-model state of the art at 41.8 BLEU, outscoring every prior ensemble including ConvS2S Ensemble at 41.29 and GNMT plus RL Ensemble at 41.16.
 
 ---
 
-# 12_training_recipe
+# 11_compute_efficiency_flops
 
-How did the authors achieve those results so quickly? Every run trained on a single machine equipped with eight NVIDIA P100 GPUs. The Base model ran at 0.4 seconds per step for 100,000 steps—about 12 hours—while the Big model ran at 1.0 second per step for 300,000 steps, or roughly 3.5 days. Training used 4.5 million English-to-German sentence pairs with a shared 37,000-token BPE vocabulary and 36 million English-to-French sentences with a 32,000 word-piece vocabulary, packed into batches of roughly 25,000 source and 25,000 target tokens. Optimization used Adam with beta 1 equal to 0.9, beta 2 equal to 0.98, and epsilon equal to 10 to the minus 9, guided by a custom learning-rate schedule that ramps linearly for the first 4,000 warmup steps to a peak near 6.99 times 10 to the minus 4 for d model 512 before decaying proportionally to the inverse square root of step number. Residual dropout of 0.1—raised to 0.3 on Big English-to-French—and label smoothing of 0.1 regularized training.
-
----
-
-# 13_ablations_parsing
-
-To verify which architectural ingredients truly mattered, the authors ran systematic ablations on WMT 2014 English-to-German and tested generalization beyond translation. Five takeaways stand out: collapsing multi-head attention down to a single head loses 0.9 BLEU relative to the best setting; reducing key dimension d sub k degrades translation quality; bigger models consistently perform better; residual dropout is very helpful for preventing overfitting; and learned positional embeddings perform nearly identically to fixed sinusoids. Beyond machine translation, the paper tested a four-layer Transformer on Wall Street Journal Section 23 English constituency parsing with minimal task-specific tuning, achieving 91.3 F1 trained solely on WSJ and 92.7 F1 in the semi-supervised regime—demonstrating that pure self-attention generalizes naturally to hierarchical syntactic structure.
+What makes those translation scores truly remarkable is that they did not require brute-force compute. Plotting WMT 2014 English-to-German BLEU against log-base-ten training FLOPs places Transformer Base and Big firmly on the upper-left Pareto frontier: higher quality at orders-of-magnitude lower cost. Transformer Base hits 27.3 BLEU in just 3.3 times ten to the eighteenth FLOPs — roughly fifty-five times fewer FLOPs than GNMT plus RL Ensemble while beating its score by a full BLEU point. On English-to-French, Transformer Big requires 2.3 times ten to the nineteenth FLOPs to reach 41.8 BLEU, about fifty-two times less compute than the 1.2 times ten to the twenty-first FLOPs spent by ConvS2S Ensemble.
 
 ---
 
-# 14_legacy_timeline
+# 12_training_recipe_noam
 
-Nine years after its 2017 debut, Attention Is All You Need has accumulated more than 250,000 citations as of 2026, placing it among the top ten most-cited scientific papers of the 21st century. What began as an encoder-decoder translation model rapidly branched into the universal backbone of modern AI. In 2018, BERT scaled the encoder stack for bidirectional language understanding while the GPT series scaled the causal decoder stack for generative pre-training. By 2021, Vision Transformer brought self-attention directly to image patches and DALL-E extended autoregressive generation to images. In 2024, Stable Diffusion 3 and Sora adopted Transformer backbones for high-fidelity image and video synthesis. Fittingly, all eight original Google co-authors went on to leave Google to join major AI organizations or found startups across the ecosystem they helped launch.
+Reproducibility was equally clean. Both models trained on a single machine equipped with eight NVIDIA P100 GPUs: Base ran 100,000 steps at 0.4 seconds per step, finishing in about twelve hours, while Big ran 300,000 steps at one second per step in three and a half days. Training used roughly 4.5 million English-to-German pairs with a shared 37,000-token byte-pair vocabulary and 36 million English-to-French sentences with a 32,000 word-piece vocabulary, packed into batches of roughly 25,000 source and 25,000 target tokens. Optimization relied on Adam with beta-one 0.9, beta-two 0.98, and epsilon ten to the minus nine, paired with residual dropout of 0.1 — raised to 0.3 for Big English-to-French — label smoothing of 0.1, and the Noam schedule that warms up linearly for 4,000 steps before decaying inversely with the square root of the step number.
 
 ---
 
-# 15_closing
+# 13_ablations_and_parsing
 
-To close this blueprint, three enduring engineering principles summarize why Attention Is All You Need reshaped modern computing. First, constant-path parallelism: replacing O of n sequential recurrence with O of 1 self-attention aligned sequence modeling directly with parallel GPU hardware and short long-range gradient paths. Second, multi-subspace geometry: stabilizing dot products with one over the square root of d sub k and splitting width across h parallel heads captured richer relationships at single-head compute cost. Third, compute-efficient scaling: outperforming massive ensembles with twenty to fifty-four times fewer FLOPs in three and a half days on eight P100 GPUs established the scaling recipe behind today's foundation models. The complete paper, including its latest revision, remains archived at arXiv 1706.03762.
+The paper's ablation studies verify which architectural ingredients matter most. Collapsing multi-head attention down to a single head drops translation quality by 0.9 BLEU relative to the optimal head count, while shrinking key dimension d_k also degrades compatibility scoring. Scaling from Base to Big adds 1.1 BLEU on English-to-German and 3.7 BLEU on English-to-French, residual dropout curbs overfitting, and learned positional embeddings perform nearly identically to sinusoids. To prove the design generalizes beyond translation, the authors evaluated a four-layer Transformer on English constituency parsing on Wall Street Journal Section 23 with minimal task-specific tuning, achieving 91.3 F1 on WSJ data alone and 92.7 F1 in the semi-supervised setting.
+
+---
+
+# 14_architectural_lineage
+
+Few neural architectures have reshaped an entire field as rapidly as the 2017 Transformer. By 2026 the paper surpassed 250,000 citations, placing it among the ten most-cited scientific papers of the twenty-first century. In 2018 its encoder and decoder halves branched into BERT and the GPT series, launching modern language pretraining. By 2021 Vision Transformer extended self-attention to image patches while DALL-E bridged text and image generation. By 2024 diffusion-transformer backbones such as Stable Diffusion 3 and Sora brought the same building block to high-fidelity visual and video synthesis. Remarkably, all eight original Google authors later moved on to lead major AI organizations or found influential startups — extending the reach of a paper whose title playfully echoed the Beatles' All You Need Is Love.
+
+---
+
+# 15_closing_synthesis
+
+To close, three enduring architectural principles explain why Attention Is All You Need remains foundational. First, pure self-attention collapses both sequential operations and maximum token path length to constant order one, turning sequence modeling into massively parallel matrix multiplication. Second, multi-head scaled dot-product attention achieved state-of-the-art WMT 2014 accuracy in three and a half days on eight P100 GPUs at over fifty times fewer FLOPs than prior ensembles. Third, one uniform residual blueprint generalized from machine translation and constituency parsing to power modern language, vision, and video foundation models. Click the golden archive button on the lower right to open the primary paper directly on arXiv at 1706.03762.
