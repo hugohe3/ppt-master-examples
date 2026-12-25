@@ -7,44 +7,14 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 面向公众与科普展厅的观众，期望直观理解北斗为何自主建设、如何实现全球组网及其对国家与生活的意义
-- objective: 以自运行配音科普讲解片形式，讲清北斗自主建设动因、三步走战略、有源到无源技术跃迁、三轨混合星座、四星伪距原理、性能与短报文、产业规模与2035愿景 / 能复述北斗三步走节点、理解混合星座与导通一体短报文优势、记住权威性能与产业刻度并认同自主时空体系价值
-- core_message: 三十年三步走，北斗从1颗试验星跃升至30颗三轨混合星座全球组网，以自主可控的定位授时与独创短报文服务全球，迈向2035国家综合时空体系
+- audience: 公众科普受众与科技展厅观众（无需卫星导航专业背景）
+- objective: 清晰讲透北斗卫星导航系统从一颗试验星到全球组网的三十年跨越：阐明自主建设官方动因与“三步走”战略，拆解有源到无源、三种轨道混合星座与星间链路等关键技术突破，呈现公开服务性能指标与独创双向短报文通信，展现千行百业应用与2035年国家综合时空体系远景 / 观众能够准确复述北斗“三步走”与有源到无源演进，理解30星三轨混合星座的抗遮挡优势与星间链路价值，记住北斗免费公开性能与独创短报文能力，感知北斗与日常生活的紧密联结
+- core_message: 从1994年起步、2000年首星升空到2020年提前半年完成30星全球组网，北斗以三轨混合星座与独创短报文通信为全球提供自主、全天候、高精度的时空服务，并迈向2035年国家综合时空体系
 - consumption_mode: presentation
 
 ## project
 - outline_mode: planned
 - page_count: 14
-
-## mode
-- mode: narrative
-
-## visual_style
-- visual_style: dark-tech
-
-## colors
-- bg: #0B1730
-- secondary_bg: #122344
-- primary: #38BDF8
-- accent: #F5B041
-- secondary_accent: #34D399
-- text: #EAF2FF
-- secondary_text: #94A3B8
-- divider: #1E3A5F
-
-## typography
-- title_family: Arial, Microsoft YaHei
-- body_family: Arial, Microsoft YaHei
-- body: 24
-- title: 40
-- subtitle: 28
-- annotation: 18
-- font_family: Arial, Microsoft YaHei
-
-## icons
-- library: tabler-outline
-- inventory: tabler-outline/satellite, tabler-outline/rocket, tabler-outline/globe, tabler-outline/world, tabler-outline/compass, tabler-outline/clock, tabler-outline/message-circle, tabler-outline/lifebuoy, tabler-outline/ship, tabler-outline/truck, tabler-outline/tractor, tabler-outline/bolt, tabler-outline/shield, tabler-outline/device-mobile, tabler-outline/broadcast, tabler-outline/radar, tabler-outline/target, tabler-outline/link, tabler-outline/droplet, tabler-outline/cloud-storm, tabler-outline/gauge, tabler-outline/sos, tabler-outline/stars, tabler-outline/universe
-- stroke_width: 2
 
 ## images
 - image_01: images/cover_orbit_earth_fit.jpg | source=user | crop=adaptive
@@ -54,24 +24,18 @@
 ## page_rhythm
 - P01: anchor
 - P02: breathing
-- P03: breathing
+- P03: dense
 - P04: dense
-- P05: dense
+- P05: breathing
 - P06: dense
 - P07: dense
-- P08: dense
+- P08: breathing
 - P09: dense
-- P10: breathing
+- P10: anchor
 - P11: dense
-- P12: breathing
+- P12: anchor
 - P13: dense
 - P14: anchor
-
-## page_visualizations
-- P04: table/comparison_matrix
-- P05: chart/stacked_bar_chart
-- P09: chart/grouped_bar_chart
-- P13: chart/donut_chart
 
 ## pptx_structure
 - mode: flat
@@ -79,6 +43,4 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- No AI image regeneration; strictly reuse the 3 provided images (user)
-- Never display internal .facts.json IDs (e.g. F001) or workspace source filenames (e.g. .md) in any visible SVG text (user)
-- Never cite external source footnotes or unverified numbers on Slide 08 positioning principle (user)
+- No AI-generated images (user)

@@ -8,566 +8,140 @@
     "animation": {
       "effect": "entrance_fade",
       "duration": 0.5,
-      "trigger": "with-previous"
+      "trigger": "after-previous",
+      "stagger": 0.15
     }
   },
   "slides": {
     "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "p01-title-block": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.55
-        },
-        "p01-dipper-constellation": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 2,
-          "delay": 0.35,
-          "duration": 0.7
-        },
-        "p01-subtitle-arc": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.8,
-          "duration": 0.55
-        }
+        "p01-kicker": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.45 },
+        "p01-title": { "effect": "entrance_rise_up", "order": 2, "trigger": "with-previous", "delay": 0.15, "duration": 0.6 },
+        "p01-milestones": { "effect": "entrance_wipe", "order": 3, "trigger": "after-previous", "delay": 0.25, "duration": 0.6 }
       }
     },
-    "02_why_beidou": {
+    "02_why_independent": {
       "groups": {
-        "p02-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p02-mandate-panel": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.55
-        },
-        "p02-principle-1": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 3,
-          "delay": 0.65,
-          "duration": 0.45,
-          "decelerate": 0.7
-        },
-        "p02-principle-2": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 4,
-          "delay": 0.95,
-          "duration": 0.45,
-          "decelerate": 0.7
-        },
-        "p02-principle-3": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 5,
-          "delay": 1.25,
-          "duration": 0.45,
-          "decelerate": 0.7
-        },
-        "p02-principle-4": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 6,
-          "delay": 1.55,
-          "duration": 0.45,
-          "decelerate": 0.7
-        }
+        "p02-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p02-mission": { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.5 },
+        "p02-pnt-triad": { "effect": "entrance_zoom", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.6 },
+        "p02-principles": { "effect": "entrance_rise_up", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.55 }
       }
     },
-    "03_first_satellite": {
+    "03_three_step_strategy": {
       "groups": {
-        "p03-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p03-launch-arc": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.75
-        },
-        "p03-milestone-1994": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.7,
-          "duration": 0.5
-        },
-        "p03-milestone-2000": {
-          "effect": "entrance_zoom",
-          "order": 4,
-          "delay": 1.1,
-          "duration": 0.5
-        },
-        "p03-milestone-2003": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "delay": 1.5,
-          "duration": 0.55
-        }
+        "p03-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p03-orbit-curve": { "effect": "entrance_wipe", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.6 },
+        "p03-step1": { "effect": "entrance_rise_up", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p03-step2": { "effect": "entrance_rise_up", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p03-step3": { "effect": "entrance_rise_up", "order": 5, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p03-record": { "effect": "entrance_fade", "order": 6, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
-    "04_three_steps_matrix": {
+    "04_active_vs_passive": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
       "groups": {
-        "p04-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p04-stage-chevrons": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.65
-        },
-        "p04-three-steps-table": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.75,
-          "duration": 0.55
-        }
+        "p04-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p04-active": { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.55 },
+        "p04-passive": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.25, "duration": 0.55 },
+        "p04-fusion": { "effect": "entrance_wipe", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
-    "05_constellation_growth": {
+    "05_passive_principle": {
       "groups": {
-        "p05-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p05-constellation-growth": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.55
-        },
-        "p05-record-callout": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 3,
-          "delay": 0.75,
-          "duration": 0.5,
-          "decelerate": 0.7
-        },
-        "p05-orbit-stage-frame": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 1.15,
-          "duration": 0.45
-        },
-        "morph-earth-core": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "delay": 1.25,
-          "duration": 0.45
-        },
-        "morph-sat-geo": {
-          "effect": "entrance_fade",
-          "order": 6,
-          "delay": 1.35,
-          "duration": 0.45
-        }
+        "p05-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p05-earth-sats": { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.5 },
+        "p05-step1": { "effect": "entrance_rise_up", "order": 3, "trigger": "after-previous", "delay": 0.15, "duration": 0.45 },
+        "p05-ranging": { "effect": "entrance_wipe", "order": 4, "trigger": "after-previous", "delay": 0.15, "duration": 0.6 },
+        "p05-formula": { "effect": "entrance_zoom", "order": 5, "trigger": "with-previous", "delay": 0.2, "duration": 0.45 },
+        "p05-step2": { "effect": "entrance_rise_up", "order": 6, "trigger": "after-previous", "delay": 0.15, "duration": 0.45 },
+        "p05-step3": { "effect": "entrance_rise_up", "order": 7, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
-    "06_active_to_passive": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "05_constellation_growth",
-        "pairs": {
-          "beidou-earth": {
-            "from": "morph-earth-core",
-            "to": "morph-earth-core"
-          },
-          "beidou-geo-sat": {
-            "from": "morph-sat-geo",
-            "to": "morph-sat-geo"
-          }
-        }
-      },
+    "06_hybrid_constellation": {
       "groups": {
-        "morph-earth-core": { "effect": "none" },
-        "morph-sat-geo": { "effect": "none" },
-        "p06-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p06-signal-diagram": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.2,
-          "duration": 0.5
-        },
-        "p06-active-panel": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 3,
-          "delay": 0.55,
-          "duration": 0.5,
-          "decelerate": 0.7
-        },
-        "p06-passive-panel": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 4,
-          "delay": 0.95,
-          "duration": 0.5,
-          "decelerate": 0.7
-        },
-        "p06-isl-panel": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 5,
-          "delay": 1.35,
-          "duration": 0.5,
-          "decelerate": 0.7
-        }
+        "p06-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p06-orbit-meo": { "effect": "entrance_zoom", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.55 },
+        "p06-orbit-igso": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p06-orbit-geo": { "effect": "entrance_fade", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p06-orbit-specs": { "effect": "entrance_rise_up", "order": 5, "trigger": "with-previous", "delay": 0.25, "duration": 0.5 },
+        "p06-chart-header": { "effect": "entrance_fade", "order": 6, "trigger": "after-previous", "delay": 0.2, "duration": 0.4 },
+        "p06-constellation-chart": { "effect": "entrance_wipe", "order": 7, "trigger": "with-previous", "delay": 0.15, "duration": 0.6 }
       }
     },
-    "07_hybrid_constellation": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "06_active_to_passive",
-        "pairs": {
-          "beidou-earth": {
-            "from": "morph-earth-core",
-            "to": "morph-earth-core"
-          },
-          "beidou-geo-sat": {
-            "from": "morph-sat-geo",
-            "to": "morph-sat-geo"
-          }
-        }
-      },
+    "07_high_orbit_coverage": {
       "groups": {
-        "morph-earth-core": { "effect": "none" },
-        "morph-sat-geo": { "effect": "none" },
-        "p07-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "morph-sat-meo-1": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.45
-        },
-        "p07-geo-spec": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.55,
-          "duration": 0.5
-        },
-        "p07-igso-spec": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 0.9,
-          "duration": 0.5
-        },
-        "p07-meo-spec": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "delay": 1.25,
-          "duration": 0.5
-        },
-        "p07-advantage-bar": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "up" },
-          "order": 6,
-          "delay": 1.6,
-          "duration": 0.5,
-          "decelerate": 0.7
-        }
+        "p07-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p07-map-base": { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.15, "duration": 0.5 },
+        "p07-geo-points": { "effect": "entrance_zoom", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p07-service-zone": { "effect": "entrance_fade", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.55 },
+        "p07-anti-occlusion": { "effect": "entrance_rise_up", "order": 5, "trigger": "after-previous", "delay": 0.2, "duration": 0.55 },
+        "p07-takeaways": { "effect": "entrance_fade", "order": 6, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
-    "08_positioning_principle": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "07_hybrid_constellation",
-        "pairs": {
-          "beidou-earth": {
-            "from": "morph-earth-core",
-            "to": "morph-earth-core"
-          },
-          "beidou-meo-sat": {
-            "from": "morph-sat-meo-1",
-            "to": "morph-sat-meo-1"
-          }
-        }
-      },
+    "08_inter_satellite_link": {
       "groups": {
-        "morph-earth-core": { "effect": "none" },
-        "morph-sat-meo-1": { "effect": "none" },
-        "p08-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p08-trilateration-stage": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.5
-        },
-        "p08-receiver-pin": {
-          "effect": "entrance_zoom",
-          "order": 3,
-          "delay": 0.55,
-          "duration": 0.45
-        },
-        "p08-formula-frame": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 0.85,
-          "duration": 0.5
-        },
-        "p08-pseudorange-formula": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "delay": 0.95,
-          "duration": 0.5
-        },
-        "p08-unknowns-xyz": {
-          "effect": "entrance_fade",
-          "order": 6,
-          "delay": 1.35,
-          "duration": 0.5
-        },
-        "p08-unknown-clock": {
-          "effect": "entrance_fade",
-          "order": 7,
-          "delay": 1.7,
-          "duration": 0.5
-        }
+        "p08-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p08-earth-ground": { "effect": "entrance_zoom", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.55 },
+        "p08-isl-mesh": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.65 },
+        "p08-left-note": { "effect": "entrance_rise_up", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p08-right-note": { "effect": "entrance_rise_up", "order": 5, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
-    "09_open_performance": {
+    "09_public_performance": {
+      "transition": { "effect": "reveal", "duration": 0.55 },
       "groups": {
-        "p09-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p09-top-kpis": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.5
-        },
-        "p09-accuracy-benchmark": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.65,
-          "duration": 0.55
-        },
-        "p09-sisre-card": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 1.05,
-          "duration": 0.5
-        },
-        "p09-ppp-card": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "up" },
-          "order": 5,
-          "delay": 1.4,
-          "duration": 0.5,
-          "decelerate": 0.7
-        }
+        "p09-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p09-kpis": { "effect": "entrance_rise_up", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.55 },
+        "p09-chart-header": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.4 },
+        "p09-accuracy-chart": { "effect": "entrance_wipe", "order": 4, "trigger": "with-previous", "delay": 0.15, "duration": 0.6 },
+        "p09-sisre-note": { "effect": "entrance_rise_up", "order": 5, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
     "10_short_message": {
+      "transition": { "effect": "fade", "duration": 0.65 },
       "groups": {
-        "p10-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p10-signal-arc": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "up" },
-          "order": 2,
-          "delay": 0.3,
-          "duration": 0.65
-        },
-        "morph-geo-relay": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.55,
-          "duration": 0.45
-        },
-        "p10-rsmc-card": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 0.85,
-          "duration": 0.55
-        },
-        "p10-gsmc-card": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "delay": 1.25,
-          "duration": 0.55
-        }
+        "p10-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.5 },
+        "p10-beam": { "effect": "entrance_wipe", "order": 2, "trigger": "after-previous", "delay": 0.25, "duration": 0.65 },
+        "p10-rsmc": { "effect": "entrance_rise_up", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.55 },
+        "p10-global": { "effect": "entrance_rise_up", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 }
       }
     },
     "11_seven_services": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "10_short_message",
-        "pairs": {
-          "beidou-geo-relay": {
-            "from": "morph-geo-relay",
-            "to": "morph-geo-relay"
-          }
-        }
-      },
       "groups": {
-        "morph-geo-relay": { "effect": "none" },
-        "p11-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p11-global-tier": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.35,
-          "duration": 0.55
-        },
-        "p11-regional-tier": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.85,
-          "duration": 0.55
-        }
+        "p11-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p11-summary": { "effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.45 },
+        "p11-services-table": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.6 }
       }
     },
-    "12_applications": {
+    "12_applications_life": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "p12-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p12-sectors-row1": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.3,
-          "duration": 0.55
-        },
-        "p12-sectors-row2": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "delay": 0.7,
-          "duration": 0.55
-        },
-        "p12-timing-ribbon": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "up" },
-          "order": 4,
-          "delay": 1.15,
-          "duration": 0.5,
-          "decelerate": 0.7
-        }
+        "p12-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.45 },
+        "p12-sectors-a": { "effect": "entrance_rise_up", "order": 2, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p12-sectors-b": { "effect": "entrance_rise_up", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p12-phone-hero": { "effect": "entrance_zoom", "order": 4, "trigger": "after-previous", "delay": 0.25, "duration": 0.55 }
       }
     },
     "13_industry_scale": {
       "groups": {
-        "p13-header": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "p13-industry-output": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.3,
-          "duration": 0.55
-        },
-        "p13-smartphone-panel": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 3,
-          "delay": 0.8,
-          "duration": 0.5,
-          "decelerate": 0.7
-        },
-        "p13-terminal-panel": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "order": 4,
-          "delay": 1.2,
-          "duration": 0.5,
-          "decelerate": 0.7
-        }
+        "p13-header": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.4 },
+        "p13-total-kpi": { "effect": "entrance_rise_up", "order": 2, "trigger": "with-previous", "delay": 0.2, "duration": 0.55 },
+        "p13-terminals": { "effect": "entrance_fade", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p13-chart-header": { "effect": "entrance_fade", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.4 },
+        "p13-industry-chart": { "effect": "entrance_zoom", "order": 5, "trigger": "with-previous", "delay": 0.15, "duration": 0.6 }
       }
     },
     "14_vision_2035": {
+      "transition": { "effect": "fade", "duration": 0.7 },
       "groups": {
-        "p14-vision-arcs": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "delay": 0.1,
-          "duration": 0.65
-        },
-        "p14-closing-hero": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "delay": 0.25,
-          "duration": 0.6
-        },
-        "p14-arc-summary": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "order": 3,
-          "delay": 0.8,
-          "duration": 0.65
-        },
-        "p14-vision-pillars": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "delay": 1.35,
-          "duration": 0.6
-        }
+        "p14-title": { "effect": "entrance_fade", "order": 1, "trigger": "with-previous", "delay": 0.0, "duration": 0.55 },
+        "p14-horizon-arcs": { "effect": "entrance_wipe", "order": 2, "trigger": "with-previous", "delay": 0.25, "duration": 0.7 },
+        "p14-ubiquitous": { "effect": "entrance_rise_up", "order": 3, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p14-integrated": { "effect": "entrance_rise_up", "order": 4, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p14-intelligent": { "effect": "entrance_rise_up", "order": 5, "trigger": "after-previous", "delay": 0.2, "duration": 0.5 },
+        "p14-closing-line": { "effect": "entrance_fade", "order": 6, "trigger": "after-previous", "delay": 0.25, "duration": 0.6 }
       }
     }
   }
