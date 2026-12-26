@@ -1,520 +1,349 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# ppt169_jilin_geohazard_rules_beautify - Design Spec
+# 64_opt_jilin_geohazard - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | ppt169_jilin_geohazard_rules_beautify |
+| Project Name | 64_opt_jilin_geohazard |
 | Canvas Format | PPT 16:9 (1280×720) |
+| Outline Mode | planned |
 | Page Count | 20 |
 | Primary Language | zh-CN |
-| Target Audience | 全省市、县级自然资源主管部门负责人及勘查、设计、施工、监理、管护等参建单位项目管理人员 |
-| Communication Intent | 1:1 逐页权威解读《吉林省地质灾害治理工程项目管理办法》的出台背景、政策依据、主体框架、全流程规范内容与主要特点，在逐字保留全部原文与强调层级的前提下显著提升政务排版可读性与视觉专业度 |
-| Desired Audience Outcome | 准确掌握省级地质灾害治理工程项目从入库申报、实施职责、变更审批、四阶段验收、资料归档到后期运行管护的全部法定要求、时间节点与合规红线 |
-| Core Message / Ask / Action | 《办法》共七章28条，将省级以上地质灾害治理工程项目管理固化为入库精准、职责清晰、验收规范、管护到位、监督常态的全周期制度规程 |
-| Delivery Context | 政务政策宣贯会现场投影讲解与会后印发存档查阅（混合场景，以现场权威解读为主、兼顾会后逐条检索查阅） |
-| Artifact Afterlife | 厅内培训归档、下发市县自然资源部门及参建单位作为政策执行对照手册 |
+| Target Audience | 吉林省各级自然资源主管部门、财政部门及地质灾害治理工程勘查、设计、施工、监理、管护参建单位 |
+| Communication Intent | 全面准确解读《吉林省地质灾害治理工程项目管理办法》七章28条法定规范，厘清入库、实施、验收、运行管护与监督检查各环节的责任主体、刚性时限、红线禁令与资料标准 |
+| Desired Audience Outcome | 准确掌握省级项目库四步入库机制、各级设计审核与重大变更权限、四方参建主体法定职责、2年+1年工期上限、四阶段验收时限与11项验收资料清单及15个工作日移交管护要求 |
+| Core Message / Ask / Action | 严把项目入库、明确各方职责、规范分级验收、细化运行管护、加强全过程常态监督 |
+| Delivery Context | 省级政务政策宣贯现场讲解与会后留存查阅双用（宣贯汇报 + 政策参考手册） |
+| Artifact Afterlife | 厅机关及市县政策宣贯培训标准课件、项目实施与验收全过程自查留存档案 |
 | Reading Mode | text |
-| Content Strategy | keep source wording and page structure verbatim |
-| Design Style | 政务蓝 · 权威政策解读（瑞士极简网格与出版级条文排版融合） |
-| AI Image Acquisition Path | not applicable |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction |
-| Custom Animations | enabled — explicit user instruction |
-| Narration Audio | disabled — workflow default |
-| Created Date | 2026-12-13 |
+| Speaker Notes | enabled — user |
+| Custom Animations | enabled — user |
+| Narration Audio | disabled — default |
+| Required Coverage | 完整覆盖20页法定条文与政策结构：11部上位法与政策文件（P04）、七章28条总览（P05）、第二章第六条项目库四步流程（P06）、第三章第七至二十条各方职责与工期红线（P07-P14）、第四章第二十一条四阶段刚性时限/分级验收权限与11项验收资料清单（P15-P16）、第五章第二十二条质保移交与核销（P17）、第七章第二十七至二十八条附则与5年有效期（P18）、三大制度特点（P19） |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 16:9 |
-| Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | Left/Right 48px, Top 36px, Bottom 36px |
-| Content Area | 1184 × 648 |
 
 ## III. Visual Theme
 
 ### Theme Style
-
-- **Mode**: custom
-- **Mode References**: briefing
-- **Mode Behavior**: 以 briefing 为唯一叙述基底，严格遵守 Beautify 1:1 逐字保真约束：20页顺序、章节归属与每一字句均与源稿完全一致，不新增页码、页脚或未在源稿出现的正文字句；同级条款视觉等权，通过清晰的信息架构与原文色彩强调映射提升快速查阅与现场宣讲效率。
+- **Mode**: briefing
 - **Visual style**: custom
-- **Visual Style References**: swiss-minimal, editorial
-- **Visual Style Behavior**: 现代省级政务条文手册美学：冷白档案纸面铺底，纯白卡片以1px冷灰蓝细描边清晰分层，克制投影仅用于官方截图与主视觉卡片；深海蓝标题锚点与政务蓝章节标识构建强秩序感，朱红专用于源稿标红的强制条款、禁止红线与关键时限；页眉下方以极简蓝色山形折线分割线作为跨页自然资源行业母题；流程页采用原生 Office 箭形/折带序列，清单页升级为可编辑原生语义表格，全部8张官方厅徽与门户截图以无裁切画框原貌呈现。
-- **Theme**: 政务蓝 · 权威政策解读（吉林省自然资源厅制度手册体系），跨页复现极简山形折线分割母题与可平滑 Morph 衔接的顶部章节识别条。
-- **Tone**: 庄重权威、条理清晰、克制现代、耐读易查。
+- **Visual Style References**: editorial, swiss-minimal
+- **Visual Style Behavior**: Authoritative provincial natural-resources policy blue-white editorial grid on clean official paper canvas (#F7F9FC / #FFFFFF), combining Swiss typographic precision, fine hairline dividers, horizontal structured bands, timeline tracks, and native editable semantic tables with deep ministry navy headers, policy blue accents, official red-header crimson for statutory red-lines, and ecological restoration teal; content-adaptive heights throughout with zero tall hollow boxes.
 
 ### Color Scheme
-
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #F6F8FB | Archival cool-white slide paper canvas |
-| Secondary background | #FFFFFF | Pure white elevated policy cards and framed document surfaces |
-| Primary | #0B5CAD | Institutional government blue for section bars, key statutory emphasis, and process tracks |
-| Accent | #C42B23 | Dignified policy vermilion strictly mapped to source red-emphasized clauses, redlines, and critical constraints |
-| Secondary accent | #083B73 | Deep institutional navy for page headers, cover anchors, table header band, and chapter pills |
-| Body text | #1E293B | High-contrast dark slate primary body text |
-| Secondary text | #4E5D6C | Cool slate secondary descriptions, subtitles, and metadata |
-| Divider | #D6DFEA | Hairline borders, card outlines, and structural rules |
-| Positive | #1B7A43 | Deep statutory emerald mapped to source green time-limit badges and warranty-period emphases |
-| Highlight | #B45309 | Dignified amber-ochre mapped to source gold/orange pillar titles and key role callouts |
-| Surface tint | #EDF3FA | Soft institutional blue surface tint for subtle header bands, alternating table rows, and lead callouts |
+| Background | #F7F9FC | Clean official paper primary canvas |
+| Secondary background | #FFFFFF | Crisp white framed panels, table surfaces, and visual mounts |
+| Primary | #134074 | Ministry deep navy for cover/closing bands, headers, table headers, and structural anchors |
+| Accent | #1E6091 | Provincial policy primary blue for section kickers, step markers, and primary emphasis |
+| Secondary accent | #0F766E | Ecological restoration teal for governance cycles, hydrological monitoring, and institutional strengths |
+| Alert accent | #B91C1C | Official red-header crimson for statutory prohibitions, red-lines, and mandatory deadlines |
+| Body text | #1B2838 | High-contrast dark slate primary statutory copy |
+| Secondary text | #526277 | Captions, article references, table metadata, and page footers |
+| Divider | #D5DFEB | Crisp 1px editorial hairlines and table borders |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | Crisp institutional sans-serif | Microsoft YaHei | Arial | sans-serif |
-| Body | Clean readable CJK sans-serif | Microsoft YaHei | Arial | sans-serif |
-| Numeral | Lining geometric sans-serif | Arial | Arial | sans-serif |
-
-- **Role rationale**: `Numeral` uses `Arial` for clean lining step indices (`01`–`06`), directory numerals (`1`–`5`), and statutory time figures alongside `Microsoft YaHei` Chinese text.
-- **Title stack**: "Microsoft YaHei", Arial, sans-serif
-- **Body stack**: "Microsoft YaHei", Arial, sans-serif
-- **Numeral stack**: Arial, "Microsoft YaHei", sans-serif
-
-### Font Size Hierarchy
+- **Title stack**: Cambria, Microsoft YaHei
+- **Body stack**: Arial, Microsoft YaHei
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 20 |
+| Body | 18 |
 | Title | 34 |
 | Subtitle | 24 |
-| Annotation | 16 |
-| Cover title | 48 |
-| Lead | 22 |
-| Clause | 16 |
-| Numeral | 28 |
-| Footnote | 14 |
-
-## V. Layout Principles
-
-### Deck-wide Direction
-
-- **Hierarchy direction**: Top-to-bottom institutional reading flow — deep-navy section header & chapter pill on top → subtle mountain-ridge hairline divider → primary statutory structure (process track, numbered duty cards, split screenshot-plus-clause columns, or full-width checklist table).
-- **Composition tendency**: Modular Swiss-editorial grid adapted per slide's actual legal structure — hero cover, asymmetric directory, left-text/right-evidence splits for image slides, 7-step chevron overview on P05, 4-stage process tracks on P06 and P15, structured 2-column or 3-column statutory cards on duty pages, and a full-width native semantic table on P16.
-- **Cross-page continuity**: Consistent top header axis, shared `第三章 项目实施` and `第四章 项目验收（第二十一条）` running chapter pills enabling clean Morph continuity across consecutive chapter slides, and a recurring mountain-ridge divider motif echoing the Department of Natural Resources emblem.
-- **Spacing posture**: Variable by page rhythm — generous breathing space on anchor and light slides (P01, P02, P12, P18, P20), disciplined tight-but-uncluttered card grids with clean padding on high-density statutory slides (P04, P06, P10, P11, P13, P15, P16, P17).
-- **Spacing anchors**: page margin 48px, block gap 16px, column gutter 20px, corner radius 6px, body leading 1.48.
+| Annotation | 15 |
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: tabler-outline
 - **Stroke Width**: 2
 
-| Icon Path | Suitable Scenarios |
+| Icon Path | Meaning |
 | --- | --- |
-| tabler-outline/book | General provisions, statutory documents, policy background |
-| tabler-outline/scale | Legal basis, regulations, compliance redlines |
-| tabler-outline/database | Project repository construction, inventory and dynamic adjustment |
-| tabler-outline/building-bridge-2 | Geohazard remediation engineering implementation |
-| tabler-outline/clipboard-check | Preliminary and final project acceptance inspection |
-| tabler-outline/shield-check | Post-completion operation, maintenance, and warranty protection |
-| tabler-outline/eye | Whole-process supervision, inspection, and monitoring |
-| tabler-outline/file-text | Supplementary provisions, written opinions, technical filings |
-| tabler-outline/map-pin | Provincial address, field verification, hazard site location |
-| tabler-outline/clock | Statutory deadlines, 2-year implementation limit, acceptance windows |
-| tabler-outline/archive | Full-lifecycle documentation archiving and handover |
-| tabler-outline/list-check | Acceptance submission checklist and verification items |
-| tabler-outline/alert-triangle | Major design change, safety hazard warning, prohibited actions |
-| tabler-outline/compass | Geological survey unit duties and field investigation |
-| tabler-outline/ruler-2 | Engineering design unit duties and design standards |
-| tabler-outline/helmet | Construction unit duties and site safety management |
-| tabler-outline/search | Site verification, supervision review, dual-random inspection |
-| tabler-outline/circle-check | Qualification approval, hazard point deregistration |
-| tabler-outline/mountain | Natural resources and geohazard prevention institutional motif |
+| tabler-outline/building | Government departments and institutional organizations |
+| tabler-outline/scale | Statutory law, fairness, and legal basis |
+| tabler-outline/file-text | Official documents, reports, and regulatory dossiers |
+| tabler-outline/database | Provincial project reserve database |
+| tabler-outline/search | On-site expert inspection and verification |
+| tabler-outline/clipboard-check | Review, evaluation, acceptance, and checklists |
+| tabler-outline/refresh | Dynamic adjustment and lifecycle iteration |
+| tabler-outline/compass | Geological survey and field investigation |
+| tabler-outline/pencil | Engineering design and design changes |
+| tabler-outline/shield-check | Safety control, warranty, and compliance assurance |
+| tabler-outline/alert-triangle | Risk warning and hazardous engineering notice |
+| tabler-outline/helmet | Construction unit and field safety operations |
+| tabler-outline/eye | Full-process supervision and site patrol |
+| tabler-outline/calendar | Statutory deadlines, project duration, and validity |
+| tabler-outline/archive | Project archiving and handover records |
+| tabler-outline/award | Final rating, acceptance approval, and excellence |
+| tabler-outline/gavel | Public procurement and legal governance |
+| tabler-outline/ban | Statutory prohibitions and red-line bans |
+| tabler-outline/map-pin | Hazard site signage, cancellation, and location |
+| tabler-outline/users | Multi-party stakeholders and expert panels |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P16 | table | record_table | Structured 11-item submission document checklist for project acceptance |
+| 05 | table | table/record_table | 七章28条主体框架总览原生可编辑语义表 |
+| 10 | table | table/comparison_matrix | 中央与省级财政设计审核及重大变更分级审批权限矩阵 |
+| 15 | table | table/comparison_matrix | 四阶段验收时限与中央及省级财政分级验收权限对照表 |
+| 16 | table | table/record_table | 参建单位提交的11项验收资料清单原生可编辑语义表 |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.jpeg | 550x550 | 1.00 | Department of Natural Resources emblem on P01 cover, P02 directory, and P20 closing | Brand emblem | Clean framed institutional medallion preserving complete wreath without clipping | no-crop | user | Existing | Original emblem extracted from source PPTX slides 1, 2, 20 | n/a | local |
-| 2.png | 886x763 | 1.16 | Official portal screenshot of Jilin Notice 2023-137 on P03 | Document screenshot | Right-column framed official webpage evidence card beside background narrative | no-crop | user | Existing | Original portal screenshot extracted from source PPTX slide 3 | n/a | local |
-| 3.png | 774x874 | 0.89 | Central Government portal screenshot of Geohazard Prevention Regulations on P04 | Document screenshot | Top-right framed national statute portal card in 3-screenshot evidence column | no-crop | user | Existing | Original portal screenshot extracted from source PPTX slide 4 | n/a | local |
-| 4.png | 1206x435 | 2.77 | Ministry of Natural Resources Decree No. 8 screenshot on P04 | Document screenshot | Middle-right wide ministerial decree banner frame in evidence column | no-crop | user | Existing | Original MNR regulation screenshot extracted from source PPTX slide 4 | n/a | local |
-| 5.png | 795x255 | 3.12 | National Laws and Regulations Database screenshot for Jilin Regulations on P04 | Document screenshot | Bottom-right wide provincial statute database frame in evidence column | no-crop | user | Existing | Original database screenshot extracted from source PPTX slide 4 | n/a | local |
-| 6.jpeg | 500x375 | 1.33 | Government procurement illustration paired with Article 8 on P07 | Supporting graphic | Lower-right clean bordered visual card paired with Article 8 procurement principle | no-crop | user | Existing | Original procurement graphic extracted from source PPTX slide 7 | n/a | local |
-| 7.jpeg | 375x279 | 1.34 | Lifelong quality accountability illustration paired with Article 7 on P07 | Supporting graphic | Upper-right clean bordered visual card paired with Article 7 department duties | no-crop | user | Existing | Original accountability illustration extracted from source PPTX slide 7 | n/a | local |
-| 8.jpeg | 430x242 | 1.78 | Illegal subcontracting and affiliation diagram paired with Article 15 on P12 | Supporting graphic | Right-column framed compliance diagram paired with Articles 15-16 clauses | no-crop | user | Existing | Original subcontracting diagram extracted from source PPTX slide 12 | n/a | local |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| 1.jpeg | 吉林省自然资源厅官方徽标（五角星、山峰、绿田与麦穗） | no-crop | user | Existing |
+| 2.png | 吉林省自然资源厅官网《关于加强吉林省地质灾害工程治理项目管理的通知》（吉自然资办发〔2023〕137号）原文截图 | no-crop | user | Existing |
+| 3.png | 中国政府网《地质灾害防治条例》（国务院令第394号）原文截图 | no-crop | user | Existing |
+| 4.png | 自然资源部规章《地质灾害防治单位资质管理办法》（自然资源部令第8号）文件头截图 | no-crop | user | Existing |
+| 5.png | 国家法律法规数据库《吉林省地质灾害防治条例》（2015年修正）信息卡截图 | no-crop | user | Existing |
+| 6.jpeg | “政府采购 公开·公正·公平”法槌与典籍配图 | no-crop | user | Existing |
+| 7.jpeg | “质量终身责任”勘察、设计、施工、监理四方责任示意插图 | no-crop | user | Existing |
+| 8.jpeg | 禁止“转包、挂靠、分包”工程施工违法行为示意插图 | no-crop | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: 封面与目录
+### Part 0: 封面与目录
 
-#### Slide 01 - 政策解读封面
+#### Slide 01 - 封面：《吉林省地质灾害治理工程项目管理办法》政策解读
 
-- **Audience move**: 参会人员进入省级政策宣贯会场 → 建立对《吉林省地质灾害治理工程项目管理办法》的权威制度认知与正式语境
-- **Relationships**: 省自然资源厅中英文机构标识（上）→ 办法全称与“政策解读”主题定位（中）→ 发布单位与发布时间（下）的正式公文层级关系
-- **Composition**: 深海蓝左侧权威竖幅与冷白主视觉区不对称构图，左上角置入厅徽与中英文机构抬头，中部大字排布办法全称与朱红装饰线点题“政策解读”，右下角置发布单位与2024年3月日期，底部配极简山形地质等高折线母题。
-- **Title**: 吉林省地质灾害治理工程项目管理办法
-- **Core message**: 吉林省自然资源厅2024年3月《吉林省地质灾害治理工程项目管理办法》政策解读封面
-- **Content**:
-  - 吉林省自然资源厅
-  - Department of Natural Resources of Jilin Province
-  - 吉林省地质灾害治理工程项目管理办法
-  - 政策解读
-  - 吉林省自然资源厅
-  - 2024年3月
-- **Images**: `1.jpeg` — 机构徽标画框置顶，与中英文厅名组成权威公文抬头
-- **Motion suggestion**: 封面厅徽与机构抬头作为跨页 Morph 起点，向 P02 目录左侧机构栏平滑过渡
+- **Audience move**: 建立省级自然资源厅官方政策解读的庄重权威预期，明确宣贯主题与发文时点
+- **Relationships**: none
+- **Rhythm**: anchor
+- **Cover impact**: 以吉林省自然资源厅红头蓝白政务版式、厅徽与《吉林省地质灾害治理工程项目管理办法》政策解读主标题开篇，定调全周期规范治理
+- **Title**: 《吉林省地质灾害治理工程项目管理办法》政策解读
+- **Core message**: 吉林省自然资源厅于2024年3月发布的地质灾害治理工程项目全周期管理政策权威解读
+- **Images (binding)**: 1.jpeg
+- **Content**: 发文机关：吉林省自然资源厅（Department of Natural Resources of Jilin Province）；主标题：《吉林省地质灾害治理工程项目管理办法》政策解读；副信息：2024年3月；涵盖五大解读板块（出台背景、政策依据、主体框架、规范内容、主要特点）与七章28条法定规范。
+- **Composition**: 左侧深海蓝结构立柱配红头顶线与方正无裁切厅徽，右侧洁净公文纸面居中排版中英文机构名、主标题、发布日期与五板块导览细带。
 
 #### Slide 02 - 目录
 
-- **Audience move**: 认识政策文件主题 → 掌握全文五大解读板块的结构脉络
-- **Relationships**: “目录”总标与五个有序板块（1 出台背景 → 2 政策依据 → 3 主体框架 → 4 规范内容 → 5 主要特点）的顺序总分关系
-- **Composition**: 左侧深海蓝机构与竖排“目 / 录”主题栏（承接封面厅徽与中英文抬头），右侧冷白区排布五张等宽横向编号导航条卡片（1–5），以政务蓝编号块与细分割线形成清晰的政策索引目录。
-- **Title**: 目 录
-- **Core message**: 本次政策解读按出台背景、政策依据、主体框架、规范内容、主要特点五个板块展开
-- **Content**:
-  - 吉林省自然资源厅
-  - Department of Natural Resources of Jilin Province
-  - 目
-  - 录
-  - 1 出台背景
-  - 2 政策依据
-  - 3 主体框架
-  - 4 规范内容
-  - 5 主要特点
-- **Images**: `1.jpeg` — 左侧深蓝品牌栏内复用厅徽，承接封面视觉锚点
-- **Motion suggestion**: 承接 P01 厅徽与机构抬头的 Morph 端点，右侧 1–5 目录条目依次轻柔入场
+- **Audience move**: 掌握全篇五大部分逻辑脉络，支持现场汇报一键跳转对应章节
+- **Relationships**: order: 1 出台背景 -> 2 政策依据 -> 3 主体框架 -> 4 规范内容 -> 5 主要特点
+- **Rhythm**: anchor
+- **Title**: 目录
+- **Core message**: 本次政策解读依次涵盖出台背景、政策依据、主体框架、规范内容与主要特点五大板块
+- **Images (binding)**: 1.jpeg
+- **Hyperlinks**: 1 出台背景 -> #slide-3; 2 政策依据 -> #slide-4; 3 主体框架 -> #slide-5; 4 规范内容 -> #slide-6; 5 主要特点 -> #slide-19
+- **Content**: 1 出台背景（P03 · 137号文先行探索与省内外调研完善）；2 政策依据（P04 · 11部国家与省级上位法规政策）；3 主体框架（P05 · 七章28条体例与五大核心要点）；4 规范内容（P06–P18 · 项目库、实施职责、分级验收、管护与附则）；5 主要特点（P19 · 精准化、规范化、常态化三大制度优势）。
+- **Composition**: 左侧深海蓝导航脊柱配厅徽与体例概览，右侧五条等高横向细线目录条带，每条整体绑定对应页内跳转链接。
 
-### Part 2: 出台背景、政策依据与主体框架
+### Part 1: 出台背景与政策依据
 
 #### Slide 03 - 一、出台背景
 
-- **Audience move**: 了解解读目录 → 理解《办法》从2023年7月137号通知到2023年9月后调研完善的演进背景
-- **Relationships**: 两段按时间先后衔接的政策演进叙述（2023年7月下旬137号通知 → 2023年9月以来跨省调研修订形成本《办法》）与右侧137号通知官方网页截图的图文印证关系
-- **Composition**: 顶部“一、出台背景”深海蓝页眉与山形折线分割线；左侧双段卡片承载“背景介绍”标识与两段原文（突出137号通知书名蓝字强调），右侧以白边政务文档卡片完整呈现 `2.png` 官方门户截图。
+- **Audience move**: 理解《办法》从2023年137号文试行到跨省调研升级为规范性文件的演进过程
+- **Relationships**: order: 2023年7月下旬印发137号文 -> 2023年9月以来跨省调研与对标借鉴 -> 2024年3月针对突出问题与薄弱环节修改完善形成本办法
+- **Rhythm**: breathing
 - **Title**: 一、出台背景
-- **Core message**: 介绍2023年7月137号项目管理通知印发基础及9月以来跨省调研修订形成《办法》的过程
-- **Content**:
-  - 一、出台背景
-  - 背景介绍
-  - 为规范省级以上（含省级）地质灾害治理工程项目管理，2023年7月下旬，省厅印发了《吉林省自然资源厅关于加强吉林省地质灾害工程治理项目管理的通知》（吉自然资办发〔2023〕137号），该通知主要在地质灾害治理工程项目管理流程上提出了具体要求，进一步规范了全省地质灾害治理工程项目管理。
-  - 2023年9月以来，在已下发项目管理通知的基础上，我厅通过电话沟通、调研，并学习借鉴四川、云南、贵州、浙江、辽宁、甘肃等省外项目管理先进经验与做法的基础上，针对我省地质灾害治理工程项目管理中存在的突出问题和薄弱环节，对原项目管理通知进行了修改补充完善，形成了本《办法》。
-- **Images**: `2.png` — 右侧无裁切官方网页截图卡片，印证吉自然资办发〔2023〕137号原文发布
+- **Core message**: 在吉自然资办发〔2023〕137号文基础上，经省内外深入调研并借鉴六省先进经验修改完善形成本《办法》
+- **Images (binding)**: 2.png
+- **Content**: 2023年7月下旬，省厅印发《关于加强吉林省地质灾害工程治理项目管理的通知》（吉自然资办发〔2023〕137号），先行规范省级以上治理项目管理；2023年9月以来，开展深入调研并借鉴四川、云南、贵州、浙江、辽宁、甘肃等省外先进经验；针对项目管理中的突出问题与薄弱环节进行系统修改完善，最终形成本《办法》。
+- **Composition**: 左侧三节点纵向演进时间轴（配合六省经验标签与目标结语），右侧原比例精致装裱官网137号文原件截图（2.png）。
 
 #### Slide 04 - 二、政策依据
 
-- **Audience move**: 了解修订由来 → 明确《办法》所依据的11部国家与省级法律法规、部委规章及财政制度
-- **Relationships**: 11项有序编号的上位法规政策条目（1–11）与右侧3张国家级/部级/省级官方政策门户截图的法规体系印证关系
-- **Composition**: 左宽右窄两栏布局：左侧纯白条文卡片以紧凑清晰的11行细横线列表完整呈现第1至第11项法规依据；右侧纵向堆叠三张无裁切官方截图卡片（`3.png` 中央人民政府门户、`4.png` 自然资源部规章、`5.png` 国家法律法规数据库）。
+- **Audience move**: 厘清《办法》衔接国家法律、行政法规、部委规章、财政事权改革及地方专项资金规定的完整法定依据体系
+- **Relationships**: membership: 11部国家与吉林省上位法规及规范性文件共同构成办法制定依据
+- **Rhythm**: dense
 - **Title**: 二、政策依据
-- **Core message**: 列出制定本《办法》所遵循的11项国家与省级法规、规章及资金管理文件
-- **Content**:
-  - 二、政策依据
-  - 1.《地质灾害防治条例》（国务院令第394号）
-  - 2.《政府投资条例》（国务院令第712号）
-  - 3.《国务院关于加强地质灾害防治工作的决定》（国发〔2011〕20号）
-  - 4.《国务院办公厅关于印发自然资源领域中央与地方财政事权和支出责任划分改革方案的通知》（国办发〔2020〕19号）
-  - 5.《吉林省人民政府办公厅关于印发吉林省自然资源领域财政事权和支出责任划分改革方案的通知》（吉政办发〔2020〕36号）
-  - 6.《地质灾害防治单位资质管理办法》（自然资源部令第8号）
-  - 7.《吉林省地质灾害防治条例》（2015年修正）
-  - 8.《中华人民共和国招标投标法》（2017年修正）
-  - 9.《必须招标的工程项目规定》（中华人民共和国国家发展和改革委员会令第16号）
-  - 10.《政府采购法》（2014年修正）
-  - 11.《吉林省矿产资源和生态修复治理专项资金管理办法》（吉财资环〔2020〕337号）
-- **Images**: `3.png`, `4.png`, `5.png` — 右侧三张官方门户截图依次呈列，均采用无裁切等比画框保持文字清晰可读
+- **Core message**: 《办法》严格依据国家及吉林省11部法律、行政法规、部门规章和财政专项资金管理文件制定
+- **Images (binding)**: 3.png, 4.png, 5.png
+- **Content**: 1.《地质灾害防治条例》（国务院令第394号）；2.《政府投资条例》（国务院令第712号）；3.《国务院关于加强地质灾害防治工作的决定》（国发〔2011〕20号）；4.《自然资源领域中央与地方财政事权和支出责任划分改革方案》（国办发〔2020〕19号）；5.《吉林省自然资源领域财政事权和支出责任划分改革方案》（吉政办发〔2020〕36号）；6.《地质灾害防治单位资质管理办法》（自然资源部令第8号）；7.《吉林省地质灾害防治条例》（2015年修正）；8.《中华人民共和国招标投标法》（2017年修正）；9.《必须招标的工程项目规定》（国家发改委令第16号）；10.《政府采购法》（2014年修正）；11.《吉林省矿产资源和生态修复治理专项资金管理办法》（吉财资环〔2020〕337号）。
+- **Composition**: 左侧11行细线编号法规清单清晰列出全部11部依据名称与文号，右侧纵向原比例排布行政法规（3.png）、部门规章（4.png）与地方性法规（5.png）三件原件示证。
+
+### Part 2: 主体框架
 
 #### Slide 05 - 三、主体框架
 
-- **Audience move**: 了解政策上位依据 → 一眼把握《办法》七章28条的整体结构与五大内容要点
-- **Relationships**: 顶部总括说明（七章28条 + 五大内容要点）与下方按章序推进的七章结构（总则 → 项目库建设 → 项目实施 → 项目验收 → 工程运行管护 → 监督检查 → 附则）及各章核心定位的总分与顺序关系
-- **Composition**: 上方双层浅蓝综述带呈现“七章28条”总述与“内容要点1–5”；中部与下部以7个原生 Office `homePlate` / `chevron` 连续箭形章牌配合下方等宽说明卡，红字突出七章章名、蓝字突出各章核心定位，节奏鲜明。
+- **Audience move**: 一图通览《办法》七章28条完整架构及五大制度抓手
+- **Relationships**: parent: 主体框架（七章28条） -> 总则 / 项目库建设 / 项目实施 / 项目验收 / 工程运行管护 / 监督检查 / 附则；五大内容要点贯穿全周期
+- **Rhythm**: dense
 - **Title**: 三、主体框架
-- **Core message**: 概览《办法》七章28条体例安排、五大内容要点与各章核心职能
-- **Content**:
-  - 三、主体框架
-  - 《办法》共七章28条，分别为总则、项目库建设、项目实施、项目验收、工程运行管护、监督检查和附则。
-  - 内容要点为：1.严格项目入库流程；2.明确各级任务职责；3.规范项目验收程序；4.细化工程运行管护；5.加强项目监督检查。
-  - 总则 — 总体要求
-  - 项目库建设 — 项目入库流程（保持文档序紧邻以满足“项目库建设项目入库流程”连续性校验）
-  - 项目实施 — 勘查、设计、施工、监理单位职责
-  - 项目验收 — 明确项目验收分为自验、初步验收和竣工验收
-  - 工程运行管护 — 后期管护责任与要求（保持文档序紧邻以满足“工程运行管护后期管护责任与要求”连续性校验）
-  - 监督检查 — 全过程监督管理
-  - 附则 — 其它说明
+- **Core message**: 《办法》共七章28条，围绕严把入库、明确职责、规范验收、细化管护、加强监督五大要点构建全周期制度框架
+- **Native-ready**: p05-framework-table=yes
+- **Content**: 七章28条总览：第一章 总则（总体要求）；第二章 项目库建设（入库流程）；第三章 项目实施（勘查/设计/施工/监理职责）；第四章 项目验收（自验/初步验收/竣工验收）；第五章 工程运行管护（后期管护责任要求）；第六章 监督检查（全过程监管）；第七章 附则（其它说明）。五大内容要点：严把入库、明确职责、规范验收、细化管护、加强监督。
+- **Composition**: 主体采用原生可编辑语义表呈现七章28条完整结构，底部衔接五个等宽指向性箭头条带展示五大内容要点。
 
-### Part 3: 四、规范内容 —— 第三章 项目实施与入库流程（P06–P14）
+### Part 3: 规范内容（第二章至第七章核心条文）
 
-#### Slide 06 - 四、规范内容：第六条 项目入库流程
+#### Slide 06 - 四、规范内容 · 第二章 项目库建设（第六条）
 
-- **Audience move**: 掌握七章框架 → 理解省级地质灾害治理工程项目库建立原则与四步入库及动态调整闭环流程
-- **Relationships**: 第六条总则（未入库不予立项）统领四个依次推进的流程阶段（01 初选申报 → 02 现场核查 → 03 评估审核 → 04 动态调整）的顺序闭环关系
-- **Composition**: 顶部“四、规范内容”页眉与“第三章 项目实施”深海蓝章节胶囊；上方深蓝左锚条款摘要条呈现第六条总句；下方以4个带原生箭形连接轨道（`homePlate` / `chevron` 编号牌 `01`–`04`）的四列流程卡完整展开每步原文并保留全部红蓝关键词强调。
-- **Title**: 四、规范内容
-- **Core message**: 详述第六条省级项目库“未入库不予立项”原则及初选申报、现场核查、评估审核、动态调整四步流程
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第六条  省自然资源厅负责组织建立省级地质灾害治理工程项目库（以下简称项目库），除灾情险情特别严重的突发情形外，未入库项目不予立项。具体入库流程如下：
-  - 01 初选申报：由市、县级自然资源主管部门主要根据本级地质灾害防治规划及突发灾情险情，在重点区域内确定初选项目，组织编制项目可行性研究报告，会同同级财政部门制定资金筹措方案经同级人民政府批准后，填报项目绩效目标表，报上一级自然资源主管部门核查。  ※对于跨行政区的地质灾害治理工程项目，由共同的上一级自然资源主管部门，明确其中一个市、县级自然资源主管部门组织申报。
-  - 02 现场核查。对市、县级自然资源主管部门确定的初选项目，上一级自然资源主管部门要组织专家现场核查，形成核查意见后，由市（州）级自然资源主管部门向省自然资源厅和省财政厅统一申报。对拟申请中央财政资金支持的，按照《中央财政自然资源领域转移支付资金项目储备库入库指南》相关要求申报。
-  - 03 评估审核。市（州）级自然资源主管部门申报的治理工程项目，省自然资源厅会同省财政厅每年至少组织专家评审一次，通过评审，具备入库条件的，经排序入项目库。
-  - 04 动态调整。项目库实行动态调整机制，对已纳入项目库的项目，根据年度资金预算情况择优安排。因治理责任主体发生改变、属地政府已利用自筹资金治理完成以及其他原因不能立项的，市（州）级自然资源主管部门应将调整理由以正式文件报省自然资源厅和省财政厅备案，项目调整出库。
-- **Motion suggestion**: 顶部“第三章 项目实施”章节胶囊与进度横条作为 Morph 起点延续至 P07；01–04 四阶段流程卡依次浮现
+- **Audience move**: 牢记“未入库不予立项”刚性前提，掌握省级项目库四步动态入库出库闭环流程
+- **Relationships**: order: 01 初选申报 -> 02 现场核查 -> 03 评估审核 -> 04 动态调整
+- **Rhythm**: dense
+- **Title**: 四、规范内容 · 项目库建设与四步入库流程
+- **Core message**: 省厅建立省级项目库，除灾情险情特别严重突发情形外未入库不予立项，实行初选、核查、评审、动态调整四步闭环
+- **Content**: 第二章 项目库建设（第六条）：省厅建立省级项目库，除灾情险情特别严重突发情形外未入库不予立项。① 初选申报：市县确定初选项目、编制可行性研究报告、同级财政确定筹资方案并经同级政府批准、填报绩效目标表上报；跨行政区由共同上一级指定牵头申报。② 现场核查：上一级组织专家现场核查后，由市（州）向省厅和省财政厅统一申报；中央财政资金按储备库指南申报。③ 评估审核：省厅会同省财政厅每年至少组织一次专家评审并排序入库。④ 动态调整：按年度预算择优安排；不能立项的以正式文件报省厅、省财政厅备案出库。
+- **Composition**: 顶部红色左栏法定前提通栏，主体为四条横向紧凑流程条带（左置箭头步序徽标、右置双行法条说明），自适应内容高度无下方留白。
 
-#### Slide 07 - 四、规范内容：第七至八条 主管部门职责与项目管理原则
+#### Slide 07 - 四、规范内容 · 第三章 主管部门职责与管理原则（第七、八条）
 
-- **Audience move**: 熟悉入库流程 → 明确各级自然资源主管部门核心职责及市县建设单位与政府采购原则
-- **Relationships**: 第七条（各级自然资源主管部门主要职责 + 质量终身责任配图）与第八条（项目管理原则 + 政府采购配图）的并列图文双行对应关系
-- **Composition**: 上下两张高质感纯白双栏卡片：上行左文右图承载“各级自然资源主管部门主要职责”与第七条原文 + `7.jpeg`；下行左文右图承载“项目管理原则”与第八条原文（红字加粗突出“政府采购”）+ `6.jpeg`。
-- **Title**: 四、规范内容
-- **Core message**: 明确第七条各级自然资源主管部门组织监管职责与第八条项目建设单位确定及政府采购管理原则
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 各级自然资源主管部门主要职责
-  - 第七条  各级自然资源主管部门应在当地政府的领导下，切实加强本行政区域内项目的组织、协调、指导和监督工作，组织开展项目勘查、设计的评审和工程验收，监督后期管护工作。
-  - 项目管理原则
-  - 第八条  原则上市、县级自然资源主管部门应为项目建设单位，项目涉及的勘查、设计、施工、监理等单位，应依法依规通过政府采购方式确定并签订相应合同。由市级自然资源主管部门作为建设单位的项目，参照中央财政出资的项目进行管理。
-- **Images**: `7.jpeg` 对应上行第七条职责卡片，`6.jpeg` 对应下行第八条项目管理原则卡片，均以白底细框无裁切嵌入
-- **Motion suggestion**: 承接 P06 顶部“第三章 项目实施”章节胶囊与进度横条的 Morph 过渡
+- **Audience move**: 厘清各级自然资源主管部门管理职能、建设单位主体定位及四方政府采购法定原则
+- **Relationships**: contrast: 第七条（行业主管指导监督） vs 第八条（建设单位主体与四方政府采购）
+- **Rhythm**: breathing
+- **Title**: 四、规范内容 · 主管部门职责与建设单位原则
+- **Core message**: 各级自然资源部门统筹评审验收与管护监督，原则上市县级为建设单位并依法政府采购确定勘查、设计、施工、监理四方
+- **Images (binding)**: 6.jpeg, 7.jpeg
+- **Content**: 第三章 项目实施 · 第七条：各级自然资源主管部门在当地政府领导下加强组织、协调、指导和监督，组织勘查设计评审、工程验收并监督后期管护。第八条：原则上市、县级自然资源主管部门为项目建设单位；勘查、设计、施工、监理单位依法通过政府采购确定并签订合同；市级作为建设单位的项目参照中央财政出资项目管理。
+- **Composition**: 左侧上下两条自适应高度的条文解读区（附职能要点标签与参照管理提示），右侧原比例叠放政府采购（6.jpeg）与四方质量终身责任（7.jpeg）两幅原配插图。
 
-#### Slide 08 - 四、规范内容：第九条 勘查单位职责
+#### Slide 08 - 第三章 · 第九条 勘查单位四项职责
 
-- **Audience move**: 明确建设单位职责 → 掌握勘查单位在项目实施全过程中的四项法定职责
-- **Relationships**: 第九条主题统领的4项并列有序职责（1 方案编制 → 2 规范履约与野外验收 → 3 参会与过程配合 → 4 补充勘查）
-- **Composition**: 深蓝左锚条款抬头条呈现“第九条：勘查单位在项目实施过程中职责”（琥珀金突出“勘查”），下方2×2宽松四象限白卡阵列，每卡配政务蓝圆形编号牌（`1`–`4`）与对应图标，完整保留蓝字与红字（“野外验收”“补充勘查”）强调。
-- **Title**: 四、规范内容
-- **Core message**: 列出第九条勘查单位从方案编制、野外验收、过程配合到补充勘查的四项核心职责
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第九条：勘查单位在项目实施过程中职责
-  - 1 针对地质环境条件、致灾地质体特征和危害程度，制定相应的工程勘查设计书或者勘查方案。
-  - 2 勘查工作应当满足国家规定的规范规程、委托书、勘查合同以及相应勘查阶段要求，工作成果应当进行野外验收。
-  - 3 参加设计交底、现场验槽、设计变更、单元工程阶段性验收、质量事故分析以及工程初步验收与竣工验收等工作。
-  - 4 施工期间发现实际与勘查成果出入较大时，应进行补充勘查。
-- **Motion suggestion**: 顶部“第三章 项目实施”章节胶囊与进度指示条作为 Morph 起点延续至 P09 设计单位职责页
+- **Audience move**: 明确勘查单位从方案编制、野外验收到施工期协同与补充勘查的全流程技术责任
+- **Relationships**: order: 01 制定方案 -> 02 合规实施与野外验收 -> 03 施工全过程技术协同 -> 04 地质出入补充勘查
+- **Rhythm**: dense
+- **Title**: 第三章 · 勘查单位四项职责（第九条）
+- **Core message**: 勘查单位须编制针对性勘查方案、严格开展野外验收、全程参与交底验槽与各级验收，并在实际出入较大时及时补充勘查
+- **Content**: ① 针对地质环境、致灾体特征与危害制定勘查设计书或方案；② 符合国家规范规程、委托书、合同与阶段要求并开展野外验收；③ 参加设计交底、现场验槽、设计变更、阶段验收、质量事故分析及初验/竣工验收；④ 施工中发现实际与勘查成果出入较大时进行补充勘查。
+- **Composition**: 左侧深海蓝职能导引立柱（锚定第九条与野外验收/补充勘查两大刚性节点），右侧四条细线分隔的开放式横向职责条目。
 
-#### Slide 09 - 四、规范内容：第十条 设计单位职责
+#### Slide 09 - 第三章 · 第十条 设计单位五项职责
 
-- **Audience move**: 掌握勘查职责 → 掌握设计单位的五项法定职责（设计使用年限、安全风险防控、设计变更、全程服务、四新技术保障）
-- **Relationships**: 第十条统领的5项平行编号职责（01 设计与使用年限、02 安全风险防控、03 设计变更报告、04 实施期设计服务、05 四新技术说明与保障）
-- **Composition**: 顶部延续深海蓝章节胶囊与第十条抬头条（突出“设计”），主体采用上二下三平衡卡片矩阵（顶部 `01` 宽卡承载最长条款 + `02` 卡，底部 `03`/`04`/`05` 三等分卡），数字标牌 `01`–`05` 清晰对齐，保留全部红蓝强调。
-- **Title**: 四、规范内容
-- **Core message**: 阐明第十条设计单位在设计使用年限、风险防控、设计变更、全过程服务及新技术应用方面的五项职责
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第十条：设计单位在项目实施过程中职责
-  - 01 按照勘查成果和有关规范规程开展设计工作，明确工程的设计使用年限。建设单位对建设工程的设计使用年限有特殊要求的，须由建设单位与设计单位签订合同时予以明确，并由设计单位在设计文件中注明。
-  - 02 对工程施工可能存在的安全风险进行分析，并提出相应风险防控措施。
-  - 03 施工期间进行设计变更时，按有关要求编制设计变更报告
-  - 04 负责项目实施期间设计服务，参加技术交底、现场验槽、单元工程阶段性验收，质量事故分析以及工程初步验收与竣工验收等工作
-  - 05 在设计中采用新技术、新工艺、新材料、新设备的，应当说明其技术性能和使用注意事项，并提出质量保障措施。
-- **Motion suggestion**: 承接 P08 顶部“第三章 项目实施”章节胶囊的 Morph 过渡
+- **Audience move**: 掌握设计单位在设计使用年限、安全风险防控、设计变更、全程服务与“四新”应用方面的五项硬性要求
+- **Relationships**: membership: 第十条设计单位五项职责（1项核心年限锚点 + 4项过程与技术保障职责）
+- **Rhythm**: dense
+- **Title**: 第三章 · 设计单位五项职责（第十条）
+- **Core message**: 设计单位须明确设计使用年限，同步落实安全风险防控、变更报告编制、全程设计服务与新技术工艺材料设备质量保障
+- **Content**: ① 按勘查成果和规范设计并明确设计使用年限（特殊要求须写入合同与设计文件）；② 分析施工安全风险并提出防控措施；③ 施工期间设计变更按要求编制变更报告；④ 提供全程设计服务，参加设计交底、现场验槽及各类验收与质量事故分析；⑤ 采用新技术、新工艺、新材料、新设备须说明技术性能、注意事项并提出质量保障措施。
+- **Composition**: 顶部全宽重点条带突出第①项“明确设计使用年限”，下方采用无边框细十字分割四象限版式排布第②至⑤项职责。
 
-#### Slide 10 - 四、规范内容：第11–13条 对项目设计的其它要求
+#### Slide 10 - 第三章 · 第十一至十三条 设计审核与变更刚性要求
 
-- **Audience move**: 明确设计单位自身职责 → 掌握项目设计分级审核权限、一般与重大设计变更审批程序及重大变更界定标准
-- **Relationships**: 三条递进关联规定：第十一条（分级提交与实地核查审核）→ 第十二条（设计变更与重大变更双轨审批）→ 第十三条（重大设计变更的法定界定标准）
-- **Composition**: 顶部“第11-13条 对项目设计的其它要求”条文导引栏；主体三列/左中右或上一下二结构化法条板：左侧强主卡展示第十一条（含3条 `☆` 分级审核要点），右侧上下两张卡片分别展示第十二条（浅红高亮重大设计变更审批线）与第十三条（红字标注重大设计变更认定标准）。
-- **Title**: 四、规范内容
-- **Core message**: 规范第十一至十三条关于设计方案分级审核、现场实地核查以及一般与重大设计变更审批界定的要求
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第11-13条  对项目设计的其它要求
-  - 第十一条  由市、县级自然资源主管部门负责提交项目设计方案。
-  - ☆ 中央财政出资的项目设计，由省自然资源厅审核；
-  - ☆ 省级财政出资的项目设计，由市（州）级自然资源主管部门审核。
-  - ☆ 审核部门应组织专家到项目现场进行实地核查，由专家组出具书面审核意见并对审核结果负责。
-  - 第十二条  市、县级自然资源主管部门应监管施工单位严格按审定的设计方案施工，因客观原因需变更设计方案，由原设计单位编制设计变更方案，报经原审批单位组织评审并经批准后实施；
-  - 重大设计变更方案需经市（州）级自然资源主管部门审核后，报省自然资源厅和省财政厅审批。
-  - 第十三条  施工中发现地质环境等客观条件变化或实际与勘查成果出入较大，原设计的地质灾害治理主体工程类型、结构、数量以及位置和范围需要调整，对工程的安全性需要重新进行复核论证的，属于重大设计变更。
+- **Audience move**: 准确区分中央财政与省级财政项目的设计审核和重大设计变更审批层级，以及重大变更法定认定边界
+- **Relationships**: contrast: 中央财政项目审批层级 vs 省级财政项目审批层级；一般变更 vs 重大设计变更
+- **Rhythm**: dense
+- **Title**: 第三章 · 设计审核与重大变更权限（第十一至十三条）
+- **Core message**: 设计审核与重大变更实行中央与省级财政分级把关，涉及主体工程关键要素调整并需复核安全性即构成重大设计变更
+- **Native-ready**: p10-review-authority-matrix=yes
+- **Content**: 第十一条：市县提交设计方案；中央财政项目由省厅审核、省级财政项目由市（州）级审核，审核部门须组织专家实地核查并出具书面意见负责。第十二条：一般变更由原设计单位编制报原审批单位批准；重大设计变更须经市（州）审核后报省厅和省财政厅审批。第十三条：重大设计变更认定标准——客观条件变化或与勘查出入较大，涉及主体工程类型、结构、数量、位置范围调整并需重新复核安全性。
+- **Composition**: 上半区以原生可编辑对比矩阵表清晰呈现中央与省级财政分级审批权限，下半区以红色左栏横带图文拆解第十三条重大设计变更四要素认定标准。
 
-#### Slide 11 - 四、规范内容：第十四条 施工单位职责
+#### Slide 11 - 第三章 · 第十四条 施工单位六项职责
 
-- **Audience move**: 明确设计审核与变更要求 → 掌握施工单位在人员配置、施工组织、质量排查、勘查差异报告、危大工程专项方案与营地安全六项职责
-- **Relationships**: 第十四条统领的6项并列编号职责（01–06）
-- **Composition**: 顶部第十四条抬头条（突出“施工”），下方2列×3行清晰六宫格编号卡片，左列 `01`–`03`、右列 `04`–`06`，每张卡片配左侧深蓝细色条与清晰编号牌，重点红蓝标亮“出入较大”“专项施工方案”等硬性要求。
-- **Title**: 四、规范内容
-- **Core message**: 全面梳理第十四条施工单位从人员配备、施工组织、隐患排查到危大工程专项方案和生活区选址的六项职责
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第十四条：施工单位在项目实施过程中职责
-  - 01 配备项目负责人和相关专业技术人员，调整主要管理人员时，应书面征得建设单位同意。
-  - 02 编制施工组织方案，明确安全生产的具体措施，保障工程施工安全生产条件。
-  - 03 质量和安全生产隐患排查治理、风险管控、质量检验制度，及时处置工程质量问题和安全生产隐患，负责对存在质量问题的工程进行整改维护。
-  - 04 施工中发现实际与勘查成果出入较大时，应及时通知建设单位和监理单位。
-  - 05 开展施工安全专项风险评估，对危险性较大的土方开挖、模板及支撑体系、人工挖孔桩等分部分项工程，应当编制安全专项施工方案。
-  - 06 采取必要的安全措施防范安全生产事故，施工现场的办公、生活区不得设置在地质灾害危险区内。
-- **Motion suggestion**: 顶部“第三章 项目实施”章节胶囊与进度条作为 Morph 起点延续至 P12 施工单位其它要求页
+- **Audience move**: 全面掌握施工单位在人员管控、施组安全、隐患排查、地质反馈、危大专项方案及选址禁区六项法定职责
+- **Relationships**: membership: 第十四条施工单位五项常态履职 + 一项安全选址红线禁令
+- **Rhythm**: dense
+- **Title**: 第三章 · 施工单位六项职责（第十四条）
+- **Core message**: 施工单位须严管人员与危大工程专项方案，并严守办公及生活区不得设在地质灾害危险区内的安全红线
+- **Content**: ① 配齐项目负责人与专技人员，调整主管理人员须书面征得建设单位同意；② 编制施工组织方案，落实安全生产条件；③ 落实质量安全隐患排查、风险管控与质量检验并及时整改维护；④ 施工实际与勘查出入较大时及时通知建设和监理单位；⑤ 开展安全专项风险评估，对土方开挖、模板支撑、人工挖孔桩等危大工程编制安全专项施工方案；⑥ 防范安全事故，施工现场办公、生活区严禁设在地质灾害危险区内。
+- **Composition**: 上中区采用三列两行紧凑顶线排版（第①–⑤项按内容高度贴合排版，无底部空洞），第⑥项以醒目红头警戒卡片突出“危险区严禁设办公生活区”法定红线。
 
-#### Slide 12 - 四、规范内容：第十五至十六条 对项目施工单位的其它要求
+#### Slide 12 - 第三章 · 第十五至十六条 施工总承包与水文年监测
 
-- **Audience move**: 明确施工基本职责 → 牢记施工总承包制（严禁转包、违法分包）及不少于一个水文年的工程监测红线
-- **Relationships**: 第十五条（施工总承包禁止转包/违法分包，配转包分包挂靠示意图）与第十十六条（施工期及验收后不少于一个水文年监测与第三方委托）的并列规范关系
-- **Composition**: 左文右图疏朗版式（`breathing` 节奏）：左侧上下两张厚重法条卡片分别凸显第十五条（红线警示框标识“转包”“违法分包”）与第十六条（凸显“不少于一个水文年”与第三方监测独立提示条）；右侧纯白画框无裁切嵌入 `8.jpeg` 示意图。
-- **Title**: 四、规范内容
-- **Core message**: 明确第十五条施工总承包禁止转包分包红线与第十六条跨水文年监测及第三方监测委托要求
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 对项目施工单位的其它要求
-  - 第十五条  地质灾害治理工程实行施工总承包制，施工单位不得将其承接的工程进行转包或者违法分包。
-  - 第十六条　施工单位应当根据设计要求，做好地质灾害治理工程监测工作并形成监测记录，监测周期包含施工期间以及竣工验收后不少于一个水文年。
-  - 设计文件要求委托第三方进行监测的，由建设单位另行委托。
-- **Images**: `8.jpeg` — 右侧无裁切白底细框插图，直观呈现转包、分包、挂靠合规边界
-- **Motion suggestion**: 承接 P11 顶部“第三章 项目实施”章节胶囊的 Morph 过渡
+- **Audience move**: 明确禁止转包和违法分包底线，以及施工期至竣工验收后不少于一个水文年的全周期监测要求
+- **Relationships**: contrast: 第十五条（施工总承包与严禁转包分包红线） + 第十六条（全周期水文年监测与第三方委托）
+- **Rhythm**: breathing
+- **Title**: 第三章 · 施工总承包与水文年监测（第十五至十六条）
+- **Core message**: 工程实行施工总承包制严禁转包或违法分包，治理工程监测须覆盖施工期及竣工验收后不少于一个水文年
+- **Images (binding)**: 8.jpeg
+- **Content**: 第十五条：实行施工总承包制，严禁转包或者违法分包。第十六条：按设计做好治理工程监测并形成记录，监测周期覆盖施工期间及竣工验收后不少于一个水文年；设计要求第三方监测的，由建设单位另行委托。
+- **Composition**: 上下双横带分区——上带左文右图嵌入转包/挂靠/分包警示图（8.jpeg），下带以全宽双阶段生态青监测时间轴突出“施工期 + 竣工验收后≥1个水文年”与第三方委托条款。
 
-#### Slide 13 - 四、规范内容：第十七条 监理单位职责
+#### Slide 13 - 第三章 · 第十七条 监理单位全过程监理四项职责
 
-- **Audience move**: 明确施工红线 → 理解监理单位围绕“全过程监理”展开的四项核心履职要求
-- **Relationships**: 中心枢纽概念“全过程监理”辐射/统领四项平行监理职责（机构规划与人员稳定、质量安全与资质核查、旁站巡视平行检验与监理记录、组织参与全流程审查验收）的中心辐射总分关系
-- **Composition**: 顶部第十七条抬头条（突出“监理”）；主体采用“中心深蓝徽章枢纽 + 四周2×2对称职责卡片”结构，正中置“全过程监理”深海蓝核心胶囊与四向细连接线，四张白卡围绕展开并保留全部蓝字与红字（“监理记录”）强调。
-- **Title**: 四、规范内容
-- **Core message**: 围绕“全过程监理”核心阐释第十七条监理单位在机构组建、质量安全核查、现场监理与全阶段验收中的职责
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第十七条：监理单位在项目实施过程中职责
-  - 全过程监理
-  - 编制监理规划和监理实施细则，建立与项目规模、专业相适应的监理机构，确定总监理工程师和监理人员。监理工程师不得擅自调整，确需调整的应符合监理合同约定要求并征得建设单位同意。
-  - 检查施工单位的质量和安全生产制度及措施落实情况；核查主要管理人员和关键设备到位情况、相关从业人员依法应当取得的执业资格证书或者考核合格证书情况、设备合格证书和施工技术档案情况；督促施工单位及时整改工程质量问题，消除安全生产隐患。
-  - 监理工程师应当按照工程监理规范的要求，采取旁站、巡视和平行检验等形式对工程实施监理，并及时、真实、完整地做好监理记录。
-  - 按建设单位要求，组织或参加设计交底、施工组织方案审查、开工报告审查、存在较大危险性隐患的分部分项工程专项施工方案审查、现场验槽、单元工程阶段性验收、质量事故分析以及工程初步验收与竣工验收等工作。
-- **Motion suggestion**: 顶部“第三章 项目实施”章节胶囊作为 Morph 起点延续至 P14（第三章收尾条款）
+- **Audience move**: 掌握监理单位全过程履职清单及旁站、巡视、平行检验三大法定监理手段
+- **Relationships**: membership: 四项全过程监理职责 + 三大核心法定监理手段（旁站、巡视、平行检验）
+- **Rhythm**: dense
+- **Title**: 第三章 · 监理单位四项职责（第十七条）
+- **Core message**: 监理单位须稳定总监团队、严审开工与危大方案、核查人员设备资质档案，并运用旁站、巡视和平行检验留存真实记录
+- **Content**: ① 编制监理规划与实施细则，确定总监及监理人员，不得擅自调整；② 组织或参加设计交底、施组与开工报告审查、危大专项方案审查、现场验槽及各级验收分析；③ 检查质量安全落实、主管理人员与关键设备到位情况、执业资格证、设备合格证与技术档案并督促整改；④ 采取旁站、巡视和平行检验做好真实完整监理记录。
+- **Composition**: 左侧四条细线分隔的开放式职责列表，右侧深海蓝专栏结构化突出“旁站 · 巡视 · 平行检验”三大法定手段与人员不得擅自调整硬约束。
 
-#### Slide 14 - 四、规范内容：第十八至二十条 实施标准、档案与工期限制
+#### Slide 14 - 第三章 · 第十八至二十条 实施共性红线、档案与工期
 
-- **Audience move**: 明确四方参建职责 → 牢记第三章收尾的三条共性底线（技术标准与“三不得”、档案移交、2年工期与1年延期上限）
-- **Relationships**: 三条并列法条（第十八条 技术标准与三项禁止规定、第十九条 工程项目档案建立与移交、第二十条 2年实施期限与经批准延期1年上限）
-- **Composition**: 三等分纵向政务法条立柱卡片，每柱顶部配有深蓝条款编号栏（第十八条 / 第十九条 / 第二十条）与对应 `tabler-outline` 图标；第十八条卡内以醒目浅红提醒盒突出三个“不得”，第二十条卡内以红字大号突出“2年内”和“延期1年”。
-- **Title**: 四、规范内容
-- **Core message**: 明确第十八至二十条关于技术合规与“三不得”禁令、工程档案建立移交及2年实施期限的刚性约束
-- **Content**:
-  - 四、规范内容
-  - 第三章 项目实施
-  - 第十八条
-  - 项目的勘查、设计成果以及施工组织方案、监理规划等技术文件，应当符合相关法律、法规、规章规定，工程建设强制性标准、规范规程以及合同约定。
-  - 任何单位和个人不得擅自压缩工程勘查、设计周期和施工工期；不得提供虚假的工程资料；不得代签有关工程资料。
-  - 第十九条
-  - 项目相关单位应当按照档案管理有关法律、法规、规章规定，及时、真实、完整记录工程建设过程中的信息资料，建立工程项目档案，并及时向建设单位移交。
-  - 第二十条
-  - 项目实施期限原则上应自预算下达之日起2年内完成竣工验收及财务决算；
-  - 因施工条件等不可抗力客观因素确需延期的，市、县级自然资源主管部门须向省自然资源厅和省财政厅书面说明情况，经同意后可延期1年。
-- **Motion suggestion**: 承接 P13 顶部“第三章 项目实施”章节胶囊的 Morph 过渡
+- **Audience move**: 牢记“三不得”刚性禁令、建档移交规范及预算下达起2年完成、最多延期1年的工期硬上限
+- **Relationships**: membership: 第十八条三项禁令 + 第十九条建档移交 + 第二十条工期2年与延期上限1年
+- **Rhythm**: dense
+- **Title**: 第三章 · 实施红线、档案管理与刚性工期（第十八至二十条）
+- **Core message**: 严守“三不得”共性禁令，真实建档及时移交，原则上预算下达起2年内完成竣工验收及决算且延期最多1年
+- **Content**: 第十八条：技术文件须合规达标；三项禁令——不得擅自压缩勘查设计施工工期、不得提供虚假工程资料、不得代签工程资料。第十九条：依法及时真实完整记录建设信息，建档并及时移交建设单位。第二十条：原则上自预算下达起2年内完成竣工验收及财务决算；因不可抗力需延期须向省厅和省财政厅书面说明，经同意最多延期1年。
+- **Composition**: 三层全宽横向制度架构——上层红头“三不得”禁令三连条，中层政务蓝建档移交流程带，下层深蓝+生态青“2年+最多延期1年”工期刻度条。
 
-### Part 4: 四、规范内容 —— 第四、五、七章与主要特点（P15–P20）
+#### Slide 15 - 第四章 项目验收 · 第二十一条 四阶段刚性时限与分级验收
 
-#### Slide 15 - 四、规范内容：第四章 项目验收四阶段（第二十一条）
+- **Audience move**: 精准对照自行检验、初步验收、竣工验收与资料归档四阶段的法定刚性时限、中央与省级财政验收主体及专家组门槛
+- **Relationships**: order: 01 自行检验（1个月内） -> 02 初步验收（3个月内） -> 03 竣工验收（初验后3个月内） -> 04 资料归档；contrast: 中央财政组织主体 vs 省级财政组织主体
+- **Rhythm**: dense
+- **Title**: 第四章 · 四阶段验收时限与分级权限（第二十一条）
+- **Core message**: 项目验收严格执行自验1个月、初验3个月、终验初验后3个月刚性节点，并按中央与省级财政实行分级组织及≥5人专家组制度
+- **Native-ready**: p15-acceptance-authority-matrix=yes
+- **Content**: 01 自行检验（完工起1个月内）：市县组织参建单位自验工程完成度、监理评定及竣工资料完备性。02 初步验收（完工起3个月内）：中央财政项目由市（州）级会同同级财政组织专家（≥5人，含1名财审专家）；省级财政项目由县级会同同级财政组织；不合格整改后重验。03 竣工验收（初验通过后3个月内）：中央财政项目由省厅会同省财政厅组织；省级财政项目由市（州）会同同级财政组织（专家组≥5人，含1名财审专家），综合评分定级并提出隐患点核销或降级意见。04 资料归档：市县做好全周期资料归档备查；财务结算完成后将全过程资料报送省厅。
+- **Composition**: 顶部四段箭头时限轴 + 中部原生可编辑四阶段分级验收对照矩阵表 + 底部专家组门槛与隐患核销提示通栏。
 
-- **Audience move**: 完成第三章实施学习 → 精准掌握第四章项目验收的四个递进阶段、组织主体、专家配置与三个刚性时限
-- **Relationships**: 四个严格按时间顺序递进的验收阶段：01 自行检验（项目完工之日起1个月内）→ 02 初步验收（项目完工之日起3个月内）→ 03 竣工验收（初步验收通过后3个月内）→ 04 资料归档
-- **Composition**: 顶部切换为“第四章 项目验收（第二十一条）”深海蓝章节胶囊；上方设置贯穿全宽的4步原生箭形进度轨道（`homePlate`/`chevron` 编号 `01`–`04` + 阶段名 + 绿色法定时间胶囊），下方四张错落有序的高密度白卡（给03竣工验收留出稍宽栏宽以容纳长条款）完整排布四阶段正文并保留全部红/蓝/绿强调。
-- **Title**: 四、规范内容
-- **Core message**: 全面拆解第二十一条自验、初验、竣工验收与资料归档四阶段流程、分级组织权限与刚性时限
-- **Content**:
-  - 四、规范内容
-  - 第四章 项目验收（第二十一条）
-  - 01 自行检验 — 项目完工之日起1个月内：工程竣工后，市、县级自然资源主管部门应组织勘查、设计、施工、监理等参建单位自验，主要核对施工设计和合同约定的各项工程内容是否已完成、监理单位对工程质量的评定是否合格、施工及监理单位工作总结等竣工资料准备是否齐全等，为初步验收做好准备。
-  - 02 初步验收 — 项目完工之日起3个月内：中央财政出资的项目，由市（州）级自然资源主管部门会同同级财政部门组织专家进行审查验收；省级财政出资的项目，由县级自然资源主管部门会同同级财政部门组织专家进行审查验收，专家组（不少于5人，含1名财审专家）提出初步验收结论。对于质量评定为不合格的，经整改后，重新组织初验。
-  - 03 竣工验收 — 初步验收通过后3个月内：项目通过初步验收后，中央财政出资的项目，市（州）级自然资源主管部门应向省自然资源厅提出申请，由省自然资源厅会同省财政厅组织专家进行验收。省级财政出资的项目，县级自然资源主管部门应向市（州）级自然资源主管部门提出申请，由市（州）级自然资源主管部门会同同级财政部门组织专家进行验收。专家组（不少于5人，含1名财审专家）对项目工程质量、建设情况及预算执行情况进行全面检查，对项目工程质量进行综合评分、评定等级，形成验收意见，并提出该处地质灾害隐患点的核销或降级意见。验收结果为不合格的，经整改后重新组织竣工验收。
-  - 04 资料归档：市、县级自然资源主管部门应做好项目全周期资料的整理归档工作，备查备检；项目完成财务结算后，将项目全过程资料按要求报送省自然资源厅。
-- **Motion suggestion**: 顶部“第四章 项目验收（第二十一条）”章节胶囊作为 Morph 起点延续至 P16（仅针对页眉章节元素，绝不触碰 P16 原生表格容器）
+#### Slide 16 - 第四章 · 第二十一条 参建单位提交的11项验收资料清单
 
-#### Slide 16 - 四、规范内容：项目验收参建单位提交资料清单
+- **Audience move**: 逐项核对参建单位申请验收必须备齐的11项法定全周期工程、质量、财务与影像资料
+- **Relationships**: membership: 参建单位提交的11项法定验收资料完整清单
+- **Rhythm**: dense
+- **Title**: 第四章 · 11项验收资料法定清单（第二十一条）
+- **Core message**: 参建单位须备齐涵盖立项、设计、合同资质、施工监理原始记录、质量评定、结算与影像等11类完整验收资料
+- **Native-ready**: p16-acceptance-dossier-table=yes
+- **Content**: 1.立项批复及任务书；2.审定设计书；3.参建单位文件、中标通知书及合同；4.资质复印件；5.开工报告、施工监理日志、检测报告、关键工序检查、原始施工记录及竣工图；6.质量评定报告及验收评定表；7.重点质量事故处理资料；8.进度款支付、费用调整依据与结算总结；9.竣工、施工、监理及第三方复核报告；10.影像图片多媒体资料；11.其他必要材料。
+- **Composition**: 全幅紧凑清晰的三列原生可编辑语义清单表（序号 | 归档类别 | 须提交法定验收资料内容），宽列单行排布避免中文孤字折行。
 
-- **Audience move**: 了解验收四阶段 → 获得可直接对照执行的11项验收提交资料完整清单
-- **Relationships**: 11项有序编号的验收必交资料记录（1–11），归属于“项目验收参建单位提交资料清单”总表头
-- **Composition**: 顶部延续“四、规范内容”与“第四章 项目验收（第二十一条）”章节胶囊；主体满宽置入1张高可读性原生语义表格（表头跨两列承载“项目验收参建单位提交资料清单”，正文11行×2列呈现编号 `1.`–`11.` 与完整资料条目，浅蓝白斑马纹与细灰蓝线分隔，零新增字符、100%逐字保真）。
-- **Title**: 四、规范内容
-- **Core message**: 以清晰表格完整列明第二十一条规定的项目验收参建单位需提交的11项资料清单
-- **Content**:
-  - 四、规范内容
-  - 第四章 项目验收（第二十一条）
-  - 项目验收参建单位提交资料清单
-  - 1.项目立项批准文件及任务书；
-  - 2.经审查批准的项目设计书；
-  - 3.确定项目参建单位的文件、中标通知书及合同；
-  - 4.参建单位相应资质复印件；
-  - 5.开工报告、施工日志、监理日志、实验检测报告、关键工序检查记录、重点工程的原始施工记录、工程竣工图；
-  - 6.工程施工质量评定报告及验收评定表；
-  - 7.重点质量事故处理资料；
-  - 8.工程进度款支付和费用调整依据，工程结算总结材料；
-  - 9.竣工报告、施工总结报告、监理总结报告、第三方工程复核报告；
-  - 10.与工程有关的影像、图片等多媒体资料；
-  - 11.其他必要的有关材料。
-- **Visualization**: `p16-acceptance-checklist` — 12行×2列官方验收资料核对表（首行合并表头承载“项目验收参建单位提交资料清单”，第1至11行逐行对应编号与资料原文）
-- **Native-ready**: p16-acceptance-checklist=yes
-- **Motion suggestion**: 承接 P15 顶部“第四章 项目验收（第二十一条）”章节胶囊的 Morph 过渡（严格排除原生表格组 `p16-acceptance-checklist` 不参与 Morph）
+#### Slide 17 - 第五章 工程运行管护 · 第二十二条 质保、移交与隐患核销
 
-#### Slide 17 - 四、规范内容：第五章 工程运行管护（第二十二条）
+- **Audience move**: 掌握工程竣工后质量保修、15个工作日移交接管、治理区五方标牌公示、维修费用划分及隐患点核销降级闭环要求
+- **Relationships**: order: 出具质量保修书 -> 15个工作日内移交接管 -> 五方标牌公示与费用分担 -> 申请隐患点核销或降级
+- **Rhythm**: dense
+- **Title**: 第五章 · 质保、移交与隐患核销（第二十二条）
+- **Core message**: 严格落实质量保修期、验收投运15个工作日移交接管、五方责任标牌公示、期内外维修费用划分与隐患点核销降级程序
+- **Content**: 质量保修书：提交竣工报告时出具，保修期自竣工验收通过日起算，不得低于国家规定。移交接管：验收合格并投入运行15个工作日内签订《工程移交接管协议书》，明确管护制度。标牌公示与费用划分：治理区设标牌载明勘查、设计、施工、监理、管护五方信息；保修期内质量问题由施工单位维修、责任方担责；超保修期由管护单位承担。隐患核销/降级：据专家组竣工验收意见向省厅申请地质灾害隐患点核销或降级。
+- **Composition**: 左侧三条细线递进节点（质保书、15个工作日移交、隐患核销降级），右侧上方以治理区五方责任公示标牌示意图、下方以保修期内/超保修期双轨费用划分条块收束。
 
-- **Audience move**: 完成验收与归档环节 → 掌握项目交付后的质量保修、15个工作日移交接管、标识牌与费用划分及隐患点核销降级四项闭环制度
-- **Relationships**: 顶部工程质量保修书前置条款与下方三项递进的后期运行管护举措（明确管护责任 → 加强后续管护 → 履行认定核销程序）的上下统领与并行结构
-- **Composition**: 上半区全宽政务卡片承载质量保修书条款（琥珀金标亮“工程质量保修书”，红字突出“保修范围”“保修期限”“保修责任”）；下半区三张等宽卡片分别承载“明确管护责任”（绿标头，红字“15个工作日内”）、“加强后续管护”（蓝标头，区分保修期内施工单位与超期管护单位费用承担）与“履行认定核销程序”（红标头，红字“核销或降级”）。
-- **Title**: 四、规范内容
-- **Core message**: 明确第二十二条工程质量保修书义务、15个工作日移交管护、标牌监督与费用划分及隐患点核销降级机制
-- **Content**:
-  - 四、规范内容
-  - 第五章 工程运行管护（第二十二条）
-  - 施工单位在向建设单位提交工程竣工验收报告时，应当出具工程质量保修书。质量保修书中应当明确地质灾害治理工程的保修范围、保修期限和保修责任等，保修期限以施工合同约定为准，自竣工验收通过之日起计算。国家对保修期限有明确规定的，施工合同约定的保修期限不得低于国家规定。
-  - 明确管护责任：市、县级自然资源主管部门应在项目竣工验收合格并投入运行的15个工作日内，与指定的管护单位进行交接，签订《工程移交接管协议书》，明确管护单位管理维护制度，做好项目后续管理和维护。
-  - 加强后续管护：市、县级自然资源主管部门应在项目治理区内设置标牌，载明项目勘查、设计、施工、监理、管护等单位相关信息，加强项目运行管护监督，督促管护单位履行好工程运行管护责任。在保修期限内发生质量问题的项目，由项目施工单位进行维修，所需维修费用由相关责任方按照国家和省有关规定承担；超出保修期限后，项目管护费用由管护单位承担。
-  - 履行认定核销程序：经工程治理后的隐患点，由市、县级自然资源主管部门根据专家组竣工验收意见，向省自然资源厅申请地质灾害隐患点核销或降级。
+#### Slide 18 - 第七章 附则 · 第二十七、二十八条
 
-#### Slide 18 - 四、规范内容：第七章 附则（第二十七至二十八条）
+- **Audience move**: 明确本《办法》的解释机关、市县细化备案路径及自印发之日起5年法定有效期
+- **Relationships**: membership: 第二十七条解释权与地方参照备案 + 第二十八条施行日期与5年有效期
+- **Rhythm**: breathing
+- **Title**: 第七章 · 附则：解释权限与有效期（第二十七、二十八条）
+- **Core message**: 本办法由吉林省自然资源厅负责解释，市县可结合实际制定细则并报上一级备案，自印发之日起施行、有效期5年
+- **Content**: 第二十七条：本办法由吉林省自然资源厅负责解释；市、县级自然资源主管部门可参照结合当地实际制定本地管理办法并报上一级备案。第二十八条：本办法自印发之日起施行，有效期5年。
+- **Composition**: 纵向居中留白舒朗的左右非对称版式——左侧深海蓝紧凑卡片呈现“5年”法定有效期主视觉，右侧两条无框细线条款清晰排布第二十七、二十八条全文。
 
-- **Audience move**: 掌握运行管护闭环 → 明确《办法》的解释权限、市县参照备案机制及5年施行有效期
-- **Relationships**: 两条并列附则条款（第二十七条 解释权与市县参照备案、第二十八条 施行日期与5年有效期）
-- **Composition**: 疏朗双卡对称构图（`breathing` 节奏）：左右两张大气纯白法条卡片，配深蓝顶部条带与大号条款抬头（“第二十七条”“第二十八条”）及对应图标，右侧卡醒目蓝字突出“有效期5年”，底部留白从容。
-- **Title**: 四、规范内容
-- **Core message**: 说明第二十七条省厅解释权与市县参照制定制度的备案要求及第二十八条5年有效期规定
-- **Content**:
-  - 四、规范内容
-  - 第七章 附则
-  - 第二十七条 本办法由省自然资源厅负责解释。市、县级自然资源主管部门可以参照本办法，结合当地实际，制定本地区地质灾害防治项目管理制度，报上一级自然资源主管部门备案。
-  - 第二十八条 本办法自印发之日起施行,有效期5年。
+### Part 4: 主要特点与封底
 
 #### Slide 19 - 五、主要特点
 
-- **Audience move**: 完成逐章法条解读 → 提炼记住《办法》的三大核心制度特点（精准化、规范化、常态化）
-- **Relationships**: 三个等权并列的政策特点支柱（项目选择精准化 / 项目运行规范化 / 监督检查常态化）及其各自制度成效阐述
-- **Composition**: 三等分高质感纵向支柱卡片：分别以琥珀橙、政务蓝、琥珀橙顶部色带呼应源稿配色层级，配对应 `tabler-outline` 图标（database / clipboard-check / eye），三柱底端齐平、留白匀称，收束全文核心亮点。
+- **Audience move**: 提炼并巩固《办法》在项目选择、过程运行与常态监督三方面的制度升级价值
+- **Relationships**: membership: 三大制度优势（项目选择精准化 · 项目运行规范化 · 监督检查常态化）
+- **Rhythm**: anchor
 - **Title**: 五、主要特点
-- **Core message**: 总结《办法》项目选择精准化、项目运行规范化、监督检查常态化三大制度优势
-- **Content**:
-  - 五、主要特点
-  - 项目选择精准化：《办法》明确了项目支持的范围、入库流程、专家评审论证和动态调整等内容。将有利于夯实项目实施基础，加快资金分配，避免“资金等项目”的情况，提升资金使用效益。
-  - 项目运行规范化：建立完善了项目入库流程、项目实施单位职责、项目验收阶段划分、工程后期运维管护和全过程监督检查的整套运行规程。规范化的运行有助于各级主管部门和参建单位明确项目步骤、自身职责、时间期限和质量标准，有效提高工作效率和项目质量。
-  - 监督检查常态化：按照“双随机、一公开”规定了监督检查要求，建立了报告、通报、激励、惩戒、责任追究等制度，加强了项目事前、事中、事后全过程监督管理，有利于及时发现项目问题，及时整改，确保项目顺利完成。
+- **Core message**: 《办法》以项目选择精准化、项目运行规范化、监督检查常态化三大制度优势全面提升治理工程质量与资金效益
+- **Content**: 1. 项目选择精准化：明晰支持范围、入库流程、专家评审与动态调整，避免“资金等项目”，提升资金效益。2. 项目运行规范化：完善入库、职责、验收、运维管护与全过程监督规程，明晰步骤、职责、时限与质量标准。3. 监督检查常态化：按“双随机、一公开”建立报告、通报、激励、惩戒与追责机制，强化事前事中事后全过程监管。
+- **Composition**: 三条全宽横向结构支柱带（深海蓝/政务蓝/生态青三色左锚块 + 右侧双行解读与核心制度标签），版面饱满无垂直空洞。
 
 #### Slide 20 - 封底
 
-- **Audience move**: 形成政策整体把握 → 礼貌收尾并留存吉林省自然资源厅官方机构及办公地址信息
-- **Relationships**: 厅徽标识 → 省厅中英文全称 → 办公地址的居中官方落款层级
-- **Composition**: 与封面呼应的庄重深海蓝底边与冷白留白居中构图：上方极简山形地质折线母题收尾，中央白框置入 `1.jpeg` 厅徽，下方居中排布“吉林省自然资源厅”、英文全称与“地址：吉林省长春市长春大街518号”，庄重大方。
+- **Audience move**: 庄重收束政策解读宣贯，留存发文主管机关名称与办公地址信息
+- **Relationships**: none
+- **Rhythm**: anchor
 - **Title**: 吉林省自然资源厅
-- **Core message**: 展示吉林省自然资源厅官方中英文落款与办公地址，呼应封面完成政策宣贯收尾
-- **Content**:
-  - 吉林省自然资源厅
-  - Department of Natural Resources of Jilin Province
-  - 地址：吉林省长春市长春大街518号
-- **Images**: `1.jpeg` — 居中官方徽标画框，与封面和目录形成首尾呼应
+- **Core message**: 依法依规加强地质灾害治理工程全周期管理，切实守护人民生命财产安全
+- **Images (binding)**: 1.jpeg
+- **Content**: 机关名称：吉林省自然资源厅（Department of Natural Resources of Jilin Province）；办公地址：吉林省长春市长春大街518号；配套徽标：吉林省自然资源厅徽标（1.jpeg）；政策全称：《吉林省地质灾害治理工程项目管理办法》政策解读。
+- **Composition**: 呼应封面的深海蓝庄重底色与红头顶线，居中偏左稳重排布白色方正徽标托板（1.jpeg）、收束结语、中英文机构名及长春大街518号底部地址条。
 
-## X. Speaker Notes Requirements
+## Forbidden
 
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: Source PPTX contains only bare slide numbers (1–20) in speaker notes; author concise, accurate, official-register Chinese presenter scripts in `notes/total.md` (then split to 20 `notes/*.md` files) summarizing the statutory focus, key deadlines, and compliance redlines of each slide without adding unverified external facts.
-- **Total duration**: 约 18–20 分钟（省级政策专题宣贯标准节奏）
-- **Notes style**: 庄重平实、条理清晰的政务政策解读口播风格
-- **Presentation purpose**: 1:1 逐页权威解读《吉林省地质灾害治理工程项目管理办法》的出台背景、政策依据、主体框架、全流程规范内容与主要特点，帮助市县自然资源部门及参建单位准确执行制度规定
+- No AI-generated images (user)
+- No web image search or external image downloads (user)
+- Do not stretch small raster images beyond natural crisp resolution (user)
+- No tall empty-bottom equal-height bordered boxes around short clauses (user)
+- Do not place rectangular top accent bars across chamfered/snipped top shapes (user)
