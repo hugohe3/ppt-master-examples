@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <defs>
+    <linearGradient x1="0.85355339" y1="0.14644661" x2="0.14644661" y2="0.85355339" id="gradient-1">
+      <stop offset="0%" stop-color="#0E1D33" />
+      <stop offset="55%" stop-color="#0B1626" />
+      <stop offset="100%" stop-color="#08111E" />
+    </linearGradient>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#1F3A5F" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4BF" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#gradient-1)" />
+  <g id="blueprint-grid" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+    <line x1="24" y1="22" x2="42" y2="22" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="22" x2="24" y2="40" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="22" x2="1238" y2="22" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="22" x2="1256" y2="40" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="698" x2="42" y2="698" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="698" x2="24" y2="680" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="698" x2="1238" y2="698" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="698" x2="1256" y2="680" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+  </g>
+  <g id="s04-header" data-pptx-bounds="64 38 1152.7 68.8">
+    <text x="64" y="66.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">调度流水线：过滤 → 打分 → 绑定写回的异步解耦</text>
+    <text x="64" y="100.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">kube-scheduler 仅通过 API Server 感知待调度 Pod 并写回 Binding，完全不介入节点侧容器拉起。</text>
+    <rect x="970" y="40" width="246" height="36" rx="2" fill="#132642" stroke="#38BDF8" stroke-width="1.4" />
+    <text x="1093" y="64" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">03 · SCHEDULER</text>
+  </g>
+  <g id="s04-scheduler-pipeline" data-pptx-bounds="62.25 142.25 1155.5 308.45">
+    <rect x="64" y="144" width="264" height="224" rx="2" fill="#0F1D32" stroke="#2C5282" stroke-width="1.5" id="st-00" />
+    <line x1="64" y1="144" x2="328" y2="144" fill="none" stroke="#94B0CC" stroke-width="3.5" stroke-opacity="1" />
+    <use data-icon="tabler-outline/radar-2" x="80" y="162" size="26" fill="#94B0CC" stroke-width="2" />
+    <text x="114" y="178.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#94B0CC">00 · WATCH</text>
+    <text x="80" y="219" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">待调度 Pod 队列</text>
+    <line x1="80" y1="236" x2="312" y2="236" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="80" y="280.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">持续 Watch API Server，<tspan x="80" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">捕获 nodeName 为空的</tspan><tspan x="80" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">Pending Pod 进入队列。</tspan></text>
+    <rect x="360" y="144" width="264" height="224" rx="2" fill="#0F1D32" stroke="#2C5282" stroke-width="1.5" id="st-01" />
+    <line x1="360" y1="144" x2="624" y2="144" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-opacity="1" />
+    <use data-icon="tabler-outline/filter" x="376" y="162" size="26" fill="#38BDF8" stroke-width="2" />
+    <text x="410" y="178.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">01 · FILTER</text>
+    <text x="376" y="219" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">Filtering 硬条件过滤</text>
+    <line x1="376" y1="236" x2="608" y2="236" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="376" y="280.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">淘汰不满足硬条件节点：<tspan x="376" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">资源请求、亲和反亲和、</tspan><tspan x="376" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">污点容忍与拓扑约束。</tspan></text>
+    <rect x="656" y="144" width="264" height="224" rx="2" fill="#0F1D32" stroke="#2C5282" stroke-width="1.5" id="st-02" />
+    <line x1="656" y1="144" x2="920" y2="144" fill="none" stroke="#60A5FA" stroke-width="3.5" stroke-opacity="1" />
+    <use data-icon="tabler-outline/scale" x="672" y="162" size="26" fill="#60A5FA" stroke-width="2" />
+    <text x="706" y="178.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#60A5FA">02 · SCORE</text>
+    <text x="672" y="219" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">Scoring 综合择优</text>
+    <line x1="672" y1="236" x2="904" y2="236" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="672" y="280.75" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">对可行节点综合打分：<tspan x="672" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">空闲资源、镜像本地性、</tspan><tspan x="672" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">拓扑均衡与干扰择优。</tspan></text>
+    <rect x="952" y="144" width="264" height="224" rx="2" fill="#0F1D32" stroke="#2C5282" stroke-width="1.5" id="st-03" />
+    <line x1="952" y1="144" x2="1216" y2="144" fill="none" stroke="#F59E0B" stroke-width="3.5" stroke-opacity="1" />
+    <use data-icon="tabler-outline/plug-connected" x="968" y="162" size="26" fill="#F59E0B" stroke-width="2" />
+    <text x="1002" y="178.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F59E0B">03 · BIND</text>
+    <text x="968" y="219" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">Binding 异步写回</text>
+    <line x1="968" y1="236" x2="1200" y2="236" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="968" y="267.25" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC" data-pptx-reflow-width="232">向 API Server 写回<tspan x="968" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">Binding 设定</tspan><tspan x="968" dy="27" data-paragraph-join-space="1">nodeName，</tspan><tspan x="968" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">由节点 kubelet 拉起。</tspan></text>
+    <g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="328 256 32 0" data-pptx-start-shape-id="st-00" data-pptx-start-site="3" data-pptx-end-shape-id="st-01" data-pptx-end-site="1" fill="none" stroke="#38BDF8" stroke-width="2.2">
+      <path d="M 328 256 L 360 256" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="624 256 32 0" data-pptx-start-shape-id="st-01" data-pptx-start-site="3" data-pptx-end-shape-id="st-02" data-pptx-end-site="1" fill="none" stroke="#38BDF8" stroke-width="2.2">
+      <path d="M 624 256 L 656 256" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="920 256 32 0" data-pptx-start-shape-id="st-02" data-pptx-start-site="3" data-pptx-end-shape-id="st-03" data-pptx-end-site="1" fill="none" stroke="#38BDF8" stroke-width="2.2">
+      <path d="M 920 256 L 952 256" marker-end="url(#marker-1)" />
+    </g>
+    <rect x="64" y="398" width="552" height="52" rx="2" fill="#132642" stroke="#38BDF8" stroke-width="1.4" id="bus-api" />
+    <text x="340" y="430.75" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">kube-apiserver 持久化 Binding 至 etcd（异步落盘解耦）</text>
+    <rect x="664" y="398" width="552" height="52" rx="2" fill="#132642" stroke="#2DD4BF" stroke-width="1.4" id="bus-kubelet" />
+    <text x="940" y="430.75" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2DD4BF">目标节点 kubelet Watch 命中本机 nodeName → 拉起容器</text>
+    <g id="connector-4" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="616 424 48 0" data-pptx-start-shape-id="bus-api" data-pptx-start-site="3" data-pptx-end-shape-id="bus-kubelet" data-pptx-end-site="1" fill="none" stroke="#2DD4BF" stroke-width="2.2">
+      <path d="M 616 424 L 664 424" marker-end="url(#marker-2)" />
+    </g>
+  </g>
+  <g id="s04-iron-rules" data-pptx-bounds="63.4 475.4 1153.2 173.2">
+    <line x1="64" y1="476" x2="1216" y2="476" fill="none" stroke="#1F3A5F" stroke-width="1.2" stroke-opacity="1" />
+    <line x1="640" y1="494" x2="640" y2="648" fill="none" stroke="#1F3A5F" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity="1" />
+    <text x="82" y="513" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">架构铁律 01 · 调度器绝不直连工作节点</text>
+    <text x="82" y="548.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA" data-pptx-reflow-width="530">所有绑定决策异步落盘 etcd，使平台可安全热替换调度<tspan x="82" dy="28.5" data-paragraph-join-space="0">器，或在集群内并行运行多套自定义调度器。</tspan></text>
+    <rect x="64" y="496" width="4" height="82.55" fill="#38BDF8" stroke="none" />
+    <text x="684" y="513" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#F59E0B">架构铁律 02 · 每个 Pod 一生仅调度一次</text>
+    <text x="684" y="548.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA" data-pptx-reflow-width="530">失败 Pod 永不原地重调度，而是由上层控制器创建全新<tspan x="684" dy="28.5" data-paragraph-join-space="1">UID 的替代 Pod 重新走完过滤与打分。</tspan></text>
+    <rect x="666" y="496" width="4" height="82.55" fill="#F59E0B" stroke="none" />
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="63.5 673.5 1153 28.5">
+    <line x1="64" y1="674" x2="1216" y2="674" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="696.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">K8S-BP-04 | SCHEDULER PIPELINE</text>
+    <text x="820" y="696.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#94B0CC">依据：kubernetes.io 核心架构文档</text>
+    <text x="1216" y="696.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#38BDF8">04 / 13</text>
+  </g>
+</svg>

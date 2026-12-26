@@ -1,75 +1,75 @@
 # 01_cover
 
-今天我们以工程蓝图的视角，系统拆解 Kubernetes 集群的完整架构。整套内容的核心可以浓缩为两句话：控制平面负责全局决策，工作节点负责实际运行应用 Pod，而两个平面之间的所有状态流转都严格汇聚在一条中央 API 脊柱上。接下来我们会依次走过双平面拓扑、控制平面五组件、两阶段调度、声明式调和与工作负载控制器、工作节点内部契约、Pod 生命周期与探针、Service 服务网络、持久存储三层解耦、生产高可用与 Raft 法定人数，以及自愈边界，最后将所有部件重新装配回一张全景通信图。全部架构事实均依据 Kubernetes 官方核心文档整理。
+欢迎来到 Kubernetes 集群架构蓝图专题分享。今天我们将以工程蓝图的视角，从控制平面一路向下拆解到工作节点与单个 Pod 的生命周期，理清五大控制组件、三类节点组件以及唯一中央 API 通信脊柱之间的协作边界。整套内容严格依据 Kubernetes 官方核心文档，帮助你在设计生产集群、排查调度与网络故障时，脑中始终有一张清晰的全局架构图。
 
 ---
 
-# 02_two_planes
+# 02_dual_plane_architecture
 
-从宏观结构看，任何 Kubernetes 集群都由控制平面与数据平面两部分组成。控制平面汇聚了 etcd、kube-scheduler、kube-controller-manager 以及云环境可选的 cloud-controller-manager，负责调度工作负载、响应集群事件并保存所有 API 对象的期望状态。数据平面则是运行实际应用 Pod 的工作节点池，每台节点标配 kubelet、容器运行时以及 kube-proxy 或 eBPF 数据面。最关键的架构纪律是两平面之间绝不彼此直接通信，所有状态读写都必须经过中央的 kube-apiserver，并且只有 kube-apiserver 直接通过 gRPC 读写 etcd。在集群规模上，本地验证最小只需一台控制平面主机加一个工作节点；而进入生产环境后，通常至少部署三台控制平面主机并将 API Server 放在负载均衡之后，配合三个或五个奇数成员的 etcd 集群与跨可用区分布的工作节点池，才能保证单可用区中断时集群继续正常调度。
-
----
-
-# 03_control_plane
-
-把镜头推进到控制平面内部，五个组件呈现清晰的“四星绕日”中心化拓扑，而不是彼此网状互调。中心是 kube-apiserver，它暴露集群的 HTTP API，在完成请求校验与准入控制之后将对象持久化，它本身无状态，可通过多实例加负载均衡水平扩展，同时也是唯一直接与 etcd 建立 gRPC 通信的组件。etcd 是分布式强一致键值存储，保存了集群全部对象、配置与密钥，依靠 Raft 共识协议与三或五个奇数成员维持一致，因此丢失 etcd 法定人数就等于丢失整个集群，持续快照备份是生产运维的硬命脉。kube-scheduler 持续监听尚未写入 nodeName 的 Pod，完成节点挑选后只把绑定对象写回 API Server，从不直连工作节点。kube-controller-manager 将多个逻辑控制器打包在单个二进制中，各自循环执行 watch、比对差异与采取动作，多副本之间依靠 Leader 选举保证同一时刻只有一个活跃实例。至于 cloud-controller-manager 则是仅在云托管集群启用的可选组件，用于封装云厂商的节点、路由与云负载均衡逻辑，使核心二进制保持云厂商中立。
+理解 Kubernetes 架构的第一步，是牢记双平面加一条脊柱的铁律。左侧的控制平面负责全局决策和持久化期望状态，右侧的数据平面也就是工作节点负责真正运行业务 Pod。两个平面之间绝不直接通信，所有状态读写、事件监听和准入校验都必须汇总到中央的 kube-apiserver，而且唯有它通过 gRPC 直接读写 etcd。在部署形态上，学习验证可以用一台控制机加一台工作节点的最小拓扑跑通全链路，但生产高可用底线必须具备至少三台控制平面主机前置负载均衡，搭配三或五个奇数 etcd 成员防脑裂，并且跨可用区分布以确保单机房故障不影响持续调度。
 
 ---
 
-# 04_scheduling
+# 03_control_plane_matrix
 
-当一个新的 Pod 被提交到 API Server 且 spec 中的 nodeName 为空时，kube-scheduler 会立即捕获它并启动两阶段调度流水线。第一阶段是过滤，调度器检查所有候选节点是否满足硬性条件，包括 CPU、内存与 GPU 资源请求、软硬件及安全策略约束、亲和与反亲和规则、污点与容忍、拓扑分布以及数据局部性与工作负载干扰，只要有一项硬条件不满足，该节点便被淘汰。第二阶段是打分，调度器对所有通过过滤的可行节点应用统一规则进行排序，选出综合得分最高的目标节点。第三阶段是绑定写回，调度器仅将选定节点写回 API Server 的 Binding 对象，随后目标节点上的 kubelet 通过 watch 感知到这一变更并拉起容器。理解调度要牢记两条架构铁律：第一，调度器与工作节点零直连；第二，每个 Pod 一生只调度一次，一旦失败不会被原地重调度，而是由所属的 Deployment、StatefulSet 或 Job 控制器创建一个带全新 UID 的替代 Pod，重新完整走一遍过滤与打分流程。
-
----
-
-# 05_reconcile_workloads
-
-调度之外，驱动 Kubernetes 持续自愈的统一引擎是声明式调和循环。所有控制器都共享三步永不停止的闭环：第一步通过 API Server 订阅自己关心的资源事件流，第二步持续比对期望状态 spec 与实际状态 status 之间的偏差，第三步通过 API 写回动作缩小差距，例如创建替代 Pod、刷新服务端点或标记故障节点，完成后立即重返监听。为了在多副本部署时避免并发写冲突，controller-manager 依靠 Leader 选举保证同一时刻仅有一个活跃副本执行修改。具体到不同业务形态，Deployment 与 ReplicaSet 负责无状态应用的副本维持与滚动升级，Pod 没有固定身份，故障或升级均以新 UID 替换；StatefulSet 面向数据库与分布式存储，配合 Headless Service 与独立持久卷提供稳定域名与有序启停；DaemonSet 确保每个匹配节点运行且仅运行一个守护 Pod，常用于日志与监控代理；Job 驱动有限任务直至全部容器退出码为零；而 Node、EndpointSlice 与 ServiceAccount 等基础设施控制器则在底层维系节点健康、服务映射与默认凭证。
+接下来我们逐一核对控制平面五个核心组件的职责与高可用机制。最核心的 kube-apiserver 暴露标准 HTTP API，完成认证鉴权与准入控制后写入状态，自身完全无状态，可前置负载均衡水平扩展。etcd 作为分布式强一致键值存储保存全部集群对象与密钥，依托 Raft 共识必须采用三或五个奇数成员。kube-scheduler 专门监听尚未绑定节点的待调度 Pod，但只把 Binding 写回 API Server，从不直连工作节点。kube-controller-manager 将多个逻辑控制器打包在单个二进制内持续执行调和闭环，多副本部署时靠 Leader 选举保证单活。而 cloud-controller-manager 则是可选的云厂商解耦层，本地和裸金属集群无需部署。最后务必牢记底部的运维红线：一旦丢失 etcd 法定人数就会丧失整个集群的控制状态，定期快照和恢复演练不可省略。
 
 ---
 
-# 06_worker_node
+# 04_scheduler_pipeline
 
-现在走进单台工作节点内部，可以看到三个并列协作的组件与清晰的接口契约。首先是 kubelet，它是节点级常驻代理，也是工作节点上唯一持续与 API Server 交换状态的组件。它监听分配到本节点的 PodSpec，指挥容器运行时启停容器、周期执行健康探针，按照 Always、OnFailure 或 Never 的 restartPolicy 处理退出容器，并通过 kube-node-lease 命名空间中的 Lease 对象发送低开销心跳。第二个组件是容器运行时，它通过 CRI 容器运行时接口这一标准契约与 kubelet 解耦，主流实现包括 containerd 与 CRI-O；自 Kubernetes 一点二四版起，内置的 Docker Engine 支持已经移除，因为 kubelet 面向的是开放的 CRI 契约而非特定产品。第三个组件是可选的 kube-proxy，负责维护节点级网络规则，把 Service 虚拟 IP 转发到后端 Pod IP；数据面后端支持默认的 iptables、适合海量服务的内核四层均衡 IPVS 以及新一代 nftables，旧版 userspace 模式已经废弃；同时 Cilium 或 Calico 等 eBPF CNI 插件也可以在内核层完全替代 kube-proxy。
-
----
-
-# 07_pod_lifecycle
-
-Pod 是共享网络命名空间与存储卷的一组容器，也是集群最小可部署单元。在控制平面视角下，Pod 从已接受但容器尚未全部就绪的 Pending 阶段进入已绑定节点并运行的 Running 阶段，最终分支走向全部容器退出码为零的 Succeeded 或存在非零退出的 Failed；若 API Server 联系不上承载它的节点，则呈现 Unknown 状态，同时每个容器还会独立维护 Waiting、Running 与 Terminated 三种容器状态。运行期健康检查由 kubelet 执行三类探针：startupProbe 负责在慢启动应用初始化完成前屏蔽另外两类探针；livenessProbe 失败会直接重启容器以恢复死锁；readinessProbe 失败则只把 Pod 从 Service 端点摘除流量而绝不重启容器，支持 exec、httpGet、tcpSocket 与 grpc 四种探测方式。删除 Pod 时遵循默认三十秒的优雅终止流水线：API Server 先标记待删除，随后依次执行可选的 preStop 钩子、向主进程发送 SIGTERM 并等待 terminationGracePeriodSeconds 宽限窗口；超时仍未退出才会强制发送 SIGKILL，因此业务连接摘流与清理逻辑必须落在 preStop 与 SIGTERM 阶段。
+当一个新的 Pod 创建出来但还没有指定运行节点时，kube-scheduler 就会沿着过滤、打分、绑定三步流水线接管调度。首先通过 Watch 捕获 Pending Pod 进入队列，接着在 Filtering 阶段严格淘汰不满足 CPU、内存、GPU 请求、亲和反亲和、污点容忍或拓扑约束的候选节点，然后在 Scoring 阶段对可行节点按空闲资源余额、镜像本地性与拓扑均衡度综合打分并挑出最优目标，最后在 Binding 阶段向 API Server 写回绑定结果，交给目标节点的 kubelet 异步拉起容器。这里有两条决定集群解耦度的架构铁律：第一，调度器绝不直连工作节点，因此平台可以安全热替换或并行运行多个自定义调度器；第二，每个 Pod 一生只调度一次，运行失败后绝不原地重调度，而是交由上层控制器以全新 UID 重建替代。
 
 ---
 
-# 08_service_networking
+# 05_reconciliation_and_controllers
 
-由于 Pod 会随着扩缩容、滚动升级与故障重建不断更换 IP，Service 的核心使命就是在易变的后端 Pod 之前构建稳定的虚拟 IP 与集群域名。从暴露层级看，默认的 ClusterIP 仅在集群内部通过 Service CIDR 虚拟 IP 可达；NodePort 在每台节点开放三万至三万二千七百六十七之间的静态端口并转发至 ClusterIP；LoadBalancer 则由云托管环境的 cloud-controller-manager 供给外部负载均衡器，后端通常指向 NodePort，三者形成逐层依赖。与之独立的 ExternalName 不经过代理转发，只返回外部域名的 DNS CNAME 记录。后端映射则由自一点二一版起替代旧 Endpoints 的 EndpointSlice 实时追踪，随着 Pod 上下线动态重建切片。集群内必选的 CoreDNS 赋予每个 Service 统一的完整域名格式；而当把 clusterIP 设为 None 构成 Headless Service 时，集群不分配虚拟 IP，DNS 直接返回各后端 Pod IP 的 A 记录，这正是 StatefulSet 为有状态副本提供稳定主机名的底层支撑。
-
----
-
-# 09_storage_architecture
-
-在持久化存储方面，Kubernetes 刻意把存储拆分成请求、实体与配方三类相互解耦的资源。应用 Pod 通过隶属命名空间的 PVC 提出容量与访问诉求；集群级的 PV 代表已经供给且拥有独立生命周期的存储实体；而 StorageClass 则是管理员定义的动态供给配方，能够根据 PVC 请求自动调用驱动创建底层 PV。所有异构后端包括云块存储、NFS 与 Ceph 均通过现代统一的 CSI 容器存储接口驱动接入，旧版树内存储插件已经废弃。配置存储时最容易踩坑的是访问模式语义：RWO 表示单节点可读写，同一节点上的多个 Pod 仍可共享该卷；ROX 与 RWX 分别表示多节点只读与多节点并发读写；只有 RWOP 才严格限定单个 Pod 独占读写，因此 Once 和 Many 默认衡量的是节点维度而非 Pod 数量。此外，PVC 删除后 PV 可按 Retain 保留数据供人工审计或按 Delete 同步销毁，旧 Recycle 策略已废弃；卷模式则默认为格式化挂载目录的 Filesystem，也可按需选择直通裸块设备的 Block。
+如果说调度器负责一次性落位，那么 kube-controller-manager 则是驱动集群自我收敛的永动机。左侧的调和闭环不断循环执行三步动作：先通过 API Server 订阅事件流完成 Watch，再持续比对期望状态 spec 与实际状态 status 的差异完成 Diff，最后通过新建替代 Pod、刷新端点或标记失联节点完成 Act，同时多副本之间靠 Leader 选举保证单活。右侧矩阵汇总了五大类核心控制器：无状态 Web 与 API 服务交由 Deployment 和 ReplicaSet 用新 UID 替换滚动升级；数据库与存储等有状态负载由 StatefulSet 搭配 Headless Service 和独立 PVC 维系稳定域名；日志和监控代理通过 DaemonSet 覆盖每个匹配节点；有限批处理任务由 Job 驱动直至全部退出码为零；而 Node、EndpointSlice 与 ServiceAccount 控制器则默默维系节点自愈、服务发现与默认凭证。
 
 ---
 
-# 10_ha_topology
+# 06_worker_node_anatomy
 
-进入生产高可用设计，核心权衡聚焦在控制平面拓扑选择与 etcd Raft 法定人数数学上。生产集群通常从至少三台控制平面主机起步，跨可用区分散部署控制节点与工作节点，通过负载均衡承载多副本 kube-apiserver，并对调度器与控制器管理器启用 Leader 选举。左侧展示了两种主流控制平面拓扑：方案 A 堆叠式在每台控制平面主机上同机运行 apiserver 与一个 etcd 成员，所需硬件更少、运维更简单，但单台主机宕机将同时损失 API 入口与一份存储成员；方案 B 外置式将 etcd 独立部署在专用主机集群中，使 API Server 与 etcd 故障域完全隔离，容错更优但硬件成本更高。右侧分组柱状图用 Raft 法定人数公式直观揭示了为什么生产必须严守三或五个奇数成员：三成员需要两台确认、可容忍一台故障；而四成员虽然多花了一台主机，法定人数却上升到三台，最大容错能力依然只有一台，直到五成员才能容忍两台同时宕机。
-
----
-
-# 11_self_healing
-
-接下来从时间尺度与故障边界两个维度看清 Kubernetes 的自愈能力。左上方的横向条形图汇总了官方文档中的四项默认关键时限：Pod 优雅终止宽限期为三十秒，容器崩溃后 kubelet 从十秒起步指数退避重启的上限是三百秒即五分钟，工作节点变为 NotReady 后等待驱逐的默认超时同样是三百秒，而容器持续健康运行六百秒即十分钟后退避计时器才会清零重置。左下方展示了控制器调和自愈的典型替换路径：当旧 Pod 所在容器或节点失败后，控制器检测副本缺口，标记摘除旧 UID 实例并新建带全新 UID 的替代 Pod 重新调度上线。右上方总结了控制器在线时的四类自动恢复场景，涵盖容器崩溃、Pod 失败、节点宕机与负载不均；但更要牢记右中部的两条非自愈红线：一旦 etcd 丧失法定人数，集群状态只能从可靠快照备份手动还原；一旦 API Server 失联，系统便无法作出任何新决策，存量负载只能暂续运行直至 kubelet watch 超时。生产落地时还须补齐 CoreDNS、metrics-server 加 Prometheus、Fluent Bit 或 Fluentd 日志汇聚以及可选的 Dashboard。
+穿过控制平面之后，我们切开一台工作节点的内部构造。节点上只有 kubelet 这一位常驻代理通过 HTTPS 与 API Server 通信，负责监听分配到本机的 PodSpec、周期执行健康探针、按 restartPolicy 处置退出容器，并在 kube-node-lease 命名空间刷新轻量心跳。往下看，kubelet 并不直接绑定某一款容器产品，而是通过开放的 CRI 容器运行时接口驱动 containerd 或 CRI-O，这也正是 Kubernetes 从 1.24 版本起移除内置 Docker Engine 支持的根本原因。右侧的 kube-proxy 负责在节点层维护 Service 虚拟 IP 的转发规则，支持默认的 iptables、适合海量服务的 IPVS 以及新一代 nftables，旧的 userspace 模式已废弃；而在采用 Cilium 等 eBPF 网络插件的现代集群中，内核层甚至可以直接替代 kube-proxy。最底层则是共享网络命名空间与存储卷的本地 Pod 沙箱。
 
 ---
 
-# 12_api_spine
+# 07_pod_lifecycle_probes
 
-现在把前面逐一拆解的全部组件重新放回一张全景通信蓝图，Kubernetes 整条架构脊柱便清晰可见。最顶层，kubectl 与各类客户端通过 HTTPS 请求接入中央的 kube-apiserver，同时只有 kube-apiserver 通过 gRPC 与三或五成员组成的 etcd 集群双向读写。中间层，kube-scheduler、kube-controller-manager 以及可选的 cloud-controller-manager 全部通过 API Server 订阅事件并写回决策。底层，分布在各个工作节点上的 kubelet 同样经由 API Server 监听调度绑定与上报节点状态，再在节点内部通过 CRI 驱动容器运行时，并借助 kube-proxy 或 eBPF CNI 实现 Service 数据面转发。整张图里没有任何控制器直接调用另一个控制器，也没有普通组件绕过 API Server 访问 etcd。每一次状态变化都沉淀为一个标准的 API 事件，这正是 Kubernetes 能够做到 CRI、CSI、CNI 全面可插拔以及全链路天然可观测的根源。
+在工作节点内部，一个 Pod 会经历清晰可见的五阶段生命周期。提交后先进入 Pending 等待调度和镜像拉取，容器启动后转入 Running，任务正常结束归入 Succeeded，任意容器非零退出则落入 Failed，而当承载它的工作节点彻底失联时状态会呈现 Unknown，同时每个容器还会独立追踪 Waiting、Running 和 Terminated 三种微观状态。为了精准识别应用健康度，kubelet 周期性运行三类探针并支持命令、HTTP、TCP 端口与 gRPC 四种协议：startupProbe 专门为慢启动应用护航，在启动成功前屏蔽其余探针；livenessProbe 捕获死锁与假死，一旦失败会直接重启容器；而 readinessProbe 则是流量门控开关，失败时只把该 Pod 从 Service 端点摘除，绝不会重启容器，这一处置差异在生产排障中至关重要。
 
 ---
 
-# 13_takeaways
+# 08_graceful_termination
 
-最后用五条可直接指导架构评审与故障排错的工程黄金法则收束整套蓝图。第一，牢记双平面分工与三节点生产底线：控制平面负责决策，工作节点负责运行 Pod，生产环境至少部署三台控制平面主机并跨可用区分布。第二，认准唯一通信脊柱：所有组件围绕 kube-apiserver 对话，唯有它通过 gRPC 直接读写 etcd，零控制器直连保证了系统可扩展性。第三，理解单次调度与永续调和：调度器对每个 Pod 只调度一次，而控制器通过 Watch、Diff、Act 循环以全新 UID 替换重建持续收敛。第四，善用网络与存储解耦：Service、EndpointSlice 与 CoreDNS 为动态 Pod 筑起稳定入口，PVC、PV、StorageClass 与 CSI 彻底解耦异构存储供给。第五，敬畏自愈边界与备份底线：奇数 etcd 与多副本控制平面能抵御常见故障，但一旦丧失法定人数，可靠且定期演练的 etcd 快照备份永远是集群唯一的生路。
+有启动就有退出，滚动升级和节点缩容能否做到用户无感，全看这五步优雅终止流水线。当收到删除请求后，API Server 首先把 Pod 标记为 Terminating 并同步通知端点摘流，紧接着节点按顺序触发容器内可选的 preStop 钩子平滑排空在途请求，再向容器主进程发送温和的 SIGTERM 信号启动资源清理，并在默认的三十秒宽限窗口内持续等待进程自行退出。一旦超过这个默认三十秒窗口进程仍未结束，内核就会发出无法拦截的 SIGKILL 强制杀死容器。需要特别留意的是，preStop 与 SIGTERM 共享同一份宽限计时，因此业务清理逻辑务必落在前两步，而数据库刷盘或长连接任务则必须显式调大宽限期。
+
+---
+
+# 09_service_networking_dns
+
+由于 Pod 在重建后会不断更换临时 IP，Kubernetes 通过 Service 抽象为客户端提供永不漂移的访问入口。顶部的暴露链路清晰展示了流量逐级下沉的路径：云端入口由 LoadBalancer 接管，转发到节点静态端口范围三万至三万二千七百六十七的 NodePort，再汇聚至默认集群内虚拟 IP 即 ClusterIP，最终借助从 1.21 版本起替代传统 Endpoints 的 EndpointSlice 动态映射到健康的后端 Pod。配合必选的 CoreDNS，集群内服务只需通过标准域名就能稳定互访。下方的五类 Service 对照表涵盖了全部选型：ClusterIP 承接内部微服务互调，NodePort 面向裸金属暴露与调试，LoadBalancer 由云控制器供给公网入口，ExternalName 仅返回外部域名的 CNAME 别名，而将 clusterIP 设为 None 的 Headless 服务则直接返回各 Pod 的 A 记录，为 StatefulSet 提供稳定主机名。
+
+---
+
+# 10_persistent_storage_csi
+
+解决完无状态网络路由，我们再看有状态应用最核心的持久存储解耦体系。Kubernetes 没有让 Pod 直接硬编码底层磁盘地址，而是拆成三层：Pod 挂载消费命名空间级的存储声明 PVC，PVC 动态或静态绑定到独立于 Pod 生命周期的集群级持久卷 PV，而 StorageClass 则作为供给配方，经由统一的 CSI 容器存储接口驱动按需创建底层卷，老旧的树内存储插件现已废弃。选型时务必区分下方四种访问模式的锁定粒度：RWO 允许单节点读写挂载，但同节点上的多个 Pod 依然可以共享同一卷；ROX 和 RWX 分别提供多节点只读与多节点并发读写；唯有 RWOP 能够精确锁定到单个 Pod 独占读写。右侧同时标明了 Retain 保留、Delete 销毁两种主流回收策略，以及 Filesystem 目录挂载和 Block 裸块直通两种卷模式。
+
+---
+
+# 11_ha_topology_raft_quorum
+
+面向生产环境落地时，控制平面高可用拓扑与 etcd 法定人数数学是必须算清的硬账。左侧对比了两种主流多可用区部署方案：堆叠式拓扑把 API Server 和 etcd 共置在三台控制机上，硬件最省、运维最简，但单机宕机会同时损失一个 API 入口和一份 etcd 成员；外置式拓扑将 etcd 独立部署到专用节点池，彻底隔离控制面与存储故障域，代价是主机与运维成本接近翻倍。右侧的分组柱状图揭示了 Raft 共识为何坚持奇数成员原则：一成员毫无容错，三成员需要两票法定人数即可容忍一台故障；加到四成员时法定人数跃升至三票，最大容错却依然只有一台，反而徒增写入延迟与成本；只有扩到五成员才将容错提升至两台，适合大型核心生产集群。
+
+---
+
+# 12_self_healing_redlines_obs
+
+Kubernetes 的强大在于声明式自愈，但成熟的架构师同样清楚自愈的边界与默认时限。左侧柱状图汇总了四个必须牢记的官方默认参数：优雅终止宽限期默认三十秒，容器崩溃重启的指数退避从十秒起步、封顶三百秒即五分钟，节点失联进入 NotReady 后同样在三百秒后自动驱逐负载，而容器持续健康运行满六百秒也就是十分钟后退避计时器才会清零。依托这套机制，容器崩溃、Pod 失败、节点宕机和负载不均四类场景都能由控制闭环自动收敛。然而右侧红框划出了两条绝无法自动恢复的红线：一是 etcd 丧失法定人数，只能依靠可靠快照备份人工还原；二是 API Server 完全失联，新决策停摆、存量负载只能暂续运行。因此底部以 CoreDNS、Prometheus、metrics-server 以及 Fluent Bit 日志栈构成的可观测性底座，是生产运维兜底的关键。
+
+---
+
+# 13_spine_summary_golden_rules
+
+最后，我们把前面十二页浓缩回这张全景通信脊柱与五条架构黄金法则。左侧从上到下贯穿全集群的通信路径印证了贯穿全篇的设计哲学：所有客户端、调度器、控制器与节点 kubelet 都严格绕道 kube-apiserver 协作，零控制器直连工作节点，零组件绕过 API 触碰 etcd，这正是 CRI、CSI、CNI 与云控制器全面可插拔以及全链路可审计的根本基石。右侧的五条工程法则可以作为落地清单随时复核：坚持双平面分工与三节点跨可用区底线，守住唯一 API 脊柱与 etcd 独占写权，善用单次调度与新 UID 调和重建，依托 Service 与 CSI 完成网络和存储解耦，并以三或五奇数 etcd 成员加上定期演练的快照备份守住最后一道防线。感谢聆听。

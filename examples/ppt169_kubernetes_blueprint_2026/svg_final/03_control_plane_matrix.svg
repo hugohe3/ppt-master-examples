@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <defs>
+    <linearGradient x1="0.85355339" y1="0.14644661" x2="0.14644661" y2="0.85355339" id="gradient-1">
+      <stop offset="0%" stop-color="#0E1D33" />
+      <stop offset="55%" stop-color="#0B1626" />
+      <stop offset="100%" stop-color="#08111E" />
+    </linearGradient>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#1F3A5F" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#gradient-1)" />
+  <g id="blueprint-grid" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+    <line x1="24" y1="22" x2="42" y2="22" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="22" x2="24" y2="40" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="22" x2="1238" y2="22" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="22" x2="1256" y2="40" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="698" x2="42" y2="698" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="698" x2="24" y2="680" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="698" x2="1238" y2="698" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="698" x2="1256" y2="680" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+  </g>
+  <g id="s03-header" data-pptx-bounds="64 38 1152.7 68.8">
+    <text x="64" y="66.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">控制平面五组件：围绕 API Server 的中心化协作拓扑</text>
+    <text x="64" y="100.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">所有全局控制组件共享单入口 API 脊柱，状态持久化、调度绑定与多副本选主职责边界清晰。</text>
+    <rect x="970" y="40" width="246" height="36" rx="2" fill="#132642" stroke="#326CE5" stroke-width="1.4" />
+    <text x="1093" y="64" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">02 · CONTROL PLANE</text>
+  </g>
+  <g id="control-plane-matrix" data-pptx-bounds="64 136 1152 404" font-size="17" fill="#E6F0FA" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" data-pptx-fallback-sha256="fb0460f7677c24bc5ecc55880e07453d6c4d24c4927e2834712ce0daddba62b5"><metadata type="application/json">{"x":64,"y":136,"width":1152,"height":404,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[288.0,426.24,437.76],"row_heights":[47.5,71.3,71.3,71.3,71.3,71.3],"style":{"font_family":"Arial, Microsoft YaHei","font_size":17,"band_row":false,"padding":{"top":6.8,"bottom":6.8,"left":13.6,"right":13.6}},"defaults":{"cell":{"fill":"#1B2E49","color":"#E6F0FA","bold":false,"align":"l","borders":{"bottom":{"style":"solid","color":"#2C5282","width":1},"top":{"style":"solid","color":"#2C5282","width":1}}}},"cell_styles":{"cell-1":{"fill":"#152A4C","bold":true,"borders":{"bottom":{"style":"solid","color":"#326CE5","width":1.6}}},"cell-2":{"fill":"#172F57","color":"#7098ED","bold":true,"borders":{"bottom":{"style":"solid","color":"#2C5282","width":1},"top":{"style":"solid","color":"#326CE5","width":1.6}}}},"columns":[{"text":"控制平面组件","cell_style":"cell-1"},{"text":"核心职责与管控边界","cell_style":"cell-1"},{"text":"通信路径与高可用机制","cell_style":"cell-1"}],"rows":[[{"text":"kube-apiserver","cell_style":"cell-2"},{"text":"暴露 HTTP API，完成请求校验与准入控制后持久化对象","cell_style":"cell-2"},{"text":"唯一通过 gRPC 直接读写 etcd；无状态，支持多实例前置 LB 水平扩展","cell_style":"cell-2"}],[{"text":"etcd"},{"text":"分布式强一致 KV 存储，保存全部集群对象、配置与密钥"},{"text":"Raft 共识需 3 或 5 个奇数成员防脑裂；支持堆叠或外置拓扑部署"}],[{"text":"kube-scheduler","fill":"#132642"},{"text":"监听未分配 nodeName 的 Pod，经两阶段评估选出最佳节点","fill":"#132642"},{"text":"仅将 Binding 写回 API Server，从不直接联系任何工作节点","fill":"#132642"}],[{"text":"kube-controller-manager"},{"text":"单二进制运行多个逻辑控制器，持续执行 watch → diff → act"},{"text":"多副本部署，通过 Leader 选举保证同一时刻仅有 1 个活跃主实例"}],[{"text":"cloud-controller-manager","fill":"#132642"},{"text":"可选（仅云托管启用），封装云厂商 Node/Route/Service 逻辑","fill":"#132642"},{"text":"保持核心二进制厂商中立；本地机房与裸金属环境无需部署","fill":"#132642"}]],"name":"control-plane-matrix"}</metadata><rect x="64" y="136" width="1152" height="47.5" fill="#152A4C" /><rect x="64" y="183.5" width="1152" height="71.3" fill="#172F57" /><rect x="64" y="254.8" width="1152" height="71.3" fill="#1B2E49" /><rect x="64" y="326.1" width="1152" height="71.3" fill="#132642" /><rect x="64" y="397.4" width="1152" height="71.3" fill="#1B2E49" /><rect x="64" y="468.7" width="1152" height="71.3" fill="#132642" /><line stroke="#326CE5" x1="64" x2="1216" y1="183.5" y2="183.5" stroke-width="1.6" /><line stroke="#2C5282" x1="64" x2="1216" y1="254.8" y2="254.8" /><line stroke="#2C5282" x1="64" x2="1216" y1="326.1" y2="326.1" /><line stroke="#2C5282" x1="64" x2="1216" y1="397.4" y2="397.4" /><line stroke="#2C5282" x1="64" x2="1216" y1="468.7" y2="468.7" /><line stroke="#2C5282" x1="64" x2="1216" y1="540" y2="540" /><text x="77.6" font-weight="bold" y="165.36">控制平面组件</text><text x="365.6" font-weight="bold" y="165.36">核心职责与管控边界</text><text x="791.84" font-weight="bold" y="165.36">通信路径与高可用机制</text><text x="77.6" fill="#7098ED" font-weight="bold" y="224.76">kube-apiserver</text><text font-weight="bold" fill="#7098ED" x="365.6" y="212.86">暴露 HTTP API，完成请求校验与准入控制后</text><text font-weight="bold" fill="#7098ED" x="365.6" y="236.66">持久化对象</text><text font-weight="bold" fill="#7098ED" x="791.84" y="212.86">唯一通过 gRPC 直接读写 etcd；无状态，</text><text font-weight="bold" fill="#7098ED" x="791.84" y="236.66">支持多实例前置 LB 水平扩展</text><text x="77.6" y="296.06">etcd</text><text x="365.6" y="284.16">分布式强一致 KV 存储，保存全部集群对象、</text><text x="365.6" y="307.96">配置与密钥</text><text x="791.84" y="284.16">Raft 共识需 3 或 5 个奇数成员防脑裂；</text><text x="791.84" y="307.96">支持堆叠或外置拓扑部署</text><text x="77.6" y="367.36">kube-scheduler</text><text x="365.6" y="355.46">监听未分配 nodeName 的 Pod，</text><text x="365.6" y="379.26">经两阶段评估选出最佳节点</text><text x="791.84" y="355.46">仅将 Binding 写回 API Server，从不直接联系</text><text x="791.84" y="379.26">任何工作节点</text><text x="77.6" y="438.66">kube-controller-manager</text><text x="365.6" y="426.76">单二进制运行多个逻辑控制器，</text><text x="365.6" y="450.56">持续执行 watch → diff → act</text><text x="791.84" y="426.76">多副本部署，通过 Leader 选举保证同一时刻仅</text><text x="791.84" y="450.56">有 1 个活跃主实例</text><text x="77.6" y="509.96">cloud-controller-manager</text><text x="365.6" y="498.06">可选（仅云托管启用），封装云厂商 </text><text x="365.6" y="521.86">Node/Route/Service 逻辑</text><text x="791.84" y="498.06">保持核心二进制厂商中立；本地机房与裸金属环</text><text x="791.84" y="521.86">境无需部署</text></g>
+  <g id="s03-redline-callout" data-pptx-bounds="63.3 557.3 1153.4 99.4">
+    <rect x="64" y="558" width="1152" height="98" rx="2" fill="#0F1D32" stroke="#F87171" stroke-width="1.4" />
+    <rect x="64" y="558" width="6" height="98" fill="#F87171" stroke="none" />
+    
+  <g transform="translate(88, 589) scale(1.5)" fill="none" stroke="#F87171" stroke-width="2">
+    <path d="M4 6c0 1.657 3.582 3 8 3s8 -1.343 8 -3s-3.582 -3 -8 -3s-8 1.343 -8 3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 6v6c0 1.657 3.582 3 8 3c.537 0 1.062 -.02 1.57 -.058" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M20 13.5v-7.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 12v6c0 1.657 3.582 3 8 3c.384 0 .762 -.01 1.132 -.03" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M22 22l-5 -5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M17 22l5 -5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="144" y="597.6" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#F87171">运维红线：etcd 法定人数与快照命脉</text>
+    <text x="144" y="626.75" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA">丢失 etcd 法定人数即丢失整个集群控制状态且无法自动恢复；生产环境必须执行定期自动快照与恢复演练。</text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="63.5 673.5 1153 28.5">
+    <line x1="64" y1="674" x2="1216" y2="674" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="696.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">K8S-BP-03 | CONTROL PLANE MATRIX</text>
+    <text x="820" y="696.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#94B0CC">依据：kubernetes.io 核心架构文档</text>
+    <text x="1216" y="696.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#38BDF8">03 / 13</text>
+  </g>
+</svg>

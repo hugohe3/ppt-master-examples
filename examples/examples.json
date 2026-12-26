@@ -66,6 +66,100 @@
   },
   "projects": [
     {
+      "id": "ppt169_kubernetes_blueprint_2026",
+      "title": "Kubernetes 集群架构蓝图",
+      "description": "严格依据 Kubernetes 官方核心文档（kubernetes.io）打造的 13 页 16:9 简体中文工程架构蓝图详解（v8.2.0+ Guided Mode 全面升级）— 正文中位字号由旧版 p50 = 9.8 pt 跃升至 13.5 pt（<11 pt 占比 0.0%），以纯正 CAD 深蓝工程图纸网格、清晰功能语义色（天青/翠青/琥珀/警示红）与克制角标彻底取代旧版暗灰密集杂色；系统拆解双平面与唯一 kube-apiserver 脊柱、控制平面五组件、Filtering→Scoring→Binding 调度流水线、Watch→Diff→Act 调和与五大控制器、工作节点 CRI/CNI 契约、Pod 五阶段与三探针、30s 优雅终止流水线、Service/EndpointSlice/CoreDNS、PVC/PV/StorageClass CSI 三层存储解耦、Stacked/External 高可用与 etcd Raft 法定人数数学、自愈默认时限与非自愈红线及全景通信脊柱；纯原生矢量零位图，含 2 张 0.01 px 内精校原生 Excel 图表、3 张无单字孤行原生语义表、全 13 页中文讲稿、原生动效及双版 0 错 0 警告 PPTX",
+      "icon": "📐",
+      "color": "#38BDF8",
+      "style": "technology",
+      "styleName": "Blueprint Technical Drawing",
+      "desc": "A 13-slide 16:9 Simplified Chinese Kubernetes engineering architecture blueprint grounded strictly in official kubernetes.io documentation, upgraded on PPT Master v8.2.0+ Guided Mode. Elevates body typography from p50 9.8 pt to 13.5 pt (0% below 11 pt) on a crisp CAD dark-navy blueprint grid with disciplined functional accents (cyan, teal, amber, redline crimson). Covers dual-plane separation around the sole kube-apiserver spine, 5 control-plane components, Filtering→Scoring→Binding scheduling, Watch→Diff→Act reconciliation and workload controllers, worker node CRI/CNI contracts, Pod lifecycle phases and 3 probes, the 30s graceful termination timeline, Service/EndpointSlice/CoreDNS, PVC/PV/StorageClass CSI decoupling, Stacked vs. External HA with etcd Raft quorum math, official self-healing timeouts vs. non-self-healing redlines, and the full panoramic spine with five golden rules. 100% pure native vectors with 2 verified native Excel charts (<=0.01 px drift), 3 balanced CJK native semantic tables, 13-slide Chinese speaker notes, native animations, and zero-error/zero-warning dual standard + native-chart/table PPTX exports.",
+      "tags": [
+        "Blueprint",
+        "Kubernetes",
+        "Technical Drawing",
+        "Native Charts",
+        "Native Tables",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_kubernetes_blueprint_2026/svg_final",
+      "generatedAt": "2026-12-26",
+      "cover": "01_cover.svg",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Kubernetes 集群架构蓝图",
+          "desc": "工程暗蓝 CAD 蓝图封面：5 大控制组件 + 3 类节点组件 + 1 条唯一 API 通信脊柱"
+        },
+        {
+          "file": "02_dual_plane_architecture.svg",
+          "title": "双平面架构总纲",
+          "desc": "控制平面与数据平面绝不直连，全部状态经由唯一 kube-apiserver 脊柱与 etcd gRPC 解耦"
+        },
+        {
+          "file": "03_control_plane_matrix.svg",
+          "title": "控制平面五组件矩阵",
+          "desc": "原生语义表解析 apiserver、etcd、scheduler、controller-manager 与 cloud-cm 职责及高可用红线"
+        },
+        {
+          "file": "04_scheduler_pipeline.svg",
+          "title": "调度流水线：过滤→打分→绑定",
+          "desc": "kube-scheduler 三阶段调度流水线与两条铁律（绝不直连节点、单 Pod 一生仅调度一次）"
+        },
+        {
+          "file": "05_reconciliation_and_controllers.svg",
+          "title": "声明式调和循环与控制器矩阵",
+          "desc": "Watch→Diff→Act 永续闭环配合原生五大工作负载控制器对照表（Deployment/StatefulSet/DaemonSet/Job/基础控制器）"
+        },
+        {
+          "file": "06_worker_node_anatomy.svg",
+          "title": "工作节点内部解剖",
+          "desc": "kubelet、CRI 容器运行时（containerd/CRI-O）与 kube-proxy/eBPF 三组件契约与 Pod Sandbox"
+        },
+        {
+          "file": "07_pod_lifecycle_probes.svg",
+          "title": "Pod 生命周期与三类健康探针",
+          "desc": "五阶段流转（Pending/Running/Succeeded/Failed/Unknown）及 startup/liveness/readiness 探针处置边界"
+        },
+        {
+          "file": "08_graceful_termination.svg",
+          "title": "Pod 优雅终止五步流水线",
+          "desc": "Terminating → preStop → SIGTERM → 30s 默认宽限窗口 → SIGKILL 零损摘流工程时序"
+        },
+        {
+          "file": "09_service_networking_dns.svg",
+          "title": "Service 网络抽象与 CoreDNS",
+          "desc": "LoadBalancer → NodePort → ClusterIP → EndpointSlice → Pod 链路与原生五类 Service 对照矩阵"
+        },
+        {
+          "file": "10_persistent_storage_csi.svg",
+          "title": "持久存储体系与 CSI 解耦",
+          "desc": "Pod → PVC → PV ← StorageClass 三层解耦、RWO/ROX/RWX/RWOP 四种访问模式与回收策略"
+        },
+        {
+          "file": "11_ha_topology_raft_quorum.svg",
+          "title": "生产高可用拓扑与 Raft 法定人数",
+          "desc": "Stacked 堆叠式 vs External 外置式拓扑，配原生分组柱状图解析 1/3/4/5 成员 Quorum 与容错数学"
+        },
+        {
+          "file": "12_self_healing_redlines_obs.svg",
+          "title": "自愈默认时限与不可恢复红线",
+          "desc": "原生横向条形图展示 30s/300s/600s 官方默认时限、四类自愈域、双非自愈红线及可观测性插件栈"
+        },
+        {
+          "file": "13_spine_summary_golden_rules.svg",
+          "title": "全景通信脊柱与五条黄金法则",
+          "desc": "垂直全景通信脊柱总图（零直连、零绕过 etcd）收束五条 Kubernetes 生产架构黄金法则"
+        }
+      ],
+      "pptx": "examples/ppt169_kubernetes_blueprint_2026/exports/ppt169_kubernetes_blueprint_2026.pptx",
+      "pptxNative": "examples/ppt169_kubernetes_blueprint_2026/exports/ppt169_kubernetes_blueprint_2026_native_charts_tables.pptx",
+      "designSpec": "examples/ppt169_kubernetes_blueprint_2026/design_spec.md",
+      "updatedAt": "2026-12-26T03:08:12Z"
+    },
+    {
       "id": "ppt169_night_shelf_creative_pitch",
       "title": "The Night Shelf",
       "description": "为独立书店 Fog & Fern Books 打造的 14 页 16:9 英文深秋创意营销提案（v8.2.0+ Guided Mode 全面升级）— 彻底清零旧版 7 处内部事实编号（F001–F013）与工具版本号泄漏，坚持美/英/挪威八项公开研究严格分源引用与虚构客户/说明性预算清晰边界；延续「午夜暖钨台灯暗页 ↔ 象牙纸白日间研究页」双极视觉叙事，正文清晰度 p50 = 13.5 pt、每页仅 8.7 个矩形的画报级呼吸感；完整复用 5 张深秋书灯、雨夜候车亭、床头书签与黄昏橱窗实景概念图，含 4 张 0.01 px 内精校原生 Excel 图表（BLS 时间日记、Pew 阅读形态、People's Trial RCT、6,000 预算甜甜圈）、2 张原生语义表（6 周落地排期与预算明细）、全 14 页英文提案讲稿、克制 Morph 转场及双版 0 错 0 警告 PPTX",
@@ -8407,100 +8501,6 @@
       "pptx": "examples/ppt169_china_economy_2025_briefing/exports/ppt169_china_economy_2025_briefing.pptx",
       "pptxNative": "examples/ppt169_china_economy_2025_briefing/exports/ppt169_china_economy_2025_briefing_native_charts_tables.pptx",
       "designSpec": "examples/ppt169_china_economy_2025_briefing/design_spec.md",
-      "updatedAt": "2026-12-10T14:31:38Z"
-    },
-    {
-      "id": "ppt169_kubernetes_blueprint_2026",
-      "title": "Kubernetes 集群架构蓝图",
-      "description": "云原生架构蓝图 13 页 — 深蓝工程制图网格 × 紫/青/绿双平面切角面板，由 0 跃升为 2 张原生图表（Raft 法定人数 + 自愈时限）+ 3 张原生语义表 + 57 处原生预设形状 + 77 枚图标，含 8 种切换、3 处 Morph、PodSpec/API Event 专用虚线轨运动路径与 2 组点击揭秘、全 13 页讲稿及双版 PPTX",
-      "icon": "📐",
-      "color": "#38BDF8",
-      "style": "technology",
-      "styleName": "Blueprint Technical Drawing",
-      "desc": "A thirteen-page Simplified Chinese Kubernetes cluster architecture blueprint grounded in official kubernetes.io documentation — rebuilt on the Default 3-stage pipeline while preserving the deep blueprint drafting grid (#070D1A), isometric control-plane prism, and purple/cyan/emerald semantic plane coding. Upgrades the deck from zero native data objects to 2 editable native PowerPoint charts (etcd Raft quorum vs fault tolerance on Slide 10; default termination and self-healing timers on Slide 11), 3 native semantic tables (control-plane topology on Slide 3, workload controller matrix on Slide 5, and Service exposure types & Headless ClusterIP:None variant on Slide 8), 57 Office preset shapes (`snip1Rect`, `hexagon`, `chevron`, `blockArc`, `can`, `homePlate`), and 77 synced icons. Covers the two-plane API-spine decoupling, filtering-scoring-binding scheduling pipeline, declarative watch-diff-act reconciliation, worker-node kubelet/CRI/kube-proxy/eBPF internals, Pod lifecycle/probes/30s graceful termination, Service/EndpointSlice/CoreDNS networking, PVC/PV/StorageClass/CSI storage, stacked vs external etcd HA, self-healing boundaries (with official 10s–5min CrashLoopBackOff defaults), and five architectural axioms. Includes full-spectrum native PowerPoint motion (8 transition types, 3 deterministic Morphs, 7 entrances, 4 emphasis types, 2 zero-collision technical rail motion paths, 2 exits, 1 dim, and 2 interactive trigger_shape reveals), complete 13-slide Chinese speaker notes, and dual standard and native-chart/table PPTX exports.",
-      "tags": [
-        "Blueprint",
-        "Kubernetes",
-        "Technical Drawing",
-        "Native Charts",
-        "Native Tables",
-        "Morph",
-        "Full Motion"
-      ],
-      "isNew": true,
-      "folder": "ppt169_kubernetes_blueprint_2026/svg_final",
-      "generatedAt": "2026-12-10",
-      "cover": "01_cover.svg",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · Kubernetes 集群架构蓝图"
-        },
-        {
-          "file": "02_two_planes.svg",
-          "title": "two planes",
-          "desc": "双平面架构：决策与执行经由 API 脊柱解耦"
-        },
-        {
-          "file": "03_control_plane.svg",
-          "title": "control plane",
-          "desc": "控制平面五组件：围绕 API Server 的中心化拓扑（原生表与 etcd 红线交互）"
-        },
-        {
-          "file": "04_scheduling.svg",
-          "title": "scheduling",
-          "desc": "调度流水线：先过滤、再打分，只把绑定写回 API"
-        },
-        {
-          "file": "05_reconcile_workloads.svg",
-          "title": "reconcile workloads",
-          "desc": "声明式调和循环与工作负载控制器矩阵（原生表）"
-        },
-        {
-          "file": "06_worker_node.svg",
-          "title": "worker node",
-          "desc": "工作节点内部解剖：三大组件与标准接口契约"
-        },
-        {
-          "file": "07_pod_lifecycle.svg",
-          "title": "pod lifecycle",
-          "desc": "Pod 的一生：阶段流转、三类探针与优雅终止"
-        },
-        {
-          "file": "08_service_networking.svg",
-          "title": "service networking",
-          "desc": "Service 网络抽象：稳定虚拟入口与服务发现（原生表与 Headless 交互）"
-        },
-        {
-          "file": "09_storage_architecture.svg",
-          "title": "storage architecture",
-          "desc": "持久存储体系：请求、实体、配方三层解耦"
-        },
-        {
-          "file": "10_ha_topology.svg",
-          "title": "ha topology",
-          "desc": "生产高可用：堆叠式、外置式与 Raft 法定人数（原生柱图）"
-        },
-        {
-          "file": "11_self_healing.svg",
-          "title": "self healing",
-          "desc": "自愈机制、默认时限与不可恢复红线（原生条形图）"
-        },
-        {
-          "file": "12_api_spine.svg",
-          "title": "api spine",
-          "desc": "全景通信脊柱：零直连、全事件化的架构根基"
-        },
-        {
-          "file": "13_takeaways.svg",
-          "title": "takeaways",
-          "desc": "架构总览：五条工程黄金法则"
-        }
-      ],
-      "pptx": "examples/ppt169_kubernetes_blueprint_2026/exports/ppt169_kubernetes_blueprint_2026.pptx",
-      "pptxNative": "examples/ppt169_kubernetes_blueprint_2026/exports/ppt169_kubernetes_blueprint_2026_native_charts_tables.pptx",
-      "designSpec": "examples/ppt169_kubernetes_blueprint_2026/design_spec.md",
       "updatedAt": "2026-12-10T14:31:38Z"
     },
     {

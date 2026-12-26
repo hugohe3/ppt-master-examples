@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <defs>
+    <linearGradient x1="0.85355339" y1="0.14644661" x2="0.14644661" y2="0.85355339" id="gradient-1">
+      <stop offset="0%" stop-color="#0E1D33" />
+      <stop offset="55%" stop-color="#0B1626" />
+      <stop offset="100%" stop-color="#08111E" />
+    </linearGradient>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#1F3A5F" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+    <filter id="shadow-1">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#38BDF8" flood-opacity="0.32" />
+    </filter>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F59E0B" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38BDF8" />
+    </marker>
+    <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4BF" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#gradient-1)" />
+  <g id="blueprint-grid" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+    <line x1="24" y1="22" x2="42" y2="22" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="22" x2="24" y2="40" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="22" x2="1238" y2="22" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="22" x2="1256" y2="40" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="698" x2="42" y2="698" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="24" y1="698" x2="24" y2="680" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="698" x2="1238" y2="698" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+    <line x1="1256" y1="698" x2="1256" y2="680" fill="none" stroke="#2C5282" stroke-width="1.2" stroke-opacity="0.7" />
+  </g>
+  <g id="s02-header" data-pptx-bounds="64 38 1152.7 68.8">
+    <text x="64" y="66.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">双平面架构总纲：一条 API 脊柱隔离控制与数据平面</text>
+    <text x="64" y="100.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">控制平面决策全局状态，工作节点承载业务负载；两平面绝不直连，全部读写严格汇聚于 kube-apiserver。</text>
+    <rect x="970" y="40" width="246" height="36" rx="2" fill="#132642" stroke="#38BDF8" stroke-width="1.4" />
+    <text x="1093" y="64" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">01 · CLUSTER OVERVIEW</text>
+  </g>
+  <g id="s02-topology-diagram" data-pptx-bounds="63.25 131.25 1153.5 343.5">
+    <rect x="64" y="132" width="358" height="342" rx="2" fill="#0F1D32" stroke="#326CE5" stroke-width="1.5" stroke-dasharray="6 4" fill-opacity="0.65" />
+    <use data-icon="tabler-outline/server-cog" x="80" y="144" size="24" fill="#38BDF8" stroke-width="2" />
+    <text x="112" y="161" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">控制平面 Control Plane</text>
+    <text x="112" y="185.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">全局决策与期望状态持久化</text>
+    <rect x="80" y="204" width="326" height="58" rx="2" fill="#132642" stroke="#F59E0B" stroke-width="1.6" id="cp-etcd" />
+    <text x="94" y="225.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">etcd (唯一状态库)</text>
+    <text x="94" y="248.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">gRPC 仅对 API Server 开放</text>
+    <rect x="80" y="270" width="326" height="58" rx="2" fill="#132642" stroke="#38BDF8" stroke-width="1.6" id="cp-sched" />
+    <text x="94" y="291.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">kube-scheduler</text>
+    <text x="94" y="314.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">Watch 待调度 Pod → 写 Binding</text>
+    <rect x="80" y="336" width="326" height="58" rx="2" fill="#132642" stroke="#38BDF8" stroke-width="1.6" id="cp-cm" />
+    <text x="94" y="357.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">controller-manager</text>
+    <text x="94" y="380.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">Watch → Diff → Act 调和闭环</text>
+    <rect x="80" y="402" width="326" height="58" rx="2" fill="#132642" stroke="#94B0CC" stroke-width="1.6" id="cp-ccm" />
+    <text x="94" y="423.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">cloud-controller-mgr</text>
+    <text x="94" y="446.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">可选 · 云厂商 LB/路由解耦</text>
+    <g id="api-spine" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="498 144 284 318" fill="#132642" stroke="#38BDF8" stroke-width="2.4" filter="url(#shadow-1)">
+      <path d="M 498 144 L 734.67 144 L 782 191.33 L 782 462 L 782 462 L 545.33 462 L 498 414.67 L 498 144 Z" />
+    </g>
+    <use data-icon="simple-icons/kubernetes" x="618" y="174" size="44" fill="#38BDF8" stroke-width="2" />
+    <text x="640" y="248.4" font-size="24" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">kube-apiserver</text>
+    <text x="640" y="277.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#E6F0FA">唯一通信脊柱与状态入口</text>
+    <line x1="524" y1="294" x2="756" y2="294" fill="none" stroke="#1F3A5F" stroke-width="1.2" stroke-opacity="1" />
+    <text x="524" y="325.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA">· 认证 / 鉴权 / 准入控制</text>
+    <text x="524" y="358.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA">· 唯一 gRPC 读写 etcd</text>
+    <text x="524" y="392.5" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA">· 无状态多实例水平扩展</text>
+    <text x="524" y="426.1" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA">· 承接全部 HTTPS Watch</text>
+    <rect x="858" y="132" width="358" height="342" rx="2" fill="#0F1D32" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="6 4" fill-opacity="0.65" />
+    <use data-icon="tabler-outline/cpu" x="874" y="144" size="24" fill="#2DD4BF" stroke-width="2" />
+    <text x="906" y="161" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">数据平面 Worker Nodes</text>
+    <text x="906" y="185.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">承载业务 Pod 与网络转发</text>
+    <rect x="874" y="204" width="326" height="58" rx="2" fill="#132642" stroke="#2DD4BF" stroke-width="1.6" id="dp-kubelet" />
+    <text x="888" y="225.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">kubelet (节点代理)</text>
+    <text x="888" y="248.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">HTTPS Watch PodSpec 与 Lease</text>
+    <rect x="874" y="270" width="326" height="58" rx="2" fill="#132642" stroke="#2DD4BF" stroke-width="1.6" id="dp-cri" />
+    <text x="888" y="291.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">Container Runtime</text>
+    <text x="888" y="314.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">CRI 契约：containerd / CRI-O</text>
+    <rect x="874" y="336" width="326" height="58" rx="2" fill="#132642" stroke="#38BDF8" stroke-width="1.6" id="dp-proxy" />
+    <text x="888" y="357.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">kube-proxy / eBPF</text>
+    <text x="888" y="380.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">维护 Service VIP 与转发规则</text>
+    <rect x="874" y="402" width="326" height="58" rx="2" fill="#132642" stroke="#E6F0FA" stroke-width="1.6" id="dp-pods" />
+    <text x="888" y="423.55" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">Local Pod Sandboxes</text>
+    <text x="888" y="446.95" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">共享 netns 与存储卷的容器组</text>
+    <g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="406 233 92 70" data-pptx-start-shape-id="cp-etcd" data-pptx-start-site="3" data-pptx-end-shape-id="api-spine" data-pptx-end-site="2" fill="none" stroke="#F59E0B" stroke-width="2.2">
+      <path d="M 406 233 L 452 233 L 452 303 L 498 303" marker-start="url(#marker-1)" marker-end="url(#marker-1)" />
+    </g>
+    <text x="460" y="213.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#F59E0B">gRPC</text>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="406 299 92 4" data-pptx-start-shape-id="cp-sched" data-pptx-start-site="3" data-pptx-end-shape-id="api-spine" data-pptx-end-site="2" fill="none" stroke="#38BDF8" stroke-width="1.8">
+      <path d="M 406 299 L 452 299 L 452 303 L 498 303" marker-start="url(#marker-2)" marker-end="url(#marker-2)" />
+    </g>
+    <g id="connector-3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="406 303 92 62" data-pptx-start-shape-id="cp-cm" data-pptx-start-site="3" data-pptx-end-shape-id="api-spine" data-pptx-end-site="2" fill="none" stroke="#38BDF8" stroke-width="1.8" transform="matrix(1 0 0 -1 0 668)">
+      <path d="M 406 303 L 452 303 L 452 365 L 498 365" marker-start="url(#marker-2)" marker-end="url(#marker-2)" />
+    </g>
+    <text x="460" y="327.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">HTTPS</text>
+    <g id="connector-4" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="782 233 92 70" data-pptx-start-shape-id="api-spine" data-pptx-start-site="0" data-pptx-end-shape-id="dp-kubelet" data-pptx-end-site="1" fill="none" stroke="#2DD4BF" stroke-width="2.2" transform="matrix(1 0 0 -1 0 536)">
+      <path d="M 782 233 L 828 233 L 828 303 L 874 303" marker-start="url(#marker-3)" marker-end="url(#marker-3)" />
+    </g>
+    <text x="820" y="213.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2DD4BF">HTTPS</text>
+    <g id="connector-5" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="782 303 92 62" data-pptx-start-shape-id="api-spine" data-pptx-start-site="0" data-pptx-end-shape-id="dp-proxy" data-pptx-end-site="1" fill="none" stroke="#38BDF8" stroke-width="1.8">
+      <path d="M 782 303 L 828 303 L 828 365 L 874 365" marker-end="url(#marker-2)" />
+    </g>
+    <text x="820" y="327.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#38BDF8">Watch</text>
+  </g>
+  <g id="s02-deployment-compare" data-pptx-bounds="62.4 492.4 1155.2 164.3">
+    <rect x="64" y="494" width="554" height="162" rx="2" fill="#0F1D32" stroke="#1F3A5F" stroke-width="1.4" />
+    <line x1="64" y1="494" x2="618" y2="494" fill="none" stroke="#94B0CC" stroke-width="3.2" stroke-opacity="1" />
+    <text x="86" y="537.2" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#E6F0FA">最小学习与验证环境（1 + 1 拓扑）</text>
+    <text x="86" y="569.5" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">· 1 台控制平面主机 + 1 台工作节点即可跑通全链路<tspan x="86" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">· 无控制平面冗余，单机故障即中断集群全局决策</tspan><tspan x="86" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">· 仅适用于本地开发、功能验证与教学演示</tspan></text>
+    <rect x="662" y="494" width="554" height="162" rx="2" fill="#0F1D32" stroke="#2C5282" stroke-width="1.4" />
+    <line x1="662" y1="494" x2="1216" y2="494" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-opacity="1" />
+    <text x="684" y="537.2" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">生产级高可用底线（≥ 3 节点 + Multi-AZ）</text>
+    <text x="684" y="569.5" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#E6F0FA">· ≥ 3 台控制平面主机，API Server 置于负载均衡之后<tspan x="684" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">· 3 或 5 个奇数 etcd 成员构成 Raft 法定人数防脑裂</tspan><tspan x="684" dy="27" data-paragraph-soft-break="0" data-paragraph-line-break="1">· 跨可用区部署两平面，单可用区宕机仍可正常调度</tspan></text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="63.5 673.5 1153 28.5">
+    <line x1="64" y1="674" x2="1216" y2="674" fill="none" stroke="#1F3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="64" y="696.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#94B0CC">K8S-BP-02 | DUAL-PLANE TOPOLOGY</text>
+    <text x="820" y="696.75" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#94B0CC">依据：kubernetes.io 核心架构文档</text>
+    <text x="1216" y="696.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#38BDF8">02 / 13</text>
+  </g>
+</svg>
