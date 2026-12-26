@@ -1,63 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" lang="en-US" data-pptx-page-role="cover" viewBox="0 0 1280 720" width="1280" height="720" font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en" data-pptx-page-role="cover" font-family="Calibri">
   <defs>
-    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#08111E" stop-opacity="0.94" />
-      <stop offset="56%" stop-color="#08111E" stop-opacity="0.62" />
-      <stop offset="100%" stop-color="#08111E" stop-opacity="0" />
+    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
+      <stop offset="0%" stop-color="#141618" stop-opacity="0.8" />
+      <stop offset="16%" stop-color="#141618" stop-opacity="0.72" />
+      <stop offset="34%" stop-color="#141618" stop-opacity="0.576" />
+      <stop offset="52%" stop-color="#141618" stop-opacity="0.384" />
+      <stop offset="70%" stop-color="#141618" stop-opacity="0.2" />
+      <stop offset="86%" stop-color="#141618" stop-opacity="0.064" />
+      <stop offset="100%" stop-color="#141618" stop-opacity="0" />
     </linearGradient>
-    <filter id="titleGlow" x="-25%" y="-30%" width="150%" height="160%">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b" />
-      <feFlood flood-color="#38BDF8" flood-opacity="0.42" result="c" />
-      <feComposite in="c" in2="b" operator="in" result="g" />
-      <feMerge>
-        <feMergeNode in="g" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <linearGradient x1="0.5" y1="0" x2="0.5" y2="1" id="gradient-2">
+      <stop offset="0%" stop-color="#08111E" stop-opacity="0" />
+      <stop offset="45%" stop-color="#08111E" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#08111E" stop-opacity="0.88" />
+    </linearGradient>
+    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-3">
+      <stop offset="0%" stop-color="#2DD4EC" />
+      <stop offset="100%" stop-color="#22C5A5" />
+    </linearGradient>
   </defs>
-
-  <rect id="p01-bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#08111E" />
-  <image id="p01-hero-image" data-pptx-role="background" href="../images/cover_optics_hero.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" />
-  <rect id="p01-hero-scrim" data-pptx-role="decoration" x="0" y="0" width="840" height="720" fill="url(#coverScrim)" />
-  <line id="p01-accent-rule" data-pptx-role="decoration" x1="72" y1="518" x2="572" y2="518" stroke="#243B55" stroke-width="1.5" />
-
-  <g id="p01-kicker-plate" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="72 134 336 36" data-pptx-av-adj="val 25000" fill="#101D30" stroke="#38BDF8" stroke-width="1.2">
-    <path d="M 72 134 L 399 134 L 408 143 L 408 170 L 72 170 Z" />
+  <rect width="1280" height="720" fill="#08111E" />
+  <image href="../images/cover_optics_hero.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" id="background-1" data-pptx-role="background" />
+  <rect x="0" y="0" width="760" height="720" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
+  <g id="cover-bottom-scrim" data-pptx-role="background" data-pptx-bounds="0 488 1280 232">
+    <rect x="0" y="488" width="1280" height="232" fill="url(#gradient-2)" stroke="none" />
   </g>
-
-  <g id="p01-kicker-label" data-pptx-bounds="84 140 314 24">
-    <text x="90" y="157" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#38BDF8" letter-spacing="1.2">470 NM SUBSEA OPTICAL COMMS</text>
+  <g id="kicker-badge" data-pptx-bounds="71.37 83.37 317.26 37.26">
+    <rect x="72" y="84" width="316" height="36" rx="4" fill="#0E1A2B" stroke="#2DD4EC" stroke-width="1.25" fill-opacity="0.88" />
+    <circle cx="92" cy="102" r="4.5" fill="#2DD4EC" stroke="none" />
+    <text x="106" y="107.625" font-size="15" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC">470 NM SUBSEA OPTICAL COMMS</text>
   </g>
-
-  <g id="p01-title-block" data-pptx-bounds="72 204 540 162" font-size="64" font-weight="bold">
-    <text x="72" y="264" fill="#F1F5F9">Deep-Ocean</text>
-    <text x="72" y="338" fill="#38BDF8" filter="url(#titleGlow)">Photonics</text>
+  <g id="cover-title" data-pptx-bounds="72 146 491.17 250.44">
+    <text x="72" y="198.7" font-size="62" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">Deep-Ocean</text>
+    <text x="72" y="275.1" font-size="62" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC">Photonics</text>
+    <rect x="72" y="314.8" width="112" height="4" rx="2" fill="url(#gradient-3)" stroke="none" />
+    <text x="72" y="357.5" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="552">High-bandwidth subsea laser telemetry through the<tspan x="72" dy="31.24" data-paragraph-join-space="1">abyssal 450–500 nm transmission window.</tspan></text>
   </g>
-
-  <g id="p01-subtitle-block" data-pptx-bounds="72 384 532 104" fill="#CBD5E1" font-size="22">
-    <text x="72" y="416">High-bandwidth subsea laser telemetry through</text>
-    <text x="72" y="450">the abyssal <tspan fill="#2DD4BF" font-weight="bold">450–500 nm</tspan> transmission window.</text>
+  <g id="cover-kpis" data-pptx-bounds="71.37 523.37 647.26 93.26">
+    <line x1="72" y1="524" x2="718" y2="524" fill="none" stroke="#1F3650" stroke-width="1.25" stroke-opacity="1" />
+    <text x="72" y="570.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC">1.2 Gbps</text>
+    <text x="72" y="605.35" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#F2F7FA">Burst optical rate</text>
+    <line x1="270" y1="542" x2="270" y2="616" fill="none" stroke="#1F3650" stroke-width="1.25" stroke-opacity="1" />
+    <text x="288" y="570.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#22C5A5">108 m</text>
+    <text x="288" y="605.35" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#F2F7FA">Abyssal reach</text>
+    <line x1="486" y1="542" x2="486" y2="616" fill="none" stroke="#1F3650" stroke-width="1.25" stroke-opacity="1" />
+    <text x="504" y="570.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#E89A2C">&lt; 45 µs</text>
+    <text x="504" y="605.35" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#F2F7FA">Relay hop latency</text>
   </g>
-
-  <g id="p01-spec-strip" data-pptx-bounds="72 542 520 82">
-    <g id="p01-spec-1">
-      <use data-icon="tabler-outline/bolt" x="72" y="548" width="22" height="22" fill="#38BDF8" stroke-width="2" />
-      <text x="102" y="567" font-size="24" font-weight="bold" fill="#F1F5F9">1.2 Gbps</text>
-      <text x="102" y="594" font-size="14" fill="#94A3B8">Burst optical rate</text>
-    </g>
-    <g id="p01-spec-2">
-      <use data-icon="tabler-outline/radar" x="252" y="548" width="22" height="22" fill="#2DD4BF" stroke-width="2" />
-      <text x="282" y="567" font-size="24" font-weight="bold" fill="#F1F5F9">108 m</text>
-      <text x="282" y="594" font-size="14" fill="#94A3B8">Abyssal reach</text>
-    </g>
-    <g id="p01-spec-3">
-      <use data-icon="tabler-outline/clock" x="416" y="548" width="22" height="22" fill="#F59E0B" stroke-width="2" />
-      <text x="446" y="567" font-size="24" font-weight="bold" fill="#F1F5F9">&lt; 45 µs</text>
-      <text x="446" y="594" font-size="14" fill="#94A3B8">Relay hop latency</text>
-    </g>
-  </g>
-
-  <g id="p01-footer" data-pptx-bounds="72 664 520 24">
-    <text x="72" y="681" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">ARCHITECTURE BRIEF  ·  SCENARIO MODEL  ·  2026</text>
+  <g id="cover-meta" data-pptx-role="footer" data-pptx-bounds="72 664 386.36 18">
+    <text x="72" y="676.75" font-size="15" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#8FAAC2">ARCHITECTURE BRIEF · SCENARIO MODEL · 2026</text>
   </g>
 </svg>
