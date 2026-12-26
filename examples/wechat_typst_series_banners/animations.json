@@ -1,29 +1,43 @@
 {
   "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4
+    },
+    "animation": {
+      "effect": "none",
+      "duration": 0.45,
+      "trigger": "with-previous"
+    }
+  },
   "slides": {
     "01_series_cover": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.4
+      },
       "groups": {
-        "cover-claim": {
+        "p01-hero-sub": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.45,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.1,
+          "duration": 0.45
         },
-        "proof-colophon": {
+        "p01-proof-spec": {
           "effect": "entrance_fade",
           "order": 2,
-          "duration": 0.4,
           "trigger": "with-previous",
-          "delay": 0.15
+          "delay": 0.3,
+          "duration": 0.45
         },
-        "chapter-ruler": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
+        "p01-chapter-ruler": {
+          "effect": "entrance_fade",
           "order": 3,
-          "duration": 0.6,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.5,
+          "duration": 0.45
         }
       }
     },
@@ -38,52 +52,37 @@
       "morph": {
         "from": "01_series_cover",
         "pairs": {
-          "series-title": {
-            "from": "series-title",
-            "to": "series-title"
+          "series-masthead": {
+            "from": "morph-masthead-01",
+            "to": "morph-masthead-02"
           },
           "proof-cursor": {
-            "from": "proof-cursor",
-            "to": "proof-cursor"
+            "from": "morph-cursor-01",
+            "to": "morph-cursor-02"
           }
         }
       },
       "groups": {
-        "chapter-head": {
+        "p02-left-thesis": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.35,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.1,
+          "duration": 0.45
         },
-        "intro-thesis": {
+        "p02-cli-strip": {
           "effect": "entrance_fade",
           "order": 2,
-          "duration": 0.35,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
         },
-        "code-strip": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 3,
-          "duration": 0.5,
-          "trigger": "after-previous"
-        },
-        "compile-link": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 4,
-          "duration": 0.3,
-          "trigger": "after-previous"
-        },
-        "preview-specimen": {
+        "p02-environments": {
           "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.45,
-          "trigger": "after-previous"
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.5,
+          "duration": 0.45
         }
       }
     },
@@ -98,49 +97,44 @@
       "morph": {
         "from": "02_ch1_intro",
         "pairs": {
-          "series-title": {
-            "from": "series-title",
-            "to": "series-title"
+          "series-masthead": {
+            "from": "morph-masthead-02",
+            "to": "morph-masthead-03"
           },
           "proof-cursor": {
-            "from": "proof-cursor",
-            "to": "proof-cursor"
+            "from": "morph-cursor-02",
+            "to": "morph-cursor-03"
           }
         }
       },
       "groups": {
-        "chapter-head": {
+        "p03-header-principle": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.35,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.1,
+          "duration": 0.45
         },
-        "code-panel": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
+        "p03-source-strip": {
+          "effect": "entrance_fade",
           "order": 2,
-          "duration": 0.5,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.25,
+          "duration": 0.45
         },
-        "p03-render-arrow": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
+        "p03-mapping-arrows": {
+          "effect": "entrance_fade",
           "order": 3,
-          "duration": 0.25,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.4,
+          "duration": 0.35
         },
-        "result-panel": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
+        "p03-rendered-proof": {
+          "effect": "entrance_fade",
           "order": 4,
-          "duration": 0.5,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.5,
+          "duration": 0.45
         }
       }
     },
@@ -155,52 +149,44 @@
       "morph": {
         "from": "03_ch2_markup",
         "pairs": {
-          "series-title": {
-            "from": "series-title",
-            "to": "series-title"
+          "series-masthead": {
+            "from": "morph-masthead-03",
+            "to": "morph-masthead-04"
           },
           "proof-cursor": {
-            "from": "proof-cursor",
-            "to": "proof-cursor"
+            "from": "morph-cursor-03",
+            "to": "morph-cursor-04"
           }
         }
       },
       "groups": {
-        "chapter-head": {
+        "p04-header-rule": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.35,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.1,
+          "duration": 0.45
         },
-        "code-strip": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
+        "p04-math-source": {
+          "effect": "entrance_fade",
           "order": 2,
-          "duration": 0.5,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
         },
-        "math-link": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
+        "p04-proof-plate": {
+          "effect": "entrance_fade",
           "order": 3,
-          "duration": 0.3,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.5,
+          "duration": 0.45
         },
-        "math-formula": {
+        "p04-set-formula": {
           "effect": "entrance_fade",
           "order": 4,
-          "duration": 0.5,
-          "trigger": "after-previous"
-        },
-        "formula-caption": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.35,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.55,
+          "duration": 0.45
         }
       }
     },
@@ -215,55 +201,37 @@
       "morph": {
         "from": "04_ch3_math",
         "pairs": {
-          "series-title": {
-            "from": "series-title",
-            "to": "series-title"
+          "series-masthead": {
+            "from": "morph-masthead-04",
+            "to": "morph-masthead-05"
           },
           "proof-cursor": {
-            "from": "proof-cursor",
-            "to": "proof-cursor"
+            "from": "morph-cursor-04",
+            "to": "morph-cursor-05"
           }
         }
       },
       "groups": {
-        "chapter-head": {
+        "p05-faq-list": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.35,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.1,
+          "duration": 0.45
         },
-        "five-kinds": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 2,
-          "duration": 0.55,
-          "trigger": "after-previous"
-        },
-        "code-strip": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 3,
-          "duration": 0.5,
-          "trigger": "after-previous"
-        },
-        "p05-config-arrow": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 4,
-          "duration": 0.25,
-          "trigger": "after-previous"
-        },
-        "cn-specimen": {
+        "p05-min-config": {
           "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.4,
-          "trigger": "after-previous"
+          "order": 2,
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
+        },
+        "p05-proof-preview": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "trigger": "with-previous",
+          "delay": 0.5,
+          "duration": 0.45
         }
       }
     },
@@ -278,37 +246,37 @@
       "morph": {
         "from": "05_ch4_chinese",
         "pairs": {
-          "series-title": {
-            "from": "series-title",
-            "to": "series-title"
+          "series-masthead": {
+            "from": "morph-masthead-05",
+            "to": "morph-masthead-06"
           },
           "proof-cursor": {
-            "from": "proof-cursor",
-            "to": "proof-cursor"
+            "from": "morph-cursor-05",
+            "to": "morph-cursor-06"
           }
         }
       },
       "groups": {
-        "cta-panel": {
+        "p06-follow-cta": {
           "effect": "entrance_fade",
           "order": 1,
-          "duration": 0.4,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.1,
+          "duration": 0.45
         },
-        "p06-cta-arrow": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
+        "p06-table-label": {
+          "effect": "entrance_fade",
           "order": 2,
-          "duration": 0.25,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.3,
+          "duration": 0.45
         },
-        "series-index-table": {
+        "p06-series-index-table": {
           "effect": "entrance_fade",
           "order": 3,
-          "duration": 0.5,
-          "trigger": "after-previous"
+          "trigger": "with-previous",
+          "delay": 0.35,
+          "duration": 0.45
         }
       }
     }
