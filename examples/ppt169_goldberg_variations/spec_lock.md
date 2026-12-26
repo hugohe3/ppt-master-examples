@@ -3,67 +3,61 @@
 
 ## canvas
 - viewBox: 0 0 1280 720
-- format: ppt169
+- format: PPT 16:9
 
 ## communication
 - primary_language: zh-CN
-- audience: 公司古典音乐爱好者小组，多数没学过乐理
-- objective: 让零乐理听众看懂哥德堡变奏曲的对称建筑结构（咏叹调首尾、30 变奏、每三首一卡农、卡农音程 1 到 9 递升、共用低音线、第 16 首转折与三首 g 小调），说出古尔德 1955 与 1981 两版可查证差别，并能带着导赏速查表去听
-- core_message: 《哥德堡变奏曲》是一座以低音线为地基、以卡农为梁柱的对称建筑；看懂结构图就能听出它的秩序与自由
+- audience: 对巴赫与古典音乐有好奇心、但无专业乐理训练的普通听众与导赏参与者
+- objective: 以建筑图录的直观视角拆解巴赫《哥德堡变奏曲》（BWV 988）的整体对称骨架、十组三联结构、九首递增卡农、共享低音线地基、三首 g 小调阴影与古尔德双版录音对照，让零乐理听众获得一张可带走聆听的结构地图 / 听众能用肉眼看懂 1+30+1 对称拱弧与 10×3 变奏格局，听辨卡农追逐、第 16 首法国序曲分界与第 25 首“黑珍珠”等关键坐标，并能按导赏速查表自主展开初听与双版对比聆听
+- core_message: 32 段音乐由同一条 32 小节低音线撑起；结构是地图，耳朵才是终点
 - consumption_mode: balanced
 
+## project
+- outline_mode: planned
+- page_count: 12
+
 ## mode
-- mode: custom
-- mode_references: instructional, narrative
-- mode_behavior: 以 instructional 为主轴，先全景总图再逐层拆解，每页只教一件事、标题直说结论；古尔德两版对照与收束回环借 narrative 的对比张力与回环落点。
+- mode: instructional
 
 ## visual_style
-- visual_style: custom
-- visual_style_references: editorial, ink-notes
-- visual_style_behavior: 奶油铜版纸面上的墨色线条系统——editorial 负责衬线标题/无衬线正文对位、铜版细线表格、页边批注与出处小字；ink-notes 负责以墨线与原生预设轮廓而非圆角卡片承载结构：五根平行谱线为贯穿母题，拱形、阶梯、括号、箭头、楔石用墨线与预设图形勾勒；暗红只标卡农与当页唯一焦点，灰蓝严格仅标三首 g 小调，旧铜金标年份与集腔曲；全篇零阴影与零圆角卡片网格。
+- visual_style: editorial
 
 ## colors
-- background: #F4EFE4
-- secondary_bg: #E9E1D0
-- primary: #1F2A36
-- accent: #9E2A2B
-- secondary_accent: #A88452
-- body_text: #2B2621
-- secondary_text: #6E655A
-- divider: #CBBFA8
-- minor_key: #4F6A80
-- image_rendering: custom
-- image_rendering_behavior: Copperplate engraving and etching aesthetic with fine parallel hatching and cross-hatching, uniform dark-ink line weight, no gradients or photographic texture, warm cream paper and at most one tiny muted red touch; depth only from hatch density; calm archival mood of an 18th-century engraved music title page.
+- bg: #FAF6EE
+- secondary_bg: #FFFFFF
+- primary: #1E1C1A
+- accent: #A63429
+- secondary_accent: #23476A
+- tertiary_accent: #8C6218
+- text: #1E1C1A
+- secondary_text: #524B42
+- divider: #D8CEBC
 
 ## typography
-- font_family: Microsoft YaHei, Segoe UI, sans-serif
-- title_family: SimSun, Cambria, serif
-- body_family: Microsoft YaHei, Segoe UI, sans-serif
-- display_family: SimSun, Cambria, serif
-- body: 22
-- title: 38
-- subtitle: 28
-- lead: 26
+- title_family: Times New Roman, Microsoft YaHei
+- body_family: Arial, Microsoft YaHei
+- quote_family: Times New Roman, SimSun
+- body: 20
+- title: 36
+- subtitle: 22
 - annotation: 16
-- footnote: 14
-- display: 88
-- cover_title: 60
+- font_family: Arial, Microsoft YaHei
 
 ## icons
 - library: tabler-outline
+- inventory: tabler-outline/external-link, tabler-outline/arrow-up-right, tabler-outline/music, tabler-outline/file-music, tabler-outline/book-2, tabler-outline/library, tabler-outline/building-arch, tabler-outline/headphones, tabler-outline/vinyl, tabler-outline/compass, tabler-outline/repeat, tabler-outline/click, tabler-outline/ear, tabler-outline/columns-3, tabler-outline/clock
 - stroke_width: 1.5
-- inventory: tabler-outline/headphones, tabler-outline/ear, tabler-outline/vinyl, tabler-outline/piano, tabler-outline/repeat, tabler-outline/moon, tabler-outline/feather, tabler-outline/calendar, tabler-outline/microphone, tabler-outline/stairs-up, tabler-outline/building-arch, tabler-outline/quote, tabler-outline/clock, tabler-outline/music, tabler-outline/external-link, tabler-outline/compass
 
 ## images
-- cover_arch: images/cover_arch.jpg | source=ai | crop=adaptive
-- studio_chair: images/studio_chair.jpg | source=ai | crop=adaptive
-- bach_portrait: images/bach_portrait.jpg | source=web | crop=adaptive
-- title_page_1741: images/title_page_1741.jpg | source=web | crop=no-crop
+- image_01: images/cover_arch.jpg | source=user | crop=no-crop
+- image_02: images/bach_portrait.jpg | source=user | crop=no-crop
+- image_03: images/title_page_1741.jpg | source=user | crop=no-crop
+- image_04: images/studio_chair.jpg | source=user | crop=no-crop
 
 ## page_rhythm
 - P01: anchor
 - P02: dense
-- P03: dense
+- P03: anchor
 - P04: dense
 - P05: dense
 - P06: breathing
@@ -86,5 +80,6 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- 别做成普通的商务模板 (user)
-- Do NOT put unverified Wikipedia recording durations for Gould's 1955/1981 recordings onto slides or charts (user)
+- No AI-generated images (user)
+- Never use the Unicode ↗ glyph on P12 or elsewhere; use clean tabler-outline icons instead (user)
+- Never fabricate unverified recording total durations on P10 (user)
