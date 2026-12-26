@@ -1,499 +1,267 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# sanxingdui_kiosk_zh_v2_ppt169_20261212 - Design Spec
+# 三星堆博物馆自助导览 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | sanxingdui_kiosk_zh_v2_ppt169_20261212 |
-| Canvas Format | PPT 16:9（1280×720） |
+| Project Name | 75_opt_sanxingdui_kiosk |
+| Canvas Format | PPT 16:9 (1280×720) |
+| Outline Mode | planned |
 | Page Count | 16 |
 | Primary Language | zh-CN |
-| Target Audience | 三星堆博物馆展厅入口的现场观众，以散客、亲子家庭与初次到访者为主；站在触摸屏前自行点选，单次停留约 1–3 分钟，对三星堆多半只听过「青铜面具」这类印象词，不了解坑号、年代与展区结构 |
-| Communication Intent | 先让观众在十秒内看懂全馆分几个展区、可以先看什么；再对每件重点文物交代「年代—坑号—尺寸—看点」四件事，并支持点击展开考古看点与横向尺度对比；最后把参观实务（开放时间、票价、预约、官网）交到观众手里。顺序固定：导航优先于内容，内容优先于实务 |
-| Desired Audience Outcome | 观众能自己点到想看的展区与单件文物，能复述至少一件文物的一个确切数字与一个看点，并知道当日开放信息该去官网核实 |
-| Core Message / Ask / Action | 三星堆不是一堆零散的「怪器物」——它是商代晚期一处古蜀都城的祭祀现场，每件重器都能落到确切的坑号、年代与尺寸上 |
-| Delivery Context | 主要用途为展厅入口触摸屏自助浏览，无讲解员、无遥控器，观众只通过屏幕按钮与点击展开控件导航；次要用途为工作人员在平板上快速答疑 |
-| Artifact Afterlife | 现场长期循环使用；馆方按当日公告自行更新参观信息页，其余页面保持稳定（Stage 1 与 Stage 2 确认均经委派采用 free_design 自由生成路线） |
+| Target Audience | 三星堆博物馆新馆展厅观众（自助导览终端交互浏览者） |
+| Communication Intent | 构建权威、清晰、可自由跳转的博物馆展厅交互自助导览，呈现三星堆新馆三大展区、百年考古历程、八座祭祀坑碳十四测年与双口径辨析、七件镇馆重器考证与量化对比及参观实务指引 |
+| Desired Audience Outcome | 观众可按需一键跳转至展区概览、七件国宝专题、尺度速查表与参观指南，点击展开深度考古看点，准确识别官方双口径数据并直达权威网站与禁止出境目录 |
+| Core Message / Ask / Action | 沉睡数千年、一醒惊天下——通过三大基本陈列脉络与七件重点文物权威实证，一站式读懂三星堆古蜀文明与新馆参观要点 |
 | Reading Mode | balanced |
-| Content Strategy | 事实一律照录来源底稿（sanxingdui_kiosk_research.md 与 .facts.json），不做推算、不取整、不合并单位；凡研究底稿标注口径冲突的数字（新馆开放日、大立人通高、金杖重量、新坑文物总量），页面上必须择一并在同页标出来源与年份；自建的归纳框架（时间线、文物目录、速查表、尺度对比图）一律标「整理」二字 |
-| Design Style | 青铜夜展 · 深场金光（free_design）——以近黑墨绿为底，黄金严格保留给可点触控元素与关键尺寸数字，青铜锈青负责展区与时间坐标，陶土朱负责坑号与「禁止出境」标签；零投影，以切角铭牌、括号标尺与极轻金色外发光建立庄重博物馆标牌感 |
-| AI Image Acquisition Path | 不适用（零 AI 生图，全部复用 5 张已核验馆藏与建筑实拍照片） |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — 委派确认的 Stage-2 主动策略（proactive_speaker_notes: true）；触摸屏无讲解员，备注用于馆方工作人员培训与平板答疑 |
-| Custom Animations | enabled — 显式委派需求与 Stage-2 主动策略（proactive_custom_animations: true）；覆盖跨页 Morph 延续、阶段暗化聚光（dim）、关键尺寸克制强调与触摸屏点击展开考古看点触发器（trigger_shape） |
-| Narration Audio | disabled — 委派确认的 Stage-2 主动策略（proactive_narration_audio: false）；展厅公共空间不外放音频 |
-| Created Date | 2026-12-12 |
+| Speaker Notes | enabled — user |
+| Custom Animations | enabled — user |
+| Narration Audio | disabled — default |
+| Required Coverage | 新馆三大展区（世纪逐梦/巍然王都/天地人神）1500余件套陈列；1929–2022百年发现与八座祭祀坑碳十四测年（公元前1131—前1012年）及双口径提示；七件重点文物权威考证、金器克重与五件重器尺度原生图表、五处交互式考古看点、四处权威官方直链与2023-07试运行参观信息 |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 16:9 |
-| Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | 左右各 64 px，顶边距 52 px；底部触摸导航条固定占用 y=624..704，正文与来源行不进入该带 |
-| Content Area | x=64..1216，y=52..608（宽 1152、高 556） |
 
 ## III. Visual Theme
 
 ### Theme Style
 
-- **Mode**: custom
-- **Mode References**: instructional
-- **Mode Behavior**: 以 instructional 的「拆解后排序」为唯一骨架，改造成展厅触摸屏的菜单式讲解：首页把全卷拆成四条展区主路径与一条速查捷径并标明页数预期；每个展区先用章节页交代单元结构与本段入口，再进入内容页逐步展开；重点文物区七件器物采用完全平行的四栏规格（年代 / 坑号 / 关键尺寸 / 考古看点），辅以点击展开的深层看点卡与数据速查对比，每页自足，观众可从任意入口切入或退回。
+- **Mode**: briefing
 - **Visual style**: custom
-- **Visual Style References**: dark-tech
-- **Visual Style Behavior**: 取 dark-tech 的暗场、发光与几何精准，转译为青铜夜展与博物馆铭牌语汇：近黑墨绿满铺作展柜暗场，抬升面以极细 1px 金属线与切角铭牌（snipRect）、括号框（Bracket）、菱形坐标点（Diamond）与方向箭头（Arrow / Chevron）组织层级；金色严格留给可点触摸按钮与关键测量数字，青铜锈青标示展区与时间轴，陶土朱标示坑号与禁止出境级别；全卷零投影，纵深仅由暗场层阶、局部细边框与封面主标题克制外发光建立；文物实拍照片直接浮于暗场并保留完整轮廓，不裁头足、不套重框；等宽体专用于尺寸、重量、坑号与年代区间读数。
-- **Theme**: 青铜夜展 · 深场金光——在偏暗展厅里屏幕如同一座静音展签灯箱，金色仅点亮「可触控跳转」与「核心尺度数字」两类信息；跨页复用顶部展区标识条、切角铭牌按钮与底部恒定导航条构成连贯的博物馆导览系统
-- **Tone**: 庄重、准确、克制；博物馆权威标牌语气，无营销修辞
+- **Visual Style References**: editorial, dark-tech
+- **Visual Style Behavior**: Sanxingdui Bronze & Gold night-gallery interactive museum kiosk — deep bronze-obsidian grounds with disciplined editorial column hierarchy, crisp hairline vitrine framing, ancient Shu gold and oxidized jade-bronze luminous accents, high-contrast ivory-jade typography (>= 4.5:1 across all buttons, captions, and tables), generous >= 18 px separation between independent kiosk panels and touch controls, and faithful museum specimen presentation.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | `#0E1512` | 全卷满铺底色，近黑墨绿，模拟展厅暗环境下的青铜展柜背景 |
-| Secondary background | `#17211D` | 信息面板、导航按钮与表格行底，比主底抬升一档 |
-| Primary | `#C9A227` | 锻金——严格保留给可点击触控元素（入口、按钮、外链、展开触发键）与关键测量数字 |
-| Accent | `#4FB9A5` | 青铜锈青——展区标识、当前位置标记、时间线主轴与规格栏标题 |
-| Secondary accent | `#C6704A` | 陶土朱——坑号徽章、「禁止出境」文物级别标识与「整理」标注 |
-| Body text | `#E9E5D9` | 暖象牙白——暗场上的高对比主读正文色 |
-| Secondary text | `#A8A396` | 暖灰石——口径说明、单位注记、来源行与页码 |
-| Divider | `#2A3630` | 细分隔线、非强调卡片描边与表格横线 |
-
-补充锚定的中性层（本卷反复出现、具有稳定语义）：
-
-| Role | HEX | Purpose |
-| --- | --- | --- |
-| Surface | `#1D2A24` | 浮于 secondary background 之上的抬升面，用于表头、强调按钮与主数据铭牌 |
-| Scrim | `#0E1512` | 首页建筑底图上承托标题与菜单条目的渐变压暗层 |
-| Grid | `#212C27` | 图表参考线与时间轴发丝刻度线 |
+| Background | #0E1514 | Primary deep bronze-obsidian night-gallery canvas |
+| Secondary background | #15201E | Kiosk panels, artifact dossiers, vitrines, and navigation dock |
+| Primary | #D9A84E | Ancient Shu gold — structural accents, active kiosk entry borders, primary KPI figures |
+| Accent | #4AA391 | Oxidized jade-bronze teal — archaeological insight triggers, section tags, secondary chart series |
+| Secondary accent | #E6C275 | Pale Shu gold — high-contrast clickable external URLs, sub-highlights, hairline trims |
+| Body text | #F4EFE4 | Warm ivory-jade primary copy |
+| Secondary text | #C4CECA | High-contrast jade-slate subtitles, captions, footnotes, and table notes (>= 4.5:1) |
+| Divider | #2D423E | Crisp oxidized-bronze hairlines and table borders |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | 中文黑体 / 厚重标牌感 | SimHei | Arial | sans-serif |
-| Body | 中文黑体 / 屏读清晰中性 | Microsoft YaHei | Arial | sans-serif |
-| Data | 等宽 / 测量数字与坑号精准对齐 | Consolas | Consolas | monospace |
-| Display | 中文黑体 / 远读主标与大序号 | SimHei | Arial | sans-serif |
-| Hero metric | 中文黑体 / 关键尺度主视觉 | SimHei | Arial | sans-serif |
-
-- **Title stack**: `SimHei, Arial, sans-serif`
-- **Body stack**: `Microsoft YaHei, Arial, sans-serif`
-- **Data stack**: `Consolas, Microsoft YaHei, monospace`
-- **Display stack**: `SimHei, Arial, sans-serif`
-- **Hero metric stack**: `SimHei, Arial, sans-serif`
-- **Role rationale**: Data 角色用于坑号（K1–K8）、碳十四年代区间、尺寸重量读数与页码的等宽精确对齐；Display 与 Hero metric 显式继承 Title 家族 `SimHei`，确保封面标题、章节序号与各文物页的超大核心尺度数字具有统一的展馆标牌厚重感；其余角色（Subtitle、Lead、Nav label、Annotation、Footnote）承袭正文或标题家族并锚定字号。
-
-### Font Size Hierarchy
+- **Title stack**: Cambria, Microsoft YaHei
+- **Body stack**: Arial, Microsoft YaHei
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 24 |
-| Title | 42 |
-| Subtitle | 32 |
-| Annotation | 18 |
-| Display | 72 |
-| Hero metric | 56 |
-| Lead | 28 |
-| Data | 26 |
-| Nav label | 20 |
-| Footnote | 16 |
-
-## V. Layout Principles
-
-### Deck-wide Direction
-
-- **Hierarchy direction**: 视线先落于页面顶部的展区定位条与主标题，再进入主视觉（文物实拍、结构示意或原生图表/表格）与四栏平行事实，最后停留在底部恒定触控导航条；在重点文物页上，右侧/下方的金色「点击展开：考古看点」触发按钮引导观众按需读取深层解读
-- **Composition tendency**: 首页与目录页由纵向或双列触控铭牌主导；章节页采用左右非对称大序号＋单元括号框架；文物页保持「左图右规格」或「上图下规格」的秩序感，同时借助原生图表、语义表格与点击展开看点区打破单调重复
-- **Cross-page continuity**: 底部触控导航条（y=624..704）、页码与来源行全卷恒定；展区标识条与重点文物规格标头跨页延续形成确定性 Morph 路径；所有可点按钮统一使用锻金描边与箭头指示
-- **Spacing posture**: variable by page rhythm——入口页、章节页与青铜大面具页留白开阔，时间线、祭祀坑对照、文物详情与速查页在严密栅格内紧凑承载
-- **Spacing anchors**: page margin 64 px；block gap 24 px；column gutter 28 px；corner radius 8 px；body leading 1.5
-
-## VI. Icon Usage Specification
-
-- **Primary bundled library**: tabler-outline
-- **Stroke Width**: 2
-
-| Icon Path | Suitable Scenarios |
-| --- | --- |
-| tabler-outline/home | 底部导航回首页、返回展区菜单 |
-| tabler-outline/arrow-left | 底部导航上一页 |
-| tabler-outline/arrow-right | 底部导航下一页、引导跳转 |
-| tabler-outline/list | 文物目录、展区入口清单 |
-| tabler-outline/ruler | 器物通高、宽度、长度测量 |
-| tabler-outline/calendar | 年代、发掘日期与预约时段 |
-| tabler-outline/shovel | 考古发掘、一至八号祭祀坑 |
-| tabler-outline/certificate | 国家一级文物、禁止出境展览级别 |
-| tabler-outline/star | 重点考古看点、展陈亮点 |
-| tabler-outline/crown | 古蜀王权、青铜大立人像 |
-| tabler-outline/tree | 一号青铜神树 |
-| tabler-outline/eye | 青铜纵目面具 |
-| tabler-outline/mask | 黄金面具、青铜大面具 |
-| tabler-outline/coin | 金杖与黄金加工工艺 |
-| tabler-outline/box | 龟背形网格状器 |
-| tabler-outline/flame | 祭祀坑与祭祀礼制 |
-| tabler-outline/building-bank | 博物馆新馆、古蜀都城 |
-| tabler-outline/clock | 开放时间、停止入馆时段 |
-| tabler-outline/ticket | 票价、购票预约 |
-| tabler-outline/world | 官方网站外链入口 |
-| tabler-outline/map-pin | 广汉馆址位置 |
-| tabler-outline/phone | 人工客服电话 |
-| tabler-outline/hand-click | 触摸屏「点击展开：考古看点」交互按钮 |
-| tabler-outline/table | 七件重点文物速查表快捷跳转 |
-| tabler-outline/chart-bar | 文物尺度与重量数据对比 |
-| tabler-outline/info-circle | 口径说明与权威提示 |
-| tabler-outline/scale | 重量测算对比 |
-| tabler-outline/compass | 导览路径与展区方位 |
-
-## VII. Visualization Reference List
-
-| Page | Family | Template | Usage |
-| --- | --- | --- | --- |
-| P04 | table | comparison_matrix | 对照 1986 年一、二号坑与 2019–2022 年三至八号坑的发现时间、坑号范围、发掘主体、出土口径与测年结论 |
-| P12 | chart | horizontal_bar_chart | 以统一克重标尺横向对比五号坑黄金面具半张残件（约 280 克）、金杖（463 克科技检测口径）与推测完整重量下限（超过 500 克） |
-| P15 | table | record_table | 将七件重点文物的年代、出土坑号与关键尺寸并排成速查账本，配合同页尺度条形图辅助横向比对 |
-| P16 | table | record_table | 结构化呈现开放时间、门票价格、预约渠道、客服电话与馆址五项参观实务信息，便于观众十秒内扫读 |
+| Body | 19 |
+| Title | 36 |
+| Subtitle | 24 |
+| Annotation | 16 |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| sanxingdui_museum_exterior.jpg | 1920x1280 | 3:2 | 首页菜单的场所锚点，让观众立刻确认身处三星堆博物馆新馆 | Photo | 满幅铺底并加左侧方向暗场渐变遮罩，让标题与五条触控入口浮于左侧安静区，右侧露出新馆建筑体量 | adaptive | web | Sourced | 三星堆博物馆新馆建筑外观实拍（Wikimedia Commons, Suicasmo, CC0） | none | local |
-| bronze_standing_figure.jpg | 1280x1920 | 2:3 | 青铜大立人像本体识别 | Photo | 竖向完整置于页面左侧暗场展位，以细金括号轻托轮廓，人像含冠与底座完整不裁，右侧安排规格与点击看点 | no-crop | web | Sourced | 三星堆青铜大立人像完整实拍（Wikimedia Commons, Gary Todd, CC0） | none | local |
-| bronze_sacred_tree.jpg | 1280x1920 | 2:3 | 一号青铜神树本体识别 | Photo | 竖向满高立于页面左侧展位，底座与三层九枝完整入画，右侧呈现形制修复数据与点击看点 | no-crop | web | Sourced | 三星堆一号青铜神树完整实拍（Wikimedia Commons, Gary Todd, CC0） | none | local |
-| bronze_mask_protruding_eyes.jpg | 1920x1209 | 1.59:1 | 青铜纵目面具本体识别 | Photo | 横向置于页面左上主视觉区，两耳与柱状眼球完整不裁，右侧突出 138 厘米口径并配下方规格与点击看点 | no-crop | web | Sourced | 三星堆青铜纵目面具正面实拍（Wikimedia Commons, Jason Zou, Public Domain） | none | local |
-| gold_scepter.jpg | 1920x1440 | 4:3 | 金杖本体与纹饰识别（须页内署名 CC BY-SA 4.0） | Photo | 置于页面左上展位完整呈现杖体细节，下方紧贴 CC BY-SA 4.0 署名与杖端 46 厘米图案带说明，右侧排规格与点击展开的两种学界读法 | no-crop | web | Sourced | 三星堆金杖实拍（Wikimedia Commons, 陳寅恪, CC BY-SA 4.0，页面必须保留作者与协议署名） | none | local |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| sanxingdui_museum_exterior.jpg | 三星堆博物馆新馆外景与入口广场实拍 | no-crop | user | Existing |
+| bronze_standing_figure.jpg | 青铜大立人像通身展柜实拍（冠至方座） | no-crop | user | Existing |
+| bronze_sacred_tree.jpg | 一号青铜神树通体展柜实拍 | no-crop | user | Existing |
+| bronze_mask_protruding_eyes.jpg | 青铜纵目面具正面高清标本摄影 | no-crop | user | Existing |
+| gold_scepter.jpg | 三星堆金杖横陈展柜与纹饰展板实拍 | no-crop | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: 入口
+### Part 1: 导览主菜单与第一展区 · 世纪逐梦
 
-#### Slide 01 - 自助导览首页菜单
+#### Slide 01 - 三星堆博物馆 · 自助导览（主菜单）
 
-- **Audience move**: 刚走到展厅触摸屏前、不知道展馆怎么分 → 十秒内看清三大基本陈列展区、速查表与参观实务五条可点入口，直接点选出发
-- **Relationships**: 四个主入口（世纪逐梦 / 巍然王都 / 天地人神·重点文物 / 参观信息）与一条快捷入口（七件文物速查表）构成并列的 membership 关系，分别 link 至对应目标页
-- **Composition**: 新馆建筑外观照全幅退后并加左侧暗场渐变；左上放主标题与「沉睡数千年 一醒惊天下」定位语，左下纵向排布四条切角金边触控主入口及一条速查表捷径，右侧保留新馆建筑剪影呼应场所感
-- **Title**: 三星堆博物馆 自助导览
-- **Core message**: 全馆基本陈列分三大展区，触摸任一入口即可直达对应展区、重点文物或参观信息
-- **Content**:
-  - 主标题「三星堆博物馆 自助导览」＋定位语「沉睡数千年 一醒惊天下」
-  - 入口一：世纪逐梦 —— 百年发现与八座祭祀坑（3 页）
-  - 入口二：巍然王都 —— 12 平方公里都城与三门手艺（2 页）
-  - 入口三：天地人神 —— 七件重点文物导览（8 页）
-  - 入口四：参观信息 —— 开放时间 / 票价 / 预约 / 官网（1 页）
-  - 快捷入口：七件重点文物速查表（整理 · 第 15 页）
-  - 页脚说明：基本陈列「三星堆：沉睡数千年 一醒惊天下」分世纪逐梦、巍然王都、天地人神三大展区，展出文物 1500 余件（套）（广汉市人民政府，2023）
-- **Cover impact**: 绑定钩子——以官方基本陈列主题「沉睡数千年 一醒惊天下」（F004）作为首页副题，直出三星堆的震撼感；构图为 Reference
-- **Hyperlinks**: 入口「世纪逐梦」→ #slide-2；入口「巍然王都」→ #slide-5；入口「天地人神·重点文物」→ #slide-7；快捷入口「七件文物速查表」→ #slide-15；入口「参观信息」→ #slide-16；底部「下一页」→ #slide-2
-- **Images**: sanxingdui_museum_exterior.jpg 作整幅暗场底图，左侧渐变遮罩确保触控文字高对比
-- **Motion suggestion**: 标题与定位语先立，五条触控入口自上而下依次擦入；「世纪逐梦」入口块作为向第 2 页章节标识延续的 Morph 候选单元
-- **Fact IDs**: F004, F062
-- **page_rhythm**: anchor
+- **Audience move**: 建立新馆基本陈列总览认知并直接选择感兴趣展区或速查入口开始自助浏览
+- **Relationships**: 主展馆概览与五大功能入口（三大展区 + 速查表 + 参观信息）并列索引关系
+- **Rhythm**: anchor
+- **Title**: 三星堆博物馆 · 自助导览
+- **Core message**: 四川广汉三星堆博物馆新馆基本陈列「沉睡数千年 一醒惊天下」五大直达入口总览
+- **Cover impact**: 新馆建筑实景与鎏金交互主菜单并置，一屏直达三大展区、七件国宝速查表与参观指南
+- **Images (binding)**: `sanxingdui_museum_exterior.jpg`
+- **Hyperlinks**: 主菜单入口「01 世纪逐梦」→ `#slide-2`；「02 巍然王都」→ `#slide-5`；「03 天地人神」→ `#slide-7`；「七件重点文物速查表」→ `#slide-15`；「参观信息」→ `#slide-16`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-16`、「下一页」→ `#slide-2`
+- **Content**: 新馆基本陈列主题「沉睡数千年 一醒惊天下」，三大展区共展出珍贵文物 1500 余件（套）；右侧展示新馆建筑外景实拍，左侧提供 5 枚金边交互主菜单入口，底部设统一导览条
 
-### Part 2: 世纪逐梦
+#### Slide 02 - 第一展区 · 世纪逐梦
 
-#### Slide 02 - 展区一：世纪逐梦
+- **Audience move**: 了解第一展区三阶段考古叙事脉络，并按需钻取百年时间线或八座祭祀坑详表
+- **Relationships**: 三递进展陈单元（01→02→03）的时序演进与两大专题入口（P03/P04）的向下钻取链接
+- **Rhythm**: anchor
+- **Title**: 第一展区 · 世纪逐梦
+- **Core message**: 三星堆近百年考古历程在第一展区浓缩为三大递进单元与裸眼立体方舱考古体验
+- **Hyperlinks**: 专题跳转卡「百年发现时间线」→ `#slide-3`；「八座祭祀坑与年代」→ `#slide-4`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-1`、「下一页」→ `#slide-3`
+- **Content**: 单元 01「初识三星堆」（1929–1934 早期发现与首次科学试掘）；单元 02「一醒惊天下」（1986 一、二号祭祀坑发掘震惊世界）；单元 03「盛世续华章」（2019–2022 K3–K8 新六坑多学科联合发掘）；展区亮点「裸眼立体方舱考古」沉浸还原发掘现场；底部两枚交互跳转卡直达 P03 与 P04
 
-- **Audience move**: 只知道「要看三星堆发现史」→ 看清本展区横跨 1929 至 2022 年三个单元，并可直接点进时间线或祭祀坑页
-- **Relationships**: 本展区三个单元（初识三星堆 / 一醒惊天下 / 盛世续华章）为时间顺序的 order 关系；本展区与后续两页（时间线 / 八座祭祀坑）为 parent 与 link 关系
-- **Composition**: 左侧为巨大低透明序号「01」、青铜锈青展区标识牌「第一展区 · 世纪逐梦」与导语；右侧上部用连续箭尾形（chevron）展示三个递进单元，下部用两枚金色切角铭牌直连第 3 页与第 4 页
-- **Title**: 世纪逐梦
-- **Core message**: 以近一个世纪的重大考古发现与研究成果为主线，串联三星堆从初现到新坑发掘的历程
-- **Content**:
-  - 展区标识：第一展区 · 世纪逐梦
-  - 展区定位：以三星堆遗址近一个世纪的重大考古发现和研究成果为主线，含裸眼立体「方舱考古」新媒体展项
-  - 三个递进单元：01 初识三星堆 → 02 一醒惊天下 → 03 盛世续华章
-  - 本段直达入口：第 3 页「百年发现时间线（整理）」、第 4 页「八座祭祀坑与年代」
-- **Hyperlinks**: 直达卡「百年发现时间线」→ #slide-3；直达卡「八座祭祀坑与年代」→ #slide-4；底部「回首页」→ #slide-1；底部「上一页」→ #slide-1；底部「下一页」→ #slide-3
-- **Motion suggestion**: 章节标识由第 1 页「世纪逐梦」入口 Morph 延续而来；展区标识条「第一展区 · 世纪逐梦」继续向第 3 页页眉 Morph 延续；三个单元箭尾按时间顺序依次擦入
-- **Fact IDs**: F063, F066
-- **page_rhythm**: anchor
+#### Slide 03 - 百年发现时间线（1929—2022）
 
-#### Slide 03 - 百年发现时间线（整理）
+- **Audience move**: 掌握从燕道诚偶得玉器到现代考古方舱的四个里程碑节点与关键出土数字
+- **Relationships**: 1929 → 1934 → 1986 → 2019–2022 四阶段历史时序递进关系
+- **Rhythm**: dense
+- **Title**: 百年发现时间线（1929—2022）
+- **Core message**: 四次关键考古发现跨越近百年，逐步揭开古蜀三星堆祭祀区与重器宝库的面貌
+- **Hyperlinks**: 专题跳转按钮「查看八座祭祀坑与年代详表」→ `#slide-4`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-2`、「下一页」→ `#slide-4`
+- **Content**: 1929 年广汉南兴镇燕道诚父子挖沟发现 300 余件玉石器；1934 年葛维汉率华西协合大学团队发掘 10 天出土 600 余件器物；1986 年 7–8 月抢救性发掘一、二号坑（K1 出土 420 件器物与 13 根象牙，K2 出土大立人像与青铜神树）；2019–2022 年新发现并联合发掘 K3–K8 六座祭祀坑，首次采用恒温恒湿考古方舱协同作业
 
-- **Audience move**: 以为三星堆是近几年才挖出来的 → 建立 1929→1934→1986→2019–2022 的百年发现坐标，看清 1986 年与新一轮六坑两次转折
-- **Relationships**: 四个考古阶段（1929 / 1934 / 1986 / 2019–2022）为严格时间先后 order 关系；每个年份节点与其关键发现和出土数量为 link 关系
-- **Composition**: 顶部承接第 2 页缩小的「第一展区 · 世纪逐梦」定位条与页标题（附「整理」朱红徽章）；中部以贯穿页宽的青铜锈青时间轴＋四枚菱形节点与递进箭头展开四阶段，末段 2019–2022 节点用锻金高亮并附直达第 4 页按钮
-- **Title**: 百年发现：从一条水沟到八座祭祀坑
-- **Core message**: 三星堆考古横跨近百年，1986 年一、二号坑震动世界，2019–2022 年新六坑续写华章
-- **Content**:
-  - 1929：燕道诚父子在广汉南兴镇挖沟，发现 300 多件玉石器，揭开三星堆序幕
-  - 1934：华西大学博物馆馆长葛维汉率队发掘 10 天，出土陶器、石器、玉器等 600 多件
-  - 1986.7–8：砖瓦厂取土现一号坑（7 月 18 日，出土铜金玉器等 420 件、象牙 13 根）与二号坑（8 月上旬，出大立人、神树），陈德安、陈显丹主持发掘
-  - 2019.11–2020.5：新发现 6 座三星堆文化「祭祀坑」（K3–K8），2020 年起联合考古队进驻方舱发掘
-  - 页面标注：本时间线为导览整理，各节点数字与表述照录原始报道口径；附「查看八座祭祀坑对照 →」跳读按钮
-- **Hyperlinks**: 跳读按钮「查看八座祭祀坑对照」→ #slide-4；底部「回首页」→ #slide-1；底部「上一页」→ #slide-2；底部「下一页」→ #slide-4
-- **Motion suggestion**: 「第一展区 · 世纪逐梦」定位条由第 2 页 Morph 延续至页眉；四个时间节点按年份依次升起，前三个早期节点在完成解读后逐个暗化（after_effect: dim），最终将视觉焦点锁定在 2019–2022 新六坑突破节点上
-- **Fact IDs**: F014, F015, F016, F017, F018, F020, F021, F028
-- **page_rhythm**: dense
+#### Slide 04 - 八座祭祀坑与碳十四年代
 
-#### Slide 04 - 八座祭祀坑与它们的年代
+- **Audience move**: 准确获知祭祀坑碳十四绝对年代，并通过结构化对照表分辨新老两批坑的发掘口径差异
+- **Relationships**: 1986 首批 K1–K2 与 2019–2022 新六坑 K3–K8 的五维平行对比关系
+- **Rhythm**: dense
+- **Title**: 八座祭祀坑与碳十四年代
+- **Core message**: 近 200 份碳十四样品将祭祀坑年代锁定于商代晚期，新老两批坑在发掘体量与统计口径上各有侧重
+- **Native-ready**: p04-pits-comparison-table=yes
+- **Hyperlinks**: 中新网碳十四测年报道 → `https://www.chinanews.com.cn/cul/2022/07-02/9793927.shtml`；跳转「进入第二展区 · 巍然王都」→ `#slide-5`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-3`、「下一页」→ `#slide-5`
+- **Content**: 碳十四测年近 200 个样品锁定公元前 1131—前 1012 年（距今约 3200—3000 年），祭祀区总面积约 13000 平方米；原生 6×3 对照表比较发现时间、坑位编号、发掘模式、代表器物、阶段性统计口径；显式口径辨析提示「编号近 13000 件（2022-06 公布）与清理出土 17000 余件（2023 口径）不可混用」；附中新网官方报道直链
 
-- **Audience move**: 分不清一二号坑与三至八号坑是什么关系 → 一眼看清两批八座坑的对照差异、碳十四确切埋藏年代区间以及新坑文物的两种权威统计口径
-- **Relationships**: 1986 年 K1–K2 与 2019–2022 年 K3–K8 为 contrast 关系；碳十四年代结论统一涵盖八座祭祀坑（membership）；两种新坑文物数量统计口径并列 contrast
-- **Composition**: 上半区为碳十四核心年代横幅「公元前 1131 — 前 1012 年」（近 200 个样品，相当于商代晚期）与八座坑号微缩坐标阵（K1–K2 锻金 vs K3–K8 锈青）；下半区为结构化语义对照表（对比发现时间、坑号、发掘主体、代表文物与双口径产出），右侧设「返回展区菜单」与「前往重点文物」双捷径
-- **Title**: 八座祭祀坑：两批发现，一个年代
-- **Core message**: 八座坑相隔三十余年分两批发现，碳十四测年将其埋藏年代锁定在公元前 1131 至前 1012 年
-- **Content**:
-  - 核心年代结论：碳十四检测近 200 个样品，数据集中于公元前 1131 年至前 1012 年（相当于中原商代晚期，距今约 3200–3000 年），解决 30 年年代争议；祭祀区面积约 13000 平方米
-  - 对照表（pits-comparison-table，整理）：
-    - 对比维度：发现时间 / 坑号与位置 / 发掘主持 / 出土数量与口径 / 代表性出土文物
-    - 1986 年批次（K1–K2）：1986 年 7–8 月 / K1、K2（首批发现）/ 四川省文物考古研究院陈德安、陈显丹 / 一号坑珍贵器物 420 件、象牙 13 根 / 金杖、青铜大立人、青铜神树
-    - 2019–2022 年批次（K3–K8）：2019 年 11 月至 2020 年 5 月发现，2020 年起发掘 / K3–K8（位于 1、2 号坑旁）/ 四川省文物考古研究院、北京大学、四川大学等联合考古队 / 编号文物近 13000 件（2022-06 口径）；另口径清理出土 17000 余件（2023）/ 黄金面具残件、青铜大面具、龟背形网格状器
-  - 口径并列提醒：编号文物近 13000 件（2022-06-13 公布）与清理出土 17000 余件（2023 省考古院口径）因统计对象与截止时间不同，不得混用
-- **Visualization**: pits-comparison-table 采用 §VII 的 `table/comparison_matrix`，纵列为固定比较维度，横列为 1986 年批次与 2019–2022 年批次；`Native-ready` pits-comparison-table=yes
-- **Hyperlinks**: 正文区「返回展区菜单」→ #slide-1；正文区「前往重点文物」→ #slide-7；来源行「为三星堆测年龄为何那么难？」→ https://www.chinanews.com.cn/cul/2022/07-02/9793927.shtml ；底部「回首页」→ #slide-1；底部「上一页」→ #slide-3；底部「下一页」→ #slide-5
-- **Motion suggestion**: 1986 年 K1–K2 坑标先亮并在进入新坑阶段后轻度暗化（dim）以突显 K3–K8；碳十四年代主横幅随后以锻金强调聚焦，对照表与口径注记紧接呈现
-- **Fact IDs**: F016, F017, F018, F020, F021, F023, F024, F025, F026, F027, F028
-- **page_rhythm**: dense
+### Part 2: 第二展区 · 巍然王都
 
-### Part 3: 巍然王都
+#### Slide 05 - 第二展区 · 巍然王都
 
-#### Slide 05 - 展区二：巍然王都
+- **Audience move**: 纵览古蜀都城营建、手工业与社会结构的七大陈列单元，感知 12 平方公里王都格局
+- **Relationships**: 「巍然王都」主题统领下的七大基本陈列单元并列归属关系与沙盘折幕展项导览
+- **Rhythm**: anchor
+- **Title**: 第二展区 · 巍然王都
+- **Core message**: 七大基本陈列单元全景还原古蜀自然生态、城郭营建、金玉青铜手工业与多元共生格局
+- **Hyperlinks**: 跳转「探索 12 平方公里古蜀都城与三门手艺」→ `#slide-6`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-4`、「下一页」→ `#slide-6`
+- **Content**: 七大单元依次为「蜀土丰饶」「都城营建」「黄金加工」「玉器制作」「青铜冶铸」「王者至尊」「多元共生」；核心互动展项「遗址沙盘折幕」立体演示城墙、水系与祭祀区空间布局；引导跳转至 P06 深入查看都城尺度与三门手工业重器
 
-- **Audience move**: 以为三星堆只有零散祭祀坑 → 意识到它背后是一座有自然依托、营建布局与完备手工业的古蜀王都
-- **Relationships**: 本展区七个单元（蜀土丰饶至多元共生）为同属古国物质面貌的 membership 关系；本页与第 6 页为 parent 与 link 关系
-- **Composition**: 与第 2 页呼应的章节结构：左侧巨大序号「02」与青铜锈青展区标识牌「第二展区 · 巍然王都」；右侧用左右方括号（leftBracket / rightBracket）拢起七个单元标签，下方放置直达第 6 页的锻金触控铭牌
-- **Title**: 巍然王都
-- **Core message**: 从文明探源视角展示古蜀国的自然环境、都城营建、手工业体系与权力结构
-- **Content**:
-  - 展区标识：第二展区 · 巍然王都
-  - 展区定位：展示古蜀国自然环境、社会面貌、都城布局、手工业技术与权力结构，设「三星堆遗址沙盘折幕」投影矩阵展项
-  - 七个单元：蜀土丰饶 · 都城营建 · 黄金加工 · 玉器制作 · 青铜冶铸 · 王者至尊 · 多元共生
-  - 本段直达入口：第 6 页「一座 12 平方公里的都城与三门手艺」
-- **Hyperlinks**: 直达卡「遗址规模与三门手艺」→ #slide-6；底部「回首页」→ #slide-1；底部「上一页」→ #slide-4；底部「下一页」→ #slide-6
-- **Motion suggestion**: 展区标识牌「第二展区 · 巍然王都」作为向第 6 页页眉 Morph 延续的单元；右侧七单元标签随方括号展开后呈现
-- **Fact IDs**: F064, F066
-- **page_rhythm**: anchor
+#### Slide 06 - 一座 12 平方公里的都城与三门手艺
 
-#### Slide 06 - 一座 12 平方公里的都城
-
-- **Audience move**: 对三星堆遗址体量与工艺没有概念 → 记住约 12 平方公里面积、距今 3000–5000 年跨度，并能把金、玉、铜三门手艺直接对到后文重器
-- **Relationships**: 遗址体量与 1988 年国保身份为 link 关系；黄金加工、玉器制作、青铜冶铸为并列 membership 关系，且各自 link 至对应重点文物页
-- **Composition**: 左侧以超大锻金数字「12 平方公里」搭配遗址年代跨度与国保徽章构成体量主铭牌；右侧三行平行手艺条各配方向箭头直链对应重点文物页，右下提供返回展区菜单按钮
+- **Audience move**: 记住三星堆古城空间尺度与延续跨度，并按黄金、玉器、青铜三门工艺直达对应国宝专题
+- **Relationships**: 三项都城核心指标汇总与黄金/玉器/青铜三门手艺向对应镇馆重器（P11/P14/P09）的定向映射关系
+- **Rhythm**: breathing
 - **Title**: 一座 12 平方公里的都城
-- **Core message**: 三星堆是一座延续近两千年的古蜀都城，黄金、玉器与青铜三门手艺撑起所有国宝重器
-- **Content**:
-  - 遗址体量：位于四川省广汉市，面积约 12 平方公里，最早发现于 20 世纪 20 年代；历年出土文物跨越距今约 3000～5000 年，延续近 2000 年未间断
-  - 保护级别：1988 年 1 月国务院公布为「全国重点文物保护单位」
-  - 黄金加工 → 代表器物：金杖、五号坑黄金面具（点击直达金杖）
-  - 玉器制作 → 代表器物：1929 年 300 余件玉石器及七号坑网格状器内置椭圆形玉器（点击直达网格状器）
-  - 青铜冶铸 → 代表器物：大立人、纵目面具与一号神树；神树采用分段铸造法，运用套铸、铆铸、嵌铸、铸接等当时最先进工艺（点击直达神树）
-- **Hyperlinks**: 黄金加工行「查看金杖」→ #slide-11；玉器制作行「查看网格状器」→ #slide-14；青铜冶铸行「查看一号神树」→ #slide-9；正文区「返回展区菜单」→ #slide-1；底部「回首页」→ #slide-1；底部「上一页」→ #slide-5；底部「下一页」→ #slide-7
-- **Motion suggestion**: 「第二展区 · 巍然王都」定位条由第 5 页 Morph 延续而来；「12 平方公里」主铭牌先落位并作克制锻金强调，右侧三门手艺条随后自上而下依次擦入
-- **Fact IDs**: F011, F012, F013, F014, F035, F059
-- **page_rhythm**: dense
+- **Core message**: 延续近两千年的 12 平方公里古蜀王都，以黄金、玉器与青铜三门绝技铸就三星堆文明高度
+- **Hyperlinks**: 「黄金加工 → 金杖」→ `#slide-11`；「玉器制作 → 龟背形网格状器」→ `#slide-14`；「青铜冶铸 → 一号神树」→ `#slide-9`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-5`、「下一页」→ `#slide-7`
+- **Content**: 核心指标：遗址分布面积约 12 平方公里、距今约 3000—5000 年（延续近 2000 年）、1988 年 1 月国务院公布为全国重点文物保护单位；下方三枚工艺专题卡分别解析锤揲平雕（跳转 P11 金杖）、礼玉琢治（跳转 P14 龟背形网格状器）与范铸套铆（跳转 P09 一号神树）
 
-### Part 4: 天地人神 · 重点文物
+### Part 3: 第三展区 · 天地人神与七件重点文物专题
 
-#### Slide 07 - 重点文物目录（整理）
+#### Slide 07 - 第三展区 · 天地人神（七件重点文物索引）
 
-- **Audience move**: 想直接看某件明星国宝但不知道在哪一页 → 在七张带尺度锚点的触控目录牌里直接点中目标文物，或一键跳转速查对比表
-- **Relationships**: 七件重点文物之间为平行 membership 关系，每张目录牌 link 至其详情页；第八格「七件文物速查表」构成汇总 link
-- **Composition**: 页眉置「第三展区 · 天地人神」标识条、主标题与「整理」徽章；主体为 4×2 规整切角触控牌阵（前七格为七件文物，第八格为青铜锈青描边的「七件文物速查与尺度图」捷径）；底部一行交代展区七单元与整理口径
-- **Title**: 天地人神：七件重点文物
-- **Core message**: 点选任意一件直看年代、坑号、尺寸与考古看点，或点击速查表一次横向比对
-- **Content**:
-  - 展区说明：以祭祀区出土精品文物为主，呈现礼器、祭祀行为与宇宙观；下设以玉通神 · 藏礼于器 · 神圣祭坛 · 青铜面具 · 鸟足神像 · 万物有灵 · 通天神树七单元
-  - 触控目录七项：01 青铜大立人像（通高 2.61 米 · K2）/ 02 一号青铜神树（通高 396 厘米 · K2）/ 03 青铜纵目面具（两耳间距 138 厘米）/ 04 金杖（长 1.42 米 · K1）/ 05 黄金面具残件（约 280 克 · K5）/ 06 青铜大面具（宽 131 厘米 · K3）/ 07 龟背形网格状器（K7 · 暂未开启）
-  - 第八格捷径：七件文物速查表与尺度对比（整理 · 跳至第 15 页）
-  - 标注：本目录为导览整理，七件系从馆藏重点文物中择取
-- **Hyperlinks**: 「青铜大立人像」→ #slide-8；「一号青铜神树」→ #slide-9；「青铜纵目面具」→ #slide-10；「金杖」→ #slide-11；「黄金面具」→ #slide-12；「青铜大面具」→ #slide-13；「龟背形网格状器」→ #slide-14；「七件文物速查表」→ #slide-15；底部「回首页」→ #slide-1；底部「上一页」→ #slide-6；底部「下一页」→ #slide-8
-- **Motion suggestion**: 七件文物牌与速查表捷径依次淡入；「青铜大立人像」目录牌作为向第 8 页主标题区 Morph 延续的候选单元
-- **Fact IDs**: F029, F033, F039, F042, F049, F052, F059, F065
-- **page_rhythm**: anchor
+- **Audience move**: 一目了然浏览七件镇馆重器并按需点选任意文物进入深度图文导览或总表对比
+- **Relationships**: 第三展区七单元背景注记与 2×4 八枚交互索引卡（7 件国宝 + 1 速查总表）的网格索引关系
+- **Rhythm**: anchor
+- **Title**: 第三展区 · 天地人神 — 重点文物索引
+- **Core message**: 点选任意国宝卡片直达文物考证专页，或进入七件重器速查与尺度对比总表
+- **Hyperlinks**: 「01 青铜大立人像」→ `#slide-8`；「02 一号青铜神树」→ `#slide-9`；「03 青铜纵目面具」→ `#slide-10`；「04 金杖」→ `#slide-11`；「05 黄金面具」→ `#slide-12`；「06 青铜大面具」→ `#slide-13`；「07 龟背形网格状器」→ `#slide-14`；「七件重器速查表」→ `#slide-15`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-6`、「下一页」→ `#slide-8`
+- **Content**: 2×4 八枚高对比交互索引卡列出每件国宝编号、名称、出土地点与核心尺度特征，直达 P08–P15；页眉/注记说明第三展区涵盖神巫世界、祭祀仪典等七大展陈单元，聚焦古蜀天地人神沟通信仰
 
-#### Slide 08 - 青铜大立人像
+#### Slide 08 - 01/07 青铜大立人像
 
-- **Audience move**: 只知道「三星堆有个很高的铜人」→ 记住通高 2.61 米（修复档案 260.8 厘米）、1986 年 2 号坑出土、禁止出境级别，并可点击展开双手虚握之谜与身份学说
-- **Relationships**: 年代、坑号、尺寸、文物级别四项规格为并列 membership 关系；馆长口径 2.61 米与修复档案 260.8 厘米为 contrast 关系；触控展开按钮与深层考古看点卡为交互揭示 link 关系
-- **Composition**: 左侧完整竖向展示青铜大立人像实拍（以极细金括号左右呼应，不裁头足）；右上为四格规格条与「禁止出境」朱红徽章，右下独立非重叠区放置金色「点击展开：考古看点」触控触发按钮及其关联的考古看点详情卡
-- **Title**: 青铜大立人像
-- **Core message**: 通高 2.61 米的商代晚期青铜巨像，列入第三批禁止出境展览目录，双手虚握之物至今成谜
-- **Content**:
-  - 年代与坑号：商代晚期 · 1986 年出土于 2 号祭祀坑；出土时拦腰砸断，1987 年 5 月起由傅金凯等 4 人小组以钎焊为主、粘接为辅修复
-  - 关键尺寸：人像高 1.8 米，加底座通高 2.61 米（馆长口径，2022）；修复档案另记总高 260.8 厘米、人像高 172 厘米、冠高 10 厘米（经济观察网，2024）
-  - 文物级别：「商铜立人像」列入《第三批禁止出境展览文物目录》（文物博函〔2013〕1320 号），收藏单位广汉三星堆博物馆
-  - 交互展开看点（触发按钮「点击展开：考古看点 · 虚握之谜与身份」→ 看点详情卡）：双手呈虚握状，所持之物尚无定论（象牙？玉璋？）；学界对其身份有大巫师、蜀王或两者兼具等观点，均指向执掌宗教或行政权力的古蜀上层贵族
-- **Hyperlinks**: 文物级别行「第三批禁止出境展览文物目录」→ https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556644/bwgjcjzl/557087/index.html ；底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-7；底部「下一页」→ #slide-9
-- **Images**: bronze_standing_figure.jpg 竖向完整置于左侧暗场展位，不裁切
-- **Motion suggestion**: 主标题与定位条由第 7 页目录牌 Morph 延续而来；文物实拍与基础规格依次进入，看点详情卡绑定至金色触发按钮（trigger_shape 点击展开）；规格主标识条继续向第 9 页 Morph 延续
-- **Fact IDs**: F029, F030, F031, F032
-- **page_rhythm**: dense
+- **Audience move**: 细察大立人像通身造型，掌握 2022 与 2024 两组权威尺度口径并点击展开虚握之谜看点
+- **Relationships**: 通身实景摄影与档案数据、官方目录直链、交互触发考古看点之间的主从阐释关系
+- **Rhythm**: dense
+- **Title**: 01/07 青铜大立人像
+- **Core message**: 1986 年二号坑出土的商代青铜立像巨制，列入第三批禁止出境展览文物目录
+- **Images (binding)**: `bronze_standing_figure.jpg`
+- **Hyperlinks**: 北京市文物局第三批禁止出境展览文物目录 → `https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556644/bwgjcjzl/557087/index.html`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-7`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-9`
+- **Motion suggestion**: 独立触发条 `p08_insight_trigger` 点击（onClick）展开考古看点揭示面板 `p08_insight_panel`
+- **Content**: 左侧原比例展示通身展柜实拍；右侧呈现 1986 年 K2 出土信息与双口径尺度（馆长 2022 介绍：通高 2.61 米、人像高 1.8 米；2024 修复档案：通高 260.8 厘米、人像 172 厘米、冠高 10 厘米），标注第三批禁止出境展览文物并提供北京市文物局目录直链；下方设独立可点击「考古看点」触发条与揭示面板，解析双手虚握环状空心所执何物（象牙/琮/权杖之争）及大巫师兼蜀王身份探讨
 
-#### Slide 09 - 一号青铜神树
+#### Slide 09 - 02/07 一号青铜神树
 
-- **Audience move**: 以为神树只是艺术想象 → 记住它是世界已发现最大单件青铜文物、通高 396 厘米、由 2479 块碎片历经 8 年修复，并可点击展开铸造工艺与《山海经》神话解读
-- **Relationships**: 年代、坑号、尺寸与级别为并列 membership 关系；树体的底座—三层九枝—九鸟—游龙为 parent 分解关系；触控按钮与考古看点卡为交互揭示 link 关系
-- **Composition**: 延续第 8 页左图右规格的博物馆展签秩序：左侧满高展示一号青铜神树完整实拍；右侧上部呈现「396 厘米」锻金主尺度、首批禁止出境徽章与 2479 块碎片 8 年修复档案，右下非重叠区设金色「点击展开：考古看点」触发按钮及对应详情卡
-- **Title**: 一号青铜神树
-- **Core message**: 全世界已发现最大单件青铜文物，通高 396 厘米，由 2479 块碎片历时 8 年修复复原
-- **Content**:
-  - 年代与坑号：商代晚期 · 1986 年出土于二号祭祀坑，国家一级文物
-  - 关键尺寸与级别：通高 396 厘米（修复后高 3.96 米、宽 1.4 米）；2002 年被国家文物局列入首批禁止出国（境）展览文物目录
-  - 形制与修复：由底座、树、龙三部分组成，三层九枝栖立九鸟，一龙沿干而下；1990 年起由杨晓邬与徒弟郭汉中历时 8 年（含研究 3 年）从 2479 块碎片复原
-  - 交互展开看点（触发按钮「点击展开：考古看点 · 铸造绝技与神话」→ 看点详情卡）：采用分段铸造法，集成套铸、铆铸、嵌铸、铸接等当时最先进青铜工艺；馆长雷雨认为其可能对应《山海经》中的扶桑、建木或若木，体现古蜀人神互通宇宙观
-- **Hyperlinks**: 底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-8；底部「下一页」→ #slide-10
-- **Images**: bronze_sacred_tree.jpg 竖向满高完整置于左侧暗场展位，不裁切
-- **Motion suggestion**: 展区定位条与主规格标头由第 8 页 Morph 延续而来并继续传向第 10 页；看点详情卡绑定至金色触发按钮（trigger_shape 点击展开）
-- **Fact IDs**: F033, F034, F035, F036, F037, F038
-- **page_rhythm**: dense
+- **Audience move**: 领略 396 厘米通天巨树的八年修复传奇，并点击展开铸造工艺与《山海经》文化关联
+- **Relationships**: 通体实景摄影与复原档案、交互触发工艺/神话看点之间的阐释关系
+- **Rhythm**: dense
+- **Title**: 02/07 一号青铜神树
+- **Core message**: 由 2479 块残片历时 8 年复原的 396 厘米古蜀通天神树，列入 2002 年首批禁止出境展览文物
+- **Images (binding)**: `bronze_sacred_tree.jpg`
+- **Hyperlinks**: 底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-8`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-10`
+- **Motion suggestion**: 独立触发条 `p09_insight_trigger` 点击（onClick）展开考古看点揭示面板 `p09_insight_panel`
+- **Content**: 左侧原比例展示神树展柜实拍；右侧呈现 1986 年 K2 出土、2002 首批禁止出境、通高 396 厘米（宽 1.4 米）、修复大师杨晓邬与郭汉中历时 8 年由 2479 块碎片拼接复原，以及三层九枝、枝头九只神鸟与树干盘绕游龙的结构特征；下方设独立触发条与揭示面板，解析分段套铆嵌铸接复合工艺与《山海经》扶桑、建木、若木意象渊源
 
-#### Slide 10 - 青铜纵目面具
+#### Slide 10 - 03/07 青铜纵目面具
 
-- **Audience move**: 只记得网上流传的「外星人面具」「宽 138 厘米」→ 记住权威口径是「两耳间距 138 厘米、通高 66 厘米」，并可点击展开「千里眼顺风耳」解读与禁止出境口径核实提示
-- **Relationships**: 年代、出土藏地、尺寸与特征为并列 membership 关系；坊间误称「面宽 138 厘米」与权威「两耳间距 138 厘米」为 contrast 关系；触控按钮与考古看点卡为交互揭示 link 关系
-- **Composition**: 左上完整横向展示纵目面具正面实拍（两耳与柱状眼球不裁）；右上以「138 cm」超大锻金尺度配口径辨析条；下方左侧列年代与馆藏规格，右侧非重叠区放置金色「点击展开：考古看点」触发按钮及详情卡
-- **Title**: 青铜纵目面具
-- **Core message**: 权威口径为「两耳间距 138 厘米、通高 66 厘米」——并非坊间常写的「面宽」
-- **Content**:
-  - 年代与馆藏：商代（距今约 3200 年）· 出土于四川广汉三星堆遗址，现藏三星堆博物馆
-  - 关键尺寸：两耳间距 138 厘米、通高 66 厘米（国家民委《道中华》，2023）
-  - 口径提示：常见写法「宽 138 厘米」易误解为面宽，权威测度口径特指「两耳间距 138 厘米」；此外本件未列入第三批禁止出境目录，故不作禁止出境断言
-  - 交互展开看点（触发按钮「点击展开：考古看点 · 纵目造型与口径核实」→ 看点详情卡）：面带神秘微笑，双目柱状向前突出、双耳向两侧充分展开，被形象形容为「千里眼」「顺风耳」，折射古蜀先民对先祖神格化的超常感知想象
-- **Hyperlinks**: 底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-9；底部「下一页」→ #slide-11
-- **Images**: bronze_mask_protruding_eyes.jpg 横向完整置于左上展位，不裁切
-- **Motion suggestion**: 展区定位条由第 9 页 Morph 延续而来并继续传向第 11 页；「两耳间距 138 厘米」数字作克制强调；看点详情卡绑定至金色触发按钮（trigger_shape 点击展开）
-- **Fact IDs**: F039, F040, F041
-- **page_rhythm**: dense
+- **Audience move**: 辨清“两耳间距 138 厘米”的准确测度口径，谨慎识别目录核查结论并展开神格造型解析
+- **Relationships**: 高清标本影像与精准测度辨析、审慎口径声明、交互触发看点之间的证据关联
+- **Rhythm**: dense
+- **Title**: 03/07 青铜纵目面具
+- **Core message**: 柱状眼球与夔龙双耳塑造超常感官神像，权威测度两耳间距 138 厘米、通高 66 厘米
+- **Images (binding)**: `bronze_mask_protruding_eyes.jpg`
+- **Hyperlinks**: 底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-9`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-11`
+- **Motion suggestion**: 独立触发条 `p10_insight_trigger` 点击（onClick）展开考古看点揭示面板 `p10_insight_panel`
+- **Content**: 左侧以博物馆标本展框原比例呈现纵目面具正面摄影；右侧强调权威测度口径——两耳间距 138 厘米、通高 66 厘米（明确辨析并非“面宽”），年代为商代距今约 3200 年，并写明经核实未列入第三批禁止出境展览文物目录、故不做越界断言；下方设独立触发条与揭示面板，阐释纵目突眼与大耳所象征的“千里眼、顺风耳”神格化超常感知
 
-#### Slide 11 - 金杖
+#### Slide 11 - 04/07 金杖
 
-- **Audience move**: 以为金杖只是普通金饰 → 记住它长 1.42 米、出自 1 号坑发掘第 10 天、重约 500 克 / 463 克双口径，并可点击展开雷雨与陈显丹关于杖端图案的两种学界读法
-- **Relationships**: 年代、坑号、尺寸重量与文物级别为 membership 关系；500 克与 463 克两种重量口径为 contrast 关系；雷雨与陈显丹两种纹饰读法为 contrast 关系；触控按钮与两种读法卡为交互揭示 link 关系
-- **Composition**: 左上完整展示金杖实拍并紧贴 CC BY-SA 4.0 作者署名，左下说明 46 厘米三组平雕图案带；右上排列年代坑号、双口径尺寸重量与禁止出境级别，右下非重叠区设金色「点击展开：两种学界读法」触发按钮及对比详情卡
-- **Title**: 金杖
-- **Core message**: 全长 1.42 米的商代晚期金杖，杖端 46 厘米平雕图案带至今存在两种权威学界读法
-- **Content**:
-  - 年代与坑号：商代晚期 · 1986 年 7 月 30 日凌晨出土，为一号祭祀坑发掘第 10 天由陈显丹清理所获
-  - 尺寸与重量双口径：长 1.42 米，重约 500 克（馆长口径，2022）；另一科技检测口径为 463 克，称当时我国出土商代最重金器（中新网，2022）
-  - 文物级别：「商金杖」列入《第三批禁止出境展览文物目录》杂项类，收藏单位广汉三星堆博物馆
-  - 杖端图案：一端平雕 46 厘米长三组图案——近端头为前后对称、微笑戴五齿高冠人头，内侧为对称鸟与鱼，鱼鸟颈部各贯箭翎状纹饰
-  - 交互展开看点（触发按钮「点击展开：两种学界读法 · 禅让 vs 鱼凫王」→ 读法对比卡）：馆长雷雨解读为古蜀王权禅让交接象征（五齿高冠指蚕丛蜀祖、鱼鹰代表鱼凫部族）；发掘者陈显丹则认为图案自左至右可读作「鱼凫王」三字，杖主为鱼凫氏蜀王
-  - 图片署名：© 陳寅恪 / Wikimedia Commons / CC BY-SA 4.0
-- **Hyperlinks**: 文物级别行「第三批禁止出境展览文物目录」→ https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556644/bwgjcjzl/557087/index.html ；底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-10；底部「下一页」→ #slide-12
-- **Images**: gold_scepter.jpg 完整置于左上暗场展位，不裁切，页内显式标注 CC BY-SA 4.0 署名
-- **Motion suggestion**: 展区定位条由第 10 页 Morph 延续而来；基础规格与图案说明先依次擦入，学界两种读法对比卡绑定至金色触发按钮（trigger_shape 点击展开）
-- **Fact IDs**: F019, F042, F043, F044, F045, F046, F047
-- **page_rhythm**: dense
+- **Audience move**: 识读金杖杖端平雕纹饰与双克重口径，直达官方目录并点击比较学界两种释读观点
+- **Relationships**: 展柜实景摄影与克重/纹饰档案、官方目录链接、两派学界观点交互对比关系
+- **Rhythm**: dense
+- **Title**: 04/07 金杖
+- **Core message**: 1986 年一号坑出土的 1.42 米古蜀王权仪仗重器，列入第三批禁止出境展览文物目录
+- **Images (binding)**: `gold_scepter.jpg`
+- **Hyperlinks**: 北京市文物局第三批禁止出境展览文物目录 → `https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556644/bwgjcjzl/557087/index.html`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-10`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-12`
+- **Motion suggestion**: 独立触发条 `p11_insight_trigger` 点击（onClick）展开考古看点揭示面板 `p11_insight_panel`
+- **Content**: 左侧原比例展示金杖展柜与纹饰展板实拍；右侧呈现 1986 年 7 月 30 日 K1 由陈显丹清理、全长 1.42 米、双口径克重（馆长 2022 口径约 500 克 / 中新网 2022 科技检测口径 463 克）、杖端 46 厘米三组平雕纹饰（五齿高冠人头、鸟、鱼、箭翎）及第三批禁止出境目录直链；下方独立触发条与揭示面板对比雷雨“禅让说”与陈显丹“鱼凫王”说
 
-#### Slide 12 - 黄金面具（五号坑残件）
+#### Slide 12 - 05/07 黄金面具（五号坑残件）
 
-- **Audience move**: 以为五号坑挖出一整张金面具 → 记住它仅存半张却已重约 280 克、含金量约 85%，并通过原生克重对比图看清为何推测完整重超 500 克、超过金杖（463 克口径）
-- **Relationships**: 年代坑号、实测尺寸成分与考古看点为 membership 关系；280 克残件、463 克金杖与推测 >500 克完整面具之间为量化 contrast 关系
-- **Composition**: 无照片页（不绘制虚构文物轮廓）——左侧上区以超大锻金数字「约 280 克」配含金量约 85% / 银 13%–14% 与 5 号坑出土档案，左下交代「揉皱纸团」清理看点与统一 463 克对比口径提示（含跳回金杖链接）；右侧整块承载原生横向条形图（gold-weight-chart），直观对比三组克重读数
-- **Title**: 黄金面具（五号坑残件）
-- **Core message**: 仅存半张残件便重约 280 克，推测完整重量超过 500 克，超过 463 克口径的金杖
-- **Content**:
-  - 年代与坑号：商代晚期 · 2021 年 1 月 5 日四川大学考古队于 5 号坑中发现半张黄金面具
-  - 实测规格与成分：残宽约 23 厘米、高约 28 厘米，重约 280 克；含金量约 85%，银含量 13%–14%
-  - 克重横向对比（gold-weight-chart，单位：克，整理）：五号坑残件实测 280 克 / 一号坑金杖（科技检测口径）463 克 / 五号坑完整推测下限 500 克（原报道口径：应超过 500 克，比金沙遗址金面具与金杖更重）
-  - 考古看点与口径提示：出土时如揉皱压扁的纸团，清理中渐现鼻耳轮廓；领队黎海超称其为迄今发现体量最大金面具；与金杖对比时严格采用 463 克口径（F044、F050）
-- **Visualization**: gold-weight-chart 采用 §VII 的 `chart/horizontal_bar_chart`，以 0–600 克统一横轴精准绘制 280 / 463 / 500（标注 >500 推测下限）三组克重条；`Native-ready` gold-weight-chart=yes
-- **Hyperlinks**: 口径提示「对照金杖（第 11 页）」→ #slide-11；底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-11；底部「下一页」→ #slide-13
-- **Motion suggestion**: 「约 280 克」主数字先落位并作锻金强调，右侧克重条形图随后自左向右展开，口径提示与清理看点跟进
-- **Fact IDs**: F044, F048, F049, F050, F051
-- **page_rhythm**: dense
+- **Audience move**: 通过原生水平条形图直观理解五号坑半张金面具的惊人体量与含金纯度，并知晓无实拍不虚构原则
+- **Relationships**: 五号坑残件档案实证与三项金器克重数据（280/463/500 克）的定量水平对比关系
+- **Rhythm**: dense
+- **Title**: 05/07 黄金面具（五号坑残件）
+- **Core message**: 仅存半张即重约 280 克、含金量约 85%，推测完整克重超 500 克，刷新同期金器体量认知
+- **Native-ready**: p12-gold-weight-bar=yes
+- **Hyperlinks**: 底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-11`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-13`
+- **Content**: 左侧呈现 2021 年 1 月 5 日五号坑四川大学团队发现档案：半张残重约 280 克、含金量约 85%、含银约 13—14%、残宽约 23 厘米、残高约 28 厘米、推测完整超过 500 克，并显式说明“本页暂无实拍原图，严守考古严谨原则不绘制虚构轮廓”；右侧以原生水平条形图横向对比五号坑半张残件（280 克）、金杖科技检测（463 克）与五号坑推测完整（500 克）
 
-#### Slide 13 - 青铜大面具
+#### Slide 13 - 06/07 青铜大面具
 
-- **Audience move**: 不知道 2022 年登上春晚的是哪一件面具 → 在留白充分的呼吸页上一次记住 3 号坑青铜大面具「宽 131 · 高 71 · 深 66 厘米 · 重 131 斤」的震撼三维体量
-- **Relationships**: 宽 / 高 / 深三个三维尺度为并列 membership 关系；体量尺寸与出土背景、春晚亮相事实为 link 关系
-- **Composition**: 呼吸节奏页（breathing），无照片、无虚构线描——主体留白宽阔，中段以三枚带切角金线的三维尺寸巨型铭牌并排呈现「宽 131 cm / 高 71 cm / 深 66 cm」，下方以一条水平规格带承托「重 131 斤 · 3 号坑（2021.6）」与 2022 除夕春晚首次亮相事实
-- **Title**: 青铜大面具
-- **Core message**: 宽 131 厘米、重 131 斤——目前已知三星堆出土体量最大、保存最完好的大型青铜面具
-- **Content**:
-  - 三维体量主标：宽 131 厘米 / 高 71 厘米 / 深 66 厘米
-  - 重量与坑号：重 131 斤 · 商代晚期 · 2021 年 6 月出土于 3 号「祭祀坑」
-  - 考古与展陈看点：目前已知三星堆遗址出土体量最大、保存状况完好的大型青铜面具；2022 年除夕登上央视春晚舞台（三星堆文物首次亮相春晚）
-- **Hyperlinks**: 底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-12；底部「下一页」→ #slide-14
-- **Motion suggestion**: 宽、高、深三枚尺寸铭牌依次升起形成体量节奏，重量与春晚看点带最后落定
-- **Fact IDs**: F052, F053
-- **page_rhythm**: breathing
+- **Audience move**: 通过大尺度数字碑刻式编排记住目前已知体量最大、保存最完好的青铜大面具四维参数
+- **Relationships**: 2021 三号坑出土背景与宽/高/深/重四维体量指标、2022 春晚亮相事件并列呈现关系
+- **Rhythm**: breathing
+- **Title**: 06/07 青铜大面具
+- **Core message**: 2021 年三号坑出土的迄今体量最大、保存完好青铜面具，曾于 2022 年除夕首登央视春晚
+- **Hyperlinks**: 底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-12`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-14`
+- **Content**: 聚焦四维实测参数：通宽 131 厘米、通高 71 厘米、纵深 66 厘米、重 131 斤；简明交代 2021 年 6 月三号坑出土、目前三星堆体量最大且保存完好、2022 年除夕夜首次亮相中央广播电视总台春节联欢晚会的文化里程碑，以克制留白形成七件国宝间的呼吸节奏
 
-#### Slide 14 - 龟背形网格状器
+#### Slide 14 - 07/07 龟背形网格状器
 
-- **Audience move**: 没听说过 7 号坑「月光宝盒」→ 通过标注「结构示意」的几何分解图看清上下双层网格与内置椭圆玉器的机关构造，记住它暂无法开启，并可点击展开专家评价与一键返回目录/首页
-- **Relationships**: 上下双层网格盒与内置椭圆形青绿色玉器为 parent 包含关系；四角龙头、门合页状插销与两侧铜带为结构 membership 关系；触控按钮与考古看点卡为交互揭示 link 关系
-- **Composition**: 左侧以清晰原生几何绘制双层网格盒结构示意（显式标明「结构示意 · 非文物实拍」，含四角龙头点位、合页插销、两条铜带与内置椭圆青绿玉器）；右上呈现年代坑号、形制与锈蚀未开启状态，右下非重叠区设金色「点击展开：考古看点」触发按钮及详情卡，下方附「返回文物目录」与「返回展区菜单」双触控出口
-- **Title**: 龟背形网格状器
-- **Core message**: 7 号坑出土、内置椭圆玉器的双层青铜网格「月光宝盒」，因严重锈蚀至今无法开启
-- **Content**:
-  - 年代与坑号：商代晚期 · 出土于 7 号祭祀坑，2022 年 6 月 13 日随阶段性考古成果公布
-  - 结构示意与形制：由一次性浑铸、分上下两层的青铜网格「盒子」与内部椭圆形青绿色玉器组成；四角雕刻龙头装饰，一侧设门合页状插销，另一侧以两条铜带连接两层网格（显式标注「结构示意，非文物照片」）
-  - 保存状态：因严重锈蚀且两角变形残破，暂时无法开启，需在文物保护修复后再行打开
-  - 交互展开看点（触发按钮「点击展开：考古看点 · 为何称前所未见」→ 看点详情卡）：被考古学家形象称为「月光宝盒」；发掘负责人黎海超评价其「在整个中国青铜时代都前所未见」，浑铸与机关衔接工艺极为精湛
-  - 展区出口：本页为重点文物展区最后一页，正文区提供「返回文物目录」与「返回展区菜单」双入口
-- **Hyperlinks**: 正文区「返回文物目录」→ #slide-7；正文区「返回展区菜单」→ #slide-1；底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-13；底部「下一页」→ #slide-15
-- **Motion suggestion**: 左侧网格结构示意由下层向上层展开，基础形制与状态随后擦入；「为何称前所未见」看点卡绑定至金色触发按钮（trigger_shape 点击展开）
-- **Fact IDs**: F027, F059, F060, F061
-- **page_rhythm**: dense
+- **Audience move**: 借助非实拍标注的矢量结构示意图读懂器物精巧构造，并点击展开“前所未见”考古评述
+- **Relationships**: 双层网格+内置玉器+四角龙头+合页插销的部件组成结构关系与交互看点说明
+- **Rhythm**: dense
+- **Title**: 07/07 龟背形网格状器
+- **Core message**: 2022 年七号坑公布的一次性浑铸双层青铜网格玉盒，因严重锈蚀暂未开启，堪称古蜀奇构
+- **Hyperlinks**: 底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-13`、「文物目录」→ `#slide-7`、「速查表」→ `#slide-15`、「下一页」→ `#slide-15`
+- **Motion suggestion**: 独立触发条 `p14_insight_trigger` 点击（onClick）展开考古看点揭示面板 `p14_insight_panel`
+- **Content**: 左侧绘制精细青铜结构示意图（显式标注“结构示意图 · 非实拍照片”），清晰标注一次性浑铸双层青铜网格、内置椭圆形玉器、四角龙头饰、合页与插销装置、器表双道铜带；右侧交代 2022 年 6 月 13 日 K7 公布、因严重锈蚀暂未开启且官方尺寸未见公布；下方独立触发条与揭示面板呈现考古领队黎海超“中国青铜时代前所未见”的学术评价与礼器意义探讨
 
-### Part 5: 速查与实务
+### Part 4: 跨文物速查对比与参观指南
 
-#### Slide 15 - 重点文物速查表（整理）
+#### Slide 15 - 七件重点文物速查与尺度对比
 
-- **Audience move**: 逛完七件国宝想把数字和坑号串成一张脑内对照图 → 在左表右图的双视野下同时核对七件精确台账与五件重器的厘米尺度落差
-- **Relationships**: 七行文物为平行 membership 关系，每行四列字段为 link 关系；右图对其中五件已公布厘米主尺度的重器作量化 contrast 排比
-- **Composition**: 双区并置——左侧（约 60% 宽）为结构化语义速查表（artifact-quick-table），完整照录七件文物的年代、坑号与原始单位尺寸；右侧（约 38% 宽）为原生横向条形图（artifact-scale-chart），按厘米统一标尺直观比较五件重器主尺度（396 / 260.8 / 142 / 138 / 131 cm），图注清晰标明各自测度口径与换算来源
+- **Audience move**: 在单页内完成七件重点文物跨坑位、跨口径信息检索，并直观感知五件重器厘米尺度梯度
+- **Relationships**: 左侧七件国宝原口径速查台账表与右侧五件重器主尺度厘米排行条形图的表图互补关系
+- **Rhythm**: dense
 - **Title**: 七件重点文物速查与尺度对比
-- **Core message**: 一页汇总七件国宝的年代、坑号与权威尺寸，并以统一厘米标尺直观呈现五件重器的体量落差
-- **Content**:
-  - 语义速查表（artifact-quick-table，整理，照录来源口径）：
-    - 表头：文物 / 年代 / 出土坑号 / 关键尺寸
-    - 青铜大立人像 / 商代晚期 / 2 号坑（1986）/ 通高 2.61 米（档案 260.8 厘米）
-    - 一号青铜神树 / 商代晚期 / 2 号坑（1986）/ 通高 396 厘米
-    - 青铜纵目面具 / 商代 / 三星堆遗址 / 两耳间距 138 厘米
-    - 金杖 / 商代晚期 / 1 号坑（1986）/ 长 1.42 米
-    - 黄金面具（残件）/ 商代晚期 / 5 号坑（2021）/ 宽约 23、高约 28 厘米
-    - 青铜大面具 / 商代晚期 / 3 号坑（2021）/ 宽 131、高 71 厘米
-    - 龟背形网格状器 / 商代晚期 / 7 号坑 / 尺寸未见权威公布
-  - 原生主尺度横向条形图（artifact-scale-chart，单位：cm，整理）：
-    - 一号神树（通高）：396（F033）
-    - 青铜大立人（修复总高）：260.8（F030）
-    - 金杖（全长，原口径 1.42 米）：142（F042）
-    - 纵目面具（两耳间距）：138（F039）
-    - 青铜大面具（通宽）：131（F052）
-  - 标注：本表与尺度图为导览整理；大立人采修复档案 260.8 厘米，金杖由 1.42 米换算为 142 厘米，龟背形网格状器因未见权威尺寸公布未入图
-- **Visualization**: artifact-quick-table 采用 §VII 的 `table/record_table`（七件文物台账）；artifact-scale-chart 为同页子视图 `chart/horizontal_bar_chart`（五件重器主尺度厘米排比）；`Native-ready` artifact-quick-table=yes; artifact-scale-chart=yes
-- **Hyperlinks**: 底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「上一页」→ #slide-14；底部「下一页」→ #slide-16
-- **Motion suggestion**: 左侧速查表先整体呈现，右侧主尺度横向对比图随后自左向右展开，口径脚注最后落定
-- **Fact IDs**: F029, F030, F033, F039, F042, F049, F052, F059
-- **page_rhythm**: dense
+- **Core message**: 一屏汇总七件镇馆重器坑位、年代、核心尺寸/重量原口径与五件重器主尺度梯度
+- **Native-ready**: p15-seven-artifacts-table=yes; p15-artifact-scale-bar=yes
+- **Hyperlinks**: 底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-14`、「文物目录」→ `#slide-7`、「参观信息」→ `#slide-16`、「下一页」→ `#slide-16`
+- **Content**: 左侧为原生 8×4 台账速查表，逐行保留七件文物原口径（含大立人 2.61 米/260.8 厘米双口径、金杖 500 克/463 克双口径、网格状器尺寸未公布）；右侧为原生水平条形图对比五件重器主尺度（单位厘米）：一号神树 396、青铜大立人 260.8、金杖 142、纵目面具 138、青铜大面具 131
 
-#### Slide 16 - 参观信息
+#### Slide 16 - 参观信息与官方服务指引
 
-- **Audience move**: 准备结束导览或规划行程 → 十秒扫完开放时间、票价、预约与客服电话，并直接点开官方唯一权威入口 www.sxd.cn 核实当日安排
-- **Relationships**: 开放时间、票价、预约、客服与馆址五项实务为平行 membership 关系；官方网站入口对全部时效信息构成核验 link 关系
-- **Composition**: 中上部以五栏结构化语义实务表（visit-info-table）清晰分列「项目 / 官方口径 / 现场提醒」；表下横贯一条高对比锻金切角官网入口条（带地球图标与前进箭头，点击直达 https://www.sxd.cn/ ）；底部醒目朱红提示「以官网当日公布为准」与 2023-07-26 试运行公告出处外链
-- **Title**: 参观信息
-- **Core message**: 开放时间、票价与预约均须以三星堆博物馆官网当日公布为准，请勿通过非授权第三方购票
-- **Content**:
-  - 实务信息表（visit-info-table，2023-07-26 试运行公告口径）：
-    - 开放时间 | 新馆（陈列馆）08:30–18:00（17:00 停止入馆）；修复馆 09:00–17:00 | 原综合馆、青铜馆已停止对外开放
-    - 门票价格 | 普通票 72 元；学生票 36 元 | 试运行期间暂执行原票价，优惠详见预约系统
-    - 预约购票 | 须提前通过三星堆博物馆微信公众号或官网预约，按时段入馆 | 未授权任何第三方机构或个人售票与讲解票
-    - 客服咨询 | 0838-5533333（人工客服 08:30–17:00） | 新馆 2023-07-26 公告、07-27 试运行（省考古院口径 07-26 开放）
-    - 馆址位置 | 四川省广汉市三星堆博物馆新馆 | 建筑面积 5.44 万平方米，西南最大遗址类单体馆
-  - 官网入口条：三星堆博物馆官方网站 www.sxd.cn（点击访问实时开放公告与官方预约）
-  - 时效提醒：以上开放时间与票价源自 2023 年 7 月试运行公告，具体请以官网当日公布为准
-- **Closing impact**: 绑定收束——把全部时效核验与官方预约收束到 `https://www.sxd.cn/` 这一醒目触控入口，并显式声明「以官网当日公布为准」防止旧口径误导；构图为 Reference
-- **Visualization**: visit-info-table 采用 §VII 的 `table/record_table`，五项参观实务按「项目 / 官方口径 / 现场提醒」三列呈现；`Native-ready` visit-info-table=yes
-- **Hyperlinks**: 官网入口条「三星堆博物馆官方网站 www.sxd.cn」→ https://www.sxd.cn/ ；来源行「三星堆博物馆新馆试运行公告」→ https://www.guanghan.gov.cn/gk/zjah/ahll/1647848.htm ；底部「回首页」→ #slide-1；底部「文物目录」→ #slide-7；底部「速查表」→ #slide-15；底部「上一页」→ #slide-15
-- **Motion suggestion**: 参观实务表先稳步呈现，锻金官网入口条随后缩放聚焦并作克制高亮，时效提醒紧接落定
-- **Fact IDs**: F003, F005, F006, F007, F008, F009, F010, F011
-- **page_rhythm**: anchor
+- **Audience move**: 获取新馆开放时间、票价、预约方式与咨询电话，并一键直达官网及广汉市政府公告核实最新动态
+- **Relationships**: 六项参观实务对照表与两大官方权威直链、时效提示的配套行动导引关系
+- **Rhythm**: anchor
+- **Title**: 参观信息与官方服务指引
+- **Core message**: 2023 年 7 月新馆试运行公告口径参观实务一表查清，行前请以官网及官方公众号最新公告为准
+- **Native-ready**: p16-visitor-info-table=yes
+- **Hyperlinks**: 三星堆博物馆官网 → `https://www.sxd.cn/`；广汉市人民政府试运行公告 → `https://www.guanghan.gov.cn/gk/zjah/ahll/1647848.htm`；底栏「回首页」→ `#slide-1`、「上一页」→ `#slide-15`、「返回主菜单」→ `#slide-1`
+- **Content**: 原生 6×3 参观实务表完整列出新馆开放时间（08:30–18:00，17:00 停止入馆）、文物保护与修复馆时间（09:00–17:00）、门票价格（普通票 72 元、学生票 36 元）、预约通道（微信公众号及官网实名预约）、咨询服务电话（0838-5533333）与新馆建筑面积（约 5.44 万平方米）；右侧配置官网与广汉市政府试运行公告两枚高对比可点击直链卡，并附清晰时效提醒
 
-## X. Speaker Notes Requirements
+## Forbidden
 
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: 每页备注严格以该页最终 SVG 上真实存在的信息为准，不引入页外虚构事实；面向馆方工作人员培训与平板现场答疑，先交代该页想让观众带走的核心信息与读法，再点出观众最容易误解的问题及答疑口径；凡页面涉及口径冲突（如新馆开放日、大立人通高、金杖重量、新坑文物总量、纵目面具两耳间距）的，备注必须明确点出本页采用口径及另一权威口径；全篇用自然平实的中文连贯段落写成，不写列表、不写时长或讲稿口头语
-- **Total duration**: 不适用（自助触摸屏浏览无固定时长）；单页备注控制在 90–150 字
-- **Notes style**: 平实、解释性、博物馆专业答疑风格
-- **Presentation purpose**: 先让观众在十秒内看懂全馆展区结构与导航入口，再对每件重点文物交代年代、坑号、尺寸与考古看点，并辅以速查对比与参观实务交付
+- No AI-generated images or external unapproved image downloads (user)
+- No fictional artifact photographs or invented outlines where real photographs are unavailable (user)
+- No conflating the 2022-06 numbered artifact count (~13,000) with the 2023 cleared count (17,000+) (user)
+- No asserting that the Bronze Protruding-Eye Mask is included in the 3rd overseas-exhibition prohibition catalog (user)
