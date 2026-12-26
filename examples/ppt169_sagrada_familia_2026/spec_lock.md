@@ -7,84 +7,75 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 建筑、艺术设计与文化出版领域的专业读者、策展人及高品位大众观众
-- objective: 以博物馆建筑专著的叙事深度与实拍视觉呈现圣家族大教堂 1882–2026 百年演进、反重力几何原理、三大立面神学矩阵与 172.5 米世界最高主塔封顶里程碑，使读者透彻理解其结构革新与当代遗产
-- core_message: 历经 144 年五代接力，圣家族大教堂于 2026 年高迪逝世百年以 172.5 米主塔登顶世界最高教堂，以自然几何与跨代工艺成就活态城市石构奇迹
+- audience: 建筑设计研究者、文化专刊读者与高迪百年专题观众
+- objective: 以巴塞罗那建筑专刊质感完整呈现圣家堂 144 年五代接力、自然几何力学、仿生空间光影、三立面神学对话、18 座尖塔高程与 2026 百年封顶工程飞跃 / 理解高迪以重力与自然几何摆脱飞扶壁的石构算法，清晰把握 172.5 米主塔封顶里程碑、百年庆典与当代城市共生张力
+- core_message: 高迪以自然几何写下跨越世纪的开放算法：2026 年 172.5 米主塔加冕世界最高教堂，让「独创性，就是回归本源」化为活态圣殿
 - consumption_mode: balanced
 
+## project
+- outline_mode: planned
+- page_count: 10
+
 ## mode
-- mode: custom
-- mode_references: narrative, showcase
-- mode_behavior: 以博物馆建筑专著的叙事弧线串联百年历史、力学破题、空间与光影剧场、立面矩阵与尖塔登顶，并在封面、彩窗与终章以大尺幅实拍摄影与核心标高数字营造高张力展示节奏
+- mode: narrative
 
 ## visual_style
-- visual_style: custom
-- visual_style_references: editorial, photo-editorial
-- visual_style_behavior: 以加泰罗尼亚石灰岩羊皮纸浅底与深炭墨暗底画廊跨页交替定调，采用建筑制图 1 px 细线、非对称杂志分栏、衬线大标题配无衬线正文以及大尺幅实拍建筑摄影主导版面，克制运用彩窗琥珀金、地中海钴蓝与陶土红标记结构层级与语义对比
+- visual_style: photo-editorial
 
 ## colors
-- background: #F6F2EA
-- secondary_bg: #EDE6D8
-- primary: #1A1816
-- accent: #C87D28
-- secondary_accent: #28598A
-- tertiary_accent: #B84A39
-- body_text: #1A1816
-- secondary_text: #5A534A
-- divider: #D2C7B7
-- surface: #FAF7F2
-- scrim: #141210
+- bg: #F7F3EC
+- secondary_bg: #EDE6DA
+- primary: #14191F
+- accent: #9E3F1E
+- secondary_accent: #1D4E89
+- text: #1C2229
+- secondary_text: #4F565E
+- divider: #CFC6B8
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
-- title_family: SimSun, Cambria, serif
-- body_family: Microsoft YaHei, Arial, sans-serif
-- display_family: SimSun, Cambria, serif
-- kpi_family: SimSun, Cambria, serif
-- subtitle_family: SimSun, Cambria, serif
-- display: 64
-- kpi: 50
-- title: 40
-- subtitle: 28
-- lead: 26
-- body: 22
+- title_family: Cambria, Microsoft YaHei
+- body_family: Arial, Microsoft YaHei
+- body: 20
+- title: 38
+- subtitle: 24
 - annotation: 16
-- footnote: 14
+- font_family: Arial, Microsoft YaHei
 
 ## icons
 - library: tabler-outline
+- inventory: tabler-outline/building-church, tabler-outline/building-arch, tabler-outline/compass, tabler-outline/geometry, tabler-outline/ruler-2, tabler-outline/sun-high, tabler-outline/sun-low, tabler-outline/music, tabler-outline/star, tabler-outline/mountain, tabler-outline/crane, tabler-outline/cpu, tabler-outline/coin-euro, tabler-outline/calendar, tabler-outline/train, tabler-outline/users, tabler-outline/award, tabler-outline/quote
 - stroke_width: 1.5
-- inventory: tabler-outline/building-church, tabler-outline/compass, tabler-outline/ruler-measure, tabler-outline/columns, tabler-outline/geometry, tabler-outline/trees, tabler-outline/sun, tabler-outline/palette, tabler-outline/star, tabler-outline/mountain, tabler-outline/cpu, tabler-outline/calendar
 
 ## images
-- img_exterior: images/exterior_basilica.jpg | source=web | crop=adaptive
-- img_catenary: images/hanging_chain_model.jpg | source=web | crop=adaptive
-- img_interior: images/interior_forest_vaults.jpg | source=web | crop=adaptive
-- img_stained_glass: images/stained_glass_light.jpg | source=web | crop=adaptive
-- img_nativity: images/nativity_facade.jpg | source=web | crop=adaptive
-- img_passion: images/passion_facade.jpg | source=web | crop=adaptive
-- img_tower_spires: images/tower_spires_detail.jpg | source=web | crop=adaptive
+- image_01: images/exterior_basilica.jpg | source=user | crop=adaptive
+- image_02: images/hanging_chain_model.jpg | source=user | crop=adaptive
+- image_03: images/interior_forest_vaults.jpg | source=user | crop=adaptive
+- image_04: images/stained_glass_light.jpg | source=user | crop=adaptive
+- image_05: images/nativity_facade.jpg | source=user | crop=adaptive
+- image_06: images/passion_facade.jpg | source=user | crop=adaptive
+- image_07: images/tower_spires_detail.jpg | source=user | crop=adaptive
 
 ## page_rhythm
 - P01: anchor
 - P02: dense
 - P03: dense
-- P04: breathing
-- P05: anchor
+- P04: dense
+- P05: breathing
 - P06: dense
 - P07: dense
-- P08: breathing
+- P08: dense
 - P09: dense
 - P10: anchor
-
-## pptx_structure
-- mode: flat
 
 ## page_visualizations
 - P06: table/comparison_matrix
 - P07: chart/column_chart
 
+## pptx_structure
+- mode: flat
+
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- ZERO AI-generated images — all photography must be genuine open-license Wikimedia Commons architectural photographs (user)
+- No AI-generated or newly fetched images (user)
+- No high-risk missing-glyph symbols such as ↗ ↙ ▸ ➔ (user)
