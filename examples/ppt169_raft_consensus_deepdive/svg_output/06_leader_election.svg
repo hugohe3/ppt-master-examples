@@ -1,174 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei, Segoe UI">
   <defs>
-    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1D4ED8" />
     </marker>
-    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <polygon points="0,1 10,5 0,9" fill="#34D399"/>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0D9488" />
     </marker>
   </defs>
-
-  <!-- Blueprint Canvas -->
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
-  <path id="blueprint-grid" data-pptx-role="decoration"
-        d="M56 146 H852 M56 446 H852 M234 297 H702"
-        fill="none" stroke="#152538" stroke-width="1"/>
-  <line id="rpc-bus-rail" data-pptx-role="decoration" x1="238" y1="297" x2="696" y2="297"
-        stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6,4" stroke-opacity="0.55" marker-end="url(#arrowCyan)"/>
-
-  <!-- Header -->
-  <g id="header" data-pptx-bounds="56 30 792 96">
-    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700"
-          fill="#38BDF8" letter-spacing="1.5">§5.2 LEADER ELECTION · REQUESTVOTE RPC</text>
-    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
-          font-weight="700" fill="#E6EDF5">领导者选举：RequestVote 与随机超时破局</text>
-    <text x="56" y="118" font-size="16" fill="#94A3B8">每任期先到先得至多一票保唯一性；150–300 ms 随机选举超时快速打破选票瓜分。</text>
+  <rect width="1280" height="720" fill="#F8FAFC" />
+  <g id="blueprint-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
   </g>
-
-  <!-- Deterministic Morph Anchor: Continues from P05 -->
-  <g id="term-state-hud" data-pptx-bounds="872 36 352 78">
-    <rect x="872" y="36" width="352" height="78" rx="4" fill="#1B2433" stroke="#F59E0B" stroke-width="2"/>
-    <rect x="872" y="36" width="8" height="78" fill="#F59E0B"/>
-    <text x="896" y="64" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F59E0B">TERM 2  |  LEADER ELECTION</text>
-    <text x="896" y="96" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
-          font-weight="700" fill="#E6EDF5">Candidate (3/5 Votes)</text>
+  <g id="p06-header" data-pptx-bounds="55.25 26 1169.5 72.75">
+    <text x="56" y="38.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">PART 02 · §5.2 领导者选举</text>
+    <text x="56" y="76.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">领导者选举：RequestVote 与随机超时破局</text>
+    <line x1="56" y1="98" x2="1224" y2="98" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-opacity="1" />
   </g>
-
-  <!-- Election Timeout Alert Badge (Emphasis: teeter) -->
-  <g id="timeout-alert-badge" data-pptx-bounds="56 150 176 56">
-    <rect x="56" y="150" width="176" height="56" rx="4" fill="#2A2116" stroke="#F59E0B" stroke-width="1.8"/>
-    <use data-icon="tabler-outline/clock" x="68" y="166" width="22" height="22" fill="#F59E0B"/>
-    <text x="98" y="175" font-size="14" font-weight="700" fill="#F59E0B">选举超时触发</text>
-    <text x="98" y="196" font-family="Consolas, monospace" font-size="12" fill="#FDE68A">168 ms elapsed</text>
+  <g id="p06-election-race" data-pptx-bounds="55.3 114 724.36 535">
+    <text x="56" y="130.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">五节点并发选举实景（Term 1 → Term 2）</text>
+    <line x1="132" y1="168" x2="132" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="132" y="156.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">0 ms</text>
+    <line x1="296" y1="168" x2="296" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="296" y="156.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">168 ms (S1)</text>
+    <line x1="516" y1="168" x2="516" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="516" y="156.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">3/5 多数派</text>
+    <line x1="748" y1="168" x2="748" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="748" y="156.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">心跳稳态</text>
+    <line x1="516" y1="168" x2="516" y2="648" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="1" />
+    <rect x="56" y="184" width="62" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4" />
+    <text x="87" y="213.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">S1</text>
+    <text x="87" y="239.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Leader</text>
+    <rect x="56" y="276" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
+    <text x="87" y="305.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S2</text>
+    <text x="87" y="331.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">235ms</text>
+    <rect x="56" y="368" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
+    <text x="87" y="397.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S3</text>
+    <text x="87" y="423.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">从节点</text>
+    <rect x="56" y="460" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
+    <text x="87" y="489.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S4</text>
+    <text x="87" y="515.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">延迟</text>
+    <rect x="56" y="552" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
+    <text x="87" y="581.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S5</text>
+    <text x="87" y="607.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">284ms</text>
+    <rect x="132" y="184" width="156" height="74" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6" />
+    <text x="210" y="212.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#92400E">168 ms 率先超时</text>
+    <text x="210" y="237.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Term 1 → 2 · 自投</text>
+    <rect x="306" y="184" width="198" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8" />
+    <text x="405" y="212.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">并行发 RequestVote</text>
+    <text x="405" y="237.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F172A">收集 S1+S2+S3 选票</text>
+    <rect x="526" y="184" width="246" height="74" fill="#F0FDFA" stroke="#0D9488" stroke-width="2" />
+    <text x="649" y="213.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F766E">3/5 当选 Leader</text>
+    <text x="649" y="237.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F172A">立即广播空 AppendEntries</text>
+    <rect x="132" y="276" width="156" height="74" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="210" y="321.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">倒计时中 (235 ms)</text>
+    <rect x="306" y="276" width="198" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6" />
+    <text x="405" y="304.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">授票 S1（先到先得）</text>
+    <text x="405" y="329.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">落盘 votedFor = S1</text>
+    <rect x="526" y="276" width="246" height="74" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4" />
+    <text x="649" y="318.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F766E">收到心跳 · 重置选举计时器</text>
+    <rect x="132" y="368" width="156" height="74" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <text x="210" y="413.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">倒计时等待中</text>
+    <rect x="306" y="368" width="198" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6" />
+    <text x="405" y="396.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">授票 S1（达 3/5）</text>
+    <text x="405" y="421.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">校验日志新旧通过</text>
+    <rect x="526" y="368" width="246" height="74" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4" />
+    <text x="649" y="410.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F766E">收到心跳 · 确认 S1 主权</text>
+    <rect x="132" y="460" width="640" height="74" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 4" />
+    <text x="452" y="500.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">S4 网络高延迟：响应滞后，但 S1 达成 3/5 多数派后无须等待即刻当选</text>
+    <rect x="132" y="552" width="640" height="74" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 4" />
+    <text x="452" y="592.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">S5 超时较晚（284 ms）或暂时离线：少数派故障不影响集群快速选主</text>
+    <line x1="356" y1="258" x2="356" y2="274" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+    <line x1="456" y1="276" x2="456" y2="260" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-2)" />
+    <line x1="356" y1="350" x2="356" y2="366" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
   </g>
-
-  <!-- Candidate S1 Station -->
-  <g id="election-candidate" data-pptx-bounds="56 218 176 220">
-    <rect x="56" y="218" width="176" height="220" rx="4" fill="#142235" stroke="#F59E0B" stroke-width="2"/>
-    <rect x="56" y="218" width="176" height="32" fill="#2A2116"/>
-    <text x="144" y="239" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#F59E0B" text-anchor="middle">S1 · CANDIDATE</text>
-
-    <use data-icon="tabler-outline/server" x="122" y="264" width="44" height="44" fill="#F59E0B"/>
-    <text x="144" y="330" font-size="15" font-weight="700" fill="#E6EDF5" text-anchor="middle">Term 1 → Term 2</text>
-    <text x="72" y="358" font-size="14" fill="#CBD5E1">1. currentTerm++
-      <tspan x="72" dy="22">2. votedFor = S1</tspan>
-      <tspan x="72" dy="22">3. 并行广播拉票</tspan>
-      <tspan x="72" dy="22" fill="#34D399" font-weight="700">当前得票：1 / 5</tspan>
-    </text>
+  <line x1="796" y1="114" x2="796" y2="650" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p06-principles" data-pptx-bounds="821.4 116 403.2 534.6">
+    <use data-icon="chunk-filled/shield-check" x="822" y="118" size="22" fill="#0D9488" stroke-width="2" />
+    <text x="854" y="133" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">选举安全性机制</text>
+    <text x="840" y="171.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">每任期先到先得至多 1 票</text>
+    <text x="840" y="198.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="382">各节点回复投票前必将 votedFor 持久化落<tspan x="840" dy="26.1" data-paragraph-join-space="0">盘，确保同一任期绝不重复授票。</tspan></text>
+    <rect x="822" y="156" width="4" height="70.8" fill="#0D9488" stroke="none" />
+    <text x="840" y="264.6" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">多数派交集锁死唯一主</text>
+    <text x="840" y="292.2" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="382">任意两个过半多数派必存在至少 1 个公共节<tspan x="840" dy="26.1" data-paragraph-join-space="0">点，从数学上杜绝同任期出现双主。</tspan></text>
+    <rect x="822" y="249.3" width="4" height="70.8" fill="#1D4ED8" stroke="none" />
+    <line x1="822" y1="346.6" x2="1224" y2="346.6" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <use data-icon="chunk-filled/alarm-clock" x="822" y="364.6" size="22" fill="#D97706" stroke-width="2" />
+    <text x="854" y="379.6" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">为何放弃固定排名改用随机化？</text>
+    <text x="822" y="415.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A" data-pptx-reflow-width="402">作者曾尝试为候选人设定固定优先级排名，<tspan x="822" dy="27" data-paragraph-join-space="0">却持续暴露出难以穷尽的微妙可用性死角；</tspan><tspan x="822" dy="27" data-paragraph-join-space="0">最终改用 150–300 ms 随机选举超时，</tspan><tspan x="822" dy="27" data-paragraph-join-space="0">以极简机制迅速打破对称选票瓜分。</tspan></text>
+    <rect x="822" y="560" width="402" height="90" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2" />
+    <rect x="822" y="560" width="5" height="90" fill="#0D9488" stroke="none" />
+    <text x="840" y="589.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E" data-pptx-reflow-width="372">当选后立刻广播空 AppendEntries 心跳，<tspan x="840" dy="25.56" data-paragraph-join-space="0">重置全员超时计时器并阻止新一轮并</tspan><tspan x="840" dy="25.56" data-paragraph-join-space="0">发拉票。</tspan></text>
   </g>
-
-  <!-- Top Corridor Header Label (Sits cleanly ABOVE the path_right sweep corridor y=278..316!) -->
-  <g id="rpc-lane-label" data-pptx-bounds="254 150 434 106">
-    <rect x="254" y="150" width="434" height="106" rx="4" fill="#101C2C" stroke="#1F354D" stroke-width="1"/>
-    <text x="274" y="176" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">PARALLEL RPC BROADCAST CORRIDOR</text>
-    <text x="274" y="204" font-size="15" fill="#CBD5E1">S1 向其余 4 节点并行发送 RequestVote RPC，携带
-      <tspan x="274" dy="24"><tspan fill="#38BDF8" font-weight="700">term=2, candidateId=S1, lastLogIndex/Term</tspan>。</tspan>
-    </text>
-  </g>
-
-  <!-- Safe Moving RPC Packet: path_right (dx = +320px -> sweeps [242..690] x [278..316], ZERO text collision, OOB=False) -->
-  <g id="rpc-vote-pkt" data-pptx-bounds="242 278 128 38">
-    <rect x="242" y="278" width="128" height="38" rx="4" fill="#0F2D42" stroke="#38BDF8" stroke-width="2"/>
-    <text x="306" y="302" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8" text-anchor="middle">RequestVote(T2)</text>
-  </g>
-
-  <!-- Quorum Elected Result Badge (Sits cleanly BELOW the path_right sweep corridor!) -->
-  <g id="quorum-elected-badge" data-pptx-bounds="254 344 434 94">
-    <rect x="254" y="344" width="434" height="94" rx="4" fill="#112A2A" stroke="#34D399" stroke-width="1.8"/>
-    <use data-icon="tabler-outline/crown" x="274" y="362" width="28" height="28" fill="#34D399"/>
-    <text x="312" y="378" font-size="18" font-weight="700" fill="#34D399">达成 3/5 多数派 → S1 当选 Leader</text>
-    <text x="312" y="406" font-size="14" fill="#CBD5E1">收集 S1(自票) + S2 + S3 即刻确立任期 2 权威，
-      <tspan x="312" dy="20">立即广播空 AppendEntries 心跳抑制其他节点超时。</tspan>
-    </text>
-  </g>
-
-  <!-- Follower Quorum Column (Starts at x=706, safely past rpc-vote-pkt landing x=690!) -->
-  <g id="election-followers" data-pptx-bounds="706 150 146 288">
-    <rect x="706" y="150" width="146" height="62" rx="4" fill="#122C2D" stroke="#34D399" stroke-width="1.5"/>
-    <text x="720" y="176" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#E6EDF5">S2 · Follower</text>
-    <text x="720" y="198" font-size="13" font-weight="700" fill="#34D399">√ 授票 (2/5)</text>
-
-    <rect x="706" y="224" width="146" height="62" rx="4" fill="#122C2D" stroke="#34D399" stroke-width="1.5"/>
-    <text x="720" y="250" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#E6EDF5">S3 · Follower</text>
-    <text x="720" y="272" font-size="13" font-weight="700" fill="#34D399">√ 授票 (3/5)</text>
-
-    <rect x="706" y="298" width="146" height="62" rx="4" fill="#142235" stroke="#475569" stroke-width="1.2"/>
-    <text x="720" y="324" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#94A3B8">S4 · Follower</text>
-    <text x="720" y="346" font-size="13" fill="#94A3B8">网络延迟 (无需等)</text>
-
-    <rect x="706" y="372" width="146" height="66" rx="4" fill="#1F1A24" stroke="#F87171" stroke-width="1.2" stroke-dasharray="4,3"/>
-    <text x="720" y="398" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#CBD5E1">S5 · Follower</text>
-    <text x="720" y="420" font-size="13" fill="#F87171">× 已投票/离线</text>
-  </g>
-
-  <!-- Lower Left: Randomized Timeout & Split-Vote Resolution -->
-  <g id="split-vote-panel" data-pptx-bounds="56 456 796 196">
-    <rect x="56" y="456" width="796" height="196" rx="4" fill="#111E30" stroke="#1F354D" stroke-width="1"/>
-    <rect x="56" y="456" width="796" height="3" fill="#38BDF8"/>
-    <text x="76" y="480" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">RANDOMIZED ELECTION TIMEOUT (150–300 MS) · SPLIT-VOTE RESOLUTION</text>
-
-    <!-- 3 Staggered Timeout Bars -->
-    <g id="timeout-bars">
-      <text x="76" y="514" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">S1 (168ms)</text>
-      <rect x="174" y="500" width="236" height="19" rx="2" fill="#38BDF8"/>
-      <text x="422" y="514" font-size="13" font-weight="700" fill="#34D399">率先超时并胜选，心跳重置其余节点计时器</text>
-
-      <text x="76" y="542" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">S2 (235ms)</text>
-      <rect x="174" y="528" width="330" height="19" rx="2" fill="#1E3550" stroke="#475569" stroke-width="1"/>
-      <text x="516" y="542" font-size="13" fill="#94A3B8">尚未超时即收到 S1 拉票/心跳 → 保持 Follower</text>
-
-      <text x="76" y="570" font-family="Consolas, monospace" font-size="13" fill="#94A3B8">S5 (284ms)</text>
-      <rect x="174" y="556" width="398" height="19" rx="2" fill="#1E3550" stroke="#475569" stroke-width="1"/>
-      <text x="584" y="570" font-size="13" fill="#94A3B8">远离竞争窗口</text>
-    </g>
-
-    <line x1="76" y1="586" x2="832" y2="586" stroke="#1F354D" stroke-width="1"/>
-    <text x="76" y="610" font-size="14" fill="#CBD5E1"><tspan fill="#F59E0B" font-weight="700">设计取舍 (§5.2)</tspan>：作者曾尝试为候选人分配固定排名，但高排名节点宕机时低排名重试不断
-      <tspan x="76" dy="22">引入微妙的可用性边界；最终改用随机选举超时，机制极简且故障恢复收敛极快。</tspan>
-    </text>
-  </g>
-
-  <!-- Right Column: Three Election Rules -->
-  <g id="election-rules" data-pptx-bounds="872 150 352 502">
-    <rect x="872" y="150" width="352" height="502" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <text x="894" y="180" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">ELECTION MECHANICS (§5.2)</text>
-
-    <!-- Rule 1 -->
-    <use data-icon="tabler-outline/shield-check" x="894" y="200" width="22" height="22" fill="#34D399"/>
-    <text x="924" y="217" font-size="17" font-weight="700" fill="#E6EDF5">01 · 选举安全性保证</text>
-    <text x="894" y="246" font-size="15" fill="#CBD5E1">每个节点同一任期先到先得最多投出
-      <tspan x="894" dy="24">1 票（落盘 votedFor）。任意两个多</tspan>
-      <tspan x="894" dy="24">数派必有交集，同一任期绝不会选出</tspan>
-      <tspan x="894" dy="24">两位 Leader。</tspan>
-    </text>
-
-    <line x1="894" y1="336" x2="1202" y2="336" stroke="#1F354D" stroke-width="1"/>
-
-    <!-- Rule 2 -->
-    <use data-icon="tabler-outline/git-branch" x="894" y="354" width="22" height="22" fill="#F59E0B"/>
-    <text x="924" y="371" font-size="17" font-weight="700" fill="#E6EDF5">02 · 候选人的三种结局</text>
-    <text x="894" y="400" font-size="15" fill="#CBD5E1">① 获全集群过半选票 → 当选 Leader；
-      <tspan x="894" dy="24">② 收到 term ≥ currentTerm 新主心跳</tspan>
-      <tspan x="894" dy="24">   → 承认合法并退回 Follower；</tspan>
-      <tspan x="894" dy="24">③ 选票瓜分超时 → 重抽随机值重选。</tspan>
-    </text>
-
-    <line x1="894" y1="494" x2="1202" y2="494" stroke="#1F354D" stroke-width="1"/>
-
-    <!-- Rule 3 -->
-    <use data-icon="tabler-outline/bolt" x="894" y="512" width="22" height="22" fill="#38BDF8"/>
-    <text x="924" y="529" font-size="17" font-weight="700" fill="#E6EDF5">03 · 周期心跳确立权威</text>
-    <text x="894" y="558" font-size="15" fill="#CBD5E1">胜选后立刻向全员发送空 Append-
-      <tspan x="894" dy="24">Entries RPC，并在空闲期按心跳周期</tspan>
-      <tspan x="894" dy="24">持续广播，重置所有 Follower 超时。</tspan>
-    </text>
-  </g>
-
-  <!-- Footer -->
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
-    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
-    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §5.2 Leader Election · Election Safety Property</text>
-    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 06</text>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 25.3">
+    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="56" y="695.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Raft 共识算法深度解析 · USENIX ATC'14 | §5.2 领导者选举与随机超时破局</text>
+    <text x="1224" y="695.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#1E40AF">06 / 14</text>
   </g>
 </svg>

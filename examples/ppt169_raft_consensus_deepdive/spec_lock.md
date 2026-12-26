@@ -2,76 +2,61 @@
 # Execution Lock
 
 ## canvas
-- format: PPT 16:9
 - viewBox: 0 0 1280 720
+- format: PPT 16:9
 
 ## communication
 - primary_language: zh-CN
-- audience: 分布式系统工程师、后端架构师及计算机科学高年级本科生/研究生
-- objective: 以斯坦福扩展版论文为基准系统拆解 Raft 的可理解性设计、核心共识机制、工程扩展与实证评估，使听众能独立推演三态机、随机超时选主、Figure 8 安全性边界与工程落地细节。
-- core_message: Raft 通过强领导者单向日志流与正交问题分解，在不牺牲安全性与效率前提下把分布式共识压缩为可直觉推理、可工程落地的清晰协议。
-- consumption_mode: text
+- audience: Distributed systems engineers, computer science graduate students, and technical architects studying Raft
+- objective: Explain the Raft consensus algorithm (USENIX ATC'14 §1–§11) systematically with engineering rigor, native tables/charts/equations, and interactive safety proofs / Understand why Raft decomposes Paxos into leader election, log replication, and safety, verify core invariants and Fig. 8/Fig. 10 failure traps, and apply production extensions and timing parameters
+- core_message: Understandability is a first-class systems goal: strong leadership, orthogonal decomposition, and state-space reduction deliver Paxos-equivalent safety in a directly implementable protocol
+- consumption_mode: balanced
+
+## project
+- outline_mode: planned
+- page_count: 14
 
 ## mode
-- mode: custom
-- mode_references: instructional
-- mode_behavior: Decompose the Stanford Raft paper into an ordered engineering progression from RSM & Paxos flaws through methodology, Figure 2 specification, core consensus mechanics, production extensions, and empirical proof, signposting each step clearly.
+- mode: instructional
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: blueprint
-- visual_style_behavior: Cool slate-indigo distributed-systems engineering paper aesthetic using thin architectural hairlines, crisp zero-to-slight corner geometry, subtle blueprint grid cues, ASCII-only monospace kickers, transparent isometric 3D specimens, and varied per-slide technical macro layouts.
+- visual_style_behavior: Academic distributed-systems engineering blueprint marrying deep navy bookend cover/closing canvases (`#0B192C` / `#0F223D`) with crisp pale-blueprint and paper-white inner slides (`#F8FAFC` / `#FFFFFF`), sharp Swiss-grid alignment, single-weight schematic rules, clean monospace protocol identifiers, generous negative space, and transparent 3D isometric assets floating cleanly without dark backing boxes or nested card bloat.
+- visual_style_references: blueprint, swiss-minimal
 
 ## colors
-- background: #0D1623
-- secondary_bg: #142235
-- primary: #38BDF8
-- accent: #F59E0B
-- secondary_accent: #34D399
-- danger: #F87171
-- body_text: #E6EDF5
-- secondary_text: #94A3B8
-- divider: #1F354D
-- grid: #152538
+- bg: #F8FAFC
+- secondary_bg: #0B192C
+- primary: #1D4ED8
+- accent: #0D9488
+- secondary_accent: #D97706
+- text: #0F172A
+- secondary_text: #475569
+- divider: #CBD5E1
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
-- title_family: Microsoft YaHei, Trebuchet MS, sans-serif
-- body_family: Microsoft YaHei, Arial, sans-serif
-- display_family: Microsoft YaHei, Trebuchet MS, sans-serif
-- code_family: Consolas, monospace
+- title_family: Microsoft YaHei, Segoe UI
+- body_family: Microsoft YaHei, Segoe UI
+- code_family: Consolas, Microsoft YaHei
 - body: 18
-- title: 34
-- subtitle: 22
-- lead: 20
-- annotation: 14
-- footnote: 13
-- display: 52
-
-## icons
-- library: tabler-outline
-- stroke_width: 2
-- inventory: tabler-outline/server, tabler-outline/crown, tabler-outline/clock, tabler-outline/shield-check, tabler-outline/git-branch, tabler-outline/git-merge, tabler-outline/database, tabler-outline/bolt, tabler-outline/alert-triangle, tabler-outline/circle-check, tabler-outline/send, tabler-outline/refresh, tabler-outline/stack-2, tabler-outline/users, tabler-outline/terminal-2, tabler-outline/camera, tabler-outline/chart-bar, tabler-outline/lock
+- title: 36
+- subtitle: 20
+- annotation: 15
+- font_family: Microsoft YaHei, Segoe UI
 
 ## images
-- p01: images/cover_iso_fit.jpg | source=user | crop=adaptive
-- p02: images/iso_rack_fit.png | source=user | crop=no-crop
-- p07: images/iso_logstack_fit.png | source=user | crop=no-crop
-- p08: images/iso_shield_fit.png | source=user | crop=no-crop
-- p11: images/iso_snapshot_fit.png | source=user | crop=no-crop
-
-## page_visualizations
-- P04: table/record_table
-- P09: table/record_table
-- P12: chart/grouped_bar_chart
-- P13: chart/line_chart
+- image_01: images/cover_iso_fit.jpg | source=user | crop=adaptive
+- image_02: images/iso_rack_fit.png | source=user | crop=no-crop
+- image_03: images/iso_logstack_fit.png | source=user | crop=no-crop
+- image_04: images/iso_shield_fit.png | source=user | crop=no-crop
+- image_05: images/iso_snapshot_fit.png | source=user | crop=no-crop
 
 ## page_rhythm
 - P01: anchor
 - P02: dense
 - P03: breathing
 - P04: dense
-- P05: dense
+- P05: breathing
 - P06: dense
 - P07: dense
 - P08: dense
@@ -88,6 +73,6 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- NEVER nest `<tspan>` inside a `<text>` that has (or inherits) `text-anchor="end"` or `text-anchor="middle"` (user)
-- NEVER put Chinese/full-width characters inside `Consolas, monospace` (user)
-- NEVER use tofu-prone Unicode symbols (`▾`, `▸`, `▪`) (user)
+- Do not generate or fetch any new external images; reuse only the 5 pre-staged isometric assets (user)
+- Do not place dark backdrop boxes behind transparent RGBA isometric slices (user)
+- Do not use tiny 10pt body text or high-risk missing-glyph Unicode symbols such as ↗ ↘ ▸ ➔ (user)

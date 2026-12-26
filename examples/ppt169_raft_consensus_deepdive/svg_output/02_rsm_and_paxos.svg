@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei, Segoe UI">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1D4ED8" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FAFC" />
+  <g id="blueprint-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+  </g>
+  <g id="p02-header" data-pptx-bounds="55.25 26 1169.5 72.75">
+    <text x="56" y="38.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">PART 01 · §2–§3 起点与痛点</text>
+    <text x="56" y="76.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">复制状态机（§2）与 Paxos 的双重工程困境（§3）</text>
+    <line x1="56" y1="98" x2="1224" y2="98" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-opacity="1" />
+  </g>
+  <g id="p02-rsm-flow" data-pptx-bounds="55.1 112 919.8 154.4">
+    <text x="56" y="126.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">Figure 1 · 复制状态机（RSM）标准执行链路</text>
+    <rect x="56" y="144" width="204" height="88" fill="#F1F5F9" stroke="#475569" stroke-width="1.8" id="rsm-client" />
+    <rect x="56" y="144" width="204" height="4" fill="#475569" stroke="none" />
+    <text x="68" y="175.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">Client 客户端</text>
+    <text x="68" y="204.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">提交确定性写指令</text>
+    <rect x="294" y="144" width="204" height="88" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8" id="rsm-consensus" />
+    <rect x="294" y="144" width="204" height="4" fill="#1D4ED8" stroke="none" />
+    <text x="306" y="175.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">共识模块</text>
+    <text x="306" y="204.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">协调多机日志同序</text>
+    <g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="260 188 34 0" data-pptx-start-shape-id="rsm-client" data-pptx-start-site="3" data-pptx-end-shape-id="rsm-consensus" data-pptx-end-site="1" fill="none" stroke="#1D4ED8" stroke-width="2.2">
+      <path d="M 260 188 L 294 188" marker-end="url(#marker-1)" />
+    </g>
+    <rect x="532" y="144" width="204" height="88" fill="#EFF6FF" stroke="#1E40AF" stroke-width="1.8" id="rsm-log" />
+    <rect x="532" y="144" width="204" height="4" fill="#1E40AF" stroke="none" />
+    <text x="544" y="175.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">复制日志 Log</text>
+    <text x="544" y="204.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">持久化有序指令列</text>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="498 188 34 0" data-pptx-start-shape-id="rsm-consensus" data-pptx-start-site="3" data-pptx-end-shape-id="rsm-log" data-pptx-end-site="1" fill="none" stroke="#1D4ED8" stroke-width="2.2">
+      <path d="M 498 188 L 532 188" marker-end="url(#marker-1)" />
+    </g>
+    <rect x="770" y="144" width="204" height="88" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8" id="rsm-sm" />
+    <rect x="770" y="144" width="204" height="4" fill="#0D9488" stroke="none" />
+    <text x="782" y="175.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">确定性状态机</text>
+    <text x="782" y="204.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">按序执行输出同果</text>
+    <g id="connector-3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="736 188 34 0" data-pptx-start-shape-id="rsm-log" data-pptx-start-site="3" data-pptx-end-shape-id="rsm-sm" data-pptx-end-site="1" fill="none" stroke="#1D4ED8" stroke-width="2.2">
+      <path d="M 736 188 L 770 188" marker-end="url(#marker-1)" />
+    </g>
+    <use data-icon="chunk-filled/server" x="56" y="248" size="18" fill="#1D4ED8" stroke-width="2" />
+    <text x="82" y="260.45" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">工业代表系统：Google Chubby · Apache ZooKeeper · GFS / HDFS 元数据服务</text>
+  </g>
+  <g id="p02-iso-rack" data-pptx-bounds="1002 108 222 185">
+    <image href="../images/iso_rack_fit.png" x="1002" y="108" width="222" height="185" preserveAspectRatio="xMidYMid meet" />
+  </g>
+  <line x1="56" y1="294" x2="1224" y2="294" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p02-properties" data-pptx-bounds="56 314 461.76 342.04">
+    <use data-icon="chunk-filled/shield-check" x="56" y="316" size="22" fill="#0D9488" stroke-width="2" />
+    <text x="86" y="331" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">实用共识的四项核心性质（§2）</text>
+    <text x="56" y="371.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">01</text>
+    <text x="98" y="371.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">非拜占庭安全</text>
+    <text x="98" y="396.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">网络延迟、分区、丢包或乱序下绝不返回错误结果</text>
+    <text x="56" y="447.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">02</text>
+    <text x="98" y="447.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">过半多数派高可用</text>
+    <text x="98" y="472.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">只要集群多数派存活并彼此互通即可持续对外服务</text>
+    <text x="56" y="523.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">03</text>
+    <text x="98" y="523.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">零物理时钟依赖</text>
+    <text x="98" y="548.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="436">安全性完全不依赖时钟同步，极端延迟仅影响<tspan x="98" dy="24.84" data-paragraph-join-space="0">可用性</tspan></text>
+    <text x="56" y="599.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">04</text>
+    <text x="98" y="599.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">单轮多数派提交</text>
+    <text x="98" y="624.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="436">常规路径仅需一轮多数派 RPC 即提交，<tspan x="98" dy="24.84" data-paragraph-join-space="0">慢节点不拖累</tspan></text>
+  </g>
+  <line x1="556" y1="312" x2="556" y2="654" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-2" data-pptx-role="decoration" />
+  <g id="p02-paxos-dilemma" data-pptx-bounds="583.5 314 641 346.5">
+    <use data-icon="chunk-filled/triangle-exclamation" x="584" y="316" size="22" fill="#DC2626" stroke-width="2" />
+    <text x="614" y="331" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">Paxos 的双重结构性困境（§3）</text>
+    <text x="602" y="367.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#B91C1C">困境 1 · 极度晦涩难以分解</text>
+    <text x="602" y="392.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A" data-pptx-reflow-width="620">以 Single-Decree 为底座，两阶段紧耦合缺乏直觉拆解；<tspan x="602" dy="25.2" data-paragraph-join-space="0">叠加 Multi-Paxos 后复杂度陡增（NSDI 2012 调研资深研究者吃力，</tspan><tspan x="602" dy="25.2" data-paragraph-join-space="0">作者耗时近一年吃透）。</tspan></text>
+    <rect x="584" y="352" width="4" height="93.1" fill="#DC2626" stroke="none" />
+    <text x="602" y="478.9" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#B91C1C">困境 2 · 对称架构与日志工程失配</text>
+    <text x="602" y="504.5" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A" data-pptx-reflow-width="620">Lamport 仅勾勒 Multi-Paxos 思路缺失工程细节；对称 P2P 模型与顺序<tspan x="602" dy="25.2" data-paragraph-join-space="0">追加日志相悖，落地大幅重构导致代码偏离原始证明。</tspan></text>
+    <rect x="584" y="463.6" width="4" height="67.9" fill="#DC2626" stroke="none" />
+    <rect x="584" y="550" width="640" height="110" fill="#FEF2F2" stroke="#FECACA" stroke-width="1" />
+    <rect x="584" y="550" width="5" height="110" fill="#1E40AF" stroke="none" />
+    <text x="604" y="572.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF" data-pptx-reflow-width="608">“Paxos 算法描述与真实世界系统需求间存在巨大鸿沟……最终落地的系统<tspan x="604" dy="22.95" data-paragraph-join-space="0">将建立在未经证明的协议之上。”</tspan></text>
+    <text x="1210" y="648.75" font-size="15" text-anchor="end" font-weight="normal" font-style="normal" fill="#475569">— Google Chubby 团队（论文 §3 文献 [4]）</text>
+  </g>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 25.3">
+    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="56" y="695.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Raft 共识算法深度解析 · USENIX ATC'14 | §2 复制状态机与 §3 Paxos 困境</text>
+    <text x="1224" y="695.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#1E40AF">02 / 14</text>
+  </g>
+</svg>

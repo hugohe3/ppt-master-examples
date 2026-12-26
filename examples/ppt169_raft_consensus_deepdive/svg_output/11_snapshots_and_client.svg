@@ -1,130 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei, Segoe UI">
   <defs>
-    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0D9488" />
     </marker>
   </defs>
-
-  <!-- Blueprint Canvas -->
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
-
-  <!-- Header -->
-  <g id="header" data-pptx-bounds="56 30 1168 96">
-    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700"
-          fill="#38BDF8" letter-spacing="1.5">§7 LOG COMPACTION &amp; §8 CLIENT INTERACTION</text>
-    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
-          font-weight="700" fill="#E6EDF5">工程落地 (二)：日志快照与线性一致客户端</text>
-    <text x="56" y="118" font-size="16" fill="#94A3B8">各节点独立写时复制快照控制日志体积；客户端借唯一序列号去重与心跳确认实现严格线性一致。</text>
+  <rect width="1280" height="720" fill="#F8FAFC" />
+  <g id="blueprint-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
   </g>
-
-  <!-- Left Upper: Figure 12 Log Compaction Schematic + Isometric Snapshot Cube -->
-  <g id="snapshot-compaction" data-pptx-bounds="56 144 648 318">
-    <rect x="56" y="144" width="648" height="318" rx="4" fill="#101C2C" stroke="#1F354D" stroke-width="1"/>
-    <rect x="56" y="144" width="648" height="3" fill="#38BDF8"/>
-    <text x="76" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">FIGURE 12 · SNAPSHOTTING COMMITTED LOG PREFIX</text>
-
-    <!-- Before Compaction Row -->
-    <text x="76" y="198" font-size="13" fill="#94A3B8">压缩前：已提交日志 1–5 不断累积占用磁盘与重启回放时间</text>
-    <g font-family="Consolas, monospace" font-size="11" text-anchor="middle">
-      <rect x="76" y="210" width="56" height="40" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/><text x="104" y="226" fill="#34D399">1</text><text x="104" y="242" fill="#E6EDF5">x←3</text>
-      <rect x="136" y="210" width="56" height="40" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/><text x="164" y="226" fill="#34D399">2</text><text x="164" y="242" fill="#E6EDF5">y←1</text>
-      <rect x="196" y="210" width="56" height="40" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/><text x="224" y="226" fill="#34D399">3</text><text x="224" y="242" fill="#E6EDF5">x←0</text>
-      <rect x="256" y="210" width="56" height="40" rx="2" fill="#2A2416" stroke="#F59E0B" stroke-width="1"/><text x="284" y="226" fill="#F59E0B">4</text><text x="284" y="242" fill="#E6EDF5">y←9</text>
-      <rect x="316" y="210" width="56" height="40" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/><text x="344" y="226" fill="#38BDF8">5</text><text x="344" y="242" fill="#E6EDF5">x←0</text>
-      <rect x="382" y="210" width="56" height="40" rx="2" fill="#142235" stroke="#475569" stroke-width="1"/><text x="410" y="226" fill="#94A3B8">6</text><text x="410" y="242" fill="#CBD5E1">y←7</text>
-      <rect x="442" y="210" width="56" height="40" rx="2" fill="#142235" stroke="#475569" stroke-width="1"/><text x="470" y="226" fill="#94A3B8">7</text><text x="470" y="242" fill="#CBD5E1">x←5</text>
-    </g>
-
-    <!-- Down Arrow Showing Compaction -->
-    <line x1="224" y1="258" x2="224" y2="306" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowCyan)"/>
-    <text x="238" y="288" font-size="13" font-weight="700" fill="#38BDF8">状态机落盘快照 → 截断索引 1–5</text>
-
-    <!-- After Compaction: Snapshot Block + Retained Tail -->
-    <rect x="76" y="316" width="296" height="122" rx="4" fill="#122C3B" stroke="#38BDF8" stroke-width="1.8"/>
-    <text x="92" y="340" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">SNAPSHOT FILE (ON DISK)</text>
-    <text x="92" y="368" font-size="14" font-weight="700" fill="#E6EDF5">状态机当前状态：x = 0, y = 9</text>
-    <text x="92" y="394" font-family="Consolas, monospace" font-size="12" fill="#34D399">lastIncludedIndex = 5
-      <tspan x="92" dy="20">lastIncludedTerm  = 3</tspan>
-    </text>
-    <text x="92" y="432" font-size="12" fill="#94A3B8">+ 最新集群成员配置 (支持 §6)</text>
-
-    <!-- Retained Log Tail 6, 7 -->
-    <g font-family="Consolas, monospace" font-size="11" text-anchor="middle">
-      <rect x="382" y="346" width="56" height="48" rx="2" fill="#142235" stroke="#38BDF8" stroke-width="1.2"/><text x="410" y="366" fill="#38BDF8">6</text><text x="410" y="384" fill="#E6EDF5">y←7</text>
-      <rect x="442" y="346" width="56" height="48" rx="2" fill="#142235" stroke="#38BDF8" stroke-width="1.2"/><text x="470" y="366" fill="#38BDF8">7</text><text x="470" y="384" fill="#E6EDF5">x←5</text>
-    </g>
-    <text x="440" y="418" font-size="12" fill="#94A3B8" text-anchor="middle">保留后续增量日志</text>
-
-    <!-- Isometric Snapshot Cube Specimen (356x460 ratio 0.77 -> 150x194) -->
-    <image href="../images/iso_snapshot_fit.png" x="530" y="218" width="150" height="194" preserveAspectRatio="xMidYMid meet"/>
-    <text x="605" y="436" font-family="Consolas, monospace" font-size="11" fill="#94A3B8" text-anchor="middle">CoW Snapshot</text>
+  <g id="p11-header" data-pptx-bounds="55.25 24 1169.5 70.75">
+    <text x="56" y="36.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">PART 03 · §7–§8 · FIGURE 12–13 生产闭环</text>
+    <text x="56" y="74.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">日志快照压缩（§7）与线性一致客户端交互（§8）</text>
+    <line x1="56" y1="94" x2="1224" y2="94" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-opacity="1" />
   </g>
-
-  <!-- Left Lower: Two Snapshot Engineering Principles -->
-  <g id="snapshot-engineering" data-pptx-bounds="56 476 648 176">
-    <rect x="56" y="476" width="314" height="176" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <use data-icon="tabler-outline/camera" x="74" y="492" width="22" height="22" fill="#34D399"/>
-    <text x="104" y="509" font-size="16" font-weight="700" fill="#E6EDF5">独立快照 + CoW 无阻塞</text>
-    <text x="74" y="538" font-size="14" fill="#CBD5E1">各节点达日志字节阈值即独立落盘，
-      <tspan x="74" dy="22">免去 Leader 全网发送快照的带宽浪</tspan>
-      <tspan x="74" dy="22">费；借助 Linux <tspan fill="#34D399" font-weight="700">fork() 写时复制</tspan>在</tspan>
-      <tspan x="74" dy="22">后台写盘，不阻塞前台读写请求。</tspan>
-    </text>
-
-    <rect x="390" y="476" width="314" height="176" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <use data-icon="tabler-outline/send" x="408" y="492" width="22" height="22" fill="#38BDF8"/>
-    <text x="438" y="509" font-size="16" font-weight="700" fill="#E6EDF5">InstallSnapshot 分块追赶</text>
-    <text x="408" y="538" font-size="14" fill="#CBD5E1">仅当 Leader 已截断极慢或新加入节
-      <tspan x="408" dy="22">点所需日志时触发 (Fig. 13)；按序</tspan>
-      <tspan x="408" dy="22">分块发送快照，每块同时作为活性信</tspan>
-      <tspan x="408" dy="22">号重置 Follower 选举计时器。</tspan>
-    </text>
+  <g id="p11-snapshot-diagram" data-pptx-bounds="55.1 112 405.62 236.75">
+    <use data-icon="chunk-filled/database" x="56" y="114" size="22" fill="#0D9488" stroke-width="2" />
+    <text x="86" y="129" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">各节点独立 CoW 快照（§7 · Fig. 12）</text>
+    <rect x="56" y="154" width="348" height="122" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8" />
+    <rect x="56" y="154" width="6" height="122" fill="#0D9488" stroke="none" />
+    <text x="74" y="181.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">本地快照文件（Snapshot）</text>
+    <text x="74" y="207.2" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A">lastIncludedIndex=5, Term=3</text>
+    <text x="74" y="232.4" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">最新成员配置（§6）</text>
+    <text x="74" y="257.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">状态机状态：x = 0, y = 7</text>
+    <rect x="56" y="294" width="134" height="54" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="4 4" />
+    <text x="123" y="327" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">1–5 截断释放</text>
+    <rect x="206" y="294" width="98" height="54" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="255" y="317.475" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">6 · T3<tspan x="255" dy="18.3" data-paragraph-soft-break="0" data-paragraph-line-break="1">y←7</tspan></text>
+    <rect x="304" y="294" width="100" height="54" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="354" y="317.475" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">7 · T3<tspan x="354" dy="18.3" data-paragraph-soft-break="0" data-paragraph-line-break="1">x←5</tspan></text>
+    <line x1="190" y1="321" x2="204" y2="321" fill="none" stroke="#0D9488" stroke-width="2" stroke-opacity="1" marker-end="url(#marker-1)" />
   </g>
-
-  <!-- Right Column: §8 Client Interaction (3 Stacked Safeguards) -->
-  <g id="client-routing" data-pptx-bounds="728 144 496 152">
-    <rect x="728" y="144" width="496" height="152" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <rect x="728" y="144" width="4" height="152" fill="#38BDF8"/>
-    <use data-icon="tabler-outline/server" x="748" y="160" width="22" height="22" fill="#38BDF8"/>
-    <text x="778" y="177" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">§8.1 LEADER DISCOVERY &amp; REDIRECTION</text>
-    <text x="748" y="206" font-size="18" font-weight="700" fill="#E6EDF5">01 · 客户端路由与主节点重定向</text>
-    <text x="748" y="234" font-size="14" fill="#CBD5E1">客户端启动随机连接集群任一节点；若命中 Follower，该节点
-      <tspan x="748" dy="22">拒绝请求并返回 AppendEntries 中记录的最近 <tspan fill="#38BDF8" font-weight="700">leaderId</tspan> 地址。</tspan>
-      <tspan x="748" dy="22">若 Leader 宕机导致请求超时，客户端重新随机探测新主。</tspan>
-    </text>
+  <g id="p11-iso-snapshot" data-pptx-bounds="422 152 158 204">
+    <image href="../images/iso_snapshot_fit.png" x="422" y="152" width="158" height="204" preserveAspectRatio="xMidYMid meet" />
   </g>
-
-  <g id="client-idempotency" data-pptx-bounds="728 312 496 162">
-    <rect x="728" y="312" width="496" height="162" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <rect x="728" y="312" width="4" height="162" fill="#F59E0B"/>
-    <use data-icon="tabler-outline/refresh" x="748" y="328" width="22" height="22" fill="#F59E0B"/>
-    <text x="778" y="345" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#F59E0B">§8.2 EXACTLY-ONCE WRITE SEMANTICS</text>
-    <text x="748" y="374" font-size="18" font-weight="700" fill="#E6EDF5">02 · 唯一序列号防重试双写</text>
-    <text x="748" y="402" font-size="14" fill="#CBD5E1">若 Leader 在提交条目后、回复客户端前宕机，客户端重试会
-      <tspan x="748" dy="22">导致同一指令被执行两次。解法：客户端为每条指令分配<tspan fill="#F59E0B" font-weight="700">唯一</tspan></tspan>
-      <tspan x="748" dy="22"><tspan fill="#F59E0B" font-weight="700">序列号</tspan>，状态机记录各客户端已处理最大序号与结果，重复</tspan>
-      <tspan x="748" dy="22">请求直接返回缓存响应而不二次执行。</tspan>
-    </text>
+  <g id="p11-snapshot-rules" data-pptx-bounds="56 380 516.53 194.7">
+    <text x="74" y="395.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">Linux fork() 写时复制独立落盘</text>
+    <text x="74" y="422.9" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A" data-pptx-reflow-width="514">各节点达字节阈值自行触发快照，借助操作系统 CoW 在后<tspan x="74" dy="26.1" data-paragraph-join-space="0">台异步写盘，完全不阻塞前台写请求与心跳复制。</tspan></text>
+    <rect x="56" y="380" width="4" height="70.8" fill="#0D9488" stroke="none" />
+    <text x="74" y="488.6" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">InstallSnapshot 分块追平极慢节点</text>
+    <text x="74" y="516.2" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="514">当新节点或极慢 Follower 所需前缀已被 Leader 丢弃时，<tspan x="74" dy="26.1" data-paragraph-join-space="0">Leader 按序分块发送快照（offset/data/done），</tspan><tspan x="74" dy="26.1" data-paragraph-join-space="0">每收一块即重置计时器。</tspan></text>
+    <rect x="56" y="473.3" width="4" height="96.9" fill="#1D4ED8" stroke="none" />
   </g>
-
-  <g id="client-linearizable-read" data-pptx-bounds="728 490 496 162">
-    <rect x="728" y="490" width="496" height="162" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <rect x="728" y="490" width="4" height="162" fill="#34D399"/>
-    <use data-icon="tabler-outline/lock" x="748" y="506" width="22" height="22" fill="#34D399"/>
-    <text x="778" y="523" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#34D399">§8.3 LINEARIZABLE READ-ONLY QUERIES</text>
-    <text x="748" y="552" font-size="18" font-weight="700" fill="#E6EDF5">03 · 无日志线性一致读两项保障</text>
-    <text x="748" y="580" font-size="14" fill="#CBD5E1">只读请求无需写入日志，但须两道防线杜绝陈旧主返回脏数据：
-      <tspan x="748" dy="22"><tspan fill="#34D399" font-weight="700">① 任期初空 no-op</tspan>：新主当选即提交空日志以确知最新 commitIndex；</tspan>
-      <tspan x="748" dy="22"><tspan fill="#34D399" font-weight="700">② 读前多数派心跳</tspan>：确认自己未被新主罢免再返回（免依赖时钟</tspan>
-      <tspan x="748" dy="22">租约，安全性完全不依赖物理时钟同步）。</tspan>
-    </text>
+  <line x1="612" y1="112" x2="612" y2="654" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p11-client-semantics" data-pptx-bounds="639.5 112 585 448.64">
+    <use data-icon="chunk-filled/terminal" x="640" y="114" size="22" fill="#1D4ED8" stroke-width="2" />
+    <text x="670" y="129" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">线性一致客户端三项语义保障（§8）</text>
+    <text x="640" y="178.7" font-size="22" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">01</text>
+    <text x="688" y="179" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">路由发现与自动重定向</text>
+    <text x="688" y="211.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="536">客户端可连接任意节点；若命中 Follower，节点返回最近已知<tspan x="688" dy="26.64" data-paragraph-join-space="1">leaderId 引导重定向；若 Leader 宕机或请求超时，</tspan><tspan x="688" dy="26.64" data-paragraph-join-space="0">客户端自动重探其他节点直至定位新主。</tspan></text>
+    <line x1="640" y1="288.88" x2="1224" y2="288.88" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="640" y="323.58" font-size="22" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">02</text>
+    <text x="688" y="323.88" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">唯一序列号幂等防双写（Exactly-Once）</text>
+    <text x="688" y="356.18" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="536">客户端为每条写指令分配全局唯一递增序列号；<tspan x="688" dy="26.64" data-paragraph-join-space="0">状态机持久化记录各客户端最近已执行序号及返回结果，</tspan><tspan x="688" dy="26.64" data-paragraph-join-space="0">网络重试时直接返回缓存响应，绝不重复执行。</tspan></text>
+    <line x1="640" y1="433.76" x2="1224" y2="433.76" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="640" y="468.46" font-size="22" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">03</text>
+    <text x="688" y="468.76" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">无日志线性一致读（零物理时钟依赖）</text>
+    <text x="688" y="501.06" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="536">① 新主上任即提交一条空 no-op 日志确定当前 commitIndex；<tspan x="688" dy="26.64" data-paragraph-join-space="0">② 处理只读请求前先与多数派交换一轮心跳确认主权未被架空，</tspan><tspan x="688" dy="26.64" data-paragraph-join-space="0">全程零物理时钟同步依赖。</tspan></text>
   </g>
-
-  <!-- Footer -->
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
-    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
-    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §7 Log Compaction (Fig. 12–13) · §8 Client Interaction</text>
-    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 11</text>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 25.3">
+    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="56" y="695.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Raft 共识算法深度解析 · USENIX ATC'14 | §7 日志快照压缩与 §8 线性一致客户端</text>
+    <text x="1224" y="695.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#1E40AF">11 / 14</text>
   </g>
 </svg>

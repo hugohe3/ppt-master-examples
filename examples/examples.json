@@ -66,6 +66,110 @@
   },
   "projects": [
     {
+      "id": "ppt169_raft_consensus_deepdive",
+      "title": "Raft 共识算法深度解析",
+      "description": "深度精讲 Diego Ongaro & John Ousterhout 斯坦福大学 USENIX ATC'14 经典论文《In Search of an Understandable Consensus Algorithm》§1–§11 的 14 页 16:9 简体中文工程蓝图课件（v8.2.0+ Guided Mode 全面升级）— 采用深海蓝首尾封面书脊配清朗蓝图白内页，正文中位字号由旧版 p50 = 10.5 pt 跃升至 13.5 pt，高对比还原论文 Fig. 1–Fig. 16 核心图景；完整复用 5 张 3D 等距工程切片（透明底无衬框），集齐四大 PowerPoint 原生能力：2 张原生语义表（Fig. 2 契约全景与 Fig. 3 五大安全不变量）、2 张 0.005 px 精校原生 Excel 图表（Fig. 15 两校 41 人五级偏好与 Fig. 16 四配置恢复耗时 CDF 折线）、1 条原生可编辑 OMML 可用性时序不等式（broadcastTime ≪ electionTimeout ≪ MTBF）及 P09 两组原生 onClick 点击揭示反证交互（Q1/Q2），附全 14 页中文口播讲稿与双版 0 错 0 警告 PPTX",
+      "icon": "🗳️",
+      "color": "#0D1623",
+      "style": "technology",
+      "styleName": "Stanford Paper Blueprint × 3D Isometric",
+      "desc": "A 14-slide 16:9 Simplified Chinese engineering deep-dive of Diego Ongaro & John Ousterhout's USENIX ATC'14 Raft consensus paper (§1–§11), upgraded on PPT Master v8.2.0+ Guided Mode. Pairs deep Stanford blueprint navy bookends with crisp daylight-legible technical spreads (body median elevated from 10.5 pt to 13.5 pt), cleanly rendering Figures 1–16 and reusing all 5 3D isometric engineering visuals with zero dark boxes behind transparent cutouts. Unites all four flagship native PowerPoint capabilities: 2 native semantic tables (Fig. 2 Algorithm Contract & Fig. 3 Five Global Safety Invariants), 2 verified native Excel charts (<=0.005 px drift: Fig. 15 Stanford/Berkeley n=41 preference & Fig. 16 4-config failover CDF curves), 1 native editable OMML availability inequality (broadcastTime << electionTimeout << MTBF), and 2 native onClick trigger-shape interactive proof reveals (Q1/Q2) on Slide 09, complete with 14-slide Chinese speaker notes and zero-error/zero-warning dual PPTX exports.",
+      "tags": [
+        "Technical",
+        "Distributed Systems",
+        "Technical Deep Dive",
+        "PDF Source",
+        "Default",
+        "Blueprint",
+        "3D Isometric",
+        "Native Charts",
+        "Native Tables",
+        "Native Formula",
+        "Morph",
+        "Full Motion"
+      ],
+      "isNew": true,
+      "folder": "ppt169_raft_consensus_deepdive/svg_final",
+      "generatedAt": "2026-12-26",
+      "cover": "01_cover.svg",
+      "pptx": "examples/ppt169_raft_consensus_deepdive/exports/ppt169_raft_consensus_deepdive.pptx",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "Raft 共识算法深度解析",
+          "desc": "斯坦福 USENIX ATC'14 论文蓝图封面：4 种基础消息、~2,000 行 LogCabin、~400 行 TLA+、80.5% 教学实证"
+        },
+        {
+          "file": "02_rsm_and_paxos.svg",
+          "title": "复制状态机（§2）与 Paxos 双重困境（§3）",
+          "desc": "Figure 1 复制状态机链路、实用共识四性质、Paxos 晦涩性与架构失配及 Google Chubby 团队原话"
+        },
+        {
+          "file": "03_design_philosophy.svg",
+          "title": "设计哲学：正交分解与状态空间缩减（§4–§5）",
+          "desc": "问题正交分解与状态空间缩减双抓手、强领导者三大子问题及 §6–§8 实用工程扩展"
+        },
+        {
+          "file": "04_figure2_contract.svg",
+          "title": "Figure 2 算法契约全景",
+          "desc": "原生语义表完整梳理 3 组持久/易失状态变量与 RequestVote / AppendEntries / InstallSnapshot 三类核心 RPC"
+        },
+        {
+          "file": "05_fsm_and_terms.svg",
+          "title": "节点三态有限自动机（Fig. 4）与逻辑任期时钟（Fig. 5）",
+          "desc": "Follower / Candidate / Leader 完整状态迁移图与单调递增 Term 逻辑任期时间轴"
+        },
+        {
+          "file": "06_leader_election.svg",
+          "title": "领导者选举：RequestVote 与随机超时破局（§5.2）",
+          "desc": "五节点选举并行时序（168ms/235ms/284ms）、选举安全性与 150–300ms 随机超时取舍"
+        },
+        {
+          "file": "07_log_replication.svg",
+          "title": "日志复制：单向同步、提交界线与冲突修复（§5.3）",
+          "desc": "Figure 6 五节点 Term 3 日志复制与过半提交界线、Log Matching 两步归纳及 Figure 7 冲突回溯"
+        },
+        {
+          "file": "08_safety_fig8_trap.svg",
+          "title": "安全性深水区：选举限制与 Figure 8 提交陷阱（§5.4）",
+          "desc": "投票日志新旧限制与 Figure 8 (a)–(e) 演化反例，阐明仅对当前任期计数提交铁律"
+        },
+        {
+          "file": "09_safety_invariants_proofs.svg",
+          "title": "五大全局安全不变量（Fig. 3）与 §5.4.3 反证核查",
+          "desc": "原生 Figure 3 安全不变量表、透明等距安全护盾与两组原生 onClick 点击揭示反证（Q1/Q2）"
+        },
+        {
+          "file": "10_membership_change.svg",
+          "title": "集群成员变更：共同一致不停服协议（§6）",
+          "desc": "Figure 10 直接切换裂脑风险 vs Figure 11 两阶段共同一致 C_old→C_old,new→C_new 及三项实操边界"
+        },
+        {
+          "file": "11_snapshots_and_client.svg",
+          "title": "日志快照压缩（§7）与线性一致客户端交互（§8）",
+          "desc": "各节点独立 CoW 快照与 InstallSnapshot 分块同步，配合路由重定向、幂等写与无日志线性一致读"
+        },
+        {
+          "file": "12_eval_user_study.svg",
+          "title": "实证评估（一）：两校受控教学对照实验（§9.1）",
+          "desc": "原生 Figure 15 五级偏好横向分组柱状图（n=41，两项均 80.5%）与 Figure 14 测验成绩对比（+4.9/+12.5 分）"
+        },
+        {
+          "file": "13_eval_timing_cdf.svg",
+          "title": "可用性时序不等式（§5.6）与 5 节点故障恢复 CDF（Fig. 16）",
+          "desc": "原生 OMML 时序不等式 broadcastTime << electionTimeout << MTBF + 原生四曲线恢复耗时 CDF 折线图与随机化消活锁"
+        },
+        {
+          "file": "14_comparison_closing.svg",
+          "title": "全景对比与结语：以可理解性护航分布式工程演进",
+          "desc": "Raft vs Paxos/EPaxos vs VR/ZooKeeper 全景对比与 Diego Ongaro & John Ousterhout 结语原话"
+        }
+      ],
+      "pptxNative": "examples/ppt169_raft_consensus_deepdive/exports/ppt169_raft_consensus_deepdive_native_charts_tables.pptx",
+      "designSpec": "examples/ppt169_raft_consensus_deepdive/design_spec.md",
+      "updatedAt": "2026-12-26T03:11:38Z"
+    },
+    {
       "id": "ppt169_kubernetes_blueprint_2026",
       "title": "Kubernetes 集群架构蓝图",
       "description": "严格依据 Kubernetes 官方核心文档（kubernetes.io）打造的 13 页 16:9 简体中文工程架构蓝图详解（v8.2.0+ Guided Mode 全面升级）— 正文中位字号由旧版 p50 = 9.8 pt 跃升至 13.5 pt（<11 pt 占比 0.0%），以纯正 CAD 深蓝工程图纸网格、清晰功能语义色（天青/翠青/琥珀/警示红）与克制角标彻底取代旧版暗灰密集杂色；系统拆解双平面与唯一 kube-apiserver 脊柱、控制平面五组件、Filtering→Scoring→Binding 调度流水线、Watch→Diff→Act 调和与五大控制器、工作节点 CRI/CNI 契约、Pod 五阶段与三探针、30s 优雅终止流水线、Service/EndpointSlice/CoreDNS、PVC/PV/StorageClass CSI 三层存储解耦、Stacked/External 高可用与 etcd Raft 法定人数数学、自愈默认时限与非自愈红线及全景通信脊柱；纯原生矢量零位图，含 2 张 0.01 px 内精校原生 Excel 图表、3 张无单字孤行原生语义表、全 13 页中文讲稿、原生动效及双版 0 错 0 警告 PPTX",
@@ -8304,110 +8408,6 @@
         }
       ],
       "designSpec": "examples/ppt169_china_rail_2024_zh/design_spec.md",
-      "updatedAt": "2026-12-10T14:31:38Z"
-    },
-    {
-      "id": "ppt169_raft_consensus_deepdive",
-      "title": "Raft 共识算法深度解析",
-      "description": "斯坦福分布式共识论文精讲 14 页 — 由 Quick 全面升级为 Default 三阶段精讲版，保留深岩蓝工程蓝图 × 5 件 3D 等轴测资产，完整还原论文 §1–§11 与 Figure 1–16，新增 2 张原生图表（受控教学问卷 + 等距 50ms 耗时 CDF）+ 2 张原生表（Figure 2/3）+ 1 处原生 OMML 公式、四页连续 HUD Morph 链、RPC 报文路径与反证交互问答、全 14 页讲稿及双版 PPTX",
-      "icon": "🗳️",
-      "color": "#0D1623",
-      "style": "technology",
-      "styleName": "Stanford Paper Blueprint × 3D Isometric",
-      "desc": "A fourteen-page Simplified Chinese technical deep dive into the extended Raft consensus paper by Diego Ongaro and John Ousterhout (Stanford University, USENIX ATC '14) — upgraded from the legacy Quick single-export build to the full Default 3-stage pipeline while preserving the deep slate-blue engineering blueprint aesthetic (#0D1623) and five isometric 3D cluster/log/shield/snapshot assets. Covers §1–§11 systematically: replicated state machines and Paxos's twin flaws, orthogonal problem decomposition and state-space reduction, the complete Figure 2 state and RPC contract, Figure 4–5 three-state machine and monotonic logical terms, RequestVote leader election with randomized 150–300 ms timeouts, Figure 6–7 unidirectional log replication and nextIndex conflict truncation, Figure 8 old-term commit trap, Figure 3 five safety invariants with interactive proof Q&A, Figure 10–11 two-phase joint consensus membership changes, Figure 12–13 CoW log compaction and linearizable client semantics, Figure 14–15 Stanford/Berkeley controlled user study (N=43/41), Figure 16 randomization ablation and uniform 50ms-interval election downtime CDF alongside the native OMML availability timing inequality, and a synthesis comparing Raft with Paxos/EPaxos/VR/ZooKeeper. Features 2 editable native PowerPoint charts, 2 native semantic tables, 1 native Office Math (OMML) equation, 38 synced icons, full-spectrum native PowerPoint animations (7 transitions, a 4-slide chained term-state-hud Morph across Slides 5–8, 5 entrances, 4 emphasis types, 2 dedicated-lane RPC packet motion paths, 3 log-truncation exits, 1 dim, and 2 interactive trigger_shape proof drawers on Slide 9), complete 14-slide Chinese speaker notes, and dual standard and native-chart/table/formula PPTX exports.",
-      "tags": [
-        "Technical",
-        "Distributed Systems",
-        "Technical Deep Dive",
-        "PDF Source",
-        "Default",
-        "Blueprint",
-        "3D Isometric",
-        "Native Charts",
-        "Native Tables",
-        "Native Formula",
-        "Morph",
-        "Full Motion"
-      ],
-      "isNew": true,
-      "folder": "ppt169_raft_consensus_deepdive/svg_final",
-      "generatedAt": "2026-12-10",
-      "cover": "01_cover.svg",
-      "pptx": "examples/ppt169_raft_consensus_deepdive/exports/ppt169_raft_consensus_deepdive.pptx",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "cover",
-          "desc": "封面 · Raft 共识算法深度解析（Stanford CS · USENIX ATC'14）"
-        },
-        {
-          "file": "02_rsm_and_paxos_flaws.svg",
-          "title": "rsm and paxos flaws",
-          "desc": "起点与痛点：复制状态机与 Paxos 的双重困境"
-        },
-        {
-          "file": "03_raft_decomposition.svg",
-          "title": "raft decomposition",
-          "desc": "设计哲学：正交分解与状态空间缩减"
-        },
-        {
-          "file": "04_spec_state_rpc.svg",
-          "title": "spec state rpc",
-          "desc": "算法契约全景：Figure 2 节点状态与核心 RPC（原生表）"
-        },
-        {
-          "file": "05_states_and_terms.svg",
-          "title": "states and terms",
-          "desc": "节点三态流转与逻辑任期时钟（Figure 4–5）"
-        },
-        {
-          "file": "06_leader_election.svg",
-          "title": "leader election",
-          "desc": "领导者选举：RequestVote RPC 与随机超时破局"
-        },
-        {
-          "file": "07_log_replication.svg",
-          "title": "log replication",
-          "desc": "日志复制：单向同步、提交界线与冲突回溯（Figure 6–7）"
-        },
-        {
-          "file": "08_safety_figure8.svg",
-          "title": "safety figure8",
-          "desc": "安全性深水区：选举限制与 Figure 8 提交陷阱"
-        },
-        {
-          "file": "09_safety_invariants_qa.svg",
-          "title": "safety invariants qa",
-          "desc": "五大安全不变量与形式化反证链（Figure 3 原生表与交互核查）"
-        },
-        {
-          "file": "10_membership_joint_consensus.svg",
-          "title": "membership joint consensus",
-          "desc": "工程落地（一）：成员变更与共同一致（Figure 10–11）"
-        },
-        {
-          "file": "11_snapshots_and_client.svg",
-          "title": "snapshots and client",
-          "desc": "工程落地（二）：日志快照与线性一致客户端（Figure 12–13）"
-        },
-        {
-          "file": "12_user_study_evaluation.svg",
-          "title": "user study evaluation",
-          "desc": "实证评估（一）：斯坦福与伯克利受控教学实验（Figure 15 原生双柱图）"
-        },
-        {
-          "file": "13_timing_and_performance.svg",
-          "title": "timing and performance",
-          "desc": "实证评估（二）：时序不等式（原生 OMML 公式）与等距 50ms CDF（原生折线图）"
-        },
-        {
-          "file": "14_conclusion_synthesis.svg",
-          "title": "conclusion synthesis",
-          "desc": "结语：让“可理解性”成为系统设计的一等公民"
-        }
-      ],
-      "pptxNative": "examples/ppt169_raft_consensus_deepdive/exports/ppt169_raft_consensus_deepdive_native_charts_tables.pptx",
-      "designSpec": "examples/ppt169_raft_consensus_deepdive/design_spec.md",
       "updatedAt": "2026-12-10T14:31:38Z"
     },
     {

@@ -1,59 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="cover">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Microsoft YaHei, Segoe UI">
   <defs>
-    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0D1623" stop-opacity="0.96"/>
-      <stop offset="44%" stop-color="#0D1623" stop-opacity="0.88"/>
-      <stop offset="68%" stop-color="#0D1623" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#0D1623" stop-opacity="0.06"/>
+    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
+      <stop offset="0%" stop-color="#0B192C" stop-opacity="0.84" />
+      <stop offset="16%" stop-color="#0B192C" stop-opacity="0.756" />
+      <stop offset="34%" stop-color="#0B192C" stop-opacity="0.6048" />
+      <stop offset="52%" stop-color="#0B192C" stop-opacity="0.4032" />
+      <stop offset="70%" stop-color="#0B192C" stop-opacity="0.21" />
+      <stop offset="86%" stop-color="#0B192C" stop-opacity="0.0672" />
+      <stop offset="100%" stop-color="#0B192C" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#34D399"/>
+    <linearGradient x1="0.5" y1="1" x2="0.5" y2="0" id="gradient-2">
+      <stop offset="0%" stop-color="#0B192C" stop-opacity="0.84" />
+      <stop offset="16%" stop-color="#0B192C" stop-opacity="0.756" />
+      <stop offset="34%" stop-color="#0B192C" stop-opacity="0.6048" />
+      <stop offset="52%" stop-color="#0B192C" stop-opacity="0.4032" />
+      <stop offset="70%" stop-color="#0B192C" stop-opacity="0.21" />
+      <stop offset="86%" stop-color="#0B192C" stop-opacity="0.0672" />
+      <stop offset="100%" stop-color="#0B192C" stop-opacity="0" />
     </linearGradient>
   </defs>
-
-  <!-- Native Slide Background & Full-bleed Isometric Architecture -->
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
-  <image id="cover-hero-img" data-pptx-role="background" href="../images/cover_iso_fit.jpg"
-         x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
-  <rect id="cover-scrim" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#coverScrim)"/>
-  <path id="blueprint-corners" data-pptx-role="decoration"
-        d="M36 56 V36 H56 M1244 56 V36 H1224 M36 664 V684 H56 M1244 664 V684 H1224"
-        fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.45"/>
-
-  <!-- Main Editorial Title Block -->
-  <g id="cover-title" data-pptx-bounds="68 126 620 278">
-    <text x="68" y="154" font-family="Consolas, monospace" font-size="14" font-weight="700"
-          fill="#38BDF8" letter-spacing="2">UNDERSTANDABLE CONSENSUS · STANFORD CS</text>
-    <text x="68" y="230" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="52"
-          font-weight="700" fill="#FFFFFF">Raft 共识算法
-      <tspan x="68" dy="66">深度解析</tspan>
-    </text>
-    <rect x="68" y="318" width="108" height="4" rx="2" fill="url(#accentRule)"/>
-    <text x="68" y="360" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
-          fill="#CBD5E1">In Search of an Understandable Consensus Algorithm
-      <tspan x="68" dy="28" font-size="16" fill="#94A3B8">Extended Version · USENIX ATC'14 · 工程蓝图精讲版</tspan>
-    </text>
+  <rect width="1280" height="720" fill="#0B192C" />
+  <image href="../images/cover_iso_fit.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" id="background-1" data-pptx-role="background" />
+  <rect x="0" y="0" width="920" height="720" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
+  <rect x="0" y="500" width="1280" height="220" id="scrim-2" data-pptx-role="decoration" fill="url(#gradient-2)" />
+  <g id="cover-kicker" data-pptx-bounds="70.5 60 672.44 37.5">
+    <use data-icon="chunk-filled/compass-drafting" x="72" y="60" size="20" fill="#38BDF8" stroke-width="2" />
+    <text x="102" y="72.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" letter-spacing="0.6" font-weight="bold" font-style="normal" fill="#7DD3FC">STANFORD UNIVERSITY · USENIX ATC'14 · EXTENDED VERSION (MAY 2014)</text>
+    <line x1="72" y1="96" x2="224" y2="96" fill="none" stroke="#38BDF8" stroke-width="3" stroke-opacity="1" />
   </g>
-
-  <!-- Authors, Provenance & Scope Bracket -->
-  <g id="cover-meta" data-pptx-bounds="68 442 544 188">
-    <text x="68" y="472" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="22"
-          font-weight="700" fill="#E6EDF5">Diego Ongaro · John Ousterhout</text>
-    <text x="68" y="502" font-family="Consolas, monospace" font-size="14"
-          fill="#94A3B8">Stanford University  |  Published May 20, 2014</text>
-
-    <!-- Engineering Blueprint Bracket Scope Box -->
-    <rect x="68" y="534" width="516" height="68" fill="#142235" fill-opacity="0.78" stroke="#1F354D" stroke-width="1"/>
-    <path d="M80 534 H68 V602 H80 M572 534 H584 V602 H572" fill="none" stroke="#38BDF8" stroke-width="2"/>
-    <text x="90" y="563" font-size="16" font-weight="700" fill="#E6EDF5">以可理解性为第一设计目标的复制日志协议</text>
-    <text x="90" y="588" font-size="14" fill="#94A3B8">完整覆盖论文 §1–§11 · 14 页推演 · 原生图表与实证全还原</text>
+  <g id="cover-hero" data-pptx-bounds="72 126 645.43 222.7" font-style="normal" text-anchor="start">
+    <text x="72" y="171.9" font-size="54" font-weight="bold" fill="#F8FAFC">Raft 共识算法深度解析</text>
+    <text x="72" y="227.5" font-size="22" font-family="Consolas, Microsoft YaHei" font-weight="normal" fill="#93C5FD">In Search of an Understandable Consensus Algorithm</text>
+    <text x="72" y="278.2" font-size="20" font-weight="bold" fill="#F8FAFC">Diego Ongaro &amp; John Ousterhout | 论文 §1–§11 工程蓝图精讲</text>
+    <text x="72" y="314.5" font-size="18" font-weight="normal" fill="#CBD5E1" data-pptx-reflow-width="620">以可理解性为第一设计目标：通过强领导者、正交分解与状态空间缩减，<tspan x="72" dy="27.9" data-paragraph-join-space="0">构建与 Paxos 等价且可直接工程落地的复制状态机协议。</tspan></text>
   </g>
-
-  <!-- Folio Footer -->
-  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="960 656 264 38">
-    <line x1="972" y1="664" x2="1220" y2="664" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4"/>
-    <text x="1220" y="685" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 01</text>
+  <g id="cover-metrics" data-pptx-bounds="71.5 539.5 1137 115">
+    <line x1="72" y1="540" x2="1208" y2="540" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="582.9" font-size="34" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">4 种</text>
+    <text x="72" y="617.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">基础核心消息</text>
+    <text x="72" y="641.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">对比 VR / ZooKeeper 10 种</text>
+    <line x1="340" y1="560" x2="340" y2="654" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="356" y="582.9" font-size="34" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">~2,000 行</text>
+    <text x="356" y="617.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">LogCabin 核心实现</text>
+    <text x="356" y="641.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">C++ 工业级原型代码量</text>
+    <line x1="624" y1="560" x2="624" y2="654" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="640" y="582.9" font-size="34" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">~400 行</text>
+    <text x="640" y="617.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">TLA+ 形式化证明</text>
+    <text x="640" y="641.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">机械校验核心安全不变量</text>
+    <line x1="908" y1="560" x2="908" y2="654" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-opacity="1" />
+    <text x="924" y="582.9" font-size="34" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">80.5%</text>
+    <text x="924" y="617.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">教学实证更易理解</text>
+    <text x="924" y="641.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">斯坦福 &amp; 伯克利 n = 41</text>
   </g>
 </svg>

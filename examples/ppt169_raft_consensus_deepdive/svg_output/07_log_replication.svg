@@ -1,225 +1,156 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Microsoft YaHei, Segoe UI">
   <defs>
-    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
-    </marker>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
   </defs>
-
-  <!-- Blueprint Canvas -->
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0D1623"/>
-  <line id="append-bus-rail" data-pptx-role="decoration" x1="841" y1="186" x2="841" y2="458"
-        stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6,4" stroke-opacity="0.55" marker-end="url(#arrowCyan)"/>
-
-  <!-- Header -->
-  <g id="header" data-pptx-bounds="56 30 792 96">
-    <text x="56" y="52" font-family="Consolas, monospace" font-size="14" font-weight="700"
-          fill="#38BDF8" letter-spacing="1.5">§5.3 LOG REPLICATION · FIGURE 6 &amp; FIGURE 7</text>
-    <text x="56" y="88" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="34"
-          font-weight="700" fill="#E6EDF5">日志复制：单向同步、提交界线与冲突回溯</text>
-    <text x="56" y="118" font-size="15" fill="#94A3B8">Leader 经 AppendEntries 单向复制并推进 commitIndex；遇旧主冲突则递减 nextIndex 覆写。</text>
+  <rect width="1280" height="720" fill="#F8FAFC" />
+  <g id="blueprint-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
+    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
   </g>
-
-  <!-- Deterministic Morph Anchor: Continues from P06 -->
-  <g id="term-state-hud" data-pptx-bounds="872 36 352 78">
-    <rect x="872" y="36" width="352" height="78" rx="4" fill="#10293E" stroke="#38BDF8" stroke-width="2"/>
-    <rect x="872" y="36" width="8" height="78" fill="#38BDF8"/>
-    <text x="896" y="64" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">FIG. 6 CASE  |  TERM 3 LEADER</text>
-    <text x="896" y="96" font-family="Microsoft YaHei, Trebuchet MS, sans-serif" font-size="20"
-          font-weight="700" fill="#E6EDF5">Log Replication (Commit = 7)</text>
+  <g id="p07-header" data-pptx-bounds="55.25 24 1169.5 70.75">
+    <text x="56" y="36.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">PART 02 · §5.3 · FIGURE 6 &amp; FIGURE 7</text>
+    <text x="56" y="74.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">日志复制：单向同步、提交界线与冲突修复</text>
+    <line x1="56" y1="94" x2="1224" y2="94" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-opacity="1" />
   </g>
-
-  <!-- Left Main Stage: Exact Figure 6 Five-Server Log Matrix (x=56..776, y=144..486) -->
-  <g id="log-matrix" data-pptx-bounds="56 144 720 342">
-    <rect x="56" y="144" width="720" height="342" rx="4" fill="#101C2C" stroke="#1F354D" stroke-width="1"/>
-    <text x="74" y="170" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#38BDF8">FIGURE 6 · REPLICATED LOG MATRIX (INDICES 1–8)</text>
-
-    <!-- Column Index Headers (8 cols: start x=166, cell w=70, gap=4 -> 74 step, ends 166+8*74-4=754) -->
-    <g font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#94A3B8" text-anchor="middle">
-      <text x="201" y="194">1</text>
-      <text x="275" y="194">2</text>
-      <text x="349" y="194">3</text>
-      <text x="423" y="194">4</text>
-      <text x="497" y="194">5</text>
-      <text x="571" y="194">6</text>
-      <text x="645" y="194">7</text>
-      <text x="719" y="194" fill="#F59E0B">8</text>
-    </g>
-
-    <!-- Row Labels -->
-    <text x="74" y="232" font-size="14" font-weight="700" fill="#38BDF8">S1 主节点</text>
-    <text x="74" y="284" font-size="14" fill="#CBD5E1">S2 从节点</text>
-    <text x="74" y="336" font-size="14" fill="#CBD5E1">S3 从节点</text>
-    <text x="74" y="388" font-size="14" fill="#CBD5E1">S4 从节点</text>
-    <text x="74" y="440" font-size="14" fill="#CBD5E1">S5 从节点</text>
-
-    <!-- Row 1: S1 Leader (1..8) -->
-    <g>
-      <rect x="166" y="204" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1.2"/>
-      <rect x="240" y="204" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1.2"/>
-      <rect x="314" y="204" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1.2"/>
-      <rect x="388" y="204" width="70" height="44" rx="2" fill="#2A2416" stroke="#F59E0B" stroke-width="1.2"/>
-      <rect x="462" y="204" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1.2"/>
-      <rect x="536" y="204" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1.2"/>
-      <rect x="610" y="204" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1.2"/>
-      <rect x="684" y="204" width="70" height="44" rx="2" fill="#122E44" stroke="#F59E0B" stroke-width="1.4"/>
-      <g font-size="12" fill="#E6EDF5" text-anchor="middle">
-        <text x="201" y="222" font-weight="700" fill="#34D399">T1</text><text x="201" y="240">x←3</text>
-        <text x="275" y="222" font-weight="700" fill="#34D399">T1</text><text x="275" y="240">y←1</text>
-        <text x="349" y="222" font-weight="700" fill="#34D399">T1</text><text x="349" y="240">y←9</text>
-        <text x="423" y="222" font-weight="700" fill="#F59E0B">T2</text><text x="423" y="240">x←2</text>
-        <text x="497" y="222" font-weight="700" fill="#38BDF8">T3</text><text x="497" y="240">x←0</text>
-        <text x="571" y="222" font-weight="700" fill="#38BDF8">T3</text><text x="571" y="240">y←7</text>
-        <text x="645" y="222" font-weight="700" fill="#38BDF8">T3</text><text x="645" y="240">x←5</text>
-        <text x="719" y="222" font-weight="700" fill="#F59E0B">T3</text><text x="719" y="240">x←4</text>
-      </g>
-    </g>
-
-    <!-- Row 2: S2 Follower (1..5, missing 6..8) -->
-    <g>
-      <rect x="166" y="256" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="240" y="256" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="314" y="256" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="388" y="256" width="70" height="44" rx="2" fill="#2A2416" stroke="#F59E0B" stroke-width="1"/>
-      <rect x="462" y="256" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="536" y="256" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="610" y="256" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="684" y="256" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <g font-size="12" fill="#CBD5E1" text-anchor="middle">
-        <text x="201" y="274" fill="#34D399">T1</text><text x="201" y="292">x←3</text>
-        <text x="275" y="274" fill="#34D399">T1</text><text x="275" y="292">y←1</text>
-        <text x="349" y="274" fill="#34D399">T1</text><text x="349" y="292">y←9</text>
-        <text x="423" y="274" fill="#F59E0B">T2</text><text x="423" y="292">x←2</text>
-        <text x="497" y="274" fill="#38BDF8">T3</text><text x="497" y="292">x←0</text>
-      </g>
-    </g>
-
-    <!-- Row 3: S3 Follower (1..8) -->
-    <g>
-      <rect x="166" y="308" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="240" y="308" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="314" y="308" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="388" y="308" width="70" height="44" rx="2" fill="#2A2416" stroke="#F59E0B" stroke-width="1"/>
-      <rect x="462" y="308" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="536" y="308" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="610" y="308" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="684" y="308" width="70" height="44" rx="2" fill="#122E44" stroke="#F59E0B" stroke-width="1.2"/>
-      <g font-size="12" fill="#CBD5E1" text-anchor="middle">
-        <text x="201" y="326" fill="#34D399">T1</text><text x="201" y="344">x←3</text>
-        <text x="275" y="326" fill="#34D399">T1</text><text x="275" y="344">y←1</text>
-        <text x="349" y="326" fill="#34D399">T1</text><text x="349" y="344">y←9</text>
-        <text x="423" y="326" fill="#F59E0B">T2</text><text x="423" y="344">x←2</text>
-        <text x="497" y="326" fill="#38BDF8">T3</text><text x="497" y="344">x←0</text>
-        <text x="571" y="326" fill="#38BDF8">T3</text><text x="571" y="344">y←7</text>
-        <text x="645" y="326" fill="#38BDF8">T3</text><text x="645" y="344">x←5</text>
-        <text x="719" y="326" fill="#F59E0B">T3</text><text x="719" y="344">x←4</text>
-      </g>
-    </g>
-
-    <!-- Row 4: S4 Follower (1..2, missing 3..8) -->
-    <g>
-      <rect x="166" y="360" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="240" y="360" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="314" y="360" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="388" y="360" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="462" y="360" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="536" y="360" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="610" y="360" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <rect x="684" y="360" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <g font-size="12" fill="#CBD5E1" text-anchor="middle">
-        <text x="201" y="378" fill="#34D399">T1</text><text x="201" y="396">x←3</text>
-        <text x="275" y="378" fill="#34D399">T1</text><text x="275" y="396">y←1</text>
-      </g>
-    </g>
-
-    <!-- Row 5: S5 Follower (1..7, missing 8) -->
-    <g>
-      <rect x="166" y="412" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="240" y="412" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="314" y="412" width="70" height="44" rx="2" fill="#13312C" stroke="#34D399" stroke-width="1"/>
-      <rect x="388" y="412" width="70" height="44" rx="2" fill="#2A2416" stroke="#F59E0B" stroke-width="1"/>
-      <rect x="462" y="412" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="536" y="412" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="610" y="412" width="70" height="44" rx="2" fill="#122E44" stroke="#38BDF8" stroke-width="1"/>
-      <rect x="684" y="412" width="70" height="44" rx="2" fill="none" stroke="#1F354D" stroke-width="1" stroke-dasharray="4,3"/>
-      <g font-size="12" fill="#CBD5E1" text-anchor="middle">
-        <text x="201" y="430" fill="#34D399">T1</text><text x="201" y="448">x←3</text>
-        <text x="275" y="430" fill="#34D399">T1</text><text x="275" y="448">y←1</text>
-        <text x="349" y="430" fill="#34D399">T1</text><text x="349" y="448">y←9</text>
-        <text x="423" y="430" fill="#F59E0B">T2</text><text x="423" y="448">x←2</text>
-        <text x="497" y="430" fill="#38BDF8">T3</text><text x="497" y="448">x←0</text>
-        <text x="571" y="430" fill="#38BDF8">T3</text><text x="571" y="448">y←7</text>
-        <text x="645" y="430" fill="#38BDF8">T3</text><text x="645" y="448">x←5</text>
-      </g>
-    </g>
-
-    <!-- Committed Boundary Line Between Index 7 & 8 -->
-    <line x1="682" y1="184" x2="682" y2="466" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6,3"/>
-    <text x="672" y="476" font-size="13" font-weight="700" fill="#34D399" text-anchor="end">← 已提交 (1–7 存 S1/S3/S5 多数派)</text>
-    <text x="690" y="476" font-size="13" font-weight="700" fill="#F59E0B">未提交 →</text>
+  <g id="p07-fig6-matrix" data-pptx-bounds="56 106 942.75 339.5">
+    <text x="56" y="122.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">Figure 6 · 五节点 Term 3 复制日志（索引 1–8）</text>
+    <text x="248" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">1</text>
+    <text x="348" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">2</text>
+    <text x="448" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">3</text>
+    <text x="548" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">4</text>
+    <text x="648" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">5</text>
+    <text x="748" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">6</text>
+    <text x="848" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">7</text>
+    <text x="948" y="155.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">8</text>
+    <text x="56" y="189.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">S1 Leader</text>
+    <rect x="198" y="166" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="206" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="256" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←3</text>
+    <rect x="298" y="166" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="306" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="356" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←1</text>
+    <rect x="398" y="166" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="406" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="456" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←9</text>
+    <rect x="498" y="166" width="100" height="40" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+    <text x="506" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#92400E">T2</text>
+    <text x="556" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←2</text>
+    <rect x="598" y="166" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="606" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="656" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←0</text>
+    <rect x="698" y="166" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="706" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="756" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←7</text>
+    <rect x="798" y="166" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="806" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="856" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←5</text>
+    <rect x="898" y="166" width="100" height="40" fill="#F1F5F9" stroke="#475569" stroke-width="1.5" />
+    <text x="906" y="180.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#475569">T3</text>
+    <text x="956" y="189.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←4</text>
+    <text x="56" y="245.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A">S2 Follower</text>
+    <rect x="198" y="222" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="206" y="236.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="256" y="245.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←3</text>
+    <rect x="298" y="222" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="306" y="236.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="356" y="245.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←1</text>
+    <rect x="398" y="222" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="406" y="236.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="456" y="245.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←9</text>
+    <rect x="498" y="222" width="100" height="40" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+    <text x="506" y="236.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#92400E">T2</text>
+    <text x="556" y="245.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←2</text>
+    <rect x="598" y="222" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="606" y="236.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="656" y="245.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←0</text>
+    <text x="56" y="301.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A">S3 Follower</text>
+    <rect x="198" y="278" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="206" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="256" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←3</text>
+    <rect x="298" y="278" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="306" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="356" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←1</text>
+    <rect x="398" y="278" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="406" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="456" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←9</text>
+    <rect x="498" y="278" width="100" height="40" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+    <text x="506" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#92400E">T2</text>
+    <text x="556" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←2</text>
+    <rect x="598" y="278" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="606" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="656" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←0</text>
+    <rect x="698" y="278" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="706" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="756" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←7</text>
+    <rect x="798" y="278" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="806" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="856" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←5</text>
+    <rect x="898" y="278" width="100" height="40" fill="#F1F5F9" stroke="#475569" stroke-width="1.5" />
+    <text x="906" y="292.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#475569">T3</text>
+    <text x="956" y="301.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←4</text>
+    <text x="56" y="357.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A">S4 Follower</text>
+    <rect x="198" y="334" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="206" y="348.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="256" y="357.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←3</text>
+    <rect x="298" y="334" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="306" y="348.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="356" y="357.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←1</text>
+    <text x="56" y="413.3" font-size="18" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A">S5 Follower</text>
+    <rect x="198" y="390" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="206" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="256" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←3</text>
+    <rect x="298" y="390" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="306" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="356" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←1</text>
+    <rect x="398" y="390" width="100" height="40" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="406" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">T1</text>
+    <text x="456" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←9</text>
+    <rect x="498" y="390" width="100" height="40" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+    <text x="506" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#92400E">T2</text>
+    <text x="556" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←2</text>
+    <rect x="598" y="390" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="606" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="656" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←0</text>
+    <rect x="698" y="390" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="706" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="756" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">y←7</text>
+    <rect x="798" y="390" width="100" height="40" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="806" y="404.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">T3</text>
+    <text x="856" y="413.45" font-size="17" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F172A">x←5</text>
+    <line x1="898" y1="138" x2="898" y2="444" fill="none" stroke="#0D9488" stroke-width="3" stroke-dasharray="4 4" stroke-opacity="1" />
+    <text x="888" y="122.45" font-size="17" text-anchor="end" font-weight="bold" font-style="normal" fill="#0F766E">已提交 Committed（1–7 达 3/5 多数派）←</text>
+    <text x="908" y="122.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#475569">→ 未提交</text>
   </g>
-
-  <!-- Dedicated Open Vertical AppendEntries Lane (x=786..896, sweeps y=198..422, ZERO collision, OOB=False) -->
-  <g id="rpc-append-pkt" data-pptx-bounds="790 198 102 46">
-    <rect x="790" y="198" width="102" height="46" rx="4" fill="#0F2D42" stroke="#38BDF8" stroke-width="2"/>
-    <text x="841" y="218" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle">AppendEntries</text>
-    <text x="841" y="236" font-family="Consolas, monospace" font-size="11" fill="#CBD5E1" text-anchor="middle">prevIdx=7</text>
+  <g id="p07-iso-logstack" data-pptx-bounds="1042 128 182 300.75">
+    <image href="../images/iso_logstack_fit.png" x="1042" y="128" width="182" height="206" preserveAspectRatio="xMidYMid meet" />
+    <rect x="1054" y="352" width="24" height="20" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="1088" y="363.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">Term 1</text>
+    <rect x="1054" y="380" width="24" height="20" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" />
+    <text x="1088" y="391.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#92400E">Term 2</text>
+    <rect x="1054" y="408" width="24" height="20" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+    <text x="1088" y="419.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">Term 3</text>
   </g>
-
-  <!-- Bottom Left Permanent Explanation: nextIndex Backtracking (Figure 7) -->
-  <g id="nextindex-rule" data-pptx-bounds="56 500 572 152">
-    <rect x="56" y="500" width="572" height="152" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <rect x="56" y="500" width="4" height="152" fill="#38BDF8"/>
-    <use data-icon="tabler-outline/refresh" x="74" y="516" width="22" height="22" fill="#38BDF8"/>
-    <text x="104" y="534" font-size="18" font-weight="700" fill="#E6EDF5">nextIndex 回溯修复冲突 (Figure 7 场景 a–f)</text>
-    <text x="74" y="564" font-size="15" fill="#CBD5E1">新主上任将各 Follower 的 <tspan fill="#38BDF8" font-weight="700">nextIndex</tspan> 初始化为自身末索引 + 1；若
-      <tspan x="74" dy="24">AppendEntries 前驱校验失败，则逐条递减 nextIndex 并重试，直至</tspan>
-      <tspan x="74" dy="24">找到双方一致的最大前缀，随即将 Follower 冲突尾部全部覆写对齐。</tspan>
-      <tspan x="74" dy="24" font-size="13" fill="#94A3B8">优化：Follower 拒绝时可附带冲突任期及首索引，按任期整段跳跃回退 (§5.3)。</tspan>
-    </text>
+  <line x1="56" y1="456" x2="1224" y2="456" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p07-log-matching" data-pptx-bounds="56 474 556.37 171.5">
+    <use data-icon="chunk-filled/link" x="56" y="476" size="22" fill="#1D4ED8" stroke-width="2" />
+    <text x="86" y="491" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">Log Matching 性质（两步数学归纳）</text>
+    <text x="74" y="527.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A" data-pptx-reflow-width="542">1. 同索引同任期必存同指令：Leader 在给定索引与任期至多创<tspan x="74" dy="26.1" data-paragraph-join-space="0">建一条日志，且永不挪动其位置。</tspan></text>
+    <text x="74" y="587" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="542">2. 前驱校验归纳前缀一致：AppendEntries 必核对<tspan x="74" dy="26.1" data-paragraph-join-space="1">(prevLogIndex, prevLogTerm)，匹配即由归纳法确保所有前置日</tspan><tspan x="74" dy="26.1" data-paragraph-join-space="0">志完全相同。</tspan></text>
+    <rect x="56" y="512" width="4" height="129" fill="#1D4ED8" stroke="none" />
   </g>
-
-  <!-- Bottom Center Addressable Visual Target: Conflicting Uncommitted Tail (Exit: exit_dissolve!) -->
-  <g id="conflict-uncommitted-tag" data-pptx-bounds="644 500 248 152">
-    <rect x="644" y="500" width="248" height="152" rx="4" fill="#241922" stroke="#F87171" stroke-width="1.6" stroke-dasharray="6,3"/>
-    <text x="660" y="526" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#F87171">CONFLICT TAIL · TRUNCATE</text>
-    <text x="660" y="550" font-size="14" font-weight="700" fill="#E6EDF5">Follower 冲突未提交段</text>
-    <rect x="660" y="564" width="66" height="34" rx="2" fill="#3B1D24" stroke="#F87171" stroke-width="1.2"/>
-    <text x="693" y="586" font-family="Consolas, monospace" font-size="12" fill="#FCA5A5" text-anchor="middle">T2:x←9</text>
-    <rect x="734" y="564" width="66" height="34" rx="2" fill="#3B1D24" stroke="#F87171" stroke-width="1.2"/>
-    <text x="767" y="586" font-family="Consolas, monospace" font-size="12" fill="#FCA5A5" text-anchor="middle">T3:y←4</text>
-    <rect x="808" y="564" width="66" height="34" rx="2" fill="#3B1D24" stroke="#F87171" stroke-width="1.2"/>
-    <text x="841" y="586" font-family="Consolas, monospace" font-size="12" fill="#FCA5A5" text-anchor="middle">T3:z←8</text>
-    <text x="660" y="622" font-size="13" fill="#FCA5A5">旧主未提交遗留 → 校验通过
-      <tspan x="660" dy="18">后强制删除并追加新主日志</tspan>
-    </text>
+  <line x1="640" y1="472" x2="640" y2="654" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-2" data-pptx-role="decoration" />
+  <g id="p07-conflict-repair" data-pptx-bounds="664 474 559.49 145.4">
+    <use data-icon="chunk-filled/arrows-rotate-clockwise" x="664" y="476" size="22" fill="#0D9488" stroke-width="2" />
+    <text x="694" y="491" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">Figure 7 · 冲突回溯与整段跳跃优化</text>
+    <text x="682" y="527.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F172A" data-pptx-reflow-width="542">• 强制单向覆写：前驱校验失败则递减 nextIndex 回溯直至最大<tspan x="682" dy="26.1" data-paragraph-join-space="0">公共前缀，Follower 截断旧主冲突未提交尾部并覆写新主日志。</tspan></text>
+    <text x="682" y="587" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="542">• 任期跳跃优化：Follower 拒绝时附带冲突任期及该任期首索<tspan x="682" dy="26.1" data-paragraph-join-space="0">引，Leader 按任期整段跳跃回退，无需逐条试探。</tspan></text>
+    <rect x="664" y="512" width="4" height="102.9" fill="#0D9488" stroke="none" />
   </g>
-
-  <!-- Right Companion Panel: Isometric Log Stack + Log Matching Induction -->
-  <g id="replication-sidebar" data-pptx-bounds="908 144 316 508">
-    <rect x="908" y="144" width="316" height="508" rx="4" fill="#142235" stroke="#1F354D" stroke-width="1"/>
-    <rect x="908" y="144" width="316" height="3" fill="#34D399"/>
-
-    <!-- Isometric Log Stack Specimen (400x455 ratio 0.88 -> 176x200) -->
-    <image href="../images/iso_logstack_fit.png" x="978" y="160" width="176" height="200" preserveAspectRatio="xMidYMid meet"/>
-    <line x1="928" y1="372" x2="1204" y2="372" stroke="#1F354D" stroke-width="1"/>
-
-    <text x="928" y="400" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#34D399">LOG MATCHING PROPERTY</text>
-    <text x="928" y="430" font-size="16" font-weight="700" fill="#E6EDF5">数学归纳两步锁定前缀一致</text>
-    <text x="928" y="460" font-size="14" fill="#CBD5E1"><tspan fill="#38BDF8" font-weight="700">① 同索引同任期必同指令</tspan>：
-      <tspan x="928" dy="22">同一任期 Leader 在同一位置至多</tspan>
-      <tspan x="928" dy="22">创建 1 条日志，且永不挪动位置。</tspan>
-      <tspan x="928" dy="28"><tspan fill="#34D399" font-weight="700">② 前驱匹配归纳全前缀一致</tspan>：</tspan>
-      <tspan x="928" dy="22">每次 AppendEntries 必检前一条</tspan>
-      <tspan x="928" dy="22">(prevLogIndex, prevLogTerm)，</tspan>
-      <tspan x="928" dy="22">成功即证明此前所有日志全等。</tspan>
-    </text>
-  </g>
-
-  <!-- Footer -->
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="56 668 1168 34">
-    <line x1="56" y1="670" x2="1224" y2="670" stroke="#1F354D" stroke-width="1"/>
-    <text x="56" y="694" font-size="13" fill="#94A3B8">来源：Ongaro &amp; Ousterhout (2014) §5.3 Log Replication · Figure 6 &amp; Figure 7</text>
-    <text x="1224" y="694" font-family="Consolas, monospace" font-size="13" fill="#94A3B8" text-anchor="end">RAFT / 07</text>
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 25.3">
+    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="56" y="695.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Raft 共识算法深度解析 · USENIX ATC'14 | §5.3 日志复制、提交界线与冲突修复</text>
+    <text x="1224" y="695.9" font-size="14" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#1E40AF">07 / 14</text>
   </g>
 </svg>
