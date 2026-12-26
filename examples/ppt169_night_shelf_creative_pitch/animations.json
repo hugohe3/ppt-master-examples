@@ -6,186 +6,201 @@
       "duration": 0.45
     },
     "animation": {
-      "effect": "none"
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous"
     }
   },
   "slides": {
-    "02_audience_truth_night": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.9
-      },
+    "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.6 },
+      "groups": {
+        "cover-kicker": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.1 },
+        "cover-title": { "effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.25 },
+        "cover-platform": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.55 }
+      }
+    },
+    "02_bedtime_glass": {
+      "transition": { "effect": "fade", "duration": 0.5 },
+      "groups": {
+        "research-section-bar": { "effect": "none" },
+        "s02-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.05 },
+        "s02-us-aasm": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.25 },
+        "s02-norway-shot": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.5 },
+        "s02-insight": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.75 }
+      }
+    },
+    "03_time_use_bls": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "01_cover",
+        "from": "02_bedtime_glass",
         "pairs": {
-          "crescent-mark": {
-            "from": "p01-crescent-mark",
-            "to": "p02-crescent-mark"
-          }
+          "research-bar": { "from": "research-section-bar", "to": "research-section-bar" }
         }
       },
       "groups": {
-        "p02-bedtime-prevalence": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45,
-          "trigger": "after-previous",
-          "delay": 0.1
-        },
-        "p02-sleep-cost": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.45,
-          "trigger": "after-previous",
-          "delay": 0.2
-        }
+        "research-section-bar": { "effect": "none" },
+        "s03-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s03-narrative": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.3 },
+        "s03-chart-header": { "effect": "entrance_fade", "order": 3, "duration": 0.4, "delay": 0.45 },
+        "bls-time-use-chart": { "effect": "entrance_fade", "order": 4, "duration": 0.55, "delay": 0.55 }
       }
     },
-    "05_sleep_proof_and_task": {
-      "groups": {
-        "p05-task-chevron": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.3,
-          "trigger": "after-previous",
-          "delay": 0.15
-        },
-        "p05-task-card": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.5,
-          "trigger": "with-previous",
-          "delay": 0.25
-        }
-      }
-    },
-    "06_the_idea": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.6
-      },
-      "groups": {
-        "p06-hero-plate": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.55,
-          "trigger": "after-previous",
-          "delay": 0.2
-        }
-      }
-    },
-    "07_hero_execution": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 1.0
-      },
+    "04_reading_formats_trends": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "06_the_idea",
+        "from": "03_time_use_bls",
         "pairs": {
-          "hero-book": {
-            "from": "p06-hero-plate",
-            "to": "p07-hero-plate"
-          },
-          "idea-crescent": {
-            "from": "p06-idea-crescent",
-            "to": "p07-hero-crescent"
-          }
+          "research-bar": { "from": "research-section-bar", "to": "research-section-bar" }
         }
+      },
+      "groups": {
+        "research-section-bar": { "effect": "none" },
+        "s04-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s04-chart-header": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.25 },
+        "pew-format-chart": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.35 },
+        "s04-pew-note": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.55 },
+        "s04-pew-depth": { "effect": "entrance_fade", "order": 5, "duration": 0.45, "delay": 0.65 },
+        "s04-nea-trend": { "effect": "entrance_fade", "order": 6, "duration": 0.45, "delay": 0.8 },
+        "s04-uk-nlt": { "effect": "entrance_fade", "order": 7, "duration": 0.5, "delay": 0.95 }
       }
     },
-    "09_social_bookmark_ritual": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
+    "05_strategic_proof_task": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
       "morph": {
-        "from": "08_ooh_transit_poster",
+        "from": "04_reading_formats_trends",
         "pairs": {
-          "ritual-crest": {
-            "from": "p08-ritual-crest",
-            "to": "p09-ritual-crest"
-          }
+          "research-bar": { "from": "research-section-bar", "to": "research-section-bar" }
         }
       },
       "groups": {
-        "p09-bookmark-specimen": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45,
-          "trigger": "after-previous",
-          "delay": 0.15
-        }
+        "research-section-bar": { "effect": "none" },
+        "s05-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s05-rct-header": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.25 },
+        "peoples-trial-chart": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.35 },
+        "s05-honest-framing": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.55 },
+        "s05-aba-context": { "effect": "entrance_fade", "order": 5, "duration": 0.45, "delay": 0.7 },
+        "s05-creative-task": { "effect": "entrance_fade", "order": 6, "duration": 0.55, "delay": 0.85 }
       }
     },
-    "10_instore_dusk_window": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
+    "06_hero_platform": {
+      "transition": { "effect": "fade", "duration": 0.75 },
+      "groups": {
+        "nocturnal-chapter-bar": { "effect": "none" },
+        "s06-platform-copy": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "delay": 0.15 },
+        "s06-hero-plate": { "effect": "entrance_fade", "order": 2, "duration": 0.65, "delay": 0.3 },
+        "s06-craft-cues": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.6 }
+      }
+    },
+    "07_ooh_transit": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
       "morph": {
-        "from": "09_social_bookmark_ritual",
+        "from": "06_hero_platform",
         "pairs": {
-          "ritual-crest": {
-            "from": "p09-ritual-crest",
-            "to": "p10-ritual-crest"
-          }
+          "nocturnal-bar": { "from": "nocturnal-chapter-bar", "to": "nocturnal-chapter-bar" }
         }
       },
       "groups": {
-        "p10-bookclub-anchor": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45,
-          "trigger": "after-previous",
-          "delay": 0.15
-        }
+        "nocturnal-chapter-bar": { "effect": "none" },
+        "s07-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s07-transit-photo": { "effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.25 },
+        "s07-ooh-specs": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.45 }
       }
     },
-    "13_closing_approval": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.6
+    "08_social_bookmark": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
+      "morph": {
+        "from": "07_ooh_transit",
+        "pairs": {
+          "nocturnal-bar": { "from": "nocturnal-chapter-bar", "to": "nocturnal-chapter-bar" }
+        }
       },
       "groups": {
-        "p13-step-1": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.35,
-          "trigger": "after-previous",
-          "delay": 0.15
-        },
-        "p13-step-arrow-1": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.25,
-          "trigger": "after-previous",
-          "delay": 0.08
-        },
-        "p13-step-2": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.35,
-          "trigger": "with-previous",
-          "delay": 0.16
-        },
-        "p13-step-arrow-2": {
-          "effect": "entrance_fade",
-          "order": 4,
-          "duration": 0.25,
-          "trigger": "after-previous",
-          "delay": 0.08
-        },
-        "p13-step-3": {
-          "effect": "entrance_fade",
-          "order": 5,
-          "duration": 0.35,
-          "trigger": "with-previous",
-          "delay": 0.16
+        "nocturnal-chapter-bar": { "effect": "none" },
+        "s08-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s08-flatlay-photo": { "effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.25 },
+        "s08-social": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.4 },
+        "s08-bookmark": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.6 },
+        "s08-bookmark-tally": { "effect": "entrance_fade", "order": 5, "duration": 0.5, "delay": 0.8 }
+      }
+    },
+    "09_dusk_window_friday": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
+      "morph": {
+        "from": "08_social_bookmark",
+        "pairs": {
+          "nocturnal-bar": { "from": "nocturnal-chapter-bar", "to": "nocturnal-chapter-bar" }
         }
+      },
+      "groups": {
+        "nocturnal-chapter-bar": { "effect": "none" },
+        "s09-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s09-store-photo": { "effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.25 },
+        "s09-dusk-window": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.45 },
+        "s09-friday-shelf": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.6 },
+        "s09-pew-bridge": { "effect": "entrance_fade", "order": 5, "duration": 0.5, "delay": 0.8 }
+      }
+    },
+    "10_rollout_matrix": {
+      "transition": { "effect": "fade", "duration": 0.6 },
+      "groups": {
+        "research-section-bar": { "effect": "none" },
+        "s10-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "rollout-matrix-table": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.25 },
+        "s10-cadence-strip": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.5 },
+        "s10-lead-time": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.65 }
+      }
+    },
+    "11_budget_allocation": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
+      "morph": {
+        "from": "10_rollout_matrix",
+        "pairs": {
+          "plan-bar": { "from": "research-section-bar", "to": "research-section-bar" }
+        }
+      },
+      "groups": {
+        "research-section-bar": { "effect": "none" },
+        "s11-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s11-table-title": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.25 },
+        "budget-table": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.35 },
+        "s11-chart-title": { "effect": "entrance_fade", "order": 4, "duration": 0.4, "delay": 0.5 },
+        "budget-donut-chart": { "effect": "entrance_fade", "order": 5, "duration": 0.55, "delay": 0.6 },
+        "s11-budget-insight": { "effect": "entrance_fade", "order": 6, "duration": 0.45, "delay": 0.8 }
+      }
+    },
+    "12_success_signals": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.7 },
+      "morph": {
+        "from": "11_budget_allocation",
+        "pairs": {
+          "plan-bar": { "from": "research-section-bar", "to": "research-section-bar" }
+        }
+      },
+      "groups": {
+        "research-section-bar": { "effect": "none" },
+        "s12-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s12-ritual-label": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.2 },
+        "evening-ritual-loop": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.3 },
+        "s12-signals": { "effect": "entrance_fade", "order": 4, "duration": 0.55, "delay": 0.55 },
+        "s12-boundary": { "effect": "entrance_fade", "order": 5, "duration": 0.45, "delay": 0.8 }
+      }
+    },
+    "13_closing_ask": {
+      "transition": { "effect": "fade", "duration": 0.75 },
+      "groups": {
+        "s13-header": { "effect": "entrance_fade", "order": 1, "duration": 0.5, "delay": 0.15 },
+        "s13-signoffs": { "effect": "entrance_fade", "order": 2, "duration": 0.65, "delay": 0.45 }
+      }
+    },
+    "14_provenance_disclosures": {
+      "transition": { "effect": "fade", "duration": 0.45 },
+      "groups": {
+        "research-section-bar": { "effect": "none" },
+        "s14-header": { "effect": "entrance_fade", "order": 1, "duration": 0.4, "delay": 0.1 },
+        "s14-citations": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.25 },
+        "s14-methodology": { "effect": "entrance_fade", "order": 3, "duration": 0.45, "delay": 0.45 },
+        "s14-rights": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.6 }
       }
     }
   }

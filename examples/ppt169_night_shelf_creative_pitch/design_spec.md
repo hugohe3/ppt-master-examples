@@ -1,423 +1,314 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# The Night Shelf — Fog & Fern Books Creative Pitch - Design Spec
+# The Night Shelf - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | The Night Shelf — Fog & Fern Books Creative Pitch |
+| Project Name | The Night Shelf — Late-Autumn Creative Campaign Pitch for Fog & Fern Books |
 | Canvas Format | PPT 16:9 (1280×720) |
+| Outline Mode | planned |
 | Page Count | 14 |
 | Primary Language | en-US |
-| Target Audience | Owner and core team of Fog & Fern Books (fictional independent bookstore in a mid-size English-speaking city) evaluating a late-autumn flagship campaign that honors print culture while driving measurable evening footfall on an indie budget |
-| Communication Intent | Ground one unforgettable creative campaign idea ("The Night Shelf") in verified reading and bedtime-screen evidence, make the bookstore team feel the idea emotionally, prove its real-world range across OOH, social, bookmark, and storefront rituals, and secure approval to begin late-autumn production with transparent illustrative scope, budget, and measurement |
-| Desired Audience Outcome | The owner and team adopt "The Night Shelf" as Fog & Fern's late-autumn campaign, recognize bedtime screen displacement as a concrete attention opportunity rather than a fading love of books, trust that every touchpoint fits an independent store's craft and budget, and sign off on the illustrative 6-week rollout and observable success signals |
-| Core Message / Ask / Action | People have not stopped loving books—screens simply took the night; "The Night Shelf" gives the last hour before sleep back to print, turning Fog & Fern Books into a nightly neighborhood ritual — approve concept and production quotes for an October launch |
-| Delivery Context | Primary: 15-minute presenter-led agency-to-client creative pitch around the bookstore table with spoken creative-director narration and cinematic slide reveals. Secondary: standalone leave-behind deck for post-meeting review of evidence, rollout schedule, illustrative budget, and source citations |
-| Artifact Afterlife | Client decision leave-behind, creative-direction alignment reference for print, window, and social fabrication, and transparent provenance record separating verified public research from fictional client figures |
+| Target Audience | Independent neighborhood bookstore leadership (Fog & Fern Books, fictional client) evaluating a late-autumn campaign pitch |
+| Communication Intent | Persuade Fog & Fern Books to approve The Night Shelf campaign platform using strictly separated public research, four neighborhood creative executions, a transparent $16,000 illustrative budget, observable success signals, and three practical pre-launch sign-offs |
+| Desired Audience Outcome | Approve the hero platform, lock local print and window fabrication quotes, and greenlight the 6-week autumn rollout |
+| Core Message / Ask / Action | Give the last hour before sleep back to print — One hour. One lamp. One chapter. Turn a phone-lit bedside into a warm, lamp-lit neighborhood ritual without preaching against phones. |
+| Delivery Context | Presenter-led creative agency campaign pitch designed to stand alone cleanly as a leave-behind proposal |
+| Artifact Afterlife | Client review, budget sign-off, and local print/fabrication hand-off |
 | Reading Mode | balanced |
-| Content Strategy | Balanced — build a tight creative-pitch arc from the researched evidence in `night_shelf_research.md` and `night_shelf_research.facts.json` while faithfully preserving all figures, national-instrument boundaries, methodological caveats, and explicit fictional/illustrative disclosures |
-| Design Style | Nocturnal Lamplight Editorial (Custom: `showcase` + `narrative` mode; `photo-editorial` + `editorial` visual style; `warm-scene` + `editorial` AI image rendering; guided by installed `creative-pitch` Style) |
-| AI Image Acquisition Path | api |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction (full English creative-director pitch notes) |
-| Custom Animations | enabled — explicit user instruction and continuity-aware pitch solution (3 focal-subject Morph arcs plus restrained pitch reveals) |
-| Narration Audio | disabled — workflow default |
-| Created Date | 2026-12-13 |
-
-- **Template Application**: Adopt the installed `creative-pitch` Style (`templates/design_spec.style.creative-pitch.md`) as the governing communication method and register discipline across all 14 slides: follow its audience truth → tension/task → one-line idea → hero execution → range/context → plain factual production/measurement arc, keep creative pages sparse and visually unobstructed, enforce a sharp tonal shift from midnight nocturnal creative spreads to plain warm-parchment daylight tables for rollout and budget, maintain strict disclosure between verified public research and fictional/mocked-up client material, and compose every slide freely on a flat 16:9 canvas with no Master/Layout structure.
+| Speaker Notes | enabled — explicit request |
+| Custom Animations | enabled — explicit request |
+| Narration Audio | disabled — default |
+| Required Coverage | Verified public research kept strictly separate by country (US AASM 2025, US BLS ATUS 2025, US Pew Oct 2025, US NEA SPPA 2022, UK NLT 2025, Norway SHOT2022 Mar 2025, People's Trial RCT 2021, and ABA 3,700+ member stores); fictional Fog & Fern Books campaign executions reusing only the five pre-staged assets; illustrative 6-week rollout matrix, $16,000 budget, four observable neighborhood signals, three sign-offs, and full Slide 14 disclosures |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 16:9 |
-| Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
-| Margins | Top/Bottom 48 px, Left/Right 64 px (full-bleed photography permitted to canvas edges on hero and environmental spreads) |
-| Content Area | `x=64..1216` (1152 px wide) × `y=48..672` (624 px tall) |
 
 ## III. Visual Theme
 
 ### Theme Style
-
-- **Mode**: custom
-- **Mode References**: showcase, narrative
-- **Mode Behavior**: Combine `narrative` tension-and-turn persuasion in Act 1 (grounded audience truth building cleanly to a sharp strategic task) with `showcase` visual-led impact in Act 2 (one restrained manifesto reveal followed by spacious, full-frame campaign executions), then shift cleanly into plain, transparent client-decision clarity in Act 3 before a warm nocturnal closing ask.
+- **Mode**: narrative
 - **Visual style**: custom
-- **Visual Style References**: photo-editorial, editorial
-- **Visual Style Behavior**: Pair `photo-editorial` full-bleed nocturnal campaign spreads (generous quiet margins, subtle gradient scrims only where overlay text requires contrast, zero agency frames competing with artwork) with `editorial` typographic discipline on evidence and production pages (literary serif headlines against clean sans body and monospace metadata, hairline structural rules, asymmetric column splits, and plainly styled factual tables on warm reading-lamp parchment).
-- **Theme**: Nocturnal Lamplight Editorial — embodying "The Night Shelf" art direction directly inside the pitch deck through an intentional alternation between midnight library navy (`#141A26`) for nocturnal emotion and campaign executions and warm reading-lamp parchment (`#F6F0E4`) for daylight research charts, sleep proof, and factual production ledgers. Cross-page motif: a luminous amber crescent moon mark (`moon` preset) paired with a fine lamplight rule that guides the reader from cover to bedtime tension, campaign manifesto, and evening touchpoint hours (5:30 PM commute → 9:30 PM bedside → Friday 7:00 PM storefront).
-- **Tone**: Literary, observant, warm, honest, and grounded — persuasive through evidence and tactile craft rather than advertising hype.
+- **Visual Style References**: editorial, photo-editorial
+- **Visual Style Behavior**: Dual-polarity editorial creative agency pitch pairing warm nocturnal lamplight midnight navy scenes (cover, campaign platform & hero key visual, nocturnal executions, and closing ask) with crisp daylight book-paper ivory spreads (research evidence, strategy, rollout matrix, budget allocation, measurement, and disclosures). Magazine typographic hierarchy, fine hairline rules, restrained spun-brass amber and botanical sage accents, generous whitespace, and crisp photo integration using only the five pre-staged visual assets.
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | `#141A26` | Deep midnight library navy — primary canvas for cover, bedtime tension, manifesto, campaign executions, and closing ask |
-| Secondary background | `#F6F0E4` | Warm reading-lamp parchment — daylight canvas for evidence charts, sleep proof, production tables, and provenance appendix |
-| Primary | `#1D2536` | Elevated midnight navy-espresso surface on dark slides, and deep literary ink for primary structures on parchment slides |
-| Accent | `#D99B38` | Glowing lamplight amber-gold — strictly for illumination accents, hairline rules, crescent emblem, key badges, and highlights on dark grounds (never used for body text on light parchment) |
-| Secondary accent | `#4D6E5C` | Muted botanical sage — Fog & Fern Books store identity, reading-positive data series, ritual badges, and calm editorial anchors |
-| Body text | `#EFE8DA` | Warm ivory parchment text on midnight dark backgrounds (high WCAG AAA legibility) |
-| Secondary text | `#9BA5B8` | Moonlight slate for captions, metadata, and subdued labels on midnight dark backgrounds |
-| Divider | `#2F3A4F` | Subtle midnight structural hairline rule on dark grounds |
-| Ink text | `#1B212C` | Deep charcoal-navy primary ink on warm parchment (`#F6F0E4` / `#EAE1D0`) backgrounds |
-| Parchment muted | `#5A5449` | Warm archival slate-taupe for captions, axis labels, and source lines on parchment backgrounds |
-| Parchment surface | `#EAE1D0` | Subtle elevated parchment fill for table headers, callout bands, and source panels on light slides |
-| Parchment divider | `#D8CEBC` | Hairline editorial rules and table gridlines on warm parchment backgrounds |
-| Amber ink | `#8C5A0B` | Deep burnished ochre for warm accent labels and badges on light parchment backgrounds (ensures ≥5.4:1 contrast) |
-| Scrim | `#0C1018` | Deep midnight gradient scrim behind overlay text on full-bleed campaign photography |
-
-### AI Image Strategy
-
-- **Image Rendering**: custom
-- **Image Rendering References**: warm-scene, editorial
-- **Image Rendering Behavior**: Merge `warm-scene` nocturnal tungsten lighting, deep midnight navy-espresso shadows, and tactile paper-and-wood warmth with `editorial` documentary framing, honest real-world architectural scale, crisp natural surfaces, and deliberate negative space for clean native typography. Every generated plate stays completely free of synthetic text or logos so all headlines, captions, and disclosures remain crisp native editable SVG text.
-- **Visual**: Cinematic twilight-to-midnight editorial scenes anchored in deep library navy (`#141A26`), warm brass reading-lamp amber (`#D99B38`), aged cream paper (`#F6F0E4`), and muted botanical sage (`#4D6E5C`), shot with natural depth of field and honest street, bedside, and storefront proportions.
-- **Mood**: Quiet, tactile, nocturnal, and human — like an acclaimed late-autumn photo essay in *Kinfolk* or *The New Yorker* capturing a neighborhood just after dusk.
+| Background | #F7F3EC | Primary crisp daylight book-paper ivory ground for research, strategy, tables, and disclosures |
+| Secondary background | #EDE6DA | Warm linen secondary paper surface for subtle callouts and table banding |
+| Primary | #0F1722 | Warm nocturnal midnight navy canvas for cover, hero visual, executions, and closing |
+| Dark surface | #161D29 | Deep slate night secondary panel on nocturnal spreads |
+| Accent | #D9913B | Warm spun-brass tungsten amber for focal numerals, rules, and highlights |
+| Secondary accent | #4D6B57 | Botanical sage for reading/print series, bookmark motifs, and organic accents |
+| Body text | #1C232D | Deep slate ink primary copy on light book-paper ivory |
+| Dark body text | #F5EFE6 | Cream linen primary copy on midnight navy dark scenes |
+| Secondary text | #5C544B | Muted warm umber captions, axis labels, and source lines on light paper |
+| Dark secondary text | #C4BDB2 | Warm parchment secondary labels and captions on dark nocturnal scenes |
+| Divider | #D8D0C2 | Fine paper hairline rules on light ground |
+| Dark divider | #2A3546 | Subtle midnight hairline rules on dark ground |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | Literary editorial serif | Georgia | — | serif |
-| Body | Clean modern humanist sans | Segoe UI | — | sans-serif |
-| Display | Crisp lining sans numerals | Segoe UI | — | sans-serif |
-| Annotation | Archival technical monospace | Consolas | — | monospace |
-
-- **Title stack**: `Georgia, serif`
-- **Body stack**: `Segoe UI, sans-serif`
-- **Display stack**: `Segoe UI, sans-serif`
-- **Annotation stack**: `Consolas, monospace`
-- **Role rationale**: `Display` uses `Segoe UI` rather than `Georgia` because Georgia renders old-style hanging figures, whereas hero statistics and chart callouts require crisp lining numerals; `Annotation` uses `Consolas` for section kickers, evening timestamps, source attributions, and fictional-disclosure tags to separate editorial metadata from narrative voice.
-
-### Font Size Hierarchy
+- **Title stack**: Cambria
+- **Body stack**: Calibri
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 22 |
-| Title | 38 |
+| Body | 20 |
+| Title | 40 |
 | Subtitle | 28 |
-| Lead | 26 |
-| Annotation | 16 |
-| Footnote | 14 |
-| Chapter Title | 50 |
-| Cover Title | 64 |
-| Hero Number | 72 |
-
-## V. Layout Principles
-
-### Deck-wide Direction
-
-- **Hierarchy direction**: Lead every page with one unmistakable focal anchor — a full-bleed lamplight plate, one statement-scale statistic, a calibrated data chart, or a single manifesto line — then let concise editorial framing and archival monospace attribution support it without competing.
-- **Composition tendency**: Alternate spacious photo-editorial nocturnal spreads (L-shaped text zones, asymmetric 65/35 splits, full-bleed reveals) with crisp column-ruled parchment spreads for evidence charts and plain factual production tables; never place two competing creative executions on one slide.
-- **Cross-page continuity**: Three planned focal-subject Morph arcs link adjacent pages (`P01→P02` crescent emblem scaling into top-right signature, `P06→P07` bedside lamplight plate expanding from restrained manifesto preview into full-bleed hero artwork, and `P08→P09→P10` nocturnal ritual beacon gliding across the 5:30 PM street commute, 9:30 PM bedside table, and Friday 7:00 PM storefront).
-- **Spacing posture**: Variable by page rhythm — ultra-sparse on `anchor` and `breathing` creative reveals, disciplined and scannable on `dense` evidence charts and production tables.
-- **Spacing anchors**: Page margin 64 px, block gap 28 px, column gutter 32 px, corner radius 4 px, body leading 1.38× (30 px at 22 px body).
-
-## VI. Icon Usage Specification
-
-- **Primary bundled library**: tabler-outline
-- **Stroke Width**: 2
-
-| Icon Path | Suitable Scenarios |
-| --- | --- |
-| `tabler-outline/book-2` | Print book reading, evening chapter ritual, print share callouts |
-| `tabler-outline/moon` | Night ritual markers, late-autumn evening indicators |
-| `tabler-outline/lamp` | Reading-lamp cues, illuminated storefront and bedside lighting |
-| `tabler-outline/device-mobile-off` | Bedtime screen pause, phone face-down social ritual |
-| `tabler-outline/bookmark` | Letterpress bookmark giveaway, reading-log return signal |
-| `tabler-outline/building-store` | Fog & Fern storefront window, in-store programming |
-| `tabler-outline/map-pin` | Local neighborhood radius, OOH bus-shelter sites |
-| `tabler-outline/calendar` | 6-week late-autumn rollout schedule and milestone dates |
-| `tabler-outline/clock` | Evening ritual hours (5:30 PM, 9:30 PM, 7:00 PM) and time-use contrast |
-| `tabler-outline/users` | Communal reading, Friday Night Shelf browsing, book-club gap |
-| `tabler-outline/info-circle` | Provenance notes, methodological cautions, fictional client disclosures |
-| `tabler-outline/sparkles` | Editorial lighting highlights and tactile craft markers |
+| Annotation | 15 |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P03 | chart | grouped_bar_chart | Compare U.S. daily hours spent reading for personal interest versus watching television across age groups (BLS ATUS 2025) |
-| P04 | chart | horizontal_bar_chart | Rank U.S. adult 12-month book engagement across all books, print, e-book, audiobook, and book-club participation (Pew Research Center Oct 2025) |
-| P11 | table | record_table | Map the illustrative 6-week integrated touchpoint rollout across role, format/placement, timing, and owner |
-| P12 | table | metric_table | Present the illustrative USD 16,000 production budget breakdown by workstream, scope, cost, and share |
+| 3 | chart | chart/grouped_bar_chart | U.S. BLS ATUS 2025 daily hours reading vs watching television across age groups |
+| 4 | chart | chart/horizontal_bar_chart | Pew Research Center Oct 2025 U.S. adult 12-month book format & book-club breakdown |
+| 5 | chart | chart/column_chart | The People's Trial RCT 2021 self-reported sleep improvement comparison |
+| 10 | table | table/record_table | Illustrative 6-week late-autumn rollout matrix across five neighborhood touchpoints |
+| 11 | chart | chart/donut_chart | Illustrative $16,000 budget allocation share across five workstreams |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `hero_night_shelf.jpg` | 1920×1080 | 16:9 | Cover hero field (P01), restrained manifesto preview (P06), and full-bleed Hero Execution reveal (P07) | Hero | Full-bleed right-weighted editorial backdrop on P01 with quiet left dark field, cropped right-side focal plate on P06, expanding into unobstructed full-bleed hero artwork on P07 | adaptive | ai | Generated | Nocturnal bedside reading vignette: warm brass reading lamp casting focused golden-amber tungsten pool onto an open cream-paged paperback book and botanical sage woven ribbon bookmark on a dark walnut nightstand beside a ceramic teacup, deep midnight indigo-navy shadows filling the left third cleanly for headline legibility, softly blurred rain-flecked autumn window in deep background; zero text, zero logos, zero faces | none | hero_page |
-| `hero_night_shelf_dim.png` | 1280×720 | 16:9 | Hushed atmospheric dusk background for Closing Approval slide (P13) | Derivative | Full-bleed dimmed atmospheric twilight backdrop keeping closing native typography and approval sequence razor-sharp | adaptive | ai | Generated | Derived from hero_night_shelf.jpg; treatment=brightness:0.42,blur:3,fit:1280x720; quiet dimmed lamplight dusk texture for closing commitment slide | none | local |
-| `transit_poster_night.jpg` | 1600×1200 | 4:3 | Environmental street-level OOH bus-shelter poster mockup (P08) | Execution | Left-dominant 65/35 photo-editorial environmental showcase at honest urban pedestrian scale beside concise dark rationale column | adaptive | ai | Generated | Honest dusk street photograph of an illuminated glass bus-shelter poster vitrine on a misty late-autumn city sidewalk at blue hour; inside the vitrine sits a minimalist text-free print poster showing a single warm brass reading lamp glowing over an open paperback book against midnight navy; softly motion-blurred pedestrians in autumn coats pass in light drizzle, amber light reflecting on wet pavement; honest urban scale, zero readable text or brand signage | none | local |
-| `social_night_ritual.jpg` | 1600×1200 | 4:3 | Editorial bedside still life representing the 9:30 PM social prompt and letterpress bookmark ritual (P09) | Execution | Right-stage moody still life complementing left-column night-mode social and bookmark ritual specs | adaptive | ai | Generated | Atmospheric three-quarter overhead editorial still life of a dark walnut nightstand at late evening: a dark smartphone turned face-down beside a neat stack of tactile clothbound and paperback novels, an open book held by a blank textured botanical-sage woven bookmark card, warm amber pool from a brass bedside lamp, small stoneware mug on linen coaster; rich midnight shadows, zero text, zero screen glow, zero logos | none | local |
-| `store_window_dusk.jpg` | 1920×1080 | 16:9 | Architectural dusk photograph of Fog & Fern Books illuminated storefront window display (P10) | Execution | Wide architectural dusk plate framed with an L-shaped midnight editorial rationale band | adaptive | ai | Generated | Architectural dusk photograph of a cozy independent neighborhood bookstore storefront viewed from across a quiet wet twilight street in late autumn; deep charcoal-sage timber framing around a wide glowing glass window revealing tiered warm cedar bookshelves, hanging brass pendant lamps casting amber pools, potted indoor ferns, and warm silhouetted browsers inside against cool deep-indigo evening sky; honest street scale, zero readable text on signs or books | none | hero_page |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| hero_night_shelf.jpg | Warm spun-brass lamp illuminating an open book and botanical-sage ribbon bookmark on a midnight bedside table | adaptive | user | Existing |
+| hero_night_shelf_dim.png | Softly dimmed nocturnal bedside lamp backdrop for atmospheric closing ask | adaptive | user | Existing |
+| transit_poster_night.jpg | Rainy blue-hour autumn neighborhood bus shelter with glowing warm tungsten Night Shelf poster vitrine | adaptive | user | Existing |
+| social_night_ritual.jpg | Bedside flatlay with face-down smartphone beside brass lamp base, stacked books, ceramic mug, open paperback, and botanical-sage bookmark | adaptive | user | Existing |
+| store_window_dusk.jpg | Independent bookstore storefront glowing warm amber at dusk with tiered cedar Night Shelf and hanging brass pendant lamps | adaptive | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: Audience Truth & Tension
+### Part 1: Opening & Cultural Tension
 
 #### Slide 01 - Cover: The Night Shelf
-- **Audience move**: Curious bookstore owner expecting a routine seasonal promo → immediately immersed in an unmistakable, tactile nocturnal literary world.
-- **Relationships**: Cover identity lockup (campaign title + client pairing + subtitle) grounded against the nocturnal hero scene and explicit fictional-pitch disclosure.
-- **Composition**: Full-bleed right-weighted `hero_night_shelf.jpg` with soft left-to-right midnight scrim; prominent luminous amber crescent emblem (`moon` preset, Morph origin) above left-aligned Georgia display title, concise tagline, and archival monospace pitch metadata + explicit fictional disclosure pill along the lower-left edge.
+
+- **Audience move**: Draw Fog & Fern Books into the warm nocturnal mood of the campaign before presenting a single data point
+- **Relationships**: none
+- **Rhythm**: anchor
+- **Cover impact**: Full-bleed midnight bedside scene illuminated by spun-brass tungsten light; headline "The Night Shelf — Giving the last hour before sleep back to print." paired with "One hour. One lamp. One chapter." and clear Fictional Client / Late-Autumn Campaign Pitch label
 - **Title**: The Night Shelf
-- **Core message**: A late-autumn creative campaign pitch to give the last hour before sleep back to print — crafted for Fog & Fern Books.
-- **Cover impact**: Binding hook — "Give the night back to reading" paired with a glowing lamplight paperback emerging out of midnight darkness; composition adaptable.
+- **Core message**: Giving the last hour before sleep back to print — a late-autumn neighborhood campaign pitch for Fog & Fern Books (Fictional Client)
+- **Content**: Campaign platform: The Night Shelf; Subtitle: Giving the last hour before sleep back to print; Hero line: One hour. One lamp. One chapter.; Pitch metadata: Late-Autumn Creative Campaign Pitch for Fog & Fern Books (Fictional Client / Illustrative)
+- **Composition**: Full-bleed dark nocturnal cover using hero_night_shelf.jpg with a wide translucent left-edge gradient scrim leaving the glowing brass lamp, open book, and sage ribbon bookmark fully visible on the right
+
+#### Slide 02 - The Night Is Already Booked — It Just Belongs to Glass
+
+- **Audience move**: Establish the behavioral truth that bedtime is already a daily habit — currently claimed by glowing screens at a real sleep cost
+- **Relationships**: Two separate national study columns contrasted side by side (U.S. AASM adult behavior vs Norway SHOT2022 student dose-response sleep cost), never pooled
+- **Rhythm**: dense
+- **Title**: The Night Is Already Booked — It Just Belongs to Glass
+- **Core message**: Screens dominate the last hour in bed and measurably erode sleep, proving the evening ritual slot already exists
 - **Content**:
-  - Kicker: `CREATIVE CAMPAIGN PITCH · LATE AUTUMN · FOG & FERN BOOKS`
-  - Title: `The Night Shelf`
-  - Subtitle: `Giving the last hour before sleep back to print`
-  - Metadata & Disclosure: `Agency Creative Pitch · Fictional Client & Illustrative Campaign Proposal · Research Grounded in Verified Public Data`
-- **Images**: `hero_night_shelf.jpg` (full-bleed nocturnal hero backdrop, right-weighted focal lamp & open book)
-- **Motion suggestion**: Amber crescent brand emblem acts as Morph source (`P01 → P02`), scaling smoothly into the top-right editorial signature on Slide 02.
-- **Data class**: scenario (Fog & Fern Books and "The Night Shelf" are fictional client/campaign entities; explicitly disclosed on slide)
+  - U.S. Adults in Bed — American Academy of Sleep Medicine (AASM, June 2025; aasm.org; n = 2,007 U.S. adults, ±2 pp margin, self-reported survey): 83% use a screen in bed regularly (50% every night + 33% most/several nights); 26% admit prioritizing phone screen time over recommended sleep
+  - Dose-Response Sleep Cost — SHOT2022 Study (Frontiers in Psychiatry, March 2025; Norway university students aged 18–28, n = 45,202): each +1 hour of screen use after going to bed is associated with +59% higher odds of insomnia symptoms (Odds Ratio 1.59) and −24 minutes less total sleep per night
+  - Geographic boundary note: U.S. adult survey and Norwegian student cohort reported strictly separately
+- **Composition**: Crisp book-paper ivory editorial split with distinct country headers, scaled proportional visual breakdown bar for AASM 50%+33%=83% and 26%, and bold high-contrast dose-response stat callout column for Norway SHOT2022
 
-#### Slide 02 - Audience Truth: The Night Is Already Spoken For
-- **Audience move**: General worry that people are "too busy to read" → sharp realization that bedtime already exists as a universal daily media slot currently captured by glowing screens at a real sleep cost.
-- **Relationships**: contrast between bedtime screen prevalence (U.S. adults) and measured sleep penalty per extra hour in bed (Norwegian student cohort), kept strictly separated by instrument.
-- **Composition**: Dark midnight breathing spread with the Morph-landed amber crescent emblem top-right; left focal hero metric block (`50%` daily + `33%` most/several nights = `83%` combined bedtime screen use; `26%` prioritize phone over sleep), vertical hairline divider, right dose-response sleep penalty callout (`+59%` higher insomnia odds, `−24 min` less sleep per +1 hr in bed) anchored by a crisp nocturnal clock-arc native graphic.
-- **Title**: The night is already spoken for
-- **Core message**: Bedtime is already a daily habit—screens simply claimed it first, and people pay for every extra hour with lost sleep.
+#### Slide 03 - A Time Problem, Not a Love-of-Books Problem
+
+- **Audience move**: Shift the diagnosis from reader apathy to daily leisure time allocation using observed time diaries
+- **Relationships**: Comparison of Reading for Personal Interest vs Watching Television across three U.S. age brackets (Ages 15–24, All Ages 15+, Ages 65+)
+- **Rhythm**: dense
+- **Title**: A Time Problem, Not a Love-of-Books Problem
+- **Core message**: Observed U.S. daily diaries show Americans spend 9.7× more daily hours watching TV than reading for personal interest
 - **Content**:
-  - Kicker: `01 · AUDIENCE TRUTH · BEDTIME BEHAVIOR`
-  - Statement metric 1 (U.S. Adults, AASM June 2025, n = 2,007, ±2 pp): `50%` use a screen in bed every single night; another `33%` most or several nights a week (`83%` total); `26%` prioritize phone screen time over recommended sleep.
-  - Statement metric 2 (Norwegian Students aged 18–28, SHOT2022 / *Frontiers in Psychiatry* Mar 2025, n = 45,202): Each `+1 hour` of screen time after going to bed is associated with `59%` higher odds of insomnia symptoms (`OR 1.59`) and `24 minutes` less sleep.
-  - Methodological footer: Separate national studies (U.S. self-reported survey vs Norwegian university cohort); cited independently, never merged.
-- **Motion suggestion**: Morph destination (`P01 → P02`) for the amber crescent emblem gliding into the upper-right corner; restrained sequential fade for the two evidence zones.
-- **Fact IDs**: F010, F011
+  - Source: U.S. Bureau of Labor Statistics American Time Use Survey (2025 Annual Averages, bls.gov; observed daily time diaries, hours/day)
+  - Ages 15–24: 0.16 hrs/day (~10 min/day) reading vs 1.77 hrs/day TV — next-generation audience indies most need back
+  - All Ages 15+: 0.27 hrs/day (~16 min/day) reading vs 2.61 hrs/day TV — 9.7× more daily hours go to TV than personal reading
+  - Ages 65+: 0.53 hrs/day reading vs 4.30 hrs/day TV — highest reading group still logs >4 hrs TV
+- **Native-ready**: bls-time-use-chart=yes
+- **Composition**: Crisp book-paper ivory spread: left oversized editorial 9.7× takeaway & age-bracket diary notes (~10 min for 15–24, ~16 min for 15+); right native grouped bar chart comparing Reading (botanical sage) vs Watching TV (midnight slate)
 
-#### Slide 03 - Time-Diary Proof: A Time Problem, Not a Love-of-Books Problem
-- **Audience move**: Assumes reading is losing because books feel obsolete → sees hard time-diary measurement proving TV consumes nearly 10× as much of the average day as reading, widest among young adults.
-- **Relationships**: comparison across three age groups (15–24, All 15+, 65+) contrasting daily hours reading for personal interest versus watching television (time-diary values drive chart geometry).
-- **Composition**: Crisp shift to warm reading-lamp parchment (`#F6F0E4`) signaling daylight factual evidence; left 68% holds the calibrated native grouped column chart (`chart/grouped_bar_chart`), right 32% editorial column carries the key takeaway ("9.7× more daily time goes to television than to reading") and the 15–24 youth gap (`0.16 hrs` = ~10 min/day).
-- **Title**: A time problem, not a love-of-books problem
-- **Core message**: Time-diary measurement shows U.S. adults spend nearly ten times longer watching television than reading for personal interest—and among ages 15–24, reading shrinks to ten minutes a day.
+#### Slide 04 - Print Still Leads — Yet Habit Depth and Youth Joy Are Slipping
+
+- **Audience move**: Show that print remains the clear consumer preference while book clubs, reading depth, and UK youth enjoyment signal urgent headroom
+- **Relationships**: U.S. adult format hierarchy (Pew 2025) paired with three strictly separated trend caveats (Pew depth, U.S. NEA 2022 fiction/audiobook nuance, UK NLT 2025 youth 20-year low)
+- **Rhythm**: dense
+- **Title**: Print Still Leads — Yet Habit Depth and Youth Joy Are Slipping
+- **Core message**: Print still doubles e-books among U.S. adults, yet shallow annual volume, a 7% book-club rate, and a 20-year UK youth reading low expose why gentle nightly rituals matter
 - **Content**:
-  - Kicker: `02 · TIME-USE EVIDENCE · BLS ATUS 2025`
-  - Chart data (`daily-leisure-gap`, U.S. Bureau of Labor Statistics American Time Use Survey, 2025 annual averages, hours/day):
-    - Ages 15–24: Reading `0.16` hrs/day (`~10 min`) vs Television `1.77` hrs/day (`~106 min`)
-    - All Ages 15+: Reading `0.27` hrs/day (`~16 min`) vs Television `2.61` hrs/day (`~157 min`)
-    - Ages 65+: Reading `0.53` hrs/day (`~32 min`) vs Television `4.30` hrs/day (`~258 min`)
-  - Editorial takeaway callout: Time-diary evidence (observed daily logs, not self-reported opinion) gives the campaign its sharpest edge: Fog & Fern does not have to persuade people to like books—only to reclaim one hour of the evening.
-- **Visualization**: `daily-leisure-gap`: grouped vertical bar chart (`chart/grouped_bar_chart`) plotting Reading vs Television average hours/day across Ages 15–24, All 15+, and Ages 65+.
-- **Native-ready**: `daily-leisure-gap=yes`
-- **Fact IDs**: F005, F006
+  - U.S. Adult 12-Month Engagement — Pew Research Center (October 2025; n = 8,046 U.S. adults): Any book 75%, Print book 64% (>2× e-books), E-book 31%, Audiobook 26%, Book club participation 7% (women 10% vs men 5% — communal reading largely untapped); Shallow depth: 25% read zero books all year, 38% read only 1–5 books
+  - U.S. Trend Nuance — National Endowment for the Arts (NEA SPPA, 2022, U.S.): 38% read novels/short stories; overall book reading/listening eased from 55% → 52% (honest nuance: audiobooks cushion the drop)
+  - UK Youth 20-Year Low — National Literacy Trust (2025; n = 114,970 UK young people aged 8–18): only 32.7% enjoy reading (−36% vs 2005, 20-year low); daily free-time reading is 18.7% (<1 in 5)
+- **Native-ready**: pew-format-chart=yes
+- **Composition**: Crisp book-paper ivory asymmetric two-zone spread: left native horizontal bar chart for Pew Oct 2025 format & book-club shares (annotating women 10% vs men 5%); right structured evidence ledger separated by country rules (U.S. Pew Depth · U.S. NEA 2022 · UK NLT 2025)
 
-#### Slide 04 - The Opening: Print Still Leads, Yet Habits Are Slipping
-- **Audience move**: Sees a time gap → discovers a double strategic opening: print remains more than twice as popular as e-books, while communal reading (7%) is nearly untouched and youth enjoyment is at a 20-year low.
-- **Relationships**: ranked comparison of U.S. adult 12-month book engagement by format and communal book-club participation (chart), contrasted beside separate U.S. (NEA) and UK (NLT) trend caveats in a sidebar.
-- **Composition**: Warm parchment editorial spread; left 62% features the calibrated native horizontal bar chart (`chart/horizontal_bar_chart`) ranking Pew Oct 2025 engagement shares (`75%` any book, `64%` print, `31%` e-book, `26%` audiobook, `7%` book club) plus a concise callout on depth (`25%` read 0 books, `38%` read 1–5); right 38% editorial panel separates the NEA U.S. trend (with honest audiobook caveat) and UK NLT youth enjoyment record.
-- **Title**: Print still leads—but the daily habit is thinning
-- **Core message**: Three in four U.S. adults still touch a book and print leads e-books two-to-one, yet communal reading sits at just 7% and next-generation daily reading has hit a twenty-year low.
+#### Slide 05 - Credible Evidence Without Overclaiming — And the Creative Task
+
+- **Audience move**: Ground the campaign in honest randomised evidence and thriving indie bookstore momentum, crystallizing the exact four-part creative brief
+- **Relationships**: RCT intervention vs control contrast (The People's Trial 2021) + ABA trade vitality context → four-point Creative Task for Fog & Fern Books
+- **Rhythm**: dense
+- **Title**: Credible Evidence Without Overclaiming — And the Creative Task
+- **Core message**: A modest, honest sleep benefit and a thriving movement of 3,700+ indie stores set up a clear brief: turn Fog & Fern into a warm nightly neighborhood ritual
 - **Content**:
-  - Kicker: `03 · FORMAT & PARTICIPATION · SEPARATE NATIONAL SURVEYS`
-  - Chart data (`reading-format-reach`, Pew Research Center Oct 6–16, 2025, n = 8,046 U.S. adults, past 12 months):
-    - Any book (all or part): `75%`
-    - Print book: `64%`
-    - E-book: `31%`
-    - Audiobook: `26%`
-    - Book club participant: `7%` (women `10%` vs men `5%`)
-  - Depth note (Pew Oct 2025): `25%` read zero books in the past year; `38%` read between 1 and 5.
-  - Trend sidebar — two distinct instruments:
-    - U.S. NEA SPPA (2022): Only `38%` read novels/short stories; total reading-or-listening dipped from `55%` to `52%` over five years — honest nuance: audiobook listening softens the drop, showing attention shifted surfaces rather than abandoning stories.
-    - UK National Literacy Trust (early 2025, n = 114,970 aged 8–18): Free-time enjoyment hit a 20-year low at `32.7%` (−36% since 2005); daily free-time reading fell to `18.7%` (under 1 in 5).
-- **Visualization**: `reading-format-reach`: horizontal bar chart (`chart/horizontal_bar_chart`) plotting U.S. adult 12-month reading formats and book-club participation (Pew Oct 2025).
-- **Native-ready**: `reading-format-reach=yes`
-- **Fact IDs**: F001, F002, F003, F004, F007, F008, F009
+  - Randomised Trial — The People's Trial (Trials 22:873, 2021, PMC8740874; n = 991): Assigned to read a book in bed: 42% felt sleep improved (156/369) vs Did not read in bed: 28% (112/405); +14 percentage points (95% CI: 8–22 pp); honest framing: modest, self-reported benefit — not a clinical cure; credible because Fog & Fern never overclaims
+  - Independent Bookstore Context — American Booksellers Association (bookweb.org): 3,700+ independent member stores supported by ABA (trade membership count, not a national census)
+  - The Creative Task (Fog & Fern Books · Fictional Client): (1) Turn a daytime shop into a nightly neighborhood ritual; (2) Claim the last hour before sleep (already a daily habit); (3) Invite with warm craft, never preach against phones; (4) Execute on an indie store budget
+- **Native-ready**: peoples-trial-chart=yes
+- **Composition**: Crisp book-paper ivory split: left native column chart comparing 42% vs 28% with +14 pp (95% CI 8–22 pp) callout and non-clinical honesty note; right top ABA 3,700+ anchor band + bottom four-point Creative Task editorial stack
 
-#### Slide 05 - Strategic Proof & The Task: Better Nights, Living Trade
-- **Audience move**: Recognizes the problem → sees randomised evidence that reading in bed genuinely helps sleep and that independent bookstores are a living 3,700+ store trade, making the creative task feel inevitable.
-- **Relationships**: contrast between randomised bed-reading sleep outcome (42% vs 28%) and trade vitality (3,700+ ABA stores) converging into one sharp strategic task statement.
-- **Composition**: Warm parchment left/center evidence zone paired with a dramatic deep midnight (`#141A26`) right-hand "The Task" monolith card bridged by a clean amber directional chevron preset — visually heralding the shift from daylight proof into the nocturnal creative world.
-- **Title**: Reading in bed works—and independent stores are ready to lead it
-- **Core message**: Randomised trial evidence shows reading in bed delivers a modest, real sleep benefit, and a 3,700+ store independent trade gives Fog & Fern momentum to claim the evening hour.
+### Part 2: The Nocturnal Campaign World (Fictional Client / Illustrative)
+
+#### Slide 06 - The Big Idea & Hero Key Visual: Give the Night Back to Reading
+
+- **Audience move**: Pivot from daylight evidence into the warm nocturnal visual world and reveal the campaign's signature platform and key visual
+- **Relationships**: Central platform idea anchored by four tangible art-direction details mapped to the hero bedside scene
+- **Rhythm**: breathing
+- **Title**: Give the Night Back to Reading
+- **Core message**: One hour. One lamp. One chapter. Turn a phone-lit bedside into a lamp-lit chapter through warm craft rather than screen-shaming
 - **Content**:
-  - Kicker: `04 · STRATEGIC THOUGHT & THE TASK`
-  - Proof Block 1 — Randomised Trial (*The People's Trial*, *Trials* 2021, n = 991): `42%` (`156/369`) who read a book in bed felt their sleep improved versus `28%` (`112/405`) who did not — a `+14 percentage-point` difference (`95% CI: 8 to 22 pp`). Honest framing: a modest, self-reported improvement—credible precisely because we do not overclaim it as a medical cure.
-  - Proof Block 2 — Living Independent Trade (American Booksellers Association): ABA supports `3,700+` independent member bookstores (a membership count, not a full national census)—positioning Fog & Fern inside a vital cultural movement rather than a rescue story.
-  - Right Midnight Monolith — **The Task**: Move Fog & Fern Books from a daytime errand into a nightly neighborhood ritual—without preaching against technology, and on an independent store's budget.
-- **Fact IDs**: F012, F013
+  - Core Idea: Give the night back to reading — turning a phone-lit bedside into a lamp-lit chapter, a late-autumn neighborhood ritual inviting readers with warm craft rather than preaching against phones
+  - Hero Line: One hour. One lamp. One chapter.
+  - Key Visual Craft: Spun brass lamp, warm tungsten light, cream paperback pages, and botanical-sage ribbon bookmark against midnight darkness
+  - Production Disclosure: AI-generated concept base paired with editable native typography; final print plate shot locally on approval (Fictional Client / Illustrative)
+- **Composition**: Deep midnight navy nocturnal spread showcasing hero_night_shelf.jpg with restrained spun-brass art-direction annotations pointing to lamp, open paperback, and sage ribbon bookmark, paired with clean editorial platform copy on the left
 
-### Part 2: The Idea & Campaign World
+#### Slide 07 - 5:30 PM · Out-of-Home Transit Posters: Meet Them on the Walk Home
 
-#### Slide 06 - The Idea: Give the Night Back to Reading
-- **Audience move**: Anticipates a campaign concept → feels the idea land in one unforgettable, repeatable sentence with zero competing clutter.
-- **Relationships**: Single central manifesto idea paired with its restrained nocturnal visual preview (`hero_night_shelf.jpg`), acting as the emotional fulcrum of the entire pitch.
-- **Composition**: The most restrained slide in the deck (`creative-pitch` Style §III): vast deep midnight navy (`#141A26`) canvas; left/center carries the glowing amber crescent mark (`moon` preset, Morph origin), oversized Georgia manifesto statement with authored spoken line breaks ("Give the night / back to reading."), campaign title ("The Night Shelf"), and one-line strategic bridge; far-right vertical edge holds a quiet cropped preview of `hero_night_shelf.jpg` (`morph-hero-book` Morph origin).
-- **Title**: Give the night back to reading.
-- **Core message**: One repeatable campaign platform — "The Night Shelf" turns the last hour before sleep into Fog & Fern's signature late-autumn ritual.
+- **Audience move**: Bring the campaign into the late-autumn commute so neighbors encounter the warm tungsten invitation on rainy evenings home
+- **Relationships**: Commute cue (5:30 PM blue-hour street scene) linked to placement scale (12 bus shelters, 1.5-mile radius, Weeks 1–4)
+- **Rhythm**: dense
+- **Title**: 5:30 PM · Meet Them on the Walk Home
+- **Core message**: Twelve glowing bus-shelter posters within 1.5 miles turn rainy blue-hour commutes into a warm amber cue for tonight's chapter
 - **Content**:
-  - Kicker: `05 · THE IDEA · FOG & FERN BOOKS`
-  - Statement line: `Give the night` / `back to reading.`
-  - Campaign platform line: `The Night Shelf — a late-autumn neighborhood ritual turning a phone-lit bedside into a lamp-lit chapter.`
-  - Footnote disclosure: `Fictional creative concept for Fog & Fern Books · Concept preview artwork AI-generated`
-- **Images**: `hero_night_shelf.jpg` (restrained right-edge cropped preview plate serving as Morph origin for Slide 07)
-- **Motion suggestion**: Focal-subject Morph origin (`P06 → P07`) — both the cropped bedside lamp plate (`morph-hero-book`) and the amber crescent emblem (`morph-idea-mark`) expand and reposition smoothly onto Slide 07.
-- **Data class**: scenario (fictional campaign platform)
+  - Execution: Out-of-Home Transit Posters (Illustrative · Fictional Client)
+  - Scale & Timing: 12 local bus shelters within a 1.5-mile radius across Weeks 1–4
+  - Craft & Contrast: Warm tungsten amber vitrine glowing against blue-hour autumn rain — zero screen scolding, immediate visual recognition of the spun-brass lamp and open book
+  - Disclosure: Illustrative concept mockup — no paid transit media buy or municipal partnership implied
+- **Composition**: Dark nocturnal photo-editorial split with transit_poster_night.jpg framed large on the left in its natural 4:3 proportion, balanced on the right by a clean 5:30 PM time-stamp kicker, three key execution anchors (12 shelters / 1.5 mi / Weeks 1–4), and disclosure line
 
-#### Slide 07 - Hero Execution: One Hour. One Lamp. One Chapter.
-- **Audience move**: Understands the idea verbally → experiences the full emotional mood and craft of "The Night Shelf" at uncropped cinema scale.
-- **Relationships**: Full-frame campaign hero artwork anchored by a quiet lower-left campaign lockup and subtle rights/concept caption.
-- **Composition**: Full-bleed `hero_night_shelf.jpg` (`morph-hero-book` Morph expansion across 1280×720) with a soft bottom-left nocturnal gradient scrim; zero agency framing or box borders; lower-left holds the Morph-landed amber crescent emblem (`morph-idea-mark`), crisp Georgia campaign headline ("One hour. One lamp. One chapter."), store signature ("Fog & Fern Books · The Night Shelf"), and quiet bottom-right archival caption identifying AI-generated concept artwork.
-- **Title**: One hour. One lamp. One chapter.
-- **Core message**: The hero key visual lets warm lamplight and tactile paper carry the promise—inviting rather than lecturing.
+#### Slide 08 - 9:30 PM · Night-Mode Social & Bedside Bookmark: One Last Scroll, Then Phone Face-Down
+
+- **Audience move**: Bridge the final digital moment directly into a tactile bedside reading habit that brings readers back through Fog & Fern's door
+- **Relationships**: Two paired 9:30 PM rituals — digital scroll-ender (Night-Mode Social) handing off to physical nightstand tracker (Bedside Bookmark → $5 counter credit)
+- **Rhythm**: dense
+- **Title**: 9:30 PM · One Last Scroll, Then Phone Face-Down
+- **Core message**: A quiet 9:30 PM dark-ground post ends the scroll and hands off to a letterpress sage bookmark tracking 7 nights × 15 minutes toward an illustrative $5 credit
 - **Content**:
-  - Kicker: `06 · HERO EXECUTION · KEY VISUAL`
-  - Campaign lockup: `One hour. One lamp. One chapter.`
-  - Signature: `THE NIGHT SHELF · FOG & FERN BOOKS`
-  - Attribution caption: `Concept key visual (AI-generated, text-free base + native type) · Fictional campaign execution`
-- **Images**: `hero_night_shelf.jpg` (full-bleed 1280×720 hero expansion)
-- **Motion suggestion**: Focal-subject Morph destination (`P06 → P07`) expanding the cropped bedside preview into the full-bleed hero key visual while gliding the amber crescent mark into the lower-left campaign lockup.
-- **Data class**: scenario (fictional concept artwork)
+  - Night-Mode Social: 18 dark-ground posts and reels across Weeks 1–6, posted strictly at 9:30 PM — a single quiet prompt built to end the scroll, not compete for screen time
+  - Bedside Bookmark: 3,000 letterpress botanical-sage log cards slipped into every bag and local order; readers tally 7 nights × 15 minutes and return to the counter for an illustrative $5 Night Shelf credit
+  - Visual proof: Bedside flatlay showing face-down phone, warm brass lamp, open paperback, and botanical-sage bookmark (Fictional Client / Illustrative)
+- **Composition**: Dark nocturnal photo-editorial split reversing Slide 07: left editorial two-pillar breakdown (Night-Mode Social + Bedside Bookmark with subtle 7-night tally graphic); right framed 4:3 social_night_ritual.jpg
 
-#### Slide 08 - Out-of-Home: Catching the Dusk Commute at 5:30 PM
-- **Audience move**: Loves the bedside visual → sees how the idea meets real commuters outdoors at dusk in honest neighborhood scale.
-- **Relationships**: Environmental street-shelter poster execution (left 65%) linked to its evening-ritual timing role and transparent mockup disclosure (right 35%).
-- **Composition**: Midnight dark asymmetric 65/35 photo-editorial spread; `transit_poster_night.jpg` occupies the left showcase zone cleanly with zero heavy frame; right column anchors the nocturnal ritual beacon (`morph-ritual-crest`, 5:30 PM Commute — Morph origin for P08→P09→P10), concise execution copy, placement logic (12 bus shelters within 1.5 miles of the shop), and honest "Concept mockup — no media placement implied" note.
-- **Title**: 5:30 PM · Meet them on the dusk walk home
-- **Core message**: Twelve illuminated neighborhood transit posters plant the bedside invitation right as autumn darkness falls and screens begin competing for the evening.
+#### Slide 09 - 5:00 PM Dusk Window & Friday Night Shelf: A Lit Window and a Quiet Friday Shelf
+
+- **Audience move**: Anchor the campaign inside Fog & Fern's physical storefront and resolve Pew's 7% book-club gap with a zero-pressure weekly community ritual
+- **Relationships**: Daily dusk beacon (5:00 PM timer window) paired with weekly gathering (Friday Night Shelf, 7–9 PM, Weeks 2–6) directly answering Pew's 7% formal book-club gap
+- **Rhythm**: dense
+- **Title**: 5:00 PM Dusk Window & Friday Night Shelf
+- **Core message**: A timed 5:00 PM amber storefront beacon and quiet Friday 7–9 PM browsing turn private reading into an effortless neighborhood habit
 - **Content**:
-  - Kicker: `07 · ENVIRONMENT & CONTEXT · OUT-OF-HOME`
-  - Ritual beacon: `5:30 PM · THE COMMUTE`
-  - Execution note: Warm tungsten poster glow stands out against blue-hour rain and cold transit LEDs—using minimal visual poetry rather than dense retail copy.
-  - Illustrative placement: `12 neighborhood bus-shelter vitrines within 1.5 miles of Fog & Fern Books · Weeks 1–4 (Illustrative)`
-  - Disclosure line: `Environmental concept mockup (AI-generated scene) · No media buy or transit partnership implied`
-- **Images**: `transit_poster_night.jpg` (left 65% environmental bus-shelter showcase)
-- **Motion suggestion**: Focal-subject Morph origin (`P08 → P09 → P10`) for the nocturnal ritual beacon (`morph-ritual-crest`), tracking the campaign across three evening hours.
-- **Data class**: scenario (illustrative OOH placement and concept mockup)
+  - 5:00 PM Dusk Window (Weeks 1–6): Tiered cedar Night Shelf and hanging brass pendant lamps on an automatic dusk timer showcasing slim, absorbing paperbacks as evening falls
+  - Friday Night Shelf (7–9 PM, Weeks 2–6): Extended quiet browsing, warm herbal tea, and handwritten bookseller cards — answering Pew's 7% formal book-club participation gap by welcoming solitary readers without formal discussion pressure
+  - Fictional Client / Illustrative concept plate
+- **Composition**: Dark nocturnal panoramic photo-editorial layout: top/wide architectural frame of store_window_dusk.jpg preserving its full 16:9 warm glowing storefront view, anchored below by a clean two-column nocturnal split (5:00 PM Dusk Window vs Friday Night Shelf 7–9 PM)
 
-#### Slide 09 - Social & Bookmark Ritual: Phone Face-Down at 9:30 PM
-- **Audience move**: Sees outdoor awareness → sees how the campaign reaches right onto the customer's nightstand through a dark-mode social cue and a physical letterpress bookmark.
-- **Relationships**: parallel pairing of two nocturnal bedside touchpoints (9:30 PM Night-Mode Social Cards + Letterpress Bedside Bookmark) grounded alongside the bedside still-life photograph.
-- **Composition**: Midnight editorial split; left 46% layers two structured hairline-separated touchpoint blocks with crisp `tabler-outline` icons (`device-mobile-off`, `bookmark`) plus an illustrative 15-minute bedside reading log card preview; right 54% frames `social_night_ritual.jpg` with the Morph-landed nocturnal ritual beacon (`morph-ritual-crest`, 9:30 PM Bedside) anchoring the upper-right corner.
-- **Title**: 9:30 PM · One last scroll, then phone face-down
-- **Core message**: Rather than fighting social feeds during the day, Fog & Fern posts one quiet dark-mode cue at 9:30 PM—and puts a tactile bookmark right on the nightstand.
+### Part 3: Production Plan, Budget & Signals (Fictional Client / Illustrative)
+
+#### Slide 10 - Six-Week Late-Autumn Rollout Matrix (Oct–Nov · Illustrative)
+
+- **Audience move**: Demonstrate operational realism with clear owners, launch windows, and pre-launch lead times fit for an independent bookstore
+- **Relationships**: Five campaign touchpoints mapped across Role in Ritual, Format & Placement, Timing, and Owner, anchored by a 2-week pre-launch production lock
+- **Rhythm**: dense
+- **Title**: Six-Week Late-Autumn Rollout Matrix
+- **Core message**: Five coordinated touchpoints launch across Weeks 1–6 after a 2-week pre-launch lock, leaving Fog & Fern with reusable templates for future autumns
 - **Content**:
-  - Kicker: `08 · RANGE & EXTENSION · SOCIAL & BEDSIDE OBJECT`
-  - Ritual beacon: `9:30 PM · THE BEDSIDE`
-  - Touchpoint A — Night-Mode Social Cards (Illustrative: 18 posts over 6 weeks): Deep midnight graphics posted exclusively at 9:30 PM with a single line ("Put me face-down. Open page one.")—designed to end the scroll rather than extend it.
-  - Touchpoint B — The Bedside Bookmark (Illustrative: 3,000 letterpress sage cards): Tucked into every in-store and local delivery order; includes a 7-night 15-minute reading tally—return a completed bookmark for `$5` off your next Night Shelf paperback.
-  - Disclosure: `Illustrative campaign mechanics & counts · Bedside still life AI-generated`
-- **Images**: `social_night_ritual.jpg` (right-stage editorial bedside still life)
-- **Motion suggestion**: Focal-subject Morph bridge (`P08 → P09 → P10`) moving the nocturnal ritual beacon (`morph-ritual-crest`) from the left commute panel to the upper-right bedside stage.
-- **Data class**: scenario (illustrative social cadence, print run, and $5 voucher mechanic)
+  - Out-of-Home Posters | Spark recognition on commute | 12 bus shelters (1.5 mi radius) | Weeks 1–4 | Agency + Print
+  - Dusk Window Display | Turn storefront into 5 PM lamp | Cedar shelf, brass lamps & timer | Weeks 1–6 | Store + Fabricator
+  - Night-Mode Social | 9:30 PM phone-down prompt | 18 dark-ground cards & reels | Weeks 1–6 | Agency + Store
+  - Bedside Bookmark | Carry store onto nightstand | 3,000 letterpress sage log cards | Weeks 1–6 | Counter & Orders
+  - Friday Night Shelf | Build quiet neighborhood habit | Extended 7–9 PM browse & picks | Weeks 2–6 | Fog & Fern Staff
+  - Lead-Time Reality: Print mechanicals and cedar window fixtures lock 2 weeks pre-launch; editable templates stay with Fog & Fern for future autumn seasons (Illustrative · Fictional Client)
+- **Native-ready**: rollout-matrix-table=yes
+- **Composition**: Crisp book-paper ivory spread: clean full-width native 5-column rollout table on top-center, paired below with a concise 2-week pre-launch → Weeks 1–6 visual phasing bar and lead-time ownership strip
 
-#### Slide 10 - In-Store Experience: The Dusk Window & Friday Night Shelf
-- **Audience move**: Sees street and bedside reach → sees the campaign culminate inside Fog & Fern Books itself, turning the 7% book-club gap into an approachable Friday evening habit.
-- **Relationships**: Storefront physical beacon (`store_window_dusk.jpg`) connected to in-store communal programming ("Friday Night Shelf") and grounded in Pew's 7% book-club opportunity (`F004`).
-- **Composition**: Midnight photo-editorial architectural showcase; `store_window_dusk.jpg` commands the upper-right and right canvas at honest street scale while an L-shaped midnight editorial band along the left and bottom houses the Morph-landed nocturnal ritual beacon (`morph-ritual-crest`, Friday 7:00 PM Storefront), concise programming details, and the Pew `7%` communal-reading insight anchor.
-- **Title**: Friday 7:00 PM · A lit window and a quiet shelf
-- **Core message**: At dusk the storefront flips into an amber neighborhood lantern, hosting extended Friday Night Shelf hours that make shared reading welcoming without formal book-club pressure.
+#### Slide 11 - Illustrative Budget Allocation ($16,000 USD)
+
+- **Audience move**: Give Fog & Fern transparent, indie-scaled cost visibility with zero hidden media fees or inflated agency retainers
+- **Relationships**: Five workstream budgets totaling $16,000 USD (100% allocation) shown simultaneously as exact line-item ledger and proportional donut chart
+- **Rhythm**: dense
+- **Title**: Illustrative Budget Allocation — $16,000 Indie Scope
+- **Core message**: Over half the $16,000 budget funds tangible print and window craft ($8,400), keeping agency overhead lean at 12.5%
 - **Content**:
-  - Kicker: `09 · IN-STORE ENVIRONMENT · THE LANTERN`
-  - Ritual beacon: `FRIDAY 7:00 PM · THE STOREFRONT`
-  - Window Installation: Tiered cedar "Night Shelf" table and hanging brass pendant lamps set on an automatic 5:00 PM dusk timer—curated strictly around slim, absorbing paperbacks built for a one-hour bedtime read.
-  - Friday Night Shelf (Illustrative: Weeks 2–6, 7–9 PM): Quiet extended browsing, warm herbal tea, staff-handwritten night cards, and zero-pressure solo-together reading tables—answering the untapped communal space where only `7%` of U.S. adults currently join formal book clubs (Pew 2025).
-  - Disclosure: `Concept storefront visual (AI-generated) · Illustrative store hours & programming`
-- **Images**: `store_window_dusk.jpg` (architectural dusk bookstore window showcase)
-- **Motion suggestion**: Focal-subject Morph destination (`P09 → P10`) landing the nocturnal ritual beacon (`morph-ritual-crest`) into the lower-left storefront lockup.
-- **Fact IDs**: F004
-- **Data class**: scenario (illustrative window installation and Friday evening programming; `F004` is verified Pew data)
+  - Scope Boundary: $16,000 USD · Valid 30 Days · Excludes Paid OOH Media Buy & Tax · Fictional Client / Illustrative
+  - Print & OOH Assets: 12 posters + 3,000 bookmarks — $4,800 (30.0%)
+  - Dusk Window Build: Cedar shelf, lamps & dusk timer — $3,600 (22.5%)
+  - Social & Editorial: Photography & 18 dark templates — $3,200 (20.0%)
+  - Friday Night Hosting: Extended staffing & tea service — $2,400 (15.0%)
+  - Creative Dir. & PM: Art direction & local press check — $2,000 (12.5%)
+  - Total Illustrative: 6-wk scope (excl. media & tax) — $16,000 (100%)
+- **Native-ready**: budget-table=yes; budget-donut-chart=yes
+- **Composition**: Crisp book-paper ivory executive split: left native 4-column budget table with right-aligned currency/share columns and bold total band; right native donut chart visualizing exact 30.0% / 22.5% / 20.0% / 15.0% / 12.5% shares around a $16,000 center callout
 
-### Part 3: Production Reality, Measurement & Provenance
+#### Slide 12 - Observable Neighborhood Success Signals & Evening Ritual Loop
 
-#### Slide 11 - Production Reality: Illustrative 6-Week Rollout Matrix
-- **Audience move**: Inspired by the creative work → reassured by a sharp shift into plain daylight operational clarity showing every touchpoint, format, timing window, and owner on one editable table.
-- **Relationships**: 5 campaign touchpoints organized across 5 structured columns (Touchpoint, Role in Ritual, Format & Placement, Timing, Owner) as a clean record grid.
-- **Composition**: Plain warm reading-lamp parchment (`#F6F0E4`) following `creative-pitch` Style §IV—sharp visual register shift away from nocturnal drama; concise top header with explicit illustrative badge, full-width native semantic table (`table/record_table`), and clean bottom production note on press lead times and local vendors.
-- **Title**: Six weeks from press check to final Friday night
-- **Core message**: Every touchpoint runs on simple local print, store-team curation, and reusable assets—keeping execution practical for an independent bookstore.
+- **Audience move**: Establish honest, counter-verifiable neighborhood metrics tied directly to each touchpoint — with zero invented ROI multiples
+- **Relationships**: Four sequential evening touchpoints (5:00 PM Dusk → 5:30 PM Commute → 7:00 PM Friday Shelf → 9:30 PM Bedside Ritual) mapped to four observable real-world store signals
+- **Rhythm**: breathing
+- **Title**: Observable Neighborhood Success Signals
+- **Core message**: Measure real footfall, counter redemptions, register basket share, and repeat Friday habits — zero invented ROI multiples
 - **Content**:
-  - Kicker: `10 · PRODUCTION REALITY · ILLUSTRATIVE ROLLOUT PLAN`
-  - Disclosure banner: `ILLUSTRATIVE SCHEDULE — Fictional client plan for Fog & Fern Books (Late Autumn, Oct–Nov)`
-  - Table (`touchpoint-matrix`, 5 rows × 5 columns):
-    - Out-of-Home Posters | Spark recognition on dusk commute | 12 neighborhood bus shelters (1.5 mi) | Weeks 1–4 | Agency + Local Print
-    - Dusk Window Display | Turn storefront into 5 PM lantern | Cedar shelf + brass lamps + dusk timer | Weeks 1–6 | Store Team + Fabricator
-    - Night-Mode Social | Daily 9:30 PM "phone down" cue | 18 dark-ground cards & short reels | Weeks 1–6 | Agency + Store Social
-    - Bedside Bookmark | Carry store onto the nightstand | 3,000 letterpress sage reading-log cards | Weeks 1–6 | Counter + Local Orders
-    - Friday Night Shelf | Turn solo habit into neighborhood ritual | Extended 7–9 PM quiet browse + picks | Weeks 2–6 | Fog & Fern Booksellers
-  - Production note: Print mechanicals and window fixtures lock two weeks prior to launch; all creative templates hand over in editable native formats for future seasonal reuse.
-- **Visualization**: `touchpoint-matrix`: semantic record table (`table/record_table`, `ppt-master.semantic-table.v2`) mapping all 5 campaign touchpoints across Role, Format, Timing, and Owner.
-- **Native-ready**: `touchpoint-matrix=yes`
-- **Data class**: scenario (illustrative 6-week schedule, quantities, and owners)
+  - Top sequence — The Nightly Cadence: 5:00 PM Dusk Window → 5:30 PM Commute Posters → 7:00 PM Friday Night Shelf → 9:30 PM Night-Mode Social & Bedside Bookmark
+  - Signal 01 — Friday Evening Footfall: 7–9 PM door count vs prior autumn Fridays
+  - Signal 02 — Bookmark Returns: Completed 7-night reading log cards redeemed at counter
+  - Signal 03 — Night Shelf Basket Share: Evening paperback share at register
+  - Signal 04 — Habit Carryover: Repeat Friday visitors & newsletter sign-ups
+  - Integrity boundary: Zero invented ROI multiples or fabricated sales lifts; every signal is observed directly at Fog & Fern's door and register (Illustrative · Fictional Client)
+- **Composition**: Crisp book-paper ivory spread: upper horizontal 4-step evening ritual diagram (`s.diagram` sequence with brass connectors from 5:00 PM to 9:30 PM) feeding into four spacious hairline-ruled measurement columns below
 
-#### Slide 12 - Illustrative Budget & Observable Measurement
-- **Audience move**: Sees operational sequence → inspects transparent illustrative production costs alongside honest, store-owned success metrics free of inflated ROI promises.
-- **Relationships**: Left-side illustrative cost table (`budget-allocation`, metric grid with workstream totals) paired beside right-side four observable store-owned measurement signals.
-- **Composition**: Plain warm parchment (`#F6F0E4`) two-zone factual spread; left 62% carries the editable native semantic metric table (`table/metric_table`) with currency, scope, and explicit exclusions (excludes paid transit media buy and local taxes); right 38% displays four concise, hairline-separated observable success signals with subtle `tabler-outline` cues.
-- **Title**: Honest budget, observable neighborhood proof
-- **Core message**: An illustrative $16,000 production scope concentrates spend on durable physical craft, judged strictly by four numbers the bookstore already counts at the register.
+### Part 4: Closing Ask & Formal Disclosures
+
+#### Slide 13 - Three Practical Sign-Offs to Light the Shelf
+
+- **Audience move**: Close with clarity and momentum, turning creative excitement into three concrete, low-friction pre-launch approvals
+- **Relationships**: Sequential three-stage approval ladder (Week −3 Approve Concept → Week −2 Lock Local Quotes → Weeks 1–2 Flip the Dusk Switch)
+- **Rhythm**: anchor
+- **Title**: Three Practical Sign-Offs to Light the Shelf
+- **Core message**: Three straightforward decisions move The Night Shelf from concept to a glowing late-autumn storefront window
 - **Content**:
-  - Kicker: `11 · BUDGET & MEASUREMENT · ILLUSTRATIVE CLIENT FIGURES`
-  - Disclosure tag: `ILLUSTRATIVE — Fictional USD budget, valid 30 days; excludes paid OOH media buy & local sales tax`
-  - Table (`budget-allocation`, 5 workstreams + Total row):
-    - Print & OOH Production | 12 shelter prints + 3,000 letterpress bookmarks | `$4,800` | `30.0%`
-    - Storefront Window Install | Cedar shelf build, brass lamps, dusk timer | `$3,600` | `22.5%`
-    - Social & Editorial Kit | Bespoke photography, dark templates, 18 assets | `$3,200` | `20.0%`
-    - Friday Evening Hosting | Extended staff stipends & warm tea hospitality | `$2,400` | `15.0%`
-    - Creative Direction & PM | Concept finish, art direction, local press check | `$2,000` | `12.5%`
-    - Total Illustrative Scope | 6-week local rollout (excl. paid media & tax) | `$16,000` | `100%`
-  - Right panel — Four Observable Success Signals (zero invented revenue multiples):
-    - Evening Footfall: Friday 7–9 PM door count versus prior late-autumn Fridays.
-    - Bookmark Returns: Completed 7-night bookmarks redeemed at the counter.
-    - Night Shelf Basket Share: Evening paperback unit share from the curated cedar table.
-    - Habit Carryover: Repeat Friday browsers and post-campaign newsletter sign-ups.
-- **Visualization**: `budget-allocation`: semantic metric table (`table/metric_table`, `ppt-master.semantic-table.v2`) detailing the illustrative $16,000 production allocation.
-- **Native-ready**: `budget-allocation=yes`
-- **Data class**: scenario (all budget figures, shares, and measurement targets are illustrative fictional-client planning assumptions)
+  - 01 · Week −3 (Illustrative) — Approve Concept: Sign off on hero line ("One hour. One lamp. One chapter."), curated 24-book Night Shelf list, and bookmark voucher mechanics ($5 credit)
+  - 02 · Week −2 (Illustrative) — Lock Local Quotes: Release letterpress bookmarks (3,000 cards), 12 shelter prints, and cedar window shelf fabrication
+  - 03 · Weeks 1–2 (Illustrative) — Flip the Dusk Switch: Hang street posters Week 1; open the first Friday Night Shelf evening Week 2
+  - Closing sign-off: Fog & Fern Books · The Night Shelf (Fictional Client / Illustrative Pitch)
+- **Composition**: Full-bleed atmospheric dark closing anchored by hero_night_shelf_dim.png with soft dark vignette, bold Cambria closing headline, and three cleanly aligned brass-accented milestone lanes leading into the final campaign signature
 
-#### Slide 13 - Closing & Approval Ask: Light the First Shelf This October
-- **Audience move**: Convinced on emotion, craft, and budget practicality → ready to give a clear green light on the three immediate next steps toward launch.
-- **Relationships**: Central binding closing pledge paired with three sequential approval milestones (order: Approve concept → Lock print & window quotes → Open Friday Night Shelf).
-- **Composition**: Return to hushed nocturnal atmosphere using the dimmed atmospheric `hero_night_shelf_dim.png` derivative across full bleed with subtle midnight vignette; luminous amber crescent emblem anchors the upper-left, large Georgia closing pledge commands the middle, and three crisp hairline-separated approval steps span the lower band with clear illustrative-proposal attribution.
-- **Title**: Let's light the first shelf this October.
-- **Core message**: Approve the Night Shelf direction today so local press checks and window fabrication can open in time for late-autumn darkness.
-- **Closing impact**: Binding takeaway — "Give the night back to reading—starting with one lit window and one Friday table this October"; composition adaptable.
+#### Slide 14 - Provenance, Methodological & Rights Disclosures
+
+- **Audience move**: Leave leadership and reviewers with transparent, auditable public citations and clear fictional/rights boundaries
+- **Relationships**: Two-column compliance reference — Verified Public Research Citations (8 studies) separated from Methodological Boundary and Creative & Rights Disclosures
+- **Rhythm**: dense
+- **Title**: Research Provenance & Campaign Disclosures
+- **Core message**: Every cited statistic traces to a named public study kept strictly separate by country, and all campaign elements are clearly disclosed as illustrative concept work
 - **Content**:
-  - Kicker: `12 · NEXT STEPS · DECISION ASK`
-  - Closing pledge: `Let's light the first shelf this October.`
-  - Sub-line: `Three practical sign-offs move The Night Shelf from pitch table to dusk storefront:`
-  - Sequential steps (Illustrative timeline):
-    - `01 · Week −3 · Approve Concept & Copy` — Sign off on hero line, curated 24-book Night Shelf list, and bookmark mechanics.
-    - `02 · Week −2 · Lock Print & Window Quotes` — Release local letterpress bookmarks, shelter poster prints, and cedar window build.
-    - `03 · Week 1–2 · Flip the Dusk Switch` — Hang transit posters Week 1; open the first Friday Night Shelf evening Week 2.
-  - Footer disclosure: `Fictional agency pitch for Fog & Fern Books · Illustrative timeline & production ask`
-- **Images**: `hero_night_shelf_dim.png` (full-bleed dimmed atmospheric dusk backdrop)
-- **Data class**: scenario (illustrative approval sequence and launch schedule)
+  - Verified Public Research Citations:
+    - Pew Research Center (Oct 2025, n = 8,046 U.S. adults) — book reading formats, volume depth, and book-club participation
+    - U.S. Bureau of Labor Statistics American Time Use Survey (2025 annual averages, bls.gov) — personal reading vs television hours/day
+    - National Endowment for the Arts (NEA SPPA, 2022, U.S.) — fiction reading and overall book engagement with audiobook nuance
+    - UK National Literacy Trust (2025, n = 114,970 UK ages 8–18) — youth reading enjoyment 20-year low and daily reading
+    - SHOT2022 Study (Frontiers in Psychiatry, Mar 2025, n = 45,202 Norway students aged 18–28) — bedtime screen hours, insomnia odds, and sleep duration
+    - American Academy of Sleep Medicine (AASM, June 2025, aasm.org, n = 2,007 U.S. adults, ±2 pp) — bedtime screen habits and phone-over-sleep prioritization
+    - The People's Trial (Trials 22:873, 2021, PMC8740874, n = 991 RCT) — self-reported sleep improvement from reading in bed
+    - American Booksellers Association (bookweb.org) — 3,700+ independent member stores (trade count, not national census)
+  - Methodological Boundary: U.S., UK, and Norwegian studies remain strictly separate and are never pooled into one national claim
+  - Creative & Rights Disclosure: (1) Fog & Fern Books, "The Night Shelf", 6-week schedule, $16,000 budget, and $5 voucher are fictional illustrative pitch constructs; (2) all visual plates and dimmed closing backdrop are AI-generated concept illustrations pending client-approved production photography; (3) street vitrine and storefront mockups do not imply booked media space or third-party partnerships
+- **Composition**: Crisp book-paper ivory two-column editorial appendix with clean hairline rules, legible 15–16 px citation ledger on the left, and structured boundary & rights disclosure column on the right
 
-#### Slide 14 - Appendix: Research Provenance & Creative Disclosure
-- **Audience move**: Wants to verify every number after the meeting → leaves with complete, unmerged source citations, honest methodological caveats, and explicit fictional/AI rights disclosure.
-- **Relationships**: Two-column reference ledger separating Verified External Research (`F001`–`F013`) from Fictional Client & AI Artwork Disclosure.
-- **Composition**: Crisp archival warm parchment (`#F6F0E4`) two-column reference page with monospace citation tags, fine horizontal rules, and clear separation between empirical studies (left 62%) and client/rights disclosure (right 38%).
-- **Title**: Provenance, caveats, and creative disclosure
-- **Core message**: Every audience statistic traces to a named public study with its sample and country intact; every bookstore figure, schedule, and visual execution is transparently disclosed as fictional or AI-generated concept work.
-- **Content**:
-  - Kicker: `APPENDIX · EVIDENCE & RIGHTS LEDGER`
-  - Left Column — Verified Public Research (`F001`–`F013`, never merged across countries):
-    - `F001–F004` · Pew Research Center (Oct 6–16, 2025; n = 8,046 U.S. adults): 75% read ≥1 book; 64% print, 31% e-book, 26% audio; 25% read 0, 38% read 1–5; 7% book club (10% W vs 5% M).
-    - `F005–F006` · U.S. BLS American Time Use Survey (2025 annual averages, time-diary): 0.27 hrs/day reading vs 2.61 hrs TV (15+); 0.16 vs 1.77 hrs (15–24); 0.53 vs 4.30 hrs (65+).
-    - `F007` · National Endowment for the Arts (2022 SPPA, U.S.): 38% literary reading; 52% reading/listening vs 55% five years prior (audiobooks cushion decline).
-    - `F008–F009` · National Literacy Trust (early 2025; n = 114,970 UK 8–18s): 32.7% enjoy reading (20-year low, −36% since 2005); 18.7% read daily.
-    - `F010–F011` · SHOT2022 (*Frontiers in Psychiatry* Mar 2025, n = 45,202 Norwegian students 18–28): +1 hr bed screen = OR 1.59 insomnia, −24 min sleep. AASM (June 2025, n = 2,007 U.S. adults, ±2 pp): 50% daily bed screen, 33% most/several nights, 26% prioritize phone over sleep.
-    - `F012–F013` · *The People's Trial* (*Trials* 2021, n = 991 RCT): 42% vs 28% felt sleep improved (+14 pp, 95% CI 8–22 pp). American Booksellers Association: supports 3,700+ member stores (membership count, not census).
-  - Right Column — Fictional Client & Rights Disclosure:
-    - **Fictional Client & Economics**: Fog & Fern Books, "The Night Shelf" campaign, the 6-week rollout, the `$16,000` budget, and `$5` bookmark voucher are fictional illustrative pitch constructs.
-    - **Concept Artwork & Rights**: All four campaign visual plates (`hero_night_shelf.jpg`, `transit_poster_night.jpg`, `social_night_ritual.jpg`, `store_window_dusk.jpg`) plus the dimmed backdrop derivative are AI-generated concept illustrations created solely for pitch visualization; production photography and talent/location releases would be commissioned upon client approval.
-    - **No Implied Endorsements**: Transit shelter and storefront mockups do not represent contracted media placements or third-party endorsements.
-- **Fact IDs**: F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F012, F013
-- **Data class**: scenario (disclosure column documents fictional client/campaign scope alongside verified `F001`–`F013`)
+## Forbidden
 
-## X. Speaker Notes Requirements
-
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: Creative-director live pitch narration in natural spoken English grounded strictly in each slide's visible facts and creative work; preserve all methodological caveats (separate U.S./UK/Norwegian studies, audiobook nuance, self-reported RCT sleep effect, ABA membership vs census) and explicitly voice the fictional-client/illustrative-budget disclosure on opening, rollout/budget, and closing slides.
-- **Total duration**: 15 minutes (~60–75 seconds per slide, allowing breathing pauses on the manifesto and hero visual reveals)
-- **Notes style**: Conversational creative-director pitch — warm, literary, concise, with crisp spoken bridges between slides and deliberate silence cues on Slide 06 and Slide 07.
-- **Presentation purpose**: Ground one unforgettable creative campaign idea ("The Night Shelf") in verified reading and bedtime-screen evidence, make the bookstore team feel the idea emotionally, prove its real-world range across OOH, social, bookmark, and storefront rituals, and secure approval to begin late-autumn production with transparent illustrative scope, budget, and measurement.
+- No AI-generated or web-fetched new images — reuse only the 5 pre-staged assets in images/ (user)
+- No internal fact IDs (F001-F013), internal filenames, or tool version strings in slide text or speaker notes (user)
+- Never pool U.S., UK, and Norwegian studies into a single national claim (user)
+- Never present fictional client constructs (Fog & Fern Books, $16,000 budget, $5 voucher, 6-week schedule) as real client commitments — always mark Illustrative or Fictional Client (user)

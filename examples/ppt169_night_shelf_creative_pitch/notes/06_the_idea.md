@@ -1,1 +1,0 @@
-Everything we just looked at leads to one simple, repeatable sentence that anyone leaving this room can remember word for word. Give the night back to reading. Our campaign platform is called The Night Shelf—a late-autumn neighborhood ritual turning a phone-lit bedside into a lamp-lit chapter for Fog and Fern Books.
