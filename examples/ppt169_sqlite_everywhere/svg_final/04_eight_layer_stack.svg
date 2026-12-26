@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 L 3 5 z" fill="#0073B7" />
+    </marker>
+    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 L 3 5 z" fill="#0D9488" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FAFC" />
+  <g id="bg-drafting-band" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 114">
+    <rect x="0" y="0" width="1280" height="114" fill="url(#pattern-1)" fill-opacity="1" stroke="none" />
+  </g>
+  <g id="p04-header" data-pptx-bounds="64 30 1099.14 66.8" font-weight="bold" font-style="normal" text-anchor="start">
+    <text x="64" y="43.6" font-size="16" font-family="Consolas" letter-spacing="1" fill="#005A94">SECTION 03 · ENGINE INTERNALS</text>
+    <text x="64" y="84.9" font-size="34" fill="#0F2B46">Eight-Layer Engine: Compile Once, Step Bytecode Row by Row</text>
+  </g>
+  <line x1="64" y1="108" x2="1216" y2="108" fill="none" stroke="#0F2B46" stroke-width="2" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p04-eight-layer-stack" data-pptx-bounds="63.25 125.25 759.5 521.5">
+    <rect x="64" y="126" width="758" height="520" fill="#FFFFFF" stroke="#0F2B46" stroke-width="1.5" />
+    <rect x="64" y="126" width="7" height="65" fill="#0F2B46" stroke="none" />
+    <rect x="80" y="142" width="36" height="32" fill="#E2E8F0" stroke="none" />
+    <text x="98" y="164" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F2B46">01</text>
+    <text x="126" y="151.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Interface</text>
+    <text x="126" y="173.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F2B46">main.c · vdbeapi.c</text>
+    <line x1="336" y1="136" x2="336" y2="181" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text x="348" y="165.25" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Public C API for prepare, step &amp; bind</text>
+    <line x1="64" y1="191" x2="822" y2="191" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="191" width="7" height="65" fill="#0073B7" stroke="none" />
+    <rect x="80" y="207" width="36" height="32" fill="#E0F2FE" stroke="none" />
+    <text x="98" y="229" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#005A94">02</text>
+    <text x="126" y="216.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Tokenizer</text>
+    <text x="126" y="238.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#005A94">tokenize.c</text>
+    <line x1="336" y1="201" x2="336" y2="246" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="218.73">Hand-coded; calls parser (inverts YACC/BISON) —</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="241.77">fast &amp; thread-safe</text><line x1="64" y1="256" x2="822" y2="256" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="256" width="7" height="65" fill="#0073B7" stroke="none" />
+    <rect x="80" y="272" width="36" height="32" fill="#E0F2FE" stroke="none" />
+    <text x="98" y="294" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#005A94">03</text>
+    <text x="126" y="281.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Parser</text>
+    <text x="126" y="303.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#005A94">parse.y (Lemon)</text>
+    <line x1="336" y1="266" x2="336" y2="311" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="283.73">Reentrant, thread-safe; zero memory leaks on syntax</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="306.77">errors</text><line x1="64" y1="321" x2="822" y2="321" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="321" width="7" height="65" fill="#0073B7" stroke="none" />
+    <rect x="80" y="337" width="36" height="32" fill="#E0F2FE" stroke="none" />
+    <text x="98" y="359" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#005A94">04</text>
+    <text x="126" y="346.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Code Generator</text>
+    <text x="126" y="368.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#005A94">select.c · where*.c</text>
+    <line x1="336" y1="331" x2="336" y2="376" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="348.73">Planner evaluates millions of plans → emits VM</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="371.77">bytecode</text><line x1="64" y1="386" x2="822" y2="386" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="386" width="7" height="65" fill="#0F2B46" stroke="none" />
+    <rect x="80" y="402" width="36" height="32" fill="#E2E8F0" stroke="none" />
+    <text x="98" y="424" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F2B46">05</text>
+    <text x="126" y="411.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Bytecode Engine</text>
+    <text x="126" y="433.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F2B46">vdbe.c (VDBE)</text>
+    <line x1="336" y1="396" x2="336" y2="441" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="413.73">Executes compiled sqlite3_stmt row by row via</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="436.77">sqlite3_step()</text><line x1="64" y1="451" x2="822" y2="451" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="451" width="7" height="65" fill="#0D9488" stroke="none" />
+    <rect x="80" y="467" width="36" height="32" fill="#CCFBF1" stroke="none" />
+    <text x="98" y="489" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F6E66">06</text>
+    <text x="126" y="476.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">B-tree</text>
+    <text x="126" y="498.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F6E66">btree.c</text>
+    <line x1="336" y1="461" x2="336" y2="506" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="478.73">Fixed pages; K keys / K+1 ptrs; 64-bit rowid;</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="348" y="501.77">sqlite_schema at P1</text><line x1="64" y1="516" x2="822" y2="516" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="516" width="7" height="65" fill="#0D9488" stroke="none" />
+    <rect x="80" y="532" width="36" height="32" fill="#CCFBF1" stroke="none" />
+    <text x="98" y="554" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F6E66">07</text>
+    <text x="126" y="541.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Pager Cache</text>
+    <text x="126" y="563.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F6E66">pager.c · wal.c</text>
+    <line x1="336" y1="526" x2="336" y2="571" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text x="348" y="555.25" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Page cache, file locking, atomic commit &amp; rollback</text>
+    <line x1="64" y1="581" x2="822" y2="581" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <rect x="64" y="581" width="7" height="65" fill="#0D9488" stroke="none" />
+    <rect x="80" y="597" width="36" height="32" fill="#CCFBF1" stroke="none" />
+    <text x="98" y="619" font-size="16" font-family="Consolas" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F6E66">08</text>
+    <text x="126" y="606.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">OS Interface</text>
+    <text x="126" y="628.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#0F6E66">os_unix.c · os_win.c</text>
+    <line x1="336" y1="591" x2="336" y2="636" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="1" />
+    <text x="348" y="620.25" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Portable VFS operating-system file I/O layer</text>
+  </g>
+  <g id="p04-three-verb-flow" data-pptx-bounds="847 126 370 515.36">
+    <text x="848" y="139.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">THREE-VERB EXECUTION FLOW</text>
+    <line x1="848" y1="152" x2="1216" y2="152" fill="none" stroke="#0F2B46" stroke-width="1.5" stroke-opacity="1" />
+    <g id="v1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="848 168 368 112" fill="#FFFFFF" stroke="#0073B7" stroke-width="2">
+      <path d="M 848 168 L 1197.33 168 L 1216 186.67 L 1216 280 L 848 280 Z" />
+    </g>
+    <text x="868" y="195.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#005A94">1. sqlite3_prepare_v2()</text>
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="868" y="225.3">Compiles SQL via layers 02–04 into</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="868" y="249.06">sqlite3_stmt bytecode.</text><rect x="848" y="314" width="368" height="112" fill="#FFFFFF" stroke="#0F2B46" stroke-width="2" id="v2" />
+    <text x="868" y="341.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">2. sqlite3_step()</text>
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="868" y="371.3">Runs VDBE bytecode instructions to</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="868" y="395.06">yield one row per call.</text><g id="v3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="848 460 368 110" fill="#FFFFFF" stroke="#0D9488" stroke-width="2">
+      <path d="M 848 460 L 1197.67 460 L 1216 478.33 L 1216 570 L 848 570 Z" />
+    </g>
+    <text x="868" y="487.3" font-size="18" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F6E66">3. B-tree → Pager → VFS</text>
+    <text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="868" y="517.3">Maps tables &amp; indexes to fixed-size</text><text fill="#475569" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="868" y="541.06">cached page I/O.</text><g id="connector-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="1032 280 0 34" data-pptx-start-shape-id="v1" data-pptx-start-site="1" data-pptx-end-shape-id="v2" data-pptx-end-site="0" fill="none" stroke="#0073B7" stroke-width="2.5">
+      <path d="M 1032 280 L 1032 314" marker-end="url(#marker-1)" />
+    </g>
+    <g id="connector-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="1032 426 0 34" data-pptx-start-shape-id="v2" data-pptx-start-site="2" data-pptx-end-shape-id="v3" data-pptx-end-site="3" fill="none" stroke="#0D9488" stroke-width="2.5">
+      <path d="M 1032 426 L 1032 460" marker-end="url(#marker-2)" />
+    </g>
+    <line x1="848" y1="586" x2="1216" y2="586" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text fill="#1A1917" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="848" y="611.3"><tspan><tspan font-weight="bold" fill="#0F2B46">B-trees: </tspan><tspan fill="#475569">Tables key on 64-bit signed</tspan></tspan></text><text fill="#1A1917" font-style="normal" font-weight="normal" text-anchor="start" font-size="18" x="848" y="635.06"><tspan><tspan fill="#475569">rowid; indexes store keys only.</tspan></tspan></text></g>
+  <line x1="64" y1="668" x2="1216" y2="668" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-2" data-pptx-role="decoration" />
+  <g id="p04-footer" data-pptx-role="footer" data-pptx-bounds="64 680 1152 16.8" fill="#475569" font-family="Consolas" font-size="14" font-style="normal">
+    <text font-weight="normal" text-anchor="start" x="64" y="691.9"><tspan><tspan>Source: </tspan><a href="https://www.sqlite.org/arch.html"><tspan text-decoration="underline" fill="#0073B7">sqlite.org/arch.html</tspan></a></tspan></text><text x="1216" y="691.9" text-anchor="end" font-weight="bold">04 / 12</text>
+  </g>
+</svg>

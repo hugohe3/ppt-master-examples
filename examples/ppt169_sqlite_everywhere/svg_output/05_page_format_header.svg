@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Arial">
+  <defs>
+    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
+      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
+      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#F8FAFC" />
+  <g id="bg-drafting-band" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 114">
+    <rect x="0" y="0" width="1280" height="114" fill="url(#pattern-1)" fill-opacity="1" stroke="none" />
+  </g>
+  <g id="p05-header" data-pptx-bounds="64 30 1005.33 66.8" font-weight="bold" font-style="normal" text-anchor="start">
+    <text x="64" y="43.6" font-size="16" font-family="Consolas" letter-spacing="1" fill="#005A94">SECTION 04 · ON-DISK FILE FORMAT</text>
+    <text x="64" y="84.9" font-size="34" fill="#0F2B46">Fixed-Size Page Anatomy and the 100-Byte Page 1 Header</text>
+  </g>
+  <line x1="64" y1="108" x2="1216" y2="108" fill="none" stroke="#0F2B46" stroke-width="2" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
+  <g id="p05-page-anatomy" data-pptx-bounds="63.25 122 1153.5 154.8">
+    <text x="64" y="139" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">Page 1 Memory &amp; Disk Regions (File Order)</text>
+    <text x="1216" y="138.45" font-size="17" font-family="Consolas" text-anchor="end" font-weight="bold" font-style="normal" fill="#005A94">Default page: 4,096 B (power of two: 512 B – 65,536 B)</text>
+    <rect x="64" y="156" width="204" height="84" fill="#0F2B46" stroke="#0F2B46" stroke-width="1.2" />
+    <text x="166" y="187.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">100 B DB Header</text>
+    <text x="166" y="216.75" font-size="15" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#E2E8F0">Page 1 only</text>
+    <rect x="268" y="156" width="196" height="84" fill="#0073B7" stroke="#0F2B46" stroke-width="1.2" />
+    <text x="366" y="187.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">Page Header</text>
+    <text x="366" y="216.75" font-size="15" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#FFFFFF">8B leaf / 12B int.</text>
+    <rect x="464" y="156" width="196" height="84" fill="#E0F2FE" stroke="#0F2B46" stroke-width="1.2" />
+    <text x="562" y="187.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F2B46">Cell Pointers →</text>
+    <text x="562" y="216.75" font-size="15" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#005A94">Grows forward</text>
+    <rect x="660" y="156" width="164" height="84" fill="#FFFFFF" stroke="#0F2B46" stroke-width="1.2" />
+    <text x="742" y="187.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F2B46">Unallocated</text>
+    <text x="742" y="216.75" font-size="15" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Free space</text>
+    <rect x="824" y="156" width="232" height="84" fill="#CCFBF1" stroke="#0F2B46" stroke-width="1.2" />
+    <text x="940" y="187.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F2B46">← Cell Content Area</text>
+    <text x="940" y="216.75" font-size="15" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F6E66">Grows backward</text>
+    <rect x="1056" y="156" width="160" height="84" fill="#EDF2F7" stroke="#0F2B46" stroke-width="1.2" />
+    <text x="1136" y="187.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F2B46">Reserved</text>
+    <text x="1136" y="216.75" font-size="15" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Usually 0 B</text>
+    <line x1="64" y1="254" x2="1216" y2="254" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-opacity="1" />
+    <line x1="64" y1="248" x2="64" y2="260" fill="none" stroke="#0F2B46" stroke-width="1.5" stroke-opacity="1" />
+    <line x1="1216" y1="248" x2="1216" y2="260" fill="none" stroke="#0F2B46" stroke-width="1.5" stroke-opacity="1" />
+    <text x="64" y="271.9" font-size="14" font-family="Consolas" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Offset 0</text>
+    <text x="640" y="271.9" font-size="14" font-family="Consolas" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Fixed-size page boundary (default 4,096 B)</text>
+    <text x="1216" y="271.9" font-size="14" font-family="Consolas" text-anchor="end" font-weight="normal" font-style="normal" fill="#475569">Page End</text>
+  </g>
+  <g id="p05-chart-heading" data-pptx-bounds="64 294 530.59 24">
+    <text x="64" y="311" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">100-Byte Database Header Layout on Page 1 (Bytes)</text>
+  </g>
+  <g id="page1-header-bytes" data-pptx-bounds="64 324 760 326" font-size="16" fill="#0F2B46" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" data-pptx-fallback-sha256="2fdc291810444502f02c7a59f0daebcb5095b9bfa53088ed7233534892b19b57"><metadata type="application/json">{"x":64,"y":324,"width":760,"height":326,"style":{"colors":["#0073B7"],"font_family":"Arial","axis_font_size":16,"axis_title_font_size":16,"legend_font_size":16},"categories":["0–15  Magic string","16–23 Page size / format","24–39 Counters / freelist","40–59 Schema / cache / enc.","60–71 User ver. / App ID","72–91 Expansion reserve","92–99 Version metadata"],"axis_titles":{"value":"Section Size (Bytes)"},"plot_area":{"x":300.57,"y":338.4,"width":491.49,"height":246.8},"axes":{"category":{"label_position":"low","color":"#0F2B46"},"value":{"minimum":0.0,"maximum":25.0,"major_unit":5.0,"number_format":"0\"B\"","label_position":"high","major_gridlines":false,"color":"#475569","cross_between":"between"}},"type":"bar","grouping":"clustered","gap_width":80,"overlap":-12,"series":[{"name":"Header Bytes","values":[16,8,16,20,12,20,8]}],"data_labels":{"show_value":true,"number_format":"0\"B\"","position":"outside_end","font_size":16,"color":"#0F2B46","bold":true},"name":"page1-header-bytes"}</metadata><g id="page1-header-bytes-chartArea"><!-- chart-plot-area: object=page1-header-bytes x=300.57 y=338.4 width=491.49 height=246.8 --><g id="page1-header-bytes-value-axis"><text x="444" y="642.8" text-anchor="middle" fill="#0073B7" font-weight="bold">Section Size (Bytes)</text><text x="300.57" y="610.8" text-anchor="middle" fill="#475569">0B</text><line x1="300.57" x2="300.57" y1="338.4" y2="585.2" stroke="#475569" stroke-width="1.35" /><text x="398.87" y="610.8" text-anchor="middle" fill="#475569">5B</text><text x="497.17" y="610.8" text-anchor="middle" fill="#475569">10B</text><text x="595.46" y="610.8" text-anchor="middle" fill="#475569">15B</text><text x="693.76" y="610.8" text-anchor="middle" fill="#475569">20B</text><text x="792.06" y="610.8" text-anchor="middle" fill="#475569">25B</text></g><g id="page1-header-bytes-grid" /><g id="page1-header-bytes-categories"><text x="64" y="360.03">0–15 Magic string</text><text x="64" y="395.29">16–23 Page size / format</text><text x="64" y="430.54">24–39 Counters / freelist</text><text x="64" y="465.8">40–59 Schema / cache / enc.</text><text x="64" y="501.06">60–71 User ver. / App ID</text><text x="64" y="536.31">72–91 Expansion reserve</text><text x="64" y="571.57">92–99 Version metadata</text></g><g id="page1-header-bytes-bars"><rect x="300.57" y="346.23" width="314.55" height="19.59" fill="#0073B7" /><rect x="300.57" y="381.49" width="157.28" height="19.59" fill="#0073B7" /><rect x="300.57" y="416.75" width="314.55" height="19.59" fill="#0073B7" /><rect x="300.57" y="452.01" width="393.19" height="19.59" fill="#0073B7" /><rect x="300.57" y="487.26" width="235.91" height="19.59" fill="#0073B7" /><rect x="300.57" y="522.52" width="393.19" height="19.59" fill="#0073B7" /><rect x="300.57" y="557.78" width="157.28" height="19.59" fill="#0073B7" /><text x="623.12" y="360.03" font-weight="bold">16B</text><text x="465.85" y="395.29" font-weight="bold">8B</text><text x="623.12" y="430.54" font-weight="bold">16B</text><text x="701.76" y="465.8" font-weight="bold">20B</text><text x="544.48" y="501.06" font-weight="bold">12B</text><text x="701.76" y="536.31" font-weight="bold">20B</text><text x="465.85" y="571.57" font-weight="bold">8B</text></g></g></g>
+  <g id="p05-header-notes" data-pptx-bounds="851 294 366 362">
+    <text x="852" y="307.6" font-size="16" font-family="Consolas" text-anchor="start" font-weight="bold" font-style="normal" fill="#005A94">KEY HEADER FIELDS</text>
+    <line x1="852" y1="322" x2="1216" y2="322" fill="none" stroke="#0073B7" stroke-width="2" stroke-opacity="1" />
+    <text x="866" y="349.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">0–15 · Magic String</text>
+    <text x="866" y="374.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="350">Literal "SQLite format 3\0" identifies<tspan x="866" dy="23.4" data-paragraph-join-space="1">every SQLite 3 file.</tspan></text>
+    <rect x="852" y="334" width="3" height="65.5" fill="#0073B7" stroke="none" />
+    <text x="866" y="433.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">16–23 · Page &amp; Format</text>
+    <text x="866" y="458.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="350">Encodes 512–65,536 B page size and<tspan x="866" dy="23.4" data-paragraph-join-space="1">read/write format versions.</tspan></text>
+    <rect x="852" y="418" width="3" height="65.5" fill="#0F2B46" stroke="none" />
+    <text x="866" y="517.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">60–71 · App File Format</text>
+    <text x="866" y="542.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="350">User version &amp; App ID power native app<tspan x="866" dy="23.4" data-paragraph-join-space="1">document files.</tspan></text>
+    <rect x="852" y="502" width="3" height="65.5" fill="#0D9488" stroke="none" />
+    <text x="866" y="601.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F2B46">72–99 · Forward Proofing</text>
+    <text x="866" y="626.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569" data-pptx-reflow-width="350">20 B expansion reserve plus SQLite<tspan x="866" dy="23.4" data-paragraph-join-space="1">version metadata.</tspan></text>
+    <rect x="852" y="586" width="3" height="65.5" fill="#D97706" stroke="none" />
+  </g>
+  <line x1="64" y1="668" x2="1216" y2="668" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-2" data-pptx-role="decoration" />
+  <g id="p05-footer" data-pptx-role="footer" data-pptx-bounds="64 680 1152 16.8" fill="#475569" font-family="Consolas" font-size="14" font-style="normal">
+    <text x="64" y="691.9" text-anchor="start" font-weight="normal"><tspan x="64" dy="0"><tspan>Source: </tspan><a href="https://www.sqlite.org/fileformat2.html"><tspan text-decoration="underline" fill="#0073B7">sqlite.org/fileformat2.html</tspan></a></tspan></text>
+    <text x="1216" y="691.9" text-anchor="end" font-weight="bold">05 / 12</text>
+  </g>
+</svg>
