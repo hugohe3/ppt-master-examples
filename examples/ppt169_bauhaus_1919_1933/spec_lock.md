@@ -7,64 +7,55 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 对设计史感兴趣的大众与设计专业学生
-- objective: 讲清包豪斯三阶段、预备课程与双导师制、核心人物档案、四件代表作品及关闭后的流散延续，使听众把作品与“艺术×工业”方法相连并理解理念去向
-- core_message: 包豪斯只存在 14 年、三易其址，却把“造型教育 + 工坊生产”变成可迁移的方法，并经由流散延续为现代设计的通用语法
+- audience: 设计史研究者、建筑与工业设计从业者及现代主义文化读者
+- objective: 以档案编年与作品证物系统阐释包豪斯 1919–1933 如何从一所德国学校演变为现代设计的通用方法论 / 理解包豪斯三城三校长的演进脉络、双导师工坊与预备课机制、代表作的几何与工业转向及其全球流散后的持久方法遗产
+- core_message: 包豪斯留下的不是某种怀旧风格，而是“基础课 + 工坊 + 工业”的现代设计通用语法
 - consumption_mode: balanced
 
+## project
+- outline_mode: planned
+- page_count: 13
+
 ## mode
-- mode: custom
-- mode_references: narrative, instructional
-- mode_behavior: 叙事弧（宣言→三地十四年→方法→作品证据→1933 关闭→流散延续与结语），方法段按 instructional 先基础课后工坊再人物拆解；标题写成推进的判断句，数据与档案页采用规整结构便于对照。
+- mode: narrative
 
 ## visual_style
 - visual_style: custom
-- visual_style_references: editorial, photo-editorial
-- visual_style_behavior: 暖白纸本底上的展览图录编辑排版：细规则线、栏线、编号 kicker、Arial Black 巨型年份锚定页面；照片做编辑式裁切——放入圆/方/三角窗口、跨越栏线或满版铺底；包豪斯基本形作为页面场、图片遮罩与原生预设几何锚点，每页至多一个主形，朱红只给一个焦点，零阴影零圆角卡片，层次靠规则线粗细、纸面色阶与留白建立。
+- visual_style_behavior: Authentic Bauhaus primary-color constructivist editorial monograph. Anchor every light slide on archival cream (`#F6F2E9`) and crisp white plates (`#FFFFFF`) structured by orthogonal modular grids, bold single-weight black rules (`#181818`), and restrained primary vermilion red (`#C8281D`), cobalt blue (`#1B4E9B`), and graphic cadmium yellow (`#D4960A`, paired with `#181818` ink) conceptual color zones; shift solely on Slide 11 (`1933：被迫落幕`) to a jet-black archival ground (`#151515`) for narrative gravity. Maintain strict typographic hierarchy, generous negative space, crisp 0 px geometric corners, flat 2D planes without decorative drop shadows, and >= 4.5:1 text contrast on every surface.
+- visual_style_references: swiss-minimal, editorial
 
 ## colors
-- background: #F2EEE5
-- secondary_bg: #E4DDCF
-- primary: #161616
-- accent: #C23B22
-- secondary_accent: #B8862B
-- body_text: #1E1E1C
-- secondary_text: #6B665C
-- divider: #BDB5A6
-- image_rendering: custom
-- image_rendering_references: corporate-photo, screen-print
-- image_rendering_behavior: 纪实摄影的真实材质与景深描绘无人工坊，整体压成墨黑×纸白双色调并带轻微半调网点与纸纹；安静、空旷、无文字无人物，可与历史照片同页并置。
+- bg: #F6F2E9
+- secondary_bg: #FFFFFF
+- primary: #181818
+- accent: #C8281D
+- secondary_accent: #1B4E9B
+- text: #181818
+- secondary_text: #4A463F
+- divider: #CFC8B8
 
 ## typography
-- font_family: "Microsoft YaHei", Arial, sans-serif
-- title_family: "Microsoft YaHei", Arial, sans-serif
-- body_family: "Microsoft YaHei", Arial, sans-serif
-- display_family: "Arial Black", "Microsoft YaHei", sans-serif
-- quote_family: SimSun, Cambria, serif
-- body: 22
-- title: 40
-- subtitle: 28
-- lead: 26
-- table_cell: 18
+- title_family: Arial, Microsoft YaHei
+- body_family: Arial, Microsoft YaHei
+- body: 19
+- title: 38
+- subtitle: 24
 - annotation: 16
-- kicker: 15
-- footnote: 13
-- cover_title: 72
-- display: 120
-- quote: 34
+- font_family: Arial, Microsoft YaHei
 
 ## icons
-- library: none
-- inventory: none
+- library: tabler-outline
+- inventory: tabler-outline/external-link, tabler-outline/hand-click, tabler-outline/building-arch, tabler-outline/compass, tabler-outline/book-2, tabler-outline/award, tabler-outline/arrow-right, tabler-outline/globe, tabler-outline/map-pin, tabler-outline/geometry
+- stroke_width: 2
 
 ## images
-- dessau_duotone: images/dessau_duotone.jpg | source=web | crop=adaptive
-- dessau_building: images/dessau_building.jpg | source=web | crop=adaptive
-- feininger_cathedral: images/feininger_cathedral.jpg | source=web | crop=no-crop
-- workshop_scene: images/workshop_scene.jpg | source=ai | crop=adaptive
-- mt8_lamp: images/mt8_lamp.jpg | source=web | crop=adaptive
-- wassily_chair: images/wassily_chair.jpg | source=web | crop=adaptive
-- tel_aviv_white_city: images/tel_aviv_white_city.jpg | source=web | crop=adaptive
+- image_01: images/dessau_duotone.jpg | source=user | crop=adaptive
+- image_02: images/feininger_cathedral.jpg | source=user | crop=no-crop
+- image_03: images/workshop_scene.jpg | source=user | crop=adaptive
+- image_04: images/dessau_building.jpg | source=user | crop=adaptive
+- image_05: images/mt8_lamp.jpg | source=user | crop=no-crop
+- image_06: images/wassily_chair.jpg | source=user | crop=no-crop
+- image_07: images/tel_aviv_white_city.jpg | source=user | crop=adaptive
 
 ## page_rhythm
 - P01: anchor
@@ -73,11 +64,11 @@
 - P04: dense
 - P05: dense
 - P06: dense
-- P07: anchor
-- P08: dense
-- P09: dense
-- P10: dense
-- P11: breathing
+- P07: breathing
+- P08: breathing
+- P09: breathing
+- P10: breathing
+- P11: anchor
 - P12: dense
 - P13: anchor
 
@@ -93,6 +84,6 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- zero shadows, zero rounded SaaS cards (user)
-- Do NOT call image_gen.py or download unverified images (user)
-- Use ONLY verified facts and dates from sources/bauhaus_1919_1933_research.md and .facts.json (user)
+- No AI-generated images (user)
+- No ↗ character anywhere on slides; use tabler-outline/external-link icon or → instead (user)
+- Every text element must achieve >= 4.5:1 WCAG contrast against its background (user)
