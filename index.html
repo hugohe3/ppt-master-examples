@@ -966,10 +966,9 @@
             }
             try {
                 const data = await loadExamplesData();
-                // Keep the featured runs in catalog order, then show the rest newest first.
+                // Show newest-modified examples first across All and category views.
                 projects = (data.projects || []).slice().sort((a, b) => {
-                    if (a.showcase || b.showcase) return Number(!!b.showcase) - Number(!!a.showcase);
-                    return String(b.generatedAt || '').localeCompare(String(a.generatedAt || ''));
+                    return String(b.updatedAt || b.generatedAt || '').localeCompare(String(a.updatedAt || a.generatedAt || ''));
                 });
                 showcase = data.showcases?.deepseek_flash;
                 benchmarksData = data.benchmarks || {};
@@ -1168,6 +1167,9 @@
             grid.innerHTML = '';
 
             const filtered = projects.filter(p => matchesFilter(p, filter));
+            if (filter === 'deepseek-flash') {
+                filtered.sort((a, b) => String(a.id || '').localeCompare(String(b.id || '')));
+            }
 
             filtered.forEach(project => {
                 const meta = project.deepseekMeta;
@@ -1199,7 +1201,7 @@
 
                 card.innerHTML = `
                     <div class="card-preview">
-                        ${project.generatedAt ? `<time class="card-badge" datetime="${project.generatedAt}">${t.generated(project.generatedAt)}</time>` : ''}
+                        ${project.generatedAt ? `<time class="card-badge" datetime="${project.updatedAt || project.generatedAt}">${t.generated(project.generatedAt)}</time>` : ''}
                     </div>
                     <div class="card-content">
                         <h3 class="card-title">${escapeHtml(project.title)}</h3>
