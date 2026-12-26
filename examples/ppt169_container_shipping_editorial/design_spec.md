@@ -1,234 +1,399 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# 集装箱如何改变世界 - Design Spec
+# container_shipping_editorial_v2_ppt169_20261212 - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | 71_opt_container_shipping |
-| Canvas Format | PPT 16:9 (1280×720) |
-| Outline Mode | planned |
+| Project Name | container_shipping_editorial_v2_ppt169_20261212 |
+| Canvas Format | PPT 16:9 (ppt169) 1280 × 720 |
 | Page Count | 12 |
 | Primary Language | zh-CN |
-| Target Audience | 公司读书会成员与商业、经济史及全球供应链读者 |
-| Communication Intent | 深度导读马克·莱文森《The Box》，以历史现场、装卸成本骤变、国际标准化博弈与计量经济学实证，呈现集装箱如何重塑全球贸易与港口形态 |
-| Desired Audience Outcome | 理解真正改变世界的并非铁盒子本身，而是各方让利达成的全球接口标准，并围绕标准红利与转型代价展开读书会讨论 |
-| Core Message / Ask / Action | 改变世界的不是铁盒子，而是所有人同意用同一个盒子；标准化释放百倍装卸效率与跨国贸易跃升，也深刻改写港口劳动力与城市空间 |
+| Target Audience | 公司读书会成员，来自不同部门、非物流专业；读过或没读过《集装箱改变世界》都有，对“一个铁盒子怎么会那么重要”普遍存疑 |
+| Communication Intent | 先用 1956 年那一船的具体场景把话题从“物流常识”拉到“历史转折”，再以量化对照与体系比较解释标准化与多式联运两个机制，最后交代代价与今天的量级，并留下可现场点击展开讨论的问题；顺序不可颠倒，机制部分优先于规模数字 |
+| Desired Audience Outcome | 能复述集装箱化成立的三个条件（箱、标准、整条链路），能说出至少两组带年份的量化对照（5.83 美元/吨 → 0.16 美元/吨；完全集装箱化当期 +248%、15 年累计 +517%），并愿意就“今天什么东西可能是下一个集装箱”现场发言 |
+| Core Message / Ask / Action | 改变世界的不是那个铁盒子，而是所有人同意用同一个盒子——真正稀缺的是让各方放弃自有方案的那套标准 |
+| Delivery Context | 主要为读书会现场主讲约 25 分钟，有投影、可随时打断并用末页讨论触点展开现场问答；次要为会后单独翻阅并可点击溯源的读书笔记 |
+| Artifact Afterlife | 读书会记录留档，内部分享转发，后续读书会的选题参考与原生可编辑 PowerPoint 示范卷 |
 | Reading Mode | balanced |
-| Image Usage | provided |
-| AI Image Acquisition Path | none |
+| Content Strategy | 平衡默认：以研究补充包（`sources/container_shipping_research.md` 与 `.facts.json`）的核实事实为准重新组织叙事线，不照抄来源顺序；所有外部事实保留出处与年份，自建归类框架在页面上标注「整理」 |
+| Design Style | 杂志式满幅照片编辑体（custom mode + custom visual style），满幅夜港与纪实照片承担论证，文字反白压在黑色渐变 scrim 上；无照片深底页与分栏暗面承托原生数据图表与细线对比表，绝不使用圆角 SaaS 卡片或投影 |
+| AI Image Acquisition Path | auto（本卷 15 张核定摄影素材已就绪于 `images/`，沿用 `image_prompts.json` 与 `image_prompts.md` 归档，不触发新 AI 生图） |
+| Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit |
-| Custom Animations | enabled — explicit |
-| Narration Audio | disabled — default |
-| Required Coverage | 1956年Ideal X单吨装卸成本对比原生水平条形图（$5.83 vs $0.16）；1956散杂货与ISO体系原生5×3对照表；ISO 668/1161/TEU三支柱与越战回程空箱亚洲干线；Bernhofen等JIE 2016计量贸易效应原生水平条形图（+517%/+258%/+101%/+60%）；P12三组onClick交互讨论卡与三条官方可点击出处链接 |
+| Speaker Notes | enabled — 委托确认下的最终 Stage-2 主动值 true（工作流默认亦为 enabled）；读书会主讲需要 12 页完整的口语讲述线、口径冲突提醒与现场讨论抓手 |
+| Custom Animations | enabled — 委托确认下的最终 Stage-2 主动值 true；全卷包含 6 处跨页 Slide-local `chapter-rail` Morph 链（P01→P05 与 P07→P09）、方向性擦除、核心数字轻度强调、旧体系退暗（`after_effect: dim`）与 P12 读书会 3 项交互式点击讨论触发器；结构化页面的 picture/text 槽为版式占位符，绝不参与 Morph |
+| Narration Audio | disabled — 委托确认下的最终 Stage-2 主动值 false；现场主讲人讲述，无需旁白音轨 |
+| Created Date | 2026-12-12 |
+
+- **Template Application**: 委托确认后已安装库版式 `skills/ppt-master/templates/layouts/editorial_bleed/` 至本工程 `templates/`，完整使用其全部 10 个原型，`chapter_full`（P02、P07）与 `full_statement`（P06、P10）各用两次、其余 8 个各用一次，共 12 页。严格遵守结构化契约：Master 键 `editorial_bleed_master`、10 个 Layout 键、固定原子 `id`/几何与全部槽位 `id`/类型/`idx`/默认 `bounds` 一律保持不变；每页 scrim 仍作为 Slide 本地 `decoration` 置于图片槽之后。允许改动的为：(1) 将原型预览配色替换为本卷锁定的港口夜色板（`master-background` `#0B1220`，`split-bleed-accent`/`split-bleed-reverse-accent`/`full-statement-accent` `#E2761C`）；(2) 文字载体采用本卷锁定的字体栈与角色字号，并保证基线落在原槽位框内；(3) 照片载体 `preserveAspectRatio` 改为 `xMidYMid slice` 实现满幅出血裁切；(4) 按需微调 Slide 本地 scrim 渐变停靠点（含 P12 顶部浅天空的克制暗带），确保照片上文字对比度全部超过 4.5:1。Slide 本地新增的原生图表（P04、P10）、原生语义对照表（P06）、Office 预设编辑几何标记、来源行、「整理」徽标、P12 交互讨论触点与官方参考超链接均作为 Slide 本地对象排布于暗面留白或压暗安全区，不侵入任何版式占位符契约。
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 16:9 |
+| Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
+| Margins | 文字四边 80 px；图片不留边，至少触及一条画布边 |
+| Content Area | 文字 80,80 – 1200,640；图片为整幅或原型声明的分幅区域 |
 
 ## III. Visual Theme
 
 ### Theme Style
 
-- **Mode**: narrative
-- **Visual style**: photo-editorial
+- **Mode**: custom
+- **Mode References**: narrative, showcase
+- **Mode Behavior**: 以 1956 年 4 月 26 日那一船的三个具体数字开场，按“旧世界的代价 → 那一船与 97% 成本断崖 → 为什么它没有立刻改变世界 → 体系对照与标准三件事 → 战争把箱子推向亚洲 → 量化验证与代价量级 → 留给读书会的三个现场讨论题”推进张力弧；每章以可争论判断收束。页面节奏保持 showcase 的克制：一页一个核心主张，关键量化对照用原生横向条形图与暗底细线表直接呈现，解释留给讲者与备注。
+- **Visual style**: custom
+- **Visual Style References**: photo-editorial, editorial, data-journalism
+- **Visual Style Behavior**: 满幅照片承担论证（photo-editorial）：每页图片至少触及一条画布边，文字反白压在黑色渐变 scrim 上，版面绝不出现圆角卡片或投影。层级由 editorial 杂志规矩建立：6 px/8 px 集装箱橙短棒作为章节与断言起笔，辅以克制的 Office 预设编辑几何（切角徽标 `snip1Rect`、引用方括号 `leftBracket`/`rightBracket`、流向箭头 `chevron`/`rightArrow`/`downArrow`、章节菱形 `diamond`）。证据层按 data-journalism 处理：无照片深底与分栏暗面承载原生横向条形图与细横线对照表，每一页外部事实附 16 px 来源行与年份，自建归类框架标「整理」，唯一热点色集装箱橙 `#E2761C` 只给核心数字、关键条柱与一个关键词。
+- **Theme**: 港口夜色里的杂志长报道——深海蓝黑 `#0B1220` 作为底板，历史段落走暖灰单色调、当代段落走冷色夜景，同一张照片以“压暗预告 → 全幅展开”和“四格右下巨轮 → 整幅收束”构成跨页视觉连续性，Slide 本地 `chapter-rail` 携带橙色菱形标通过 Morph 在章节内部平滑迁移。
+- **Tone**: 克制、具体、有实证分量、可现场争论；像《经济学人》或《国家地理》的跨页深度图版。
 
 ### Color Scheme
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #10151B | Deep harbor charcoal primary canvas |
-| Secondary background | #171F28 | Dark maritime slate surface for panels, tables, and structured bands |
-| Primary | #5B98BF | Maritime steel blue structural accent and secondary chart series |
-| Accent | #E57A25 | Sodium-vapor gantry amber-orange focal highlight, key figures, and lead data bars |
-| Secondary accent | #8DB7D2 | Mist steel blue subtle highlight and interactive hover/cue tone |
-| Body text | #F4F1EA | Warm parchment white primary copy and headlines |
-| Secondary text | #C2CBD4 | Crisp light-slate captions, figure notes, and source citations (>=4.5:1 on dark ground) |
-| Divider | #2B3847 | Fine harbor steel hairlines, editorial rules, and table gridlines |
+| Background | #0B1220 | 深海蓝黑底板，Master 背景；在分栏文字半幅与两张 `full_statement` 完整显现 |
+| Secondary background | #16212F | 次级暗面，供表格表头、编辑呼出带与互动按钮底面使用 |
+| Primary | #4A86B4 | 港口钢蓝，次级强调：对照条柱、方括号、徽标描边与次级路径标记 |
+| Accent | #E2761C | 集装箱橙，全卷唯一热点：核心数字、主角条柱、章节短棒与关键判断词 |
+| Secondary accent | #BCD4E8 | 浅钢蓝，章节眉标、`整理` 标记、图表标题与可点击参考链接 |
+| Body text | #E8EFF6 | 反白主标题、正文与表格核心文本 |
+| Secondary text | #C7D3DE | 来源行、归属行、章节描述与表格辅助说明 |
+| Divider | #2B3A4C | 细横分隔线、图表轴线与表格水平细线 |
+| Scrim | #000000 | 所有照片压字渐变的墨色（以 stop-opacity 分级，绝不用实心 rect） |
+| Surface | #16212F | 暗面表头与克制编辑面板承托 |
+
+### AI Image Strategy
+
+- **Image Rendering**: custom
+- **Image Rendering References**: corporate-photo, editorial
+- **Image Rendering Behavior**: 沿用既有 15 张纪实摄影素材（已归档于 `images/`）：真实焦段与自然/码头工业光影，保留金属、混凝土与海面质感，不插画化、无画面文字与商标；历史段落降饱和偏暖灰，当代段落冷色夜景与集装箱橙暖点呼应。
+- **Visual**: 港口、码头、岸桥门机、旧式散杂货作业、Ideal X 甲板、标准箱门、角件旋锁、军用补给码头与黎明超大集装箱船
+- **Mood**: 工业的、有历史重量的纪实摄影图版
 
 ## IV. Typography System
 
-- **Title stack**: Cambria, Microsoft YaHei
-- **Body stack**: Arial, Microsoft YaHei
+### Font Plan
+
+| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
+| --- | --- | --- | --- | --- |
+| Title | 硬朗等粗黑体，压在照片上不被高光吃掉 | SimHei | Cambria | sans-serif |
+| Body | 屏读与投影都稳的现代无衬线黑体 | Microsoft YaHei | Cambria | sans-serif |
+| Display | 反白大字断言，方正收边 | SimHei | Cambria | sans-serif |
+| Chapter title | 与 Title 同轴，放大至章节与断言尺度 | SimHei | Cambria | sans-serif |
+| Chapter number | 衬线数字起笔，强化编辑杂志感 | Cambria | Cambria | serif |
+| Quote | 引语居中对称，庄重清晰 | SimHei | Cambria | sans-serif |
+| Hero number | 版面焦点衬线等高大数字 | Cambria | Cambria | serif |
+
+- **Title stack**: SimHei, Cambria, sans-serif
+- **Body stack**: Microsoft YaHei, Cambria, sans-serif
+- **Display stack**: SimHei, Cambria, sans-serif
+- **Chapter title stack**: SimHei, Cambria, sans-serif
+- **Chapter number stack**: Cambria, SimHei, serif
+- **Quote stack**: SimHei, Cambria, sans-serif
+- **Hero number stack**: Cambria, SimHei, serif
+- **Role rationale**: `chapter_number` 与 `hero_number` 采用 Cambria 衬线数字承担编辑刊物的视觉重量，中文标题与断言采用 SimHei 保证压图与远距投影的笔画稳固，正文、表格与图表标注使用 Microsoft YaHei 保证清晰度，全部为 Windows PowerPoint 预装字体。
+
+### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 20 |
+| Body | 24 |
 | Title | 40 |
-| Subtitle | 26 |
-| Annotation | 16 |
+| Subtitle | 30 |
+| Annotation | 20 |
+| Footnote | 16 |
+| Display | 64 |
+| Chapter title | 52 |
+| Chapter number | 56 |
+| Quote | 44 |
+| Hero number | 150 |
+
+## V. Layout Principles
+
+### Deck-wide Direction
+
+- **Hierarchy direction**: 照片页视线先落摄影主体，再沿渐变 scrim 由暗处进入文字；数据页与对比页遵循“大断言/大数字在左，实证图表/细线表在右”的杂志双栏读序，橙色只落在唯一焦点数与关键条柱上。
+- **Composition tendency**: 每页只完成一个核心主张；照片全部按 `editorial_bleed` 原型满幅、半幅、三分幅或四分幅出血；图表与表格直接落在深海蓝底板上，用细横线与留白定边界，不用厚重圆角卡片。
+- **Cross-page continuity**: Slide 本地组 `chapter-rail`（含橙色 `diamond` 预设标与章节文字）是全卷唯一 Morph 载体，在 P01→P02→P03→P04→P05 与 P07→P08→P09 之间实现 6 段平滑迁移；同一照片的“压暗预告 → 全幅展开”（P02→P03、P04→P05）与四格巨轮放大至整幅（P11→P12）保持静态取景延续；橙色短棒与切角 `snip1Rect`「整理」标跨页呼应。
+- **Spacing posture**: 随 `page_rhythm` 呼吸变化——anchor 页简洁大气，dense 页以数据图表、细线表或三分/四分图版建立实证密度，breathing 页以居中引语或大数字配合精炼条形对照留出思考空间。
+- **Spacing anchors**: 页边距 80 px；块间距 24 px；分栏栏距 80 px；圆角半径 3 px（仅用于原型强调短棒，不用于卡片）；正文行距 38 px。
+
+## VI. Icon Usage Specification
+
+- **Primary bundled library**: tabler-outline
+- **Stroke Width**: 2
+
+| Icon Path | Suitable Scenarios |
+| --- | --- |
+| icons/tabler-outline/ruler.svg | 尺寸、ISO 668 规格与度量口径 |
+| icons/tabler-outline/lock.svg | 角件、旋锁、免版税公开接口 |
+| icons/tabler-outline/stack-2.svg | 箱堆阵列、TEU 计量与可数性 |
+| icons/tabler-outline/ship.svg | 船舶改装、航线与运力演进 |
+| icons/tabler-outline/clock.svg | 装卸工时、在港周转与时间成本 |
+| icons/tabler-outline/world.svg | 国际标准化与全球贸易影响 |
+| icons/tabler-outline/message-circle.svg | 读书会现场讨论问题与交互触点 |
+| icons/tabler-outline/anchor.svg | 港口枢纽、靠泊与地理变迁 |
+
+## VII. Visualization Reference List
+
+| Page | Family | Template | Usage |
+| --- | --- | --- | --- |
+| P04 | chart | horizontal_bar_chart | 直观对比 1956 年普通中型货船传统散杂货（$5.83/吨）与 Ideal X 集装箱估算（低于 $0.16/吨）单吨装卸成本断崖 |
+| P06 | table | comparison_matrix | 按成本、工时、周转与系统衔接四项指标对比 1956 散杂货旧体系与 ISO 集装箱标准体系 |
+| P10 | chart | horizontal_bar_chart | 对比 Bernhofen 等（2016）同一回归下 15 年累计双边贸易效应：完全集装箱化 517%、仅港口 258%、GATT 101%、FTA 60% |
 
 ## VIII. Image Resource List
 
-| Filename | Content | Crop Policy | Acquire Via | Status |
-| --- | --- | --- | --- | --- |
-| cover_night_gantry.jpg | 深夜港口岸桥塔吊钠灯夜景与码头轮廓 | adaptive | user | Existing |
-| chapter1_duotone.jpg | 暖灰双色调1950年代码头散杂货人力装卸历史镜头 | adaptive | user | Existing |
-| breakbulk_1950s.jpg | 1950年代码头工人肩扛麻袋与绳网吊装散杂货纪实照片 | adaptive | user | Existing |
-| idealx_deck.jpg | 改装T2油轮甲板两侧整齐排列35英尺铝制集装箱的纵深视角 | adaptive | user | Existing |
-| quote_blur.jpg | 柔焦虚化甲板集装箱通道背景，营造沉思金句景深 | adaptive | user | Existing |
-| iso_container_doors.jpg | 一排海钢蓝与锈橙色波纹集装箱门板特写 | adaptive | user | Existing |
-| std_band_size.jpg | 工人持卷尺测量集装箱角柱与尺寸竖构图特写 | adaptive | user | Existing |
-| std_band_lock.jpg | ISO 1161 集装箱角件孔位与旋锁手柄微距竖构图特写 | adaptive | user | Existing |
-| std_band_count.jpg | 俯拍阵列化蓝灰集装箱堆场中一枚琥珀橙箱竖构图 | adaptive | user | Existing |
-| vietnam_supply_port.jpg | 越战时期补给港宽阔水泥码头、吊车与运输船历史画面 | adaptive | user | Existing |
-| scale_cell_piers.jpg | 衰落空置的木质旧指状码头与破旧货棚 | adaptive | user | Existing |
-| scale_cell_elizabeth.jpg | 现代集装箱深水泊位与成排大型岸桥原型码头 | adaptive | user | Existing |
-| scale_cell_yard.jpg | 夜间俯拍钠灯照亮的超级集装箱自动化堆场纵列 | adaptive | user | Existing |
-| scale_cell_megaship.jpg | 晨曦海面上满载集装箱的24,000 TEU级超大型巨轮 | adaptive | user | Existing |
-| closing_shanghai_dawn.jpg | 拂晓霞光中驶向深海港湾的现代巨型集装箱货轮 | adaptive | user | Existing |
+| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cover_night_gantry.jpg | 1920×1072 | 16:9 | P01 封面主视觉：夜港门机与箱堆 | Photo | 整幅出血，画面下半保持低反差，让书名与三个数字压在最暗处 | adaptive | ai | Generated | 夜晚的集装箱码头，岸桥门机钢结构由下向上占据上半，远处箱堆泛出暖点，下半暗水面承托反白标题 | none | hero_page |
+| breakbulk_1950s.jpg | 1920×1072 | 16:9 | P03 分栏页左半幅：集装箱之前的散杂货作业 | Photo | 半幅出血放在左侧，主体搬运动作居中，左右保留安全裁切余量 | adaptive | ai | Generated | 1950 年代杂货码头，码头工人从吊网搬卸麻袋与木箱，暖灰单色调纪实质感 | none | local |
+| chapter1_duotone.jpg | 1920×1072 | 16:9 | P02 第一章底图：旧世界的单色调预告 | Derivative | 整幅出血，配合渐变洗片压暗成剪影预告，下一页全幅展开 | adaptive | ai | Generated | Derived from breakbulk_1950s.jpg; treatment=duotone; 将散杂货照片压成暖灰单色调预告 | none | local |
+| idealx_deck.jpg | 1920×1072 | 16:9 | P04 分栏页右半幅：Ideal X 甲板上的铝箱 | Photo | 半幅出血放在右侧，铝箱队列沿透视线向甲板深处延伸 | adaptive | ai | Generated | 1950 年代改装油轮甲板，成排无标识铆接铝箱沿透视线排列 | none | local |
+| quote_blur.jpg | 1920×1072 | 16:9 | P05 引语页底图：同一甲板的失焦版本 | Derivative | 整幅出血并大半径失焦，作为居中引语的均匀暗色场 | adaptive | ai | Generated | Derived from idealx_deck.jpg; treatment=blur; 对甲板照片做高斯模糊并降饱和 | none | local |
+| iso_container_doors.jpg | 1920×1072 | 16:9 | P07 第二章底图：标准箱门与堆场 | Photo | 整幅出血，均匀洗片下箱门锁杆与角件块面依然清晰 | adaptive | ai | Generated | 黄昏集装箱堆场，素色标准箱门正对镜头，锁杆铰链与角件清晰可见 | none | hero_page |
+| std_band_size.jpg | 1098×1920 | 0.57:1 | P08 左带：尺寸 | Photo | 竖带满高出血，钢尺量度箱角动作居中 | adaptive | slice | Generated | Sliced from sheet_standard_trio.png (1x3, cell 1) | none | local |
+| std_band_lock.jpg | 1097×1920 | 0.57:1 | P08 中带：角件与旋锁 | Photo | 竖带满高出血，铸钢角件与旋锁特写居中 | adaptive | slice | Generated | Sliced from sheet_standard_trio.png (1x3, cell 2) | none | local |
+| std_band_count.jpg | 1098×1920 | 0.57:1 | P08 右带：可数的箱堆 | Photo | 竖带满高出血，高空俯拍堆场箱阵居中 | adaptive | slice | Generated | Sliced from sheet_standard_trio.png (1x3, cell 3) | none | local |
+| vietnam_supply_port.jpg | 1920×1072 | 16:9 | P09 整幅底图：军用补给码头 | Photo | 整幅出血，左侧方向性 scrim 压暗承托文字列，货轮与起重机偏右 | adaptive | ai | Generated | 1960 年代末军用补给码头，主体偏右三分之一，左侧开阔地坪供压字 | none | local |
+| scale_cell_piers.jpg | 1920×1072 | 16:9 | P11 左上：空置的旧码头 | Photo | 四分之一幅出血，空置木栈桥透视居中 | adaptive | slice | Generated | Sliced from sheet_scale_quad.png (2x2, cell 1) | none | local |
+| scale_cell_elizabeth.jpg | 1920×1072 | 16:9 | P11 右上：新建集装箱码头 | Photo | 四分之一幅出血，新建岸桥阵列居中 | adaptive | slice | Generated | Sliced from sheet_scale_quad.png (2x2, cell 2) | none | local |
+| scale_cell_yard.jpg | 1920×1072 | 16:9 | P11 左下：当代港口夜间箱堆 | Photo | 四分之一幅出血，夜间超大箱堆阵列居中 | adaptive | slice | Generated | Sliced from sheet_scale_quad.png (2x2, cell 3) | none | local |
+| scale_cell_megaship.jpg | 1920×1072 | 16:9 | P11 右下：黎明的超大集装箱船 | Photo | 四分之一幅出血，巨轮侧舷居中，与 P12 同主体放大呼应 | adaptive | slice | Generated | Sliced from sheet_scale_quad.png (2x2, cell 4) | none | local |
+| closing_shanghai_dawn.jpg | 1920×1072 | 16:9 | P12 收束页整幅：黎明的超大船与港口 | Photo | 整幅出血，中段巨轮完整无遮挡，顶部浅天压克制暗带承托讨论触点，下三分之一暗水承托收束问句与出处链接 | adaptive | ai | Generated | 黎明海面超大集装箱船驶离港口，与 P11 右下格同一主体放大为整幅 | none | hero_page |
 
 ## IX. Content Outline
 
-### Opening
+### Part 1: 那一船
 
-#### Slide 01 - 集装箱如何改变世界
+#### Slide 01 - 封面
 
-- **Audience move**: 将读者拉入深夜港口与1956年历史原点，建立全册纪实电影感基调
-- **Relationships**: none
-- **Rhythm**: anchor
-- **Cover impact**: 以1956年4月26日“58个铝箱·不到8小时”的具象历史瞬间切入，配合深夜钠灯塔吊全幅纪实摄影定调全册
+- **Audience move**: 以为这是一场枯燥的物流科普 → 被三个精确到日与小时的数字拽进 1956 年的历史转折现场
+- **Relationships**: 书名与三个数字之间是 link（数字是“改变世界”断言的第一份证据）；三个数字之间是 order（日期 → 数量 → 工时）
+- **Composition**: 使用原型 `01_hero_full`：整幅夜港门机照片，底部渐变 scrim 托起书名与三个数字，Slide 本地 `chapter-rail` 位于主标题上方，右上角配克制切角年份徽标 `1956 — 2025`
 - **Title**: 集装箱如何改变世界
-- **Core message**: 1956年4月26日，58个铝箱在不到8小时内完成装船，悄然拉开重塑全球经济版图的序幕
-- **Content**: 主标题「集装箱如何改变世界」；副标题「1956 年 4 月 26 日 · 58 个铝箱 · 不到 8 小时」；导读署名「公司读书会深度导读 · 1956 — 2025」；取材马克·莱文森《The Box》与公开贸易计量实证。
-- **Images (binding)**: cover_night_gantry.jpg
-- **Composition**: 全幅深港夜景摄影铺底，左侧柔和宽幅暗渐变蒙版承托标题、历史坐标与导读信息，右侧保留发光钠灯岸桥主体完整呼吸。
+- **Core message**: 一艘改装油轮在 1956 年 4 月 26 日用不到 8 小时装完 58 个箱，这件事改写了整个现代世界经济
+- **Content**:
+  - 眉标（`chapter-rail`）：公司读书会 · 深度导读
+  - 右上纪年徽标：`1956 — 2025`
+  - 主标题：集装箱如何改变世界
+  - 副标题（钩子）：1956 年 4 月 26 日 · 58 个铝箱 · 不到 8 小时
+- **Images**: cover_night_gantry.jpg
+- **Motion suggestion**: 照片淡入，随后 `chapter-rail`、主标题与副标题依次落位；`chapter-rail` 将向 P02 执行 Morph 迁移
+- **Cover impact**: 钩子（binding）为“1956 年 4 月 26 日 · 58 个铝箱 · 不到 8 小时”这组具体数字；构图为 Reference
+- **Fact IDs**: F004, F005, F007
 
-### Part 1: 一艘油轮改装的船
+#### Slide 02 - 第一章：一艘油轮改装的船
 
-#### Slide 02 - 01 · 一艘油轮改装的船
+- **Audience move**: 不确定为什么从 1956 年讲起 → 接受“先看清集装箱出现之前把货装上船有多贵”的叙事起点
+- **Relationships**: 章节号、章节名与章节描述为 parent（描述限定本章要回答的核心问题）
+- **Composition**: 使用原型 `05_chapter_full`：整幅暖灰单色调压暗预告图，左对齐排布 `chapter-rail`、衬线章节号 `01` 与橙色切角短标、大号章节名与一行描述
+- **Title**: 一艘油轮改装的船
+- **Core message**: 在集装箱出现之前，把货装上船是全世界最贵、最慢的一段路
+- **Content**:
+  - 眉标（`chapter-rail`）：第一章 那一船
+  - 章节号：01
+  - 章节名：一艘油轮改装的船
+  - 章节描述：在集装箱出现之前，把货装上船是全世界最贵的一段路
+- **Images**: chapter1_duotone.jpg（P03 同一照片彩色半幅展开）
+- **Motion suggestion**: `chapter-rail` 自 P01 Morph 迁移至本页左上；照片与 P03 构成静态压暗预告 → 展开延续，不参与 Morph
+- **Fact IDs**: F006
 
-- **Audience move**: 切换至第一章开篇，点明集装箱革命前全球海运的核心瓶颈不在海上而在码头接口
-- **Relationships**: none
-- **Rhythm**: anchor
-- **Title**: 01 · 一艘油轮改装的船
-- **Core message**: 在集装箱出现之前，把货装上船是全世界最贵的一段路
-- **Content**: 章节序号「01」；章节标题「一艘油轮改装的船」；导语「在集装箱出现之前，把货装上船是全世界最贵的一段路。」；时间锚点：1956 年春季 · 纽瓦克港至休斯敦。
-- **Images (binding)**: chapter1_duotone.jpg
-- **Composition**: 全幅暖灰双色调码头装卸摄影，左侧宽幅深炭黑柔和渐变蒙版排布超大章节编号与标题，右侧清晰呈现扛货码头工人群像。
+#### Slide 03 - 旧世界的装卸
 
-#### Slide 03 - 装一吨货 5.83 美元
-
-- **Audience move**: 通过1956年散杂货装卸的真实人力与时间代价，让读者直观感受到旧世界海陆接口的窒息瓶颈
-- **Relationships**: 散杂货四大瓶颈（单吨装卸费 $5.83、20–25吨耗18–20工时、单件负重30–50公斤最高80公斤、在港数天至数周常超航程）共同构成旧世界陆海接口成本黑洞（membership）
-- **Rhythm**: dense
+- **Audience move**: 只模糊听说“以前装船很慢” → 掌握成本、工时、人力与船期四组可复述的具体数字
+- **Relationships**: 四条证据是 membership（同属“散杂货旧世界的代价”），并以 contrast 指向“陆海接口比海上航行更耗时间”的核心瓶颈
+- **Composition**: 使用原型 `03_split_bleed`：左半幅满高 `breakbulk_1950s.jpg`，右半幅深海蓝黑承托 `chapter-rail`、橙色短棒、标题、四条量化事实、底部切角瓶颈呼出带与来源行
 - **Title**: 装一吨货 5.83 美元
-- **Core message**: 1956 年散杂货时代，陆海接口的逐件人工搬运成本高昂且在港停留时间常常超过海上航程
-- **Content**: 1956 年装一艘中型货船，装卸费约每吨 5.83 美元；装 20–25 吨货需要 18–20 个工时；工人单件负重 30–50 公斤（最高达 80 公斤）；整船装卸耗时数天至数周，在港周转时间常超过海上航程。核心瓶颈点题：旧世界里，最慢、最贵的路段不在大洋，而在岸线几百米的陆海接口。
-- **Images (binding)**: breakbulk_1950s.jpg
-- **Composition**: 左右分栏纪实画报构图：左侧大图画幅完整呈现1950年代人力装卸照片与简短纪实图注；右侧在深炭黑底上以超大琥珀橙焦点数「$5.83 / 吨」统领三组横向数据细线行与底部旧世界瓶颈结语。
+- **Core message**: 集装箱化之前，港口装卸本身就是全球运输里最贵、最慢、最耗人的一段
+- **Content**:
+  - 眉标（`chapter-rail`）：第一章 那一船
+  - 成本：1956 年传统方式装一艘中型货船，约每吨 5.83 美元
+  - 工时：20–25 吨货，散杂货方式需 18–20 个工时
+  - 人力：码头工人单件负重常达 30–50 公斤，个别达 80 公斤
+  - 船期：装卸耗时数天至数周，港口周转有时超过海上航行
+  - 瓶颈呼出条：旧世界核心瓶颈——反复装卸打包使船停在港里比航行更久
+  - 来源行：来源：Levinson《The Box》(2006)；Harold M. Levinson 等 (1971)
+- **Images**: breakbulk_1950s.jpg
+- **Motion suggestion**: `chapter-rail` 自 P02 Morph 迁移至右栏；主体证据先显现并在瓶颈呼出条切入后对旧世界列表执行退暗（dim），突出成本与周转痛点
+- **Fact IDs**: F012, F013, F015, F016, F017
 
 #### Slide 04 - 那一船：不到 8 小时
 
-- **Audience move**: 呈现1956年Ideal X首航的戏剧性实证，用原生条形图直观砸出97%的装卸成本断崖式暴跌
-- **Relationships**: 传统散杂货（$5.83/吨）与 Ideal X 集装箱（$0.16/吨）的成本悬殊对比（contrast），配以1956-04-26首航装载事实
-- **Rhythm**: dense
+- **Audience move**: 记住旧世界普通中型货船每吨 5.83 美元 → 在 Ideal X 集装箱装船估算对照中亲眼看见约 97% 成本断崖的直观条形落差
+- **Relationships**: 三条航行事实为 order（启航 → 载货 → 抵港），与下方横向成本条形图构成 contrast（传统 $5.83/吨 vs Ideal X <$0.16/吨）
+- **Composition**: 使用原型 `04_split_bleed_reverse`：右半幅满高 `idealx_deck.jpg`，左半幅深海蓝黑上部排布 `chapter-rail`、橙色短棒、标题与精炼航次事实，下部暗面嵌入原生横向条形图与 `-97%` 下降箭头标，底部贴来源行
 - **Title**: 那一船：不到 8 小时
-- **Core message**: 1956 年 4 月 26 日，改装油轮 Ideal X 载 58 个铝箱不到 8 小时完成装船，单吨装卸成本骤降约 97%
-- **Content**: 1956 年 4 月 26 日，T2 油轮改装船 Ideal X 从纽瓦克驶往休斯敦；甲板装载 58 个 35 英尺铝箱，下舱仍载 15,000 吨石油；不到 8 小时装船完毕，五天后抵达休斯敦；原生水平条形图对比 1956 年单吨装卸成本（美元/吨）：传统散杂货 5.83 vs Ideal X 集装箱 0.16（降幅约 97%）。
-- **Images (binding)**: idealx_deck.jpg
-- **Native-ready**: p04-cost-chart=yes
-- **Composition**: 上下与左右均衡纪实实证布局：左侧纵深展示 Ideal X 甲板摄影及首航三项核心事实条；右侧上方突出「-97%」成本断崖结论，下方嵌放高对比原生水平条形图（$5.83 vs $0.16）。
+- **Core message**: 同一条船、同一个航次，装卸成本从每吨 5.83 美元断崖式跌至 0.16 美元以下
+- **Content**:
+  - 眉标（`chapter-rail`）：第一章 那一船
+  - 1956 年 4 月 26 日，Ideal X 由二战 T2 油轮改装，自纽瓦克港驶往休斯敦
+  - 甲板 58 个 35 英尺铝箱，甲板下同载 15,000 吨散装石油
+  - 不到 8 小时装船完毕，五天后抵达休斯敦
+  - 成本断崖对照图（1956 单吨装卸成本，美元/吨）：传统散杂货 $5.83 vs Ideal X 集装箱估算低于 $0.16（降幅约 97%）
+  - 来源行：来源：美国国家发明家名人堂；Levinson《The Box》(2006)
+- **Visualization**: p04-loading-cost-chart（chart/horizontal_bar_chart）：1956 年单吨装卸成本横向条形对比图（传统散杂货 5.83 美元/吨 vs Ideal X 集装箱估算 0.16 美元/吨）
+- **Native-ready**: p04-loading-cost-chart=yes
+- **Images**: idealx_deck.jpg
+- **Motion suggestion**: `chapter-rail` 自 P03 Morph 迁移至左栏；航次事实先出，随后原生条形图向右擦除展开，并对 `-97%` 成本断崖徽标执行轻度强调
+- **Fact IDs**: F004, F005, F006, F007, F008, F012
 
-#### Slide 05 - 无法量化的革命，十年后被量化了
+#### Slide 05 - 无法量化？
 
-- **Audience move**: 借莱文森原著金句短暂停顿并制造悬念，为后续标准化与计量经济学证据埋下伏笔
-- **Relationships**: 2006年定性叹息（无法量化）与十年后2016年计量实证的叙事呼应（contrast）
-- **Rhythm**: breathing
-- **Title**: 无法量化？十年后，有人把它量化了
-- **Core message**: 莱文森在 2006 年写下“无法量化”，而十年后的计量经济学给出了惊人的精确答案
-- **Content**: 核心引文：「集装箱对世界经济究竟有多重要，无法量化。」出处：马克·莱文森《The Box》（2006），第 8 页；下方悬念转折句：「十年后，有人把它量化了。」
-- **Images (binding)**: quote_blur.jpg
-- **Composition**: 全幅柔焦甲板摄影配深沉柔和暗晕遮罩，画面中央以醒目琥珀引号、大号暖白宋体/雅黑排版居中引文与作者出处，底部细线引出转场短句，保留充沛呼吸感。
-
-#### Slide 06 - 改变世界的不是铁盒子，而是所有人同意用同一个盒子
-
-- **Audience move**: 破除“硬件决定论”，用十年磨合时间轴与原生5×3对照表系统对比旧散杂货体系与ISO集装箱体系
-- **Relationships**: 1956国内首航→1965国际标准化→1966国际贸易开启→1983完成（order）；1956散杂货旧体系 vs ISO集装箱标准体系的四维全面对比（contrast）
-- **Rhythm**: dense
-- **Title**: 改变世界的不是铁盒子，而是所有人同意用同一个盒子
-- **Core message**: 1956 到 1966 年集装箱在美国国内走了十年才走向世界，真正的跃升来自全链路接口统一
-- **Content**: 演进脉络：1956 首航启程 → 美国国内演进十年 → 1965 国际标准化完成 → 1966 国际贸易集装箱化启动 → 1983 跨洋网络成型。原生 5×3 对照表（维度 / 1956 散杂货旧体系 / ISO 集装箱标准体系）：装卸成本（约 $5.83/吨 vs 低于 $0.16/吨）；20–25 吨工时（18–20 个工时 vs 约 2.5 分钟）；在港周转（数天至数周 vs Ideal X 不到 8 小时）；多式联运衔接（逐件倒载、互不通用 vs 1965 定标、港铁一体）。
-- **Native-ready**: p06-system-table=yes
-- **Composition**: 纯净深炭黑编辑排布：顶部标题与一句核心论断，中上方一条简洁四节点时间标尺（1956–1965–1966–1983），主体位置铺展高可读原生 5×3 深色调对照表（列宽充裕、零中文孤字折行）。
+- **Audience move**: 以为故事停在“省下 97% 装卸费” → 被作者本人的权威断言吊起“十年后到底怎么量化它”的悬念
+- **Relationships**: 引语与归属行为 link，并与后半卷 Bernhofen 等（2016）的实证量化形成 contrast
+- **Composition**: 使用原型 `06_quote_over_image`：整幅失焦甲板照片加径向暗角，左右以港口钢蓝 Office 预设方括号框住居中引语，`chapter-rail` 居中悬浮于引语上方
+- **Title**: 无法量化？
+- **Core message**: 连《The Box》作者本人都曾说它无法量化——这正是后半卷实证数字的张力所在
+- **Content**:
+  - 眉标（`chapter-rail`）：第一章 那一船
+  - 引语：「集装箱对世界经济究竟有多重要，无法量化。」
+  - 归属：马克·莱文森《The Box》(2006) 第 8 页 —— 十年后，有人把它量化了
+- **Images**: quote_blur.jpg
+- **Motion suggestion**: `chapter-rail` 自 P04 Morph 迁移至画面中轴；左右方括号与引语渐显，归属行延迟切入留下悬念
+- **Fact IDs**: F019
 
 ### Part 2: 让所有人用同一个箱子
 
-#### Slide 07 - 02 · 让所有人用同一个箱子
+#### Slide 06 - 改变世界的不是铁盒子
 
-- **Audience move**: 开启第二章，将视角从单船创新转向跨行业、跨国家的标准博弈与让利
-- **Relationships**: none
-- **Rhythm**: anchor
-- **Title**: 02 · 让所有人用同一个箱子
-- **Core message**: 标准化不是技术问题，是一次关于放弃的集体决定
-- **Content**: 章节序号「02」；章节标题「让所有人用同一个箱子」；导语「标准化不是技术问题，是一次关于放弃的集体决定。」；焦点：尺寸妥协、专利开放与统一度量。
-- **Images (binding)**: iso_container_doors.jpg
-- **Composition**: 全幅海钢蓝与锈橙集装箱门板摄影，左侧深炭黑柔和渐变蒙版承托超大琥珀章节号「02」与白字大标题，右侧完整展现波纹钢门节奏。
+- **Audience move**: 把集装箱理解成一件聪明的硬件发明 → 转向把它理解为一套替代旧体系的集体协议
+- **Relationships**: 左栏大断言与“十年时间差”支撑行为 link；右栏四维对照表与左栏断言为 contrast（1956 散杂货旧体系 vs ISO 集装箱标准体系）
+- **Composition**: 使用原型 `09_full_statement`：无照片深海蓝黑双栏编辑版面，左栏承托眉批、橙色短棒、三行大字断言与十年支撑行，右栏承托「整理」切角标、向右箭头桥接提示与暗底细横线原生语义对照表，底部贴来源行
+- **Title**: 改变世界的不是铁盒子
+- **Core message**: 光有箱子不够；直到 1965 年所有人同意用同一个盒子，集装箱才真正改写国际贸易
+- **Content**:
+  - 眉批：国际标准化 1965 年完成，国际贸易集装箱化采用 1966 年开始、1983 年结束
+  - 大字断言：改变世界的不是铁盒子，而是所有人同意用同一个盒子
+  - 支撑行：1956 到 1966，集装箱在美国国内走了十年才走向世界
+  - 体系对照表（整理）：对比 1956 散杂货旧体系 vs ISO 集装箱标准体系——装卸成本（$5.83/吨 vs <$0.16/吨）、20–25 吨工时（18–20 工时 vs 约 2.5 分钟）、在港周转（数天至数周 vs Ideal X 不到 8 小时）、系统衔接（各家箱型不通用 vs 1965 定标 · 港铁一体）
+  - 右端标注：整理
+  - 来源行：来源：Levinson《The Box》(2006)；Harold M. Levinson 等 (1971)；Bernhofen、El-Sahli、Kneller (2016)
+- **Visualization**: p06-system-comparison-table（table/comparison_matrix）：深海蓝细横线原生语义对照表（4 维度 × 2 体系）
+- **Native-ready**: p06-system-comparison-table=yes
+- **Motion suggestion**: 眉批先出并在核心断言与原生对照表入场时退暗（dim），用视觉权重聚焦“集体协议”与新旧体系落差
+- **Fact IDs**: F007, F012, F013, F016, F017, F028, F046
+
+#### Slide 07 - 第二章：让所有人用同一个箱子
+
+- **Audience move**: 接受“标准重要”的抽象结论 → 准备拆解标准究竟靠哪三件具体设计立起来
+- **Relationships**: 章节号、章节名与描述为 parent
+- **Composition**: 使用原型 `05_chapter_full`：整幅黄昏箱门照片加渐变洗片，左对齐排布 `chapter-rail`、衬线章节号 `02` 与橙色切角短标、章节名与一行描述
+- **Title**: 让所有人用同一个箱子
+- **Core message**: 标准化不是技术难题，是一次关于放弃自有方案的集体决定
+- **Content**:
+  - 眉标（`chapter-rail`）：第二章 让箱子通用
+  - 章节号：02
+  - 章节名：让所有人用同一个箱子
+  - 章节描述：标准化不是技术问题，是一次关于放弃的集体决定
+- **Images**: iso_container_doors.jpg
+- **Motion suggestion**: 本页重启第二段 `chapter-rail` Morph 链（向 P08、P09 连续迁移）
+- **Fact IDs**: F028
 
 #### Slide 08 - 让标准成立的三件事
 
-- **Audience move**: 通过尺寸、角件与计量三大支柱，具象呈现“标准如何成为全球公器”的制度设计
-- **Relationships**: 01 尺寸（ISO 668）、02 角件（ISO/R 1161 与旋锁免版税公开）、03 计量（TEU 基准单位）三支柱并列支撑全球标准体系（membership）
-- **Rhythm**: dense
+- **Audience move**: 以为标准只是“统一长宽高” → 看清尺寸、接口（免版税旋锁）与计量语言（TEU）三者环环相扣
+- **Relationships**: 三条竖带为 membership（同属“标准成立的三个条件”）且内部为 order（01 尺寸 → 02 角件与旋锁 → 03 计量单位 TEU），由两枚橙色 `chevron` 标明递进方向
+- **Composition**: 使用原型 `07_triptych`：三条等宽满高竖带照片配顶部与底部强渐变 scrim，顶部放置标题、`chapter-rail`、`整理` 切角标与来源行，底部三格以 `tabler-outline` 线性图标、橙色 `chevron` 递进箭头与字幕呈现三件事
 - **Title**: 让标准成立的三件事
-- **Core message**: 统一尺寸、免版税公开角件旋锁专利、建立 TEU 计量单位，三件事让不同船公司与港口连成一张网
-- **Content**: 01 尺寸：ISO 668 确立 20 英尺箱标准尺寸 6058×2438×2591 mm，40 英尺箱长 12192 mm，海运、铁路与公路首次共享公倍数；02 角件：ISO/R 1161（1970）统一角件规格，坦特林格说服 Sea-Land 放弃旋锁专利并免版税公开；03 计量：以 20 英尺箱定义 TEU 标准箱，20 英尺记 1、40 英尺记 2，全球运力与吞吐首次可度量。
-- **Images (binding)**: std_band_size.jpg, std_band_lock.jpg, std_band_count.jpg
-- **Composition**: 三列等高竖幅画报三联画（完美契合三幅 9:16 竖构图摄影自然比例）：每列上半完整展示纪实摄影主体（卷尺/旋锁/堆场俯拍），下半以柔和深海暗渐变遮罩清晰排布编号、主题与精炼史实说明。
+- **Core message**: 尺寸、免版税接口与 TEU 计量同时成立，箱子才从“某家公司的箱”变成“所有人的箱”
+- **Content**:
+  - 眉标（`chapter-rail`）：第二章 让箱子通用；右端标注：整理
+  - 字幕一（01 尺寸）：ISO 668 把 20 英尺箱定为 6058×2438×2591 mm，40 英尺箱长 12192 mm
+  - 字幕二（02 角件）：ISO/R 1161（1970）首发；坦特林格说服 Sea-Land 放弃旋锁专利、免版税公开
+  - 字幕三（03 计量）：有 20 英尺基准才有 TEU——20 英尺箱记 1，40 英尺箱记 2
+  - 来源行：来源：ISO 668:2020 / ISO 1161:2016 目录；Eurostat 与 UN ESCWA 统计定义；毫米数值经百科条目转引
+- **Images**: std_band_size.jpg、std_band_lock.jpg、std_band_count.jpg（同母版三格，光影与色温统一）
+- **Motion suggestion**: `chapter-rail` 自 P07 Morph 迁移至本页标题下方；三格按 01 → 02 → 03 顺序依次亮出图标与字幕
+- **Fact IDs**: F020, F024, F026, F027, F029, F030, F031
 
 #### Slide 09 - 战争把箱子推到亚洲
 
-- **Audience move**: 揭示集装箱全球化的关键历史加速器——越战美军补给合同如何催生回程空箱与亚洲出口干线
-- **Relationships**: 美军补给去程（1967–1973 月运1,200箱、4.5亿美元合同）→ 回程空箱寻货成本极低 → 1968 开通日本横滨航线催生亚洲出口干线（order）
-- **Rhythm**: dense
+- **Audience move**: 以为标准定好后全球航线就自然水到渠成 → 发现真正引爆跨太平洋网络的是军方补给合同与回程空箱
+- **Relationships**: 三条事实为 order（国防部合同 → 收入占比 → 回程空箱开出横滨航线），底部条纹箭头路径条把因果链路压缩为一眼可读的机制图式
+- **Composition**: 使用原型 `02_hero_side_scrim`：整幅军用补给码头照片，左侧强方向性 scrim 承托 `chapter-rail`、标题、三条量化事实、底部 `stripedRightArrow` 回程路径条与来源行
 - **Title**: 战争把箱子推到亚洲
-- **Core message**: 越战巨额军需合同撑起了跨太平洋航线，而回程空箱意外点燃了日本与东亚制造业出口潮
-- **Content**: 1967–1973 年，Sea-Land 每月向中南半岛运送 1,200 个集装箱，累计获得美国国防部 4.5 亿美元合同（1971 财年占公司销售额 30%）；1968 年开通日本航线，原本空载返美的集装箱以极低边际成本装满日本消费品，迅速催生横滨至美国西岸的亚洲出口大动脉。三步因果链：01 美军补给去程（4.5 亿美元军运打底）→ 02 回程空箱找货（返程边际运费极低）→ 03 亚洲出口干线（1968 开通日本横滨线）。
-- **Images (binding)**: vietnam_supply_port.jpg
-- **Composition**: 上宽幅纪实照片与核心数据锚点 + 下方三步因果链横向流动结构（含原生连接箭头/阶段标识），确保亮水泥码头照片与深色底板文字彻底分离、零低对比叠字。
+- **Core message**: 把集装箱推向亚洲的不是和平贸易，而是越战补给合同与为避免空驶而生的回程航线
+- **Content**:
+  - 眉标（`chapter-rail`）：第二章 让箱子通用
+  - 1967–1973 年，Sea-Land 每月向中南半岛运送 1,200 个集装箱，累计自美国国防部获 4.5 亿美元
+  - 1971 财年越南合同收入 1.02 亿美元，占公司销售额 30%
+  - 1968 年 3 月开通日本航线，每月自横滨发六个航次——回程空箱造就亚洲出口干线
+  - 机制路径条：美军补给去程 → 回程空箱 → 横滨亚洲出口干线
+  - 来源行：来源：Marc Levinson, Forbes (2006)；Bernhofen 等 (2016) 工具变量设定
+- **Images**: vietnam_supply_port.jpg
+- **Motion suggestion**: `chapter-rail` 自 P08 Morph 迁移至本页标题上方；主体事实淡入后，底部机制路径条向右擦除收束本章因果
+- **Fact IDs**: F065, F066, F068, F069
 
-#### Slide 10 - 量化冲击：+248% 与 +517%
+### Part 3: 代价与今天的量级
 
-- **Audience move**: 揭晓第5页埋下的悬念，用权威期刊《国际经济学杂志》(JIE 2016)计量结果证明集装箱贸易红利远超传统关税协定
-- **Relationships**: 完全集装箱化(港+铁) 517%、仅港口集装箱化 258%、GATT双边成员 101%、自由贸易协定(FTA) 60% 的15年累计双边贸易效应强度排序（contrast）
-- **Rhythm**: dense
-- **Title**: 量化冲击：集装箱效应远超关税协定
-- **Core message**: Bernhofen 等（JIE 2016）实证显示，完全集装箱化在 15 年内将工业化国家双边贸易累计推升 517%，威力达 FTA 的 8.6 倍
-- **Content**: 左侧大数锚点：「+248%」完全集装箱化当期双边贸易增长；15 年累计效应高达「+517%」；同期回归对照：FTA 当期 +37%、GATT 双边成员当期 +40.2%。右侧原生水平条形图（工业化国家 15 年累计双边贸易效应 ATE，单位 %）：完全集装箱化（港+铁）517%、仅港口集装箱化 258%、GATT 双边成员 101%、自由贸易协定（FTA）60%。出处：Bernhofen、El-Sahli、Kneller，Journal of International Economics（2016）Vol.98。
-- **Native-ready**: p10-ate-chart=yes
-- **Composition**: 左右数据新闻双栏：左侧深色舞台突出超大琥珀色「+248%」与当期回归对照注释；右侧展开宽幅高对比原生水平条形图，琥珀橙突出完全集装箱化冠军条，海钢蓝呈现其余对照项，底部清晰标注 JIE 2016 论文出处。
+#### Slide 10 - 被量化的那个数
 
-#### Slide 11 - 代价与尺度
+- **Audience move**: 回想起 P05 那句“无法量化” → 拿到一个可复述、且有同回归贸易政策标尺与港铁多式联运对照的权威数字
+- **Relationships**: 左侧巨型 `+248%`（当期效应）与右侧 15 年累计条形图构成 parent + contrast（既证明远超 FTA/GATT，又证明完全集装箱化 517% 相对仅港口 258% 的翻倍差距）
+- **Composition**: 使用原型 `09_full_statement`：无照片深海蓝黑双栏编辑版面，左栏保留橙色短棒、巨大 Cambria 衬线 `+248%` 与当期/累计支撑行，右栏嵌入深底原生横向条形图对比同回归四项 15 年累计效应，辅以 `整理` 切角标与多式联运放大提示
+- **Title**: 被量化的那个数
+- **Core message**: 完全集装箱化（港口＋铁路）使工业化国家双边贸易当期提高 248%、15 年累计提高 517%，量级远超同期贸易自由化
+- **Content**:
+  - 眉批（当期对照）：同一回归当期效应：自由贸易协定 +37% · GATT 双边成员 +40.2% · 完全集装箱化 +248%
+  - 焦点主数字：+248%
+  - 支撑行：完全集装箱化（港口＋铁路）：当期 +248%，15 年累计 +517%
+  - 15 年累计平均处理效应（ATE）原生横向条形图：完全集装箱化（港+铁）517%、仅港口集装箱化 258%、GATT 双边成员 101%、自由贸易协定（FTA）60%
+  - 右端标注：整理
+  - 来源行：来源：Bernhofen、El-Sahli、Kneller，《Journal of International Economics》2016 年第 98 卷
+- **Visualization**: p10-trade-impact-chart（chart/horizontal_bar_chart）：工业化国家 15 年累计双边贸易平均处理效应横向条形图（517% / 258% / 101% / 60%）
+- **Native-ready**: p10-trade-impact-chart=yes
+- **Motion suggestion**: 眉批先行，巨型 `+248%` 淡入后做轻度放大强调，随后右侧 15 年累计条形图向右擦除展开，与支撑行共同收束核心结论
+- **Fact IDs**: F041, F043, F045, F046, F047
 
-- **Audience move**: 以四组冷峻纪实画面并置消失的旧码头职业与膨胀的现代超级港口，引出技术跃迁的双面性
-- **Relationships**: 旧秩序消逝（纽约指状码头工人锐减）与新尺度诞生（1962伊丽莎白港原型 → 2024上海港5,151万TEU → 24,346 TEU巨轮）的四象限对照（contrast / order）
-- **Rhythm**: dense
-- **Title**: 代价与尺度：消失的码头与膨胀的巨港
-- **Core message**: 效率跃升淘汰了数以万计的传统码头岗位，也把港口推向千万标箱级堆场与近 400 米超级巨轮
-- **Content**: 四格纪实拼图（2×2）：左上「旧码头的退场」— 纽约港码头工人从 1953 年 5 万余人降至 1967 年 2.3 万人（scale_cell_piers.jpg）；右上「现代港原型」— 1962 年伊丽莎白港启用 90 英亩 Sea-Land 专用码头（scale_cell_elizabeth.jpg）；左下「5,151 万 TEU」— 上海港 2024 年吞吐量全球首个突破 5,000 万标箱（scale_cell_yard.jpg）；右下「24,346 TEU 巨轮」— MSC Irina 船长 399.9 米，对比 1956 年首航约合 100 TEU 放大逾 240 倍（scale_cell_megaship.jpg）。
-- **Images (binding)**: scale_cell_piers.jpg, scale_cell_elizabeth.jpg, scale_cell_yard.jpg, scale_cell_megaship.jpg
-- **Composition**: 2×2 纪实摄影接触表矩阵，四幅 16:9 摄影保持自然宽幅比例，每格底部覆盖深炭黑高对比渐变底栏排布大号数据标与简练事实句，格间保留利落暗色间隙。
+#### Slide 11 - 代价与量级
 
-### Closing & Discussion
+- **Audience move**: 只看到贸易红利 → 同时直面码头岗位与旧港消逝的代价，以及今天单港五千万与单船两万四千箱的巨量尺度
+- **Relationships**: 四格既是 contrast（上排历史代价与新港原型 ↔ 下排当代巨量规模），内部又是 order（01 旧码头衰落 → 02 新码头原型 → 03 单港吞吐 → 04 最大船型），第四格与 P12 为 link（同一巨轮放大为整幅）
+- **Composition**: 使用原型 `08_image_grid_four`：四格等分照片满幅出血，每格底部强渐变 scrim 承托字幕（遵循该原型无页面标题约定），上下排中缝处以精巧橙/蓝 `chevron` 标明时序演进，右下角贴来源行
+- **Title**: 代价与量级
+- **Core message**: 同一场变革，一面是纽约港码头岗位减半与曼哈顿货运消失，另一面是今天上海港 5,151 万 TEU 与单船 24,346 TEU
+- **Content**:
+  - 字幕一：纽约港在册码头工人从 1953 年 5 万余人降到 1967 年 2.3 万人
+  - 字幕二：1962 年伊丽莎白港启用，90 英亩 Sea-Land 码头成为此后集装箱码头原型
+  - 字幕三：上海港 2024 年 5,151 万 TEU，全球首个突破 5,000 万 TEU 的港口
+  - 字幕四：MSC Irina 24,346 TEU，长 399.9 米；1956 年那一船约合 100 TEU
+  - 来源行：来源：纽新港务局；Seatrade Maritime (2024)；Port Houston；1971 年专著转引
+- **Images**: scale_cell_piers.jpg、scale_cell_elizabeth.jpg、scale_cell_yard.jpg、scale_cell_megaship.jpg（同母版四格冷调统一；右下格与 P12 同主体）
+- **Motion suggestion**: 四格按 01 → 02 → 03 → 04 顺序依次显现，每条字幕紧随所解释的图像之后进场
+- **Fact IDs**: F009, F053, F059, F071, F073
 
-#### Slide 12 - 终页讨论：下一个集装箱，会是什么？
+#### Slide 12 - 下一个集装箱
 
-- **Audience move**: 将历史复盘转化为读书会现场开放讨论，通过三张可点击交互讨论卡与一手文献链接让读者带走思考与溯源入口
-- **Relationships**: 三个递进反思议题（01 标准谁来让利 / 02 代价谁来承担 / 03 下一个盒子）与三份一手权威文献（JIE 2016 / ISO 668 / UNCTAD 2024）并行收束（membership）
-- **Rhythm**: anchor
-- **Title**: 下一个集装箱，会是什么？
-- **Core message**: 全球集装箱船队运力已从 2000 年 450 万 TEU 增至 2025 年约 3,360 万 TEU；今天轮到我们思考：标准带来的红利由谁拿走，代价又由谁承担？
-- **Content**: 讨论主问：「标准带来的红利由谁拿走，代价又由谁承担？」；三组原生 onClick 交互讨论卡（独立触发条 + 分离揭示面板，纵向间距 >=18 px）：01 标准谁来让利？（揭示：坦特林格放弃旋锁专利才换来生态放大——在 AI 接口与行业协议里，谁愿意先放弃私有锁定？）；02 代价谁来承担？（揭示：港口自动化提升全社会效率，却重塑纽约等旧港区数万家庭——技术红利如何反哺转型缓冲？）；03 下一个盒子？（揭示：从海运集装箱到云计算容器与统一协议，哪条看不见的物理或数字接口将成为下一次百倍降本支点？）；底部运力实证注：全球集装箱船队运力 2000 年 450 万 TEU → 2025 年约 3,360 万 TEU；三条可点击官方出处链接（JIE 2016 / ISO 668:2020 / UNCTAD 2024）。
-- **Images (binding)**: closing_shanghai_dawn.jpg
-- **Hyperlinks**: Bernhofen 等 (JIE 2016) -> https://econpapers.repec.org/RePEc:eee:inecon:v:98:y:2016:i:c:p:36-50 ; ISO 668:2020 标准目录 -> https://www.iso.org/standard/76912.html ; UNCTAD 海运述评 (2024) -> https://unctad.org/publication/review-maritime-transport-2024
-- **Motion suggestion**: 3 组原生 onClick trigger_shape 交互讨论卡（点击 01/02/03 独立触发条分别展开对应分离揭示面板）
-- **Composition**: 全幅拂晓巨轮背景配宽幅深炭黑柔和渐变遮罩，上方呈现终页主标题与核心讨论主问，中段横向三列排布独立触发条与分离揭示面板（纵向明确留白 >=20 px），底部深色底条清晰承载船队运力对比注与三条高亮可点击权威文献链接。
+- **Audience move**: 把集装箱当成一段已经结束的历史 → 现场点击展开三个读书会讨论切口，并带着“今天谁在制定下一个集装箱标准”的问题离场
+- **Relationships**: 船队运力七倍增长的眉批与收束问句为 link；顶部三组交互讨论触点为 membership（分别从标准让利、转型代价、当下映射三个角度切入现场讨论）；底部三条官方出处链接为参考溯源
+- **Composition**: 使用原型 `10_closing_full`：整幅黎明巨轮照片居中完整呈现，顶部浅天空以克制暗带承托 3 组左右并列的读书会点击讨论触点（按钮在上、揭示追问在下，彼此无重叠且不遮挡巨轮），下三分之一暗水与底部渐变 scrim 承托船队眉批、大号收束问句、讨论主线与三条可点击原生参考超链接
+- **Title**: 下一个集装箱
+- **Core message**: 真正稀缺的从来不是运力，而是让各方愿意放弃自有方案的那套标准——下一个集装箱会出现在哪里？
+- **Content**:
+  - 顶部读书会现场讨论触点（点击按钮展开追问）：
+    - 议题 01（点击展开）：标准谁来让利？—— 坦特林格放弃旋锁专利费，今天谁愿开放接口？
+    - 议题 02（点击展开）：代价谁来承担？—— 纽约码头工人 14 年减半，效率红利如何再分配？
+    - 议题 03（点击展开）：下一个盒子在哪？—— 哪个行业正处在 1956 年那艘船的节点？
+  - 眉批：全球集装箱船队运力：2000 年 450 万 TEU → 2025 年约 3,360 万 TEU（增长逾七倍）
+  - 收束句：下一个集装箱，会是什么？
+  - 讨论行：讨论：标准带来的红利由谁拿走，代价又由谁承担？
+  - 参考溯源与出处行：来源：AXSMarine 引 Alphaliner (2025) ｜ 延伸核对：Bernhofen 等 (JIE 2016) · ISO 668:2020 标准目录 · UNCTAD 海运述评 (2024)
+- **Hyperlinks**: Bernhofen 等 (JIE 2016) → https://econpapers.repec.org/RePEc:eee:inecon:v:98:y:2016:i:c:p:36-50 ; ISO 668:2020 标准目录 → https://www.iso.org/standard/76912.html ; UNCTAD 海运述评 (2024) → https://unctad.org/publication/review-maritime-transport-2024
+- **Images**: closing_shanghai_dawn.jpg
+- **Motion suggestion**: 照片、船队眉批、收束问句与讨论行按阅读顺序进场；顶部 3 枚讨论按钮随页常驻可见，现场主讲人可按任意顺序点击各自按钮（`trigger_shape`）逐条揭开对应追问
+- **Closing impact**: 收束判断（binding）为“真正稀缺的不是运力，而是让各方愿意共用的那套标准”，以开放问句与三枚现场可点击讨论触点交给读书会讨论；构图为 Reference
+- **Fact IDs**: F020, F039, F041, F050
 
-## Forbidden
+## X. Speaker Notes Requirements
 
-- No AI-generated images (user)
-- Do not stretch or distort photographs; maintain natural proportions and dark-scrim contrast >= 4.5:1 (user)
+- **Generation**: enabled
+- **Filename**: match each SVG filename under `notes/`
+- **Content**: 每页写给主讲人的简体中文口语讲述线：先自然承接上一页，再展开页面上图表、对照表与摄影图版背后的因果细节，最后给出可抛给现场的停顿或点击讨论引导。所有外部数字在备注中保持与 `sources/container_shipping_research.facts.json` 一致的出处与年份，绝不引入研究包之外的新事实；相关页明确提醒研究补充包末节的口径冲突（第二作者实为 El-Sahli、1956 成本取 5.83 美元/吨、越南月运量取 1,200 个、麦克莱恩生年取 1913、ISO 668 首版年份三说并存、就业数字出自 1971 年专著二级转引）。
+- **Total duration**: 约 25 分钟（12 页，平均每页约 2 分钟，P05、P10 与 P12 点击讨论环节留出互动停顿）
+- **Notes style**: conversational — 读书会主讲口吻，自然顺口，可现场直接讲述
+- **Presentation purpose**: 先用 1956 年那一船把话题从物流常识拉到历史转折，再以量化图表与体系对照解释标准化与多式联运两个机制，最后交代代价与今天的量级，并留下可现场互动讨论的开放问题

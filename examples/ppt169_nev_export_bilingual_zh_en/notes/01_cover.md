@@ -1,1 +1,3 @@
-欢迎阅读中国新能源汽车出海 2025 双语行业公报。这份十五页简报的核心判断可以用一句话概括：2025 年中国新能源整车出口实现同比翻倍，但推动出海的底层增长方式已经从单纯的滚装船整车出口，转向海外本地建厂与补能服务网络建设。为确保统计严谨，全卷以中国汽车工业协会中汽协数据作为主口径，并将乘联分会口径始终并列标注，所有核心数据均来自中汽协、乘联分会、欧盟委员会及美国贸易代表办公室的公开披露。
+各位同事、各位海外合作伙伴，欢迎来到本期关于 2025 年中国新能源汽车出海的公开数据双语简报。这份材料全部基于中国汽车工业协会、乘联分会、欧盟委员会及美国贸易代表办公室在 2024 至 2026 年间的公开发布数据，全卷采用中汽协口径作为主基准，并在差异处并列标注乘联分会口径。今天我们最希望对齐的核心判断只有一句话：2025 年中国新能源汽车出口实现了翻倍，但真正决定未来走向的，已经不再是单纯卖出多少辆整车，而是出海增长方式本身发生了结构切换。
+
+Welcome to this bilingual public-data briefing on China's 2025 new energy vehicle exports. Every figure in this deck is grounded in public disclosures from CAAM, CPCA, the European Commission, and USTR between 2024 and 2026, with CAAM serving as our primary statistical calibre and CPCA labelled alongside wherever scopes diverge. Our core thesis is straightforward: China's NEV exports doubled in 2025, yet the decisive shift is no longer headline volume alone, but a structural transition in how overseas growth is built.

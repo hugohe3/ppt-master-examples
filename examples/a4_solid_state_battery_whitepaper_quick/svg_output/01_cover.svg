@@ -1,79 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Microsoft YaHei">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" lang="zh-CN" data-pptx-page-role="cover" font-family="Microsoft YaHei, Segoe UI">
   <defs>
-    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#1D5FD1" />
-      <stop offset="100%" stop-color="#0E868C" />
+    <linearGradient id="topPaperFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F9FC" stop-opacity="0.96"/>
+      <stop offset="72%" stop-color="#F7F9FC" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#F7F9FC" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient x1="0.5" y1="0" x2="0.5" y2="1" id="gradient-2">
-      <stop offset="0%" stop-color="#0F294A" />
-      <stop offset="55%" stop-color="#1D5FD1" />
-      <stop offset="100%" stop-color="#0E868C" />
+    <linearGradient id="bottomFooterFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F9FC" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#F7F9FC" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#F7F9FC" stop-opacity="0.98"/>
     </linearGradient>
-    <filter id="shadow-1">
-      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#000000" flood-opacity="0.1" />
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D5FD6"/>
+      <stop offset="55%" stop-color="#0E8A7E"/>
+      <stop offset="100%" stop-color="#C86D2D"/>
+    </linearGradient>
+    <filter id="cardLift" x="-12%" y="-18%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#102033" flood-opacity="0.08"/>
     </filter>
-    <pattern id="pattern-1" data-pptx-pattern="dotGrid" patternUnits="userSpaceOnUse" width="12" height="12">
-      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
-      <circle cx="6" cy="6" r="1" fill="#CBD5E1" fill-opacity="0.45" />
-    </pattern>
   </defs>
-  <rect width="1240" height="1754" fill="#F8FAFC" />
-  <g id="p01-bg-decor" data-pptx-role="decoration" data-pptx-bounds="0 0 1240 444" stroke="none">
-    <rect x="0" y="0" width="1240" height="14" fill="#0F294A" />
-    <rect x="0" y="14" width="1240" height="430" fill="url(#pattern-1)" />
+
+  <!-- Native background base -->
+  <rect id="bg-base" x="0" y="0" width="1240" height="1754" fill="#F7F9FC"/>
+
+  <!-- Full-bleed A4 cover 3D cell cutaway artwork -->
+  <image id="cover-hero-art" data-pptx-role="background" href="../images/hero_ssb_cover.jpg" x="0" y="0" width="1240" height="1754" preserveAspectRatio="xMidYMax slice"/>
+
+  <!-- Subtle top & bottom paper-white atmospheric integration washes -->
+  <rect id="cover-top-wash" data-pptx-role="decoration" x="0" y="0" width="1240" height="750" fill="url(#topPaperFade)"/>
+  <rect id="cover-bottom-wash" data-pptx-role="decoration" x="0" y="1590" width="1240" height="164" fill="url(#bottomFooterFade)"/>
+  <rect id="cover-top-bar" data-pptx-role="decoration" x="0" y="0" width="1240" height="10" fill="url(#accentRule)"/>
+
+  <!-- Top masthead: publication series & preset edition badge -->
+  <g id="cover-masthead" data-pptx-bounds="76 68 1088 54">
+    <rect x="76" y="74" width="6" height="36" rx="3" fill="#1D5FD6"/>
+    <text x="98" y="99" font-size="20" font-weight="bold" fill="#1D5FD6" letter-spacing="1.2">ENERGY ENGINEERING WHITEPAPER · 2026 EDITION</text>
+    <g id="p01-edition-badge" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="928 70 236 44" data-pptx-av-adj="val 25000" fill="#1D5FD6" stroke="none">
+      <path d="M 928 70 L 1153 70 L 1164 81 L 1164 114 L 928 114 Z"/>
+    </g>
+    <text x="1042" y="99" text-anchor="middle" font-size="19" font-weight="bold" fill="#FFFFFF" letter-spacing="0.8">WP-2026-SSB-01</text>
   </g>
-  <g id="morph-masthead-rule" data-pptx-bounds="64 114 1112 3">
-    <rect x="64" y="114" width="1112" height="3" fill="url(#gradient-1)" stroke="none" />
+
+  <!-- Main cover title block -->
+  <g id="cover-title-block" data-pptx-bounds="76 154 1088 338">
+    <text x="76" y="232" font-family="SimHei, Segoe UI" font-size="64" font-weight="bold" fill="#102033">全固态电池技术路线与<tspan x="76" dy="84">量产演进白皮书 2026</tspan></text>
+    <rect x="76" y="346" width="136" height="5" rx="2.5" fill="url(#accentRule)"/>
+    <text x="76" y="400" font-size="24" fill="#485B70">聚焦<tspan fill="#1D5FD6" font-weight="bold">硫化物与多路线复配</tspan>电解质、固-固界面与锂枝晶抑制，<tspan x="76" dy="38">研判 2026–2032 车规示范装车与 GWh 规模平价量产路径。</tspan></text>
   </g>
-  <g id="p01-masthead" data-pptx-bounds="64 54 1112 38">
-    <rect x="64" y="54" width="488" height="38" rx="3" fill="#0F294A" stroke="none" />
-    <text x="308" y="78.625" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">ENERGY ENGINEERING WHITEPAPER · 2026 EDITION</text>
-    <text x="1176" y="75.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#0F294A">DOC ID: WP-2026-SSB-01</text>
+
+  <!-- Three floating benchmark KPI cards resting cleanly above the cell cutaway -->
+  <g id="cover-kpi-energy" data-pptx-bounds="76 516 344 202">
+    <rect x="76" y="516" width="344" height="202" rx="14" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1.5" filter="url(#cardLift)"/>
+    <rect x="76" y="516" width="344" height="6" rx="3" fill="#1D5FD6"/>
+    <use data-icon="tabler-outline/bolt" x="102" y="544" width="30" height="30" fill="#1D5FD6" stroke-width="2"/>
+    <text x="142" y="567" font-size="20" font-weight="bold" fill="#485B70">电芯质量能量密度</text>
+    <text x="102" y="636" font-family="SimHei, Segoe UI" font-size="44" font-weight="bold" fill="#1D5FD6">400–500<tspan font-size="24" font-weight="normal" fill="#485B70"> Wh/kg</tspan></text>
+    <text x="102" y="684" font-size="18" fill="#6B7E94">较液态高镍提升 50%–80%</text>
   </g>
-  <g id="p01-title-block" data-pptx-bounds="64 144 1044.14 207.24">
-    <text x="92" y="188.2" font-size="52" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F294A">全固态电池技术路线与<tspan x="92" dy="63.44" data-paragraph-soft-break="0" data-paragraph-line-break="1">量产演进白皮书 2026</tspan></text>
-    <text x="92" y="310.54" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#334155" data-pptx-reflow-width="1064">聚焦硫化物与多路线复配电解质、固-固界面与锂枝晶抑制，系统研判 2026–2032 车规示范装车与<tspan x="92" dy="33" data-paragraph-join-space="1">GWh 规模平价量产路径。</tspan></text>
-    <rect x="64" y="144" width="8" height="201.74" fill="url(#gradient-2)" stroke="none" />
+
+  <g id="cover-kpi-safety" data-pptx-bounds="448 516 344 202">
+    <rect x="448" y="516" width="344" height="202" rx="14" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1.5" filter="url(#cardLift)"/>
+    <rect x="448" y="516" width="344" height="6" rx="3" fill="#0E8A7E"/>
+    <use data-icon="tabler-outline/shield-check" x="474" y="544" width="30" height="30" fill="#0E8A7E" stroke-width="2"/>
+    <text x="514" y="567" font-size="20" font-weight="bold" fill="#485B70">热失控起始温度</text>
+    <text x="474" y="636" font-family="SimHei, Segoe UI" font-size="44" font-weight="bold" fill="#0E8A7E">&gt;250–300<tspan font-size="24" font-weight="normal" fill="#485B70"> °C</tspan></text>
+    <text x="474" y="684" font-size="18" fill="#6B7E94">无机隔膜阻断热失控链式反应</text>
   </g>
-  <g id="p01-hero-plate" data-pptx-bounds="63.25 423.25 1113.5 869.5">
-    <rect x="64" y="424" width="1112" height="868" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow-1)" />
-    <rect x="64" y="424" width="1112" height="42" fill="#F1F5F9" stroke="none" />
-    <line x1="64" y1="466" x2="1176" y2="466" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
-    <use data-icon="tabler-outline/layers-linked" x="82" y="434" size="22" fill="#0F294A" stroke-width="2" />
-    <text x="112" y="447.75" font-size="15" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F294A">FIG. 00 · 全固态多层叠片电芯结构剖面（高镍正极 / 无机固态电解质 / 锂金属负极）</text>
-    <text x="1158" y="447.75" font-size="15" font-family="Consolas, Microsoft YaHei" text-anchor="end" font-weight="bold" font-style="normal" fill="#475569">ISOMETRIC CUTAWAY</text>
-    <svg x="65" y="467" width="1110" height="824" viewBox="0 0.378 1 0.556" preserveAspectRatio="none" overflow="hidden">
-      <image href="../images/hero_ssb_cover.jpg" data-pptx-alt="全固态电池多层结构剖面工程渲染图" x="0" y="0" width="1" height="1" preserveAspectRatio="none" />
-    </svg>
+
+  <g id="cover-kpi-window" data-pptx-bounds="820 516 344 202">
+    <rect x="820" y="516" width="344" height="202" rx="14" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1.5" filter="url(#cardLift)"/>
+    <rect x="820" y="516" width="344" height="6" rx="3" fill="#C86D2D"/>
+    <use data-icon="tabler-outline/car" x="846" y="544" width="30" height="30" fill="#C86D2D" stroke-width="2"/>
+    <text x="886" y="567" font-size="20" font-weight="bold" fill="#485B70">车规装车量产窗口</text>
+    <text x="846" y="636" font-family="SimHei, Segoe UI" font-size="44" font-weight="bold" fill="#C86D2D">2027–2030</text>
+    <text x="846" y="684" font-size="18" fill="#6B7E94">从示范装车迈向 GWh 规模平价</text>
   </g>
-  <g id="p01-kpi-energy" data-pptx-bounds="63.4 1325.4 355.87 175.2">
-    <rect x="64" y="1326" width="354.66666667" height="174" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <rect x="64" y="1326" width="354.66666667" height="5" fill="#1D5FD1" stroke="none" />
-    <use data-icon="tabler-outline/bolt" x="88" y="1348" size="24" fill="#174EA6" stroke-width="2" />
-    <text x="122" y="1364.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F294A">电芯质量能量密度</text>
-    <text x="88" y="1424.3" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="88" dy="0"><tspan font-size="38" font-weight="bold" fill="#174EA6">400–500</tspan><tspan font-size="19" font-weight="bold" fill="#475569"> Wh/kg</tspan></tspan></text>
-    <text x="88" y="1464.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1E293B">较主流液态高镍三元提升 50%–80%</text>
-  </g>
-  <g id="p01-kpi-safety" data-pptx-bounds="442.06 1325.4 355.88 175.2">
-    <rect x="442.66666667" y="1326" width="354.66666667" height="174" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <rect x="442.66666667" y="1326" width="354.66666667" height="5" fill="#C25E0A" stroke="none" />
-    <use data-icon="tabler-outline/flame" x="466.66666667" y="1348" size="24" fill="#A84E06" stroke-width="2" />
-    <text x="500.66666667" y="1364.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F294A">热失控起始温度</text>
-    <text x="466.66666667" y="1424.3" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="466.66666667" dy="0"><tspan font-size="38" font-weight="bold" fill="#A84E06">&gt;250–300</tspan><tspan font-size="19" font-weight="bold" fill="#475569"> °C</tspan></tspan></text>
-    <text x="466.66666667" y="1464.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1E293B">无机固态隔膜阻断热失控链式反应</text>
-  </g>
-  <g id="p01-kpi-window" data-pptx-bounds="820.73 1325.4 355.87 175.2">
-    <rect x="821.33333333" y="1326" width="354.66666667" height="174" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <rect x="821.33333333" y="1326" width="354.66666667" height="5" fill="#0E868C" stroke="none" />
-    <use data-icon="tabler-outline/target" x="845.33333333" y="1348" size="24" fill="#0B6E73" stroke-width="2" />
-    <text x="879.33333333" y="1364.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F294A">车规装车量产窗口</text>
-    <text x="845.33333333" y="1424.3" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="845.33333333" dy="0"><tspan font-size="38" font-weight="bold" fill="#0B6E73">2027–2030</tspan></tspan></text>
-    <text x="845.33333333" y="1464.05" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#1E293B">从车规示范装车迈向 GWh 规模平价</text>
-  </g>
-  <g id="p01-colophon" data-pptx-role="footer" data-pptx-bounds="63 1543 1114 68.2">
-    <line x1="64" y1="1544" x2="1176" y2="1544" fill="none" stroke="#0F294A" stroke-width="2" stroke-opacity="1" />
-    <text x="64" y="1577.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F294A">新能源材料与电化学工程研究部</text>
-    <text x="64" y="1605.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">公开产业与学术综合口径（CASIP / IEA / BNEF / 头部车企披露）</text>
-    <text x="1176" y="1589" font-size="20" text-anchor="end" font-weight="bold" font-style="normal" fill="#0F294A">2026 年 12 月</text>
+
+  <!-- Bottom publication metadata footer -->
+  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="76 1638 1088 64">
+    <line x1="76" y1="1644" x2="1164" y2="1644" stroke="#D9E2EC" stroke-width="1.5"/>
+    <text x="76" y="1682" font-size="18" fill="#485B70">新能源材料与电化学工程研究部 · 公开产业与学术综合口径（CASIP / IEA / BNEF / 头部车企披露）</text>
+    <text x="1164" y="1682" text-anchor="end" font-size="18" font-weight="bold" fill="#102033">2026 年 12 月</text>
   </g>
 </svg>

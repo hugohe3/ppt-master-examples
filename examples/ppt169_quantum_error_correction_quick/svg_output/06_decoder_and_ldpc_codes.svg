@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" data-pptx-page-role="content" viewBox="0 0 1280 720" width="1280" height="720" font-family="Calibri, sans-serif">
+  <defs>
+    <clipPath id="p06ChipClip">
+      <rect x="72" y="346" width="484" height="272" rx="10" />
+    </clipPath>
+    <linearGradient id="p06CaptionFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090E18" stop-opacity="0" />
+      <stop offset="45%" stop-color="#090E18" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#090E18" stop-opacity="0.96" />
+    </linearGradient>
+  </defs>
+
+  <rect id="p06-bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#090E18" />
+
+  <g id="p06-header" data-pptx-bounds="72 32 1136 82" font-weight="bold">
+    <text x="72" y="50" font-family="Consolas, monospace" font-size="13" fill="#2DD4BF" letter-spacing="1.4">05 · SYSTEM ARCHITECTURE &amp; HIGH-RATE CODES</text>
+    <text x="72" y="88" font-size="32" fill="#F1F5F9">Breaking the Overhead Wall: Real-Time Decoders &amp; qLDPC</text>
+  </g>
+
+  <g id="p06-transmon-specimen" data-pptx-bounds="72 134 134 126">
+    <image href="../images/hw_transmon_chip.png" x="74" y="142" width="130" height="104" preserveAspectRatio="xMidYMid meet" />
+  </g>
+
+  <g id="p06-step1" data-pptx-bounds="218 134 316 126">
+    <g id="p06-step1-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="218 134 316 126" data-pptx-av-adj="val 24000" fill="#111A2B" stroke="#60A5FA" stroke-width="1.5">
+      <path d="M 218 134 L 503.76 134 L 534 197 L 503.76 260 L 218 260 Z" />
+    </g>
+    <text x="238" y="164" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#60A5FA">STEP 01 · ~0.5 µs</text>
+    <text x="238" y="190" font-size="18" font-weight="bold" fill="#F1F5F9">Syndrome Readout</text>
+    <text x="238" y="216" font-size="14" fill="#CBD5E1">Dispersive ancilla readout &amp; ADC
+      <tspan x="238" dy="19">digitization off the 15 mK QPU stage.</tspan>
+    </text>
+  </g>
+
+  <g id="p06-step2" data-pptx-bounds="544 134 328 126">
+    <g id="p06-step2-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="544 134 328 126" data-pptx-av-adj="val 24000" fill="#111A2B" stroke="#2DD4BF" stroke-width="1.5">
+      <path d="M 544 134 L 841.76 134 L 872 197 L 841.76 260 L 544 260 L 574.24 197 Z" />
+    </g>
+    <text x="586" y="164" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#2DD4BF">STEP 02 · &lt;0.6 µs</text>
+    <text x="586" y="190" font-size="18" font-weight="bold" fill="#F1F5F9">FPGA / Neural Decoder</text>
+    <text x="586" y="216" font-size="14" fill="#CBD5E1">Union-Find / MWPM on FPGA; neural
+      <tspan x="586" dy="19">AlphaQubit cuts error ~6% offline.</tspan>
+    </text>
+  </g>
+
+  <g id="p06-step3" data-pptx-bounds="882 134 326 126">
+    <g id="p06-step3-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="882 134 326 126" data-pptx-av-adj="val 24000" fill="#111A2B" stroke="#E2A84B" stroke-width="1.5">
+      <path d="M 882 134 L 1177.76 134 L 1208 197 L 1177.76 260 L 882 260 L 912.24 197 Z" />
+    </g>
+    <text x="924" y="164" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#E2A84B">STEP 03 · REAL-TIME</text>
+    <text x="924" y="190" font-size="18" font-weight="bold" fill="#F1F5F9">Pauli Frame Update</text>
+    <text x="924" y="216" font-size="14" fill="#CBD5E1">Track bit/phase flips in software;
+      <tspan x="924" dy="19">feed forward before non-Clifford T.</tspan>
+    </text>
+  </g>
+
+  <g id="p06-latency-bar" data-pptx-bounds="72 276 1136 52">
+    <rect x="72" y="276" width="1136" height="52" rx="8" fill="#111A2B" stroke="#23334F" stroke-width="1.2" />
+    <use data-icon="tabler-outline/clock" x="92" y="290" width="24" height="24" fill="#F06449" />
+    <text x="126" y="308" font-size="15" fill="#CBD5E1"><tspan font-weight="bold" fill="#F06449">Backlog Limit (Terhal Constraint):</tspan> Classical decoding must sustain <tspan font-family="Consolas, monospace" font-weight="bold" fill="#2DD4BF">t<tspan baseline-shift="sub" font-size="10">decode</tspan> ≤ 1.1 µs/cycle</tspan> on superconducting QPUs to prevent exponential syndrome backlog.</text>
+  </g>
+
+  <g id="p06-chip-feature" data-pptx-bounds="72 346 484 302">
+    <image href="../images/scene_superconducting_chip.jpg" x="72" y="346" width="484" height="272" preserveAspectRatio="xMidYMid slice" clip-path="url(#p06ChipClip)" />
+    <rect x="72" y="544" width="484" height="74" rx="10" fill="url(#p06CaptionFade)" />
+    <text x="90" y="596" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#E2A84B">TRANSMON CRYOGENIC PACKAGE · RADIAL MICROWAVE FEEDLINES</text>
+    <text x="72" y="640" font-size="13.5" fill="#94A3B8">High-speed microwave readout sets the microsecond classical-decoder budget.</text>
+  </g>
+
+  <g id="p06-qldpc-panel" data-pptx-bounds="582 346 626 302">
+    <rect x="582" y="346" width="626" height="302" rx="10" fill="#111A2B" stroke="#23334F" stroke-width="1.2" />
+    <rect x="582" y="346" width="626" height="4" rx="2" fill="#E2A84B" />
+    <text x="608" y="380" font-size="20" font-weight="bold" fill="#F1F5F9">Why qLDPC Cuts Qubit Overhead by ~10×</text>
+    <text x="608" y="404" font-size="14" fill="#94A3B8">Trading strict 2D nearest-neighbor wiring for degree-6 couplers unlocks high encoding rate.</text>
+
+    <rect x="608" y="424" width="276" height="162" rx="8" fill="#0D1627" stroke="#31466A" stroke-width="1" />
+    <text x="626" y="452" font-family="Consolas, monospace" font-size="12.5" font-weight="bold" fill="#60A5FA">PLANAR SURFACE CODE</text>
+    <text x="626" y="486" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#F1F5F9">~2,880 qubits</text>
+    <text x="626" y="510" font-size="13.5" fill="#CBD5E1">For 12 logical qubits at d = 12
+      <tspan x="626" dy="20">• Rate k/n shrinks as 1 / (2d²)</tspan>
+      <tspan x="626" dy="20">• Connectivity: 2D degree-4 grid</tspan>
+      <tspan x="626" dy="20">• Threshold: p<tspan baseline-shift="sub" font-size="9.5">th</tspan> ≈ 1.0%</tspan>
+    </text>
+
+    <rect x="904" y="424" width="278" height="162" rx="8" fill="#152136" stroke="#2DD4BF" stroke-width="1.5" />
+    <text x="922" y="452" font-family="Consolas, monospace" font-size="12.5" font-weight="bold" fill="#2DD4BF">BIVARIATE BICYCLE qLDPC</text>
+    <text x="922" y="486" font-family="Consolas, monospace" font-size="26" font-weight="bold" fill="#2DD4BF">288 qubits</text>
+    <text x="922" y="510" font-size="13.5" fill="#CBD5E1">IBM Gross Code [[144, 12, 12]]
+      <tspan x="922" dy="20">• <tspan font-weight="bold" fill="#E2A84B">~10× overhead reduction</tspan> at d = 12</tspan>
+      <tspan x="922" dy="20">• Connectivity: bilayer degree-6</tspan>
+      <tspan x="922" dy="20">• Threshold: p<tspan baseline-shift="sub" font-size="9.5">th</tspan> ≈ 0.7%–1.0%</tspan>
+    </text>
+
+    <text x="608" y="624" font-size="14" fill="#CBD5E1"><tspan font-weight="bold" fill="#E2A84B">Architectural Implication:</tspan> qLDPC brings 100+ logical qubits within ~3,000 physical qubits.</text>
+  </g>
+
+  <g id="p06-footer" data-pptx-role="footer" data-pptx-bounds="72 672 1136 24" fill="#64748B" font-size="12">
+    <text x="72" y="689">Sources: Bravyi et al., IBM Quantum (Nature 627, 2024); Bausch et al., AlphaQubit (Nature 635, 2024); Google Quantum AI Willow (Nature 2025)</text>
+    <text x="1208" y="689" text-anchor="end" font-family="Consolas, monospace">06 / 08</text>
+  </g>
+</svg>

@@ -1,287 +1,351 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# ResearchStudio-Reel Paper Reading - Design Spec
+# ResearchStudio-Reel paper reading - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | rebuild_researchstudio_reel_paper_20261225 |
-| Canvas Format | PPT 16:9 (1280×720) |
-| Outline Mode | planned |
+| Project Name | ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog — paper reading deck |
+| Canvas Format | PPT 16:9 (1280 × 720) |
 | Page Count | 18 |
 | Primary Language | en-US |
-| Target Audience | Researchers and engineers in a research lab group meeting and paper reading seminar |
-| Communication Intent | Present ResearchStudio-Reel (arXiv:2607.04438v2) in constructive academic order — research gaps, prior work, five-skill architecture, benchmark results, qualitative comparison, operational costs, applications, and limitations — so peers can verify every claim against source evidence |
-| Desired Audience Outcome | Understand the shared-grounding, native-editable, and experience-level convergence design, evaluate aesthetics-vs-comprehension and runtime trade-offs, and judge fit for lab dissemination or reading groups |
-| Core Message / Ask / Action | ResearchStudio-Reel turns one paper PDF into a print-ready conference poster, narration-aligned talk video, and bilingual Word blog from one Paper2Assets bundle and binds them in Paper2Reel, leading automated poster aesthetics (3.56 vs 3.03 author ground-truth) while keeping every deliverable native-editable |
+| Target Audience | Researchers and research engineers at a lab meeting or reading group who know what an agent skill, a VLM judge, and a poster benchmark are, and want to judge whether the paper's claims are earned |
+| Communication Intent | Walk the paper in its own constructive order — the open problem, prior work, the five-skill system, each skill's design requirements and gates, the benchmark result, its analysis, cost, limitations — so a skeptical audience can trace every conclusion back to a figure, a table, or a stated method |
+| Desired Audience Outcome | The audience can state the three gaps the system targets (shared grounding, native editability, experience-level convergence), explain the staged-fill loop and why it converges, read Table 1 correctly (best aesthetics among automated systems, but lower PaperQuiz than denser systems), and name the two honest gaps the authors leave open |
+| Core Message / Ask / Action | Treating the last mile as a native-editable, section-aligned workspace — one shared extractor, three editable generators, one convergence layer, each with a testable release gate — produces posters that VLM judges rate above the authors' own on aesthetics (3.56 vs 3.03) while keeping every artifact editable and cross-linked; the evaluation is proxy-bound and the pipeline cannot invent bespoke diagrams, and the deck says so |
+| Delivery Context | A 25-minute presented walkthrough at a lab meeting or paper-reading group, then circulated as slides for people who missed it |
+| Artifact Afterlife | Kept as the group's reference summary of the paper; figures and numbers must be quotable back to the source |
 | Reading Mode | balanced |
-| Image Usage | provided |
-| AI Image Acquisition Path | none |
-| Template Application | Apply the installed academic-research style workspace for constructive research ordering (question, prior work, method, observed results, interpretation, limitations, conclusion), assertion-led titles verified against on-slide evidence, consistent condition-to-color encoding across all charts and tables, and decoration-free Swiss minimal geometry on a flat canvas |
-| Template Reuse Scope | style |
+| Content Strategy | Faithful to the single source (the arXiv v2 PDF converted to Markdown); every number, table cell, and claim is quoted from the paper; the paper's own figures are imported as evidence at original fidelity, never redrawn; observation, inference, and speculation keep the paper's wording; nothing outside the paper is added except the arXiv and project links the paper itself prints |
+| Design Style | Research-talk restraint on a Swiss grid: white field, hairline rules, one claim line per page in a fixed position, figures dominant, color used only to encode condition (our Claude Code configuration, our Codex configuration, baselines, author ground truth) with the mapping fixed across every chart and table |
+| AI Image Acquisition Path | not applicable |
+| Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit request |
-| Custom Animations | enabled — explicit request |
-| Narration Audio | disabled — default |
-| Required Coverage | Last-mile gaps G1–G3 and prior-work capability audits (Tables 2–3); five-skill system (Figure 2) covering Paper2Assets, Paper2Poster with staged-fill loop (Figures 3–4), Paper2Video (Figure 5), Paper2Blog (Figure 7), and Paper2Reel (Figure 9); 100-paper Paper2Poster benchmark (Tables 1 & 5), aesthetics-vs-PaperQuiz frontier, qualitative comparison (Figure 10), per-stage runtime and token cost (Table 4), applications, failure modes L1–L5, and clickable verified source links |
+| Speaker Notes | enabled — workflow default (proactive policy true); notes carry the spoken explanation, the source location of every number, and transitions |
+| Custom Animations | enabled — explicit user instruction (every example ships custom animations); object-level entrances plus Morph carry-overs on the recurring claim line and the pipeline figure |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-09-05 |
+
+- **Template Application**: the installed academic-research Style (`templates/design_spec.style.academic-research.md`) supplies the method only: constructive order question → prior work → approach → result → interpretation with a pyramid's trace inside it; one claim per page stated where it can be checked against the figure; observation / inference / speculation kept distinct; limitations on a real page; figures imported rather than redrawn; color as a declared condition variable. Its swiss-minimal seed is adopted as the preset visual style. No prototypes, no structure; pages are free-design flat SVG.
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | PPT 16:9 |
+| Dimensions | 1280 × 720 |
 | viewBox | `0 0 1280 720` |
+| Margins | top 48 / bottom 40 / left 56 / right 56 |
+| Content Area | x 56–1224, y 48–680; title band y 48–120 (title + claim line), content field y 140–620, footer (source line + page number) y 656–690 |
 
 ## III. Visual Theme
 
 ### Theme Style
+
 - **Mode**: custom
 - **Mode References**: instructional, pyramid
-- **Mode Behavior**: Build the argument in the constructive order a research audience expects — question, prior work, system overview, five-skill decomposition, observed results, controlled analysis, operational profile, applications, limitations, and conclusion — while holding every slide to pyramid claim discipline with assertion titles backed directly by on-slide figures, charts, or tables.
+- **Mode Behavior**: the deck follows the paper's constructive order — question, prior work, contribution, each skill as one teaching unit (requirements → solution → gate), then results, analysis, cost, applications, limitations, conclusion — because a research audience cannot evaluate a conclusion before its method. Inside that order every page keeps a pyramid's discipline: the title states what the page establishes (an assertion, not a section label), and the claim line under it names the exact evidence on the page that supports it. Sibling skills get parallel pages of the same shape so the audience can map them; signposts ("skill 2 of 5") orient the listener.
 - **Visual style**: swiss-minimal
+- **Theme**: a research talk that reads like a well-set paper: a fixed title band with the assertion in bold and one claim line beneath it, a hairline under both, the paper's own figure or a native table or chart dominating the field, the reading of that evidence in a narrow column beside it, and a footer citing the section, figure, or table of the paper the page draws from. The recurring motif is the hairline-ruled evidence frame with a small "Fig. N / Table N" caption tag; the five skills reuse one page shape so their differences read as content, not layout.
+- **Tone**: precise, sober, checkable; the paper's own numbers and hedges, no added enthusiasm
 
 ### Color Scheme
+
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FFFFFF | Primary Swiss academic white canvas |
-| Secondary background | #F3F5F8 | Subtle structured panels and table bands |
-| Primary | #111827 | Structural headings, primary rules, and high-contrast ink |
-| Accent | #1D4ED8 | Cobalt blue — Reel (Claude Code) series and primary semantic emphasis |
-| Secondary accent | #0E9F8A | Teal — Reel (Codex) series and converged-state indicator |
-| Body text | #1F2937 | Primary readable body copy |
-| Secondary text | #526071 | Captions, Fig./Table annotations, axis ticks, and source lines |
-| Divider | #D8E0EA | Hairline modular grid rules and table borders |
+| Background | #FFFFFF | Page field |
+| Secondary background | #F3F5F8 | Table header band, requirement cards, appendix-like density blocks |
+| Primary | #1B2430 | Titles, axes, author ground-truth condition, key numbers |
+| Accent | #1D4ED8 | The ResearchStudio-Reel (Claude Code) condition everywhere: table row, chart series, badge, claim emphasis |
+| Secondary accent | #0E9F8A | The ResearchStudio-Reel (Codex) condition everywhere |
+| Body text | #2F3A48 | Body copy, table body |
+| Secondary text | #6B7684 | Captions, unit lines, axis labels, footer, single-shot baseline condition |
+| Divider | #C9D0D8 | Title-band hairline, table header rule, axes |
+| Grid | #E6EAEF | Table row rules, chart gridlines, poster-pipeline baseline condition |
+| Surface | #F3F5F8 | Evidence frame fill behind imported figures when the figure is on a white ground |
+| Positive | #2E8B57 | The FULL verdict band, wins, checks |
+| Warning | #E0A100 | SPARSE / SPILLAGE verdict bands, caution |
+| Negative | #C0392B | EMPTY / OVERFLOW verdict bands, limitations, non-convergence |
 
 ## IV. Typography System
 
+### Font Plan
+
+| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
+| --- | --- | --- | --- | --- |
+| Title | plain grotesque, bold, decisive assertion | Arial | Arial | sans-serif |
+| Body | plain grotesque, regular, lecture-legible | Arial | Arial | sans-serif |
+| Data | lining figures for tables and chart labels | Arial | Arial | sans-serif |
+
 - **Title stack**: Arial
 - **Body stack**: Arial
+- **Data stack**: Arial
+- **Role rationale**: one family keeps the research-talk plainness the Style asks for; `data` is the same face at a smaller size so table digits and chart labels align, and bold weight alone marks the best value per column.
+
+### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 18 |
-| Title | 32 |
-| Subtitle | 22 |
-| Annotation | 14 |
+| Body | 16 |
+| Title | 28 |
+| Subtitle | 18 |
+| Lead | 20 |
+| Annotation | 12 |
+| Footnote | 10 |
+| Display | 44 |
+
+## V. Layout Principles
+
+### Deck-wide Direction
+
+- **Hierarchy direction**: title assertion first, then the claim line naming the evidence, then the evidence itself (figure, table, chart), then the reading column beside it, then the footer citation
+- **Composition tendency**: fixed title band; the field splits asymmetrically — evidence dominant (about two thirds) with a narrow reading column — on figure and table pages; requirement/solution pages use a two-column requirement → solution table with the pipeline figure as a band above; the five skill pages share one shape
+- **Cross-page continuity**: the title band, hairline, claim line position, "Fig. N / Table N" caption tag, section signpost (top right), footer citation and page number are fixed on every content page; the condition colors never change; Morph carries the pipeline figure from P04 into P05 and the claim line across the five skill pages
+- **Spacing posture**: question, contribution, conclusion pages breathing; skill, result, analysis, cost, limitation pages dense; cover and sources anchor
+- **Spacing anchors**: page margin 56; block gap 24; column gutter 32; corner radius 0; body leading 22
+
+## VI. Icon Usage Specification
+
+- **Primary bundled library**: none
+
+| Icon Path | Suitable Scenarios |
+| --- | --- |
+
+## VII. Visualization Reference List
+
+| Page | Family | Template | Usage |
+| --- | --- | --- | --- |
+| P03 | table | comparison_matrix | Prior work by output type: representative systems, what they emit, what they leave open |
+| P06 | table | record_table | Paper2Poster requirements A1–A5 against the solution the paper gives each |
+| P07 | chart | stacked_bar_chart | The five fullRatio verdict bands as one stacked bar on the 0.60–1.20 axis |
+| P08 | table | record_table | Paper2Video requirements B1–B5 against their solutions |
+| P09 | table | record_table | Paper2Blog requirements C1–C5 against their solutions |
+| P11 | table | comparison_matrix | Table 1: nine systems × six sub-criteria, two overalls, two PaperQuiz splits |
+| P12 | chart | scatter_chart | Aesthetic overall vs PaperQuiz detail accuracy for the nine systems |
+| P14 | chart | horizontal_bar_chart | Wall-clock minutes per skill subtotal from Table 4 |
+| P16 | table | record_table | Five recurring failure modes L1–L5 with their mitigations |
 
 ## VIII. Image Resource List
 
-| Filename | Content | Crop Policy | Acquire Via | Status |
-| --- | --- | --- | --- | --- |
-| poster_beit.jpg | Paper2Poster deliverable showcase (BEiT conference poster example) | no-crop | user | Existing |
-| video_frame_citransnet.jpg | Paper2Video deliverable frame (CITransNet slide with spotlight laser cue) | no-crop | user | Existing |
-| blog_docx_en.jpg | Paper2Blog deliverable showcase (BEiT English Word DOCX page) | no-crop | user | Existing |
-| fig2_pipeline.png | Fig. 2 — ResearchStudio-Reel five-skill end-to-end architecture pipeline | no-crop | user | Existing |
-| fig3_poster_pipeline.png | Fig. 3 — Paper2Poster orthogonal composition, staged-fill loop, and finishing pipeline | no-crop | user | Existing |
-| fig4a_fill_initial.png | Fig. 4a — Staged-fill loop initial draft showing 128% and 132% OVERFLOW verdicts | no-crop | user | Existing |
-| fig4b_fill_progress.png | Fig. 4b — Staged-fill loop in progress showing Method 96% FULL and mid-panel adjustments | no-crop | user | Existing |
-| fig4c_fill_done.png | Fig. 4c — Staged-fill loop completed showing 94%–98% FULL panels across right columns | no-crop | user | Existing |
-| fig5_video_pipeline.png | Fig. 5 — Paper2Video narration pacing, ppt-master authoring, visual cues, and rendering pipeline | no-crop | user | Existing |
-| fig7_blog_pipeline.png | Fig. 7 — Paper2Blog evidence map, bilingual EN/ZH drafts, and editorial QA loop | no-crop | user | Existing |
-| fig9_reel_interaction.jpg | Fig. 9 — Paper2Reel interactive viewer: hover highlight state and synchronized video+blog modal | no-crop | user | Existing |
-| fig10a_author_gt.jpg | Fig. 10a — Qualitative comparison panel: Author ground-truth poster | no-crop | user | Existing |
-| fig10b_claude_max.jpg | Fig. 10b — Qualitative comparison panel: Claude Code (claude-opus-4.8), max reasoning | no-crop | user | Existing |
-| fig10c_claude_48.jpg | Fig. 10c — Qualitative comparison panel: Claude Code (claude-opus-4.8), high reasoning | no-crop | user | Existing |
-| fig10d_claude_47.jpg | Fig. 10d — Qualitative comparison panel: Claude Code (claude-opus-4.7), high reasoning | no-crop | user | Existing |
-| fig10e_claude_46.jpg | Fig. 10e — Qualitative comparison panel: Claude Code (claude-opus-4.6), high reasoning | no-crop | user | Existing |
-| fig10f_codex.jpg | Fig. 10f — Qualitative comparison panel: Codex (gpt-5.5), default effort | no-crop | user | Existing |
+| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| poster_beit.jpg | 1920x1152 | 5:3 | Cover evidence strip, left cell: a generated poster (Figure 1a) | Screenshot | `Three equal cells in one band under the title (#P3-02), each labeled with the artifact name` | no-crop | user | Existing | Figure 1a, the Paper2Poster output for the BEiT paper | none | local |
+| video_frame_citransnet.jpg | 1005x567 | 16:9 | Cover evidence strip, middle cell: a talk-video frame (Figure 1b) | Screenshot | `Middle cell of the cover band` | no-crop | user | Existing | Figure 1b, a frame of the Paper2Video output for the CITransNet paper | none | local |
+| blog_docx_en.jpg | 732x1332 | 11:20 | Cover evidence strip, right cell: the bilingual blog in Word (Figure 1c) | Screenshot | `Right cell of the cover band, portrait page shown complete` | no-crop | user | Existing | Figure 1c, the English Paper2Blog DOCX for the BEiT paper | none | local |
+| fig2_pipeline.png | 1181x259 | 4.6:1 | Figure 2, the five-skill pipeline: one PDF in, three editable artifacts out, one shared extraction in the middle | Diagram | `Full-width band under the claim line (#P1-04); the contribution bullets sit below it` | no-crop | user | Existing | Figure 2 of the paper | none | local |
+| fig3_poster_pipeline.png | 1221x379 | 3.2:1 | Figure 3, the Paper2Poster pipeline with the staged-fill loop | Diagram | `Band across the top of the field (#P1-04); the requirement table beneath` | no-crop | user | Existing | Figure 3 of the paper | none | local |
+| fig4a_fill_initial.png | 343x767 | 4:9 | Figure 4a, debug overlay of the freshly composed draft | Screenshot | `Left of three equal-height panels in a sequence (#P3-06) beside the verdict-band chart` | no-crop | user | Existing | Figure 4a, Latent Diffusion Models poster, initial exploration | none | local |
+| fig4b_fill_progress.png | 387x767 | 1:2 | Figure 4b, the fill loop in progress | Screenshot | `Middle panel of the sequence` | no-crop | user | Existing | Figure 4b | none | local |
+| fig4c_fill_done.png | 409x767 | 8:15 | Figure 4c, the completed poster with every section FULL | Screenshot | `Right panel of the sequence` | no-crop | user | Existing | Figure 4c | none | local |
+| fig5_video_pipeline.png | 1134x379 | 3:1 | Figure 5, the Paper2Video overview | Diagram | `Band across the top of the field; the requirement table beneath` | no-crop | user | Existing | Figure 5 of the paper | none | local |
+| fig7_blog_pipeline.png | 1220x230 | 5.3:1 | Figure 7, the Paper2Blog pipeline | Diagram | `Band across the top of the field; the requirement table beneath` | no-crop | user | Existing | Figure 7 of the paper | none | local |
+| fig9_reel_interaction.jpg | 1920x572 | 3.36:1 | Figure 9, the two Paper2Reel interaction states: hover highlights a section, double-click opens video + blog | Screenshot | `Full-width band dominating the field (#P1-04) with the reading in two columns beneath` | no-crop | user | Existing | Figure 9 of the paper | none | local |
+| fig10a_author_gt.jpg | 1920x1280 | 3:2 | Figure 10, author ground-truth poster | Screenshot | `Top-left cell of a 3 × 2 small-multiples grid (#P3-04), each cell labeled with its configuration` | no-crop | user | Existing | Figure 10, top left: the human reference | none | local |
+| fig10b_claude_max.jpg | 1920x1152 | 5:3 | Figure 10, Claude Code (claude-opus-4.8) at max reasoning | Screenshot | `Grid cell` | no-crop | user | Existing | Figure 10, top right per the caption | none | local |
+| fig10c_claude_48.jpg | 1920x1152 | 5:3 | Figure 10, Claude Code (claude-opus-4.8) at high reasoning | Screenshot | `Grid cell` | no-crop | user | Existing | Figure 10 | none | local |
+| fig10d_claude_47.jpg | 1920x1152 | 5:3 | Figure 10, Claude Code (claude-opus-4.7) | Screenshot | `Grid cell` | no-crop | user | Existing | Figure 10 | none | local |
+| fig10e_claude_46.jpg | 1920x1152 | 5:3 | Figure 10, Claude Code (claude-opus-4.6) | Screenshot | `Grid cell` | no-crop | user | Existing | Figure 10 | none | local |
+| fig10f_codex.jpg | 1920x1152 | 5:3 | Figure 10, Codex (gpt-5.5) | Screenshot | `Grid cell` | no-crop | user | Existing | Figure 10, bottom right | none | local |
+
+Every image is a figure of the source paper, imported at original fidelity as evidence and never redrawn; each placement keeps the complete figure visible (`no-crop`) with a "Fig. N" caption tag and the paper's own caption sense in native text. No AI images and no web images.
 
 ## IX. Content Outline
 
-### Part 1: Problem, Positioning & System Overview
+### Part 1: Question and contribution
 
-#### Slide 01 - ResearchStudio-Reel: Paper to Poster, Video, and Blog
+#### Slide 01 - Cover
 
-- **Audience move**: Orient peers immediately to the paper's thesis, metadata, and the three concrete native-editable outputs generated from a single PDF.
-- **Relationships**: membership (one paper PDF maps to three concrete native artifacts: poster PPTX, narrated video MP4/PPTX, bilingual Word DOCX)
-- **Rhythm**: anchor
-- **Cover impact**: Pair the Swiss architectural paper title, arXiv:2607.04438v2 metadata, and headline metric strip (3.56 vs 3.03 VLM aesthetics; 74% & 95% win rates) with a crisp triad preview of actual deliverables (`poster_beit.jpg`, `video_frame_citransnet.jpg`, `blog_docx_en.jpg`).
+- **Audience move**: not sure which paper this is → knows the paper, the venue-free arXiv identity, the authors' institutions, and sees the three artifacts the system produces
+- **Relationships**: membership — poster, talk video, and blog are the three artifacts of one system
+- **Composition**: title stack on the upper two thirds; a three-cell evidence band along the bottom showing Figure 1's poster, video frame, and blog page, each labeled; arXiv id and project link in the footer
+- **Cover impact**: hook = "one paper PDF in, three editor-ready artifacts out" (binding); composition is a reference
 - **Title**: ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog
-- **Core message**: One paper PDF feeds five composable skills to produce native-editable poster, video, and bilingual blog packages bound into a single interactive viewer.
-- **Content**: arXiv:2607.04438v2 [cs.CV], 19 Jul 2026; Hugo He, Lingao Xiao, Yalun Dai, Yangyu Huang, et al. (Microsoft Research, NUS, NTU, Tsinghua, PKU, SJTU, Westlake, CFAR A*STAR); deliverable triad: Poster (`poster_beit.jpg`), Talk Video (`video_frame_citransnet.jpg`), Bilingual Blog (`blog_docx_en.jpg`); MIT open-source project link.
-- **Hyperlinks**: Project page -> https://aka.ms/ResearchStudio; Paper arXiv -> https://arxiv.org/abs/2607.04438
+- **Core message**: this is a paper-reading deck of arXiv:2607.04438 (v2, 19 July 2026)
+- **Content**: kicker "Paper reading · arXiv:2607.04438 · July 2026" · title · author line "Hugo He, Lingao Xiao, Yalun Dai, Yangyu Huang, Qihao Zhao, Wenshan Wu, Ruishuo Chen, Jin Jiang, Qianli Ma, Jiahuan Zhang, Xin Zhang, Ying Xin, Yang Ou, Yan Xia, Scarlett Li, Longbo Huang, Zhipeng Zhang, Yang He, Yap Kim Hui, Yan Lu" · institutions "Microsoft Research · National University of Singapore · Nanyang Technological University · Tsinghua University · Peking University · Shanghai Jiao Tong University · Westlake University · CFAR, A*STAR" · evidence band: (a) Poster — Paper2Poster, (b) Talk video — Paper2Video, (c) Bilingual blog — Paper2Blog (Figure 1) · footer "Project: https://aka.ms/ResearchStudio"
+- **Images**: poster_beit.jpg, video_frame_citransnet.jpg, blog_docx_en.jpg
 
-#### Slide 02 - Three Structural Gaps Block Last-Mile Research Dissemination
+#### Slide 02 - Research question
 
-- **Audience move**: Shift from viewing outputs to diagnosing why stitching existing single-format generators still fails authors after acceptance.
-- **Relationships**: contrast (three structural failure gaps G1–G3 mapped 1-to-1 against ResearchStudio-Reel architectural remedies)
-- **Rhythm**: dense
-- **Title**: Turning accepted papers into multi-format dissemination exposes three structural gaps
-- **Core message**: Generating multiple formats is insufficient unless extraction is shared (G1), sources stay native-editable (G2), and finished artifacts converge interactively (G3).
-- **Content**: Post-acceptance crunch across conference poster, virtual talk video, and social/lab blog; G1 Shared Grounding (avoid duplicated figure cropping & mismatched metadata via Paper2Assets); G2 Native Editability (deliver native PowerPoint & Word files authors revise without regenerating); G3 Experience-Level Convergence (bind poster regions, video clips, captions, and blog passages via Paper2Reel); three technical substrates: Claude Code & Codex skill runtimes, deterministic renderers (Playwright/Chromium, LibreOffice+ffmpeg, python-docx), and Edge TTS.
+- **Audience move**: thinks dissemination is a solved formatting chore → sees it as a separate layer with three concrete gaps the literature leaves open
+- **Relationships**: membership — three artifacts form the dissemination layer; contrast — what recent multi-format systems do versus what remains open; order — G1 → G2 → G3
+- **Composition**: claim line, then a three-column row of the three gaps as numbered blocks, with the framing sentence above them
+- **Title**: The last mile of research is a separate layer, prepared in the days after acceptance, and three gaps remain open
+- **Core message**: generating several formats is no longer the question; whether the artifacts stay grounded, editable, and navigable is
+- **Content**: framing: the layer covers the conference poster, the talk video on the venue's virtual track or the lab's channel, and the blog piece for social media; each needs figure selection, layout, narration, or audience-appropriate writing; prepared right after the camera-ready · the shift: paper-to-poster [1–3], paper-to-video [4–6], paper-to-blog [7–10] plus multi-artifact suites PaperX and OmniPresent [11, 12] move the question from "can several formats be generated" to "do the artifacts remain native-editable and navigable" · G1 Shared grounding — combining artifact-specific systems repeats figure, caption, and metadata extraction and leaves cross-artifact references for the user to reconcile · G2 Native editability — a multi-format suite does not by itself give native-editable source files in PowerPoint and Word · G3 Experience-level convergence — parallel outputs do not bind poster regions, video segments, and blog passages into one interactive surface · footer "§1 Introduction"
 
-#### Slide 03 - Prior Systems Isolate Single Formats Without Native Alignment
+#### Slide 03 - Prior work positioning
 
-- **Audience move**: Locate ResearchStudio-Reel precisely among commercial tools, single-artifact research pipelines, and concurrent multi-artifact suites.
-- **Relationships**: contrast (capability audit across video tools Table 2 and four-bucket dissemination landscape positioning §5)
-- **Rhythm**: dense
-- **Title**: Existing tools isolate single formats, leaving editability and cross-artifact alignment unsolved
-- **Core message**: Prior poster, video, and blog tools emit isolated outputs without combining shared grounding, native PPTX/DOCX editability, visual/layout gates, and interactive convergence.
-- **Content**: Table 2 Paper2Video capability audit across Deck Tools (Gamma/Canva: PPTX only), Video Tools (Synthesia/HeyGen: Duration & Audio), VideoAgent [5] (PPTX, Duration, Audio), PaperTalker [4] (Visual Cue, Audio), Preacher [6] (Audio), PresentAgent [26,27] (Audio), and ResearchStudio-Reel (all 4: Visual Cue, PPTX, Duration, Audio); four-bucket landscape audit (§5 & Table 3): Poster systems (Paper2Poster/P2P/PosterGen), Video/Slide systems, Blog/Summary systems (TLDR/NotebookLM/Papers-to-Posts — none ship paired bilingual editable DOCX with rendered layout QA), and Multi-Artifact Suites (PaperX [11], concurrent OmniPresent [12]) vs. ResearchStudio-Reel's shared bundle + native PPTX/DOCX + Paper2Reel convergence.
-- **Native-ready**: p03-video-capability-table=yes; p03-landscape-positioning-table=yes
+- **Audience move**: knows a few of the systems → can place them by output type and see which contract each leaves open
+- **Relationships**: membership — systems grouped by output type; contrast — output contracts (PPTX / HTML / PDF / DOCX) and evaluation regimes differ
+- **Composition**: one table across the field: four output-type rows (poster, slides and video, blog and long-form, multi-artifact suites) × representative systems, what they emit, and what remains open; a one-line positioning sentence beneath
+- **Title**: Prior work is organized by output type; contracts differ in editability, and VLM scores are mostly used for evaluation rather than as release gates
+- **Core message**: the paper positions itself on native editability and experience-level convergence, not on being the first multi-artifact generator
+- **Content**: table rows — Paper-to-poster: Paper2Poster (PosterAgent, benchmark, PaperQuiz, PPTX) [1], PosterGen (specialized agents incl. color and typography) [2], P2P (HTML poster, fine-grained benchmark) [3], PosterForest, EfficientPosterGen, APEX (edits PPTX), SciPostLayout / SciPostGen, Any2Poster, PosterHarness; leaves open: VLM scores used for evaluation, not as runtime release gates · Slides and paper-to-video: PPSGen → D2S → DOC2PPT → SlideSpawn → PPTAgent / SlideGen; PresentAgent, VideoAgent, Paper2Video / PaperTalker (101-paper benchmark, cursor grounding, talking head), Preacher, AutoLectures; leaves open: a section-addressable timeline retained for downstream navigation · Blog and long-form: HERA, PTSPI, GoSum, LongDPO, ProjectMundo, lay summaries, Papers-to-Posts (interactive source outline); leaves open: editable Word output with layout-aware checks for a bilingual pair · Multi-artifact suites: PaperX (Scholar DAG → PPT, poster, PR posts), OmniPresent (concurrent; centralized HTML with cross-modal verify-and-repair, discussed qualitatively); leaves open: native-editable source files per artifact and experience-level convergence · positioning sentence: "Rather than claiming the first multi-artifact generator, ResearchStudio-Reel focuses on a native-editable, section-aligned dissemination workspace" (§5.5) · footer "§5 Related Works"
+- **Visualization**: `related-systems` = 4-row × 4-column text table (output type, representative systems, output contract, what remains open); Native-ready: related-systems=yes
 
-#### Slide 04 - Five Composable Skills Share One Bundle and Converge at the Experience Layer
+#### Slide 04 - Contribution claim
 
-- **Audience move**: Establish the full system blueprint (Fig. 2) so peers can track where each skill sits across the next six deep-dive slides.
-- **Relationships**: order (PDF -> Paper2Assets shared bundle -> parallel Paper2Poster / Paper2Video / Paper2Blog generators -> Paper2Reel interactive viewer)
-- **Rhythm**: anchor
-- **Title**: Five composable skills turn one PDF into three editable artifacts and one interactive viewer
-- **Core message**: One upstream Paper2Assets pass grounds three independent native generators whose deliverables converge in Paper2Reel without re-parsing the PDF.
-- **Content**: Full-width Fig. 2 (`fig2_pipeline.png`) illustrating Skills vs. Artifacts; explicit boundary of each skill (`Paper2Assets`, `Paper2Poster`, `Paper2Video`, `Paper2Blog`, `Paper2Reel`); invariant section IDs, figure handles, and claim anchors shared across all outputs; testable artifact-specific release gates.
-- **Motion suggestion**: Introduce persistent 5-skill progression rail (`morph-skill-rail`) at overview state, preparing Morph glides across P04->P05->P06->P07->P08->P09->P10.
+- **Audience move**: has the gaps → sees the five skills that answer them and the four contributions the authors claim, scoped to what the results support
+- **Relationships**: link — G1 → Paper2Assets, G2 → native PowerPoint/Word deliverables, G3 → Paper2Reel; order — extractor → generators → convergence; membership — five skills form one workspace
+- **Composition**: Figure 2 as a full-width band under the claim line; beneath it, left, the five skills as five labeled cells in pipeline order with the gap each answers; right, the four contribution bullets
+- **Title**: The answer is a native-editable dissemination workspace: one shared extractor, three editable generators, one convergence layer, as five Claude Code / Codex skills
+- **Core message**: Paper2Assets answers G1, native PowerPoint and Word answer G2, Paper2Reel answers G3; each artifact ships behind a release check
+- **Content**: Figure 2 caption sense: one PDF in, three editor-ready artifacts out, one shared extraction in the middle; the same section ids, figure handles, and claim anchors keep the artifacts cross-referenced · skills: Paper2Assets (shared extractor → G1), Paper2Poster, Paper2Video, Paper2Blog (editable generators → G2), Paper2Reel (convergence layer → G3) · runtimes: Claude Code and Codex skill mechanisms; deterministic primitives — headless Chromium for HTML→PDF, LibreOffice + ffmpeg for slides→video, python-docx; Edge TTS for narration · contributions: (1) the workspace that turns one PDF into a print-ready poster, a narrated talk video, and a bilingual blog through composable skills; (2) Paper2Reel, an experience-level convergence layer binding poster regions, video segments, and blog passages in one navigable HTML surface; (3) a delivery contract of one shared Paper2Assets bundle plus native-editable sources — PowerPoint for poster and video deck, Word for the blog; (4) posters with the best scores among automated systems on all three aesthetic sub-criteria and best or tied-best on two of three information sub-criteria, exceeding the authors' own by ~17.5% on aesthetics (3.56 vs 3.03) and winning overall on 74 and 95 of 100 papers under the two judges; the video ships with narration-aligned highlights, burned-in and sidecar subtitles, and target-duration control; the blog ships in two languages with layout-aware DOCX repair · footer "§1, Figure 2"
+- **Images**: fig2_pipeline.png
+- **Motion suggestion**: the Figure 2 band carries over from this page to the Paper2Assets page so the audience sees the same pipeline zoomed into its first stage
 
-### Part 2: Five-Skill System Architecture
+### Part 2: The five skills
 
-#### Slide 05 - Skill 1 · Paper2Assets Enforces Single-Owner Grounding (G1)
+#### Slide 05 - Paper2Assets
 
-- **Audience move**: Understand how upstream single-owner extraction prevents downstream figure drift and repeated cleanup cost.
-- **Relationships**: order (4 idempotent extraction stages feeding a single canonical bundle schema consumed verbatim by all downstream skills)
-- **Rhythm**: dense
-- **Title**: Paper2Assets eliminates duplicate cropping and locks cross-artifact section and figure IDs
-- **Core message**: Running deterministic stripping plus visual-AI decaption and fresh-context verification once guarantees every downstream artifact cites identical clean figures and reading-order narration.
-- **Content**: Four idempotent stages: (1) text, captions, and column-aware figure crops; (2) first-page/arXiv metadata + structured 9-section summary (Problem, Motivation, Contribution, Method, Dataset/Benchmark, Key Result, Ablation, Headline Numbers, Takeaway — each with essential, supplementary, and spoken script); (3) Wikimedia Commons institute logos, Wikidata venue logo (hidden if unresolved), and QR codes; (4) deterministic prefix + visual-AI tight crop + fresh-context sub-agent verifier (with raw backup & multi-figure split). Canonical bundle table mapping files (`paper.txt`, `figures/` & `figures.json`, `metadata.json`, `paper_spec.md`, `narration.json`, `logos/` & `qr/`) to downstream consumers.
-- **Native-ready**: p05-assets-contract-table=yes
-- **Motion suggestion**: Morph `morph-skill-rail` active bar from P04 Overview to Skill 1 (`Paper2Assets`).
+- **Audience move**: sees the extractor as a box → knows what the bundle holds, the step sequence, and why figure cleanup runs once upstream
+- **Relationships**: order — extraction steps run in sequence; membership — the bundle's contents; link — every generator reads the bundle and never reopens the PDF
+- **Composition**: signpost "skill 1 of 5"; left two thirds a horizontal step flow (chevrons) of the extraction pipeline with the figure-cleanup chain as a second, smaller flow beneath; right column the bundle contents and the single-owner rule
+- **Title**: Paper2Assets reads the PDF once and emits one bundle every generator consumes verbatim, so figure cleanup runs once instead of per artifact
+- **Core message**: the bundle is the only interface; stable section ids, figure handles, and claim anchors make cross-artifact references free
+- **Content**: pipeline steps: pull text and captions and crop each figure with a column-aware margin → synthesize metadata from the first page (and the arXiv abstract page) → write the nine-section summary (Problem, Motivation, Contribution, Method, Dataset/Benchmark, Key Result, Ablation, Headline Numbers, Takeaway), each with an essential entry, a supplementary entry in reserve, and a spoken script → fetch institution logos (Wikimedia Commons infobox marks, verified, slot hidden on failure) and the venue logo (Wikidata) → render QR codes → emit canonical record files; a second pass adds the inventory manifest with the PDF checksum, per-section records with stable ids, and the narration clip list in reading order · each step is a separate idempotent script that re-runs in isolation · figure cleanup chain: deterministic prefix strips chrome residue, caption strips, and white margins → a visual-AI step judges a tight bounding box → a fresh-context sub-agent verifier re-reads the original against the proposed crop → only a clean pass commits, splitting a raster that packs two figures; raw extract backed up once · bundle contents: full body text with page breaks, detected captions, per-figure manifest, cleaned figure images, metadata (title, authors, institutes, venue, paper and code links), nine-section summary, logos and QR codes, inventory manifest · rule: downstream skills read the bundle and never re-open the PDF (addresses G1) · footer "§2.1"
 
-#### Slide 06 - Skill 2 · Paper2Poster Replaces Template Banks with Orthogonal Composition
+#### Slide 06 - Paper2Poster requirements and solutions
 
-- **Audience move**: Grasp how Paper2Poster solves template explosion (A1), figure sizing (A4), and native PPTX fidelity (A5) before examining the fill loop.
-- **Relationships**: membership (4 orthogonal build axes + author preference rules + live DOM-to-PPTX bridge producing 4 coupled poster deliverables)
-- **Rhythm**: dense
-- **Title**: Orthogonal composition and a DOM-to-PPTX bridge replace combinatorial poster templates
-- **Core message**: Composing posters across four independent axes and converting live DOM geometry into native shapes, replaceable figures, and editable equations delivers print-ready and author-editable outputs together.
-- **Content**: Fig. 3 (`fig3_poster_pipeline.png`) end-to-end poster flow; four orthogonal axes: column layout (full/half/3-col, switching to 3-col for >3 high-signal figures), 11 CSS themes, 5 header variants (uniform generous logo height), 1-QR/2-QR Scan-to-Read (dropped if crowded); venue formats (60×36 in ICML/NeurIPS/CVPR vs A0 portrait ACL) and light academic default; live DOM-to-PPTX bridge preserving bold/italic text frames, replaceable pictures, native equations, and styled cards; mandatory 4-artifact deliverables gate (HTML, PDF, PNG, PPTX) + optional audio.
-- **Motion suggestion**: Morph `morph-skill-rail` active bar from Skill 1 to Skill 2 (`Paper2Poster`).
+- **Audience move**: assumes poster generation is a layout problem → sees the five engineering requirements that took the most iteration and the answer to each
+- **Relationships**: link — each requirement A1–A5 maps to one solution; order — A1 → A5 as the paper answers them
+- **Composition**: signpost "skill 2 of 5"; Figure 3 as a band under the claim line; beneath it a five-row requirement → solution table
+- **Title**: Paper2Poster composes along four orthogonal axes instead of a template bank, then fills the page with a measured loop and exports native PowerPoint shapes
+- **Core message**: five recurring requirements (A1–A5) shaped the design more than the visual style did
+- **Content**: Figure 3 caption sense: bundle → pick Method plus secondary figures → compose poster.html along layout / style / header / Scan-to-Read axes → staged-fill loop (measure slack + polish, edit one section per round) → narration audio and header logos → render PDF + PNG and an editable native-shape PowerPoint → mandatory deliverables gate · table rows: A1 Composition without a template explosion → four orthogonal axes: layout (full / half / three-column), style (a family of interchangeable CSS themes, 11 in Figure 3), header (five arrangements of venue logo, institution logos, QR), Scan-to-Read block; only the layout is fixed by a hard rule (the Method figure's shape), the rest sampled reproducibly; every section carries a distinct widget · A2 A fill loop that converges → a staged, discrete measured-fill loop with five categorical verdicts (next page) · A3 A page too large to re-read → each measurement returns only the verbatim source of off-target sections; the ~100 KB file never enters the context window or the output channel · A4 Figures that fill their cards → figures are sized through their height cap and held to a hard floor, so text edits never strand a figure as a small stamp · A5 A faithful editable export → the bridge rebuilds each slide from the live DOM: text → editable frames keeping bold/italic, figure → replaceable picture, equation → native equation, section card → styled shape · outputs: web page, print-resolution PDF, thumbnail, native PowerPoint, optional per-section narration audio · footer "§2.2.1–2.2.2, Figure 3"
+- **Visualization**: `poster-requirements` = 5-row × 3-column table (id, requirement, solution); Native-ready: poster-requirements=yes
+- **Images**: fig3_poster_pipeline.png
 
-#### Slide 07 - Paper2Poster Staged-Fill Loop Converges Layouts Without Flooding Context
+#### Slide 07 - The staged-fill loop
 
-- **Audience move**: Verify how discrete categorical verdicts (A2) and snippet-only editing (A3) bring underfilled or overflowing drafts cleanly into the 90–98% band.
-- **Relationships**: order (Fig. 4a initial overflow -> Fig. 4b active fill-loop edits -> Fig. 4c converged 94–98% FULL poster alongside 5 discrete verdict bands)
-- **Rhythm**: dense
-- **Title**: Discrete fill verdicts converge posters to 90–98% density without re-reading the full page
-- **Core message**: Quantizing `fullRatio = h_content / h_card` into five categorical verdicts with snippet-only edits, figure height floors, and a ~12-round circuit breaker stabilizes convergence while render-time whitespace expansion finishes visual fill.
-- **Content**: Fig. 4a–c triptych (`fig4a_fill_initial.png` 128%/132% OVERFLOW, `fig4b_fill_progress.png` Method 96% FULL, `fig4c_fill_done.png` 94%–98% FULL on Latent Diffusion Models poster); 5-band verdict table: EMPTY (<0.70, promote withheld/optional section), SPARSE (0.70–0.90, polish up prose/widget), FULL (0.90–0.98, target band untouched), SPILLAGE (0.98–1.10, tighten prose), OVERFLOW (>1.10, drop supplementary/optional block); anti-oscillation guards (signed pixel delta, no-repeat overshoot block, ~12-round circuit breaker, render-time whitespace expand toward 98% without moving column bottoms); figure-fill floor (≥90% of card on one axis in loop; ≥70% diagram spec); optional RRP reading-comprehension gate and canvas-size PDF check.
-- **Native-ready**: p07-fill-verdict-table=yes
-- **Motion suggestion**: Morph `morph-skill-rail` staying on Skill 2 (`Fill Loop` sub-tag).
+- **Audience move**: hears "fill loop" → can state the five verdict bands, the move each triggers, and the three damping mechanisms that make termination a fixed point
+- **Relationships**: order — the five bands partition the fullRatio axis; link — each band maps to one remediation; order — draft → in progress → completed in Figure 4
+- **Composition**: signpost; left, the verdict bands as one stacked horizontal bar on the 0.60–1.20 fullRatio axis with each band's remediation beneath; center-right, the three Figure 4 panels in sequence; a strip of the three damping mechanisms and the exit condition along the bottom
+- **Title**: The fill loop is discrete: a section's fullRatio is quantized into five verdicts, one section is edited per round, and termination is a categorical fixed point
+- **Core message**: verdict alone selects the move, moves are sized by the measured pixel delta, and a circuit breaker ships the best-measured state
+- **Content**: fullRatio = painted content height ÷ inner card height (getBoundingClientRect) · bands: EMPTY < 0.70 → append a withheld supplementary paragraph or promote an optional section; SPARSE 0.70–0.90 → polish up (pad prose, enlarge a widget); FULL 0.90–0.98 → untouched (target); SPILLAGE 0.98–1.10 → polish down (tighten prose); OVERFLOW > 1.10 → drop a supplementary paragraph or an optional section · the Method figure is retuned under a separate figure-fill gate (≥ 90% of its card on one axis); the loop terminates only when every section reads FULL and no figure trips the gate · damping: moves sized by the signed pixel delta; no re-applying a move that already overshot on a section; an on-disk round counter trips a circuit breaker that ships the best-measured state (Figure 3: bounded ~12 rounds) · loose gate then render-time expand: the gate counts full at 90% because tightening toward 98% sharply raises rounds past 0.94; one render pass then stretches under-filled cards toward 98% by growing row whitespace, figures not resized, reverted if the canvas would grow · Figure 4: (a) initial explorations, (b) fill-loop in progress, (c) poster completed, overlay colors by verdict · footer "§2.2.2, Figure 4"
+- **Visualization**: `verdict-bands` = one stacked horizontal bar (five band widths on the 0.60–1.20 axis, colored by verdict); Native-ready: verdict-bands=yes
+- **Images**: fig4a_fill_initial.png, fig4b_fill_progress.png, fig4c_fill_done.png
 
-#### Slide 08 - Skill 3 · Paper2Video Produces Editable, Cue-Aligned Media Bundles
+#### Slide 08 - Paper2Video
 
-- **Audience move**: See how Paper2Video turns `ppt-master` decks into duration-controlled, spotlight-guided, and section-addressable video packages (B1–B5).
-- **Relationships**: order (Paper2Assets -> duration-planned script -> ppt-master SVG/PPTX deck -> audio/word timings & spotlight cues -> clean & captioned MP4s + package gate)
-- **Rhythm**: dense
-- **Title**: Duration-planned narration and spotlight laser cues yield an editable, addressable video bundle
-- **Core message**: Delegating slide authoring to `ppt-master` while adding pre-TTS pacing, normalized `spotlight_laser` cues, dual captioned/clean MP4s, and `timeline.json` makes generated talk videos both revisable and seekable.
-- **Content**: Fig. 5 (`fig5_video_pipeline.png`) overview + real delivered frame `video_frame_citransnet.jpg` showing `spotlight_laser` focus; three root deliverables (`video.pptx`, `video.mp4` burned-in captions, `video_no_subtitles.mp4` clean source for Paper2Reel); intermediates under `assets/` (`timeline.json`, `visual_cues.json`, per-section MP3s, word timings, duration reports); `check_video_package.py` deterministic gate verifying audio presence, tolerance-bounded duration without unsafe global speed-ups, non-identical subtitled vs raw MP4, rejection of word-sized highlight boxes, and rendered frame overflow/blank checks.
-- **Motion suggestion**: Morph `morph-skill-rail` active bar from Skill 2 to Skill 3 (`Paper2Video`).
+- **Audience move**: thinks a good deck makes a good video → sees the five media-level requirements after the deck leaves the authoring workflow, and the package gate that tests them
+- **Relationships**: link — B1–B5 each map to one solution; order — narration plan → deck → cues → audio and captions → render → gate; membership — three root deliverables
+- **Composition**: signpost "skill 3 of 5"; Figure 5 band under the claim line; beneath, the B1–B5 requirement → solution table with the three root deliverables and the gate's checks in a narrow right column
+- **Title**: Paper2Video plans duration before rendering, anchors narration to visible objects, and ships an editable deck with captioned and clean MP4s behind one package gate
+- **Core message**: the deck comes from the full ppt-master route; the skill's contribution is the auditable media bundle and the timeline sidecar Paper2Reel navigates
+- **Content**: root deliverables video.pptx, video.mp4, video_no_subtitles.mp4; intermediates under assets/ (audio, subtitle sidecars, frames, duration reports, cue plans, timelines, QA reports) · table rows: B1 Duration planned before rendering → the planner estimates the script before TTS and asks for semantic rewrites; a post-render duration report; small residuals repaired by a bounded speech-rate plan, large ones return to rewriting · B2 Attention guidance → the deck workflow attaches semantic anchors to objects the narration names; a cue resolver combines script, word timings, geometry, and anchors into visual_cues.json; normalized geometry survives resolutions; default style spotlight_laser · B3 Two caption contexts → burned-in subtitles in video.mp4, a clean video_no_subtitles.mp4 for the reel's own caption toggle; same frames, audio, and highlight timing · B4 Addressable after export → timeline.json maps each section or chunk to its audio window, cues, slide frame, and accepted visual cue · B5 Deterministic media checks → check_video_package.py: files exist and play, audio stream present, duration within tolerance, non-empty subtitle sidecar, final MP4 not byte-identical to the raw render, cue coverage and timing, no word-sized highlight boxes, blank frames and text overflow caught from the PPTX and frames, unsafe rate changes rejected · deck authoring through the full ppt-master workflow [22] · footer "§2.3, Figure 5"
+- **Visualization**: `video-requirements` = 5-row × 3-column table (id, requirement, solution); Native-ready: video-requirements=yes
+- **Images**: fig5_video_pipeline.png
 
-#### Slide 09 - Skill 4 · Paper2Blog Generates Paired EN/ZH Word Articles Under Layout QA
+#### Slide 09 - Paper2Blog
 
-- **Audience move**: Inspect how Paper2Blog prevents bilingual factual drift and delivers editor-ready Word documents rather than raw markdown summaries (C1–C5).
-- **Relationships**: order (shared evidence map -> separate EN research-blog & ZH WeChat outlines with 3–7 shared figures -> fixed-name DOCX assembly -> structural & rendered visual QA gate)
-- **Rhythm**: dense
-- **Title**: One shared evidence map produces native-register EN and ZH Word articles with visual QA
-- **Core message**: Writing English and Chinese drafts separately from one shared evidence map and verifying numeric/figure parity plus rendered DOCX pagination yields editor-ready Word deliverables.
-- **Content**: Fig. 7 (`fig7_blog_pipeline.png`) pipeline strip + delivered English Word document showcase (`blog_docx_en.jpg`, BEiT ICLR 2022); shared evidence map (hook, method, claims, numbers, limits, traceable paper/code links — omits missing facts rather than guessing); language-specific registers (restrained ZH WeChat public-account style vs. neutral EN technical blog) using the same 3–7 embedded figures; deterministic DOCX gate checking Latin/Chinese font declarations, absence of placeholder text, cross-language figure/number/term parity, underfilled images, orphan tails, and strict rendered-page inspection for near-blank or bottom-sparse pages.
-- **Motion suggestion**: Morph `morph-skill-rail` active bar from Skill 3 to Skill 4 (`Paper2Blog`).
+- **Audience move**: expects a bilingual summarizer → sees two separately written articles held to one evidence map and a layout gate that reads the DOCX as a page
+- **Relationships**: link — C1–C5 each map to one solution; contrast — Chinese public-account register versus English research-blog register; membership — two root deliverables
+- **Composition**: signpost "skill 4 of 5"; Figure 7 band; beneath, the C1–C5 table; right column the package-gate checks
+- **Title**: Paper2Blog writes the Chinese and English articles separately from one shared evidence map, then gates the Word files on facts, figures, fonts, and page layout
+- **Core message**: register is controlled at generation time through language-specific outlines; hard facts are checked deterministically afterwards
+- **Content**: root deliverables: the Chinese article (WeChat public-account piece) and the English article (research-blog piece), same facts, figures, numbers, claims, and links · table rows: C1 One evidence base for two languages → one evidence map (hook, problem, method components, claims, quantitative results, limitations, links, figure roles); a missing hard fact is omitted, never guessed · C2 Register controlled during writing → the two articles are written separately from language-specific outlines and a style guide, not translated sentence by sentence · C3 Article-level figure selection → a small shared figure set placed next to the section that prepares the reader, with captions per language; readability after DOCX resizing checked · C4 A Word article, not plain text → fixed filenames, embedded media, editor-friendly fonts, Latin body font plus Chinese fallback · C5 Editor-ready layout → underfilled images, images pushed to the next page, orphan tails detected from the document structure; strict mode renders pages to catch near-blank pages and bottom whitespace · gate: both DOCX exist and are readable, enough text, images embedded not linked, no placeholder text, font declarations; embedded image count, identity, and order compared across languages, extracted numeric claims and technical terms cross-checked · footer "§2.4, Figure 7"
+- **Visualization**: `blog-requirements` = 5-row × 3-column table (id, requirement, solution); Native-ready: blog-requirements=yes
+- **Images**: fig7_blog_pipeline.png
 
-#### Slide 10 - Skill 5 · Paper2Reel Converges Deliverables at the Experience Level (G3)
+#### Slide 10 - Paper2Reel
 
-- **Audience move**: Complete the system walkthrough by seeing how Paper2Reel turns three independent artifacts into one poster-first interactive viewer.
-- **Relationships**: link (canonical `section_id` alignment sidecar binds poster block <-> slide thumbnails <-> raw video [t_start, t_end] & sidecar captions <-> EN/ZH blog block)
-- **Rhythm**: dense
-- **Title**: Paper2Reel binds poster sections, video moments, captions, and bilingual blogs into one viewer
-- **Core message**: Rather than generating a fourth summary, Paper2Reel reads an explicit alignment sidecar to provide poster-first hover/modal navigation while keeping native PPTX, MP4, and DOCX files downloadable.
-- **Content**: Full-width Fig. 9 (`fig9_reel_interaction.jpg`) showing (1) poster hover highlight dimming neighbors and (2) double-click synchronized split-pane modal (draggable splitter, raw `video_no_subtitles.mp4` + toggleable sidecar captions avoiding double subtitles, clickable slide thumbnails, EN/ZH blog toggle); bundle completeness (auto-invokes missing upstream skills on partial input; copies assets into `poster/`, `media/`, `slides/`, `blog/`, `downloads/`); static + headless-browser QA over a range-capable preview server plus direct file-protocol disk check.
-- **Motion suggestion**: Morph `morph-skill-rail` active bar from Skill 4 to Skill 5 (`Paper2Reel`).
+- **Audience move**: imagines a dashboard → sees a poster-first viewer whose section modal binds video, captions, slide thumbnails, and the bilingual blog through one alignment sidecar
+- **Relationships**: link — one canonical section id maps to poster block, slide targets, video window, subtitle tracks, thumbnails, and blog blocks; order — hover → double-click → modal
+- **Composition**: signpost "skill 5 of 5"; Figure 9 as a full-width band dominating the field; beneath it two columns — interaction design and content alignment — and a bottom strip for the two-part gate
+- **Title**: Paper2Reel is a presentation surface, not a fourth summary: the alignment sidecar turns a poster block, a video segment, a slide, and a blog passage into views of one section
+- **Core message**: convergence happens at the experience level over already-produced artifacts, which stay downloadable and independently editable
+- **Content**: interaction: poster-first first screen; hover highlights a section; double-click opens the section modal — video left (subtitle-free source plus caption sidecars behind the viewer's toggle), blog right with an EN / 中文 switch, a draggable splitter, slide thumbnails that seek; the title area opens a full-paper modal; menu, help, audio, downloads stay out of the way · alignment: the sidecar maps each canonical section id to its poster block, slide targets, video start and end, subtitle tracks, thumbnails, and blog blocks; the viewer never scrapes filenames, the poster, or the video · incomplete inputs: invoked on a PDF, arXiv link, or partial bundle, it completes the missing stages through the full upstream workflows, preserving section ids and paths · bundle: poster, media, slides, blog, and downloads folders; root limited to the viewer, the alignment record, and the manifest · gate: static — every required asset present, no stale tabbed-viewer markers, no machine-local paths, raw pre-subtitle video as playback source; browser — served with a range-capable local server, headless checks of poster-first load, hover, modals, split pane, subtitle toggle, thumbnail and direct seeking, downloads, shortcuts, blog rendering, plus a file-browser gate for opening from disk · footer "§2.5, Figure 9"
+- **Images**: fig9_reel_interaction.jpg
 
-### Part 3: Empirical Evaluation, Ablations & Cost Profile
+### Part 3: Evidence
 
-#### Slide 11 - Main Benchmark Results: Paper2Poster 100-Paper Quantitative Table (Table 1)
+#### Slide 11 - Main result, Table 1
 
-- **Audience move**: Inspect the complete, unvarnished quantitative evidence across all nine systems and human author ground-truth before interpreting trade-offs.
-- **Relationships**: contrast (9 systems across Single-shot LLMs, Poster Pipelines, Reel Codex/Claude Code, and Author GT evaluated on Aesthetic, Information, PaperQuiz, and Pipeline Artifacts)
-- **Rhythm**: dense
-- **Title**: Reel (Claude Code) leads automated systems on aesthetics (3.56) and overall quality (3.69)
-- **Core message**: Across 100 Paper2Poster benchmark papers scored by two VLM judges, Reel (Claude Code) achieves best automated scores on all three aesthetic sub-criteria and two of three information sub-criteria while emitting all four artifact formats.
-- **Content**: Full Table 1 native data table (N=100 papers, mean of Claude-4.8 Opus and GPT-5.5 judges, ≤2560 px downscale, full-content render; bold = best automated system per column): Claude-4.8 Opus (Aes 2.92 / Info 3.91 / Det 69.86 / Und 93.67), GPT-5.5 (3.15 / **3.97** / 70.89 / 94.25; Lo **3.99**, Co **3.91**), Gemini-3.1 Pro (3.08 / 3.87 / 65.36 / 93.59), Paper2Poster Tool* (2.72 / 3.40 / 69.95 / 95.02; PPTX only), P2P* (2.72 / 3.80 / **75.40** / **95.60**; HTML only), PosterGen* (2.71 / 3.64 / 57.45 / 91.85; PPTX only), Reel (Codex) (3.27 / 3.67 / 55.55 / 92.01; all 4 ✓), Reel (Claude Code) (El **3.53**, En **3.17**, La **3.99**, Aes **3.56**, Lo **3.99**, Lg **4.03**, Co 3.41, Info 3.81, Det 56.79, Und 92.16; all 4 ✓; Avg **3.69**), Author GT (3.03 / 3.60 / 54.73 / 91.40; PDF ref). Head-to-head overall win rate vs Author GT: 74/100 (85% non-tied) under Claude judge, 95/100 (100% non-tied) under GPT judge.
-- **Native-ready**: p11-benchmark-main-table=yes
-- **Motion suggestion**: Introduce benchmark header banner (`morph-eval-banner`) anchoring P11->P12->P13 evaluation continuity.
+- **Audience move**: has heard the headline → reads the full table: nine systems, six sub-criteria, two overalls, two PaperQuiz splits, and where the paper's configuration is and is not best
+- **Relationships**: contrast — single-shot LLMs vs poster pipelines vs author ground truth; membership — three system families; contrast — aesthetic ordering vs PaperQuiz ordering
+- **Composition**: claim line, then Table 1 across the full width with the two Reel rows in the condition colors, best value per column bold; a narrow footer line with the protocol
+- **Title**: On the 100-paper Paper2Poster benchmark the Claude Code configuration is best among automated systems on all three aesthetic sub-criteria (3.56 overall vs the authors' 3.03) and best or tied-best on two of three information sub-criteria
+- **Core message**: per paper it wins the overall score against the authors' poster on 74 of 100 papers under the Claude judge and 95 under the GPT judge; PaperQuiz ranks it lower than the denser systems
+- **Content**: protocol: three families scored by the same pipeline — single-shot Claude-4.8 Opus, GPT-5.5, Gemini-3.1 Pro (one fixed prompt); poster pipelines Paper2Poster tool, P2P, PosterGen (reproduced), ResearchStudio-Reel under Claude Code (claude-opus-4.8) and Codex (gpt-5.5); author ground truth; two VLM judges claude-opus-4.8 and gpt-5.5, cells are their mean; posters downscaled to ≤ 2560 px and rendered at true content size; PaperQuiz is exact-match answer accuracy from the poster image alone · Table 1 rows (Elem, Engag, Layout, Aes. overall | Low, Logic, Cont, Info overall | Quiz detail %, Quiz underst. %): Claude-4.8 Opus 3.10 2.68 2.97 2.92 | 3.92 4.01 3.80 3.91 | 69.86 93.67; GPT-5.5 3.12 2.94 3.40 3.15 | 3.99 4.00 3.91 3.97 | 70.89 94.25; Gemini-3.1 Pro 3.07 2.89 3.27 3.08 | 3.95 4.00 3.65 3.87 | 65.36 93.59; Paper2Poster tool 2.86 2.30 3.00 2.72 | 3.46 3.41 3.34 3.40 | 69.95 95.02; P2P 2.68 2.34 3.15 2.72 | 3.92 3.78 3.70 3.80 | 75.40 95.60; PosterGen 2.93 2.23 2.98 2.71 | 3.80 3.76 3.37 3.64 | 57.45 91.85; Reel (Codex) 3.16 3.03 3.62 3.27 | 3.95 3.97 3.09 3.67 | 55.55 92.01; Reel (Claude Code) 3.53 3.17 3.99 3.56 | 3.99 4.03 3.41 3.81 | 56.79 92.16; Author ground truth 3.13 2.60 3.35 3.03 | 3.45 3.85 3.50 3.60 | 54.73 91.40 · best per column bold: Elem 3.53, Engag 3.17, Layout 3.99, Aes overall 3.56, Low 3.99 (tied), Logic 4.03, Cont 3.91, Info overall 3.97, Quiz detail 75.40, Quiz underst. 95.60 · overall score = mean of the two Overall columns: Claude Code 3.69 leads; single-shot 3.41–3.56 and Codex 3.47 form a second tier; reproduced pipelines 3.06–3.26 · win rate: 74 / 100 (Claude judge), 95 / 100 (GPT judge) = 85% and 100% of non-tied papers · footer "§3, Table 1; per-judge breakdown in Appendix D, Table 5"
+- **Visualization**: `table1-results` = 9-row × 11-column numeric table with bold best-per-column; Native-ready: table1-results=yes
 
-#### Slide 12 - Aesthetics vs. PaperQuiz Frontier and Cross-Judge Consistency (Table 5)
+#### Slide 12 - Analysis and controlled comparisons
 
-- **Audience move**: Unpack why PaperQuiz rankings invert aesthetic rankings and verify that Reel's advantage holds independently under both VLM judges.
-- **Relationships**: contrast (inverse frontier between VLM Aesthetics and PaperQuiz Detail accuracy across 9 systems + side-by-side Claude vs GPT judge agreement from Table 5)
-- **Rhythm**: dense
-- **Title**: Higher VLM aesthetics trade off against PaperQuiz density — Reel occupies the balanced frontier
-- **Core message**: Dense verbatim-text systems maximize PaperQuiz at severe aesthetic cost, whereas Reel targets legible column fill (~17.5% above author aesthetics) and leads under both Claude and GPT judges independently.
-- **Content**: Scatter chart (`p12-aesthetic-vs-quiz-scatter`) plotting Aesthetic Overall (1–5) vs PaperQuiz Detail (%) for all 9 systems: P2P (2.72, 75.40%) and Paper2Poster (2.72, 69.95%) pack prose/QA; Single-shot LLMs sit mid-high (2.92–3.15, 65.36–70.89%); Author GT (3.03, 54.73%) prunes detail; Reel (Claude Code) (3.56, 56.79%) and Reel (Codex) (3.27, 55.55%) push the aesthetic frontier above author GT without collapsing comprehension. Grouped column chart (`p12-per-judge-bars`, Table 5) comparing Claude-4.8 vs GPT-5.5 Aesthetic Overall across 5 conditions: Reel Claude Code (3.61 / 3.51), Reel Codex (3.29 / 3.25), GPT-5.5 single-shot (3.21 / 3.10), Author GT (3.12 / 2.93), Claude-4.8 single-shot (2.94 / 2.89). Explicit academic caveat: VLM scores are proxy signals, not objective proof of human aesthetic preference.
-- **Native-ready**: p12-aesthetic-vs-quiz-scatter=yes; p12-per-judge-bars=yes
-- **Motion suggestion**: Morph `morph-eval-banner` from P11 Quantitative Table to P12 Trade-off & Judge Analysis; introduce condition legend (`morph-cond-legend`) for P12->P13.
+- **Audience move**: sees two rankings that disagree → understands the aesthetics-versus-comprehension tension and what the two in-table comparisons do and do not isolate
+- **Relationships**: contrast — aesthetic overall vs PaperQuiz detail across the nine systems; link — same model with and without the composition + fill loop; link — same skill under two harnesses
+- **Composition**: left, a scatter of aesthetic overall (x) against PaperQuiz detail accuracy (y) for the nine systems, labeled, conditions colored; right, a four-bar column chart of aesthetic overall for the two controlled comparisons plus the author reference; beneath, the paper's caution in its own words
+- **Title**: The PaperQuiz ordering nearly reverses the aesthetic ordering: denser posters answer more questions, and the fill loop packs to a target density rather than to exhaustion
+- **Core message**: the loop adds 0.64 aesthetic and over a full Layout point for the same model, and transfers to Codex at 3.27; the authors call the aesthetic margins a proxy signal, not proof
+- **Content**: scatter points (aesthetic overall, quiz detail): Claude-4.8 Opus (2.92, 69.86), GPT-5.5 (3.15, 70.89), Gemini-3.1 Pro (3.08, 65.36), Paper2Poster tool (2.72, 69.95), P2P (2.72, 75.40), PosterGen (2.71, 57.45), Reel Codex (3.27, 55.55), Reel Claude Code (3.56, 56.79), Author GT (3.03, 54.73) · reading: P2P leads both Quiz splits because its portrait canvas is packed with near-verbatim prose at some of the lowest aesthetic scores; the Paper2Poster tool is close behind because its content is assembled from the benchmark's own Q&A extraction; author posters prune to headline results and place last on both Quiz splits; Reel sits deliberately between the poles · controlled comparison (i): claude-opus-4.8 single-shot 2.92 aesthetic / 2.97 Layout → the same model inside composition + measured fill 3.56 / 3.99, a gain of 0.64 and over a full Layout point, though prompting, call count, and inference budget also change · (ii): the identical skill under Codex + gpt-5.5 reaches 3.27 (per judge 3.29 and 3.25), second-highest in Table 1, ahead of every single-shot baseline (best gpt-5.5 3.15), every reproduced pipeline, and the author reference 3.03; trails Claude Code by about 0.3 · caution (verbatim sense): aesthetic appeal is subjective and audience-dependent; the sub-criteria are scored by VLM judges that stand in for but do not equal human preference; a higher judge score means the automated raters prefer the poster, not that human viewers would agree · footer "§3 Analysis and Controlled comparisons"
+- **Visualization**: `aesthetics-vs-quiz` = scatter of nine labeled points; `controlled-bars` = four-column chart (single-shot claude-opus-4.8 2.92, Reel Codex 3.27, Reel Claude Code 3.56, author ground truth 3.03); Native-ready: aesthetics-vs-quiz=yes; controlled-bars=yes
 
-#### Slide 13 - Qualitative Comparison Across Harnesses, Models, and Reasoning Budgets (Fig. 10)
+#### Slide 13 - Qualitative comparison across configurations
 
-- **Audience move**: Visually verify the quantitative scores on a real benchmark paper across author ground-truth and five ResearchStudio-Reel runtime configurations.
-- **Relationships**: contrast (6 side-by-side poster renders holding the skill fixed while varying harness, model generation, and reasoning effort vs Author GT)
-- **Rhythm**: dense
-- **Title**: The measured-fill loop transfers across Claude and Codex runtimes with consistent full-page structure
-- **Core message**: Holding the skill and prompt fixed, all five automated configurations form balanced single-page posters differing in figure choice, density, and accent, while revealing the remaining bespoke-diagram gap to human authors.
-- **Content**: Clean 3×2 gallery of Fig. 10 panels (`fig10a_author_gt.jpg` Author ground-truth; `fig10b_claude_max.jpg` Claude Code opus-4.8 max reasoning; `fig10c_claude_48.jpg` Claude Code opus-4.8 high; `fig10d_claude_47.jpg` Claude Code opus-4.7 high; `fig10e_claude_46.jpg` Claude Code opus-4.6 high; `fig10f_codex.jpg` Codex gpt-5.5 default); observation that Codex reaches 3.27 aesthetics (2nd overall) while Claude Code adds finer visual hierarchy; honest note on gap to human posters (authors add bespoke diagrams/icons not present in the paper PDF).
-- **Motion suggestion**: Morph `morph-eval-banner` and `morph-cond-legend` from P12 into P13 Qualitative Gallery header.
+- **Audience move**: has the numbers → sees six posters of the same paper: the human reference and five runs of one fixed skill under different harness, model, or reasoning effort
+- **Relationships**: contrast — human reference vs generated; membership — five configurations of one skill; contrast — reasoning effort and harness
+- **Composition**: a 3 × 2 small-multiples grid of Figure 10 filling the field, each cell labeled; the reading in one line beneath
+- **Title**: Holding the skill, prompt, and pipeline fixed, five configurations each produce a full single page that differs in figure choice, phrasing density, and accent
+- **Core message**: the remaining margin between Claude Code and Codex reflects finer visual hierarchy, not a failure of the skill under Codex
+- **Content**: cells: Author ground truth (top left); Claude Code (claude-opus-4.8), max reasoning (top right per caption); Claude Code (claude-opus-4.8), high reasoning; Claude Code (claude-opus-4.7); Claude Code (claude-opus-4.6); Codex (gpt-5.5) at default effort · caption sense: all settings use high reasoning effort except the panel marked max reasoning; the Codex panel runs gpt-5.5 at its default effort · footer "§3, Figure 10"
+- **Images**: fig10a_author_gt.jpg, fig10b_claude_max.jpg, fig10c_claude_48.jpg, fig10d_claude_47.jpg, fig10e_claude_46.jpg, fig10f_codex.jpg
 
-#### Slide 14 - Operational Profile: Wall-Clock Runtime and Token Cost (Table 4)
+#### Slide 14 - Operational profile
 
-- **Audience move**: Ground engineering feasibility by inspecting exact per-stage wall-clock duration, turns, distinct input tokens, cache reads, and output tokens.
-- **Relationships**: membership (5-skill pipeline resource breakdown summing to 89.2 min, 675 turns, 2,568K distinct input, 108,546K cache, 276K output — mean over 5 papers on claude-opus-4-8)
-- **Rhythm**: dense
-- **Title**: A full four-artifact bundle averages 89.2 minutes and 2.57M distinct input tokens per paper
-- **Core message**: Paper2Video (28.5 min, 29% output) and Paper2Poster's fill loop (14.8 min) dominate runtime while Paper2Blog leads distinct input tokens (30%); parallelizing the three generators cuts elapsed wall-clock latency.
-- **Content**: Horizontal grouped bar chart (`p14-stage-cost-bars`) comparing `% of Pipeline Time`, `% of Distinct Input Tokens`, and `% of Output Tokens` across all 5 skills (`Paper2Assets` 9.6% / 18% / 12%; `Paper2Poster` 26.1% / 20% / 24%; `Paper2Video` 32.0% / 20% / 29%; `Paper2Blog` 18.7% / 30% / 23%; `Paper2Reel` 13.6% / 12% / 12%) + exact Table 4 native summary table (`p14-stage-cost-table`) listing heaviest sub-stage per skill (`extract & figures` 8.6m, `fill loop` 14.8m, `render & mux` 9.2m, `QA gate & revision` 10.0m, `Reel QA gate` 6.2m), Cache re-reads (108.5M, billed ~10% of fresh input), and note that LaTeX source bypasses heavy PDF extraction.
-- **Native-ready**: p14-stage-cost-bars=yes; p14-stage-cost-table=yes
-- **Motion suggestion**: Introduce operational/ablation accent rail (`morph-analysis-rail`) bridging P14 Cost Profile -> P15 Controlled Analysis.
+- **Audience move**: wonders what it costs → knows the per-skill wall-clock and token totals and which stage dominates each skill
+- **Relationships**: membership — five skill subtotals sum to the full pipeline; contrast — the heaviest stage per skill; order — skills in pipeline order
+- **Composition**: left, a horizontal bar chart of minutes per skill subtotal from Table 4; right, a compact table of the heaviest stage per skill with its minutes and share; a KPI strip along the bottom with the pipeline totals
+- **Title**: A full four-artifact bundle takes about 89 minutes of summed stage time and 2.6M input / 276K output tokens per paper, with the fill loop and video rendering as the heaviest stages
+- **Core message**: Paper2Poster and Paper2Video carry the largest subtotals; running the three generators in parallel reduces elapsed time
+- **Content**: subtotals (min): Paper2Assets 8.6, Paper2Poster 23.3, Paper2Video 28.5, Paper2Blog 16.7, Paper2Reel 12.1; full pipeline 89.2 min, 675 turns, 2,568K input tokens, 108,546K cached re-reads (billed at ~10% of fresh input), 276K output tokens; mean over 5 papers on claude-opus-4-8 · heaviest stage per skill: extract & figures 8.6 min (18% of input); fill loop 14.8 min (100 turns, 18% of output); render & mux 9.2 min; QA gate & revision 10.0 min (17% of output); QA gate 6.2 min (8% of output) · notes: each skill is an isolated subprocess whose one-time context load folds into its first stage; when LaTeX source is available the pipeline can read original figure files instead of the PDF path · footer "§3 Operational profile, Table 4"
+- **Visualization**: `minutes-by-skill` = five-bar horizontal bar chart (minutes per skill subtotal); `heaviest-stages` = 5-row × 4-column table (skill, heaviest stage, minutes, share); Native-ready: minutes-by-skill=yes; heaviest-stages=yes
 
-#### Slide 15 - Controlled Ablation: Where the Fill Loop Gains and Trades Off
+### Part 4: Scope and interpretation
 
-- **Audience move**: Isolate exactly which rubric dimensions improve when wrapping a frontier model in orthogonal composition and the staged-fill loop.
-- **Relationships**: contrast (all 6 Paper2Poster rubric sub-criteria across Reel Claude Code, Reel Codex, Claude-4.8 Single-shot, and Author GT on matched 1–5 scale)
-- **Rhythm**: dense
-- **Title**: Measured-fill control lifts Claude-4.8 Layout by +1.02 points while trading raw prose density
-- **Core message**: Wrapping `claude-opus-4.8` in composition and fill-loop control raises Aesthetic Overall from 2.92 to 3.56 (+0.64) and Layout from 2.97 to 3.99 (+1.02), while Content (3.41 vs 3.80) reflects deliberate pruning for poster legibility.
-- **Content**: Grouped column chart (`p15-subcriterion-bars`) plotting all 6 sub-criteria on 1–5 scale (`Element`, `Engagement`, `Layout`, `Low-level`, `Logic`, `Content`) for `Reel (Claude Code)` (3.53, 3.17, 3.99, 3.99, 4.03, 3.41), `Reel (Codex)` (3.16, 3.03, 3.62, 3.95, 3.97, 3.09), `Claude-4.8 Single-shot` (3.10, 2.68, 2.97, 3.92, 4.01, 3.80), and `Author GT` (3.13, 2.60, 3.35, 3.45, 3.85, 3.50); right-side methodological notes: (1) Loop + prompting + inference budget change together (not a pure single-variable isolation); (2) Single-shot LLMs recover facts well (Appendix E) but fall flat on rigid unequal columns at A0 scale; (3) Cross-harness transfer under Codex (+0.12 aesthetics over single-shot GPT-5.5, 3.27 vs 3.15).
-- **Native-ready**: p15-subcriterion-bars=yes
-- **Motion suggestion**: Morph `morph-analysis-rail` from P14 Operational Profile to P15 Controlled Sub-Criterion Analysis.
+#### Slide 15 - Applications and capability coverage
 
-### Part 4: Applications, Limitations & Conclusions
+- **Audience move**: sees a benchmark result → sees who the system is for and what the two capability audits document and do not measure
+- **Relationships**: membership — three application contexts of one pipeline; contrast — cadence and scale differ (one-off, continuous, periodic batch); membership — the emitted objects the audits count
+- **Composition**: three equal columns for the application contexts, each with who runs it, which artifacts they lean on, what they revise; a bottom band for the capability audits
+- **Title**: Three contexts span the dissemination spectrum — the author's camera-ready week, a lab's publication intake, a course's paper-of-the-week packs — on the same pipeline at different cadences
+- **Core message**: the capability audits (Tables 2–3) document breadth of the delivery contract; they do not measure editing effort or the usability of the aligned viewer
+- **Content**: author's last mile: one Claude Code session per paper; editable .pptx, video.pptx + .mp4 pair, bilingual .docx pair, one reel.html that doubles as a review surface for co-authors · lab / org: wired into publication intake so every accepted paper auto-generates drafts; editable PowerPoint and Word make a draft-and-revise workflow; one interactive surface per paper for the comms team · course / reading group: paper-of-the-week briefing packs — lecture deck, asynchronous talk video, newsletter blog; instructors adjust framing or drop a slide; re-running on a corrected PDF re-issues the pack · capability audits: Table 2 (video) counts visual cues or cursor grounding, editable PPTX deck, duration control, narration audio; Table 3 (blog) counts layout checks, embedded figures, editable DOCX, paper-input summarization; ResearchStudio-Reel emits all of them, plus the shared bundle and the navigable surface · gap to human posters: a designer adds purpose-drawn diagrams and icons the paper does not contain; the pipeline reuses only content that appears in the paper; author taste spans a wide legitimate range · footer "§3 Capability coverage, §4 Applications"
 
-#### Slide 16 - Three Deployment Contexts Across Different Dissemination Cadences (§4)
+#### Slide 16 - Limitations and threats
 
-- **Audience move**: Connect the technical architecture back to concrete lab, author, and classroom workflows where native editability is load-bearing.
-- **Relationships**: membership (one shared pipeline instantiating three user cadences: single-paper author, continuous lab intake, periodic course batch)
-- **Rhythm**: breathing
-- **Title**: One shared pipeline serves individual authors, lab comms teams, and graduate reading groups
-- **Core message**: Native PPTX/DOCX editability and a versioned Paper2Assets bundle shift dissemination from black-box generation into reusable draft-and-revise workflows across three distinct scales.
-- **Content**: Three parallel deployment columns — (1) Author's Camera-Ready Last Mile (§4.1: 1 paper, days post-acceptance, single Claude Code session -> editable poster PPTX + video PPTX/MP4 + bilingual DOCX + `reel.html` co-author review surface); (2) Lab & Org Scientific Comms (§4.2: continuous publication-intake feed -> non-author comms team polishes editable drafts + ZH WeChat / EN blog + single review viewer); (3) Educational & Pedagogical Reuse (§4.3: weekly paper list -> lecture deck, async talk video, course blog + versioned Paper2Assets re-runs on updated PDFs).
+- **Audience move**: wants to know what could go wrong → sees five recurring failure modes with their mitigations, the untested domain scope, and what the evaluation does not cover
+- **Relationships**: link — each failure mode maps to one mitigation; membership — three limitation classes
+- **Composition**: left two thirds the L1–L5 table; right column the domain-scope and evaluation-coverage limits
+- **Title**: Five failure modes recur in end-to-end runs, the system is calibrated on ML / CV / NLP venues only, and quantitative evaluation covers the poster alone
+- **Core message**: each failure mode has a named mitigation inside the pipeline; the video and blog are compared only on capability coverage, and no human-rater study exists yet
+- **Content**: table rows: L1 Figure-cleanup residue (caption strip or body text baked into a raster) → visual-AI decaption pass plus fresh-context verifier re-crops before any skill embeds the figure · L2 Fill-loop non-convergence (oscillation across the 90–98% band) → round counter and circuit breaker ship the best-measured state; render-time expand recovers the rest · L3 Slide–narration referential drift ("Figure 3" spoken while Figure 2 shows) → the shared alignment timeline lets the QA gate reject the render · L4 Bilingual blog drift (numbers, benchmark names, affiliations disagree) → evidence map plus layout-aware DOCX gate cross-check numeric claims, terms, and figure order · L5 Voice-mismatched narration (default Edge TTS reads a keynote deck flat) → re-run narration with another voice, e.g. en-US-GuyNeural or en-US-AriaNeural · domain scope: calibrated on ML, CV, NLP; transfer to biomedicine, physics, or design-heavy fields untested; primitives are domain-agnostic, each venue family should be validated end-to-end · evaluation coverage: quantitative results only for the poster under two VLM judges; the video benchmark of [4] not applied; audits do not measure human editing effort, fidelity after edits, or whether section-level navigation improves understanding; RRP is an in-loop signal, not a headline metric; a third-party human-rater study is left for future work · footer "Appendix A Limitations"
+- **Visualization**: `failure-modes` = 5-row × 3-column table (id, failure mode, mitigation); Native-ready: failure-modes=yes
 
-#### Slide 17 - Honest Limitations, Recurring Failure Modes, and Validity Threats (§6 & Appendix A)
+#### Slide 17 - Conclusion and future work
 
-- **Audience move**: Scrutinize what the paper explicitly does NOT establish and which five engineering failure modes recur in real runs.
-- **Relationships**: contrast (three structural validity limits alongside five runtime failure modes L1–L5 paired with engineered mitigations)
-- **Rhythm**: dense
-- **Title**: Proxy-bound evaluation, zero bespoke figure synthesis, and five runtime failure modes bound claims
-- **Core message**: Quantitative evaluation covers ML/CV/NLP posters via VLM proxies only — leaving human comprehension, graded video/blog benchmarks, non-CS domains, and faithful diagram synthesis open.
-- **Content**: Three validity boundaries: (1) Proxy tension — VLM aesthetics vs PaperQuiz pull in opposite directions without a controlled human reading-and-recall study; (2) Generative figure gap — reuses source paper figures only, no bespoke diagrams (synthesizing visuals reintroduces hallucination risk); (3) Evaluation & domain scope — poster scores only on ML/CV/NLP venues (video & blog audited by capability only; biomedicine/physics untested). Five recurring runtime failure modes (Appendix A): L1 Figure-cleanup residue (mitigated by visual-AI decaption + fresh verifier); L2 Fill-loop oscillation (circuit breaker + render-time expand); L3 Slide–narration referential drift (`timeline.json` QA rejection); L4 Bilingual blog drift (shared evidence map + DOCX parity gate); L5 Flat TTS narration (voice swap e.g. `en-US-GuyNeural`/`AriaNeural`). Provenance & ethics note (Appendix B: bundle checksums, model/voice metadata disclosure, inherited paper figure licenses).
-- **Motion suggestion**: Introduce closing resolution accent bar (`morph-closing-bar`) bridging P17 Open Limitations -> P18 Conclusions & Future Work.
+- **Audience move**: has followed the chain → can restate what the evidence supports and the two gaps the authors put ahead of broader coverage
+- **Relationships**: contrast — what is established vs what remains; order — the argument closes back on the opening question
+- **Composition**: breathing page: the conclusion as three short restatements on the left, mirroring the question page's three-column rhythm; the two future-work gaps as two blocks on the right
+- **Title**: What the evidence supports: a native-editable, section-aligned workspace with testable gates; what it does not yet: reading-and-recall evaluation and bespoke diagrams
+- **Core message**: the paper shifts the last mile from one-way automation toward a workflow authors can inspect, navigate, and revise, and names the limits of its own proxies
+- **Content**: established: five composable skills, one Paper2Assets bundle, native-editable PowerPoint poster and video deck plus bilingual Word blog, bound by Paper2Reel; posters best among automated systems on all three aesthetic sub-criteria and best or tied-best on two of three information sub-criteria under two VLM judges, 3.56 vs 3.03 on aesthetics, wins on 74 and 95 of 100 papers; the pattern may extend to other targets with native authoring formats, deterministic renderers, and testable package criteria · future work 1, evaluation is proxy-bound: the aesthetic rubric and PaperQuiz pull in opposite directions and neither measures whether a reader absorbs the work; the honest next step is a controlled human reading-and-recall signal rather than a proxy a denser poster can always game · future work 2, the generative gap: the pipeline reuses only figures in the paper and cannot produce the bespoke method or overview diagrams designers add; faithful figure synthesis would reintroduce the hallucination risk the categorical gates suppress and push gate discipline onto factual content · footer "§6 Future Work, §7 Conclusion"
 
-#### Slide 18 - Conclusions, Future Priorities, and Reproducible Sources (§6, §7, Appendix C)
+#### Slide 18 - Sources and links
 
-- **Audience move**: Close the arc back to G1–G3 with evidence-bounded takeaways, concrete research directions, and direct links to inspect or run the repo.
-- **Relationships**: link (G1–G3 resolution summary + 2 future research priorities + open-source MIT reproducibility stack & clickable references)
-- **Rhythm**: anchor
-- **Title**: Native editability and section alignment turn last-mile automation into a revisable workflow
-- **Core message**: Keeping generated posters, talk videos, and bilingual blogs native-editable and section-aligned transforms dissemination from one-way automation into an auditable workflow, pointing next to human-recall loops and hallucination-gated figure synthesis.
-- **Content**: Resolution of G1–G3 (Paper2Assets shared grounding; native PPTX & DOCX editability; Paper2Reel interactive convergence; 3.56 vs 3.03 VLM aesthetics, 74/100 & 95/100 win rates); Two priority future directions (§6: closed-loop human reading-and-recall evaluation; faithful, fact-gated bespoke figure synthesis); Reproducibility & Verified Sources (MIT license at `https://aka.ms/ResearchStudio`, paper `arXiv:2607.04438v2 [cs.CV] 19 Jul 2026`, `ppt-master` deck workflow `https://github.com/hugohe3/ppt-master`, system deps: `poppler-utils`, `libreoffice`, `ffmpeg`, headless Chromium, `edge-tts`).
-- **Hyperlinks**: Code & Skills (MIT) -> https://aka.ms/ResearchStudio; Paper (arXiv:2607.04438v2) -> https://arxiv.org/abs/2607.04438; Deck Engine (ppt-master) -> https://github.com/hugohe3/ppt-master
-- **Motion suggestion**: Morph `morph-closing-bar` from P17 Limitations panel into P18 Resolution & Future Work column.
+- **Audience move**: wants to verify → has the paper, project, and code locations and knows every figure and number on the deck came from the paper
+- **Relationships**: none
+- **Composition**: ending page: three linked entries as a short list, a provenance note about figures and numbers, and the licensing lines the paper states
+- **Title**: Sources
+- **Core message**: everything shown is quoted from arXiv:2607.04438 v2; the figures are the paper's own
+- **Content**: Paper — ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog, arXiv:2607.04438 v2, 19 July 2026, link https://arxiv.org/abs/2607.04438 · Project — https://aka.ms/ResearchStudio · Code — https://github.com/microsoft/ResearchStudio, MIT license, each skill's SKILL.md as the source of truth · provenance: Figures 1–10 reproduced from the paper; Table 1 and Table 4 values quoted as printed; per-judge scores in Appendix D; the three single-shot baselines share one fixed prompt reproduced in Appendix G · licensing note from the paper: extracted paper figures follow the source paper's license; institution and venue logos follow Wikimedia Commons and Wikidata licenses; edge-tts accesses Microsoft Edge's online service · deck built with ppt-master (the deck-authoring dependency Paper2Video uses, reference [22]) · footer "Appendix B, C"
+- **Hyperlinks**: "https://arxiv.org/abs/2607.04438" → https://arxiv.org/abs/2607.04438; "https://aka.ms/ResearchStudio" → https://aka.ms/ResearchStudio; "https://github.com/microsoft/ResearchStudio" → https://github.com/microsoft/ResearchStudio
 
-## Forbidden
+## X. Speaker Notes Requirements
 
-- No AI-generated images; reuse extracted paper figures verbatim without redrawing (user)
+- **Generation**: enabled
+- **Filename**: match each SVG filename under `notes/`
+- **Content**: each page's notes open with the takeaway in one sentence, then explain the evidence on the page in the order the eye reads it, name the paper section, figure, or table each number comes from, keep the paper's hedges, and close with a one-line transition to the next page; nothing outside the paper
+- **Total duration**: 25 minutes (18 pages; skill and result pages about 2 minutes each, question, contribution, and conclusion pages about 1 minute)
+- **Notes style**: formal
+- **Presentation purpose**: walk a skeptical research audience through the paper in its own order so every conclusion can be traced to a figure, a table, or a stated method

@@ -1,22 +1,19 @@
 # ppt169_arabic_coffee_ar
 
-- Canvas format: `ppt169` (1280×720)
-- Regenerated: 2026-12-25 (PPT Master `v8.1.0`, Guided Mode, Antigravity)
-- Source: UNESCO Intangible Cultural Heritage (Arabic coffee 2015 / 2024; Khawlani coffee 2022), Department of Culture and Tourism – Abu Dhabi gahwa guide, Saudi Ministry of Environment, Water and Agriculture (MEWA 2025), and Saudi Press Agency (SPA) compiled in `sources/arabic_coffee_ar_research.md` + `.facts.json`. Every figure carries its source and year; analytical framings are marked تنظيم
-- Style: "Majlis Editorial · مجلس الضيافة" — deep roasted espresso (`#231610` / `#4A2C1D`), warm sandstone cream (`#F6EFE6`), burnished brass accent (`#C49A45`), a continuous right-edge vertical brass spine, arched and circular photo windows, and authentic right-to-left visual flow
-- Language: Modern Standard Arabic (`ar-SA`) with Western digits throughout; `Times New Roman` headings + `Segoe UI` body; 100% OOXML `rtl="1"` paragraphs and `lang="ar-SA"` tags across slides, native charts, and native RTL table cells
-- Pages (15): full-bleed dallah cover with right dark scrim, RTL interactive TOC (`#slide-3/6/8/11`), arched roasting & 5-step RTL preparation chain, three-dallah panoramic anatomy, elliptical finjan & Majlis etiquette, cardamom chapter divider, true RTL regional roast & spice native table, UNESCO 2015–2024 timeline, Year of Saudi Coffee 2022, 300-year Khawlani heritage, terraced highlands divider, 4-stage RTL cultivation cycle, 5-region pure coffee production bar chart (870 tons), fruitful coffee-tree donut (1.3M trees), and blurred-dallah closing monument with 4 primary-source links
-- Native objects: 2 native charts with embedded Excel workbooks (horizontal bar, donut), 1 true RTL native table (`semantic-table.v2` right-to-left columns, `16/16` `rtl="1"` + `algn="r"` cells), 28 native presets & RTL bound connectors, 10 external primary-source hyperlinks (6 unique URLs) + 4 internal `#slide-N` jumps, 18 synced `tabler-outline` vector icons (44 placements), and 8 reused hospitality still-life photographs; `exports/` carries both the regular DrawingML build and `_native_charts_tables.pptx`
-- Motion & notes: 4 deterministic Morph chains across 8 transitions (`!!brass-spine`, `!!ritual-crest`, `!!unesco-seal`, `!!production-anchor`) + RTL-aware entrances (`animations.json`), and Arabic speaker notes across all 15 slides (`notes/`)
+- Source: topic-only input researched inside the Generate route (`sources/arabic_coffee_ar_research.md` + `.facts.json`). Facts come from the UNESCO Intangible Cultural Heritage pages for Arabic coffee (2015, extended 2024) and Khawlani coffee (2024), the Department of Culture and Tourism – Abu Dhabi gahwa page and booklet, the Saudi Ministry of Environment, Water and Agriculture, the Saudi Press Agency and the General Authority for Statistics, fetched by URL (two as PDFs) through `source_to_md.py`; each figure on a page carries its source and year, and compiled framings are marked تنظيم
+- Style: free design — a majlis-hospitality editorial look (custom mode on narrative + instructional bases, custom visual style on editorial + photo-editorial bases): a thin brass vertical rule on the right, large Naskh titles, arched and circular photo windows, low-light still-life photography; six AI photographs from one batch plus two derivatives (a duotone terrace background, a darkened blur behind the closing page)
+- Language: Arabic throughout (slides, speaker notes, design spec values), right-to-left reading order with Western digits; faces are Times New Roman for titles and Segoe UI for body, `lang` is ar-SA and paragraphs export with `rtl="1"`
+- Canvas is determined during authoring and recorded in spec_lock.md (Default) or the first SVG (Quick).
+- Created: 20260911
+- Regenerate: `python3 skills/ppt-master/scripts/svg_quality_checker.py <this dir> --canonical-authoring --stage final --json`, then `python3 skills/ppt-master/scripts/svg_to_pptx.py <this dir>` (the sidecar `animations.json` carries two Morph pairs and the hero entrances); add `--native-charts-and-tables` for the editable coffee-production bar chart and the roast-by-region table
 
 ## Directories
 
-- `design_spec.md`, `spec_lock.md`, `svg_output/`, `svg_final/`, `icons/`, `images/`, `notes/`, `sources/`, `analysis/`, `animations.json`, `exports/`
-
-## Regenerate the PPTX
-
-```bash
-python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --receipt json
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --native-charts-and-tables
-```
+- `svg_output/`: raw SVG output
+- `svg_final/`: self-contained SVG visual preview; may be inserted manually as an SVG image, but PowerPoint Convert to Shape is unsupported
+- `images/`: runtime image pool (eight AI images, compressed to JPEG)
+- `icons/`: project icon set (tabler-outline)
+- `notes/`: speaker notes
+- `sources/`: topic-research facts
+- `analysis/`: image_analysis.csv
+- `exports/`: final native DrawingML pptx deliverables (standard and `_native_charts_tables`)

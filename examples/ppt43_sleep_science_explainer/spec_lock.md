@@ -7,57 +7,70 @@
 
 ## communication
 - primary_language: en-US
-- audience: Curious non-specialist adult readers and public-science lecture audiences seeking an accurate, approachable grasp of sleep biology
-- objective: Explain how sleep is regulated, structured overnight, and linked to health and cognition while rigorously separating settled consensus, working models, rare genetic exceptions, and active scientific debates / Viewers can explain Process S and Process C, decode overnight sleep cycles and caffeine half-life, question common sleep myths with lab evidence, and judge new sleep headlines by scientific certainty
-- core_message: Adults need 7 or more hours of sleep nightly — roughly one-third of life — driven by two interacting biological systems; protect sleep duration and timing while staying honest about what neuroscience still debates
+- audience: Non-specialist adult readers and public-science lecture attendees curious about everyday sleep biology without jargon
+- objective: Explain the two-process biological engine, overnight sleep architecture, memory consolidation vs. active brain-clearance debate, real-world safety/health stakes, and evidence-tested sleep myths so listeners leave able to explain sleep biology accurately and distinguish settled consensus from active scientific debate.
+- core_message: Sleep is an active, two-engine biological cycle (homeostatic pressure plus circadian clock) that organizes distinct stages, consolidates memory, and guards health and road safety, even as brain waste clearance remains actively debated.
 - consumption_mode: balanced
 
-## project
-- outline_mode: planned
-- page_count: 15
-
 ## mode
-- mode: instructional
+- mode: custom
+- mode_references: instructional
+- mode_behavior: Step-by-step science-explainer exposition anchored in instructional progression — open on familiar experience, pose an unresolved puzzle, introduce one concept before its technical term, ground abstractions in explicit visual analogy with a stated breaking point, test everyday myths calmly against lab evidence, spotlight active scientific debate honestly, and return to tonight's sleep with actionable clarity.
 
 ## visual_style
-- visual_style: paper-cut
+- visual_style: custom
+- visual_style_references: paper-cut
+- visual_style_behavior: Tactile layered cut-paper craft on a warm matte ivory paper ground (#FAF7F0), where stacked cardstock sheets, soft inter-layer shadows, tabbed headings, and subtle organic cut edges physically separate biological concepts without monotonous card grids; fixed semantic paper colors (Night Indigo for Process S & deep N3, Solar Amber for Process C & circadian timing, Terracotta Coral for REM, active debate & hazard, Sage Teal for settled consensus) always paired with text labels or duotone icons, zero decorative floating molecules or glowing sci-fi brains.
 
 ## colors
-- bg: #FAF6EE
-- secondary_bg: #F3ECDF
-- primary: #152238
-- accent: #C85A32
-- secondary_accent: #2B6B7C
-- text: #1C2A3A
-- secondary_text: #526273
-- divider: #DDD4C4
+- background: #FAF7F0
+- secondary_bg: #F0E9DC
+- primary: #1F3A5F
+- accent: #C97A16
+- secondary_accent: #C84B31
+- body_text: #1B2432
+- secondary_text: #4E5B6E
+- divider: #D8CEBC
+- positive: #2A7B6F
+- surface: #FFFFFF
+- grid: #E6DEC9
+- image_rendering: custom
+- image_rendering_references: paper-cut, vector-illustration
+- image_rendering_behavior: Tactile layered cut-paper craft combined with clean flat explanatory zoning — slightly organic scissor-cut cardstock silhouettes with soft 8-12% inter-layer shadows and subtle matte paper grain, strictly keyed to Night Indigo (#1F3A5F), Solar Amber (#C97A16), Terracotta Coral (#C84B31), Sage Teal (#2A7B6F), and Warm Ivory (#FAF7F0), zero outlines on paper edges, zero embedded text, zero sci-fi ornament.
 
 ## typography
-- title_family: Calibri
-- body_family: Calibri
-- body: 20
+- font_family: Segoe UI, Arial, sans-serif
+- title_family: Trebuchet MS, Segoe UI, sans-serif
+- body_family: Segoe UI, Arial, sans-serif
+- display_family: Trebuchet MS, Segoe UI, sans-serif
+- cover_title_family: Trebuchet MS, Segoe UI, sans-serif
+- hero_number_family: Trebuchet MS, Segoe UI, sans-serif
+- cover_title: 54
+- hero_number: 52
 - title: 34
-- subtitle: 22
-- annotation: 15
-- font_family: Calibri
+- subtitle: 26
+- lead: 24
+- body: 22
+- annotation: 16
+- footnote: 14
 
 ## icons
 - library: phosphor-duotone
-- inventory: phosphor-duotone/moon-stars, phosphor-duotone/sun, phosphor-duotone/sun-horizon, phosphor-duotone/clock, phosphor-duotone/coffee, phosphor-duotone/brain, phosphor-duotone/bed, phosphor-duotone/car, phosphor-duotone/warning, phosphor-duotone/scales, phosphor-duotone/seal-check, phosphor-duotone/book-open-text, phosphor-duotone/shield-check, phosphor-duotone/lightbulb, phosphor-duotone/flask, phosphor-duotone/eye, phosphor-duotone/pulse, phosphor-duotone/heart, phosphor-duotone/arrow-up-right, phosphor-duotone/dna, phosphor-duotone/hourglass-high, phosphor-duotone/waves, phosphor-duotone/alarm, phosphor-duotone/battery-low, phosphor-duotone/microscope
+- inventory: phosphor-duotone/moon-stars, phosphor-duotone/sun-horizon, phosphor-duotone/clock, phosphor-duotone/hourglass-high, phosphor-duotone/gauge, phosphor-duotone/coffee, phosphor-duotone/lock-key, phosphor-duotone/eye, phosphor-duotone/brain, phosphor-duotone/waves, phosphor-duotone/waveform, phosphor-duotone/bed, phosphor-duotone/flask, phosphor-duotone/scales, phosphor-duotone/car, phosphor-duotone/heartbeat, phosphor-duotone/warning, phosphor-duotone/dna, phosphor-duotone/shield-check, phosphor-duotone/book-open-text, phosphor-duotone/question, phosphor-duotone/drop-half-bottom
 
 ## images
-- image_01: images/cover_sleep_night.jpg | source=user | crop=adaptive
-- image_02: images/circadian_clock_cut.png | source=user | crop=no-crop
-- image_03: images/memory_transfer_cut.png | source=user | crop=no-crop
+- p01: images/cover_sleep_night.jpg | source=ai | crop=adaptive
+- p06: images/circadian_clock_cut.png | source=ai | crop=no-crop
+- p10: images/memory_transfer_cut.png | source=ai | crop=no-crop
 
 ## page_rhythm
 - P01: anchor
 - P02: dense
-- P03: dense
-- P04: breathing
+- P03: breathing
+- P04: dense
 - P05: dense
-- P06: breathing
-- P07: dense
+- P06: dense
+- P07: breathing
 - P08: dense
 - P09: dense
 - P10: breathing
@@ -68,7 +81,7 @@
 - P15: anchor
 
 ## page_visualizations
-- P02: chart/horizontal_bar_chart
+- P02: chart/grouped_bar_chart
 - P03: chart/column_chart
 - P05: chart/line_chart
 - P08: chart/donut_chart
@@ -76,13 +89,9 @@
 - P14: table/record_table
 
 ## pptx_structure
-- template_reuse_scope: style
 - mode: flat
+- template_reuse_scope: style
 
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- Never print internal fact IDs (F001–F099) or source filenames in any visible slide text or speaker notes (user)
-- No AI image re-generation; reuse only the three provided cut-paper illustrations (user)
-- Never present mouse brain-clearance studies as settled human consensus; present Xie 2013 and Miao 2024 side by side as an active debate (user)
-- Never omit the NHTSA police-report undercount caveat or generalize U.S. CDC figures beyond the United States (user)

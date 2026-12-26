@@ -7,48 +7,69 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: 三星堆博物馆新馆展厅观众（自助导览终端交互浏览者）
-- objective: 构建权威、清晰、可自由跳转的博物馆展厅交互自助导览，呈现三星堆新馆三大展区、百年考古历程、八座祭祀坑碳十四测年与双口径辨析、七件镇馆重器考证与量化对比及参观实务指引 / 观众可按需一键跳转至展区概览、七件国宝专题、尺度速查表与参观指南，点击展开深度考古看点，准确识别官方双口径数据并直达权威网站与禁止出境目录
-- core_message: 沉睡数千年、一醒惊天下——通过三大基本陈列脉络与七件重点文物权威实证，一站式读懂三星堆古蜀文明与新馆参观要点
+- audience: 三星堆博物馆展厅入口的现场观众，以散客、亲子家庭与初次到访者为主，站在触摸屏前自行点选，单次停留约 1–3 分钟
+- objective: 让观众十秒内选定想看的展区或单件重点文物，带走至少一件文物的一个确切尺寸数字与一个考古看点，并明确当日开放信息须前往官网核实
+- core_message: 三星堆是商代晚期一处古蜀都城的祭祀现场，每件重器都能落到确切的坑号、年代与尺寸上
 - consumption_mode: balanced
 
-## project
-- outline_mode: planned
-- page_count: 16
-
 ## mode
-- mode: briefing
+- mode: custom
+- mode_references: instructional
+- mode_behavior: 以 instructional 的拆解后排序为骨架改造成展厅触摸屏菜单式讲解：首页给出四大主入口与速查捷径并标明页数，每个展区先以章节页交代单元与直达卡，七件重点文物保持年代、坑号、尺寸、看点平行规格并支持点击展开深层解读，每页自足。
 
 ## visual_style
 - visual_style: custom
-- visual_style_behavior: Sanxingdui Bronze & Gold night-gallery interactive museum kiosk — deep bronze-obsidian grounds with disciplined editorial column hierarchy, crisp hairline vitrine framing, ancient Shu gold and oxidized jade-bronze luminous accents, high-contrast ivory-jade typography (>= 4.5:1 across all buttons, captions, and tables), generous >= 18 px separation between independent kiosk panels and touch controls, and faithful museum specimen presentation.
-- visual_style_references: editorial, dark-tech
+- visual_style_references: dark-tech
+- visual_style_behavior: 取 dark-tech 的暗场、发光与几何精准，转译为青铜夜展与博物馆铭牌语汇：近黑墨绿满铺作暗场，抬升面以 1px 细边、切角铭牌、括号标尺与菱形坐标组织层级；锻金仅用于可点触控元素与关键测量数字，青铜锈青标示展区与时间坐标，陶土朱标示坑号、整理与禁止出境级别；全卷零投影；文物实拍照片直接浮于暗场完整呈现不裁头足；等宽体用于尺寸、重量与坑号读数。
 
 ## colors
-- bg: #0E1514
-- secondary_bg: #15201E
-- primary: #D9A84E
-- accent: #4AA391
-- secondary_accent: #E6C275
-- text: #F4EFE4
-- secondary_text: #C4CECA
-- divider: #2D423E
+- background: #0E1512
+- secondary_bg: #17211D
+- primary: #C9A227
+- accent: #4FB9A5
+- secondary_accent: #C6704A
+- body_text: #E9E5D9
+- secondary_text: #A8A396
+- divider: #2A3630
+- surface: #1D2A24
+- scrim: #0E1512
+- grid: #212C27
 
 ## typography
-- title_family: Cambria, Microsoft YaHei
-- body_family: Arial, Microsoft YaHei
-- body: 19
-- title: 36
-- subtitle: 24
-- annotation: 16
-- font_family: Arial, Microsoft YaHei
+- font_family: Microsoft YaHei, Arial, sans-serif
+- title_family: SimHei, Arial, sans-serif
+- body_family: Microsoft YaHei, Arial, sans-serif
+- data_family: Consolas, Microsoft YaHei, monospace
+- display_family: SimHei, Arial, sans-serif
+- hero_metric_family: SimHei, Arial, sans-serif
+- body: 24
+- title: 42
+- subtitle: 32
+- annotation: 18
+- display: 72
+- hero_metric: 56
+- lead: 28
+- data: 26
+- nav_label: 20
+- footnote: 16
+
+## icons
+- library: tabler-outline
+- stroke_width: 2
+- inventory: tabler-outline/home, tabler-outline/arrow-left, tabler-outline/arrow-right, tabler-outline/list, tabler-outline/ruler, tabler-outline/calendar, tabler-outline/shovel, tabler-outline/certificate, tabler-outline/star, tabler-outline/crown, tabler-outline/tree, tabler-outline/eye, tabler-outline/mask, tabler-outline/coin, tabler-outline/box, tabler-outline/flame, tabler-outline/building-bank, tabler-outline/clock, tabler-outline/ticket, tabler-outline/world, tabler-outline/map-pin, tabler-outline/phone, tabler-outline/hand-click, tabler-outline/table, tabler-outline/chart-bar, tabler-outline/info-circle, tabler-outline/scale, tabler-outline/compass
 
 ## images
-- image_01: images/sanxingdui_museum_exterior.jpg | source=user | crop=no-crop
-- image_02: images/bronze_standing_figure.jpg | source=user | crop=no-crop
-- image_03: images/bronze_sacred_tree.jpg | source=user | crop=no-crop
-- image_04: images/bronze_mask_protruding_eyes.jpg | source=user | crop=no-crop
-- image_05: images/gold_scepter.jpg | source=user | crop=no-crop
+- p01: images/sanxingdui_museum_exterior.jpg | source=web | crop=adaptive
+- p08: images/bronze_standing_figure.jpg | source=web | crop=no-crop
+- p09: images/bronze_sacred_tree.jpg | source=web | crop=no-crop
+- p10: images/bronze_mask_protruding_eyes.jpg | source=web | crop=no-crop
+- p11: images/gold_scepter.jpg | source=web | crop=no-crop
+
+## page_visualizations
+- P04: table/comparison_matrix
+- P12: chart/horizontal_bar_chart
+- P15: table/record_table
+- P16: table/record_table
 
 ## page_rhythm
 - P01: anchor
@@ -56,7 +77,7 @@
 - P03: dense
 - P04: dense
 - P05: anchor
-- P06: breathing
+- P06: dense
 - P07: anchor
 - P08: dense
 - P09: dense
@@ -74,7 +95,4 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- No AI-generated images or external unapproved image downloads (user)
-- No fictional artifact photographs or invented outlines where real photographs are unavailable (user)
-- No conflating the 2022-06 numbered artifact count (~13,000) with the 2023 cleared count (17,000+) (user)
-- No asserting that the Bronze Protruding-Eye Mask is included in the 3rd overseas-exhibition prohibition catalog (user)
+- zero drop shadows (user)

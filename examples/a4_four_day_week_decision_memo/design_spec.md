@@ -1,233 +1,387 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# Four-Day Week Executive Board Decision Memo - Design Spec
+# Four-Day Workweek Decision Memo - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | Four-Day Week Executive Board Decision Memo |
+| Project Name | Four-Day Workweek Decision Memo |
 | Canvas Format | A4 Print (1240×1754) |
-| Outline Mode | planned |
 | Page Count | 11 |
-| Primary Language | en-US |
-| Target Audience | Executive Committee of an illustrative 200-person UK professional-services firm evaluating a reversible but high-stakes operating-model change |
-| Communication Intent | Decide — deliver an honest, checkable, answer-first board decision memorandum weighing supporting evidence alongside critical, null, and negative evidence so the committee can vote on bounded next steps |
-| Desired Audience Outcome | Approve three bounded resolutions funding Phase 0 workflow redesign and a conditional, revocable 6-month staggered pilot while rejecting immediate firm-wide rollout and compressed-hours alternatives |
-| Core Message / Ask / Action | Reject firm-wide rollout and compressed hours; fund an 8–12 week Phase 0 workflow redesign followed by a reversible, stage-gated 6-month staggered Mon/Fri pod pilot governed by binding Month-3 and Month-6 kill criteria |
-| Delivery Context | Reader-led A4 print board pre-read paired with executive committee discussion and live briefing |
-| Artifact Afterlife | Executive decision record, governance audit trail, and pilot charter reference |
+| Primary Language | en-GB |
+| Target Audience | Executive committee (managing partner, practice heads, CFO, COO, HR director) of an illustrative, unnamed 200-person UK professional-services firm evaluating a reversible operating-model change |
+| Communication Intent | Lay out empirical international and UK evidence on the 100-80-100 four-day week alongside methodological limits, null/negative outcomes, and consultancy failure modes; compare four concrete operating options; and equip the committee to vote on a gated, reversible 6-month pilot |
+| Desired Audience Outcome | Committee members weigh verified wellbeing and retention gains against self-selection bias and client-coverage exposure, reject both firm-wide immediate adoption and compressed-hours substitution, and vote on funding a 2–3 month workflow-redesign phase plus a 6-month staggered pilot governed by binding kill criteria |
+| Core Message / Ask / Action | International trials prove durable employee wellbeing gains, but firm-level revenue and turnover proof remains self-reported and statistically inconclusive for a 200-person consultancy; authorise a 2–3 month workflow-redesign phase and a reversible 6-month staggered pilot bounded by hard kill gates rather than adopting firm-wide or compressing hours |
+| Delivery Context | Primary: read-close executive boardroom decision memo (A4 portrait print/PDF pre-read distributed ahead of an executive committee meeting); secondary: structured boardroom walk-through supported by executive speaker notes |
+| Artifact Afterlife | Formal executive committee decision record, pilot charter baseline, and traceable fact-ID evidence dossier for partner consultation and post-pilot audit |
 | Reading Mode | text |
-| Image Usage | none |
-| AI Image Acquisition Path | none |
+| Content Strategy | Balanced synthesis grounded strictly in the 72 verified facts (F001–F072) across 27 external sources; clearly separate empirical trial findings from recommended pilot design parameters and illustrative decision thresholds while keeping the client firm generic and unnamed |
+| Design Style | Architectural Swiss Brief — custom `pyramid` communication method paired with custom `swiss-minimal` + `editorial` visual architecture under the installed `consulting-decision` Style workspace (`selected: 0` over Editorial Board Dossier and Analytical Data Brief) |
+| AI Image Acquisition Path | auto |
+| Generation Mode | continuous |
 | Spec Refinement | disabled |
 | Speaker Notes | enabled — explicit user instruction |
-| Custom Animations | enabled — explicit user instruction |
-| Narration Audio | disabled — default |
-| Template Application | Apply the installed `consulting-decision` Style workspace for answer-first pyramid argument flow, assertion-title page discipline, explicit separation of facts/assumptions/implications/recommendations, and restrained Swiss-minimal analytical defaults while keeping flat slide-local packaging (`pptx_structure.mode: flat`, `template_reuse_scope: style`). |
-| Template Reuse Scope | style |
-| Required Coverage | UK 2022–2024 anchor pilot continuation vs non-significant commercial metrics and revocable terms; UK wellbeing gains vs 22% higher-burnout adverse tail; five-country European ledger exposing Iceland and Belgium advocacy traps; Portugal controlled shifts, Germany 2024 biometric audit, South Cambridgeshire independent evaluation, and macro productivity ceilings; Portugal 38% to 8% redesign lever and 4 commercial precedents; four-option evaluation, 50/50 staggered coverage engineering, 10-month kill-gate roadmap, and 3 ballot-ready board resolutions |
+| Custom Animations | enabled — explicit user instruction (restrained boardroom fades/wipes plus deterministic cross-slide Morph continuity) |
+| Narration Audio | disabled — workflow default |
+| Created Date | 2026-12-13 |
+
+- **Template Application**: Adopt the installed `consulting-decision` Style workspace wholesale for communication method, answer-first pyramid argument flow, assertion-title discipline, strict separation of facts from assumptions and recommendations, direct-labelled analytical charts and tables, restrained flat Swiss-minimal layout posture, and sparse semantic icon discipline; keep page structure flat free-design on the confirmed `a4` portrait canvas with project-owned palette, print-memo typography scale, and zero raster imagery.
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | A4 Print |
+| Dimensions | 1240 × 1754 |
 | viewBox | `0 0 1240 1754` |
+| Margins | Top 68 px (running folio at y=44), Bottom 68 px (source/footer band ending y=1702), Left 72 px, Right 72 px |
+| Content Area | `x: 72..1168` (1096 px width) × `y: 96..1652` (1556 px height) |
 
 ## III. Visual Theme
 
 ### Theme Style
-- **Mode**: pyramid
-- **Visual style**: swiss-minimal
+
+- **Mode**: custom
+- **Mode References**: pyramid
+- **Mode Behavior**: Apply `pyramid` conclusion-first discipline throughout: open with the governing question and decision tension on P01, deliver the complete executive recommendation and three MECE evidence pillars on P02, then prove each pillar across P03–P07 by pairing empirical data directly against methodological caveats and counter-evidence, compare four concrete operating options on P08, engineer operational risks on P09, specify the gated 6-month pilot and kill criteria on P10, and close on P11 with three votable board resolutions; every body page carries a decisive assertion title grounded in visible proof.
+- **Visual style**: custom
+- **Visual Style References**: swiss-minimal, editorial
+- **Visual Style Behavior**: Use `swiss-minimal` for the modular A4 print grid, crisp 0 px square geometry, flat 2D planes with zero drop shadows or gradients, hairline rules, and architectural whitespace; combine with `editorial` for running memo folios, uppercase section kickers, ruled caveat sidebars, and compact provenance footnotes. Color acts as semantic punctuation (slate-navy structure, steel-blue evidence, terracotta-crimson caveats and halt triggers, deep forest-teal proceed thresholds) rather than ornamental fills.
+- **Theme**: Bain/McKinsey Swiss-minimal executive board decision memorandum — crisp white print stock, architectural navy ink, terracotta caveat rail, and a recurring structural accent spine motif (a sharp 6 px vertical/horizontal rule paired with numbered section markers `01`–`11` that carries visual continuity from cover anchor through recommendation banner, international spotlight, stage-gate checkpoints, and final board resolutions).
+- **Tone**: Analytical, candid, non-advocacy, boardroom-rigorous — presenting supporting proof and null/negative counter-evidence at equal visual weight so the executive committee decides on verified trade-offs.
 
 ### Color Scheme
+
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FFFFFF | Crisp white print paper canvas |
-| Secondary background | #F4F6F8 | Subtle neutral structural panels and data containers |
-| Primary | #102A43 | Slate-navy primary headings, structural anchors, and headers |
-| Accent | #1E6091 | Steel-blue empirical evidence series and analytical highlights |
-| Secondary accent | #B43E2F | Terracotta-crimson caveats, risks, rejections, and auto-pause halt triggers |
-| Proceed threshold | #1E6B52 | Forest-teal proceed gates, confirmed recommendations, and positive thresholds |
-| Caution threshold | #B4690E | Ochre watch gates, small-sample cautions, and conditional tiers |
-| Body text | #1F2933 | High-contrast print body ink |
-| Secondary text | #52606D | Muted slate labels, captions, citations, and metadata |
-| Divider | #D9E2EC | Crisp print hairlines, table borders, and structural grid rules |
+| Background | `#FFFFFF` | Primary A4 print paper canvas |
+| Secondary background | `#F4F6F8` | Subtle neutral structural panels, alternating table bands, and executive callout surfaces |
+| Primary | `#102A43` | Deep slate-navy for assertion titles, primary chart series, table headers, and dominant structural rules |
+| Accent | `#B43E2F` | Editorial terracotta-crimson strictly reserved for caveats, reversion/risk metrics, rejected options, and kill-gate triggers |
+| Secondary accent | `#1E6091` | Analytical steel-blue for verified positive evidence series, secondary benchmarks, and active stage markers |
+| Body text | `#1F2933` | Primary high-contrast charcoal body ink (>13:1 contrast on `#FFFFFF`) |
+| Secondary text | `#52606D` | Captions, axis labels, kickers, source footnotes, and running folios (>6:1 contrast on `#FFFFFF`) |
+| Divider | `#D9E2EC` | Structural hairlines, table borders, and column rules |
+| Positive | `#1E6B52` | Deep forest-teal for proceed criteria, verified wellbeing improvements, and recommended-option badges |
+| Warning | `#B4690E` | Muted editorial ochre for conditional tiers, partial comparability, and watch thresholds |
+| Grid | `#E4E7EB` | Subtle chart value gridlines lighter than structural dividers |
 
 ## IV. Typography System
 
-- **Title stack**: Arial, sans-serif
-- **Body stack**: Arial, sans-serif
+### Font Plan
+
+| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
+| --- | --- | --- | --- | --- |
+| Title | Authoritative neo-grotesque sans-serif, bold, tight tracking | Arial | — | sans-serif |
+| Body | Clean neo-grotesque sans-serif with crisp lining figures for dense tables and charts | Arial | — | sans-serif |
+
+- **Title stack**: `Arial, sans-serif`
+- **Body stack**: `Arial, sans-serif`
+- **Role rationale**: Pure sans-serif concord (`Arial, sans-serif`) fulfills `consulting-decision` §V ("compact, authoritative sans-serif hierarchy") and `swiss-minimal` §2 (single grotesque family, bold/regular contrast, crisp lining numerals in PowerPoint tables and charts without font-embedding risk). Body text is intentionally locked at `24 px` (~11.5–12 pt printed on A4 at 1240×1754) rather than the 51 px A4 wall-poster default in `canvas-formats.md`, because this artifact is a read-close executive print memorandum held at reading distance; all eight recurring structural roles scale proportionally from 24 px so every text element stays crisp, scannable, and comfortably legible in print and digital review.
+
+### Font Size Hierarchy
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
+| Cover title | 64 |
+| Kpi hero | 48 |
+| Title | 38 |
+| Subtitle | 28 |
+| Lead | 26 |
 | Body | 24 |
-| Title | 40 |
-| Subtitle | 30 |
-| Annotation | 18 |
+| Annotation | 20 |
 | Footnote | 16 |
 
 ## V. Layout Principles
 
-- Strict Swiss-minimal A4 print grid (`1240×1754` portrait) with `70px` left/right margins (`x=70..1170`, `1100px` content width), disciplined vertical rhythm, crisp `0px` square corners, flat 2D planes, hairline dividers, and generous breathing room between reasoning layers.
-- Assertion titles answer each page's governing question immediately at top; visible proof sits directly beneath; clean print source/page footer closes every interior page.
-- Restrict full-width native semantic tables to exactly two pages (`P05` and `P08`) so dense structured ledgers remain crisp and non-repetitive across the 11-page memo.
+### Deck-wide Direction
+
+- **Hierarchy direction**: Strict top-down Swiss print scan path — running folio + section kicker → decisive 1–2 line assertion title → concise standfirst/implication → primary analytical evidence region (native chart, semantic table, or structured preset-shape diagram) → explicit caveat/synthesis band → grounded source & fact-ID footer.
+- **Composition tendency**: One to three primary content regions separated by generous whitespace and hairline rules rather than heavy boxed cards; vary macro compositions deliberately across neighbors (asymmetric split, top chart + two-column audit, full-width ledger + dual trap bar, stacked controlled-trial comparison + three-column counter-evidence, horizontal mechanics chart + named-case grid, risk-to-mitigation flow, stage-gate process + kill scorecard, numbered resolution agenda).
+- **Cross-page continuity**: Consistent A4 margins (`72 px` left/right), uniform running header (`BOARD DECISION MEMORANDUM · 100-80-100 FOUR-DAY WEEK` left, `SECTION NN · PAGE XX / 11` right), consistent bottom source rule at `y=1672`, and a recurring 6 px architectural accent bar motif that adapts by page job and anchors three deterministic cross-slide Morph transitions (P01→P02, P05→P06, P10→P11).
+- **Spacing posture**: Variable by page rhythm — open architectural cover (`anchor`), crisp structured evidence spreads (`dense`) with breathing gutters between reasoning layers, and a calm, decisive closing resolution sheet (`breathing`).
+- **Spacing anchors**: `page_margin=72px`, `block_gap=28px`, `column_gutter=28px`, `corner_radius=0px`, `body_leading=34px`.
 
 ## VI. Icon Usage Specification
 
 - **Primary bundled library**: phosphor-duotone
 
-| Icon Path | Meaning |
+| Icon Path | Suitable Scenarios |
 | --- | --- |
-| `phosphor-duotone/gavel` | Executive Committee resolution and governance vote |
-| `phosphor-duotone/scales` | Balanced evidence synthesis, trade-off, and team equity |
-| `phosphor-duotone/shield-check` | Client coverage safeguard, proceed threshold, and governance protection |
-| `phosphor-duotone/shield-warning` | Risk mitigation trigger and operational boundary |
-| `phosphor-duotone/warning` | Statistical caveat, adverse tail, and halt warning |
-| `phosphor-duotone/seal-check` | Verified milestone, launch readiness, and recommendation verdict |
-| `phosphor-duotone/clock` | Weekly working hours and time-reduction measurement |
-| `phosphor-duotone/calendar` | Four-day week cadence and staggered Mon/Fri scheduling |
-| `phosphor-duotone/users-three` | Practice pods, workforce cohorts, and cross-coverage teams |
-| `phosphor-duotone/chart-bar` | Quantitative pilot metrics and empirical evidence |
-| `phosphor-duotone/briefcase` | Professional-services delivery and commercial precedents |
-| `phosphor-duotone/buildings` | Firm scale comparisons and institutional cases |
-| `phosphor-duotone/globe` | Cross-border European trial comparison |
-| `phosphor-duotone/flag-checkered` | Phase-gate milestones and stage-gated roadmap |
-| `phosphor-duotone/target` | Output realization KPIs and measurable targets |
-| `phosphor-duotone/pause-circle` | Automatic pause trigger and reversible exit clause |
-| `phosphor-duotone/clipboard-text` | Workflow redesign sprint and signed efficiency charter |
-| `phosphor-duotone/trend-up` | Positive wellbeing, retention, and recruitment trends |
-| `phosphor-duotone/trend-down` | Burnout reduction and reversion drop |
+| `phosphor-duotone/scales` | Evidence weighing, board trade-offs, equity comparison |
+| `phosphor-duotone/chart-bar` | Quantitative trial outcomes, statistical evaluation |
+| `phosphor-duotone/heartbeat` | Employee wellbeing, burnout, mental and physical health |
+| `phosphor-duotone/currency-gbp` | UK financial metrics, replacement-cost proxy, commercial realisation |
+| `phosphor-duotone/globe-hemisphere-west` | International European trial comparisons |
+| `phosphor-duotone/warning-diamond` | Statistical caveats, null/negative counter-evidence, kill triggers |
+| `phosphor-duotone/briefcase` | Professional services, billable-hour practices, client engagements |
+| `phosphor-duotone/sliders-horizontal` | Organisational workflow redesign, process levers |
+| `phosphor-duotone/shield-check` | Client-coverage controls, risk mitigation, proceed gates |
+| `phosphor-duotone/shield-warning` | Coverage vulnerability, role-equity exposure |
+| `phosphor-duotone/clock-countdown` | Working-hours shift, preparation window, 6-month pilot clock |
+| `phosphor-duotone/users-three` | Staff cohorts, staggered A/B delivery pods |
+| `phosphor-duotone/calendar-check` | Schedule structure, stage-gate checkpoints, milestones |
+| `phosphor-duotone/check-circle` | Recommended option, proceed criteria, verified positive signal |
+| `phosphor-duotone/x-circle` | Rejected options, non-qualifying models, halt criteria |
+| `phosphor-duotone/gavel` | Formal executive committee vote and board resolutions |
+| `phosphor-duotone/list-checks` | Actionable preparation checklist and 90-day governance steps |
+| `phosphor-duotone/git-branch` | Pilot vs. internal control cohort comparison, option divergence |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P03 | chart | `chart/column_chart` | UK 2022–2024 pilot continuation, permanence, revocable contract split, and >100-staff cohort share |
-| P04 | chart | `chart/horizontal_bar_chart` | UK 2022 employee wellbeing and work-life improvements paired with adverse minority caveats |
-| P05 | table | `table/record_table` | Five-country European four-day week ledger exposing Iceland and Belgium advocacy traps |
-| P06 | chart | `chart/grouped_bar_chart` | Portugal controlled trial before vs during shifts across long hours, work-family strain, and health |
-| P07 | chart | `chart/horizontal_bar_chart` | Portugal reversion drop (38% to 8%) and workflow-redesign conversion benchmarks |
-| P08 | table | `table/comparison_matrix` | Four-option Executive Committee evaluation matrix across six decision criteria |
+| P03 | chart | column_chart | Compare UK 2024 12-month follow-up adoption structure across the 28 responding organisations (contractual permanent vs. revocable gift policy vs. extended vs. discontinued) |
+| P04 | chart | horizontal_bar_chart | Rank share of UK 2022 pilot employees reporting improvement across eight wellbeing and work-life dimensions |
+| P05 | table | comparison_matrix | Contrast scope, actual hours shift, control design, headline outcome, and material caveat across five European national models |
+| P06 | chart | grouped_bar_chart | Compare baseline vs. pilot worker indicators in Portugal's 2023–24 controlled trial across workload, balance, and health |
+| P07 | chart | horizontal_bar_chart | Compare Portuguese company execution rates, KPI-definition friction, and reversion rates by organisational redesign depth |
+| P08 | table | comparison_matrix | Evaluate four strategic operating options across hours/pay basis, 5-day client cover, retention signal, reversibility, and board verdict |
+| P10 | table | metric_table | Define the five-dimension pilot scorecard with primary metric, empirical anchor, proceed band, and auto-pause kill triggers |
+
+## VIII. Image Resource List
+
+| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## IX. Content Outline
 
-### Part 1: Decision Framing & Empirical Evidence
+### Part 1: Decision Frame & Executive Answer
 
-#### Slide 01 - Cover: Should We Pilot a 100-80-100 Four-Day Week?
+#### Slide 01 - Cover: Board Decision Memorandum
 
-- **Audience move**: Frame the governing board question immediately, anchor the recommended gated verdict upfront, and establish the memo's balanced evidentiary scope without internal code clutter.
-- **Relationships**: contrast (89% continuation promise vs small-consultancy failure over client expectations); order (3-part memo navigation from Evidence to Options to Resolutions).
-- **Rhythm**: anchor
-- **Hyperlinks**: Part I roadmap bar (#slide-2); Part II roadmap bar (#slide-7); Part III roadmap bar (#slide-9)
-- **Cover impact**: Architectural Swiss-minimal A4 cover pairing bold thesis title on the left with a crisp, data-anchored Executive Decision Snapshot panel top-right (`PILOT (GATED)`, `89%` UK 1-yr continuation, `38% → 8%` workflow-redesign reversion drop, `6-Month` reversible term), followed by the Central Consultancy Tension callout, governance metadata grid, and 3-part memo roadmap.
+- **Audience move**: Executive committee opens the pre-read with headline curiosity → immediately grasps the high-stakes decision question, firm scope, evidence rigour, and central consultancy tension.
+- **Relationships**: Governing question framed by three context anchors (firm scope, evidence corpus, core tension); membership of four metadata fields in a formal board dossier block.
+- **Composition**: Architectural Swiss A4 cover — deep slate-navy vertical structural spine (`morph_spine_rule`) down the left margin, bold uppercase document classification kicker, monumental 64 px question headline, terracotta-accented cover-hook callout band exposing the consultancy paradox, four-row structured memorandum metadata grid at lower half, and a compact three-part reading roadmap at the base.
+- **Cover impact**: Binding hook — "89% of UK pilot firms kept the four-day week after a year — yet the lone documented drop-out was a consultancy defeated by client expectations." Composition is a Reference.
 - **Title**: Should We Pilot a 100-80-100 Four-Day Week?
-- **Core message**: An honest, checkable evidence synthesis recommends testing a reversible, stage-gated 6-month pilot after operational redesign — never jumping to firm-wide rollout or compressed hours.
-- **Content**: Executive Committee Decision Memorandum for an illustrative 200-person UK professional-services firm evaluating 100% pay, 80% time (32-hour week vs 36.7h UK full-time norm), and 100% output. Top-right Executive Decision Snapshot replaces blank whitespace with verdict badge `PILOT (GATED)`, `89%` UK 1-yr continuation (`54 of 61` firms), `38% → 8%` reversion drop with ≥2 organisational changes (Portugal), and `6-Month` reversible term after 8–12 weeks' preparation. Central Consultancy Tension callout highlights the UK 1-yr follow-up's sole discontinuation: a small consultancy reporting morale and efficiency gains yet quitting over external client expectations and internal equity. Metadata block states audience, policy basis, evidence corpus (27 primary European reports, peer-reviewed audits, and company disclosures, 2015–2026), and 3-part roadmap (Part I Evidence & Limits P02–P06; Part II Levers & Options P07–P08; Part III Engineering & Resolutions P09–P11). Fact IDs: F001, F022, F028, F045, F064, F068.
+- **Core message**: An honest, evidence-checked board decision memorandum assessing whether an illustrative 200-person UK professional-services firm should adopt 100% pay, 80% time, and 100% output.
+- **Content**:
+  - Classification kicker: `EXECUTIVE COMMITTEE DECISION MEMORANDUM · A4 PRINT BRIEF`
+  - Main title: `Should We Pilot a 100-80-100 Four-Day Week?`
+  - Subtitle: `Empirical Evidence, Critical Caveats, and Pilot Architecture for a 200-Person UK Professional-Services Firm`
+  - Cover tension hook: `89% of UK 2022 pilot firms (54 of 61) were still running a four-day week one year on — yet the single documented failure in the 28-firm follow-up was a consultancy that reported internal benefits but stopped over client expectations and intra-team equity.`
+  - Metadata table (label / value): Prepared for `Executive Committee (Managing Partner, Practice Heads, CFO, COO, HRD)` · Firm Scope `Illustrative, unnamed 200-person UK professional-services firm` · Policy Definition `100-80-100 (100% pay, 80% time / 32h nominal, 100% output; 4 Day Week Global)` · Evidence Base `72 externally verified facts (F001–F072) across 27 primary reports and critical studies; zero client-internal assumptions mixed with empirical data`.
+  - Document map footer: `Part 1 Verdict (P02)` · `Part 2 Empirical & Critical Evidence (P03–P07)` · `Part 3 Options, Risks & Gated Pilot (P08–P11)`.
+- **Motion suggestion**: Left vertical architectural spine (`morph_spine_rule`) is a Morph candidate transitioning smoothly into P02's executive recommendation accent rail.
+- **Fact IDs**: F001, F022, F024, F028, F064
 
-#### Slide 02 - Executive Summary: Answer-First Recommendation
+#### Slide 02 - Executive Summary: Recommendation & Three Pillars
 
-- **Audience move**: Deliver the complete go/no-go recommendation on Page 2 so time-pressed committee members grasp the verdict, three MECE pillars, and explicit evidentiary limits before entering detailed charts.
-- **Relationships**: membership (3 MECE evidence pillars supporting 1 governing verdict); contrast (recommended gated pilot vs rejected firm-wide rollout and compressed hours).
-- **Rhythm**: anchor
-- **Title**: Reject firm-wide rollout and compressed hours; fund a reversible, stage-gated 6-month pilot after Phase 0 redesign
-- **Core message**: External trials verify sustained wellbeing gains but do not prove revenue lift at 200-person scale — making a low-commitment, redesign-first pilot the only disciplined option.
-- **Content**: Answer-first verdict banner (Recommended: 8–12 wk Phase 0 redesign + reversible 6-mo staggered Mon/Fri pod pilot; Rejected: immediate firm-wide rollout and Belgium-style compressed hours). Three MECE evidence pillars: (1) Wellbeing holds while commercial proof lags — 89% UK 1-yr continuation and peer-reviewed 6-country wellbeing gains (~2,900 workers, 141 firms) stand beside statistically non-significant UK revenue (+1.4%), turnover (-57%), and absence (-65%) trends; (2) Client-facing scale is the binding risk — only 10% of UK 2022 firms exceeded 100 staff (66% had ≤25) and the sole 1-yr follow-up discontinuation was a consultancy unable to manage client expectations and team equity; (3) Redesign effort governs survival — Portugal's controlled trial showed ≥2 operational changes cut reversion from 38% to 8%, while universal/staggered models converted to permanence at 95% vs 60% for ad-hoc flexibility (small sample). Explicit Honesty Boundary: external studies come from self-selected volunteers and contain zero firm-specific financial projections; Phase 0 must establish internal baselines first. Fact IDs: F001, F006, F008, F009, F010, F018, F022, F028, F029, F045, F062, F063.
+- **Audience move**: Sceptical executive committee unsure whether 4DW is hype or viable → aligns on a clear answer-first verdict backed by three balanced evidence pillars and concrete scope boundaries.
+- **Relationships**: Overall recommendation (`parent`) supported by three MECE evidence pillars (`membership`, ordered `01`–`03`), contrasted against two explicitly rejected shortcuts (`contrast`), leading to three board resolutions (`link` to P11).
+- **Composition**: Top recommendation verdict band with top accent rail (`morph_spine_rule` Morph endpoint) and clear GO/NO-GO decision triad (Reject Firm-Wide Rollout / Reject Compressed Hours / Fund Gated 6-Month Staggered Pilot); middle zone displays three numbered MECE pillar strips separated by hairlines, each pairing an executive assertion, verified headline numbers, and its decisive caveat; lower zone presents a compact scope-and-evidence governance strip separating empirical proof from recommended pilot design.
+- **Title**: Do not adopt firm-wide or compress hours; fund a gated 6-month staggered pilot after workflow redesign
+- **Core message**: Employee wellbeing gains are proven, but firm-level commercial proof is missing for a 200-person consultancy; a reversible, redesign-first staggered pilot is the only disciplined test.
+- **Content**:
+  - Recommendation band: `RECOMMENDED ACTION: Authorise a 2–3 month workflow-redesign phase (Phase 0), followed by a reversible 6-month staggered 100-80-100 pilot in selected practices with binding Month-3 and Month-6 kill gates — keeping employment contracts unchanged during trial.`
+  - Decision triad (using crisp Office preset/icon cues): `NO — Immediate Firm-Wide Rollout` (only 10% of UK pilot firms had >100 staff; morale damage if retracted) · `NO — Compressed Hours (4×9.5h)` (Belgium model keeps hours unchanged; outside 100-80-100) · `YES — Gated Staggered Pilot` (protects 5-day client desk; tests output against internal control arm).
+  - Pillar 01 — `Wellbeing is proven; commercial proof is not`: UK 2022 (71% lower burnout) and *Nature Human Behaviour* 2025 (n≈2,900, 141 orgs) confirm durable wellbeing gains held at 12 months — yet UK revenue (+1.4% trial / +34.5% YoY) is self-reported on 23–24 firms, and resignation (-57%) and absence (-65%) drops are explicitly not statistically significant.
+  - Pillar 02 — `Consultancy risk is client coverage and equity, not culture`: Only 10% of UK pilot companies exceeded 100 staff (66% had ≤25). The lone documented 12-month drop-out was a consultancy that achieved internal efficiency gains but failed on external client expectations and small-team fairness.
+  - Pillar 03 — `Workflow redesign and fixed schedules decide survival`: In Portugal's controlled trial, reversion fell from 38% (0–1 organisational changes) to 8% (≥2 changes). In the UK 2024 follow-up, universal/staggered schedules converted to permanent at 95% vs. 60% for flexible models (small sample, non-significant).
+  - Governance & epistemic boundary footer: Explicitly separates verified external evidence (P03–P07, F001–F072) from illustrative pilot architecture and kill thresholds (P08–P11, Scenario).
+- **Motion suggestion**: Top recommendation accent bar (`morph_spine_rule`) receives Morph continuity from P01's vertical spine; the three MECE pillars reveal cleanly in sequence (`01` → `02` → `03`).
+- **Fact IDs**: F001, F002, F006, F008, F009, F010, F012, F018, F022, F025, F027, F028, F029, F035, F045, F048, F062, F064
+- **Data class: scenario**: Recommended 6-month staggered Wave 1 pilot structure and Month-3/Month-6 governance gates are proposed operating-model design parameters, not external trial findings.
 
-#### Slide 03 - UK Anchor Evidence: Continuation vs Statistical Caveats
+---
 
-- **Audience move**: Separate the impressive UK continuation headline from its statistical, contractual, and firm-size caveats so the committee evaluates the anchor study accurately.
-- **Relationships**: contrast (92%/89% continuation headlines vs non-significant commercial metrics, 39% revocable gift terms, and 10% >100-staff cohort share).
-- **Rhythm**: dense
-- **Native-ready**: p03-uk-pilot-outcomes=yes
-- **Title**: 89% of UK pilot firms continued at one year, yet commercial metrics lack statistical proof and half kept revocable terms
-- **Core message**: High UK continuation proves operational viability for small volunteer firms, not statistically proven revenue uplift or contractual permanence at 200-person scale.
-- **Content**: Native column chart (`p03-uk-pilot-outcomes`) comparing six UK 2022–2024 cohort percentages: 6-month continuation 92% (56/61), 1-year continuation 89% (54/61), 1-year permanent 51% (31/61), 28-firm follow-up permanent with updated contracts 39%, permanent as revocable "gift" without contract change 39%, and cohort firms >100 staff 10%. Companion Commercial vs Statistical Reality panel: revenue +1.4% trial start-to-end (n=23) and +34.5% YoY (n=24), headcount -1.3% (n=34), resignations -57% (2.0 to 0.8/100), hires -37% (3.4 to 2.4/100), absence -65% (2.0 to 0.7 days/mo) — explicitly paired with the Autonomy/Boston College report's own warning that turnover, hiring, and absence changes are NOT statistically significant. Cohort & Execution Caveats: actual hours fell 38h to 34h (not 32h; 15% worked more); 66% had ≤25 staff (37% 1–10, 29% 11–25); employee response fell 77% to 58%; 1-yr research covered only 28/61 firms. Latest 2024–25 UK Foundation pilot (17 firms, ~1,000 staff) hit 100% continuation (12 four-day, 5 nine-day fortnight), noted as a weaker small-sample signal than 89% on 61. Fact IDs: F001, F002, F005, F006, F007, F008, F009, F010, F011, F018, F019, F022, F023, F024, F025, F026, F071.
+### Part 2: Empirical Evidence & Critical Stress-Testing
 
-#### Slide 04 - Wellbeing & Retention: Proven Gains and the 22% Adverse Tail
+#### Slide 03 - UK Anchor Study: Continuation vs. Statistical Limits
 
-- **Audience move**: Show why wellbeing and retention valuation form the strongest rationale for piloting, while exposing the 22% worsening-burnout minority that occurs when work intensifies without redesign.
-- **Relationships**: contrast (broad 39%–71% employee improvements vs 13%–22% worsening tail); link (employee pay-equivalent valuation of 25%–28% to illustrative UK replacement cost).
-- **Rhythm**: dense
-- **Native-ready**: p04-uk-wellbeing-outcomes=yes
-- **Title**: Wellbeing gains are the strongest proven effect (71% lower burnout), yet 22% experienced higher burnout
-- **Core message**: Broad employee health and retention benefits are independently replicated across six countries, but work intensification harms roughly one in five staff unless workflows shrink alongside hours.
-- **Content**: Native horizontal bar chart (`p04-uk-wellbeing-outcomes`) presenting seven UK 2022 employee improvement shares: lower burnout 71% (composite 2.80 to 2.34), easier social life 62%, easier care duties 60%, less household fatigue 54%, higher job satisfaction 48% (7.12 to 7.69), reduced fatigue 46% (2.56 to 2.12), and lower work stress 39% (3.07 to 2.74). Adverse Minority Callout: 22% reported higher burnout, 18% worse physical health, 16% worse mental health, 15% more sleep difficulties, 15% worked more hours, and 13% higher stress — confirming that compressing 5 days' meetings into 4 harms unprepared teams. Peer-Reviewed Replication: Nature Human Behaviour (2025; ~2,900 workers, 141 organisations, 6 countries) confirmed burnout, health, and satisfaction gains absent in 12 control companies on ~5h/wk actual reduction after 8 weeks' prep, while establishing no firm-revenue effect; UK 47-firm 1-yr staff survey confirmed gains persisted. Retention Economics: 52% of UK pilot staff required >25% pay or refused any buyout to return to 5 days (29% 26–50%, 8% >50%, 15% no amount); Portuguese staff valued the policy at ~28% of salary; dated illustrative UK benchmark (Oxford Economics / Unum, Feb 2014, unadjusted) estimates average replacement cost at £30,614 (£25,181 lost output over 28 wks + £5,433 logistics). Fact IDs: F011, F012, F013, F014, F015, F016, F017, F027, F049, F062, F063, F070, F072.
+- **Audience move**: Executives who have read headlines claiming "92% success and 35% revenue growth" → recognize what held at 12 months, why half of "permanent" policies remain revocable, and why business metrics cannot prove causation.
+- **Relationships**: Top cohort KPIs (`membership`) frame the native adoption-structure chart (`parent` of 28-firm breakdown), followed by a structured side-by-side `contrast` between Headline Reported Figures and the Primary Report's Own Methodological Limits.
+- **Composition**: Top 3-metric architectural KPI strip (92%→89% continuing, 18→31 permanent, 38h→34h actual hours); center primary data zone carrying the calibrated native column chart (`uk-2024-adoption-status`) with concise governance insight rail on the right explaining contract vs. revocable "gift" adoption; lower two-column contrast table/panel pitting Headline Business Claims (left) directly against Primary-Report Caveats (right) with terracotta caveat markers.
+- **Title**: UK pilot continuation held at 89% at one year, yet revenue and turnover gains lack statistical proof
+- **Core message**: High continuation masks three vital limits for a 200-person firm: revocable "gift" adoption, non-significant turnover/absence trends, and a tiny-company cohort.
+- **Content**:
+  - Top KPI strip: `56/61 (92%) → 54/61 (89%)` Continuing at 6m vs. 12m (5 discontinued, 2 non-response) · `18 → 31 (51%)` Confirmed permanent at 6m vs. 12m · `38h → 34h` Actual weekly hours worked (not 32h; 71% worked less, 15% worked more; days 4.86→4.52).
+  - Chart (`uk-2024-adoption-status`): UK 2024 12-Month Follow-Up Adoption Structure (`n=28` responding organisations): Permanent — updated contracts `39%`; Permanent — revocable opt-in / "gift" policy `39%`; Extended trial `18%`; Discontinued `4%`.
+  - Governance insight beside chart: Nearly half of "permanent" adopters never amended employment contracts — keeping the policy legally revocable if performance slips. Managers consulted (n=28) rated impact 100% positive (55% very positive; 82% wellbeing, 50% turnover, 32% recruitment; 2022 pilot scored 8.3/10), but 33 of 61 firms declined follow-up engagement.
+  - Lower Contrast — Headline Metrics vs. Primary Report's Own Caveats:
+    - Revenue `+1.4%` start-to-end (n=23) and `+34.5%` YoY (n=24; rounded to 35% in summary); headcount `-1.3%` (n=34) ↔ Self-reported monthly admin data from non-random subsets (only 44–51 of 61 firms supplied performance data); zero control group.
+    - Resignations `-57%` (2.0→0.8/100), new hires `-37%` (3.4→2.4/100), absence `-65%` (2.0→0.7 days/mo) ↔ **Explicitly declared NOT statistically significant** by Autonomy / Boston College / UCD due to small samples and labour-market contingencies.
+    - Professional services was #2 sector (7 firms, 16%; marketing #1 with 8, 18%) ↔ Overwhelmingly micro-firms: `37%` had 1–10 staff, `29%` had 11–25, only `10%` exceeded 100; employee survey response fell from `77%` baseline to `67%` midpoint and `58%` endpoint.
+- **Visualization**: `uk-2024-adoption-status` — `chart/column_chart` plotting the 28-firm 2024 follow-up adoption breakdown (`39%`, `39%`, `18%`, `4%`).
+- **Native-ready**: `uk-2024-adoption-status=yes`
+- **Fact IDs**: F001, F005, F006, F007, F008, F009, F010, F011, F018, F019, F020, F022, F023, F024, F025, F026
 
-#### Slide 05 - Five-Country European Ledger & Two Advocacy Traps
+#### Slide 04 - Employee Wellbeing, Burnout & Retention Economics
 
-- **Audience move**: Equip the committee with an auditable cross-country ledger and inoculate board members against citing Iceland or Belgium inaccurately.
-- **Relationships**: contrast (five European regimes across scale, actual hours cut, outcomes, caveats, and decision relevance).
-- **Rhythm**: dense
-- **Native-ready**: p05-european-ledger=yes
-- **Title**: Cross-border trials reinforce wellbeing gains while exposing two major advocacy traps (Iceland and Belgium)
-- **Core message**: Only UK, Portugal, and partially Germany test genuine hours reduction; Iceland was a modest 1–3 hour public-sector shift and Belgium is pure schedule compression.
-- **Content**: Native semantic record table (`p05-european-ledger`, Table #1 of 2) across five European benchmarks (UK 2022–24, Portugal 2023–24, Germany 2024, Iceland 2015–19, Belgium 2022 Law) × six columns (Jurisdiction & Period, Scale & Study Design, Actual Hours Shift, Headline Outcomes, Documented Limits & Reversions, Board Signal). Explicitly surfaces Advocacy Trap #1 — Iceland (2015–19): ~2,940 public staff moved 40h to 35–36h, but Anthony Veal documents 61/66 sites cut only 1–3h/wk and subsequent national deals formalised 35 min/wk private and 65 min/wk public with no monitored control. Advocacy Trap #2 — Belgium (Nov 2022 Labour Deal): statutory right to compress 38h into 4×9.5h (or 4×10h) with zero hours cut; Belgian reduced-hours pilot attracted only 1 full firm due to legal uncertainty and sectoral expectations. Fact IDs: F001, F010, F011, F022, F028, F030, F031, F032, F033, F034, F035, F036, F037, F038, F039, F040, F041, F042, F043, F044, F045, F046, F050, F051, F052, F053.
+- **Audience move**: CFO and HR director assessing employee-side benefits → see that wellbeing and retention preference are the strongest, peer-reviewed pillar, while properly discounting an unadjusted 2014 UK replacement-cost proxy.
+- **Relationships**: Ranked UK wellbeing gains (`order` by % improving) paired with peer-reviewed cross-country validation (`link`) and contrasted against worsening minority shares and UK pay-equivalent/replacement-cost context (`contrast`).
+- **Composition**: Primary upper-middle visual carrying the calibrated native horizontal bar chart (`uk-wellbeing-outcomes`) ranking 8 verified UK employee outcomes with explicit worsening-share callout; lower two-column analytical split: left column covers 12-month UK persistence and the 2025 *Nature Human Behaviour* six-country study (with its 12-control-firm and ~5h caveats); right column covers employee pay-equivalent retention valuation (UK & Portugal), ONS 36.7h UK norm, and the dated Feb 2014 GBP 30,614 replacement-cost proxy.
+- **Title**: Wellbeing and retention are the most robust gains — replicated with controls and held at 12 months
+- **Core message**: Peer-reviewed multi-country data validates substantial burnout and health gains, while over half of UK pilot workers required a >25% pay rise or refused any sum to return to five days.
+- **Content**:
+  - Chart (`uk-wellbeing-outcomes`): Share of UK 2022 pilot employees reporting improvement — Lower burnout `71%` (composite 2.80→2.34; note 22% worsened), Social life easier `62%`, Care duties easier `60%`, Less tired for household jobs `54%`, Higher job satisfaction `48%` (7.12→7.69), Lower fatigue `46%` (2.56→2.12; 14% worse), Better mental health `43%` (2.95→3.32; 16% worse), Lower work stress `39%` (3.07→2.74; 13% worse). Inline note: sleep difficulties fell for `40%` (45% unchanged, 15% worse), physical health up for `37%` (18% worse), anxiety fell 2.26→1.96.
+  - Lower Left — Persistence & Peer-Reviewed Validation:
+    - UK 12-month staff survey across 47 original firms confirmed health, work-life balance, life satisfaction, and burnout gains held, with work intensity lower and job satisfaction higher than pre-trial.
+    - *Nature Human Behaviour* (Fan, Schor, Kelly & Gu, 2025; n≈2,900 across 141 orgs in 6 countries): confirmed improvements in burnout, job satisfaction, mental and physical health absent in controls — **two caveats**: control arm was only 12 companies, actual cut averaged ~5 hours (not 8h) after ~8 weeks prep, and the paper measures worker wellbeing, not firm revenue.
+  - Lower Right — Retention Valuation & UK Benchmark Context:
+    - Pay rise needed to revert to 5 days (UK 2022): `46%` said 0–25%, `29%` said 26–50%, `8%` >50%, and `15%` said no amount of money would induce return (`52%` above 25% or unbuyable). Portugal workers valued 4DW at `~28%` of salary.
+    - UK baseline hours (ONS LFS, Apr–Jun 2026): average actual full-time hours = `36.7h` — framing a 32h week as a `~13%` cut vs. the UK norm rather than 20%.
+    - Dated replacement-cost proxy (Oxford Economics / Unum, **Feb 2014**, unadjusted): `GBP 30,614` average UK employee replacement cost (`GBP 25,181` lost output over 28 weeks + `GBP 5,433` logistics). Flagged explicitly as a 2014 baseline requiring internal firm salary calibration before any financial business case.
+- **Visualization**: `uk-wellbeing-outcomes` — `chart/horizontal_bar_chart` ranking the 8 UK 2022 employee improvement shares (`71%`, `62%`, `60%`, `54%`, `48%`, `46%`, `43%`, `39%`).
+- **Native-ready**: `uk-wellbeing-outcomes=yes`
+- **Fact IDs**: F012, F013, F014, F015, F016, F017, F027, F049, F062, F063, F068, F070
 
-#### Slide 06 - Critical Counter-Evidence, Public Audits & Economic Ceilings
+#### Slide 05 - International Evidence Ledger: Five European Models
 
-- **Audience move**: Present the strongest controlled, instrumented, and economic counter-evidence honestly so the committee sees exactly where productivity and causation claims break down.
-- **Relationships**: contrast (Portugal controlled wellbeing shifts vs Germany null commercial/sick-day metrics, South Cambs council claim vs independent statistical audit, and macro efficiency ceiling).
-- **Rhythm**: dense
-- **Native-ready**: p06-portugal-controlled-shifts=yes
-- **Title**: Controlled trials, public audits, and economic ceilings show wellbeing rises reliably while output gains hit structural limits
-- **Core message**: Where independent controls and statistical rigor are applied, health gains hold cleanly — but financial uplift, absence drops, and universal productivity gains remain unproven.
-- **Content**: Native grouped bar chart (`p06-portugal-controlled-shifts`) comparing Portugal's controlled trial Before vs During shares across four verified metrics: working ≥40h/wk (79% to 20%, control unchanged), work-family balance struggle (46% to 8%), very good/excellent mental health (15% to 30%), and very good/excellent physical health (20% to 27%), noting slight M3–M6 setback and "Proof of Concept" self-selection limit. Three structured counter-evidence panels beneath: (1) Germany 2024 Instrument Audit (Univ. of Münster, 45 firms, smartwatches & hair cortisol) — +38 min/wk sleep and lower stress/burnout, yet sick days, turnover, profit, and job satisfaction showed NO statistically significant improvement; 20% reverted to 40h/5-day and 2 large firms dropped out early on economic grounds; (2) South Cambridgeshire Independent Audit (Salford/Cambridge) — council claimed 21/24 services "improved or stayed the same", leavers -40%+, apps +120%+, ~£400k/yr savings, whereas COVID-adjusted evaluation found 11 significantly better, 2 significantly worse (housing rent collected, re-let days), rest statistically indistinguishable, and causation unproven; MHCLG Best Value Notice expired Nov 2024 while reaffirming government non-support; (3) Macro Productivity Ceilings (Fraser of Allander) — cutting hours at 100% pay without commensurate hourly-output lift lowers margin; EU Working Time Directive forced extra NHS doctor hiring at non-negligible fiscal cost. Standing Methodological Pattern bar summarizing self-selection, self-reported financials, weak/non-random controls, and shrinking follow-ups. Fact IDs: F010, F019, F024, F040, F041, F042, F043, F046, F050, F051, F052, F053, F054, F055, F056, F057, F058, F059, F060, F061, F063.
+- **Audience move**: Committee members hearing conflicting claims about UK, Portugal, Germany, Iceland, and Belgium → gain a single comparable evidence ledger and instantly spot the two headline models that must be discounted.
+- **Relationships**: Five national experiments aligned across five comparable analytical columns (`membership` and `contrast`), with two highlighted credibility traps (`contrast`) and a focused pointer to Portugal's controlled design (`link` to P06).
+- **Composition**: Primary upper-to-middle zone carrying Native Semantic Table #1 (`intl-trial-ledger`, 5 rows × 5 columns) with subtle slate highlight on the Portugal row and a sharp accent badge (`morph_portugal_focus` Morph start) marking Portugal as the strongest controlled benchmark; lower two-column callout strip exposing the Iceland and Belgium credibility traps side by side with terracotta rule accents.
+- **Title**: European trials vary sharply: Portugal and Germany add controls, Iceland is overstated, Belgium compresses
+- **Core message**: Comparing design rigour across five European jurisdictions narrows the relevant 100-80-100 proof to the UK, Portuguese, and German pilots — while ruling out Iceland and Belgium as false analogies.
+- **Content**:
+  - Table (`intl-trial-ledger`, 5 rows × 5 columns: `Jurisdiction & Scope` | `Hours Shift (Actual)` | `Control Design` | `Headline Outcome` | `Material Caveat`):
+    - `UK (2022–24)` — 61 firms, ~2,900 workers (plus 2024–25 cohort: 17 firms, ~1,000 staff) | `38h → 34h` (not 32h; 15% worked more) | None (before/after self-report) | `89%` (54/61) still running at 12m; 71% lower burnout; 17/17 continued in 2024–25 | `66%` ≤25 staff; revenue/turnover not sig.; 2024–25 100% rate on n=17 is weaker signal.
+    - `Portugal (2023–24)` — 41 firms, >1,000 workers (21 coordinated + 20 early adopters) | `>41h → 36.5h` (-12%); 40+h fell 79%→20% | Interested non-reducing firms (non-random) | Mental health "very good+" doubled (15%→30%); 93% staff backed continuation; ~80% financially neutral | Self-selected "Proof of Concept"; slight Month 3→6 dip; 4 reverted, 5 scaled down.
+    - `Germany (2024)` — 45 orgs across consulting, IT, care, mfg & media | Mixed; many cut across 5 days, not true 4d | Within-org controls + wearables & cortisol | Sleep +38 min/wk; stress & burnout fell; 39% kept cut hours, 34% extended | Sick days, turnover & profit non-sig.; no job-sat gain; 20% reverted; 2 large orgs quit early.
+    - `Iceland (2015–19)` — Reykjavik (>2,500) + national gov (~440); public sector | `40h → 35–36h` (61/66 sites cut 1–3h) | None (volunteer sites; Hawthorne risk) | Productivity held or rose; revenue neutral; 86% gained right to shorter hours | **Not a 4-day week** (Veal, UTS): national union deals formalised 35 min/wk private, 65 min public.
+    - `Belgium (2022 Law)` — Statutory national right (effective 20 Nov 2022) | `38h in 4×9.5h` (0h reduction; 10h w/ CBA) | Statutory right; separate RWT pilot n=1 | Written employee request (6m renewable); employer must justify refusal | **Compression, not 100-80-100**; separate reduced-hours pilot drew only 1 full firm over sectoral fears.
+  - Lower Two-Column Credibility Traps:
+    - Trap 1 — `Do not cite Iceland as national 4DW proof`: Advocacy cites "86% of Iceland moved to shorter hours", yet Veal (UTS) documents that 61 of 66 workplaces cut only 1–3 hours and subsequent union deals codified 35–65 minutes per week — quoting Iceland loosely would undermine board credibility.
+    - Trap 2 — `Do not conflate Belgium with 100-80-100`: Belgium's Labour Deal grants a right to squeeze 38 hours into four 9.5-hour days with unchanged pay and output. A separate Belgian Federal Planning Bureau / Ghent University reduced-hours pilot recruited only one full participant due to legal uncertainty and sectoral expectations.
+- **Visualization**: `intl-trial-ledger` — `table/comparison_matrix` comparing UK, Portugal, Germany, Iceland, and Belgium across five standard evidence dimensions.
+- **Native-ready**: `intl-trial-ledger=yes`
+- **Motion suggestion**: Accent spotlight badge on Portugal (`morph_portugal_focus`) is a Morph candidate transitioning into P06's controlled-trial deep-dive header.
+- **Fact IDs**: F001, F005, F010, F011, F012, F018, F022, F030, F031, F032, F033, F034, F035, F036, F037, F038, F039, F040, F041, F043, F044, F046, F047, F050, F051, F052, F053, F071, F072
 
-### Part 2: Sector Levers & Strategic Options
+#### Slide 06 - Controlled Trials & Critical Counter-Evidence
 
-#### Slide 07 - Sector Execution Levers & Commercial Precedents
+- **Audience move**: Committee stress-testing the optimistic case → sees both the cleanest controlled-trial shifts (Portugal) and the full weight of null, negative, and economic counter-evidence (Germany, South Cambridgeshire, Fraser of Allander).
+- **Relationships**: Portugal's controlled before/after worker shifts (`contrast` baseline vs. trial) juxtaposed against three independent critical stress-tests (`membership`: German instrumented null results, South Cambridgeshire statistical audit vs. council spin, and Fraser of Allander economic ceiling).
+- **Composition**: Upper half pairs the Portugal Controlled Trial header marker (`morph_portugal_focus` Morph endpoint) and calibrated native grouped bar chart (`portugal-controlled-shifts`) with a compact right-hand caveat strip noting Month 3→6 slippage and Proof-of-Concept scope; lower half presents a three-column critical counter-evidence triad separated by crisp vertical hairlines, each headed by a terracotta warning icon and factual audit.
+- **Title**: Controlled trials confirm wellbeing gains but expose flat profits, service slippage, and output ceilings
+- **Core message**: Even the strongest controlled studies cannot prove commercial gains — and independent UK statistical auditing shows selective service deterioration alongside improvements.
+- **Content**:
+  - Chart (`portugal-controlled-shifts`, grouped bar chart — Baseline vs. Trial in Portugal 2023–24, n=41 firms / >1,000 workers, with non-reducing control group): Working 40+ hours/week (`79% → 20%`, control unchanged; actual hours `>41h → 36.5h`); Struggling with work–family balance (`46% → 8%` at 3m); Mental health "very good/excellent" (`15% → 30%`); Physical health "very good/excellent" (`20% → 27%`).
+  - Right Caveat Rail (Portugal): Sleep rose +11 min/night; at 3 months anxiety fell 21%, fatigue 23%, sleep issues 19%, and 65% spent more family time. **Limits**: most indicators slipped slightly between months 3 and 6 (seasonality or novelty fade), 4 firms reverted to 5 days, 5 scaled down, and lack of financial incentives makes participants non-representative ("Proof of Concept" only).
+  - Lower Triad — Three Independent Stress-Tests:
+    - 01 · `Germany 2024 (n=45, wearables & cortisol)`: Directed by Univ. of Münster + Intraprenor with within-org controls. Sleep rose +38 min/wk and stress/burnout dropped — **but** sick days, turnover, and profit showed no statistically significant gain, overall job satisfaction showed no strong improvement, domestic travel rose (no green benefit), `20%` reverted to 5d/40h, and 2 large orgs dropped out early on economic grounds.
+    - 02 · `South Cambridgeshire Audit vs. Council Headline`: Harmonised 32h (86.5% contracted) at 100% pay. Council (Jul 2025) claimed `21/24` services improved or flat, leavers down >40%, apps up >120%, ~GBP 400k saved — **yet** independent Salford/Cambridge statistical audit found `11` significantly better, `2` significantly worse (housing rent collected & days to re-let), and the rest statistically indistinguishable, unable to prove causation. MHCLG let its Best Value Notice expire Nov 2024 while stating government does not support a general 4DW.
+    - 03 · `Economic Output Ceiling (Fraser of Allander)`: Eiser & Mitchell warn that cutting hours without matching productivity gains erodes profit or forces hiring — citing the EU Working Time Directive, where the UK had to train and recruit more doctors at real fiscal cost. Cross-country shorter-hours/productivity links are correlational, not causal; UK output/hr was `GBP 46.92` (2021), 10% below G7 ex-Japan (16% per worker).
+- **Visualization**: `portugal-controlled-shifts` — `chart/grouped_bar_chart` comparing Baseline vs. Trial rates in Portugal (`79%→20%`, `46%→8%`, `15%→30%`, `20%→27%`).
+- **Native-ready**: `portugal-controlled-shifts=yes`
+- **Motion suggestion**: Portugal spotlight accent (`morph_portugal_focus`) receives Morph continuity from P05; lower three critical stress-test columns reveal cleanly left-to-right.
+- **Fact IDs**: F038, F039, F040, F041, F042, F043, F044, F046, F050, F051, F052, F053, F054, F055, F056, F057, F058, F059, F060, F061, F069
 
-- **Audience move**: Shift from diagnosis to operational causality — proving that structured workflow redesign separates surviving adopters from reversions, and showing what commercial peers actually achieved and struggled with.
-- **Relationships**: contrast (38% reversion with 0–1 org changes vs 8% with ≥2 changes; 95% structured conversion vs 60% ad-hoc); membership (4 commercial precedents spanning scale and professional services).
-- **Rhythm**: dense
-- **Native-ready**: p07-reversion-redesign-levers=yes
-- **Title**: Workflow redesign cuts reversion nearly fivefold (38% → 8%), while peer precedents expose client-coverage frictions
-- **Core message**: Survival tracks deliberate process redesign rather than firm enthusiasm; large corporate wins are self-reported, while small professional-services peers highlight email load and client-expectation hurdles.
-- **Content**: Native horizontal bar chart (`p07-reversion-redesign-levers`) plotting six verified execution-model and redesign rates: UK universal/staggered permanent conversion 95% (small n), Portugal active worker process co-design 87%, Portugal firms executing ≥1 org change 75%, UK flexible/ad-hoc permanent conversion 60% (small n), Portugal reversion with 0–1 org changes 38%, and Portugal reversion with ≥2 org changes 8%. Five Proven Redesign Levers strip (shorter agenda-driven meetings, email etiquette reform, protected focus blocks, reporting automation & PM tool consolidation, signed efficiency charters; 50% of Portugal firms struggled to define output KPIs). Four Commercial Precedent cards: (1) Awin (1,300+ staff, 17 offices; Flexi-Week permanent Feb 2023; regrettable turnover -33%, sick leave -21%, gross profit +13%/yr avg 2019–22, NPS +20.7 pts — self-reported); (2) Atom Bank (34h 4-day week, Nov 2021; applications +49% YoY, 91% finishing work in 4 days, Trustpilot 4.54 to 4.82 — self-reported); (3) North American Law Firms — YLaw (14 lawyers) & The Ross Firm (18 lawyers; +10%+ reported productivity, yet flagged return-day email surges, HR admin overhead, and applicant misreading; ~10× smaller than our firm); (4) UK Small Consultancy Failure (>10 staff, UK follow-up; universal day-off produced morale/efficiency gains but stopped over external client expectations and small-team inequity). UK Macro Baseline note: ONS full-time actual hours = 36.7h (Apr–Jun 2026), so 32h is a ~13% real cut; ONS UK output/hr £46.92 (10% below G7 ex-Japan). Fact IDs: F021, F028, F029, F045, F047, F050, F065, F066, F067, F068, F069.
+#### Slide 07 - Professional-Services Reality & Execution Survival Levers
 
-#### Slide 08 - Option Evaluation Matrix
+- **Audience move**: Practice heads asking "Does this actually work in billable-hour or client-facing firms, and what separates survivors from drop-outs?" → grasp both the thin sector precedent and the concrete redesign levers that slash reversion nearly fivefold.
+- **Relationships**: Empirical execution levers in Portugal (`contrast` 38% vs. 8% reversion) and UK schedule permanence (`contrast` 95% vs. 60%) linked to four named commercial benchmarks (`membership` of Awin, Atom Bank, YLaw/Ross, and the unnamed UK consultancy failure) and concrete workflow levers (`parent` of 6 redesign actions).
+- **Composition**: Upper half pairs calibrated native horizontal bar chart (`portugal-redesign-mechanics`) on left (62% width) with a crisp Swiss callout panel on right highlighting the 38% → 8% reversion drop and UK's 95% vs. 60% schedule conversion (noting non-significance); lower half divides into a clean 4-card-less ruled grid of named sector cases (explicitly tagging Awin and Atom as self-published company accounts) plus a bottom horizontal strip listing the six empirically documented productivity levers.
+- **Title**: Direct consultancy proof is thin; workflow redesign and fixed schedules drive pilot survival
+- **Core message**: Reversion tracks organisational redesign effort, not company size — firms making ≥2 structural changes cut reversion from 38% to 8%, while unmanaged client expectations sank the UK consultancy.
+- **Content**:
+  - Chart (`portugal-redesign-mechanics`, horizontal bar chart — Portugal 2024 Final Report, % of companies): Active worker participation in redesign `87%`; Implemented ≥1 organisational change `75%`; Struggled to define productivity KPIs `50%`; Reverted to 5-day week (0–1 changes) `38%`; Reverted to 5-day week (≥2 changes) `8%`.
+  - Right Execution Insight Panel: Making ≥2 workflow changes cut reversion by ~4.8× (`38% → 8%`). In Portugal, ~80% rated the project financially neutral, ~40% of managers saw savings, >33% struggled with time-management culture, and only 1 firm (a nursery) hired extra staff (+4.5%). In the UK 2024 follow-up, universal or staggered schedules converted to permanent at `95%` vs. `60%` for flexible models (cohort too small for statistical significance).
+  - Lower Sector Precedent Grid (explicit provenance labels):
+    - `UK Consultancy Failure (Autonomy 2024, independent follow-up)`: >10 staff, universal day-off; reported morale, wellbeing, and efficiency benefits yet discontinued over client/stakeholder expectations in a 5-day industry and intra-team equity.
+    - `YLaw (14 lawyers) & The Ross Firm (18 lawyers) (Canadian Lawyer, 2023)`: Billable-hour legal firms on 80% work / 100% pay; Ross reported >10% productivity gain — reported frictions: return-day email spikes, heavier HR administration, and applicants misreading the model as working less. An order of magnitude smaller than a 200-person firm; no large UK professional-services firm has published 4DW results.
+    - `Awin (1,300+ staff, 17 offices — self-published account)`: 18-month Flexi-Week trial made permanent Feb 2023 (1 full day or 2 half-days off); self-reported regrettable turnover `-33%`, sick leave `-21%`, `85%` retention influence, `+13%/yr` gross profit (2019–22), NPS `+20.7`.
+    - `Atom Bank (34h 4-day week — self-published account)`: Nov 2021 rollout; 10 months in self-reported applications `+49%` YoY, `91%` completing work in 4 days, `92%` seeking efficiencies, Trustpilot `4.54 → 4.82`.
+  - Bottom Strip — Documented Workflow Levers (UK, Germany, Portugal): `1. Shorter/fewer meetings with strict agendas` · `2. Reformed email & async etiquette` · `3. Protected deep-focus blocks` · `4. Reporting & workflow automation` · `5. Consolidated PM software` · `6. Voluntary staff "efficiency charter"`.
+- **Visualization**: `portugal-redesign-mechanics` — `chart/horizontal_bar_chart` plotting the 5 exact Portuguese implementation and reversion percentages (`87%`, `75%`, `50%`, `38%`, `8%`).
+- **Native-ready**: `portugal-redesign-mechanics=yes`
+- **Fact IDs**: F018, F021, F028, F029, F040, F045, F047, F050, F065, F066, F067
 
-- **Audience move**: Compare all four realistic board choices side by side against explicit decision criteria so the committee sees why Option 4 dominates on risk-adjusted value.
-- **Relationships**: contrast (4 strategic alternatives evaluated across 6 governance criteria).
-- **Rhythm**: dense
-- **Native-ready**: p08-option-matrix=yes
-- **Title**: A stage-gated, staggered 6-month pilot dominates Status Quo, Compressed Hours, and Firm-Wide Rollout
-- **Core message**: Only a redesign-first, staggered, revocable pilot captures retention upside while neutralizing client-coverage risk and irreversible payroll commitments.
-- **Content**: Native semantic comparison matrix (`p08-option-matrix`, Table #2 of 2) evaluating four options — (1) Status Quo (5-Day), (2) Compressed Hours (Belgium 4×9.5–10h), (3) Immediate Firm-Wide Rollout (All 200 Staff), and (4) Gated Staggered Pilot (Recommended) — across six criteria: Schedule & Pay Basis, Client Coverage Risk, Wellbeing & Retention Upside, Workflow Redesign Rigor, Margin & Reversibility, and Committee Verdict. Bottom Decision Logic callout explains why Status Quo leaves retention value untested, Compressed Hours violates 100-80-100 and fails uptake, Firm-Wide Rollout exposes 200-person client delivery to the exact UK consultancy failure mode, and Option 4 buys real internal causal data at bounded, reversible cost. Fact IDs: F012, F025, F028, F029, F035, F037, F045, F047, F049, F064, F068.
+---
 
-### Part 3: Pilot Engineering, Governance & Resolutions
+### Part 3: Options, Risk Architecture & Gated Pilot Plan
 
-#### Slide 09 - Risk & Coverage Engineering
+#### Slide 08 - Strategic Option Evaluation Matrix
 
-- **Audience move**: Show concretely how a 200-person professional-services firm solves Monday–Friday client continuity, practice eligibility, and output accountability before cutting a single hour.
-- **Relationships**: membership (50/50 Mon/Fri pod coverage schedule, 3-tier practice eligibility, and 4 commercial safeguards).
-- **Rhythm**: dense
-- **Title**: 50/50 staggered Mon/Fri pods, realisation KPIs, and tiered practice eligibility protect five-day client SLAs
-- **Core message**: Replacing universal Friday closures with staggered buddy pods and explicit eligibility tiers directly resolves the client-expectation and equity risks that halted the UK consultancy.
-- **Content**: Three-region Swiss-minimal operating architecture (non-table visual layout): (1) 50/50 Staggered Mon/Fri Pod Coverage Matrix — visual weekly cadence showing Pod A (off Mon, active Tue–Fri), Pod B (active Mon–Thu, off Fri), 100% firm-wide collaboration window Tue–Thu, and structured Friday/Monday buddy handoffs guaranteeing continuous 5-day client triage (adapting the 95% UK permanent conversion of universal/staggered models to client-facing continuity); (2) Three-Tier Practice Eligibility Model (Data class: scenario — proposed firm pilot architecture) — Tier 1 Wave 1 Eligible (~50–60 staff in advisory, audit/assurance pods, ops/knowledge with paired deputies), Tier 2 Conditional Wave 2 (seasonal specialist/tax teams, with 9-day fortnight fallback mirroring 5/17 firms in UK 2024–25 pilot), Tier 3 Excluded from Wave 1 (single-point client leads, urgent transaction/litigation desks, <90-day new joiners); (3) Four Commercial & Governance Safeguards — baseline fee realisation & output KPIs (solving Portugal's 50% KPI-definition hurdle), same-day client SLA tracking, explicit non-contractual revocable "gift" pilot charter (mirroring 39% of UK permanent adopters), and signed Efficiency Charter capping meetings and Monday/Friday email backlogs. Fact IDs: F021, F025, F028, F029, F047, F067, F071. Data class: scenario.
+- **Audience move**: Executive committee comparing the full choice set → rules out Status Quo drift, Belgium-style compression, and premature firm-wide rollout, converging on Option D as the dominant risk-adjusted path.
+- **Relationships**: Four mutually exclusive operating options (`contrast`) scored across five board decision criteria (`membership`), culminating in one explicit trade-off synthesis (`link` to P09 risk controls).
+- **Composition**: Primary upper-to-middle zone carrying Native Semantic Table #2 (`option-evaluation-matrix`, 4 options × 6 columns) with deep slate header, subtle highlight tint on Option D (Recommended), and crisp semantic verdict tags (`REJECT`, `REJECT`, `REJECT`, `RECOMMENDED`); lower two-column trade-off synthesis distinguishing Empirical Grounding (left) from Illustrative Firm Trade-Off Judgment (right).
+- **Title**: A gated staggered 100-80-100 pilot outperforms status quo, compressed hours, and firm-wide rollout
+- **Core message**: Only Option D captures verified wellbeing and retention upside while maintaining 5-day client coverage, building an internal control baseline, and preserving contractual reversibility.
+- **Content**:
+  - Table (`option-evaluation-matrix`, 4 rows × 6 columns: `Option` | `Hours & Pay Basis` | `5-Day Client Coverage` | `Wellbeing & Retention` | `Reversibility & Risk` | `Board Verdict`):
+    - `A. Status Quo (5-Day Standard)` | ~36.7h UK norm / 100% pay | Unchanged (5-day baseline) | Zero relief; misses 4DW retention signal (52% UK >25% pay eq.) | Zero transition risk; gradual talent drag | `DEFER / BASELINE` (use as internal control arm)
+    - `B. Compressed Hours (Belgium Model)` | 38h in 4×9.5h / 100% pay (0% cut) | Partial (longer days, uneven cover) | Unproven; outside 100-80-100 definition (4DW Global) | Low legal cost; fatigue & culture friction risk | `REJECT` (not genuine hours reduction)
+    - `C. Firm-Wide Immediate 100-80-100` | 32h target / 100% pay firm-wide | High exposure (no small-scale test) | High immediate appeal; risks 22% worse burnout if unredesigned | High reversal damage; only 10% UK cohort >100 staff | `REJECT` (unbounded commercial exposure)
+    - `D. Gated 6-Month Staggered Pilot` | 32h target / 100% pay (revocable trial) | Protected via staggered Mon/Fri pods | Captures proven gains; tests against internal control practices | High reversibility (non-contractual; Month-3/6 kill gates) | `RECOMMENDED` (staged, evidence-led)
+  - Lower Trade-Off Synthesis:
+    - Left — `What External Evidence Resolves`: Universal/staggered schedules achieved 95% permanence vs. 60% for flexible models (UK 2024, small n); 2–3 months preparation is standard across UK, Portugal, and 6-country cohorts; keeping policy non-contractual during trial mirrors 39% of UK permanent adopters who preserved revocability.
+    - Right — `Why Staggered Beats Universal Friday-Off Here (Scenario Judgment)`: A 200-person UK professional-services firm serves 5-day clients in a non-adopting sector. Universal Friday closure replicates the exact failure mode of the UK consultancy drop-out (F028); staggered A/B pods (half off Monday, half off Friday) keep client desks staffed 5 full days while still giving each participant an unbroken 3-day weekend.
+- **Visualization**: `option-evaluation-matrix` — `table/comparison_matrix` evaluating Options A, B, C, and D across five decision criteria.
+- **Native-ready**: `option-evaluation-matrix=yes`
+- **Fact IDs**: F002, F004, F012, F017, F018, F025, F028, F029, F035, F045, F048, F063, F064, F068
+- **Data class: scenario**: Option D pilot architecture, staggered Mon/Fri pod mechanics, and Option A–D verdicts are illustrative board-decision designs anchored to external evidence.
 
-#### Slide 10 - Pilot Roadmap & Binding Kill Criteria
+#### Slide 09 - Operational Risk & Role-Coverage Assessment
 
-- **Audience move**: Translate pilot governance into a concrete 10-month stage-gated timeline paired with automatic, pre-committed Proceed / Watch / Auto-Pause thresholds so the board retains full reversibility.
-- **Relationships**: order (Phase 0 preparation through Phase 1 live pilot, Phase 2 stress test, and Phase 3 scale/exit); contrast (Proceed vs Watch vs Auto-Pause quantitative thresholds across 6 risk dimensions).
-- **Rhythm**: dense
-- **Title**: A 10-month gated timeline enforces Phase 0 readiness and automatic Month-3 / Month-6 exit triggers
-- **Core message**: No hour reduction begins until Phase 0 operational redesign passes Gate 0, and six pre-committed stop-loss metrics automatically pause the pilot if client service, output, or staff wellbeing degrades.
-- **Content**: Crisp non-table Swiss-minimal two-zone layout: Top half — 4-stage Phase-Gate Visual Timeline grounded in the 2–3 month preparation norm across UK (2 mo), Portugal (8 sessions / 3 mo), and Nature HB (~8 wks): Phase 0 (M−3 to M0: baseline KPIs, pod pairing, ≥2 workflow changes, client comms → Gate 0 Launch Approval), Phase 1 (M1–M3: staggered 32h/4-day live pilot, weekly SLA/utilisation telemetry → Gate 1 Midpoint Review), Phase 2 (M4–M6: peak-load resilience test, audit for Portugal M3–M6 slip, internal control comparison → Gate 2 Go/Extend/Revert), Phase 3 (M7+: Wave 2 expansion, 9-day fortnight pivot, or 30-day orderly exit). Bottom half — 3×2 Binding Kill-Gate Threshold Cards color-coded Forest-Teal (PROCEED), Ochre (WATCH), Terracotta-Crimson (AUTO-PAUSE) across 6 governance dimensions (Data class: scenario — proposed firm kill criteria anchored to external empirical failure modes): (1) Fee Realisation & Output (≥98% / 95–97.9% / <95% × 2 mos); (2) Client SLA & Escalations (0 misses / 1–2 handoff delays / ≥3 breaches or client complaint); (3) Actual Weekly Hours (≤34h avg / 34.1–36h creep / >36h or >20% working 5th day); (4) Burnout Adverse Tail (<15% worse / 15–20% worse / >22% worse exceeding UK tail); (5) Workflow Redesign Compliance (≥2 active changes / 1 stalling / 0 active risking 38% reversion); (6) Regrettable Attrition & Equity (stable-lower exits / admin drag / unplanned senior exit citing workload inequity). Fact IDs: F002, F011, F012, F043, F045, F048, F063, F071. Data class: scenario.
+- **Audience move**: COO and practice heads worried about client SLA breaches, unbilled overtime, and partner pushback → see each documented failure mode mapped directly to a concrete operational control and clear Wave 1 role-eligibility tier.
+- **Relationships**: Three documented risk mechanisms (`parent`) causally linked (`link`) via directional connectors to three concrete engineering controls, followed by a three-tier role-coverage partition (`membership`) of an illustrative 200-person firm.
+- **Composition**: Upper primary zone structured as three crisp horizontal Risk → Control causal tracks using Office native preset shapes (`chevron` / `rightArrow` bridges + terracotta risk bars on left, steel-blue/forest-teal control panels on right, plus a crisp `diamond` audit-checkpoint marker `morph_gate_diamond` anchoring control verification); lower horizontal zone presents a clean three-tier Wave 1 Role-Coverage Eligibility band (Tier 1 Pilot-Ready / Tier 2 Conditional / Tier 3 Excluded from Wave 1).
+- **Title**: Client coverage, billable-hour friction, and team equity are the primary failure modes to engineer out
+- **Core message**: Every documented failure in professional services traces to three avoidable design flaws — universal closure, hours-only KPIs, and shadow fifth-day work.
+- **Content**:
+  - Track 01 — `Risk: Client & Stakeholder Pushback` (UK consultancy drop-out over non-adopting sector norms [F028]; Belgian sectoral barriers [F037]) → `Control: Staggered A/B Pods & Proactive Client Protocol` (Split each pilot practice 50/50 Mon-off / Fri-off to maintain 100% 5-day responsiveness [F004, F029]; pre-brief key accounts during 2–3 month prep [F048]; enforce shared client-dossier handoff templates).
+  - Track 02 — `Risk: Billable Capacity Ceiling & KPI Blindness` (Fraser of Allander output ceiling [F060–F061]; Portugal 50% struggled to define productivity KPIs [F047]; YLaw/Ross return-day email spikes & HR load [F067]) → `Control: Output-Led Metrics & Dedicated Ops Support` (Lock pre-pilot baseline for realisation rate, on-time deliverable SLA, and client NPS before Day 1 [F048]; institute async handoff logs to curb post-off-day email surges; budget dedicated HR/ops coordination).
+  - Track 03 — `Risk: Intra-Team Equity & Shadow Overtime` (UK consultancy small-team fairness breakdown [F028]; UK actual hours stalled at 34h with 15% working more [F011]; 22% higher burnout [F012]) → `Control: Mandatory Redesign, Overtime Cap & Control Arm` (Require ≥2 structural workflow cuts before launch [F021, F045]; prohibit unlogged fifth-day work; track weekly actual hours and burnout monthly; keep non-pilot practices as an explicit internal control group [F040, F050] with clear rotation eligibility if Gate 2 passes).
+  - Lower Band — Illustrative Wave 1 Role-Coverage Segmentation (200-person firm — `Data class: scenario`):
+    - `Tier 1 · Pilot-Ready (~60–80 staff)`: Project-based advisory & delivery practices with team depth for paired A/B cover.
+    - `Tier 2 · Conditional (~60–80 staff)`: Client-facing account leads & specialist SMEs — eligible only with named A/B buddy sign-off and SLA handoff charter.
+    - `Tier 3 · Excluded from Wave 1 (~40–60 staff)`: Sole-cover statutory/compliance desks, reception, and live IT ops — stay on 5-day baseline as part of control/support ring unless cross-trained.
+- **Motion suggestion**: Risk-verification gate diamond (`morph_gate_diamond`) is a Morph candidate linking P09's control checkpoints into P10's formal Stage-Gate roadmap; the three Risk → Control tracks reveal top-to-bottom.
+- **Fact IDs**: F004, F011, F012, F021, F028, F029, F037, F040, F045, F047, F048, F050, F060, F061, F067
+- **Data class: scenario**: Three-tier 200-person headcount bands (~60–80 / ~60–80 / ~40–60) and A/B buddy governance mechanics are illustrative firm-design parameters, not external trial facts.
 
-#### Slide 11 - Board Decision: Three Ballot-Ready Resolutions
+#### Slide 10 - 6-Month Stage-Gate Pilot Roadmap & Binding Kill Criteria
 
-- **Audience move**: Close the memorandum with concrete, votable Executive Committee resolutions that fund disciplined learning without locking the firm into permanent contractual obligations.
-- **Relationships**: order (Resolutions R1, R2, R3 establishing phased authority plus immediate 30-day governance actions).
-- **Rhythm**: anchor
-- **Title**: Approve three bounded resolutions today to fund preparation without committing to permanence
-- **Core message**: Voting YES on R1–R3 authorizes a low-risk operational experiment with explicit kill switches while formally ruling out premature firm-wide adoption and compressed hours.
-- **Content**: Three structured ballot-ready Executive Committee Resolution blocks (`R1`, `R2`, `R3`) with explicit scope, accountable owner, timing, governance guardrail, and crisp ballot checkboxes (`[ ] APPROVE  [ ] AMEND  [ ] DEFER`): (R1) Authorize Phase 0 Workflow Redesign & Baseline Audit (Months −3 to 0) across ~50–60 Wave 1 staff, mandating ≥2 verified process changes, baseline fee-realisation/SLA telemetry, and signed Efficiency Charter before any schedule shift (Owner: COO & Practice Managing Partners); (R2) Approve Conditional 6-Month Staggered Pilot Charter (Months 1–6) under revocable, non-contractual "gift" terms contingent on passing Gate 0, bound by Month-3 and Month-6 automatic kill criteria and a 30-day unilateral reversion right (Owner: Chief People Officer & General Counsel); (R3) Reject Immediate Firm-Wide Rollout & Compressed-Hours Alternatives, requiring an independent Month-6 Board evaluation comparing Wave 1 pilot pods against internal non-pilot controls before any Wave 2 expansion or contract amendment (Owner: Executive Committee Chair & CFO). Bottom 30-Day Immediate Mobilisation Strip (appoint Pilot Sponsor, confirm 2–3 Wave 1 pods, lock baseline KPI dashboard) and closing governance principle. Fact IDs: F002, F025, F035, F045, F048, F050, F064. Data class: scenario.
+- **Audience move**: CFO and risk-averse partners demanding hard downside protection → gain an auditable 9-month (3m prep + 6m pilot) stage-gate timeline and five measurable red-line kill triggers before committing a penny.
+- **Relationships**: Four sequential execution phases interleaved with two binding decision gates (`order`: Phase 0 → Phase 1 → Gate 1 → Phase 2 → Gate 2), backed by a five-dimension governance scorecard (`membership`) connecting each metric to its empirical failure anchor and red/green thresholds.
+- **Composition**: Upper section displays a crisp horizontal Stage-Gate Process Roadmap built with Office native preset shapes (`pentagon` / `chevron` phase blocks + `diamond` Gate 1 & Gate 2 decision nodes, with `morph_gate_diamond` receiving Morph from P09 and `morph_decision_bar` anchoring Gate 2 for P11); lower section carries Native Semantic Table #3 (`pilot-kill-criteria`, 5 dimensions × 5 columns) with explicit `SCENARIO THRESHOLDS` header note and semantic forest-teal/terracotta threshold formatting.
+- **Title**: Run 2–3 months of workflow redesign before a 6-month staggered pilot governed by hard kill gates
+- **Core message**: Pre-committed Month-3 and Month-6 kill criteria turn an uncertain operating change into a bounded, reversible commercial experiment.
+- **Content**:
+  - Top Stage-Gate Process Flow (9-month total arc):
+    - `Phase 0 (Months -3 to 0) · Prep & Redesign`: 8 structured workshops over 2–3 months (mirrors UK 2m & Portugal 3m prep [F002, F048, F063]); execute ≥2 mandatory workflow changes (meeting caps, async hygiene, focus blocks [F021, F045]); freeze baseline KPIs & internal control cohort [F040, F050].
+    - `Phase 1 (Months 1–3) · Staggered Launch`: Wave 1 practices (~60–80 staff, Scenario) move to 32h staggered Mon/Fri at 100% pay under revocable trial charter [F025]; monthly tracking of hours, realisation, SLA, and burnout.
+    - `Gate 1 (End Month 3) · Mid-Pilot Audit`: Independent internal review against kill triggers; catches early SLA drift and watches for Portugal's Month 3→6 indicator fade [F043]. Decision: Continue / Tune / Halt.
+    - `Phase 2 (Months 4–6) & Gate 2 (Month 6) · Board Verdict`: Difference-in-differences audit vs. internal 5-day control practices. Board votes: Permanent (contract or revocable policy), Extend/Expand, or Revert to 5-day week.
+  - Bottom Table (`pilot-kill-criteria` — **Illustrative Pilot Thresholds (`Data class: scenario`) anchored to empirical failure modes**, 5 rows × 5 columns: `Dimension` | `Primary KPI` | `Empirical Anchor` | `Proceed (Green)` | `Auto-Pause / Kill (Red)`):
+    - `Client Delivery & SLA` | On-time deliverable rate & client NPS delta vs. control | SCDC 2 worse KPIs [F056]; UK consultancy drop-out [F028] | SLA ≥ baseline; zero major client escalations | >5% SLA slippage vs. control or ≥2 formal client complaints
+    - `Commercial Realisation` | Net fee realisation & billable margin vs. control arm | UK/Germany non-sig. financials [F006, F051]; Eiser ceiling [F060] | Margin within ±2% of control arm | >4% realisation or margin erosion vs. control over 2 months
+    - `Actual Hours & Shadow Work` | Median actual weekly hours & % working fifth day | UK stalled at 34h, 15% up [F011]; Portugal 36.5h [F040] | ≤33.5h actual avg; <10% recurring 5th-day work | >35h actual avg or >15% staff logging higher hours
+    - `Burnout & Team Equity` | Burnout score delta & intra-team fairness pulse | UK 22% worse burnout [F012]; Portugal M3→M6 dip [F043] | ≥50% burnout improved; fairness score ≥ baseline | Burnout worsens for >20% or equity gap triggers resignations
+    - `Ops & Cover Cost` | Unplanned temp/overtime spend & HR admin hours | YLaw/Ross HR friction [F067]; Portugal 1 firm +4.5% staff [F047] | Net headcount/cover cost ≤ +1% of cohort payroll | Cover/temp cost > +2.5% of payroll or partner bottleneck
+- **Visualization**: `pilot-kill-criteria` — `table/metric_table` specifying the five-dimension governance scorecard and binding kill thresholds.
+- **Native-ready**: `pilot-kill-criteria=yes`
+- **Motion suggestion**: Gate 1 diamond (`morph_gate_diamond`) receives Morph continuity from P09; Gate 2 Board Verdict bar (`morph_decision_bar`) is a Morph candidate transitioning into P11's Board Resolution header bar.
+- **Fact IDs**: F002, F006, F011, F012, F021, F025, F028, F040, F043, F045, F047, F048, F050, F051, F056, F060, F063, F067
+- **Data class: scenario**: All numerical Green/Red kill thresholds (±2%, >4%, ≤33.5h, >35h, >5% SLA, +1%/+2.5% payroll) and Wave 1 sizing (~60–80 staff) are illustrative recommended governance parameters, not empirical trial statistics.
 
-## Forbidden
+#### Slide 11 - Board Decision Agenda & Immediate Next Steps
 
-- Never print internal F001-F099 fact IDs or source filenames in any slide SVG, table cell, chart label, footnote, or speaker note (user)
-- No raster images; pure Swiss-minimal vector typography, native charts, native tables, and synced phosphor-duotone icons only (user)
-- No drop shadows or glossy gradients; use 0px sharp square corners (user)
-- Never place a rectangular top color strip or rectangular header band on any top-chamfered preset (user)
+- **Audience move**: Committee finishes the memo ready to act → confronts three crisp, low-regret resolutions that authorise preparation and measurement without prematurely committing to permanent adoption.
+- **Relationships**: Three numbered board resolutions (`order` R1 → R2 → R3) mapped to owners, deadlines, and vote boxes (`membership`), anchored by a final provenance-and-audit closure band (`link` back to the 72-fact corpus).
+- **Composition**: Calm, breathing executive resolution page — top decision header bar (`morph_decision_bar` Morph endpoint) leading directly into three generous horizontal resolution rows (`R1`, `R2`, `R3`), each accented by an Office preset tag (`homePlate` / `pentagon`), crisp resolution motion text, empirical justification, accountable owner, target date, and clean `APPROVE / DEFER / REJECT` vote checkboxes; lower evidence provenance & 90-day governance checklist strip anchoring full traceability.
+- **Closing impact**: Binding takeaway — "Vote today on preparation and measurement — never on permanence before internal control-arm evidence exists." Composition is a Reference.
+- **Title**: Three committee resolutions to launch Phase 0 without committing to permanence
+- **Core message**: Even if Gate 1 or Gate 2 halts the pilot, Phase 0 workflow redesign pays permanent productivity dividends across the firm.
+- **Content**:
+  - Resolution R1 — `Authorise 12-Week Phase 0 Workflow Redesign` (Owner: COO & Practice Heads · Target: Weeks 1–12): Mandate ≥2 firm-wide process reforms (meeting caps, protected focus blocks, async handoff norms) and 8 structured prep workshops [F002, F021, F045, F048]. Low-regret upside: raises efficiency even if the pilot never launches. Vote: `[ ] Approve  [ ] Defer  [ ] Reject`.
+  - Resolution R2 — `Select Wave 1 Pilot & Internal Control Cohorts` (Owner: Managing Partner & CFO · Target: Day 30): Nominate 2 staggered-capable practices (~60–80 staff, Scenario) as Wave 1 pilot arm and 2 matched practices as unreduced 5-day control arm; lock baseline realisation, SLA, hours, and burnout metrics before Day 1 [F040, F047, F050]. Vote: `[ ] Approve  [ ] Defer  [ ] Reject`.
+  - Resolution R3 — `Ratify Binding Kill Criteria & Non-Contractual Trial Charter` (Owner: CFO & HR Director · Target: Day 45): Approve Month-3 and Month-6 red-line halt triggers (P10) and issue trial participation explicitly as a revocable 6-month experiment with zero contractual entitlement until post-Month-6 board ratification [F025, F043, F056]. Vote: `[ ] Approve  [ ] Defer  [ ] Reject`.
+  - Bottom Provenance & Audit Closure Strip:
+    - `Evidence Integrity`: Every empirical statistic in this memo traces to 72 verified external facts (`F001–F072`) across 27 sources (`sources/four_day_week_research.facts.json`), retaining all six documented source conflicts (Iceland scope, SCDC audit vs. headline, UK non-significance, sector base skew, nominal vs. actual hours, 2014 replacement-cost vintage).
+    - `Zero Unverified Firm Claims`: All Wave 1 sizing, role tiers, and kill-gate numerical thresholds (P08–P11) are explicitly tagged as illustrative pilot-design scenarios pending internal baseline calibration in Resolution R2.
+- **Motion suggestion**: Top decision header bar (`morph_decision_bar`) receives Morph continuity from P10's Gate 2 verdict bar; the three resolutions reveal cleanly in sequence (`R1` → `R2` → `R3`).
+- **Fact IDs**: F002, F021, F025, F040, F043, F045, F047, F048, F050, F056
+- **Data class: scenario**: Resolutions R1–R3, Day-30/Day-45/Week-12 target dates, and Wave 1 cohort counts (~60–80 staff) are recommended executive-governance actions, not external trial data.
+
+## X. Speaker Notes Requirements
+
+- **Generation**: enabled
+- **Filename**: match each SVG filename under `notes/` (`01_cover.md` through `11_board_decision.md`, split from `notes/total.md`)
+- **Content**: Executive boardroom briefing script grounded strictly in each page's visible SVG evidence and `sources/four_day_week_research.facts.json`; open every slide with its governing conclusion, contextualize headline figures directly beside their methodological caveats, explicitly distinguish empirical evidence from recommended pilot design parameters, and bridge smoothly across the three narrative parts.
+- **Total duration**: 15–18 minutes (executive committee pre-read walk-through and Q&A framing)
+- **Notes style**: Formal, authoritative, candid boardroom-advisor register (`pyramid` voice — conclusion first, concise supporting facts in flowing prose, transparent about limits and trade-offs)
+- **Presentation purpose**: Lay out empirical international and UK evidence on the 100-80-100 four-day week alongside methodological limits, null/negative outcomes, and consultancy failure modes; compare four concrete operating options; and equip the committee to vote on a gated, reversible 6-month pilot

@@ -1,44 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Microsoft YaHei">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Segoe UI, Microsoft YaHei">
   <defs>
-    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="1280" height="720" />
-    </clipPath>
-    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#10131A" stop-opacity="0.9" />
-      <stop offset="16%" stop-color="#10131A" stop-opacity="0.81" />
-      <stop offset="34%" stop-color="#10131A" stop-opacity="0.648" />
-      <stop offset="52%" stop-color="#10131A" stop-opacity="0.432" />
-      <stop offset="70%" stop-color="#10131A" stop-opacity="0.225" />
-      <stop offset="86%" stop-color="#10131A" stop-opacity="0.072" />
-      <stop offset="100%" stop-color="#10131A" stop-opacity="0" />
+    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E1216" stop-opacity="0.94"/>
+      <stop offset="42%" stop-color="#0E1216" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#0E1216" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0E1216" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient x1="0.5" y1="1" x2="0.5" y2="0" id="gradient-2">
-      <stop offset="0%" stop-color="#10131A" stop-opacity="0.82" />
-      <stop offset="16%" stop-color="#10131A" stop-opacity="0.738" />
-      <stop offset="34%" stop-color="#10131A" stop-opacity="0.5904" />
-      <stop offset="52%" stop-color="#10131A" stop-opacity="0.3936" />
-      <stop offset="70%" stop-color="#10131A" stop-opacity="0.205" />
-      <stop offset="86%" stop-color="#10131A" stop-opacity="0.0656" />
-      <stop offset="100%" stop-color="#10131A" stop-opacity="0" />
+    <linearGradient id="coverFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1216" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E1216" stop-opacity="0.85"/>
     </linearGradient>
+    <filter id="laserGlow" x="-5%" y="-400%" width="110%" height="900%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+      <feFlood flood-color="#7CFF4F" flood-opacity="0.7" result="c"/>
+      <feComposite in="c" in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <rect width="1280" height="720" fill="#10131A" />
-  <image href="../images/kipchoge_vienna_fit.jpg" x="0" y="-51.42666667" width="1280" height="855.33333333" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" id="background-1" data-pptx-role="background" />
-  <rect x="0" y="0" width="880" height="720" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
-  <rect x="0" y="560" width="1280" height="160" id="scrim-2" data-pptx-role="decoration" fill="url(#gradient-2)" />
-  <g id="cover-kicker" data-pptx-bounds="64 63 447.33 19.2" fill="#4ADE80">
-    <rect x="64" y="72" width="48" height="4" stroke="none" />
-    <text x="126" y="76.6" font-size="16" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal">1908 — 2019 — 2026 · 体育纪实与运动科学专题</text>
+  <image id="cover-photo" data-pptx-role="background" href="../images/kipchoge_vienna_fit.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="cover-scrim" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#coverScrim)"/>
+  <rect id="cover-floor" data-pptx-role="decoration" x="0" y="480" width="1280" height="240" fill="url(#coverFloor)"/>
+  <g id="cover-kicker" data-pptx-bounds="56 118 620 30">
+    <text x="60" y="140" font-family="Consolas, Microsoft YaHei" font-size="15" letter-spacing="3" fill="#7CFF4F">2019.10.12 · 维也纳 · INEOS 1:59 CHALLENGE</text>
   </g>
-  <g id="cover-title" data-pptx-bounds="62.5 138 484.66 348.34">
-    <text x="64" y="216.2" font-size="92" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">破二</text>
-    <text x="64" y="298.7" font-size="38" font-family="Cambria, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8FAFC">马拉松人类极限的 120 年<tspan x="64" dy="48.64" data-paragraph-soft-break="0" data-paragraph-line-break="1">与维也纳 1:59:40</tspan></text>
-    <line x1="64" y1="384.64" x2="340" y2="384.64" fill="none" stroke="#F43F5E" stroke-width="3" stroke-opacity="1" />
-    <text x="64" y="420.79" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1" data-pptx-reflow-width="520">从 1908 伦敦 2:55:18 到 2019 维也纳 1:59:40.2，<tspan x="64" dy="29.45" data-paragraph-join-space="0">再到 2026 伦敦正式世界纪录 1:59:30——拆解配速激</tspan><tspan x="64" dy="29.45" data-paragraph-join-space="0">光、倒 V 破风、碳板力学与规则边界。</tspan></text>
+  <g id="cover-hero" data-pptx-bounds="50 160 580 152">
+    <text x="56" y="272" font-family="Arial Black, SimHei" font-size="112" fill="#F2F4F5">1:59:40</text>
   </g>
-  <g id="cover-chronograph" data-pptx-bounds="63.5 615.5 667 50.1">
-    <line x1="64" y1="616" x2="730" y2="616" fill="none" stroke="#2A3649" stroke-width="1" stroke-opacity="1" />
-    <text x="64" y="655.8" font-size="28" font-family="Consolas, Microsoft YaHei" text-anchor="start" font-weight="bold" font-style="normal" fill="#4ADE80">1:59:40.2</text>
-    <text x="246" y="652.6" font-size="16" text-anchor="start" font-weight="normal" font-style="normal" fill="#94A3B8">2019.10.12 · 奥地利维也纳 · 42.195 km · 均速 2:50/km</text>
+  <g id="cover-laser" data-pptx-bounds="0 314 1280 16">
+    <rect x="0" y="320" width="1280" height="3" fill="#7CFF4F" filter="url(#laserGlow)"/>
+  </g>
+  <g id="cover-title" data-pptx-bounds="56 334 640 162">
+    <text x="60" y="394" font-family="Arial Black, SimHei" font-size="52" fill="#F2F4F5">人类跑进两小时的那一天</text>
+    <text x="60" y="446" font-size="22" fill="#C9D3DB">配速、兔子阵型、跑鞋、补给、赛道与天气
+      <tspan x="60" dy="34">——每一秒是从哪里省出来的，又为什么不算世界纪录</tspan></text>
+  </g>
+  <g id="cover-meta" data-pptx-bounds="56 628 720 40">
+    <text x="60" y="654" font-family="Consolas, Microsoft YaHei" font-size="15" letter-spacing="2" fill="#9AA7B2">跑步社团分享 · 科学拆解篇</text>
+  </g>
+  <g id="cover-credit" data-pptx-bounds="780 680 480 30">
+    <text x="1250" y="700" font-size="13" text-anchor="end" fill="#9AA7B2">照片 © Triathlet 79 / Wikimedia Commons / CC BY-SA 4.0</text>
   </g>
 </svg>

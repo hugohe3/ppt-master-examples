@@ -1,53 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" lang="en-US" data-pptx-page-role="cover" font-family="Calibri">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" width="1024" height="768"
+     font-family="Segoe UI, Arial, sans-serif" font-size="22"
+     data-pptx-page-role="cover">
   <defs>
-    <filter id="shadow-1">
-      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000000" flood-opacity="0.16" />
+    <filter id="paperShadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0B1626" flood-opacity="0.28"/>
     </filter>
-    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#152238" stop-opacity="0.78" />
-      <stop offset="58%" stop-color="#152238" stop-opacity="0.42" />
-      <stop offset="100%" stop-color="#152238" stop-opacity="0" />
+    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#0F1F35" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#152944" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#152944" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient x1="0.5" y1="0" x2="0.5" y2="1" id="gradient-2">
-      <stop offset="0%" stop-color="#152238" stop-opacity="0" />
-      <stop offset="55%" stop-color="#152238" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#152238" stop-opacity="0.76" />
+    <linearGradient id="amberRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5A23C"/>
+      <stop offset="100%" stop-color="#C97A16" stop-opacity="0.25"/>
     </linearGradient>
   </defs>
-  <rect width="1024" height="768" fill="#152238" />
-  <image href="../images/cover_sleep_night.jpg" x="0" y="0" width="1024" height="768" preserveAspectRatio="xMidYMid slice" id="background-1" data-pptx-role="background" />
-  <g id="p01_scrims" data-pptx-bounds="0 0 1024 768" stroke="none">
-    <rect x="0" y="0" width="680" height="768" fill="url(#gradient-1)" />
-    <rect x="0" y="560" width="1024" height="208" fill="url(#gradient-2)" />
+
+  <!-- Full-bleed tactile paper-cut night-to-dawn cover backdrop -->
+  <image id="cover-bg-image" data-pptx-role="background"
+         href="../images/cover_sleep_night.jpg"
+         x="0" y="0" width="1024" height="768" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="cover-scrim" data-pptx-role="decoration"
+        x="0" y="0" width="1024" height="768" fill="url(#coverScrim)"/>
+
+  <!-- Top kicker pill -->
+  <g id="cover-kicker" data-pptx-bounds="60 64 316 38">
+    <rect x="60" y="64" width="316" height="36" rx="18" fill="#1F3A5F" fill-opacity="0.88" stroke="#E5A23C" stroke-width="1.5"/>
+    <use data-icon="phosphor-duotone/moon-stars" x="74" y="70" width="24" height="24" fill="#F4C77A"/>
+    <text x="108" y="88" font-size="15" font-weight="700" letter-spacing="1.4" fill="#FAF7F0">PUBLIC SCIENCE EXPLAINER</text>
   </g>
-  <g id="p01_eyebrow" data-pptx-bounds="48 88 265.64 22">
-    <use data-icon="phosphor-duotone/moon-stars" x="48" y="88" size="22" fill="#E3A84B" stroke-width="2" />
-    <text x="78" y="101.6" font-size="16" text-anchor="start" letter-spacing="1.2" font-weight="bold" font-style="normal" fill="#E3A84B">PUBLIC SCIENCE EXPLAINER</text>
+
+  <!-- Main cover title and subtitle -->
+  <g id="cover-title-block" data-pptx-bounds="60 132 612 246">
+    <text x="60" y="202" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="56" font-weight="700" fill="#FAF7F0">Why Do We Sleep?</text>
+    <rect x="60" y="232" width="220" height="4" rx="2" fill="url(#amberRule)"/>
+    <text x="60" y="276" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="26" fill="#EDE6D6">
+      <tspan x="60" dy="0">Spending roughly a third of life in the dark —</tspan>
+      <tspan x="60" dy="38">what biology is really doing overnight</tspan>
+    </text>
   </g>
-  <g id="p01_title_block" data-pptx-bounds="46.5 136 513.26 178.38">
-    <text x="48" y="187" font-size="60" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8F5EE">Why Do We Sleep?</text>
-    <text x="48" y="244.4" font-size="24" text-anchor="start" font-weight="normal" font-style="normal" fill="#C7D2E0">Spending roughly a third of life in the dark —<tspan x="48" dy="34.08" data-paragraph-soft-break="0" data-paragraph-line-break="1">what biology is really doing overnight.</tspan></text>
-    <line x1="48" y1="312.88" x2="216" y2="312.88" fill="none" stroke="#E3A84B" stroke-linecap="round" stroke-width="3" stroke-opacity="1" />
+
+  <!-- Binding Cover Hook: arithmetic anchor on tactile snipped-corner paper slip -->
+  <g id="cover-arithmetic-hook" data-pptx-bounds="60 404 492 126">
+    <g id="p01-hook-card-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="60 404 492 126" fill="#152944" stroke="#C97A16" fill-opacity="0.92" stroke-width="2" filter="url(#paperShadow)">
+<path d="M 60 404 L 531 404 L 552 425 L 552 530 L 60 530 Z"/>
+</g>
+    <use data-icon="phosphor-duotone/clock" x="82" y="424" width="32" height="32" fill="#F4C77A"/>
+    <text x="126" y="446" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#FAF7F0">7–9 hrs of every 24 ≈ 1/3 of life</text>
+    <text x="82" y="476" font-size="16" fill="#D5DEE8">
+      <tspan x="82" dy="0">Simple arithmetic from adult sleep guidance (NHLBI/NIH) —</tspan>
+      <tspan x="82" dy="22">yet the brain stays actively organized all night long.</tspan>
+    </text>
   </g>
-  <g id="p01_scale_anchor" data-pptx-bounds="47.4 383.4 577.2 103.2">
-    <rect x="48" y="384" width="576" height="102" rx="14" fill="#1F3352" fill-opacity="0.88" stroke="#E3A84B" stroke-width="1.2" filter="url(#shadow-1)" />
-    <use data-icon="phosphor-duotone/clock" x="70" y="412" size="26" fill="#E3A84B" stroke-width="2" />
-    <text x="108" y="425.8" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#1A1917"><tspan x="108" dy="0"><tspan font-size="28" font-weight="bold" fill="#E3A84B">7–9 hrs</tspan><tspan fill="#C7D2E0"> of every 24 ≈ </tspan><tspan font-size="28" font-weight="bold" fill="#F8F5EE">1/3 of life</tspan></tspan></text>
-    <text x="108" y="459.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#C7D2E0">NHLBI adult guideline — active brain work, not idle rest.</text>
-  </g>
-  <g id="p01_roadmap" data-pptx-bounds="47.6 645.6 928.8 37">
-    <line x1="48" y1="646" x2="976" y2="646" fill="none" stroke="#C7D2E0" stroke-width="0.8" stroke-opacity="0.35" />
-    <circle cx="56" cy="672" r="5" fill="#6BC2D4" stroke="none" />
-    <text x="70" y="676.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8F5EE">1 · Two Clocks</text>
-    <circle cx="288" cy="672" r="5" fill="#EA8A63" stroke="none" />
-    <text x="302" y="676.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8F5EE">2 · Night Cycles</text>
-    <circle cx="520" cy="672" r="5" fill="#E3A84B" stroke="none" />
-    <text x="534" y="676.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8F5EE">3 · Open Debate</text>
-    <circle cx="752" cy="672" r="5" fill="#78C2A2" stroke="none" />
-    <text x="766" y="676.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#F8F5EE">4 · Stakes &amp; Myths</text>
-  </g>
-  <g id="p01_footer" data-pptx-role="footer" data-pptx-bounds="48 716 928 15.6" font-size="13" font-style="normal">
-    <text x="48" y="727.05" text-anchor="start" font-weight="normal" fill="#C7D2E0">Grounded in NHLBI (NIH) · AASM &amp; SRS · CDC · NIGMS · StatPearls · Peer-Reviewed Neuroscience</text>
-    <text x="976" y="727.05" text-anchor="end" font-weight="bold" fill="#E3A84B">01 / 15</text>
+
+  <!-- Four-beat talk roadmap strip -->
+  <g id="cover-roadmap" data-pptx-bounds="60 564 720 94">
+    <rect x="60" y="564" width="146" height="44" rx="8" fill="#1F3A5F" fill-opacity="0.86" stroke="#4D6F9A" stroke-width="1"/>
+    <text x="133" y="592" font-size="15" font-weight="700" fill="#FAF7F0" text-anchor="middle">1 · Two Engines</text>
+
+    <rect x="218" y="564" width="150" height="44" rx="8" fill="#2A7B6F" fill-opacity="0.88" stroke="#5FB3A5" stroke-width="1"/>
+    <text x="293" y="592" font-size="15" font-weight="700" fill="#FAF7F0" text-anchor="middle">2 · Night Cycles</text>
+
+    <rect x="380" y="564" width="144" height="44" rx="8" fill="#C97A16" fill-opacity="0.90" stroke="#F4C77A" stroke-width="1"/>
+    <text x="452" y="592" font-size="15" font-weight="700" fill="#FAF7F0" text-anchor="middle">3 · Open Debate</text>
+
+    <rect x="536" y="564" width="148" height="44" rx="8" fill="#C84B31" fill-opacity="0.90" stroke="#F29E8B" stroke-width="1"/>
+    <text x="610" y="592" font-size="15" font-weight="700" fill="#FAF7F0" text-anchor="middle">4 · Stakes &amp; Myths</text>
+
+    <text x="60" y="642" font-size="14" fill="#D5DEE8">Grounded in NIH/NHLBI · AASM/SRS · CDC · NIGMS · NHTSA · StatPearls · Peer-Reviewed Trials</text>
   </g>
 </svg>

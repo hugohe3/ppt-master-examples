@@ -7,61 +7,90 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: Automotive executives, industry analysts, international strategy teams, and bilingual stakeholders tracking China's 2025 NEV export surge and 2026 overseas localization shift
-- objective: Inform with verified dual-calibre public data (CAAM Primary vs. CPCA Parallel kept strictly separate), explain the structural shift from pure CBU exports to overseas plants and charging networks, and align stakeholders on EU/US tariff walls, MIP negotiation status, and 2026–2030 watchpoints / Accurately distinguish CAAM (261.5 万辆) vs. CPCA (343 万辆) calibres without conflation, grasp why overseas manufacturing and grid networks now drive growth, and monitor the three concrete 2026 watchpoints
-- core_message: China's 2025 NEV exports doubled to 261.5 万辆 (CAAM), accounting for 100% of total auto export growth — the next competitive stage is local production capacity, charging/service networks, and tariff-rule adaptation
+- audience: 一半中国同事(产业研究、销售与战略)、一半海外合作伙伴(经销商与合资方),双方熟悉行业但对中国统计口径与政策细节掌握不同
+- objective: 用口径明确的公开数据讲清 2025 年出海规模与结构,解释关税与本地化的因果,使中外双方能用同一套数字描述格局并对 2026 年增量重心转向海外生产形成共识
+- core_message: 2025 年中国新能源汽车出口翻倍至 261.5 万辆(中汽协口径),增长方式已从卖整车转向在当地造车与建网络,2026 年增量要靠海外产能与价格承诺机制
 - consumption_mode: balanced
 
-## project
-- outline_mode: planned
-- page_count: 15
-
 ## mode
-- mode: pyramid
+- mode: custom
+- mode_references: briefing, pyramid
+- mode_behavior: 每个部分的首页先给一句可引用的判断句,部分内各页按等权可扫读方式铺事实与口径,标题写判断不写话题词,结尾把四个部分的判断收束为双方可共同使用的议题与公开出处。
 
 ## visual_style
 - visual_style: custom
-- visual_style_behavior: Bilingual Industry Gazette (`2025 行业公报 · INDUSTRY GAZETTE`) synthesizing data-journalism precision with editorial publication hierarchy — warm newsprint ivory canvas, crisp white data plates, authoritative maritime navy ink, EV emerald-teal primary data emphasis, trade-shift vermilion/amber alert accents, thin editorial hairline dividers, crisp bilingual typographic pairing, and persistent bottom calibre attribution on every content slide.
-- visual_style_references: data-journalism, editorial
+- visual_style_references: data-journalism, swiss-minimal, editorial
+- visual_style_behavior: 12 栏硬栅格与清晰留白承载同页双语,中文主行在上、英文副行在下并以更小字号与石板灰次级文字色紧贴中文行下缘;多栏证据密度、原生图表/表格、微型图注与常驻来源条来自数据新闻版面,中文衬线标题与拉丁衬线副标题构成层级互文,普通容器圆角为零、全卷零阴影,以栅格、细规则线与精准克制的 Office 原生几何轮廓承载层级与关系。
 
 ## colors
-- bg: #FAF8F4
-- secondary_bg: #FFFFFF
-- primary: #152C47
-- accent: #0F766E
-- secondary_accent: #C84B24
-- text: #1E293B
-- secondary_text: #475569
-- divider: #CBD5E1
+- background: #FFFFFF
+- secondary_bg: #F2F4F7
+- primary: #0E3A66
+- accent: #D4541E
+- secondary_accent: #2E7D8F
+- body_text: #1B2430
+- secondary_text: #5C6673
+- divider: #D8DEE6
+- surface: #FAFBFC
+- grid: #E8ECF1
+- positive: #2E7D32
+- negative: #C62828
+- warning: #F57C00
+- image_rendering: custom
+- image_rendering_references: editorial, minimalist-swiss
+- image_rendering_behavior: 扁平矢量编辑插画,等宽 1.5px 深蓝轮廓与纯平色块,深度靠体块重叠而非渐变,哑光纸面质感,情绪安静可引用,不含任何品牌标识与文字。
 
 ## typography
-- title_family: Cambria, Microsoft YaHei
-- body_family: Arial, Microsoft YaHei
-- body: 20
-- title: 36
-- subtitle: 22
-- annotation: 16
-- font_family: Arial, Microsoft YaHei
+- font_family: Microsoft YaHei
+- title_family: SimSun
+- body_family: Microsoft YaHei
+- en_title_family: Cambria
+- en_body_family: Cambria
+- display_family: SimSun
+- kpi_family: Cambria
+- body: 22
+- title: 40
+- subtitle: 28
+- lead: 26
+- annotation: 17
+- footnote: 14
+- display: 64
+- kpi: 48
+- en_title: 24
+- en_body: 18
+
+## icons
+- library: chunk-filled
+- inventory: icons/chunk-filled/ship.svg, icons/chunk-filled/factory.svg, icons/chunk-filled/truck.svg, icons/chunk-filled/plug.svg, icons/chunk-filled/globe.svg, icons/chunk-filled/map-pin.svg, icons/chunk-filled/chart-bar.svg, icons/chunk-filled/chart-line.svg, icons/chunk-filled/table.svg, icons/chunk-filled/percent.svg, icons/chunk-filled/shield-check.svg, icons/chunk-filled/circle-exclamation.svg, icons/chunk-filled/circle-checkmark.svg, icons/chunk-filled/calendar.svg, icons/chunk-filled/coin.svg, icons/chunk-filled/building.svg, icons/chunk-filled/target.svg, icons/chunk-filled/arrow-trend-up.svg, icons/chunk-filled/link.svg, icons/chunk-filled/arrow-up-right-from-square.svg
 
 ## images
-- image_01: images/cover_port_roro.jpg | source=user | crop=no-crop
-- image_02: images/local_plant.jpg | source=user | crop=no-crop
-- image_03: images/charging_array.jpg | source=user | crop=no-crop
+- p01: images/cover_port_roro.jpg | source=ai | crop=adaptive
+- p09: images/local_plant.jpg | source=ai | crop=adaptive
+- p11: images/charging_array.jpg | source=ai | crop=adaptive
+
+## page_visualizations
+- P04: chart/donut_chart
+- P05: chart/column_chart
+- P06: table/comparison_matrix
+- P07: chart/horizontal_bar_chart
+- P08: table/metric_table
+- P10: table/record_table
+- P12: chart/horizontal_bar_chart
 
 ## page_rhythm
 - P01: anchor
 - P02: anchor
-- P03: dense
-- P04: breathing
-- P05: breathing
+- P03: breathing
+- P04: dense
+- P05: dense
 - P06: dense
-- P07: breathing
+- P07: dense
 - P08: dense
 - P09: breathing
 - P10: dense
 - P11: dense
 - P12: dense
-- P13: dense
+- P13: breathing
 - P14: dense
 - P15: anchor
 
@@ -71,7 +100,4 @@
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- No AI-generated images (user)
-- Never merge or average CAAM and CPCA export calibres (user)
-- Never use missing-glyph arrow characters such as ↗ or ↙; use → or vector icons (user)
-- Never leak internal meta-IDs such as F001 or F0xx onto visible slides (user)
+- 不要用真实品牌 logo (user)

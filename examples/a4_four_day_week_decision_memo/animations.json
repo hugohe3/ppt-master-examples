@@ -3,229 +3,334 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.45
+      "duration": 0.35
     },
     "animation": {
-      "effect": "entrance_fade",
-      "duration": 0.45,
-      "trigger": "with-previous"
+      "effect": "none",
+      "trigger": "after-previous",
+      "duration": 0.35,
+      "stagger": 0.12
     }
   },
   "slides": {
     "01_cover": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.45
-      },
       "groups": {
-        "cover-masthead": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "cover-hero-thesis": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.45, "trigger": "with-previous" },
-        "cover-verdict-anchor": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.5, "trigger": "with-previous" },
-        "cover-consultancy-tension": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45, "trigger": "with-previous" },
-        "cover-metadata-grid": { "effect": "entrance_fade", "order": 5, "delay": 0.75, "duration": 0.45, "trigger": "with-previous" },
-        "cover-roadmap-part1": { "effect": "entrance_fade", "order": 6, "delay": 0.9, "duration": 0.4, "trigger": "with-previous" },
-        "cover-roadmap-part2": { "effect": "entrance_fade", "order": 7, "delay": 1.05, "duration": 0.4, "trigger": "with-previous" },
-        "cover-roadmap-part3": { "effect": "entrance_fade", "order": 8, "delay": 1.2, "duration": 0.4, "trigger": "with-previous" }
+        "cover-hook": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 1,
+          "duration": 0.45,
+          "delay": 0.15
+        },
+        "cover-roadmap": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.1
+        }
       }
     },
-    "02_exec_summary": {
+    "02_executive_summary": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 0.8
+        "duration": 0.7
       },
       "morph": {
         "from": "01_cover",
         "pairs": {
-          "verdict-anchor": {
-            "from": "cover-verdict-anchor",
-            "to": "exec-verdict-banner"
+          "decision-spine": {
+            "from": "morph-spine-p01",
+            "to": "morph-spine-p02"
           }
         }
       },
       "groups": {
-        "p02-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p02-pillars-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.35, "trigger": "with-previous" },
-        "pillar-uk-anchor": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.45, "trigger": "with-previous" },
-        "p02-pillar-scale": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45, "trigger": "with-previous" },
-        "p02-pillar-redesign": { "effect": "entrance_fade", "order": 5, "delay": 0.75, "duration": 0.45, "trigger": "with-previous" },
-        "p02-honesty-boundary": { "effect": "entrance_fade", "order": 6, "delay": 0.95, "duration": 0.45, "trigger": "with-previous" }
+        "p02-decision-triad": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p02-pillar-1": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p02-pillar-2": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p02-pillar-3": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.35,
+          "delay": 0.1
+        }
       }
     },
-    "03_uk_anchor": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "02_exec_summary",
-        "pairs": {
-          "uk-evidence-thread": {
-            "from": "pillar-uk-anchor",
-            "to": "uk-caveat-rail"
-          }
-        }
-      },
+    "03_uk_anchor_evidence": {
       "groups": {
-        "p03-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p03-study-bar": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.35, "trigger": "with-previous" },
-        "p03-uk-pilot-outcomes": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.5, "trigger": "with-previous" },
-        "p03-chart-note": { "effect": "entrance_fade", "order": 4, "delay": 0.5, "duration": 0.35, "trigger": "with-previous" },
-        "uk-hours-box": { "effect": "entrance_fade", "order": 5, "delay": 0.65, "duration": 0.45, "trigger": "with-previous" },
-        "p03-followon-box": { "effect": "entrance_fade", "order": 6, "delay": 0.85, "duration": 0.45, "trigger": "with-previous" }
+        "p03-governance-rail": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p03-headline-vs-caveat": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "down" },
+          "order": 2,
+          "duration": 0.45,
+          "delay": 0.15
+        }
       }
     },
     "04_wellbeing_retention": {
+      "groups": {
+        "p04-worsening-band": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 1,
+          "duration": 0.4,
+          "delay": 0.1
+        },
+        "p04-peer-review": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p04-retention-economics": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.35,
+          "delay": 0.1
+        }
+      }
+    },
+    "05_international_ledger": {
+      "groups": {
+        "p05-trap-iceland": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p05-trap-belgium": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.1
+        }
+      }
+    },
+    "06_critical_counter_evidence": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 0.8
+        "duration": 0.7
       },
       "morph": {
-        "from": "03_uk_anchor",
+        "from": "05_international_ledger",
         "pairs": {
-          "hours-to-burnout": {
-            "from": "uk-hours-box",
-            "to": "wellbeing-adverse-box"
+          "portugal-spotlight": {
+            "from": "morph-portugal-p05",
+            "to": "morph-portugal-p06"
           }
         }
       },
       "groups": {
-        "p04-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p04-uk-wellbeing-outcomes": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5, "trigger": "with-previous" },
-        "p04-chart-caption": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.35, "trigger": "with-previous" },
-        "p04-peer-reviewed": { "effect": "entrance_fade", "order": 4, "delay": 0.65, "duration": 0.45, "trigger": "with-previous" },
-        "p04-retention-valuation": { "effect": "entrance_fade", "order": 5, "delay": 0.85, "duration": 0.45, "trigger": "with-previous" }
+        "p06-portugal-caveats": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p06-germany-audit": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p06-scdc-audit": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p06-economic-ceiling": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.35,
+          "delay": 0.1
+        }
       }
     },
-    "05_european_ledger": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.45
-      },
+    "07_sector_execution_levers": {
       "groups": {
-        "p05-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p05-european-ledger": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5, "trigger": "with-previous" },
-        "ledger-trap-strip": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.45, "trigger": "with-previous" }
+        "p07-redesign-insight": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p07-sector-cases": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.4,
+          "delay": 0.15
+        },
+        "p07-workflow-levers": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.45,
+          "delay": 0.1
+        }
       }
     },
-    "06_counter_evidence": {
+    "08_option_evaluation_matrix": {
+      "groups": {
+        "p08-empirical-grounding": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p08-staggered-logic": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.1
+        }
+      }
+    },
+    "09_risk_coverage_assessment": {
+      "groups": {
+        "p09-track-1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 1,
+          "duration": 0.4,
+          "delay": 0.1
+        },
+        "p09-track-2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.4,
+          "delay": 0.1
+        },
+        "p09-track-3": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.4,
+          "delay": 0.1
+        },
+        "p09-coverage-tiers": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.35,
+          "delay": 0.1
+        }
+      }
+    },
+    "10_pilot_roadmap_kill_criteria": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 0.8
+        "duration": 0.7
       },
       "morph": {
-        "from": "05_european_ledger",
+        "from": "09_risk_coverage_assessment",
         "pairs": {
-          "methodological-guard": {
-            "from": "ledger-trap-strip",
-            "to": "counter-method-strip"
+          "kill-gate-marker": {
+            "from": "morph-gate-p09",
+            "to": "morph-gate-p10"
           }
         }
       },
       "groups": {
-        "p06-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p06-portugal-controlled-shifts": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5, "trigger": "with-previous" },
-        "p06-chart-caption": { "effect": "entrance_fade", "order": 3, "delay": 0.4, "duration": 0.35, "trigger": "with-previous" },
-        "p06-germany-audit": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45, "trigger": "with-previous" },
-        "p06-scambs-audit": { "effect": "entrance_fade", "order": 5, "delay": 0.75, "duration": 0.45, "trigger": "with-previous" },
-        "p06-macro-ceiling": { "effect": "entrance_fade", "order": 6, "delay": 0.95, "duration": 0.45, "trigger": "with-previous" }
+        "p10-step-phase0": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.1
+        },
+        "p10-step-phase1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.08
+        },
+        "p10-step-phase2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "order": 3,
+          "duration": 0.35,
+          "delay": 0.08
+        },
+        "p10-step-gate2": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.3,
+          "delay": 0.08
+        },
+        "p10-phase-details": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "duration": 0.35,
+          "delay": 0.1
+        }
       }
     },
-    "07_sector_levers": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.5
-      },
-      "groups": {
-        "p07-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p07-reversion-redesign-levers": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5, "trigger": "with-previous" },
-        "p07-chart-caption": { "effect": "entrance_fade", "order": 3, "delay": 0.4, "duration": 0.35, "trigger": "with-previous" },
-        "p07-redesign-levers": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45, "trigger": "with-previous" },
-        "p07-precedents-hdr": { "effect": "entrance_fade", "order": 5, "delay": 0.7, "duration": 0.35, "trigger": "with-previous" },
-        "p07-awin": { "effect": "entrance_fade", "order": 6, "delay": 0.85, "duration": 0.4, "trigger": "with-previous" },
-        "p07-atom": { "effect": "entrance_fade", "order": 7, "delay": 0.95, "duration": 0.4, "trigger": "with-previous" },
-        "p07-lawfirms": { "effect": "entrance_fade", "order": 8, "delay": 1.1, "duration": 0.4, "trigger": "with-previous" },
-        "p07-consultancy-stop": { "effect": "entrance_fade", "order": 9, "delay": 1.2, "duration": 0.4, "trigger": "with-previous" },
-        "p07-uk-context": { "effect": "entrance_fade", "order": 10, "delay": 1.35, "duration": 0.4, "trigger": "with-previous" }
-      }
-    },
-    "08_option_matrix": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.45
-      },
-      "groups": {
-        "p08-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p08-option-matrix": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5, "trigger": "with-previous" },
-        "p08-logic-statusquo": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.4, "trigger": "with-previous" },
-        "p08-logic-reject": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.4, "trigger": "with-previous" },
-        "p08-logic-winner": { "effect": "entrance_fade", "order": 5, "delay": 0.9, "duration": 0.45, "trigger": "with-previous" }
-      }
-    },
-    "09_risk_coverage": {
-      "transition": {
-        "effect": "fade",
-        "duration": 0.5
-      },
-      "groups": {
-        "p09-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "p09-pod-coverage": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5, "trigger": "with-previous" },
-        "p09-eligibility-tiers": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.5, "trigger": "with-previous" },
-        "safeguard-charter-bar": { "effect": "entrance_fade", "order": 4, "delay": 0.8, "duration": 0.45, "trigger": "with-previous" }
-      }
-    },
-    "10_roadmap_kill_gates": {
+    "11_board_decision": {
       "transition": {
         "effect": "morph",
         "effect_options": { "morph_by": "object" },
-        "duration": 0.8
+        "duration": 0.7
       },
       "morph": {
-        "from": "09_risk_coverage",
+        "from": "10_pilot_roadmap_kill_criteria",
         "pairs": {
-          "governance-bridge": {
-            "from": "safeguard-charter-bar",
-            "to": "roadmap-gate-legend"
+          "board-decision-bar": {
+            "from": "morph-decision-p10",
+            "to": "morph-decision-p11"
           }
         }
       },
       "groups": {
-        "p10-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35, "trigger": "with-previous" },
-        "kill-criteria-summary": { "effect": "entrance_fade", "order": 2, "delay": 0.25, "duration": 0.45, "trigger": "with-previous" },
-        "p10-kill-header": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.35, "trigger": "with-previous" },
-        "p10-kg-realisation": { "effect": "entrance_fade", "order": 4, "delay": 0.6, "duration": 0.4, "trigger": "with-previous" },
-        "p10-kg-sla": { "effect": "entrance_fade", "order": 5, "delay": 0.75, "duration": 0.4, "trigger": "with-previous" },
-        "p10-kg-hours": { "effect": "entrance_fade", "order": 6, "delay": 0.9, "duration": 0.4, "trigger": "with-previous" },
-        "p10-kg-burnout": { "effect": "entrance_fade", "order": 7, "delay": 1.05, "duration": 0.4, "trigger": "with-previous" },
-        "p10-kg-redesign": { "effect": "entrance_fade", "order": 8, "delay": 1.2, "duration": 0.4, "trigger": "with-previous" },
-        "p10-kg-attrition": { "effect": "entrance_fade", "order": 9, "delay": 1.35, "duration": 0.4, "trigger": "with-previous" }
-      }
-    },
-    "11_board_resolutions": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.8
-      },
-      "morph": {
-        "from": "10_roadmap_kill_gates",
-        "pairs": {
-          "decision-handoff": {
-            "from": "kill-criteria-summary",
-            "to": "resolutions-ballot-header"
-          }
+        "p11-resolution-1": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.35,
+          "delay": 0.12
+        },
+        "p11-resolution-2": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.35,
+          "delay": 0.12
+        },
+        "p11-resolution-3": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.35,
+          "delay": 0.12
+        },
+        "p11-provenance-closure": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.35,
+          "delay": 0.1
         }
-      },
-      "groups": {
-        "p11-ballot-frame": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.4, "trigger": "with-previous" },
-        "p11-res-r1": { "effect": "entrance_fade", "order": 2, "delay": 0.35, "duration": 0.45, "trigger": "with-previous" },
-        "p11-res-r2": { "effect": "entrance_fade", "order": 3, "delay": 0.6, "duration": 0.45, "trigger": "with-previous" },
-        "p11-res-r3": { "effect": "entrance_fade", "order": 4, "delay": 0.85, "duration": 0.45, "trigger": "with-previous" },
-        "p11-mobilisation": { "effect": "entrance_fade", "order": 5, "delay": 1.1, "duration": 0.45, "trigger": "with-previous" },
-        "p11-closing-seal": { "effect": "entrance_fade", "order": 6, "delay": 1.3, "duration": 0.45, "trigger": "with-previous" }
       }
     }
   }
