@@ -3,208 +3,123 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4
+      "duration": 0.4,
+      "sound": null
     },
     "animation": {
       "effect": "none",
-      "trigger": "after-previous",
-      "duration": 0.35,
-      "stagger": 0.12
+      "duration": 0.45,
+      "stagger": 0.2,
+      "trigger": "after-previous"
     }
   },
   "slides": {
     "01_cover": {
       "groups": {
-        "cover-hero-kit": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.45
-        },
-        "cover-preview-strip": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.35
-        }
+        "p01-eyebrow": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p01-title-block": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.0 },
+        "p01-hero-visual": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 3, "delay": 0.25, "duration": 0.55 },
+        "p01-pillar-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.55 },
+        "p01-pillar-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.7 },
+        "p01-pillar-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 0.85 },
+        "p01-pillar-4": { "effect": "entrance_fade", "trigger": "with-previous", "order": 7, "delay": 1.0 },
+        "p01-compliance": { "effect": "entrance_fade", "trigger": "with-previous", "order": 8, "delay": 1.2 }
       }
     },
-    "03_bandage_antiseptic": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.75
-      },
-      "morph": {
-        "from": "02_four_categories",
-        "pairs": {
-          "bandage-illus": {
-            "from": "p02-bandage-illus",
-            "to": "p03-bandage-illus"
-          },
-          "antiseptic-illus": {
-            "from": "p02-antiseptic-illus",
-            "to": "p03-antiseptic-illus"
-          }
-        }
-      },
+    "02_four_pillars": {
       "groups": {
-        "p03-controversy": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.35
-        },
-        "p03-antiseptic-redline": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.35
-        }
+        "p02-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p02-module-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.25 },
+        "p02-module-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.45 },
+        "p02-module-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.65 },
+        "p02-module-4": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.85 },
+        "p02-official-compare": { "effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 1.1 }
       }
     },
-    "04_medicine_tools": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.7
-      },
-      "morph": {
-        "from": "03_bandage_antiseptic",
-        "pairs": {
-          "category-focus-pill": {
-            "from": "p03-category-focus",
-            "to": "p04-category-focus"
-          }
-        }
-      },
+    "03_list_wound_care": {
       "groups": {
-        "p04-family-elder": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.35
-        },
-        "p04-family-child": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "trigger": "with-previous",
-          "duration": 0.35
-        }
+        "p03-sec01-bandage": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p03-caution-powder": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.3 },
+        "p03-sec02-antiseptic": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.6 },
+        "p03-redline-alcohol": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.9 }
+      }
+    },
+    "04_list_meds_tools": {
+      "groups": {
+        "p04-sec03-medicine": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p04-family-elder": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.3 },
+        "p04-family-child": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.45 },
+        "p04-sec04-tools": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.75 },
+        "p04-advanced-memo": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 1.05 }
       }
     },
     "05_clear_out": {
       "groups": {
-        "p05-clear-01": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.3
-        },
-        "p05-clear-02": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.3
-        },
-        "p05-clear-03": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.3
-        },
-        "p05-disposal-memo": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 4,
-          "duration": 0.4
-        }
+        "p05-hero-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p05-evict-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.25 },
+        "p05-evict-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.5 },
+        "p05-evict-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.75 },
+        "p05-disposal": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 1.05 }
       }
     },
-    "06_where_and_when": {
+    "06_storage_review": {
       "groups": {
-        "p06-five-steps": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "order": 1,
-          "duration": 0.55
-        }
+        "p06-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p06-storage-good": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.2 },
+        "p06-forbidden-title": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.45 },
+        "p06-forbid-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.55 },
+        "p06-forbid-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.7 },
+        "p06-forbid-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 0.85 },
+        "p06-cadence-banner": { "effect": "entrance_fade", "trigger": "with-previous", "order": 7, "delay": 1.1 },
+        "p06-steps-heading": { "effect": "entrance_fade", "trigger": "with-previous", "order": 8, "delay": 1.3 },
+        "p06-step-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 9, "delay": 1.4 },
+        "p06-step-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 10, "delay": 1.55 },
+        "p06-step-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 11, "delay": 1.7 },
+        "p06-step-4": { "effect": "entrance_fade", "trigger": "with-previous", "order": 12, "delay": 1.85 },
+        "p06-step-5": { "effect": "entrance_fade", "trigger": "with-previous", "order": 13, "delay": 2.0 }
       }
     },
     "07_shelf_life_chart": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.75
-      },
-      "morph": {
-        "from": "06_where_and_when",
-        "pairs": {
-          "cadence-badge": {
-            "from": "p06-cadence-badge",
-            "to": "p07-cadence-badge"
-          }
-        }
-      },
       "groups": {
-        "p07-replace-early": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        }
+        "p07-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p07-chart-card-shell": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.25 },
+        "shelf-life-bar": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.35 },
+        "p07-signals-heading": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.7 },
+        "p07-signal-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.85 },
+        "p07-signal-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 1.0 },
+        "p07-signal-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 7, "delay": 1.15 }
       }
     },
-    "08_cut_bleeding": {
+    "08_cut_first_aid": {
       "groups": {
-        "p08-track-minor": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 1,
-          "duration": 0.5
-        },
-        "p08-track-major": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 2,
-          "duration": 0.5
-        },
-        "p08-call120": {
-          "effect": "entrance_fade",
-          "order": 3,
-          "duration": 0.35
-        }
+        "p08-triage-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p08-col-small": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.3 },
+        "p08-col-major": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.55 },
+        "p08-tourniquet-redline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.85 },
+        "p08-call-120": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 1.1 },
+        "p08-hospital-tetanus": { "effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 1.25 }
       }
     },
-    "09_burn_five_steps": {
+    "09_burn_first_aid": {
       "groups": {
-        "p09-burn-flow": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "down"
-          },
-          "order": 1,
-          "duration": 0.55
-        },
-        "p09-taboos": {
-          "effect": "entrance_fade",
-          "order": 2,
-          "duration": 0.4
-        }
+        "p09-hero-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "p09-step-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.25 },
+        "p09-step-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.45 },
+        "p09-step-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.65 },
+        "p09-step-4": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.85 },
+        "p09-step-5": { "effect": "entrance_fade", "trigger": "with-previous", "order": 6, "delay": 1.05 },
+        "p09-bans-heading": { "effect": "entrance_fade", "trigger": "with-previous", "order": 7, "delay": 1.3 },
+        "p09-ban-1": { "effect": "entrance_fade", "trigger": "with-previous", "order": 8, "delay": 1.4 },
+        "p09-ban-2": { "effect": "entrance_fade", "trigger": "with-previous", "order": 9, "delay": 1.55 },
+        "p09-ban-3": { "effect": "entrance_fade", "trigger": "with-previous", "order": 10, "delay": 1.7 }
       }
     },
-    "10_master_table": {
+    "10_summary_table": {
       "groups": {
-        "p10-closing-cta": {
-          "effect": "entrance_fade",
-          "order": 1,
-          "duration": 0.4
-        }
+        "p10-header": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0 },
+        "master-kit-table": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.25, "duration": 0.55 },
+        "p10-cta-card": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.65 },
+        "p10-action-tip": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.9 }
       }
     }
   }

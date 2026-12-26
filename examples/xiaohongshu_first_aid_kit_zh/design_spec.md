@@ -5,378 +5,311 @@
 
 | Item | Value |
 | --- | --- |
-| Project Name | xiaohongshu_first_aid_kit_zh |
-| Canvas Format | Xiaohongshu (RED) (1242 × 1660) |
+| Project Name | 66_opt_first_aid_xhs |
+| Canvas Format | Xiaohongshu (RED) (1242×1660) |
+| Outline Mode | planned |
 | Page Count | 10 |
 | Primary Language | zh-CN |
-| Target Audience | 中国大陆普通家庭的小红书读者（非医护），多为家里有孩子或老人、希望一次性把家用急救包配对配齐并可长按保存备用的人 |
-| Communication Intent | 按「先立四类骨架 → 逐类采购清单 → 误区清退与合规丢弃 → 存放与复检节奏 → 保质期量化参考 → 割伤与烫伤两条现场急救流程 → 一张长按保存总表」的教学顺序，让家庭读者照着配、照着清、照着做，不给具体药品剂量建议，所有医学条目严格溯源官方与权威指引 |
-| Desired Audience Outcome | 读者合上手机后能立刻按四类骨架备齐家庭急救包、清理出红药水/紫药水与过期药并合规破坏包装丢弃、把急救箱放到阴凉干燥且儿童够不着的固定位置并定下每 3 个月复检提醒、遇割伤或烫伤时按正确步骤处置并识别立即送医/打 120 红线 |
-| Core Message / Ask / Action | 急救包不是囤药，而是「止血包扎 + 清洗消毒 + 常用药 + 工具防护」四类齐全、避开禁用旧物、固定阴凉存放、每 3 个月自查一次，并掌握割伤与烫伤的正确现场流程 |
-| Delivery Context | 读者自主滑动阅读为主的小红书 3:4 竖版图文轮播（兼顾长按存图与社区健康科普讲解复用），每张卡片需在手机竖屏上清晰易读、独立署名出处 |
-| Artifact Afterlife | 读者收藏与长按保存单卡或总表随时查阅；亦可导出为原生可编辑 PPTX 供社区健康讲座、家庭应急科普课复用与二次编辑 |
+| Target Audience | 关注居家安全与日常外伤应急的中国家庭（含老人、儿童及常备药箱人群） |
+| Communication Intent | 系统科普家庭急救包四类科学配置、老药箱避坑清退、正确存放与定期复检、常见物资保质期参考及割伤/烫伤现场急救标准流程，并以一张可长按收藏的总表收束行动。 |
+| Desired Audience Outcome | 读者对照四类清单清点并配齐家中急救包，及时清退红紫药水等隐患物品，设好每 3 个月复检提醒，并在突发割伤或烫伤时按标准流程正确急救与送医。 |
+| Core Message / Ask / Action | 不是囤药箱——4 类配齐 · 2 条流程 · 1 张总表；今晚对照总表清一次药箱，手机日历设好每 3 个月复检提醒。 |
 | Reading Mode | text |
-| Content Strategy | 严格基于导入的权威事实研究语料（F001–F078）重组为 10 张高可读竖版教学卡：不增编任何未经溯源的医学数值或剂量建议，明确标注国内与国际口径差异（如 3 个月 vs 1 年复检、15–30 分钟 vs 至少 20 分钟冲淋、止血粉争议），每张卡片底部清晰署名出处 |
-| Design Style | 教学引导模式（instructional）× 暖米纸手绘编辑风（sketch-notes + editorial） |
-| AI Image Acquisition Path | api |
-| Generation Mode | continuous |
+| Image Usage | provided |
+| AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction |
-| Custom Animations | enabled — explicit user instruction (3 semantic focal-subject Morph pairs + tasteful step reveals) |
-| Narration Audio | disabled — workflow default |
-| Created Date | 2026-12-13 |
+| Speaker Notes | enabled — default |
+| Custom Animations | enabled — default |
+| Narration Audio | disabled — default |
+| Required Coverage | 四大分类配置（止血包扎/清洗消毒/常用药/工具防护）与官方清单对照; 避坑清退（红紫药水/过期药/双氧水与合规处置）、存放复检五步法与P07美国红十字会保质期原生水平条形图; P08割伤分诊急救、P09烫伤五步冲脱泡盖送与P10原生4×4收藏总表 |
 
 ## II. Canvas Specification
 
 | Property | Value |
 | --- | --- |
 | Format | Xiaohongshu (RED) |
-| Dimensions | 1242 × 1660 |
 | viewBox | `0 0 1242 1660` |
-| Margins | 72px left/right, 68px top, 76px bottom |
-| Content Area | 1098 × 1516 |
 
 ## III. Visual Theme
 
 ### Theme Style
-
-- **Mode**: custom
-- **Mode References**: instructional
-- **Mode Behavior**: 按「先建四类心智骨架 → 两页展开采购明细 → 纠偏清退旧物 → 存放与复检落地 → 物资保质期数据对比 → 割伤与烫伤两条实操流程图 → 一张总表收尾」的学习顺序推进；页标题直指本页教什么而非空泛口号；四个同级大类保持平行结构与同等深度；现场急救每步按「先给动作 → 再给关键参数 → 旁挂禁忌注记」排布，确保紧张时刻一眼扫懂。
+- **Mode**: instructional
 - **Visual style**: custom
 - **Visual Style References**: sketch-notes, editorial
-- **Visual Style Behavior**: 以 `sketch-notes` 提供亲和质地——暖米纸底色、带轻微手绘韵味的炭黑墨线与局部手绘强调笔触、低饱和水彩/粉彩平涂色块与柔和圆角卡片、纯平面无厚重投影；以 `editorial` 建立杂志级竖版秩序——清晰眉题（kicker）、发丝分隔线、贯穿页首的序号与分类索引条、大号阶梯数字作视觉锚点、非机械均分的功能区块与充裕留白，以及高对比度的底部出处脚注栏。手绘负责温度，编辑排版负责效率。
-- **Theme**: 家庭健康手账感编辑卡片体系；跨页母题为「页眉暖米细线 + 等宽卡片序号 `01 / 10` + 细描边药箱十字小标 + 编号胶囊徽章」，在封面放大为视觉焦点，在内页收敛为轻盈的章节与进度锚点，在总表与流程页承担清晰分区导视。
-- **Tone**: 温和、克制、靠谱、接地气——像一位细心耐心的社区急诊护士或家医朋友写给全家人的手绘备忘录，既有医疗严肃度又无冰冷压迫感。
+- **Visual Style Behavior**: Warm lifestyle family medical handbook on cream-ivory paper with crisp white structured panels, editorial hairline rules, and hand-inked watercolor illustrations; reassuring clinical emerald-teal anchors structure, coral-red marks emergency prohibitions, warm amber signals cautions, and all cards fit copy height tightly with zero hollow lower voids.
 
 ### Color Scheme
-
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #FBF6EC | 暖米纸主画布底色，降低手机夜间/长读视觉疲劳 |
-| Secondary background | #F2E8D5 | 温和燕麦色分区带、底部总结条、图表浅底区 |
-| Primary | #1F6F5C | 沉稳草本医疗墨绿：主结构标题、推荐动作、四类骨架与长效物资色 |
-| Accent | #D94F3D | 暖朱红：急救十字标识、禁忌警示、1–2 年短效物资与 120 紧急红线 |
-| Secondary accent | #E8A33D | 暖赭黄：关键提醒、3 年中效物资、3 个月自查徽章与细节注记 |
-| Body text | #2B2A26 | 暖炭黑墨水正文字色（对比度 >12:1） |
-| Secondary text | #6B6558 | 暖灰褐辅助文字、页脚出处说明、图表刻度与注释（对比度 >5.3:1） |
-| Divider | #D9CDB8 | 暖纸感发丝分隔线与卡片细描边 |
-| Surface | #FFFDF7 | 轻抬升象牙白内容卡片与表格单元格底色 |
-| Block shade | #EFE3CC | 手绘底纹偏移块、步骤编号浅底与高亮呼应区 |
-| Positive | #2E7D5B | 正确做法、安全存放与推荐项标识 |
-| Warning | #D9822B | 慎用提示、口径差异注记与提前更换信号 |
-| Negative | #C0392B | 禁用红线、清退旧物与立即送医警示 |
-
-### AI Image Strategy
-
-- **Image Rendering**: custom
-- **Image Rendering References**: sketch-notes
-- **Image Rendering Behavior**: 暖米纸编辑手绘插画风——中等均匀粗细的炭黑手绘墨线（#2B2A26）带轻微自然抖动，绝非生硬矢量直尺线；色彩严格从草本墨绿（#1F6F5C）、暖朱红（#D94F3D）、暖赭黄（#E8A33D）派生为低饱和柔和水彩/彩铅平涂，色块轻微溢出墨线营造手工印刷与手账质感；全平面 2D、无 3D 渲染、无写实光影与硬投影；以纯净透明背景（RGBA）独立呈现主体物件或温和动作示意，无任何文字、数字、字母或标签，九幅插画保持统一的线宽、笔触温度与上色克制度。
-- **Visual**: 独立透明底手绘编辑插画（1 幅封面俯视打开急救箱主视觉 + 8 幅四类物件与清退/存放/压迫止血/冲水降温动作小景），可直接融入暖米纸与象牙白卡片表面无接缝。
-- **Mood**: 如同日本生活杂志或诚品健康科普绘本的插画页——温暖、亲切、准确、让人放心保存。
+| Background | #FAF6F0 | Primary warm cream-ivory paper canvas |
+| Secondary background | #FFFFFF | Clean card surfaces and structured bands |
+| Primary | #1B6B5A | Reassuring clinical emerald-teal structural anchor |
+| Accent | #C94032 | Emergency warning, prohibitions, and urgent triage highlights |
+| Secondary accent | #B86B14 | Warm amber caution graphics, mid-tier shelf-life bars, and callout strokes |
+| Body text | #1E2926 | Primary deep charcoal-ink copy |
+| Secondary text | #42524D | High-contrast captions, labels, and source citations (>= 7:1 on cream/white) |
+| Divider | #D8CFC2 | Warm editorial hairlines and structural separators |
 
 ## IV. Typography System
 
-### Font Plan
-
-| Role | Character (Reference) | Primary | English if non-English | Fallback tail |
-| --- | --- | --- | --- | --- |
-| Title | Bold editorial Chinese Gothic + clean geometric Latin | SimHei | Arial | sans-serif |
-| Body | Humanist legible Chinese sans + crisp Latin | Microsoft YaHei | Arial | sans-serif |
-| Display | Heavy editorial display Chinese + crisp monospace lining numerals | SimHei | Consolas | sans-serif |
-| Hero Number | Heavy editorial display numerals | SimHei | Consolas | sans-serif |
-| Step Number | Crisp monospace step indices | Consolas | Microsoft YaHei | monospace |
-| Data | Fixed-width technical numerals for card counters, durations, and chart ticks | Consolas | Microsoft YaHei | monospace |
-
-- **Title stack**: SimHei, Arial, sans-serif
-- **Body stack**: Microsoft YaHei, Arial, sans-serif
-- **Display stack**: SimHei, Consolas, sans-serif
-- **Hero Number stack**: SimHei, Consolas, sans-serif
-- **Step Number stack**: Consolas, Microsoft YaHei, monospace
-- **Data stack**: Consolas, Microsoft YaHei, monospace
-- **Role rationale**: `Display` 与 `Hero Number` 承担封面大标题与大号数字锚点，保留粗黑视觉重量与等宽对齐数字；`Step Number` 与 `Data` 承担页眉序号 `01 / 10`、步骤徽标、时间参数与图表刻度，增强编辑杂志感与数据可扫读性。
-
-### Font Size Hierarchy
+- **Title stack**: Arial, Microsoft YaHei
+- **Body stack**: Arial, Microsoft YaHei
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 38 |
-| Title | 76 |
-| Subtitle | 46 |
-| Lead | 44 |
-| Kicker | 30 |
-| Annotation | 30 |
-| Table cell | 32 |
-| Display | 124 |
-| Hero number | 88 |
-| Step number | 48 |
-| Footnote | 24 |
-
-## V. Layout Principles
-
-### Deck-wide Direction
-
-- **Hierarchy direction**: 竖版自上而下阅读流：页眉眉题与序号（y≈68–116）→ 核心大标题与副题引导（y≈136–290）→ 主信息工作区（y≈310–1490，随页角色变化采用主视觉居中、2×2 四象限、上下两段清单、避坑清退列表、左图右规/上下分段、全幅原生数据图、分叉流程图、五步阶梯流程图、原生语义总表）→ 页底发丝线与权威出处脚注栏（y≈1528–1596）。
-- **Composition tendency**: 拒绝十页千篇一律的卡片矩阵——封面以手绘主视觉与大号排版定调，概览页以四象限图解建立骨架，明细页以类别进度条+双段清单展开，清退页用高对比红线警示条与丢弃专栏打破节奏，保质期页以全幅原生条形图作呼吸页，两条急救页用真实连接符构建清晰拓扑流程图，收尾页以全幅原生语义总表承接收藏需求。
-- **Cross-page continuity**: 顶部眉题细线与右上角 `NN / 10` 序号贯穿全套；四类编号 `01–04` 与颜色编码（止血墨绿/消毒青绿/常用药暖赭/工具炭灰）在 P02/P03/P04/P10 保持一致；三组有明确意义的焦点主体 Morph 衔接 P02→P03、P03→P04、P06→P07。
-- **Spacing posture**: 随 `page_rhythm` 弹性张弛——`anchor` 页与 `breathing` 图表页留白更充裕，核心清单与急救流程页严守行距 1.4× 以上、卡片内边距 ≥28px，确保手机竖屏零拥挤、零截断。
-- **Spacing anchors**: page margin `72px`, block gap `32px`, column gutter `36px`, corner radius `18px`, body leading `54px`.
+| Body | 28 |
+| Title | 56 |
+| Subtitle | 34 |
+| Annotation | 22 |
 
 ## VI. Icon Usage Specification
 
-- **Primary bundled library**: tabler-outline
-- **Stroke Width**: 2
+- **Primary bundled library**: tabler-filled
 
-| Icon Path | Suitable Scenarios |
+| Icon Path | Meaning |
 | --- | --- |
-| tabler-outline/first-aid-kit | 急救包主标识、四类骨架与总表标题提示 |
-| tabler-outline/bandage | 止血包扎类目、创可贴与纱布包扎步骤 |
-| tabler-outline/vaccine-bottle | 消毒类目、碘伏与生理盐水提示 |
-| tabler-outline/pills | 常用药类目、退烧过敏肠胃药品与过期药清退 |
-| tabler-outline/thermometer | 体温计、工具防护类目与水温监测 |
-| tabler-outline/scissors | 医用圆头剪刀、烫伤剪开粘连衣物动作 |
-| tabler-outline/droplet | 流动清水冲洗、生理盐水与烫伤冷水浸泡 |
-| tabler-outline/flame | 烧烫伤主题标识与远离炉灶热源提示 |
-| tabler-outline/alert-triangle | 禁忌警示、争议提示、红线送医门槛 |
-| tabler-outline/trash | 过期药破坏包装分类丢弃与旧物清理 |
-| tabler-outline/calendar-repeat | 每 3 个月自查与每年彻底翻箱周期徽章 |
-| tabler-outline/clock-hour-3 | 冲洗 15–30 分钟、止血带时限等时间窗口 |
-| tabler-outline/phone-call | 立即拨打 120 急救电话与紧急联系卡 |
-| tabler-outline/ban | 红药水/紫药水禁用、切勿涂牙膏酱油等禁止项 |
-| tabler-outline/hand-stop | 直接手掌按压止血与勿拔异物警示 |
-| tabler-outline/mask | 医用外科口罩、基础防护用品 |
-| tabler-outline/shield-check | 家庭安全保障、正确做法与合规核验 |
-| tabler-outline/cut | 割伤出血主题、剪开粘连衣物 |
-| tabler-outline/tools | 工具与防护类目 |
-| tabler-outline/bottle | 外用药液与消毒瓶示意 |
-| tabler-outline/stethoscope | 老人特殊配置、就医评估提示 |
-| tabler-outline/medical-cross | 页眉医疗科普徽章与急救核心标记 |
-| tabler-outline/snowflake | 禁止冰块冰敷烫伤、速冷冰袋 |
-| tabler-outline/bath | 避坑提示：别放潮湿卫生间 |
-| tabler-outline/clipboard-list | 检查五步清单与总表汇总 |
-| tabler-outline/home | 家庭存放位置（客厅/书房阴凉干燥处） |
-| tabler-outline/bulb | 实用贴士、口径差异注记 |
-| tabler-outline/emergency-bed | 立即送医/急诊门槛 |
-| tabler-outline/circle-number-1 | 步骤 1 标记 |
-| tabler-outline/circle-number-2 | 步骤 2 标记 |
-| tabler-outline/circle-number-3 | 步骤 3 标记 |
-| tabler-outline/circle-number-4 | 步骤 4 标记 |
-| tabler-outline/circle-number-5 | 步骤 5 标记 |
-| tabler-outline/arrow-narrow-right | 流程导向与对照衔接 |
-| tabler-outline/car | 车载急救包（放包扎工具，不放药品） |
-| tabler-outline/lock | 儿童安全锁扣与儿童够不着处 |
-| tabler-outline/sun-off | 避光阴凉存放要求 |
-| tabler-outline/heart-rate-monitor | 冠心病老人上臂式电子血压计 |
-| tabler-outline/check | 推荐做法与核对勾选 |
-| tabler-outline/x | 错误误区与剔除项标记 |
+| tabler-filled/medical-cross | 家庭急救与医疗应急主标识 |
+| tabler-filled/bandage | 止血包扎与创口敷料 |
+| tabler-filled/droplet | 清洗消毒与生理盐水冲洗 |
+| tabler-filled/pill | 常用对症药物分类 |
+| tabler-filled/shield-check | 安全防护与合规配置 |
+| tabler-filled/shield-lock | 儿童安全锁与收纳隔离 |
+| tabler-filled/alert-triangle | 风险警示与争议/红线提醒 |
+| tabler-filled/circle-x | 明确禁用与禁止操作 |
+| tabler-filled/forbid | 避坑清退红牌与禁忌行为 |
+| tabler-filled/trash | 过期药品合规销毁与丢弃 |
+| tabler-filled/home | 家庭客厅/书房适宜存放点 |
+| tabler-filled/bath | 卫生间潮湿禁用存放区 |
+| tabler-filled/flame | 炉灶热源与烫伤警示 |
+| tabler-filled/car | 汽车手套箱高温禁放药品 |
+| tabler-filled/calendar | 每 3 个月与年度复检周期 |
+| tabler-filled/clock | 急救时长与效期时限 |
+| tabler-filled/phone-call | 立即拨打 120 紧急求助 |
+| tabler-filled/hospital-circle | 及时送医与破伤风/急诊处置 |
+| tabler-filled/clipboard-list | 采购清单与复检核对清单 |
+| tabler-filled/bookmark | 长按收藏与行动保存提示 |
+| tabler-filled/info-circle | 合规说明与权威口径注释 |
+| tabler-filled/check | 正确做法与核对完成项 |
 
 ## VII. Visualization Reference List
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P07 | chart | horizontal_bar_chart | Compare American Red Cross reference shelf-life lower bounds (1–5 years) across 6 household first-aid item categories |
-| P10 | table | record_table | Summarize the 4 household first-aid categories with must-have items, common pitfalls, and inspection cadence |
+| 07 | chart | chart/horizontal_bar_chart | 美国红十字会 6 类常见急救物资保质期参考下限（单位：年） |
+| 10 | table | table/record_table | 四大分类 4×4 家庭急救包收藏总表（必配核心项、避坑红线、复检与效期） |
 
 ## VIII. Image Resource List
 
-| Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| cover_kit.png | 627x685 | 0.92 | P01 封面打开的家用急救箱主视觉 | Illustration | Open transparent hero vignette floating over warm rice-paper center zone beneath cover headline | no-crop | ai | Generated | Open warm cream canvas household first-aid kit seen from a friendly gentle top-three-quarter angle, neatly revealing four intuitive compartments: rolled sterile gauze and bandages in muted sage accents, amber antiseptic bottle with cotton swabs, small medicine bottle and ointment tube in warm ochre, round-tip scissors and thermometer, small vermilion cross emblem on the inner lid, isolated cleanly on a pure transparent background with generous outer margin | none | local |
-| kit_bandage.png | 540x421 | 1.28 | P02 概览与 P03 止血包扎明细插画 | Illustration | Unboxed transparent spot illustration floating inside Category 01 card on P02 and Morphing larger beside Category 01 list on P03 | no-crop | ai | Generated | Compact hand-drawn spot cluster of rolled white sterile gauze bandage, woven medical tape roll, and two crossed adhesive bandages with muted sage-green and warm cream pastel washes slightly overflowing charcoal ink outlines, isolated cleanly on a pure transparent background | none | local |
-| kit_antiseptic.png | 540x531 | 1.02 | P02 概览与 P03 消毒明细插画 | Illustration | Unboxed transparent spot illustration floating inside Category 02 card on P02 and Morphing larger beside Category 02 list on P03 | no-crop | ai | Generated | Compact hand-drawn spot cluster of a small amber povidone-iodine bottle, three sterile cotton swabs, and a clear saline rinse ampoule with muted sage-green and warm amber watercolor washes slightly overflowing charcoal ink outlines, isolated cleanly on a pure transparent background | none | local |
-| kit_medicine.png | 540x488 | 1.11 | P02 概览与 P04 常用药明细插画 | Illustration | Unboxed transparent spot illustration floating inside Category 03 card on P02 and anchoring Category 03 block on P04 | no-crop | ai | Generated | Compact hand-drawn spot cluster of a plain household medicine bottle without labels, a neat tablet blister strip, and a small cream ointment tube with warm ochre and soft cream pastel washes slightly overflowing charcoal ink outlines, isolated cleanly on a pure transparent background | none | local |
-| kit_tools.png | 540x440 | 1.23 | P02 概览与 P04 工具防护明细插画 | Illustration | Unboxed transparent spot illustration floating inside Category 04 card on P02 and anchoring Category 04 block on P04 | no-crop | ai | Generated | Compact hand-drawn spot cluster of stainless round-tip medical scissors, fine-tip tweezers, a digital thermometer, and a pair of folded disposable medical gloves with muted sage-green and soft slate-cream washes slightly overflowing charcoal ink outlines, isolated cleanly on a pure transparent background | none | local |
-| clear_out_drugs.png | 540x468 | 1.15 | P05 清退红紫药水与过期药插画 | Illustration | Unboxed transparent warning vignette anchoring the top-right header area on P05 | no-crop | ai | Generated | Hand-drawn editorial spot illustration of two vintage red and purple glass tincture bottles beside a crumpled open medicine box being crossed out by a bold hand-drawn vermilion X mark with light brush-away motion lines, muted vermilion and dusty plum washes slightly overflowing charcoal ink outlines, isolated cleanly on a pure transparent background | none | local |
-| kit_storage.png | 540x516 | 1.05 | P06 阴凉高处存放插画 | Illustration | Unboxed transparent vignette anchoring the storage zone on P06 | no-crop | ai | Generated | Hand-drawn editorial spot illustration of a tidy cream first-aid box with a small vermilion cross emblem resting securely on an upper wooden cabinet shelf with a small brass safety padlock icon and gentle sage breeze leaf curl symbolizing cool dry airflow, isolated cleanly on a pure transparent background | none | local |
-| cut_press.png | 540x436 | 1.24 | P08 割伤直接压迫止血插画 | Illustration | Compact transparent instructional vignette beside the major-bleeding pressure branch on P08 | no-crop | ai | Generated | Gentle hand-drawn editorial instructional vignette showing two calm hands pressing a folded thick white sterile gauze pad firmly onto a forearm with small clean vermilion downward pressure ticks, warm neutral skin wash and muted sage sleeve accent, zero gore or graphic blood, isolated cleanly on a pure transparent background | none | local |
-| burn_water.png | 540x480 | 1.12 | P09 烫伤常温水持续冲洗插画 | Illustration | Compact transparent instructional vignette beside Step 1 cool-water rinse on P09 | no-crop | ai | Generated | Gentle hand-drawn editorial instructional vignette showing a forearm held horizontally under a steady cool stream of tap water from a simple curved faucet with soft sage-blue water ripples and tiny water droplets, clean charcoal ink outlines and soft pastel washes, isolated cleanly on a pure transparent background | none | local |
+| Filename | Content | Crop Policy | Acquire Via | Status |
+| --- | --- | --- | --- | --- |
+| cover_kit.png | 敞开的家用急救箱全景手绘插画（纱布、碘伏、药瓶、剪刀、体温计） | no-crop | user | Existing |
+| kit_bandage.png | 止血包扎用品手绘插画（纱布卷、绷带、创可贴、医用胶带） | no-crop | user | Existing |
+| kit_antiseptic.png | 清洗消毒用品手绘插画（医用碘伏瓶、生理盐水、无菌棉签棉球） | no-crop | user | Existing |
+| kit_medicine.png | 家庭常用对症药品手绘插画（药瓶、药盒、药膏） | no-crop | user | Existing |
+| kit_tools.png | 急救工具防护手绘插画（一次性手套、圆头剪刀、镊子、电子体温计） | no-crop | user | Existing |
+| clear_out_drugs.png | 清退老药箱红紫药水与过期药手绘插画 | no-crop | user | Existing |
+| kit_storage.png | 家庭安全收纳存放急救箱手绘插画 | no-crop | user | Existing |
+| cut_press.png | 割伤用无菌纱布直接加压止血手绘插画 | no-crop | user | Existing |
+| burn_water.png | 烫伤用流动常温冷水持续冲洗降温手绘插画 | no-crop | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: 建立骨架与采购清单
+### 封面
 
 #### Slide 01 - 封面：家用急救包怎么配
 
-- **Audience move**: 以为急救包只是随便囤一盒感冒药和创可贴 → 立刻意识到「四类齐全 + 避坑清退 + 急救流程」才是真正救命的家用急救包，产生继续滑动和收藏的欲望
-- **Relationships**: 封面主题与副题承诺、四类预览胶囊、核心主视觉插画构成单一焦点呼应（none）
-- **Cover impact**: 钩子为「别再只囤感冒药：照着 4 类配齐、2 条流程保命、1 张总表长按存」；可调构图参考为上方杂志式大号中文标题与朱红急救眉标、中部敞开式手绘急救箱透明主视觉居中呼吸、底部四类精简预告胶囊与权威参考来源署名。
-- **Composition**: Reference — 杂志封面构图：顶部小号眉题与 `01 / 10` 序号，上方超大粗黑主标题与暖墨绿副题，中部留白承托打开的手绘急救箱主视觉，下方一排四枚轻量类目胶囊与底部权威出处脚注。
+- **Audience move**: 破除“急救包=囤药箱”的误区，建立“4 类配齐 · 2 条流程 · 1 张总表”的全局框架并触发收藏意愿
+- **Relationships**: membership(4 类骨架预览属于同一家用急救包体系)
+- **Rhythm**: anchor
 - **Title**: 家用急救包怎么配
-- **Core message**: 急救包不是囤药，而是四类齐备、随时可用、危急能救命的家庭基础设施
+- **Core message**: 不是囤药箱——4 类配齐 · 2 条流程 · 1 张总表
+- **Cover impact**: 敞开式温暖手绘急救箱主插画居中领衔，搭配醒目手账眉标与紧凑四类预览底条，清晰划定品类级科普合规边界。
 - **Content**:
-  - 眉题：家庭应急科普手账 · 建议收藏备用
-  - 主标题：家用急救包怎么配
-  - 副题：不是囤药箱——4 类必备清单 + 避坑清退 + 割伤烫伤流程 + 1 张总表
-  - 预告锚点：01 止血包扎 · 02 清洗消毒 · 03 常用药 · 04 工具防护
-  - 底部声明：仅给品类级配置建议，不含药品剂量；用药请遵医嘱或看说明书
-  - 来源署名：综合应急管理部 · 北京急救中心 · 广州市卫健委 · 美国红十字会 · Mayo Clinic
-- **Images**: `cover_kit.png`（中部主视觉，无边框透明融入暖米纸底）
-- **Fact IDs**: F001, F014, F012
+  - 眉标：家庭应急科普手账 · 建议收藏备用 | 01 / 10
+  - 副标题：不是囤药箱——4 类配齐 · 2 条流程 · 1 张总表
+  - 主图：`cover_kit.png`
+  - 四大骨架预览条：`01 止血包扎`（纱布·绷带·创可贴）· `02 清洗消毒`（碘伏·生理盐水）· `03 常用药`（5类对症不囤货）· `04 工具防护`（手套·圆头剪·体温计）
+  - 合规边界提示：仅给品类级配置建议，不含具体药品剂量；用药请看说明书或遵医嘱。
+  - 来源：应急管理部 · 北京急救中心 · 广州市卫健委 · 国家药监局 · 美国红十字会
+- **Composition**: 顶部眉标与大字主副标题居上，中段大尺寸敞开急救箱插画配温暖圆形纸纹底托，下方紧凑 2×2 四类骨架速览带（高度严格贴合双行文案），底部合规免责与来源栏。
 
-#### Slide 02 - 四类骨架总览：记住四类，比记数量有用
+### Part 1: 先建骨架与采购清单
 
-- **Audience move**: 面对网上动辄几十件的零碎清单不知从何下手 → 掌握「止血包扎 / 清洗消毒 / 常用药 / 工具防护」四类心智骨架，并分清「医疗急救包」与「应急物资清单」的区别
-- **Relationships**: 四个同级类别（01 止血包扎、02 清洗消毒、03 常用药、04 工具防护）为平行并列成员关系（membership），底部官方双口径为对照注记（contrast）
-- **Composition**: Reference — 顶部标题区 + 中部 2×2 四象限均等手账卡片（每张带大号等宽序号 `01–04`、手绘透明插画、类别名与核心 3 件事）+ 底部窄横条解释北京急救中心《家庭医疗应急物品指导目录》与应急管理部 11 项清单的分工。
+#### Slide 02 - 先建骨架：记住四类，比记数量有用
+
+- **Audience move**: 从零散囤药转向四大功能模块的系统记忆，同时理清国内两份权威官方清单的定位差异
+- **Relationships**: membership(四大功能模块构成完整家用急救包); contrast(北京急救中心日常医疗目录 vs 应急管理部上位防灾清单)
+- **Rhythm**: dense
 - **Title**: 记住四类，比记数量有用
-- **Core message**: 只囤药不备外伤包扎与消毒工具，真遇割伤烫伤会直接卡壳——先搭齐四类骨架，再按家庭人口微调
+- **Core message**: 只囤药不备外伤用品，急用时直接卡壳——先搭齐这四块
 - **Content**:
-  - 01 止血包扎：无菌纱布、医用胶带、多尺寸创可贴、弹力绷带、三角巾（解决外伤止血与保护创面）
-  - 02 清洗消毒：医用碘伏 + 无菌棉签/棉球、0.9% 生理盐水（温和清洁，替代淘汰旧药水）
-  - 03 常用药：按退烧止痛、抗过敏、肠胃、外用止痛、清凉解暑 5 类对症备用，不盲目囤货
-  - 04 工具防护：一次性医用外科手套、圆头剪刀、镊子、体温计、血压计、外科口罩与紧急联系卡
-  - 口径注记：北京急救中心《家庭医疗应急物品指导目录》（2020）分基础与特殊配置，最贴医疗急救；应急管理部《全国基础版家庭应急物资储备建议清单》（2020，共 11 项）另含手电筒、救生哨等上位防灾物资
-- **Images**: `kit_bandage.png`、`kit_antiseptic.png`、`kit_medicine.png`、`kit_tools.png`（四张透明插画分别位于对应象限；其中 `kit_bandage.png` 与 `kit_antiseptic.png` 独立顶层成组，作为 P02→P03 的 Morph 起点）
-- **Motion suggestion**: `p02-bandage-illus` 与 `p02-antiseptic-illus` 作为 Morph 起点，切至 P03 时平滑移动放大进入两段采购明细区
-- **Fact IDs**: F001, F003, F009, F010, F011, F012, F014, F015, F025
+  - 导语：只囤药不备外伤用品，急用时直接卡壳——先搭齐这四块
+  - 2×2 四大模块（分别配 `kit_bandage.png`、`kit_antiseptic.png`、`kit_medicine.png`、`kit_tools.png`）：
+    - `01 止血包扎`：无菌纱布、胶带、多尺寸创可贴、弹力绷带与三角巾
+    - `02 清洗消毒`：首推医用碘伏与无菌棉签，配 0.9% 生理盐水冲净伤口
+    - `03 常用药`：退烧止痛、抗过敏、肠胃、外用与解暑 5 类对症不囤货
+    - `04 工具防护`：外科手套、圆头剪刀、镊子、体温计、血压计与紧急联系卡
+  - 底部官方清单对照（国内两份官方清单的区别）：
+    - 北京急救中心指导目录（2020）：分基础与特殊两类，最贴日常医疗急救
+    - 应急管理部基础版清单（11 项）：另含手电筒、救生哨等上位防灾物资
+- **Composition**: 顶部 `PART 01 先建骨架` 眉标与标题导语，中部 2×2 均等图文四象限卡（图居上、编号徽章与双行精练文案紧凑排布无下空），底部双栏浅米色官方清单对照条。
 
 #### Slide 03 - 采购清单（上）：止血包扎与消毒，买什么
 
-- **Audience move**: 知道了前两类名称但买的时候拿不准具体规格与消毒液怎么选 → 拿走直接能照单下单的止血包扎+消毒清单，并记住「碘伏+生理盐水」替代「酒精直接上伤口」
-- **Relationships**: 顶部四类进度条标定当前归属（membership）；主体上下两大区块分别对应 01 止血包扎与 02 清洗消毒，各自内部「必买项 vs 避坑/争议注记」构成对照（contrast）
-- **Composition**: Reference — 标题下方嵌入精简 4 类进度条（高亮胶囊锁定 01·02）；主体分为上下两大象牙白编辑板块，左侧各放一枚放大后的手绘插画（承接 P02 Morph），右侧列明具体必买项、四口之家量化参考与醒目琥珀色避坑注记条。
+- **Audience move**: 拿到 01 止血包扎与 02 清洗消毒可直接照单采购的品种、四口之家参考数量与两项关键禁忌
+- **Relationships**: membership(01 止血包扎与 02 清洗消毒并列详单); contrast(推荐的碘伏/生理盐水 vs 禁直接入开放伤口的酒精/碘酒与争议止血粉)
+- **Rhythm**: dense
 - **Title**: 止血包扎与消毒，买什么
-- **Core message**: 外伤优先备齐纱布绷带，消毒认准「0.9% 生理盐水冲 + 医用碘伏涂」，酒精和碘酒别直接碰开放伤口
+- **Core message**: 外伤先备齐无菌敷料与温和消毒两件套，避开止血粉与刺激性消毒液误区
 - **Content**:
-  - 01 止血包扎（必买）：无菌纱布（独立小包装）、医用布质胶带、多种尺寸创可贴、弹力绷带、三角巾
-  - 四口之家参考量（美国红十字会）：创可贴 25 片、3×3 与 4×4 英寸无菌纱布各 5 片、吸收性敷料 2 片、绷带 2 卷、三角巾 2 条、胶带 1 卷
-  - 争议注记（止血粉）：应急管理部清单虽列止血粉，但国防部网止血科普提醒尽量不用——会刺激并遮盖创面、影响医生清创
-  - 02 清洗消毒（必买）：医用碘伏（温和不刺激、可成保护膜；碘过敏禁用、甲亢慎用）+ 无菌棉签/棉球；0.9% 生理盐水（清洗伤口首选，小浅伤口冲净即可贴敷）
-  - 消毒红线：75% 酒精与碘酊（碘酒）仅用于伤口周围皮肤消毒，切勿直接涂擦开放伤口（刺痛且凝固蛋白影响愈合；碘酒还需 75% 酒精脱碘）
-- **Images**: `kit_bandage.png`、`kit_antiseptic.png`（分别位于上下两大块左侧，独立成组承接 P02 Morph）
-- **Motion suggestion**: 接收来自 P02 的 `bandage-illus` 与 `antiseptic-illus` 双焦点 Morph；同时顶部四类进度高亮胶囊 `p03-category-focus` 作为 Morph 起点，切至 P04 时右滑至 03·04
-- **Fact IDs**: F002, F004, F005, F009, F010, F015, F016, F017, F021, F022, F028
+  - 顶部导航：`当前：01 止血 · 02 消毒` | `下页：03 常用药 · 04 工具`
+  - **01 止血包扎 · 必买项**（配 `kit_bandage.png`）：无菌纱布（独立装）+ 医用胶带；多尺寸创可贴 + 弹力绷带 + 三角巾。四口之家参考量（美国红十字会）：创可贴 25 片 · 3×3 / 4×4 寸纱布各 5 片 · 吸收性敷料 2 片 · 绷带 2 卷 · 三角巾 2 条。
+  - 争议提示·止血粉不列必买：应急管理部清单虽含止血粉，但国防部网止血科普提醒尽量不用，会刺激并遮盖创面、影响医生诊断与清创。
+  - **02 清洗消毒 · 认准两样**（配 `kit_antiseptic.png`）：医用碘伏 + 无菌棉签/棉球（温和无刺激、可在创面成保护膜）；0.9% 生理盐水（清洗首选，小浅伤口冲净即可贴创可贴或纱布）。注：碘过敏禁用、甲亢慎用；可另备消毒湿巾。
+  - 消毒红线：75% 酒精与碘酊（碘酒）只消毒伤口周围皮肤，切勿直接涂开放伤口——刺痛且凝固蛋白影响愈合；碘酒涂后还须用酒精脱碘。
+- **Composition**: 顶部进度切换条，主体上下两大横向图文板块（上块 01 止血包扎左图右清单 + 琥珀色争议提示条，下块 02 清洗消毒左清单右图 + 珊瑚红消毒红线框），每块紧密贴合文本高度。
+- **Motion suggestion**: 导航进度条与 P04 承接推进，板块按 01→争议→02→红线依次渐显。
 
 #### Slide 04 - 采购清单（下）：常用药与工具，怎么备
 
-- **Audience move**: 容易把急救箱塞满乱买的神药，或忽略手套剪刀等救命小工具 → 建立「5 类常备药按需备 + 按老人孩子追加 + 关键防护工具配齐」的理性配置逻辑
-- **Relationships**: 顶部四类进度条承接 P03 右滑至 03·04（order）；主体上下分列 03 常用药与 04 工具防护，常用药内部拆分为「通用 5 品类」与「老人/小孩特殊追加」两组归属（membership）
-- **Composition**: Reference — 延续 P03 顶部四类进度条（高亮胶囊平滑移至右侧 03·04）；上部 03 常用药板块左侧放 `kit_medicine.png`，右侧 5 枚品类标签 + 老人/小孩双追加栏；下部 04 工具防护板块左侧放 `kit_tools.png`，右侧分「防护隔离」与「处置监测」两列，并附紧急联系卡提醒。
+- **Audience move**: 掌握 5 类对症常用药的家庭定制逻辑（老人/儿童）与救命防护小件及紧急信息卡配置
+- **Relationships**: membership(03 常用药含基础5类+老人/儿童特需; 04 工具防护含必配小件+进阶装备与联系卡)
+- **Rhythm**: dense
 - **Title**: 常用药与工具，怎么备
-- **Core message**: 常用药只备品类不盲目囤货、按家庭成员精准加配；防护手套、圆头剪刀和体温计同样关键
+- **Core message**: 常用药 5 类按需小量备并兼顾老人儿童，防护工具与纸质紧急信息卡同样关键
 - **Content**:
-  - 03 常用药（五类对症备用，不囤货、不写剂量、遵医嘱看说明书）：退烧止痛 · 抗过敏 · 肠胃应急 · 外用止痛 · 清凉解暑
-  - 特殊成员追加（广州市卫健委）：有确诊冠心病老人 → 硝酸甘油片或速效救心丸 + 上臂式电子血压计；有小孩家庭 → 儿童退热药、退热贴、无菌敷贴、蚊虫叮咬膏、生理盐水洗鼻剂；另加个人长期慢病药
-  - 04 工具与防护（基础必备）：一次性医用外科手套（非乳胶优先，施救先护己）、医用圆头剪刀（防剪伤皮肤）、镊子、非水银电子体温计、电子血压计（定期查电量与校准）
-  - 进阶补充（北京急救中心 / 美国红十字会）：医用外科口罩、护目镜、速冷冰袋、急救毯、带单向阀 CPR 人工呼吸面膜，以及一张写好病史/过敏史与紧急联系人的纸卡
-- **Images**: `kit_medicine.png`、`kit_tools.png`（分别位于上下两大块左侧，保持与 P03 平行视觉韵律）
-- **Motion suggestion**: 接收来自 P03 的 `category-focus-pill`（从左侧 01·02 滑至右侧 03·04）焦点进度 Morph
-- **Fact IDs**: F007, F008, F011, F012, F013, F015
+  - 顶部导航：`已看：01 止血 · 02 消毒` | `当前：03 常用药 · 04 工具`
+  - **03 常用药 · 五类对症备**（配 `kit_medicine.png`）：退烧止痛 / 抗过敏 / 肠胃应急 / 外用止痛 / 清凉解暑；按需小量备齐、不盲目囤货；另加个人长期慢病药，服药一律看说明书或遵医嘱。
+    - 家有确诊冠心病老人：常备硝酸甘油片或速效救心丸 + 上臂式电子血压计（定时查电）
+    - 家有儿童额外补充：儿童退热药、退热贴、无菌敷贴、蚊虫叮咬膏、生理盐水洗鼻剂
+  - **04 工具防护 · 救命小件**（配 `kit_tools.png`）：一次性医用外科手套（非乳胶）、圆头医用剪刀 + 镊子（防剪伤）、非水银电子体温计 + 电子血压计（定期查电校准）。
+  - 进阶补充与紧急信息卡（北京急救中心 / 美国红十字会）：可增配医用外科口罩、护目镜、速冷冰袋、急救毯、单向阀 CPR 面膜；箱内放一张写清过敏史、慢病与紧急联系人的纸卡。
+- **Composition**: 顶部与 P03 呼应的进度切换条，上半区 03 常用药配 5 类紧凑标签矩阵 + 老人/儿童双分栏专配提示，下半区 04 工具防护配三联关键小件 + 底部进阶补充与纸质信息卡手账便签。
 
-### Part 2: 避坑清退与日常维护
+### Part 2: 避坑清退、存放复检与效期
 
-#### Slide 05 - 误区清退：这几样，今天就清出去
+#### Slide 05 - 避坑清退：这几样，今天就清出去
 
-- **Audience move**: 家里药箱还留着长辈传下来的红药水、紫药水或舍不得扔的过期药 → 明白它们的明确危害，立刻动手清退，并学会中国官方口径的「破坏包装后合规丢弃」做法
-- **Relationships**: 三项应清退旧物（红药水、紫药水、过期/变质及误用消毒液）构成并列警示项（membership），下方中国国家药监局过期药处置两条路径构成行动收束（link）
-- **Composition**: Reference — 顶部朱红警示眉题 + 主标题，右上角嵌入 `clear_out_drugs.png` 透明手绘插画；中部三条横向高对比清退警示条（左朱红叉标+品名，右危害理由与替代品）；底部燕麦色高亮专栏介绍「过期药怎么合规扔」的两条官方途径，特别放大「破坏药盒包装」这一关键动作。
+- **Audience move**: 识别并立刻清理老药箱里高风险的红紫药水与过期/误用物品，并学会合规安全的废药处置动作
+- **Relationships**: contrast(三条红牌清退项与风险根因); order(废药处置的两种合规途径与破盒细节)
+- **Rhythm**: dense
 - **Title**: 这几样，今天就清出去
-- **Core message**: 红药水含汞、紫药水潜藏致癌且遮盖伤口、过期药失效生菌——立刻清箱，丢弃前记得破坏包装盒
+- **Core message**: 老药箱里留最久的，往往最该先清——留着不仅没用，还可能耽误或伤身
 - **Content**:
-  - 清退 01 · 红药水（汞溴红）：含重金属汞有机化合物有毒、抑菌弱，大面积擦伤易致皮肤坏死，且严禁与碘酊混用或同部位先后使用（广西药监局 / 广州市卫健委）
-  - 清退 02 · 紫药水（龙胆紫）：结痂太快易致深脏伤口痂下积脓、染色遮盖创面观察，且已被列为潜在致癌剂（广西药监局 / 广州市卫健委）
-  - 清退 03 · 过期/变质药 & 误用高浓消毒液：过期药效价下降甚至滋生细菌；未过期但变色、粘连、开裂、异味也禁服；双氧水若备浓度绝不超 3%，Mayo Clinic 建议割伤擦伤也不用双氧水或碘酊
-  - 过期药怎么扔（国家药监局 · 《国家危险废物名录》2021）：家庭未集中收集的废药可按生活垃圾处理——途径 ① 送正规回收点无害化处理；途径 ② **破坏药品包装盒后**随生活垃圾分散丢弃、分类回收（防不法翻新流入）
-- **Images**: `clear_out_drugs.png`（位于页首右侧与第一警示条呼应，透明底无外框）
-- **Fact IDs**: F018, F019, F020, F023, F024, F025, F026, F027, F072, F073, F074, F075
+  - 导语：老药箱里留最久的，往往最该先清——留着不仅没用，还可能耽误或伤身（配 `clear_out_drugs.png`）
+  - 三条红牌清退：
+    - `禁用 01` **红药水（红汞 / 汞溴红）**：含重金属汞有毒、抑菌弱，大面积擦伤易致坏死；严禁与碘酊混用或同部位先后涂，请改用碘伏。
+    - `禁用 02` **紫药水（龙胆紫 / 甲紫）**：结痂太快易致深脏伤口痂下积脓，且染色遮伤口；属潜在致癌剂，卫健系统科普要求全部清出。
+    - `清退 03` **过期 / 变质药 & 误用消毒液**：过期药失效生菌，变色粘连开裂未过期也禁服；双氧水不超 3%，Mayo 建议外伤不用它和碘酒。
+  - 过期药合规处置（国家药监局口径 / 《国家危险废物名录》2021：家庭未集中收集废药可按生活垃圾处理）：
+    - 途径 ① 集中回收：送到药店或社区正规回收点，集中收集并作无害化处理
+    - 途径 ② 关键细节别漏：先破坏药品包装盒，再随生活垃圾分散丢弃、分类回收
+- **Composition**: 顶部标题与右侧 `clear_out_drugs.png` 视觉锚点形成不对称开篇，中段三条红边清退警示带（左红牌序号、右粗体品名与紧贴双行说明），底部绿色双柱合规处置框。
 
 #### Slide 06 - 存放与复检：放哪儿、多久查一次
 
-- **Audience move**: 习惯把药箱塞进卫生间柜子或床底角落、买完三年没打开过 → 立刻改放到阴凉干燥且大人顺手、孩子够不着的位置，并用 5 步法落定每 3 个月自查习惯
-- **Relationships**: 上半区「放对位置 vs 三处别放」构成对照（contrast）；下半区「每 3 个月自查徽章 + 每年彻底翻箱」驱动「检查五步」顺序执行（order）
-- **Composition**: Reference — 上半区左右不对称布局：左置 `kit_storage.png` 透明插画与「阴凉·干燥·避光·儿童锁」核心口诀，右列三处最常见错误存放地（卫生间、灶台电器旁、汽车手套箱）；下半区以醒目的「每 3 个月自查」暖赭圆角徽章（作为 P06→P07 Morph 起点）领起，旁列国内 3 个月 vs 美国红十字会 1 年双节点，下方紧凑排布「检查五步」横向/列表动作条。
+- **Audience move**: 选定家中正确存放位置、避开三大毁药雷区，并建立“3 个月自查 + 1 年翻箱”的五步复检节律
+- **Relationships**: contrast(正确存放四要素 vs 三处千万别放); order(复检五步法 ①查箱体→②查效期→③清灰尘→④换破损→⑤记日期)
+- **Rhythm**: dense
 - **Title**: 放哪儿、多久查一次
-- **Core message**: 找一个「成人秒拿、孩子够不着、阴凉干燥」的固定位，每 3 个月快查效期、每年彻底翻箱一次
+- **Core message**: 选对“阴凉干燥避光儿童锁”位置，每 3 个月自查、每年按五步彻底翻箱
 - **Content**:
-  - 放哪儿对：客厅/书房抽屉、橱柜或储物盒——阴凉干燥、通风避光，成人熟悉顺手，儿童看不见够不着（优选带儿童安全锁扣）
-  - 三处别放：① 别放卫生间（淋浴高温潮气令药品提前变质）；② 远离炉灶、水槽与发热电器；③ 药品别放汽车手套箱（车载急救包只放包扎工具，药品另论）
-  - 多久查一次：国内卫健委与药师口径——**每 3 个月自查 1 次**效期与性状；美国红十字会口径——**每年 1 次完整翻箱复核**（两节点互补）
-  - 检查五步（美国红十字会）：① 查箱体开合与破损锈蚀 → ② 逐件查包装渗漏污渍与效期 → ③ 清箱内灰尘碎屑 → ④ 换掉过期/损坏品 → ⑤ 写下本次检查日期贴箱边
-- **Images**: `kit_storage.png`（上半区左侧透明插画）
-- **Motion suggestion**: `p06-cadence-badge`（「每 3 个月自查」圆角焦点徽章）作为 Morph 起点，切至 P07 时平滑缩移至保质期图表右上角作持续呼应
-- **Fact IDs**: F029, F030, F031, F032, F033, F034, F035, F036, F037, F040
+  - 正确存放（配 `kit_storage.png`）：阴凉 · 干燥 · 避光 · 儿童锁——放客厅或书房抽屉、橱柜，大人顺手秒拿，儿童看不见够不着（优选带安全锁扣）。
+  - 这三处千万别放：① 别放卫生间柜子（高温潮气致药变质失效）；② 远离炉灶、水槽与发热电器（热源水汽加速受潮）；③ 药品别放汽车手套箱（过热过冷受潮，车载包只放包扎工具）。
+  - 复检周期：每 3 个月自查、1 年彻底翻箱复核（国内卫健委/药师口径每 3 个月查效期与性状；美国红十字会口径每年翻箱）。
+  - 复检五步法（美国红十字会）：`① 查箱体`（开合顺畅有无破损锈蚀）→ `② 查效期`（逐件查渗漏污渍与过期）→ `③ 清灰尘`（倒空擦净灰尘碎屑）→ `④ 换破损`（过期受潮损坏立刻补换）→ `⑤ 记日期`（写下检查日期贴箱边）。
+- **Composition**: 上半区左图（`kit_storage.png`）+ 右侧正确存放四关键词胶囊与说明，中段横向三联紧凑禁区红卡（带浴室/火焰/汽车图标），下段双口径复检节律条 + 开放式五步编号阶梯流程（每步紧凑贴合单行/双行说明，绝不拉高空框）。
 
-#### Slide 07 - 保质期参考：常见物资能放几年？
+#### Slide 07 - 保质期量化参考：常见物资能放几年？
 
-- **Audience move**: 觉得纱布、软膏、湿巾买一次就能用十年 → 看清不同品类 1–5 年的明显保质期梯度，明白为什么软膏湿巾必须高频巡检，以及「没过期也要换」的 3 条红线
-- **Relationships**: 六类急救物资按保质期下限（年）构成数值排序对比（chart/horizontal_bar_chart），底部三条「未过期也须提前换」信号与上方柱图形成风险补充（link）
-- **Composition**: Reference — 呼吸感数据专页：顶部左侧大标题与副题，右侧承接 P06 Morph 滑入的「每 3 个月自查」焦点徽章；中部全幅原生校准水平条形图（朱红标 1–2 年高频更换、暖赭标 3 年、墨绿标 4–5 年耐放品类），留足坐标与数值空间；底部燕麦色横条列出 3 个「未过期也立刻换」的实物信号。
+- **Audience move**: 通过清晰量化条形图一眼锁定短效软膏与湿巾，并掌握“未过期也必须立刻更换”的 3 个实物失效信号
+- **Relationships**: contrast(6 类物资按保质期下限 1–5 年分层对比); membership(3 个提前更换信号)
+- **Rhythm**: breathing
 - **Title**: 常见物资能放几年？
-- **Core message**: 烧伤软膏与消毒湿巾仅 1–2 年就可能失效，而未拆封纱布工具可达 5 年——短效软膏湿巾是每 3 个月自查的重点
+- **Core message**: 软膏和湿巾 1–2 年最快到期，效期内失黏、受潮、变色也必须立刻换
+- **Native-ready**: shelf-life-bar=yes
 - **Content**:
-  - 数据口径说明：按美国红十字会急救包保质期参考下限（单位：年；区间项标注完整区间并取下限提前提醒）
-  - 烧伤软膏（参考 1–2 年）：1 年（高频盯防）
-  - 酒精湿巾：2 年（高频盯防）
-  - 抗生素软膏：2 年（高频盯防）
-  - 洗眼液：3 年（中期复核）
-  - 免洗洗手液（参考 4–5 年）：4 年（长效巡检）
-  - 无菌纱布·绷带·胶带·工具（包装完好）：5 年（长效巡检）
-  - 没过期也要换的 3 个信号：① 创可贴与医用胶布久放黏性明显下降；② 纱布包装受潮或发黄变色；③ 药片变色、粘连、变软变硬、开裂缺角或有异味
-- **Visualization**: `p07-shelf-life-chart` — 水平条形图（`chart/horizontal_bar_chart`），展示 6 类急救物资保守保质期下限（1, 2, 2, 3, 4, 5 年），短效 1–2 年以朱红高亮、3 年以暖赭区分、4–5 年以草本墨绿呈现
-- **Native-ready**: p07-shelf-life-chart=yes
-- **Motion suggestion**: 接收来自 P06 的 `cadence-badge` 焦点徽章 Morph（落位于标题右侧独立组，绝不触碰原生图表组 `p07-shelf-life-chart`）
-- **Fact IDs**: F038, F039, F075
+  - 原生水平条形图（美国红十字会保质期参考下限，单位：`年`）：
+    - `烧伤软膏 (1–2年)`: 1
+    - `酒精湿巾`: 2
+    - `抗生素软膏`: 2
+    - `洗眼液`: 3
+    - `免洗洗手液 (4–5年)`: 4
+    - `纱布·胶带·剪镊工具`: 5
+  - 颜色分层图例：`1–2 年·高频盯防`（珊瑚红） / `3 年·中期复核`（温润琥珀） / `4–5 年·包装完好耐放`（医疗翠青绿）；提示角标：`每 3 个月自查 · 重点盯紧短效软膏`
+  - 没到有效期也要立刻换的 3 个信号：
+    - `01 创可贴与胶布`：放久未必变质，但黏性会明显下降，贴不牢立刻更换
+    - `02 无菌纱布敷料`：外包装一旦受潮、破损或发黄变色，无菌失效必须换
+    - `03 盒内常备药品`：药片变色、粘连、开裂、软硬异常或有异味均禁服
+- **Composition**: 上中段大面积白底卡片承载原生可编辑水平条形图（含顶部分层图例与角标），下段三条横向紧致信号带（左翠青/琥珀编号徽标、右品名+单行/双行判断标准，紧贴文本高度零空洞）。
 
-### Part 3: 两条现场急救流程与长按总表
+### Part 3: 两大现场急救流程
 
-#### Slide 08 - 现场急救一：割伤出血怎么处理
+#### Slide 08 - 现场急救流程（一）：割伤出血怎么处理
 
-- **Audience move**: 家里有人切菜或摔伤流血时手忙脚乱，甚至拔异物、撒止血粉或揭掉浸透的纱布 → 沿着清晰分叉流程图 3 秒判断轻重，掌握「小伤湿润护创」与「大出血打 120 + 原位加压」的保命动作
-- **Relationships**: 顶部伤情判断节点分叉链接（order + link）到左侧「小伤口 4 步自理」与右侧「大出血 4 步急救」两条并行流程，底部汇总「何时就医 / 破伤风 / 立即打 120 四种情况」红线提示（contrast）
-- **Composition**: Reference — 拓扑装配流程图：顶部居中判断菱形/胶囊节点经真实连接线箭头分叉为左右双轨竖向流程（左墨绿轨 4 步小伤口、右朱红轨 4 步大出血，步骤间以真实箭头连接符串联，右轨旁嵌 `cut_press.png` 压迫止血手绘小图与止血带保守红线注记）；底部通栏朱红边框提示条列出破伤风就医信号与立即拨打 120 的 4 种情况。
+- **Audience move**: 遇到割伤时先完成轻重分诊，小伤口按四步规范清创保护，大出血立即拨打 120 并正确加压止血
+- **Relationships**: contrast(小伤口自行处理四步 vs 大出血先打120四步); order(两侧各自 1→2→3→4 急救时序)
+- **Rhythm**: dense
 - **Title**: 割伤出血怎么处理
-- **Core message**: 先分轻重：小伤口冲净消毒后湿润覆盖；大出血先打 120、不拔深嵌异物、用纱布用力直压且渗血只加盖不揭原敷料
+- **Core message**: 先判轻重深浅：小伤口四步规范清护，深脏涌血先打 120 再持续直压止血
 - **Content**:
-  - 起点判断：先看出血量与伤口深度（浅小可控 → 走左轨；深、脏、喷涌或不确定 → 走右轨）
-  - 左轨 · 小伤口自理：① 洗手并轻压抬高止血 → ② 流动清水或 0.9% 生理盐水冲净（周围可用肥皂勿入伤口；酒精消毒镊子去浅表污物）→ ③ 碘伏由内向外消毒 → ④ 薄涂抗生素软膏/凡士林并覆纱布或创可贴（勿自然风干、包扎勿过紧；换药口径：Mayo 建议每日或沾湿即换，国内国防部网科普指一般 3–5 天，按医嘱/创面情况执行）
-  - 右轨 · 大出血急救：① 立即拨打 120，有条件戴一次性手套，勿拔除深嵌或较大异物、不探查伤口 → ② 覆盖无菌纱布手掌用力直接按压；渗血只在原敷料上叠加新纱布继续压，绝不揭下原敷料 → ③ 先盖后包、力度适中、持续止血（眼伤/异物处/疑颅骨骨折勿按压）→ ④ 平躺保暖并观察休克征象，疑骨折或头颈脊柱伤勿搬动
-  - 止血带红线：仅四肢危及生命且压迫无效并受过训练时使用成品止血带；禁用电线/尼龙绳/皮带自制；一旦扎紧切勿自行松开或取下，务必记下使用时间交给急救人员处理
-  - 就医与 120 红线：深脏伤口且近 5 年未打破伤风疫苗，或出现红肿渗液发热应就医；立即打 120 四情形：疑似心梗的胸痛或胸口压榨感（不要等待）、意识模糊/抽搐昏迷、严重创伤出血不止、呼吸困难面色青紫
-- **Images**: `cut_press.png`（紧贴右轨直接压迫止血步骤的透明手绘动作小图）
-- **Fact IDs**: F017, F041, F042, F043, F044, F045, F046, F047, F048, F049, F050, F051, F052, F053, F054, F055, F056, F078
+  - 分诊决策头（配 `cut_press.png`）：先判轻重与深浅 → 左路「浅小可控 · 小伤口自行处理四步」 vs 右路「深/脏/涌血 · 大出血先打 120 再急救」
+  - **小伤口四步**：
+    1. 洗手 + 轻压止血（抬高伤处直至止血）
+    2. 清水或生理盐水冲净（肥皂只洗周围勿入伤口，酒精镊子去污，清不净须就医）
+    3. 碘伏由内向外消毒（不回头碰伤口）
+    4. 湿润覆盖勿风干过紧（薄涂凡士林/软膏覆纱布；换药 Mayo 每日/沾湿即换，国防部网一般 3–5 天）
+  - **大出血四步**：
+    1. 立即打 120 + 戴手套（切勿拔出深嵌异物或探查伤口）
+    2. 手掌直接用力按压（覆无菌纱布直压，渗血绝不揭原敷料，原位叠加继续压）
+    3. 先盖后包稳妥固定（眼伤/异物/疑颅骨骨折勿按压）
+    4. 平躺保暖减少搬动（观察休克征象，疑骨折/头颈脊柱伤勿搬动）
+  - 止血带红线：仅四肢致命大出血且受训时用成品，禁电线皮带自制；一旦扎紧切勿自行松开或取下，务必记下使用时间交给急救人员。
+  - 急救底栏：即打 120（疑似心梗胸痛/压榨感勿等 · 昏迷抽搐 · 大出血 · 呼吸困难）；就医/破伤风（深脏伤近 5 年未打破伤风，或红肿热痛渗液扩大须就医）。
+- **Composition**: 顶部左标题与分诊决策头 + 右侧 `cut_press.png` 加压止血示意，中段翠绿（左·小伤口）与珊瑚红（右·大出血）双列四步对照流程，下段琥珀色止血带红线带 + 深炭红急救 120/就医分界底栏。
 
-#### Slide 09 - 现场急救二：烫伤五步：冲·脱·泡·盖·送
+#### Slide 09 - 现场急救流程（二）：烫伤五步：冲·脱·泡·盖·送
 
-- **Audience move**: 烫伤后本能去抹牙膏、酱油、敷冰块或挑破水疱 → 牢记「冲·脱·泡·盖·送」五步硬参数，第一秒就打开 15–25℃ 常温自来水冲满 15–30 分钟
-- **Relationships**: 冲 → 脱 → 泡 → 盖 → 送五步构成严格单向时序拓扑流程（order），紧邻各步挂载关键参数与人群禁忌，底部三项严禁土方构成强反差警示（contrast）
-- **Composition**: Reference — 拓扑装配五步纵向阶梯流程图：左侧贯穿一条真实带箭头连接符串联的「冲 → 脱 → 泡 → 盖 → 送」五枚大字序号徽章，右侧为对应五张等宽动作卡（第 1 步「冲」旁嵌 `burn_water.png` 手绘冲水小图并重点突出 `15–25℃ · 15–30 分钟`；第 5 步「送」转为朱红强调送医门槛）；底部通栏禁用警示条列出严禁涂抹物、严禁冰敷与水疱 1 cm 分界原则。
+- **Audience move**: 牢记“冲·脱·泡·盖·送”五字标准步骤、明确送医指征，并彻底戒掉涂牙膏酱油、冰敷与挑水疱三大误区
+- **Relationships**: order(冲→脱→泡→盖→送五步时序流程); contrast(标准五步处置 vs 三条绝不能做的红牌禁忌)
+- **Rhythm**: dense
 - **Title**: 烫伤五步：冲·脱·泡·盖·送
-- **Core message**: 烫伤黄金第一步是用 15–25℃ 常温流动水持续冲 15–30 分钟，绝不冰敷、不涂牙膏酱油、不挑破水疱
+- **Core message**: 烫伤黄金第一步是 15–25℃ 流动水冲足 15–30 分钟，绝不涂偏方、不冰敷、不挑泡
 - **Content**:
-  - 01 冲（最关键）：立即用 15–25℃ 常温自来水持续冲洗 **15–30 分钟**（至少 15 分钟；国际 NHS / ANZCOR 建议至少 20 分钟，事发 3 小时内降温仍有意义）
-  - 02 脱：充分冲凉后轻柔脱衣，肿胀前先摘戒指手表；衣物与皮肤粘连时，用剪刀剪开周围、保留粘连处，绝不硬撕
-  - 03 泡：小面积烫伤可冷水浸泡 **10–20 分钟**；大面积烫伤及老人、婴幼儿禁止久泡，未伤部位注意保暖防低体温
-  - 04 盖：用无菌纱布或干净棉布轻覆创面；冷却后也可用干净保鲜膜**平铺**覆盖勿缠绕，禁用创可贴等黏性敷料
-  - 05 送（立即急诊）：烫伤面积大于手掌（或直径 >8 cm）、起泡变色/干硬焦黑、位于头面部/手足/大关节/会阴、婴幼儿或老人、渗液异味，以及化学或电烧伤
-  - 绝对禁止：严禁涂牙膏、酱油、醋、香油、黄油、草木灰或药膏（封热加重伤情）；严禁冰块/冰水直接冰敷；严禁自己挑破水疱（<1 cm 保留，>1 cm 交医生处理）
-- **Images**: `burn_water.png`（紧贴第 1 步「冲」右侧的透明手绘冲水动作小图）
-- **Fact IDs**: F057, F058, F059, F060, F061, F062, F063, F064, F065, F066, F067, F068, F069, F070, F071, F077
+  - 顶部配图 `burn_water.png` + 五字口诀摘要带
+  - 五步纵列流程：
+    - **冲**：15–25℃ 常温水冲 15–30 分钟（至少 15 分钟越早越好；NHS/ANZCOR 建议至少 20 分钟，事发 3 小时内降温仍有帮助）
+    - **脱**：冲后轻脱衣物，先摘戒指手表；若衣物粘连皮肤，用圆头剪刀剪开周围、保留粘连部分，绝不硬撕
+    - **泡**：小面积冷水泡 10–20 分钟；大面积烫伤及老人、婴幼儿禁止久泡，注意保暖防低体温
+    - **盖**：无菌纱布轻覆或冷却后保鲜膜平铺（切勿缠绕肢体，禁用创可贴或带黏性敷料）
+    - **送**：面积大于手掌（直径 >8 cm）、起泡变色干硬焦黑；累及头面、手足、会阴、大关节；婴幼儿/老人；化学或电烧伤 → 立即送医急诊
+  - 三条绝不能做的底卡：`严禁涂偏方`（牙膏酱油醋香油黄油封热加重损伤）· `严禁冰块冰敷`（导致进一步冻伤）· `严禁挑破水疱`（<1 cm 保留护创，>1 cm 交医生处理）。
+- **Composition**: 顶部标题与右侧 `burn_water.png` 冲洗插画并置，中段纵列连接线串联的五步徽章条目（大字圆徽“冲/脱/泡/盖/送”+ 右侧紧凑实务操作说明），底段三列紧致珊瑚红禁止卡（精准贴合三行文案高度，绝无底部空白）。
 
-#### Slide 10 - 收尾总表：一张总表，长按保存
+### 收藏总表
 
-- **Audience move**: 看完九张卡片需要一页随时翻看、对照采购与每季度自查的浓缩行动工具 → 长按保存这张清晰总表，并在合上页面前记住「备对药 + 懂急救」的家庭培训行动建议
-- **Relationships**: 四大类目作为行记录 ×「必配核心项 / 避坑红线 / 复检与效期」三列属性构成标准记录表格（table/record_table）
-- **Closing impact**: 绑定收尾行动句为「备对药 + 懂急救才是双重保障：建议每个家庭至少一人参加红十字会或急救中心的基础培训，学会止血、包扎与心肺复苏」；可调构图参考为顶部清晰保存提示标题 + 中部全幅原生语义记录总表（四行四列，高可读 32px 正文与温和斑马纹）+ 底部草本墨绿行动呼吁卡与完整权威参考署名。
-- **Composition**: Reference — 收藏收尾卡：顶部标题与「长按保存 · 照单采购 · 每 3 个月勾检」眉标；中部占据核心画幅的原生语义记录总表（`table/record_table`）；底部温暖收尾行动卡（引用 F076 双重保障建议）与完整官方出处索引。
+#### Slide 10 - 收藏总表：一张总表，长按保存
+
+- **Audience move**: 收获一页可长按保存并随时核对的全景速查表，并立刻采取“今晚清箱 + 设 3 个月提醒 + 家人学急救”行动
+- **Relationships**: membership(4×4 总表汇总四类配置、避坑红线与复检效期)
+- **Rhythm**: anchor
 - **Title**: 一张总表，长按保存
-- **Core message**: 按表配齐四类、避开四大高频坑、定好 3 个月自查提醒，再让家里至少一人学一次基础急救
+- **Core message**: 「备对药」+「懂急救」才是双重保障；今晚对照总表清一次药箱，设好每 3 个月复检提醒
+- **Native-ready**: master-kit-table=yes
 - **Content**:
-  - 表格列头：分类 | 必配核心项（品类级） | 避坑红线 | 复检与参考效期
-  - 行 1 · 01 止血包扎：无菌纱布、多种尺寸创可贴、医用胶带、弹力绷带、三角巾 | 止血粉有争议不作必配；大出血渗血不揭原敷料；止血带禁自制 | 包装完好约 5 年；受潮失黏即换
-  - 行 2 · 02 清洗消毒：医用碘伏 + 无菌棉签/棉球、0.9% 生理盐水、消毒湿巾 | 清理红药水与紫药水；75% 酒精与碘酒勿直接涂开放伤口 | 湿巾约 2 年；每 3 个月查密封
-  - 行 3 · 03 常用药：退烧止痛/抗过敏/肠胃/外用止痛/解暑 5 类 + 老人小孩专配 | 不囤货不凭经验用药；变色开裂即弃；丢弃前破坏药盒包装 | 软膏 1–2 年；每 3 个月必查效期
-  - 行 4 · 04 工具防护：一次性外科手套、圆头剪刀、镊子、体温计、血压计、口罩、联系卡 | 别放卫生间、灶台旁；药品别放车内手套箱；防儿童触及 | 工具可达 5 年；每年彻底翻箱 + 校血压计
-  - 收尾行动卡：「备对药」加「懂急救」才是双重保障——建议每个家庭至少有一人参加一次红十字会或急救中心的培训，学会止血、包扎、心肺复苏等基础技能（广州市卫健委）
-  - 权威出处汇总：应急管理部《全国基础版家庭应急物资储备建议清单》· 北京急救中心《家庭医疗应急物品指导目录》· 广州市卫健委 · 广西药监局 · 国家药监局 · 首都之窗 · 国防部网 · 美国红十字会 · Mayo Clinic · MedlinePlus · NHS · ANZCOR
-- **Visualization**: `p10-master-checklist` — 原生语义记录总表（`table/record_table`），4 行数据 × 4 列，完整承载 `ppt-master.semantic-table.v2` 单元格样式、列宽、对齐与细横线分割
-- **Native-ready**: p10-master-checklist=yes
-- **Fact IDs**: F001, F009, F010, F011, F012, F013, F014, F018, F019, F021, F024, F028, F029, F030, F032, F035, F037, F038, F039, F048, F073, F075, F076
+  - 原生 4×4 语义总表（表头：`四大分类` | `必配核心项（品类）` | `避坑红线` | `复检与效期`）：
+    - `01 止血包扎` | 无菌纱布、医用胶带、多尺寸创可贴、弹力绷带、三角巾 | 止血粉有争议不列必配；渗血不揭原敷料；止血带禁自制 | 完好约 5 年；受潮失黏即换
+    - `02 清洗消毒` | 医用碘伏 + 无菌棉签棉球、0.9% 生理盐水、消毒湿巾 | 全清红药水紫药水；酒精碘酒勿直接涂开放伤口 | 湿巾约 2 年；每 3 个月查封
+    - `03 常用药` | 退烧、过敏、肠胃、外用、解暑 5 类 + 老人小孩专配 | 不囤货看说明书；变色开裂即弃；弃前破坏药盒包装 | 软膏 1–2 年；每 3 个月必查
+    - `04 工具防护` | 外科手套、圆头剪刀、镊子、体温计、血压计、口罩、联系卡 | 别放卫生间灶台旁；药品别放车手套箱；防儿童触及 | 工具达 5 年；每年翻箱校电
+  - 底部呼吁与行动小贴士：「备对药」+「懂急救」才是双重保障（建议每个家庭至少有一人参加一次红十字会或急救中心基础培训，学会止血、包扎与心肺复苏，广州市卫健委建议）；行动小贴士：今晚对照总表清一次药箱，手机日历设好「每 3 个月复检」提醒。
+  - 完整出处：应急管理部 · 北京急救中心 · 广州市卫健委 · 广西与国家药监局 · 首都之窗 · 国防部网 · 美国红十字会 · Mayo Clinic · MedlinePlus · 英国 NHS · ANZCOR
+- **Composition**: 顶部收藏眉标与标题，中段醒目原生可编辑 4×4 语义总表（翠青深绿表头 + 斑马柔米交替行，精确控列宽零中文单字孤行），下方翠青底行动倡议卡与小贴士，最底完整权威来源栏。
 
-## X. Speaker Notes Requirements
+## Forbidden
 
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: 严格立足每页最终 SVG 内容与已验证事实（F001–F078），不做未经溯源的剂量或诊断建议；每页讲稿补充生活化场景代入与平实易懂的转场衔接
-- **Total duration**: 约 8–10 分钟（每张卡片 45–65 秒，适合社区健康微课或家庭科普短视频口播）
-- **Notes style**: 温和实用、像社区医生或急诊科普朋友面对面聊天的口语化表达（conversational community-health-talk）
-- **Presentation purpose**: 让普通中国家庭读者照着四类骨架把急救包配齐、清退禁用旧物并合规处理过期药、落实存放与 3 个月检查节奏，并记住割伤与烫伤的正确急救流程
+- No AI-generated images (user)
+- No cropping or aspect-ratio distortion of the 9 provided illustrations (user)
+- No text or badges below 4.5:1 WCAG contrast against their background (user)
+- No tall empty lower voids inside cards or boxes (user)
+- No specific drug dosage recommendations beyond category-level configuration (user)
