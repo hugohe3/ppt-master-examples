@@ -1,30 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "stats": {
-    "examples": 86,
-    "pages": 1182,
-    "templates": 86
+    "examples": 87,
+    "pages": 1174,
+    "templates": 87
   },
   "benchmarks": {
     "pritzker_2026": {
       "id": "pritzker_2026",
       "title": "2026 Pritzker Laureates · Model Benchmark",
       "titleZh": "2026 普利兹克奖大师季 · 多模型评测",
-      "description": "Each model receives the same article and one of two standard briefs. The prompt, engine version and actual generation mode are recorded separately. The full brief can produce Quick or Guided output on v8.1.",
-      "descriptionZh": "各模型使用同一篇原文和两种标准提示词之一，不指定页数、配色或版式。提示词、引擎版本和执行模式分别记录。v8.1 使用完整提示词时，模型可能选择快速或常规模式。",
+      "description": "All 9 active models run on PPT Master v8.3.0 (Quick Mode default) with one unified, zero-steering simple prompt — no page count, palette, layout, or tool hints. Historical controls retain their original prompts.",
+      "descriptionZh": "全部 9 个活跃模型统一在 PPT Master v8.3.0（默认 Quick Mode）下使用同一句零引导极简提示词生成——不指定页数、配色、版式或构图工具；历史对照样本保留原提示词记录。",
       "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
       "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
       "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
       "prompts": {
         "default": {
-          "label": "Full brief with delegated decisions",
-          "labelZh": "完整提示词（全权委托）",
+          "label": "Unified simple prompt (v8.3.0)",
+          "labelZh": "统一极简提示词（v8.3.0）",
+          "text": "请根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 制作一份中文 PPT。"
+        },
+        "legacy_default": {
+          "label": "Legacy full brief (v7.3.0 / Dec 2026 control)",
+          "labelZh": "历史完整提示词（旧版对照）",
           "text": "请根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 制作一份用于建筑美学专题分享、并适合会后留存查阅的高水准 PPT。请充分提炼原文内容并善用原文实景图片，配齐演讲稿与克制的动画过渡，走完整流程；所有确认环节全权委托你自行决定，不要启动确认页面也不要中途停下来等我确认，直接完成并导出最终 PPTX。"
         },
-        "quick": {
-          "label": "Quick brief",
-          "labelZh": "快速提示词",
+        "legacy_quick": {
+          "label": "Legacy quick brief (earlier control)",
+          "labelZh": "历史快速提示词（旧版对照）",
           "text": "请根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 快速制作一份用于建筑美学专题分享的高水准 PPT，善用原文实景图片并配齐演讲稿与过渡动画，直接导出最终 PPTX。"
         }
       }
@@ -65,6 +70,1200 @@
     }
   },
   "projects": [
+    {
+      "id": "ppt169_pritzker_2026_minimax_m4",
+      "title": "MiniMax-M4 · 暗黑影展胶片与手绘建筑结构图",
+      "description": "MiniMax-M4（Qoder CLI）在统一极简提示词下 40m35s 完成 24 页全暗底影展画廊风作品，框内文字仅 2.7%。封面以 studio:205 黑金齿孔胶片入场，三幕暗调章节页气场统一，并在 LACMA、塞内加尔歌德学院与淡江大桥页内绘制了清晰的手绘建筑剖面、院落平面与单塔斜拉桥结构图。",
+      "icon": "🏛️",
+      "color": "#C69749",
+      "style": "benchmark",
+      "styleName": "Dark Cinema Exhibition",
+      "desc": "MiniMax-M4 (Qoder CLI) crafts a distinctive 24-slide dark-gallery exhibition deck in 40m35s: dark-gold studio:205 perforated filmstrip cover, dramatic full-bleed act dividers, and bespoke vector architectural elevation/plan diagrams for LACMA, Dakar, and Danjiang Bridge.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Dark Gallery",
+        "Filmstrip Cover"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "MiniMax-M4",
+        "runtime": "Qoder CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 40.58,
+        "durationText": "40m35s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 1,
+        "morphSlides": 0,
+        "mediaImages": 40,
+        "notes": 24
+      },
+      "folder": "ppt169_pritzker_2026_minimax_m4/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:41:56Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_minimax_m4/exports/ppt169_pritzker_2026_minimax_m4.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "2026 普利兹克奖大师季：8座新作，8种深耕",
+          "desc": "8 座新作"
+        },
+        {
+          "file": "02_roster.svg",
+          "title": "一年之内，八座新作",
+          "desc": "预计 2026 开幕"
+        },
+        {
+          "file": "03_section_time.svg",
+          "title": "时间的耐心",
+          "desc": "有人耗时二十年打磨一座场馆，用极致耐心对抗时代浮躁。"
+        },
+        {
+          "file": "04_zumthor_establish.svg",
+          "title": "洛杉矶 LACMA大卫·格芬画廊",
+          "desc": "20 年打磨的诗意艺术方舟"
+        },
+        {
+          "file": "05_zumthor_read.svg",
+          "title": "七个亭子，一座方舟",
+          "desc": "建筑是场所的诗意容器"
+        },
+        {
+          "file": "06_gehry_establish.svg",
+          "title": "阿布扎比古根海姆博物馆",
+          "desc": "近 20 年"
+        },
+        {
+          "file": "07_gehry_read.svg",
+          "title": "碰撞、褶皱与日光",
+          "desc": "建筑无边界、创意无极限"
+        },
+        {
+          "file": "08_section_land.svg",
+          "title": "土地的记忆",
+          "desc": "有人坚守本土人文，让建筑扎根土地、温暖人心。"
+        },
+        {
+          "file": "09_ando_establish.svg",
+          "title": "苏州 H+ 美术馆",
+          "desc": "上塘河畔"
+        },
+        {
+          "file": "10_ando_read.svg",
+          "title": "从土地的记忆里，长出建筑",
+          "desc": "让建筑归于自然，让艺术治愈人心"
+        },
+        {
+          "file": "11_chipperfield_establish.svg",
+          "title": "米兰圣朱利亚冰球馆",
+          "desc": "千年罗马竞技场的现代回响"
+        },
+        {
+          "file": "12_chipperfield_read.svg",
+          "title": "把历史原型，译成当代语汇",
+          "desc": "三道金属环带"
+        },
+        {
+          "file": "13_kere_establish.svg",
+          "title": "塞内加尔歌德学院",
+          "desc": "本土土砖"
+        },
+        {
+          "file": "14_kere_read.svg",
+          "title": "顺应自然，而非与之对抗",
+          "desc": "出生在非洲的凯雷，始终坚持以本土材料与可持续建造服务社区。"
+        },
+        {
+          "file": "15_section_edge.svg",
+          "title": "边界的突破",
+          "desc": "有人突破边界、颠覆常规，用创意拓展建筑的无限可能。"
+        },
+        {
+          "file": "16_zaha_establish.svg",
+          "title": "淡江大桥",
+          "desc": "全球最长"
+        },
+        {
+          "file": "17_zaha_read.svg",
+          "title": "一座桥的结构实验",
+          "desc": "即便大师已逝，其永不设限、突破边界的建筑思想，仍在这座桥梁中延续着生命力。"
+        },
+        {
+          "file": "18_foster_establish.svg",
+          "title": "上海嘉艺术",
+          "desc": "苏州河畔"
+        },
+        {
+          "file": "19_foster_read.svg",
+          "title": "由内而外，生长成花瓣",
+          "desc": "这座展馆并非传统意义上的白盒子，更像一座在城市中缓慢生长的生命体。"
+        },
+        {
+          "file": "20_oma_establish.svg",
+          "title": "纽约新美术馆扩建",
+          "desc": "双强联动，新旧艺术共生"
+        },
+        {
+          "file": "21_oma_read.svg",
+          "title": "扩建前后：一条街的两种表情",
+          "desc": "通透立面 · 错落空间 · 开放布局"
+        },
+        {
+          "file": "22_synthesis.svg",
+          "title": "三种深耕的姿态",
+          "desc": "时间的耐心"
+        },
+        {
+          "file": "23_closing.svg",
+          "title": "所有传世的经典，皆源于日复一日的坚守",
+          "desc": "有人耗时二十年打磨一座场馆，用极致耐心对抗时代浮躁。"
+        },
+        {
+          "file": "24_sources.svg",
+          "title": "《2026“普利兹克奖大师季”：8 座新作，8 种深耕》",
+          "desc": "作者：孙琬童"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_glm54",
+      "title": "GLM-5.4 · 齿孔胶片封面与真实坐标世界地图",
+      "description": "GLM-5.4（Qoder CLI）在统一极简提示词下 33m07s 完成 15 页暖纸建筑画册，框内文字仅 3.0%、0 描边框。封面自主调用 studio:205 构造带黑底与圆齿孔的倾斜双列电影胶片墙，P03 用 geo_map.py 真实城市经纬度生成 Robinson 投影世界地图，P07 暗调淡江大桥形成中段转折。",
+      "icon": "🏛️",
+      "color": "#A33E2B",
+      "style": "benchmark",
+      "styleName": "Filmstrip & Geo Atlas",
+      "desc": "GLM-5.4 (Qoder CLI) creates a crisp 15-slide warm-paper editorial deck in 33m07s with 3.0% enclosed text and zero stroked panels: an autonomous studio:205 perforated tilted 35mm filmstrip cover, a real-coordinate Robinson world map, and minimalist Swiss metric typography.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Filmstrip Cover",
+        "Geo Map"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "GLM-5.4",
+        "runtime": "Qoder CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 33.12,
+        "durationText": "33m07s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 82,
+        "morphSlides": 0,
+        "mediaImages": 18,
+        "notes": 15
+      },
+      "folder": "ppt169_pritzker_2026_glm54/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:34:28Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_glm54/exports/ppt169_pritzker_2026_glm54.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "2026 普利兹克奖大师季：8座新作，8种深耕",
+          "desc": "8座新作"
+        },
+        {
+          "file": "02_thesis.svg",
+          "title": "不同于网红建筑的转瞬即逝，这些大师新作是岁月沉淀的匠心深耕，是建筑、自然、人文与时代",
+          "desc": "不同于网红建筑的转瞬即逝，这些大师新作是岁月沉淀的匠心深耕，是建筑、自然、人文与时代的深度结合。"
+        },
+        {
+          "file": "03_map.svg",
+          "title": "从苏州河畔到沙漠腹地",
+          "desc": "8 座新作，横跨亚、欧、北美、非四大洲"
+        },
+        {
+          "file": "04_index.svg",
+          "title": "八座新作 · 一览",
+          "desc": "安藤忠雄 · 1995"
+        },
+        {
+          "file": "05_ando.svg",
+          "title": "苏州 H+ 美术馆",
+          "desc": "安藤忠雄"
+        },
+        {
+          "file": "06_chipperfield.svg",
+          "title": "米兰圣朱利亚冰球馆",
+          "desc": "“顶级的建筑不是刻意的标新立异，而是在功能与美学之间找到最优平衡，让公共建筑真正服务于人、融入城市。”"
+        },
+        {
+          "file": "07_zaha.svg",
+          "title": "淡江大桥",
+          "desc": "跨越江河的流动态势"
+        },
+        {
+          "file": "08_foster.svg",
+          "title": "上海嘉艺术",
+          "desc": "诺曼·福斯特"
+        },
+        {
+          "file": "09_oma_sanaa.svg",
+          "title": "纽约新美术馆扩建",
+          "desc": "双强联动，新旧艺术共生"
+        },
+        {
+          "file": "10_zumthor.svg",
+          "title": "LACMA 大卫·格芬画廊",
+          "desc": "20年打磨的诗意艺术方舟"
+        },
+        {
+          "file": "11_gehry.svg",
+          "title": "阿布扎比古根海姆博物馆",
+          "desc": "沙漠中的“解构主义绝唱”"
+        },
+        {
+          "file": "12_kere.svg",
+          "title": "塞内加尔歌德学院",
+          "desc": "“顶级建筑从不是千篇一律的奢华，而是扎根土地、温暖人心的人文坚守。”"
+        },
+        {
+          "file": "13_numbers.svg",
+          "title": "深耕的刻度",
+          "desc": "平方英尺"
+        },
+        {
+          "file": "14_synthesis.svg",
+          "title": "三种深耕",
+          "desc": "以耐心对抗浮躁"
+        },
+        {
+          "file": "15_closing.svg",
+          "title": "这场普利兹克大师新作季，不仅是一场全球美学盛宴，更让我们明白：",
+          "desc": "2026 普利兹克奖大师新作季 · 结语"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_qwen4_max",
+      "title": "Qwen4-Max · 35mm 胶片 Morph 展开目录",
+      "description": "Qwen4-Max（Qoder CLI）在统一极简提示词下 28m43s 完成 12 页精悍画册，框内文字仅 1.3%、0 描边框。封面自主调用 studio:205 做出双列倾斜齿孔胶片，并以 Morph 转场将 8 格胶片直接平滑展开为 P02 的八作目录网格；P04 以 S 形曲面缝对比古罗马剧场与米兰冬奥冰球馆。",
+      "icon": "🏛️",
+      "color": "#AD512C",
+      "style": "benchmark",
+      "styleName": "Filmstrip Morph & Editorial",
+      "desc": "Qwen4-Max (Qoder CLI) crafts a tight 12-slide photo-editorial deck in 28m43s with 1.3% enclosed text and zero stroked panels: an autonomous studio:205 dual tilted 35mm filmstrip cover that Morphs into the 8-project directory grid on Slide 2, plus curved-seam comparison on Slide 4.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Filmstrip Cover",
+        "Morph"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "Qwen4-Max",
+        "runtime": "Qoder CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 28.72,
+        "durationText": "28m43s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 48,
+        "morphSlides": 1,
+        "mediaImages": 36,
+        "notes": 12
+      },
+      "folder": "ppt169_pritzker_2026_qwen4_max/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:30:04Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_qwen4_max/exports/ppt169_pritzker_2026_qwen4_max.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "从苏州河畔到沙漠腹地，读懂顶级建筑师的思考与坚守。",
+          "desc": "2026 普利兹克奖大师季"
+        },
+        {
+          "file": "02_overview.svg",
+          "title": "八座新作，一次全球巡礼",
+          "desc": "苏州H+美术馆"
+        },
+        {
+          "file": "03_ando.svg",
+          "title": "苏州H+美术馆",
+          "desc": "安藤忠雄"
+        },
+        {
+          "file": "04_chipperfield.svg",
+          "title": "米兰圣朱利亚冰球馆",
+          "desc": "戴卫·奇普菲尔德"
+        },
+        {
+          "file": "05_zaha.svg",
+          "title": "淡江大桥",
+          "desc": "跨越江河的流动态势"
+        },
+        {
+          "file": "06_foster.svg",
+          "title": "上海嘉艺术",
+          "desc": "诺曼·福斯特"
+        },
+        {
+          "file": "07_oma.svg",
+          "title": "纽约新美术馆扩建",
+          "desc": "OMA × SANAA"
+        },
+        {
+          "file": "08_lacma.svg",
+          "title": "大卫·格芬画廊 · LACMA",
+          "desc": "彼得·卒姆托"
+        },
+        {
+          "file": "09_gehry.svg",
+          "title": "阿布扎比古根海姆博物馆",
+          "desc": "沙漠中的“解构主义绝唱”"
+        },
+        {
+          "file": "10_kere.svg",
+          "title": "塞内加尔歌德学院",
+          "desc": "迪埃贝多·弗朗西斯·凯雷"
+        },
+        {
+          "file": "11_synthesis.svg",
+          "title": "三种深耕，一种坚守",
+          "desc": "以耐心对抗浮躁"
+        },
+        {
+          "file": "12_closing.svg",
+          "title": "所有传世的经典，皆源于日复一日的坚守。",
+          "desc": "源于对空间、自然、人文的极致敬畏与深度思考。"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_claude_sonnet55",
+      "title": "Claude Sonnet 5.5 (High) · 八窗斜切封面与双页专著",
+      "description": "Claude Sonnet 5.5 (High)（Antigravity CLI）在统一极简提示词下 17m54s 完成 22 页建筑专著。封面以 8 道全出血斜切窗口并列呈现八座新作与编号索引，0 描边框；八座建筑采用“满版主视觉 + 深度拆解”双页对开，配合 25 处异形裁切与 P20 开幕时间轴。",
+      "icon": "🏛️",
+      "color": "#B3482E",
+      "style": "benchmark",
+      "styleName": "Slanted Strip Monograph",
+      "desc": "Claude Sonnet 5.5 High (Antigravity CLI) builds a 22-slide book-like architectural monograph in 17m54s: an 8-strip slanted panoramic cover with numbered index, zero stroked boxes, and 2-slide Hero+Detail spreads for every laureate plus a custom opening calendar.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Slanted Cover",
+        "Monograph"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "Claude Sonnet 5.5 (High)",
+        "runtime": "Antigravity CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 17.9,
+        "durationText": "17m54s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 15,
+        "morphSlides": 0,
+        "mediaImages": 48,
+        "notes": 22
+      },
+      "folder": "ppt169_pritzker_2026_claude_sonnet55/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:19:15Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_claude_sonnet55/exports/ppt169_pritzker_2026_claude_sonnet55.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "8座新作，8种深耕",
+          "desc": "从苏州河畔到沙漠腹地，读懂顶级建筑师的思考与坚守"
+        },
+        {
+          "file": "02_ledger.svg",
+          "title": "2026：八位普利兹克奖得主的新作季",
+          "desc": "H+美术馆"
+        },
+        {
+          "file": "03_map.svg",
+          "title": "从苏州河畔到沙漠腹地",
+          "desc": "八座新作分布在亚洲、欧洲、北美与非洲。"
+        },
+        {
+          "file": "04_ando_hero.svg",
+          "title": "H+美术馆",
+          "desc": "在江南园林里写一首混凝土诗"
+        },
+        {
+          "file": "05_ando_detail.svg",
+          "title": "“立体园林—回游性”",
+          "desc": "让建筑归于自然，让艺术治愈人心"
+        },
+        {
+          "file": "06_chipperfield_hero.svg",
+          "title": "米兰圣朱利亚",
+          "desc": "千年罗马竞技场的现代回响"
+        },
+        {
+          "file": "07_chipperfield_detail.svg",
+          "title": "以当代语汇，重读历史原型",
+          "desc": "02 · 圣朱利亚冰球馆"
+        },
+        {
+          "file": "08_zaha_hero.svg",
+          "title": "淡江大桥",
+          "desc": "跨越江河的流动态势"
+        },
+        {
+          "file": "09_zaha_detail.svg",
+          "title": "近100%",
+          "desc": "全长。单塔不对称斜拉桥，全球同类型桥梁中跨度最长。"
+        },
+        {
+          "file": "10_foster_hero.svg",
+          "title": "上海嘉艺术",
+          "desc": "苏州河畔绽放的钢铁花瓣"
+        },
+        {
+          "file": "11_foster_detail.svg",
+          "title": "由内而外生长的“花瓣”",
+          "desc": "在高技派的美学外壳之下，福斯特真正思考的是：古典人文精神，如何通过现代材料重获新生。"
+        },
+        {
+          "file": "12_oma_hero.svg",
+          "title": "纽约新美术馆",
+          "desc": "双强联动，新旧艺术共生"
+        },
+        {
+          "file": "13_oma_detail.svg",
+          "title": "先锋解构，遇上轻盈通透",
+          "desc": "8200万美元"
+        },
+        {
+          "file": "14_zumthor_hero.svg",
+          "title": "LACMA 大卫·格芬画廊",
+          "desc": "20年打磨的诗意艺术方舟"
+        },
+        {
+          "file": "15_zumthor_detail.svg",
+          "title": "20 年反复打磨，一座没有等级的美术馆",
+          "desc": "彻底打破传统美术馆的层级化格局，摒弃艺术品的等级划分，让古典艺术与当代艺术平等共生、自由对话。"
+        },
+        {
+          "file": "16_gehry_hero.svg",
+          "title": "阿布扎比",
+          "desc": "古根海姆博物馆"
+        },
+        {
+          "file": "17_gehry_detail.svg",
+          "title": "解构语言，沙漠语境",
+          "desc": "建筑无边界，创意无极限"
+        },
+        {
+          "file": "18_kere_hero.svg",
+          "title": "塞内加尔歌德学院",
+          "desc": "夯土砖“屏风”，扎根乡土的温暖建筑"
+        },
+        {
+          "file": "19_kere_detail.svg",
+          "title": "顺应自然，而非与之对抗",
+          "desc": "猴面包树"
+        },
+        {
+          "file": "20_calendar.svg",
+          "title": "1 月到 5 月：六座新作接连揭幕",
+          "desc": "3月21日"
+        },
+        {
+          "file": "21_three_attitudes.svg",
+          "title": "八座新作，三种态度",
+          "desc": "有人耗时二十年打磨一座场馆，用极致耐心对抗时代浮躁。"
+        },
+        {
+          "file": "22_closing.svg",
+          "title": "所有传世的经典，皆源于日复一日的坚守，源于对空间、自然、人文的极致敬畏与深度思考。",
+          "desc": "结语 · 2026 普利兹克奖大师新作季"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_gpt63_astra",
+      "title": "GPT-6.3-Astra (ultra+fast) · 建筑画册与花瓣裁切",
+      "description": "GPT-6.3-Astra（Codex CLI，ultra + fast）在统一极简提示词下仅用 12m51s 完成 17 页画册风演示。全本 1,331 字、中位字号 17.2pt、0 描边框，含可点击跳转的世界地图与 3 组 Morph 转场；上海嘉艺术以 studio:398 四叶花瓣窗呼应“钢铁花瓣”，淡江大桥用 studio:307 四折屏风，达喀尔用陶土红拱门窗，结语以 B493 波浪三联收束。",
+      "icon": "🏛️",
+      "color": "#9E4F32",
+      "style": "benchmark",
+      "styleName": "Domus Monograph & Morph",
+      "desc": "GPT-6.3-Astra (Codex CLI, ultra+fast) delivers a restrained 17-slide Domus-style architectural monograph in 12m51s from the simple prompt: 1,331 chars, 17.2pt median text, clickable world map, 3 Morph transitions, quatrefoil petal study (studio:398) for Shanghai Jia Art, 4-panel bridge screen (studio:307), and B493 wave closing.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Morph",
+        "Study Recall"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "GPT-6.3-Astra (ultra+fast)",
+        "runtime": "Codex CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 12.85,
+        "durationText": "12m51s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 10,
+        "morphSlides": 3,
+        "mediaImages": 27,
+        "notes": 17
+      },
+      "folder": "ppt169_pritzker_2026_gpt63_astra/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:14:12Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_gpt63_astra/exports/ppt169_pritzker_2026_gpt63_astra.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "2026 普利兹克奖大师季：8座新作，8种深耕",
+          "desc": "普利兹克奖"
+        },
+        {
+          "file": "02_atlas.svg",
+          "title": "八座建筑，三条观察线索",
+          "desc": "水岸与视线"
+        },
+        {
+          "file": "03_waterfront.svg",
+          "title": "水岸与视线",
+          "desc": "在苏州，沿河走进美术馆，最后又在屋顶遇见水。"
+        },
+        {
+          "file": "04_suzhou.svg",
+          "title": "H+ 美术馆",
+          "desc": "把园林的游径引向屋顶"
+        },
+        {
+          "file": "05_shanghai.svg",
+          "title": "嘉艺术",
+          "desc": "上海 / 诺曼·福斯特"
+        },
+        {
+          "file": "06_danjiang.svg",
+          "title": "淡江大桥",
+          "desc": "一座桥塔立在河口。斜拉索向两侧展开，长短不一，在天际线上勾出不对称的轮廓。"
+        },
+        {
+          "file": "07_city.svg",
+          "title": "城市与街道",
+          "desc": "一座场馆怎样迎接上万名观众？"
+        },
+        {
+          "file": "08_milan.svg",
+          "title": "圣朱利亚冰球馆",
+          "desc": "这座冬奥场馆沿用古罗马剧场的环抱式布局，可容纳16,000 名观众。三道金属环带绕着椭圆形场馆展开，中间嵌入玻璃和灯带，夜晚的外"
+        },
+        {
+          "file": "09_new_york.svg",
+          "title": "新美术馆扩建",
+          "desc": "沿着白色主楼往右看，街角多了一道斜线。"
+        },
+        {
+          "file": "10_extension.svg",
+          "title": "从展厅里看见街道",
+          "desc": "新翼增加了约 5,574 平方米的建筑面积。楼梯沿着通透的外墙向上延伸，人们走到两层展厅之间，还能望见街上的动静。"
+        },
+        {
+          "file": "11_los_angeles.svg",
+          "title": "美术馆从大道上方跨过",
+          "desc": "LACMA 大卫·格芬画廊"
+        },
+        {
+          "file": "12_galleries.svg",
+          "title": "展厅之下，留出一片广场",
+          "desc": "七座混凝土亭子支起上层展厅，底下的开阔空间留给行人和公共活动。"
+        },
+        {
+          "file": "13_climate.svg",
+          "title": "气候与材料",
+          "desc": "同样面对烈日，金属与土砖各有遮阳的办法。"
+        },
+        {
+          "file": "14_abu_dhabi.svg",
+          "title": "古根海姆博物馆",
+          "desc": "锥体与曲面交错，金属外墙随着日照改变明暗。在沙漠气候里，设计团队还为展馆设置了遮阳和隔热系统。"
+        },
+        {
+          "file": "15_dakar.svg",
+          "title": "塞内加尔歌德学院",
+          "desc": "歌德学院"
+        },
+        {
+          "file": "16_reading_room.svg",
+          "title": "从庭院到阅览室",
+          "desc": "除了上课和看演出，大人和孩子还可以在这里围坐下来，一起读一本书。"
+        },
+        {
+          "file": "17_closing.svg",
+          "title": "建筑回应一方水土，也照顾人的日常",
+          "desc": "苏州 / 让人停步"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_kimi_k31_pro",
+      "title": "Kimi-K3.1-Pro · 四折屏风封面与跨库多图构图",
+      "description": "Kimi-K3.1-Pro（Qoder CLI，默认档位）在统一极简提示词下 16m52s 完成 15 页，SVG 质量与交付双 0 警告，正文中位 15.0pt、0% 小于 12pt。跨三库主动调用 5 处构图研究：封面以 studio:307 四折屏风切分淡江大桥，P02 用 B485 八作波浪全景，P03 弧形画框与 P07 斜切百叶章节页极具展陈张力。",
+      "icon": "🏛️",
+      "color": "#1E3A42",
+      "style": "benchmark",
+      "styleName": "Folding Screen & Studies",
+      "desc": "Kimi-K3.1-Pro (Qoder CLI) produces a zero-warning 15-slide gallery deck in 16m52s with 15.0pt median body text and 5 cross-library composition studies: studio:307 four-panel folding screen cover, B485 8-work curved panorama, studio:258 arc aperture divider, and C024 louvered chapter divider.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Study Recall",
+        "Zero Warnings"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "Kimi-K3.1-Pro",
+        "runtime": "Qoder CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 16.87,
+        "durationText": "16m52s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 0,
+        "morphSlides": 0,
+        "mediaImages": 21,
+        "notes": 15
+      },
+      "folder": "ppt169_pritzker_2026_kimi_k31_pro/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:06:54Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_kimi_k31_pro/exports/ppt169_pritzker_2026_kimi_k31_pro.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "普利兹克大师季",
+          "desc": "8座新作，8种深耕"
+        },
+        {
+          "file": "02_overview.svg",
+          "title": "八座新作，八种回答",
+          "desc": "真正的地标，不追逐瞬间；它回应土地、时间与公共生活。"
+        },
+        {
+          "file": "03_section_history.svg",
+          "title": "与历史对话",
+          "desc": "不是复制过去，而是让记忆继续发生。"
+        },
+        {
+          "file": "04_ando_hplus.svg",
+          "title": "在江南园林里写一首混凝土诗",
+          "desc": "以“立体园林—回游性”为核心，把江南园林的视线、步行与时间感，转译为清水混凝土中的空间叙事。"
+        },
+        {
+          "file": "05_chipperfield_arena.svg",
+          "title": "千年竞技场的现代回响",
+          "desc": "以规整结构、温润材质与均衡比例，让大型公共建筑服务赛事，也融入城市。"
+        },
+        {
+          "file": "06_oma_sanaa_museum.svg",
+          "title": "当新翼接入旧馆，城市也走进艺术",
+          "desc": "60,000 ft²"
+        },
+        {
+          "file": "07_section_structure.svg",
+          "title": "让结构成为诗",
+          "desc": "曲线、花瓣、方舟与解构体块，都把工程变成空间体验。"
+        },
+        {
+          "file": "08_zaha_danjiang.svg",
+          "title": "一条曲线跨越江河",
+          "desc": "硬朗结构与柔和线条碰撞，让交通枢纽同时成为艺术地标。"
+        },
+        {
+          "file": "09_foster_jia_art.svg",
+          "title": "钢铁花瓣向苏州河打开",
+          "desc": "观展 / 观景 / 观城"
+        },
+        {
+          "file": "10_zumthor_lacma.svg",
+          "title": "20年，打磨一座艺术方舟",
+          "desc": "七个极简混凝土亭子上方：平等对话的艺术展厅下方：开放的城市公共生活"
+        },
+        {
+          "file": "11_gehry_guggenheim.svg",
+          "title": "沙漠中的解构主义绝唱",
+          "desc": "大体块碰撞 / 不规则曲面 / 金属外立面以遮阳与隔热系统回应沙漠极端气候。"
+        },
+        {
+          "file": "12_kere_goethe.svg",
+          "title": "向土地学习",
+          "desc": "夯土砖“屏风”扎根乡土的温暖建筑"
+        },
+        {
+          "file": "13_comparison_matrix.svg",
+          "title": "八座新作，一张“深耕”坐标",
+          "desc": "从形式回到方法：每个项目都回应一个长期问题。"
+        },
+        {
+          "file": "14_synthesis.svg",
+          "title": "深耕，不是一种风格",
+          "desc": "经典，源于对空间、自然与人文的极致敬畏。"
+        },
+        {
+          "file": "15_closing.svg",
+          "title": "所有传世的经典皆源于日复一日的坚守",
+          "desc": "下一次仰望地标，也请看它如何回应土地、时间与人。"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_kimi_k32_flash",
+      "title": "Kimi-K3.2-Flash · 弧形三联构图与原生速查表",
+      "description": "Kimi-K3.2-Flash（Qoder CLI）在统一极简提示词下 18m05s 完成 15 页建筑巡礼，0 描边框。封面采用暖金色全出血淡江大桥，P05 奇普菲尔德调用 studio:331 弧形三联全景，P11 盖里以斜切平行四边形三联呼应解构体量，P14 提供 45/45 零偏差原生可编辑速查表。",
+      "icon": "🏛️",
+      "color": "#9E3D26",
+      "style": "benchmark",
+      "styleName": "Curved Trio & Native Table",
+      "desc": "Kimi-K3.2-Flash (Qoder CLI) builds a balanced 15-slide deck in 18m05s with zero stroked boxes: golden-hour full-bleed Danjiang Bridge cover, studio:331 curved panoramic trio for Milan Arena, slanted parallelogram trio for Gehry's Guggenheim, and a 45-cell native editable table.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Native Table",
+        "Study Recall"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "Kimi-K3.2-Flash",
+        "runtime": "Qoder CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 18.08,
+        "durationText": "18m05s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 1,
+        "nativeShapes": 17,
+        "morphSlides": 0,
+        "mediaImages": 36,
+        "notes": 15
+      },
+      "folder": "ppt169_pritzker_2026_kimi_k32_flash/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T12:03:38Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_kimi_k32_flash/exports/ppt169_pritzker_2026_kimi_k32_flash.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "普利兹克奖大师季",
+          "desc": "8 座新作，8 种深耕"
+        },
+        {
+          "file": "02_atlas.svg",
+          "title": "从苏州河畔到沙漠腹地",
+          "desc": "苏州 H+ 美术馆"
+        },
+        {
+          "file": "03_timeline.svg",
+          "title": "2026：不约而同的“大师季”",
+          "desc": "苏州 H+ 美术馆开馆"
+        },
+        {
+          "file": "04_ando.svg",
+          "title": "在江南园林里写一首混凝土诗",
+          "desc": "临河外观 ｜ H+美术馆"
+        },
+        {
+          "file": "05_chipperfield.svg",
+          "title": "千年罗马竞技场的现代回响",
+          "desc": "极简秩序美学回应历史原型：规整结构、温润材质与均衡比例。"
+        },
+        {
+          "file": "06_zaha.svg",
+          "title": "近 100%",
+          "desc": "跨越江河的流动态势"
+        },
+        {
+          "file": "07_foster.svg",
+          "title": "苏州河畔绽放的钢铁花瓣",
+          "desc": "向天空延展的结构美学"
+        },
+        {
+          "file": "08_oma.svg",
+          "title": "双强联动，新旧艺术共生",
+          "desc": "8,200 万美元"
+        },
+        {
+          "file": "09_section_time.svg",
+          "title": "时间深处的答案",
+          "desc": "近 20 年"
+        },
+        {
+          "file": "10_zumthor.svg",
+          "title": "20年打磨的",
+          "desc": "诗意艺术方舟"
+        },
+        {
+          "file": "11_gehry.svg",
+          "title": "沙漠中的“解构主义绝唱”",
+          "desc": "解构体量碰撞"
+        },
+        {
+          "file": "12_kere.svg",
+          "title": "夯土砖“屏风”扎根乡土的温暖建筑",
+          "desc": "“顺应自然，而非与之对抗”"
+        },
+        {
+          "file": "13_synthesis.svg",
+          "title": "8 座新作背后，三条共通的长期主义路径",
+          "desc": "以极致耐心对抗浮躁"
+        },
+        {
+          "file": "14_comparison.svg",
+          "title": "8 座大师新作速查",
+          "desc": "REFERENCE · 全案横向一览"
+        },
+        {
+          "file": "15_closing.svg",
+          "title": "所有传世的经典，皆源于日复一日的坚守",
+          "desc": "源于对空间、自然、人文的极致敬畏与深度思考。"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_deepseek_flash",
+      "title": "DeepSeek-Flash · 零框体留白与双页大师巡礼",
+      "description": "DeepSeek-Flash（Qoder CLI）在统一极简提示词下 23m56s 完成 21 页无框画册，框内文字占比 0.0%。封面自主调用 studio:205 胶片构图，八座新作采用“全幅主视觉 + 故事拆解”双页节奏，全程留白通透。",
+      "icon": "🏛️",
+      "color": "#8E4A32",
+      "style": "benchmark",
+      "styleName": "Frameless Filmstrip Monograph",
+      "desc": "DeepSeek-Flash (Qoder CLI) generates a 21-slide frameless monograph in 23m56s with 0.0% enclosed text: a studio:205 filmstrip cover followed by paired Hero + Story spreads for all eight architectural works.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Filmstrip Cover",
+        "Frameless"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "DeepSeek-Flash",
+        "runtime": "Qoder CLI",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 23.93,
+        "durationText": "23m56s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 0,
+        "nativeShapes": 12,
+        "morphSlides": 0,
+        "mediaImages": 26,
+        "notes": 21
+      },
+      "folder": "ppt169_pritzker_2026_deepseek_flash/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T11:33:28Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_deepseek_flash/exports/ppt169_pritzker_2026_deepseek_flash.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "8座新作8种深耕",
+          "desc": "从苏州河畔到沙漠腹地读懂顶级建筑师的思考与坚守"
+        },
+        {
+          "file": "02_prologue.svg",
+          "title": "2026，普利兹克大师新作季",
+          "desc": "从苏州河畔到沙漠腹地，读懂顶级建筑师的思考与坚守"
+        },
+        {
+          "file": "03_index_map.svg",
+          "title": "八座新作的世界坐标",
+          "desc": "苏州 · H+美术馆"
+        },
+        {
+          "file": "04_ando_hero.svg",
+          "title": "安藤忠雄",
+          "desc": "在江南园林里写一首混凝土诗"
+        },
+        {
+          "file": "05_ando_story.svg",
+          "title": "立体园林，回游性",
+          "desc": "“让建筑归于自然，让艺术治愈人心。”"
+        },
+        {
+          "file": "06_chipperfield_hero.svg",
+          "title": "千年罗马竞技场的现代回响",
+          "desc": "2023 年普利兹克建筑奖得主 · 米兰圣朱利亚冰球馆 · 2026 冬奥会唯一新建永久场馆 · 16,000 座"
+        },
+        {
+          "file": "07_chipperfield_story.svg",
+          "title": "椭圆原型的当代转译",
+          "desc": "规整的结构、温润的材质、均衡的比例——以极简秩序回应古罗马圆形剧场，重塑公共体育建筑的内核。"
+        },
+        {
+          "file": "08_zaha_hero.svg",
+          "title": "跨越江河的流动态势",
+          "desc": "淡江大桥 · 2026.05.12 正式通车"
+        },
+        {
+          "file": "09_zaha_story.svg",
+          "title": "近乎 100% 还原的结构实验",
+          "desc": "工程力学与先锋美学在此融合，硬朗结构与柔和线条相互碰撞。即便大师已逝，其永不设限、突破边界的建筑思想，仍在这座桥梁中延续生命力。"
+        },
+        {
+          "file": "10_foster_hero.svg",
+          "title": "苏州河畔绽放的钢铁花瓣",
+          "desc": "诺曼·福斯特"
+        },
+        {
+          "file": "11_foster_story.svg",
+          "title": "钢铁花瓣里的三重体验",
+          "desc": "建筑最大限度引入自然采光与河畔景致，让艺术展览不再局限于室内空间，实现“观展、观景、观城”的三重体验。"
+        },
+        {
+          "file": "12_oma_sanaa_hero.svg",
+          "title": "双强联动，新旧艺术共生",
+          "desc": "纽约新美术馆扩建 ｜ 2026.03.21 正式向公众开放 ｜ 新翼：OMA ｜ 原主楼：SANAA"
+        },
+        {
+          "file": "13_oma_sanaa_story.svg",
+          "title": "迭代更新，兼容并蓄",
+          "desc": "新翼与标志性主楼无缝衔接，极大拓展了美术馆的展示空间。"
+        },
+        {
+          "file": "14_zumthor_hero.svg",
+          "title": "20 年打磨的诗意艺术方舟",
+          "desc": "2009 年普利兹克建筑奖得主 · 洛杉矶 LACMA 大卫·格芬画廊 · 2026.05.04 开放7.24 亿美元 · 34"
+        },
+        {
+          "file": "15_zumthor_story.svg",
+          "title": "建筑是场所的诗意容器",
+          "desc": "7.24 亿美元"
+        },
+        {
+          "file": "16_gehry_hero.svg",
+          "title": "沙漠中的“解构主义绝唱”",
+          "desc": "阿布扎比古根海姆博物馆 · 预计 2026 年开幕"
+        },
+        {
+          "file": "17_gehry_story.svg",
+          "title": "建筑无边界，创意无极限",
+          "desc": "大体块的碰撞、不规则曲面与灵动褶皱，打破传统博物馆的规整肃穆。"
+        },
+        {
+          "file": "18_kere_hero.svg",
+          "title": "夯土砖“屏风”，扎根乡土的温暖建筑",
+          "desc": "“顺应自然，而非与之对抗。”"
+        },
+        {
+          "file": "19_kere_story.svg",
+          "title": "顺应自然，而非与之对抗",
+          "desc": "顶级建筑从不是千篇一律的奢华，而是扎根土地、温暖人心的人文坚守。"
+        },
+        {
+          "file": "20_closing.svg",
+          "title": "所有传世的经典，皆源于日复一日的坚守",
+          "desc": "源于对空间、自然、人文的极致敬畏与深度思考。"
+        },
+        {
+          "file": "21_credits.svg",
+          "title": "参考资料与图片来源",
+          "desc": "《2026“普利兹克奖大师季”：8座新作，8种深耕》原文作者：孙琬童 ｜ 微信公众号文章"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_pritzker_2026_gemini4_neon",
+      "title": "Gemini 4 Neon (XHigh) · 六处构图研究与原生对照表",
+      "description": "Gemini 4 Neon (XHigh)（Antigravity）在统一极简提示词下 20m22s 完成 15 页三幕式建筑策展演示。全场主动调用 6 处构图研究（studio:307/331/196/123/258/165），正文中位 13.5pt、0% 小于 11pt，含地理地图与 P14 原生可编辑全景对照表（45/45 单元格零偏差）。",
+      "icon": "🏛️",
+      "color": "#B55436",
+      "style": "benchmark",
+      "styleName": "Multi-Study & Native Table",
+      "desc": "Gemini 4 Neon XHigh (Antigravity) authors a 15-slide three-act curatorial deck in 20m22s using 6 composition studies (studio:307/331/196/123/258/165), 0% sub-11pt text, a global map, and an exact 45-cell native editable comparison table.",
+      "tags": [
+        "Pritzker 2026",
+        "Quick Mode",
+        "Study Recall",
+        "Native Table"
+      ],
+      "isNew": true,
+      "root": "benchmarks",
+      "benchmarkCase": "pritzker_2026",
+      "benchmarkRoute": "default",
+      "benchmarkMeta": {
+        "model": "Gemini 4 Neon (XHigh)",
+        "runtime": "Antigravity",
+        "version": "v8.3.0",
+        "mode": "Quick",
+        "durationMin": 20.37,
+        "durationText": "20m22s",
+        "credits": null,
+        "period": null,
+        "nativeCharts": 0,
+        "nativeTables": 1,
+        "nativeShapes": 17,
+        "morphSlides": 0,
+        "mediaImages": 27,
+        "notes": 15
+      },
+      "folder": "ppt169_pritzker_2026_gemini4_neon/svg_final",
+      "generatedAt": "2026-12-27",
+      "updatedAt": "2026-12-27T10:43:53Z",
+      "cover": "01_cover.svg",
+      "pptx": "benchmarks/ppt169_pritzker_2026_gemini4_neon/exports/ppt169_pritzker_2026_gemini4_neon.pptx",
+      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
+      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
+      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "普利兹克奖大师季",
+          "desc": "8座新作 · 8种深耕"
+        },
+        {
+          "file": "02_global_map.svg",
+          "title": "从苏州河畔到沙漠腹地：八座新作全球坐标",
+          "desc": "园林、花瓣与江海诗学"
+        },
+        {
+          "file": "03_act1_east_asia.svg",
+          "title": "东亚水岸： 园林、花瓣与江海诗学",
+          "desc": "上塘河、苏州河与淡水河口——三位普利兹克大师以清水混凝土、 钢铁花瓣与流线斜拉桥，回应东方山水脉络与当代城市水岸。"
+        },
+        {
+          "file": "04_ando_suzhou.svg",
+          "title": "安藤忠雄 · 苏州H+美术馆",
+          "desc": "在江南园林里写一首混凝土诗"
+        },
+        {
+          "file": "05_foster_shanghai.svg",
+          "title": "诺曼·福斯特 · 上海嘉艺术",
+          "desc": "苏州河畔绽放的钢铁花瓣 · 普陀新地标"
+        },
+        {
+          "file": "06_zaha_danjiang.svg",
+          "title": "扎哈·哈迪德遗作 · 淡江大桥",
+          "desc": "跨越淡水河口的流动态势"
+        },
+        {
+          "file": "07_act2_west.svg",
+          "title": "欧美都会：秩序、共生与二十年方舟",
+          "desc": "米兰、纽约与洛杉矶——在古罗马原型、百年街区与都会干道上，重写公共建筑的克制与雄心。"
+        },
+        {
+          "file": "08_chipperfield_milan.svg",
+          "title": "戴卫·奇普菲尔德 · 米兰圣朱利亚冰球馆",
+          "desc": "戴卫·奇普菲尔德 · 米兰圣朱利亚冰球馆"
+        },
+        {
+          "file": "09_oma_sanaa_ny.svg",
+          "title": "OMA × SANAA · 纽约新美术馆扩建",
+          "desc": "双强联动，新旧艺术共生"
+        },
+        {
+          "file": "10_zumthor_lacma.svg",
+          "title": "彼得·卒姆托 · LACMA 大卫·格芬画廊",
+          "desc": "20 年打磨的诗意艺术方舟"
+        },
+        {
+          "file": "11_act3_desert_earth.svg",
+          "title": "沙漠与红土：极端气候下的实验与坚守",
+          "desc": "从波斯湾沙漠海岸的解构收官绝唱，到西非达喀尔猴面包树下的本土夯土院落——两种相反的材料哲学，共同回应气候与人文。"
+        },
+        {
+          "file": "12_gehry_abudhabi.svg",
+          "title": "弗兰克·盖里 · 阿布扎比古根海姆博物馆",
+          "desc": "弗兰克·盖里 · 阿布扎比古根海姆博物馆"
+        },
+        {
+          "file": "13_kere_senegal.svg",
+          "title": "迪埃贝多·弗朗西斯·凯雷 · 塞内加尔歌德学院",
+          "desc": "夯土砖“屏风”，扎根乡土的温暖建筑"
+        },
+        {
+          "file": "14_curatorial_ledger.svg",
+          "title": "八座新作全景档案：跨越 34 年普利兹克世代的建造光谱",
+          "desc": "1989 盖里"
+        },
+        {
+          "file": "15_closing.svg",
+          "title": "所有传世的经典，皆源于日复一日的坚守与深耕",
+          "desc": "对抗浮躁的长期主义"
+        }
+      ]
+    },
     {
       "id": "ppt169_deep_ocean_photonics_quick",
       "title": "Deep-Ocean Photonics — 470 nm Subsea Optical Comms",
@@ -2122,7 +3321,6 @@
         "Native Charts",
         "Native Tables"
       ],
-      "isNew": true,
       "folder": "ppt169_pritzker_2026_quick/svg_final",
       "generatedAt": "2026-12-25",
       "cover": "01_cover.svg",
@@ -2206,7 +3404,7 @@
       "pptx": "benchmarks/ppt169_pritzker_2026_quick/exports/pritzker_2026_quick.pptx",
       "root": "benchmarks",
       "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "quick",
+      "benchmarkRoute": "legacy_quick",
       "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
       "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
       "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
@@ -3664,346 +4862,6 @@
       "updatedAt": "2026-12-25T07:04:43Z"
     },
     {
-      "id": "ppt169_pritzker_2026_minimax_m4",
-      "title": "MiniMax-M4 (max) · 四章建筑图录",
-      "description": "MiniMax-M4 (max) 用四个章节组织八座建筑。时间线与原生表格置于开头，米兰的圆弧、纽约的街景各有成组照片可对照。",
-      "icon": "🏛️",
-      "color": "#C25428",
-      "style": "benchmark",
-      "styleName": "Four Chapters",
-      "desc": "MiniMax-M4 (max) pairs the eight projects across four chapters. A timeline and native table precede side-by-side views of Milan’s arches and the changing New York streetscape.",
-      "tags": [
-        "Pritzker 2026",
-        "Guided Mode",
-        "Native Table",
-        "Chapters"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "MiniMax-M4 (max)",
-        "runtime": "Qoder CLI",
-        "version": "v8.1.0-dev",
-        "mode": "Guided",
-        "durationMin": 42.47,
-        "durationText": "42m28s",
-        "credits": 209.88,
-        "period": "recorded",
-        "periodTimeCst": "2026-12-24 21:43 CST",
-        "nativeCharts": 0,
-        "nativeTables": 1,
-        "nativeShapes": 6,
-        "morphSlides": 0,
-        "mediaImages": 24,
-        "notes": 26
-      },
-      "folder": "ppt169_pritzker_2026_minimax_m4/svg_final",
-      "generatedAt": "2026-12-24",
-      "cover": "01_cover.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_minimax_m4/exports/ppt169_pritzker_2026_minimax_m4.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "普利兹克奖大师季",
-          "desc": "从洛杉矶画廊开始"
-        },
-        {
-          "file": "02_intro.svg",
-          "title": "八座新作的背景",
-          "desc": "新作季的专题背景"
-        },
-        {
-          "file": "03_timeline.svg",
-          "title": "项目年历",
-          "desc": "定位八个项目的时间节点"
-        },
-        {
-          "file": "04_index.svg",
-          "title": "八座新作一览",
-          "desc": "横向检索作品与设计者"
-        },
-        {
-          "file": "05_section1.svg",
-          "title": "秩序与克制",
-          "desc": "安藤忠雄与奇普菲尔德"
-        },
-        {
-          "file": "06_ando_profile.svg",
-          "title": "苏州 H+ 美术馆",
-          "desc": "上塘河畔的清水混凝土"
-        },
-        {
-          "file": "07_ando_deep.svg",
-          "title": "园林的三个理念",
-          "desc": "视线、步行与时间"
-        },
-        {
-          "file": "08_chipperfield_profile.svg",
-          "title": "米兰圣朱利亚冰球馆",
-          "desc": "冬奥场馆的三道环带"
-        },
-        {
-          "file": "09_chipperfield_deep.svg",
-          "title": "古今圆形剧场",
-          "desc": "并置古今剧场外形"
-        },
-        {
-          "file": "10_section2.svg",
-          "title": "流动与生长",
-          "desc": "扎哈事务所与福斯特"
-        },
-        {
-          "file": "11_zaha_profile.svg",
-          "title": "淡江大桥",
-          "desc": "桥梁的河口视角"
-        },
-        {
-          "file": "12_zaha_deep.svg",
-          "title": "结构实验",
-          "desc": "查看单塔与斜拉索"
-        },
-        {
-          "file": "13_foster.svg",
-          "title": "上海嘉艺术",
-          "desc": "苏州河畔的花瓣立面"
-        },
-        {
-          "file": "14_section3.svg",
-          "title": "共生与对话",
-          "desc": "纽约与洛杉矶的美术馆"
-        },
-        {
-          "file": "15_oma_profile.svg",
-          "title": "纽约新美术馆扩建",
-          "desc": "新翼与原主楼"
-        },
-        {
-          "file": "16_oma_deep.svg",
-          "title": "城市街景与艺术空间",
-          "desc": "从建筑模型进入室内"
-        },
-        {
-          "file": "17_zumthor_profile.svg",
-          "title": "洛杉矶大卫·格芬画廊",
-          "desc": "跨越威尔希尔大道"
-        },
-        {
-          "file": "18_zumthor_deep.svg",
-          "title": "悬浮的艺术方舟",
-          "desc": "下方的城市公共空间"
-        },
-        {
-          "file": "19_section4.svg",
-          "title": "边界与土地",
-          "desc": "盖里与凯雷的气候回应"
-        },
-        {
-          "file": "20_gehry_profile.svg",
-          "title": "阿布扎比古根海姆博物馆",
-          "desc": "仍属预计开幕的项目"
-        },
-        {
-          "file": "21_gehry_deep.svg",
-          "title": "曲面与沙漠气候",
-          "desc": "曲面、遮阳与隔热"
-        },
-        {
-          "file": "22_kere_profile.svg",
-          "title": "塞内加尔歌德学院",
-          "desc": "树与庭院的关系"
-        },
-        {
-          "file": "23_kere_deep.svg",
-          "title": "土砖与自然通风",
-          "desc": "镂空土砖和自然通风"
-        },
-        {
-          "file": "24_synthesis.svg",
-          "title": "八种深耕",
-          "desc": "比较八案的设计选择"
-        },
-        {
-          "file": "25_closing_statement.svg",
-          "title": "日复一日的坚守",
-          "desc": "四个章节回望"
-        },
-        {
-          "file": "26_end.svg",
-          "title": "资料与致谢",
-          "desc": "文章与配图说明"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_minimax_m4/design_spec.md",
-      "updatedAt": "2026-12-25T02:02:19Z"
-    },
-    {
-      "id": "ppt169_pritzker_2026_kimi_k32_flash",
-      "title": "Kimi-K3.2-Flash (default) · 三联封面与作品索引",
-      "description": "Kimi-K3.2-Flash 使用 Qoder 默认推理档位。水面、桥塔与砖墙组成三联封面，第 2 页图版可跳转八个案例，第 20 页原生表格可按列编辑。",
-      "icon": "🏛️",
-      "color": "#9E3D26",
-      "style": "benchmark",
-      "styleName": "Triptych & Index",
-      "desc": "Kimi-K3.2-Flash (default effort) opens with a triptych of water, cables and brick. The photo index links to eight cases. Slide 20 provides a native reference table.",
-      "tags": [
-        "Pritzker 2026",
-        "Quick Mode",
-        "Native Table",
-        "Photo Index"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "Kimi-K3.2-Flash (default)",
-        "runtime": "Qoder CLI",
-        "version": "v8.1.0-dev",
-        "mode": "Quick",
-        "durationMin": 20.45,
-        "durationText": "20m27s",
-        "credits": 18.81,
-        "period": "recorded",
-        "periodTimeCst": "2026-12-24 21:42 CST",
-        "nativeCharts": 0,
-        "nativeTables": 1,
-        "nativeShapes": 0,
-        "morphSlides": 0,
-        "mediaImages": 25,
-        "notes": 23
-      },
-      "folder": "ppt169_pritzker_2026_kimi_k32_flash/svg_final",
-      "generatedAt": "2026-12-24",
-      "cover": "01_cover.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_kimi_k32_flash/exports/ppt169_pritzker_2026_kimi_k32_flash.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "八座新作与八种深耕",
-          "desc": "水面、桥塔和砖墙三联画"
-        },
-        {
-          "file": "02_index.svg",
-          "title": "作品图版与跳转",
-          "desc": "从图版跳转到八个案例"
-        },
-        {
-          "file": "03_thesis.svg",
-          "title": "新作季的观看角度",
-          "desc": "观看新作的共同问题"
-        },
-        {
-          "file": "04_ando_hero.svg",
-          "title": "苏州 H+ 美术馆",
-          "desc": "安藤忠雄与清水混凝土"
-        },
-        {
-          "file": "05_ando_journey.svg",
-          "title": "回游与屋顶水面",
-          "desc": "水与光串联行走体验"
-        },
-        {
-          "file": "06_arena_order.svg",
-          "title": "米兰圣朱利亚冰球馆",
-          "desc": "椭圆场馆与金属环带"
-        },
-        {
-          "file": "07_arena_prototype.svg",
-          "title": "从罗马剧场到公共空间",
-          "desc": "古罗马剧场与当代体育馆"
-        },
-        {
-          "file": "08_bridge_hero.svg",
-          "title": "淡江大桥",
-          "desc": "淡水河口的桥梁全貌"
-        },
-        {
-          "file": "09_bridge_structure.svg",
-          "title": "桥塔与斜拉索",
-          "desc": "观察单塔不对称结构"
-        },
-        {
-          "file": "10_jia_petals.svg",
-          "title": "上海嘉艺术",
-          "desc": "嘉艺术的花瓣立面"
-        },
-        {
-          "file": "11_jia_triple.svg",
-          "title": "观展与观城",
-          "desc": "从展厅向苏州河看去"
-        },
-        {
-          "file": "12_museum_compare.svg",
-          "title": "纽约新美术馆扩建",
-          "desc": "并排比较扩建前后的街景"
-        },
-        {
-          "file": "13_museum_interior.svg",
-          "title": "内外空间的连接",
-          "desc": "模型与内部空间"
-        },
-        {
-          "file": "14_lacma_ark.svg",
-          "title": "洛杉矶大卫·格芬画廊",
-          "desc": "横跨大道的水平展馆"
-        },
-        {
-          "file": "15_lacma_equality.svg",
-          "title": "古典与当代",
-          "desc": "七座亭子和公共空间"
-        },
-        {
-          "file": "16_gehry_final.svg",
-          "title": "阿布扎比古根海姆博物馆",
-          "desc": "古根海姆博物馆效果图"
-        },
-        {
-          "file": "17_gehry_form.svg",
-          "title": "金属表皮与日光",
-          "desc": "曲面与遮阳策略"
-        },
-        {
-          "file": "18_kere_earth.svg",
-          "title": "塞内加尔歌德学院",
-          "desc": "达喀尔的歌德学院"
-        },
-        {
-          "file": "19_kere_craft.svg",
-          "title": "土砖与气候",
-          "desc": "本地材料与自然通风"
-        },
-        {
-          "file": "20_archive_table.svg",
-          "title": "八作速查表",
-          "desc": "按列检索日期、地点和指标"
-        },
-        {
-          "file": "21_consensus.svg",
-          "title": "三条共同线索",
-          "desc": "时间、土地与创新"
-        },
-        {
-          "file": "22_closing.svg",
-          "title": "结语",
-          "desc": "回望建筑师的长期投入"
-        },
-        {
-          "file": "23_sources.svg",
-          "title": "资料与摄影署名",
-          "desc": "文章与摄影来源"
-        }
-      ],
-      "updatedAt": "2026-12-25T02:02:19Z"
-    },
-    {
       "id": "ppt169_ds_10_garden_ink",
       "title": "咫尺千里 · 江南园林与山水画",
       "description": "四园比较表与散点图提供尺度参照。三幅小景说明山水画的三远法，结尾借花窗提出四个游园观察题。",
@@ -4945,389 +5803,6 @@
       "updatedAt": "2026-12-25T02:02:19Z"
     },
     {
-      "id": "ppt169_pritzker_2026_qwen4_max",
-      "title": "Qwen4-Max (xhigh) · 一页一作与原生档案表",
-      "description": "Qwen4-Max (xhigh) 为每座建筑留出一页，赭红细线与衬线标题贯穿全幅照片和多图对照。第 12 页用原生档案表汇总作品地点、时间和关键数据。",
-      "icon": "🏛️",
-      "color": "#AD4E28",
-      "style": "benchmark",
-      "styleName": "One Work per Page",
-      "desc": "Qwen4-Max (xhigh) gives each building one page, alternating full photographs with detail studies under serif headings and ochre rules. A native table on slide 12 lists locations, dates and key figures.",
-      "tags": [
-        "Pritzker 2026",
-        "Default",
-        "Native Table",
-        "Photo Guide"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "Qwen4-Max (xhigh)",
-        "runtime": "Qoder CLI",
-        "version": "v7.3.0",
-        "durationMin": 31.48,
-        "durationText": "31m29s",
-        "credits": 150.42,
-        "period": "peak",
-        "nativeCharts": 0,
-        "nativeTables": 1,
-        "nativeShapes": 0,
-        "morphSlides": 0,
-        "mediaImages": 25,
-        "notes": 13
-      },
-      "folder": "ppt169_pritzker_2026_qwen4_max/svg_final",
-      "generatedAt": "2026-12-18",
-      "cover": "01_cover.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_qwen4_max/exports/ppt169_pritzker_2026_qwen4_max.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "2026 普利兹克大师季",
-          "desc": "以淡江大桥日落开场"
-        },
-        {
-          "file": "02_overview.svg",
-          "title": "2026 大师季 · 8座新作导览",
-          "desc": "八座建筑的导览目录"
-        },
-        {
-          "file": "03_ando.svg",
-          "title": "苏州H+美术馆",
-          "desc": "安藤忠雄的立体园林"
-        },
-        {
-          "file": "04_chipperfield.svg",
-          "title": "米兰圣朱利亚冰球馆",
-          "desc": "奇普菲尔德的古罗马剧场原型"
-        },
-        {
-          "file": "05_zaha.svg",
-          "title": "淡江大桥",
-          "desc": "哈迪德的单塔不对称斜拉桥"
-        },
-        {
-          "file": "06_foster.svg",
-          "title": "上海嘉艺术",
-          "desc": "福斯特的钢铁花瓣"
-        },
-        {
-          "file": "07_oma_sanaa.svg",
-          "title": "纽约新美术馆扩建",
-          "desc": "SANAA 原馆与 OMA 新翼"
-        },
-        {
-          "file": "08_zumthor.svg",
-          "title": "LACMA大卫·格芬画廊",
-          "desc": "卒姆托的悬浮展厅"
-        },
-        {
-          "file": "09_gehry.svg",
-          "title": "阿布扎比古根海姆博物馆",
-          "desc": "盖里的金属与光影"
-        },
-        {
-          "file": "10_kere.svg",
-          "title": "塞内加尔歌德学院",
-          "desc": "凯雷的土砖屏风与院落"
-        },
-        {
-          "file": "11_synthesis.svg",
-          "title": "8种深耕 · 三种坚守",
-          "desc": "从时间与土地等角度回看作品"
-        },
-        {
-          "file": "12_archive.svg",
-          "title": "档案速查 · 8座新作一览",
-          "desc": "原生表格收录地点、启用时间与关键数据"
-        },
-        {
-          "file": "13_closing.svg",
-          "title": "所有传世的经典，皆源于日复一日的坚守。",
-          "desc": "原文结语"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_qwen4_max/design_spec.md",
-      "updatedAt": "2026-12-18T04:31:08Z"
-    },
-    {
-      "id": "ppt169_pritzker_2026_kimi_k31_pro",
-      "title": "Kimi-K3.1-Pro (max) · 古铜色图录与三次 Morph",
-      "description": "Kimi-K3.1-Pro (max) 在暖灰纸面并置八幅建筑照片，用三次 Morph 串起材料、公共生活与时间三个主题。第 17 页用五列原生表格整理八座作品。",
-      "icon": "🏛️",
-      "color": "#9A5E36",
-      "style": "benchmark",
-      "styleName": "Bronze Photo Journal",
-      "desc": "Kimi-K3.1-Pro (max) sets eight photographs side by side on warm gray with bronze accents. Three Morph transitions connect material, public life and time. A five-column native table on slide 17 summarizes all eight designs.",
-      "tags": [
-        "Pritzker 2026",
-        "Default",
-        "Native Table",
-        "3 Morph"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "Kimi-K3.1-Pro (max)",
-        "runtime": "Qoder CLI",
-        "version": "v7.3.0",
-        "durationMin": 55.57,
-        "durationText": "55m34s",
-        "credits": 514.14,
-        "period": "peak",
-        "nativeCharts": 0,
-        "nativeTables": 1,
-        "nativeShapes": 45,
-        "morphSlides": 3,
-        "mediaImages": 55,
-        "notes": 20
-      },
-      "folder": "ppt169_pritzker_2026_kimi_k31_pro/svg_final",
-      "generatedAt": "2026-12-18",
-      "cover": "01_八种深耕.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_kimi_k31_pro/exports/ppt169_pritzker_2026_kimi_k31_pro.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_八种深耕.svg",
-          "title": "八种深耕",
-          "desc": "从淡江大桥看空间策略"
-        },
-        {
-          "file": "02_八座新作八种回答.svg",
-          "title": "八座新作，八种回答",
-          "desc": "八幅建筑照片并置"
-        },
-        {
-          "file": "03_2026新作时间轴.svg",
-          "title": "2026，新作在同一时间抵达",
-          "desc": "按时间梳理新作节点"
-        },
-        {
-          "file": "04_读建筑不只读造型.svg",
-          "title": "读建筑，不只读造型",
-          "desc": "从场地、秩序等四个角度提问"
-        },
-        {
-          "file": "05_安藤忠雄苏州H美术馆.svg",
-          "title": "借园林之“法”，而非借园林之“形”",
-          "desc": "安藤忠雄与苏州 H+ 美术馆"
-        },
-        {
-          "file": "06_奇普菲尔德米兰冰球馆.svg",
-          "title": "巨型场馆，也可以克制而公共",
-          "desc": "米兰冰球馆的椭圆原型"
-        },
-        {
-          "file": "07_扎哈哈迪德淡江大桥.svg",
-          "title": "让结构呈现流动",
-          "desc": "淡江大桥的主塔与斜索"
-        },
-        {
-          "file": "08_福斯特上海嘉艺术.svg",
-          "title": "让钢结构像生命一样生长",
-          "desc": "上海嘉艺术的花瓣与曲线"
-        },
-        {
-          "file": "09_OMA与SANAA纽约新美术馆.svg",
-          "title": "扩建，不是复制旧楼",
-          "desc": "纽约新美术馆的新翼"
-        },
-        {
-          "file": "10_卒姆托LACMA格芬画廊.svg",
-          "title": "把博物馆变成城市上方的方舟",
-          "desc": "洛杉矶格芬画廊与街道"
-        },
-        {
-          "file": "11_盖里阿布扎比古根海姆.svg",
-          "title": "让体块在沙漠中继续实验",
-          "desc": "阿布扎比古根海姆的金属折面"
-        },
-        {
-          "file": "12_凯雷塞内加尔歌德学院.svg",
-          "title": "把气候与社区放回中心",
-          "desc": "达喀尔歌德学院与乡土材料"
-        },
-        {
-          "file": "13_八种深耕不是风格标签.svg",
-          "title": "八种深耕，不是八种风格标签",
-          "desc": "四组案例回应四个问题"
-        },
-        {
-          "file": "14_材料是时间的记录仪.svg",
-          "title": "材料不是表皮，是时间的记录仪",
-          "desc": "混凝土、金属与地域材料"
-        },
-        {
-          "file": "15_公共性发生在城市接缝.svg",
-          "title": "公共性，发生在建筑与城市的接缝",
-          "desc": "进入、停留与相遇"
-        },
-        {
-          "file": "16_时间是设计材料.svg",
-          "title": "时间不是背景，是设计材料",
-          "desc": "历史记忆与建筑师的长期投入"
-        },
-        {
-          "file": "17_八座作品速查.svg",
-          "title": "作品速查｜八位得主，八种当代表达",
-          "desc": "五列原生表格汇总八座作品"
-        },
-        {
-          "file": "18_可复用的观看方法.svg",
-          "title": "带走一套可复用的观看方法",
-          "desc": "面对陌生建筑的五个问题"
-        },
-        {
-          "file": "19_资料来源与图像说明.svg",
-          "title": "资料来源与图像说明",
-          "desc": "原文与图片出处"
-        },
-        {
-          "file": "20_让建筑回到生活.svg",
-          "title": "让建筑回到土地、时间与人的生活",
-          "desc": "从建筑形式回到人的活动"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_kimi_k31_pro/design_spec.md",
-      "updatedAt": "2026-12-18T04:31:08Z"
-    },
-    {
-      "id": "ppt169_pritzker_2026_gpt63_astra",
-      "title": "GPT-6.3-Astra (max) · 墨绿弧窗与建筑速查表",
-      "description": "GPT-6.3-Astra (max) 用墨绿弧窗引出水岸、结构、城市与气候四个问题。两次 Morph 分别切入米兰冰球馆和纽约新美术馆的细节，末页附五列原生速查表。",
-      "icon": "🏛️",
-      "color": "#A33F25",
-      "style": "benchmark",
-      "styleName": "Curved Gallery Window",
-      "desc": "GPT-6.3-Astra (max) opens with a curved green window. Two Morph transitions lead into details of the Milan arena and the New Museum. A five-column native table indexes all eight buildings on slide 16.",
-      "tags": [
-        "Pritzker 2026",
-        "Default",
-        "Native Table",
-        "2 Morph"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "GPT-6.3-Astra (max)",
-        "runtime": "Codex CLI",
-        "version": "v7.3.0",
-        "durationMin": 22.22,
-        "durationText": "22m13s",
-        "credits": null,
-        "period": null,
-        "nativeCharts": 0,
-        "nativeTables": 1,
-        "nativeShapes": 7,
-        "morphSlides": 2,
-        "mediaImages": 26,
-        "notes": 16
-      },
-      "folder": "ppt169_pritzker_2026_gpt63_astra/svg_final",
-      "generatedAt": "2026-12-18",
-      "cover": "01_从河岸到庭院.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_gpt63_astra/exports/ppt169_pritzker_2026_gpt63_astra.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_从河岸到庭院.svg",
-          "title": "从河岸到庭院",
-          "desc": "从格芬画廊的弧窗开始"
-        },
-        {
-          "file": "02_读建筑的四个问题.svg",
-          "title": "读建筑的四个问题",
-          "desc": "水岸、结构、城市、气候"
-        },
-        {
-          "file": "03_把园林的路引上屋顶.svg",
-          "title": "把园林的路引上屋顶",
-          "desc": "苏州 H+ 美术馆的回游路径"
-        },
-        {
-          "file": "04_从展厅望向苏州河.svg",
-          "title": "从展厅望向苏州河",
-          "desc": "上海嘉艺术的临河视野"
-        },
-        {
-          "file": "05_看台的弧线延伸到街边.svg",
-          "title": "看台的弧线，延伸到街边",
-          "desc": "米兰冰球馆的椭圆轮廓"
-        },
-        {
-          "file": "06_三道金属环之间的光.svg",
-          "title": "三道金属环之间的光",
-          "desc": "玻璃腰线与立面照明"
-        },
-        {
-          "file": "07_顺着斜索找到桥塔.svg",
-          "title": "顺着斜索，找到桥塔",
-          "desc": "淡江大桥的单塔与桥面"
-        },
-        {
-          "file": "08_夕阳穿过斜索.svg",
-          "title": "夕阳穿过斜索",
-          "desc": "从落日看斜拉索的疏密"
-        },
-        {
-          "file": "09_一座美术馆两种轮廓.svg",
-          "title": "一座美术馆，两种轮廓",
-          "desc": "纽约新美术馆的新旧立面"
-        },
-        {
-          "file": "10_从模型的接缝走进新翼.svg",
-          "title": "从模型的接缝走进新翼",
-          "desc": "模型、街景与楼梯的对照"
-        },
-        {
-          "file": "11_展厅横跨威尔希尔大道.svg",
-          "title": "展厅横跨威尔希尔大道",
-          "desc": "洛杉矶格芬画廊与公共地面"
-        },
-        {
-          "file": "12_走到窗边城市又出现了.svg",
-          "title": "走到窗边，城市又出现了",
-          "desc": "室内看街道的视线"
-        },
-        {
-          "file": "13_沙漠里的金属表面.svg",
-          "title": "沙漠里的金属表面",
-          "desc": "阿布扎比古根海姆的折面"
-        },
-        {
-          "file": "14_土砖墙让风穿过庭院.svg",
-          "title": "土砖墙让风穿过庭院",
-          "desc": "达喀尔歌德学院的通风方式"
-        },
-        {
-          "file": "15_哪里让人愿意坐下来.svg",
-          "title": "哪里让人愿意坐下来？",
-          "desc": "院落旁的阅读室"
-        },
-        {
-          "file": "16_八座建筑速查.svg",
-          "title": "八座建筑速查",
-          "desc": "按页码、地点与设计团队检索"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_gpt63_astra/design_spec.md",
-      "updatedAt": "2026-12-18T04:31:08Z"
-    },
-    {
       "id": "ppt169_pritzker_2026_gpt62_sol",
       "title": "GPT-6.2-Sol (max) · 落日斜索与原生索引表",
       "description": "GPT-6.2-Sol (max) 以落日勾出淡江大桥的斜索。纽约新美术馆扩建前后共用一座模型，以 Morph 衔接街景变化，第 13 页附原生案例索引表。",
@@ -5342,10 +5817,9 @@
         "Native Table",
         "Morph"
       ],
-      "isNew": true,
       "root": "benchmarks",
       "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
+      "benchmarkRoute": "legacy_default",
       "benchmarkMeta": {
         "model": "GPT-6.2-Sol (max)",
         "runtime": "Codex CLI",
@@ -5441,475 +5915,6 @@
         }
       ],
       "designSpec": "benchmarks/ppt169_pritzker_2026_gpt62_sol/design_spec.md",
-      "updatedAt": "2026-12-18T04:31:08Z"
-    },
-    {
-      "id": "ppt169_pritzker_2026_glm54",
-      "title": "GLM-5.4 (max) · 明暗对页与原生大字编号",
-      "description": "GLM-5.4 (max) 用暗底全幅或半幅大图引入每座建筑，再翻到暖白纸面的细节解读。可编辑大字编号和朱红细线连接八组对页，共用 24 张媒体图。",
-      "icon": "🏛️",
-      "color": "#D4502F",
-      "style": "benchmark",
-      "styleName": "Dark and Light Spreads",
-      "desc": "GLM-5.4 (max) pairs dark full-page or half-page images with warm white detail pages. Oversized editable numbers and vermilion rules guide the reader through eight pairs of slides and 24 images.",
-      "tags": [
-        "Pritzker 2026",
-        "Default",
-        "Editable Text",
-        "24 Images"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "GLM-5.4 (max)",
-        "runtime": "Qoder CLI",
-        "version": "v7.3.0",
-        "durationMin": 46.82,
-        "durationText": "46m49s",
-        "credits": 971.16,
-        "period": "peak",
-        "nativeCharts": 0,
-        "nativeTables": 0,
-        "nativeShapes": 0,
-        "morphSlides": 0,
-        "mediaImages": 24,
-        "notes": 21
-      },
-      "folder": "ppt169_pritzker_2026_glm54/svg_final",
-      "generatedAt": "2026-12-18",
-      "cover": "01_封面.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_glm54/exports/ppt169_pritzker_2026_glm54.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_封面.svg",
-          "title": "2026 普利兹克奖大师季",
-          "desc": "淡江大桥的落日与斜索"
-        },
-        {
-          "file": "02_不是网红是深耕.svg",
-          "title": "不是网红，是深耕",
-          "desc": "大师新作季的主题"
-        },
-        {
-          "file": "03_八座新作导览图.svg",
-          "title": "八座新作，一张导览图",
-          "desc": "按原文次序浏览八个案例"
-        },
-        {
-          "file": "04_安藤忠雄苏州H+美术馆.svg",
-          "title": "苏州 H+ 美术馆",
-          "desc": "安藤忠雄与上塘河畔"
-        },
-        {
-          "file": "05_安藤忠雄立体园林回游而上.svg",
-          "title": "立体园林，回游而上",
-          "desc": "从入口到屋顶的游园路径"
-        },
-        {
-          "file": "06_奇普菲尔德米兰冰球馆.svg",
-          "title": "米兰圣朱利亚冰球馆",
-          "desc": "奇普菲尔德与冬奥场馆"
-        },
-        {
-          "file": "07_奇普菲尔德极致的克制与精确.svg",
-          "title": "极致的克制与精确",
-          "desc": "金属环带与玻璃腰线"
-        },
-        {
-          "file": "08_扎哈遗作淡江大桥.svg",
-          "title": "淡江大桥",
-          "desc": "哈迪德与淡水河口"
-        },
-        {
-          "file": "09_扎哈遗作以近乎百分之百还原度落地.svg",
-          "title": "以近乎 100% 的还原度落地",
-          "desc": "从设计构想到工程实现"
-        },
-        {
-          "file": "10_福斯特上海嘉艺术.svg",
-          "title": "上海嘉艺术",
-          "desc": "福斯特与苏州河畔"
-        },
-        {
-          "file": "11_福斯特由内而外缓慢生长.svg",
-          "title": "由内而外，缓慢生长",
-          "desc": "钢铁花瓣的形成"
-        },
-        {
-          "file": "12_OMA与SANAA纽约新美术馆扩建.svg",
-          "title": "纽约新美术馆扩建",
-          "desc": "SANAA 与 OMA 的两代建筑"
-        },
-        {
-          "file": "13_OMA与SANAA新旧共生.svg",
-          "title": "新旧共生，传统与先锋碰撞",
-          "desc": "原馆与新翼的空间关系"
-        },
-        {
-          "file": "14_卒姆托LACMA大卫格芬画廊.svg",
-          "title": "洛杉矶 LACMA 大卫·格芬画廊",
-          "desc": "卒姆托与洛杉矶的城市街道"
-        },
-        {
-          "file": "15_卒姆托七座混凝土亭子艺术方舟.svg",
-          "title": "七座混凝土亭子，一座悬浮的艺术方舟",
-          "desc": "展厅下方的公共空间"
-        },
-        {
-          "file": "16_盖里阿布扎比古根海姆博物馆.svg",
-          "title": "阿布扎比古根海姆博物馆",
-          "desc": "盖里在沙漠中的作品"
-        },
-        {
-          "file": "17_盖里随日光流转的金属与几何.svg",
-          "title": "随日光流转的金属与几何",
-          "desc": "折面、日照与阴影"
-        },
-        {
-          "file": "18_凯雷塞内加尔歌德学院.svg",
-          "title": "塞内加尔歌德学院",
-          "desc": "凯雷的本土建造"
-        },
-        {
-          "file": "19_凯雷顺应自然而非与之对抗.svg",
-          "title": "顺应自然，而非与之对抗",
-          "desc": "土砖、树木与自然通风"
-        },
-        {
-          "file": "20_八种深耕三条路径.svg",
-          "title": "八种深耕，三条路径",
-          "desc": "耐心、土地与突破"
-        },
-        {
-          "file": "21_结语.svg",
-          "title": "所有传世的经典，皆源于日复一日的坚守",
-          "desc": "关于坚持的结语"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_glm54/design_spec.md",
-      "updatedAt": "2026-12-18T04:31:08Z"
-    },
-    {
-      "id": "ppt169_pritzker_2026_deepseek_flash",
-      "title": "DeepSeek-Flash (max) · 赤陶编号与六列原生表",
-      "description": "DeepSeek-Flash (max) 用赤陶色编号把八座建筑各排成一组主图与解析对页。第 22 页用六列原生表格并列设计者、地点、关键数字与设计关键词。",
-      "icon": "🏛️",
-      "color": "#A64B2A",
-      "style": "benchmark",
-      "styleName": "Terracotta Photo Essays",
-      "desc": "DeepSeek-Flash (max) pairs a wide view of each building with a closer reading, using terracotta numbers to guide the sequence. A six-column native table on slide 22 brings the project facts together.",
-      "tags": [
-        "Pritzker 2026",
-        "Default",
-        "Native Table",
-        "11 Shapes"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "DeepSeek-Flash (max)",
-        "runtime": "Qoder CLI",
-        "version": "v7.3.0",
-        "durationMin": 22.68,
-        "durationText": "22m41s",
-        "credits": 58.67,
-        "period": "peak",
-        "nativeCharts": 0,
-        "nativeTables": 1,
-        "nativeShapes": 11,
-        "morphSlides": 0,
-        "mediaImages": 25,
-        "notes": 24
-      },
-      "folder": "ppt169_pritzker_2026_deepseek_flash/svg_final",
-      "generatedAt": "2026-12-18",
-      "cover": "01_cover.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_deepseek_flash/exports/ppt169_pritzker_2026_deepseek_flash.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "8座新作，8种深耕",
-          "desc": "从阿布扎比海岸眺望古根海姆"
-        },
-        {
-          "file": "02_prologue.svg",
-          "title": "当大师不约而同地交卷",
-          "desc": "普利兹克大师新作季序章"
-        },
-        {
-          "file": "03_timeline.svg",
-          "title": "2026，八座新作依次揭幕",
-          "desc": "按时间排列的建筑年历"
-        },
-        {
-          "file": "04_overview.svg",
-          "title": "八座新作，八种深耕",
-          "desc": "八组建筑的视觉目录"
-        },
-        {
-          "file": "05_ando_hero.svg",
-          "title": "在江南园林里，写一首混凝土诗",
-          "desc": "安藤忠雄与苏州 H+ 美术馆"
-        },
-        {
-          "file": "06_ando_analysis.svg",
-          "title": "立体园林—回游性：在有限空间里创造深度",
-          "desc": "回游路径与屋顶水庭"
-        },
-        {
-          "file": "07_chipperfield_hero.svg",
-          "title": "千年罗马竞技场的现代回响",
-          "desc": "奇普菲尔德与米兰冰球馆"
-        },
-        {
-          "file": "08_chipperfield_analysis.svg",
-          "title": "克制与精确：用秩序重塑公共体育建筑",
-          "desc": "环带、玻璃与城市空间"
-        },
-        {
-          "file": "09_zaha_hero.svg",
-          "title": "跨越江河的流动态势",
-          "desc": "哈迪德与淡江大桥"
-        },
-        {
-          "file": "10_zaha_analysis.svg",
-          "title": "力学与美学的结构实验",
-          "desc": "单塔不对称斜拉体系"
-        },
-        {
-          "file": "11_foster_hero.svg",
-          "title": "苏州河畔，绽放钢铁花瓣",
-          "desc": "福斯特与上海嘉艺术"
-        },
-        {
-          "file": "12_foster_analysis.svg",
-          "title": "由内而外的有机生长",
-          "desc": "从钢结构到花瓣轮廓"
-        },
-        {
-          "file": "13_oma_sanaa_hero.svg",
-          "title": "双强联动，新旧艺术共生",
-          "desc": "纽约新美术馆的两代设计者"
-        },
-        {
-          "file": "14_oma_sanaa_analysis.svg",
-          "title": "打破内外壁垒的开放布局",
-          "desc": "新翼如何连通街景和展厅"
-        },
-        {
-          "file": "15_zumthor_hero.svg",
-          "title": "20年打磨的诗意艺术方舟",
-          "desc": "卒姆托与洛杉矶格芬画廊"
-        },
-        {
-          "file": "16_zumthor_analysis.svg",
-          "title": "悬浮于城市之上的艺术容器",
-          "desc": "低平展厅跨过城市干道"
-        },
-        {
-          "file": "17_gehry_hero.svg",
-          "title": "沙漠中的解构主义绝唱",
-          "desc": "盖里与阿布扎比古根海姆"
-        },
-        {
-          "file": "18_gehry_analysis.svg",
-          "title": "最后的巨型遗作：以造型与光影收官",
-          "desc": "金属折面应对日照"
-        },
-        {
-          "file": "19_kere_hero.svg",
-          "title": "夯土砖“屏风”，扎根乡土的温暖建筑",
-          "desc": "凯雷与塞内加尔歌德学院"
-        },
-        {
-          "file": "20_kere_analysis.svg",
-          "title": "让建筑扎根土地、温暖人心",
-          "desc": "土砖屏风与庭院通风"
-        },
-        {
-          "file": "21_synthesis.svg",
-          "title": "八种深耕，三条路径",
-          "desc": "时间、土地与边界"
-        },
-        {
-          "file": "22_quickref.svg",
-          "title": "八座新作一览",
-          "desc": "六列原生表格汇总作品资料"
-        },
-        {
-          "file": "23_closing.svg",
-          "title": "「所有传世的经典，皆源于日复一日的坚守，源于对空间、自然、人文的极致敬畏与深度思考。」",
-          "desc": "对空间、自然与人文的思考"
-        },
-        {
-          "file": "24_credits.svg",
-          "title": "参考资料与图片来源",
-          "desc": "原文与建筑图像署名"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_deepseek_flash/design_spec.md",
-      "updatedAt": "2026-12-18T04:31:08Z"
-    },
-    {
-      "id": "ppt169_pritzker_2026_claude_sonnet55",
-      "title": "Claude Sonnet 5.5 (high) · 八联窗与双 Excel 图表",
-      "description": "Claude Sonnet 5.5 (high) 将八座建筑分别置于八道竖窗中。第 15 页用两张原生 Excel 条形图对比纽约新美术馆新翼与洛杉矶格芬画廊的造价和面积。",
-      "icon": "🏛️",
-      "color": "#A94A26",
-      "style": "benchmark",
-      "styleName": "Eight Photo Strips",
-      "desc": "Claude Sonnet 5.5 (high) frames eight buildings in eight vertical strips. Two native Excel bar charts on slide 15 compare the cost and floor area of the New Museum extension and the David Geffen Galleries.",
-      "tags": [
-        "Pritzker 2026",
-        "Default",
-        "Excel Charts",
-        "70 Shapes",
-        "Morph"
-      ],
-      "isNew": true,
-      "root": "benchmarks",
-      "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
-      "benchmarkMeta": {
-        "model": "Claude Sonnet 5.5 (high)",
-        "runtime": "Antigravity CLI",
-        "version": "v7.3.0",
-        "durationMin": 28.57,
-        "durationText": "28m34s",
-        "credits": null,
-        "period": null,
-        "nativeCharts": 2,
-        "nativeTables": 0,
-        "nativeShapes": 70,
-        "morphSlides": 1,
-        "mediaImages": 64,
-        "notes": 21
-      },
-      "folder": "ppt169_pritzker_2026_claude_sonnet55/svg_final",
-      "generatedAt": "2026-12-18",
-      "cover": "01_cover.svg",
-      "pptx": "benchmarks/ppt169_pritzker_2026_claude_sonnet55/exports/ppt169_pritzker_2026_claude_sonnet55.pptx",
-      "sourceUrl": "https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw",
-      "sourceTitle": "2026 Pritzker Laureates Season: 8 New Works (Phoenix Space)",
-      "sourceTitleZh": "2026“普利兹克奖大师季”：8座新作，8种深耕（凤凰空间）",
-      "slides": [
-        {
-          "file": "01_cover.svg",
-          "title": "8座新作，8种深耕",
-          "desc": "八道取景窗里的建筑群像"
-        },
-        {
-          "file": "02_overview.svg",
-          "title": "八座新作一览",
-          "desc": "按建筑师、地点与开幕节点检索"
-        },
-        {
-          "file": "03_timeline.svg",
-          "title": "2026年的开幕节奏",
-          "desc": "从苏州开馆到淡江通车"
-        },
-        {
-          "file": "04_ando_hplus.svg",
-          "title": "苏州H+美术馆",
-          "desc": "安藤忠雄与上塘河畔的园林"
-        },
-        {
-          "file": "05_ando_garden.svg",
-          "title": "把园林的方法写进混凝土",
-          "desc": "回游路径、清水混凝土与屋顶水庭"
-        },
-        {
-          "file": "06_chipperfield_arena.svg",
-          "title": "米兰圣朱利亚冰球馆",
-          "desc": "从古罗马剧场到冬奥场馆"
-        },
-        {
-          "file": "07_chipperfield_facade.svg",
-          "title": "极致的克制与精确",
-          "desc": "三道金属环带与玻璃幕墙"
-        },
-        {
-          "file": "08_zaha_bridge.svg",
-          "title": "淡江大桥",
-          "desc": "淡水河口的单塔斜拉桥"
-        },
-        {
-          "file": "09_zaha_fidelity.svg",
-          "title": "近乎100%的还原",
-          "desc": "从哈迪德的设计到工程落成"
-        },
-        {
-          "file": "10_foster_petals.svg",
-          "title": "上海嘉艺术",
-          "desc": "苏州河畔的钢铁花瓣"
-        },
-        {
-          "file": "11_oma_sanaa.svg",
-          "title": "纽约新美术馆扩建",
-          "desc": "SANAA 原馆与 OMA 新翼"
-        },
-        {
-          "file": "12_oma_open.svg",
-          "title": "通透、错落、开放",
-          "desc": "新翼如何向街道打开"
-        },
-        {
-          "file": "13_zumthor_ark.svg",
-          "title": "LACMA大卫·格芬画廊",
-          "desc": "跨越街道的洛杉矶展厅"
-        },
-        {
-          "file": "14_zumthor_container.svg",
-          "title": "场所的诗意容器",
-          "desc": "光线与城市景观进入展厅"
-        },
-        {
-          "file": "15_museum_scale_chart.svg",
-          "title": "同为美术馆：两座新作的体量",
-          "desc": "两张原生条形图比较造价与面积"
-        },
-        {
-          "file": "16_gehry_swansong.svg",
-          "title": "阿布扎比古根海姆博物馆",
-          "desc": "盖里在沙漠中的金属体块"
-        },
-        {
-          "file": "17_kere_rammed_earth.svg",
-          "title": "塞内加尔歌德学院",
-          "desc": "凯雷的夯土砖与庭院"
-        },
-        {
-          "file": "18_kere_warmth.svg",
-          "title": "扎根土地，温暖人心",
-          "desc": "通风、遮阳与本土建造"
-        },
-        {
-          "file": "19_laureate_timeline.svg",
-          "title": "十位得主，跨越三十四年",
-          "desc": "按获奖年份回看建筑师"
-        },
-        {
-          "file": "20_keyword_wall.svg",
-          "title": "八种深耕，八个关键词",
-          "desc": "八座作品的设计选择"
-        },
-        {
-          "file": "21_closing.svg",
-          "title": "日复一日的坚守",
-          "desc": "回到建筑师长期投入的时间"
-        }
-      ],
-      "designSpec": "benchmarks/ppt169_pritzker_2026_claude_sonnet55/design_spec.md",
       "updatedAt": "2026-12-18T04:31:08Z"
     },
     {
@@ -6484,7 +6489,6 @@
         "Native Tables",
         "Morph"
       ],
-      "isNew": true,
       "folder": "ppt169_pritzker_2026_masters/svg_final",
       "generatedAt": "2026-12-10",
       "cover": "01_cover.svg",
@@ -6572,7 +6576,7 @@
       ],
       "root": "benchmarks",
       "benchmarkCase": "pritzker_2026",
-      "benchmarkRoute": "default",
+      "benchmarkRoute": "legacy_default",
       "designSpec": "benchmarks/ppt169_pritzker_2026_masters/design_spec.md",
       "updatedAt": "2026-12-12T05:52:40Z"
     },

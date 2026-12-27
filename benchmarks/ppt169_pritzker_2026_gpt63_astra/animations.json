@@ -1,97 +1,535 @@
 {
   "version": 1,
   "defaults": {
-    "animation": {"effect": "none", "duration": 0.52, "trigger": "after-previous"}
+    "transition": {
+      "effect": "fade",
+      "duration": 0.4,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "duration": 0.5,
+      "stagger": 0.2,
+      "trigger": "after-previous"
+    }
   },
   "slides": {
-    "01_从河岸到庭院": {
+    "01_cover": {
       "groups": {
-        "cover-title": {"effect": "entrance_fade", "order": 1, "duration": 0.62},
-        "cover-lead": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.32}
+        "edition": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "title": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.25
+        },
+        "deckline": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55
+        }
       }
     },
-    "03_把园林的路引上屋顶": {
+    "02_atlas": {
       "groups": {
-        "riverside": {"effect": "entrance_fade", "order": 1},
-        "walk": {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 2, "trigger": "with-previous", "duration": 1.05},
-        "passage": {"effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.32},
-        "terrace": {"effect": "entrance_fade", "order": 4, "trigger": "with-previous", "delay": 0.64},
-        "garden-reading": {"effect": "entrance_fade", "order": 5}
+        "east-asia": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.1
+        },
+        "americas": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.37
+        },
+        "mediterranean": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.64
+        },
+        "chapters": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.91
+        }
       }
     },
-    "04_从展厅望向苏州河": {
+    "03_waterfront": {
       "groups": {
-        "petal-study": {"effect": "entrance_fade", "order": 1, "duration": 0.56},
-        "view-out": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.3}
+        "chapter": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.1
+        }
       }
     },
-    "05_看台的弧线延伸到街边": {
+    "04_suzhou": {
       "groups": {
-        "arena-reading": {"effect": "entrance_fade", "order": 1}
+        "journey": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "approach": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.28
+        },
+        "destination": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.57
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "duration": 0.8,
+        "effect_options": {
+          "morph_by": "object"
+        }
+      },
+      "morph": {
+        "from": "03_waterfront",
+        "pairs": {
+          "roof-pool": {
+            "from": "roof",
+            "to": "roof"
+          }
+        }
       }
     },
-    "06_三道金属环之间的光": {
-      "transition": {"effect": "morph", "duration": 0.8, "effect_options": {"morph_by": "object"}},
-      "morph": {"from": "05_看台的弧线延伸到街边", "pairs": {"milan-street": {"from": "arena-approach", "to": "arena-scale"}}},
+    "05_shanghai": {
       "groups": {
-        "glass-detail": {"effect": "entrance_fade", "order": 1, "delay": 0.1}
+        "ribs": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0,
+          "effect_options": {
+            "direction": "up"
+          },
+          "duration": 0.55
+        },
+        "shell": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0,
+          "effect_options": {
+            "direction": "up"
+          },
+          "duration": 0.55
+        },
+        "bud": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.32,
+          "effect_options": {
+            "direction": "up"
+          },
+          "duration": 0.55
+        },
+        "canopy": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.32,
+          "effect_options": {
+            "direction": "up"
+          },
+          "duration": 0.55
+        },
+        "petals": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.59
+        },
+        "street": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.88
+        }
       }
     },
-    "07_顺着斜索找到桥塔": {
+    "06_danjiang": {
       "groups": {
-        "bridge-cables": {"effect": "entrance_fade", "order": 1, "duration": 0.55},
-        "asymmetry": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.3}
+        "shore": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "tower": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.25,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "cable-fan": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.5,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "crossing": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.75,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "length": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.25
+        },
+        "span": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.55
+        },
+        "cables": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 7,
+          "delay": 0.85
+        }
       }
     },
-    "08_夕阳穿过斜索": {
-      "transition": {"effect": "fade", "duration": 0.7},
+    "07_city": {
       "groups": {
-        "rhythm-reading": {"effect": "entrance_fade", "order": 1, "duration": 0.6, "delay": 0.1}
+        "chapter": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.1
+        }
       }
     },
-    "09_一座美术馆两种轮廓": {
+    "08_milan": {
       "groups": {
-        "combined-street": {"effect": "entrance_fade", "order": 1, "duration": 0.6},
-        "new-caption": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "duration": 0.6}
+        "arena": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "precedent": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.29
+        },
+        "venue": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.56
+        },
+        "program": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.85
+        }
       }
     },
-    "10_从模型的接缝走进新翼": {
-      "transition": {"effect": "morph", "duration": 0.78, "effect_options": {"morph_by": "object"}},
-      "morph": {"from": "09_一座美术馆两种轮廓", "pairs": {"museum-extension": {"from": "combined-street", "to": "reference-street"}}},
+    "09_new_york": {
       "groups": {
-        "new-wing-facts": {"effect": "entrance_fade", "order": 1, "delay": 0.08}
+        "before": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "original": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0
+        },
+        "after": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "extension": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.55
+        }
       }
     },
-    "11_展厅横跨威尔希尔大道": {
+    "10_extension": {
       "groups": {
-        "gallery-locator": {"effect": "entrance_fade", "order": 1},
-        "ground": {"effect": "entrance_fade", "order": 2, "delay": 0.16},
-        "raised-floor": {"effect": "entrance_fade", "order": 3, "trigger": "with-previous", "delay": 0.3}
+        "model": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "captions": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.26
+        },
+        "design": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.51
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "duration": 0.8,
+        "effect_options": {
+          "morph_by": "object"
+        }
+      },
+      "morph": {
+        "from": "09_new_york",
+        "pairs": {
+          "new-wing": {
+            "from": "after",
+            "to": "after"
+          }
+        }
       }
     },
-    "12_走到窗边城市又出现了": {
-      "transition": {"effect": "fade", "duration": 0.65},
+    "11_los_angeles": {
       "groups": {
-        "gallery-interpretation": {"effect": "entrance_fade", "order": 1},
-        "curation": {"effect": "entrance_fade", "order": 2}
+        "title": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "roof-marker": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.33,
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.55
+        },
+        "crossing": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.65
+        }
       }
     },
-    "13_沙漠里的金属表面": {
+    "12_galleries": {
       "groups": {
-        "solar-control": {"effect": "entrance_fade", "order": 1}
+        "plaza": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "ground": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.25
+        },
+        "inside": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.5
+        },
+        "art": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.75
+        },
+        "years": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 1
+        }
       }
     },
-    "14_土砖墙让风穿过庭院": {
+    "13_climate": {
       "groups": {
-        "airflow": {"effect": "entrance_wipe", "effect_options": {"direction": "right"}, "order": 1, "duration": 0.62},
-        "climate-reading": {"effect": "entrance_fade", "order": 2, "trigger": "with-previous", "delay": 0.33},
-        "courtyard-reading": {"effect": "entrance_fade", "order": 3}
+        "chapter": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.1
+        }
       }
     },
-    "15_哪里让人愿意坐下来": {
-      "transition": {"effect": "fade", "duration": 0.7},
+    "14_abu_dhabi": {
       "groups": {
-        "gathering": {"effect": "entrance_fade", "order": 1, "duration": 0.6, "delay": 0.1}
+        "island": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "skin": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.3
+        },
+        "performance": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.58
+        }
+      },
+      "transition": {
+        "effect": "morph",
+        "duration": 0.8,
+        "effect_options": {
+          "morph_by": "object"
+        }
+      },
+      "morph": {
+        "from": "13_climate",
+        "pairs": {
+          "museum-view": {
+            "from": "museum",
+            "to": "museum"
+          }
+        }
+      }
+    },
+    "15_dakar": {
+      "groups": {
+        "court": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "arch": {
+          "effect": "entrance_wipe",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.28,
+          "effect_options": {
+            "direction": "up"
+          },
+          "duration": 0.55
+        },
+        "brickwork": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.56
+        }
+      }
+    },
+    "16_reading_room": {
+      "groups": {
+        "title": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.1
+        },
+        "community": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.41
+        }
+      }
+    },
+    "17_closing": {
+      "groups": {
+        "pool": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0
+        },
+        "water": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0
+        },
+        "walkway": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.33
+        },
+        "street": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.33
+        },
+        "baobab": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.66
+        },
+        "climate": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.66
+        }
       }
     }
   }
