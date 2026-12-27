@@ -1,15 +1,14 @@
 # ppt169_ds_07_quantum_blueprint
 
-DeepSeek-Flash Showcase #07 · 11 slides · 16:9
+DeepSeek-Flash Showcase #07 · 13 slides · 16:9
 
-Qoder CLI · PPT Master v8.1.0-dev · Quick Mode · 2026-12-24 22:42 CST · 24m15s · 24.54 Qoder credits · max effort
+Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-27 23:41 CST · 20m52s · 24.12 Qoder credits
 
-A cryostat section locates five thermal stages. Separate diagrams unpack the system stack, the correction cycle and its 1.1-microsecond timing budget.
+Four bespoke blueprint technical plates (dilution refrigerator cutaway, cryo-coax harness, QPU die, and 3D surface code) pair with native charts and tables to detail the five thermal stages and 1.1-microsecond QEC budget.
 
-The [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
+The concise [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
 
-- [Native PowerPoint](exports/ppt169_ds_07_quantum_blueprint_native_charts_tables.pptx) has 2 Excel charts and 1 native table.
-- [Standard PowerPoint](exports/ppt169_ds_07_quantum_blueprint.pptx) uses editable shapes for chart and table graphics.
+- [PowerPoint](exports/ppt169_ds_07_quantum_blueprint.pptx) includes 2 editable Excel chart(s) and 1 native PowerPoint table(s).
 - [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
 
-[Speaker notes](notes/total.md) · [Animations](animations.json)
+[Image sources](images/image_sources.json) · [Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)

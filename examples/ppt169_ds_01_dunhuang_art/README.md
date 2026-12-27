@@ -1,15 +1,14 @@
 # ppt169_ds_01_dunhuang_art
 
-DeepSeek-Flash Showcase #01 · 12 slides · 16:9
+DeepSeek-Flash Showcase #01 · 14 slides · 16:9
 
-Qoder CLI · PPT Master v8.1.0-dev · Quick Mode · 2026-12-24 23:38 CST · 21m00s · 20.50 Qoder credits · max effort
+Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-27 23:41 CST · 29m19s · 38.24 Qoder credits
 
-Numbered cave details anchor a study of color and composition at Mogao. Four Excel charts and a native table support the discussion of conservation and digital access.
+Fourteen museum mural and cave photographs trace six dynasties of Mogao pigments, lead-oxide darkening chemistry, and minimal-intervention restoration, backed by native Excel charts and tables.
 
-The [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md). This is the second independent run of this brief.
+The concise [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
 
-- [Native PowerPoint](exports/ppt169_ds_01_dunhuang_art_native_charts_tables.pptx) has 4 Excel charts and 1 native table.
-- [Standard PowerPoint](exports/ppt169_ds_01_dunhuang_art.pptx) uses editable shapes for chart and table graphics.
+- [PowerPoint](exports/ppt169_ds_01_dunhuang_art.pptx) includes 1 editable Excel chart(s) and 2 native PowerPoint table(s).
 - [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
 
 [Image sources](images/image_sources.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)

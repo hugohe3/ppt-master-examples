@@ -1,17 +1,14 @@
 # ppt169_ds_08_indie_game_launch
 
-DeepSeek-Flash Showcase #08 · 12 slides · 16:9
+DeepSeek-Flash Showcase #08 · 14 slides · 16:9
 
-Qoder CLI · PPT Master v8.1.0-dev · Guided Mode · 2026-12-24 23:38 CST · 42m22s · 38.90 Qoder credits · max effort
+Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-27 23:41 CST · 25m27s · 27.90 Qoder credits
 
-Editable pixel shapes introduce the game world. A bubble chart and table compare peer titles, and horizontal bars compare five market groups. The native deck includes five Excel charts and two tables.
+Four cohesive pixel-art visual plates (silhouette cover, sky-dock, market square, and a three-panel lantern harbor) drive a high-contrast zine pitch covering gameplay loops, peer benchmarks, and launch milestones.
 
-The [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md). This is the second independent run of this brief. The pixel illustrations use vector shapes. The unused image-generation plan is omitted.
+The concise [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
 
-- [Native PowerPoint](exports/ppt169_ds_08_indie_game_launch_native_charts_tables.pptx) has 5 Excel charts and 2 native tables.
-- [Standard PowerPoint](exports/ppt169_ds_08_indie_game_launch.pptx) uses editable shapes for chart and table graphics.
+- [PowerPoint](exports/ppt169_ds_08_indie_game_launch.pptx) uses natively editable PowerPoint shapes.
 - [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
 
-Slide 6 was rebuilt from the unedited page script with the bubble opacity and label-spacing fixes.
-
-[Design spec](design_spec.md) · [Execution lock](spec_lock.md) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)

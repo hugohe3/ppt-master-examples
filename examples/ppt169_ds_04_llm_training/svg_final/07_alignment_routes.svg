@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
+  <rect x="0" y="0" width="1280" height="720" fill="#0B1220" />
+
+  <g id="blueprint-grid" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="none" stroke="#13203A" stroke-width="1">
+    <line x1="160" y1="0" x2="160" y2="720" />
+    <line x1="320" y1="0" x2="320" y2="720" />
+    <line x1="640" y1="0" x2="640" y2="720" />
+    <line x1="960" y1="0" x2="960" y2="720" />
+    <line x1="1120" y1="0" x2="1120" y2="720" />
+    <line x1="0" y1="120" x2="1280" y2="120" />
+    <line x1="0" y1="360" x2="1280" y2="360" />
+    <line x1="0" y1="600" x2="1280" y2="600" />
+  </g>
+
+  <g id="hd" data-pptx-role="header" data-pptx-bounds="72 36 1136 34">
+    <text x="72" y="53" font-family="Consolas, Microsoft YaHei" font-size="15" letter-spacing="2" fill="#38BDF8">04 / ALIGNMENT ROUTES · 对齐路线对比矩阵</text>
+    <text x="1208" y="53" font-family="Consolas, Microsoft YaHei" font-size="15" letter-spacing="1" text-anchor="end" fill="#7E93AF">SFT VS DPO VS GRPO · RLVR</text>
+    <line x1="72" y1="66" x2="1208" y2="66" fill="none" stroke="#22324A" stroke-width="1" />
+  </g>
+
+  <g id="title" data-pptx-bounds="72 82 1136 74">
+    <text x="72" y="112" font-size="34" font-weight="bold" fill="#E8EEF8">三条后训练对齐路线：信号来源、开销与上限的权衡</text>
+    <text x="72" y="148" font-size="17" fill="#9DB0C9">三条路线分工不同：SFT 管冷启动、DPO 管偏好对齐、GRPO / RLVR 管核心推理提分</text>
+  </g>
+
+  <g id="matrix" data-pptx-bounds="72 164 1136 446">
+    <rect x="840" y="164" width="368" height="446" fill="#101D31" />
+    <rect x="840" y="164" width="368" height="3" fill="#38BDF8" />
+
+    <rect x="1140" y="174" width="58" height="24" rx="12" fill="#2B2412" stroke="#6B5220" stroke-width="1" />
+    <text x="1169" y="191" font-size="13" text-anchor="middle" fill="#FBBF24">核心提分</text>
+
+    <text x="88" y="198" font-size="18" font-weight="bold" fill="#9DB0C9">技术维度</text>
+    <text x="88" y="220" font-family="Consolas" font-size="12" letter-spacing="1" fill="#7E93AF">DIMENSION</text>
+
+    <text x="264" y="196" font-size="20" font-weight="bold" fill="#E8EEF8">监督微调（SFT）</text>
+    <text x="264" y="220" font-family="Consolas" font-size="12" letter-spacing="1" fill="#7E93AF">SUPERVISED FINE-TUNING</text>
+
+    <text x="560" y="196" font-size="20" font-weight="bold" fill="#E8EEF8">离线偏好优化（DPO）</text>
+    <text x="560" y="220" font-family="Consolas" font-size="12" letter-spacing="1" fill="#7E93AF">OFFLINE PREFERENCE OPTIMIZATION</text>
+
+    <text x="856" y="196" font-size="20" font-weight="bold" fill="#E8EEF8">可验证在线强化学习</text>
+    <text x="856" y="220" font-family="Consolas, Microsoft YaHei" font-size="12" letter-spacing="1" fill="#38BDF8">GRPO / RLVR · VERIFIABLE ONLINE RL</text>
+
+    <line x1="72" y1="240" x2="1208" y2="240" fill="none" stroke="#2B405E" stroke-width="1" />
+    <line x1="72" y1="322" x2="1208" y2="322" fill="none" stroke="#1E2D46" stroke-width="1" />
+    <line x1="72" y1="392" x2="1208" y2="392" fill="none" stroke="#1E2D46" stroke-width="1" />
+    <line x1="72" y1="462" x2="1208" y2="462" fill="none" stroke="#1E2D46" stroke-width="1" />
+    <line x1="72" y1="532" x2="1208" y2="532" fill="none" stroke="#1E2D46" stroke-width="1" />
+    <line x1="72" y1="608" x2="1208" y2="608" fill="none" stroke="#2B405E" stroke-width="1" />
+
+    <line x1="248" y1="164" x2="248" y2="608" fill="none" stroke="#1B2A41" stroke-width="1" />
+    <line x1="544" y1="164" x2="544" y2="608" fill="none" stroke="#1B2A41" stroke-width="1" />
+    <line x1="840" y1="164" x2="840" y2="608" fill="none" stroke="#2C4B6E" stroke-width="1" />
+
+    <g id="row-signal">
+      <text x="88" y="270" font-size="18" font-weight="bold" fill="#E8EEF8">核心信号来源</text>
+      <text x="88" y="290" font-family="Consolas" font-size="11" letter-spacing="1" fill="#7E93AF">SIGNAL SOURCE</text>
+      <text x="264" y="286" font-size="17" fill="#C9D8EC">人工 / 强模型标准示范答案</text>
+      <text font-size="17" fill="#C9D8EC" x="560" y="272">成对偏好数据</text><text font-size="17" fill="#C9D8EC" x="560" y="296">（Chosen vs Rejected）</text><text x="856" y="286" font-size="17" fill="#E8EEF8">沙箱单测 / 数学判题器确定性奖励</text>
+    </g>
+    <g id="row-cost">
+      <text x="88" y="350" font-size="18" font-weight="bold" fill="#E8EEF8">显存与算力开销</text>
+      <text x="88" y="370" font-family="Consolas" font-size="11" letter-spacing="1" fill="#7E93AF">COMPUTE COST</text>
+      <text x="264" y="364" font-size="17" fill="#C9D8EC">最低（无需采样与 Critic）</text>
+      <text x="560" y="364" font-size="17" fill="#C9D8EC">中低（需参考模型前向）</text>
+      <text x="856" y="364" font-size="17" fill="#E8EEF8">较高（需高频在线 Rollout 采样）</text>
+    </g>
+    <g id="row-ceiling">
+      <text x="88" y="420" font-size="18" font-weight="bold" fill="#E8EEF8">复杂推理突破上限</text>
+      <text x="88" y="440" font-family="Consolas" font-size="11" letter-spacing="1" fill="#7E93AF">REASONING CEILING</text>
+      <text x="264" y="434" font-size="17" fill="#C9D8EC">易过拟合示范格式，泛化受限</text>
+      <text x="560" y="434" font-size="17" fill="#C9D8EC">擅长语气风格对齐，难学长程搜索</text>
+      <text x="856" y="434" font-size="17" font-weight="bold" fill="#38BDF8">最高，能涌现自主回溯与新解法</text>
+    </g>
+    <g id="row-hacking">
+      <text x="88" y="490" font-size="18" font-weight="bold" fill="#E8EEF8">奖励黑客风险</text>
+      <text x="88" y="510" font-family="Consolas" font-size="11" letter-spacing="1" fill="#7E93AF">REWARD HACKING</text>
+      <text x="264" y="504" font-size="17" fill="#C9D8EC">无</text>
+      <text x="560" y="504" font-size="17" fill="#C9D8EC">中（离线分布漂移）</text>
+      <text x="856" y="504" font-size="17" fill="#E8EEF8">低（基于硬校验器而非弱奖励模型）</text>
+    </g>
+    <g id="row-fit">
+      <text x="88" y="560" font-size="18" font-weight="bold" fill="#E8EEF8">工程最佳定位</text>
+      <text x="88" y="580" font-family="Consolas" font-size="11" letter-spacing="1" fill="#7E93AF">BEST FIT</text>
+      <text x="264" y="574" font-size="17" fill="#C9D8EC">冷启动与格式规范</text>
+      <text x="560" y="574" font-size="17" fill="#C9D8EC">通用对话品味与安全偏好</text>
+      <text x="856" y="574" font-size="17" font-weight="bold" fill="#E8EEF8">代码、数学、Agent 工具编排核心提分</text>
+    </g>
+  </g>
+
+  <g id="reading-note" data-pptx-bounds="72 620 1000 30">
+    <rect x="72" y="620" width="3" height="22" fill="#38BDF8" />
+    <text x="88" y="637" font-family="Consolas, Microsoft YaHei" font-size="14" letter-spacing="1.5" fill="#38BDF8">READING NOTE</text>
+    <text x="232" y="637" font-size="16" fill="#9DB0C9">读表要点：信号来源决定奖励上限与工程定位——硬校验器是 RLVR 高上限、低奖励黑客风险的根因</text>
+  </g>
+
+  <g id="ft" data-pptx-role="footer" data-pptx-bounds="72 678 1136 36">
+    <line x1="72" y1="678" x2="1208" y2="678" fill="none" stroke="#22324A" stroke-width="1" />
+    <text x="72" y="701" font-family="Consolas, Microsoft YaHei" font-size="15" fill="#7E93AF">04 · 对齐路线对比 / SFT · DPO · GRPO·RLVR</text>
+    <text x="1208" y="701" font-family="Consolas, Microsoft YaHei" font-size="15" text-anchor="end" fill="#7E93AF">07 / 13</text>
+  </g>
+</svg>
