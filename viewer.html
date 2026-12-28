@@ -802,8 +802,10 @@
             const seen = new Set();
             const isZh = currentLang === 'zh';
             const addItem = (url, label, labelZh, title, titleZh) => {
-                if (typeof url !== 'string' || !/^https?:\/\//i.test(url.trim())) return;
+                if (typeof url !== 'string') return;
                 const cleanUrl = url.trim();
+                const local = cleanUrl.match(/^examples\/([\w-]+)\/sources\/[\w-]+\.(?:txt|png)$/i);
+                if (!/^https?:\/\//i.test(cleanUrl) && !(local && local[1] === collection.id)) return;
                 if (seen.has(cleanUrl)) return;
                 seen.add(cleanUrl);
                 const resolvedLabel = isZh
