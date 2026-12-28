@@ -3,8 +3,7 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4,
-      "sound": null
+      "duration": 0.4
     },
     "animation": {
       "effect": "none",
@@ -15,502 +14,103 @@
   },
   "slides": {
     "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "cover-kicker": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.35
-        },
-        "cover-title": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.1,
-          "duration": 0.55
-        },
-        "cover-stats": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45,
-          "duration": 0.4
-        },
-        "cover-stamp": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in" },
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.65,
-          "duration": 0.35
-        },
-        "cover-meta": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.55,
-          "duration": 0.35
-        }
+        "cover-art": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.6 },
+        "cover-title": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.25, "duration": 0.6 },
+        "cover-stamp": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 3, "delay": 0.7, "duration": 0.45, "effect_options": { "direction": "in_slightly" } }
       }
     },
-    "02_contents": {
+    "02_front_page": {
       "groups": {
-        "toc-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "toc-pitch-box": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2,
-          "duration": 0.4
-        },
-        "toc-act-1": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.3,
-          "duration": 0.35
-        },
-        "toc-act-2": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.45,
-          "duration": 0.35
-        },
-        "toc-act-3": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.6,
-          "duration": 0.35
-        },
-        "toc-act-strip": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 0.7,
-          "duration": 0.35
-        }
+        "headline-block": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "fact-file": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 2, "delay": 0.25, "duration": 0.5, "effect_options": { "direction": "up" } },
+        "kpi-strip": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 3, "delay": 0.55, "duration": 0.55, "effect_options": { "direction": "up" } },
+        "team-stamp": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 4, "delay": 0.9, "duration": 0.4, "effect_options": { "direction": "in_slightly" } }
       }
     },
-    "03_section_game": {
-      "transition": {
-        "effect": "reveal",
-        "effect_options": { "direction": "right" },
-        "duration": 0.6
-      },
+    "03_section_loop": {
+      "transition": { "effect": "split", "duration": 0.5, "effect_options": { "orientation": "vertical", "direction": "out" } },
       "groups": {
-        "part1-kicker": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.3
-        },
-        "part1-title": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.1,
-          "duration": 0.55
-        },
-        "part1-contents": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.5,
-          "duration": 0.4
-        }
+        "divider-heading": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "divider-numeral": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 2, "delay": 0.12, "duration": 0.6, "effect_options": { "direction": "in" } },
+        "divider-claim": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.4, "duration": 0.5 },
+        "divider-strip": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 4, "delay": 0.65, "duration": 0.45, "effect_options": { "direction": "right" } }
       }
     },
-    "04_highlights": {
+    "04_core_loop": {
       "groups": {
-        "s01-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "s01-positioning": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.4
-        },
-        "s01-demo-panel": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in" },
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.25,
-          "duration": 0.45
-        },
-        "s01-ledger": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.35,
-          "duration": 0.4
-        },
-        "s01-ticker": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.5,
-          "duration": 0.45
-        }
+        "card-explore": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "flow-arrows": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 2, "delay": 0.3, "duration": 0.35, "effect_options": { "direction": "in_slightly" } },
+        "card-build": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.4, "duration": 0.5 },
+        "card-story": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.65, "duration": 0.5 },
+        "loop-back": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 5, "delay": 0.95, "duration": 0.5, "effect_options": { "direction": "right" } }
       }
     },
-    "05_gameplay": {
+    "05_review_hotwords": {
       "groups": {
-        "s02-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "loop-01": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "left" },
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.45
-        },
-        "loop-02": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.3,
-          "duration": 0.45
-        },
-        "loop-03": {
-          "effect": "entrance_rise_up",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.45,
-          "duration": 0.45
-        },
-        "loop-arrows": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.55,
-          "duration": 0.35
-        },
-        "loop-hub": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in" },
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 0.65,
-          "duration": 0.35
-        }
+        "review-wall": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.6 },
+        "signal-strip": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 2, "delay": 0.45, "duration": 0.5, "effect_options": { "direction": "right" } }
       }
     },
-    "06_section_market": {
-      "transition": {
-        "effect": "reveal",
-        "effect_options": { "direction": "left" },
-        "duration": 0.6
-      },
+    "06_section_proof": {
+      "transition": { "effect": "split", "duration": 0.5, "effect_options": { "orientation": "vertical", "direction": "out" } },
       "groups": {
-        "part2-kicker": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.3
-        },
-        "part2-title": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.1,
-          "duration": 0.55
-        },
-        "part2-contents": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.5,
-          "duration": 0.4
-        }
+        "divider-heading": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "divider-numeral": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 2, "delay": 0.12, "duration": 0.6, "effect_options": { "direction": "in" } },
+        "divider-proof": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.35, "duration": 0.55 }
       }
     },
     "07_funnel": {
       "groups": {
-        "s03-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "wishlist-funnel": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "down" },
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.6
-        },
-        "s03-outcome": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in" },
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45,
-          "duration": 0.4
-        },
-        "s03-callouts": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.6,
-          "duration": 0.4
-        },
-        "s03-notes": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.75,
-          "duration": 0.3
-        }
+        "funnel-head": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "funnel-rows": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.6, "effect_options": { "direction": "up" } },
+        "funnel-note": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.85, "duration": 0.4 }
       }
     },
-    "08_benchmark_scatter": {
+    "08_benchmarks": {
       "groups": {
-        "s04-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "peer-scatter": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.5
-        },
-        "peer-playbook": {
-          "effect": "entrance_fly",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.35,
-          "duration": 0.45
-        },
-        "s04-note": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.6,
-          "duration": 0.3
-        }
+        "benchmark-plot": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.55 },
+        "benchmark-ledger": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 2, "delay": 0.3, "duration": 0.55, "effect_options": { "direction": "left" } }
       }
     },
-    "09_budget": {
+    "09_section_business": {
+      "transition": { "effect": "split", "duration": 0.5, "effect_options": { "orientation": "vertical", "direction": "out" } },
       "groups": {
-        "s05-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "budget-bars": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.5
-        },
-        "s05-total": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45,
-          "duration": 0.45
-        },
-        "s05-note": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.65,
-          "duration": 0.3
-        }
+        "divider-heading": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "divider-numeral": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 2, "delay": 0.12, "duration": 0.6, "effect_options": { "direction": "in" } },
+        "divider-business": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.35, "duration": 0.5 },
+        "business-sticker": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 4, "delay": 0.65, "duration": 0.4, "effect_options": { "direction": "in_slightly" } }
       }
     },
-    "10_platform_region": {
+    "10_budget": {
       "groups": {
-        "s06-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "platform-region-bars": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.5
-        },
-        "s06-callouts": {
-          "effect": "entrance_rise_up",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.5,
-          "duration": 0.4
-        }
+        "budget-bar": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.55, "effect_options": { "direction": "right" } },
+        "budget-ledger": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.3, "duration": 0.5 },
+        "breakeven-panel": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.55, "duration": 0.55 }
       }
     },
-    "11_section_plan": {
-      "transition": {
-        "effect": "reveal",
-        "effect_options": { "direction": "right" },
-        "duration": 0.6
-      },
+    "11_platform_region": {
       "groups": {
-        "part3-kicker": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.3
-        },
-        "part3-title": {
-          "effect": "entrance_wipe",
-          "effect_options": { "direction": "right" },
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.1,
-          "duration": 0.55
-        },
-        "part3-contents": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.5,
-          "duration": 0.4
-        }
+        "platform-share": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.55, "effect_options": { "direction": "right" } },
+        "region-mix": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.3, "duration": 0.55 },
+        "mix-note": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.65, "duration": 0.4 }
       }
     },
     "12_roadmap": {
       "groups": {
-        "s07-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "roadmap-q2": {
-          "effect": "entrance_rise_up",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.45
-        },
-        "roadmap-q3": {
-          "effect": "entrance_rise_up",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.3,
-          "duration": 0.45
-        },
-        "roadmap-q4": {
-          "effect": "entrance_rise_up",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.45,
-          "duration": 0.45
-        },
-        "roadmap-q1": {
-          "effect": "entrance_rise_up",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.6,
-          "duration": 0.45
-        }
+        "roadmap-top": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "roadmap-track": { "effect": "entrance_wipe", "trigger": "with-previous", "order": 2, "delay": 0.25, "duration": 0.55, "effect_options": { "direction": "right" } },
+        "roadmap-links": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.6, "duration": 0.4 },
+        "roadmap-bottom": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.7, "duration": 0.5 }
       }
     },
-    "13_review_words": {
+    "13_ask": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "s08-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.35
-        },
-        "review-wordcloud": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.1,
-          "duration": 0.55
-        },
-        "s08-legend": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.55,
-          "duration": 0.4
-        }
-      }
-    },
-    "14_closing_ask": {
-      "groups": {
-        "s09-title": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0,
-          "duration": 0.4
-        },
-        "s09-options": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.15,
-          "duration": 0.4
-        },
-        "s09-guarantees": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.3,
-          "duration": 0.4
-        },
-        "s09-poster": {
-          "effect": "entrance_zoom",
-          "effect_options": { "direction": "in" },
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.4,
-          "duration": 0.5
-        }
+        "ask-art": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.6 },
+        "ask-main": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.25, "duration": 0.6 },
+        "ask-stamp": { "effect": "entrance_zoom", "trigger": "with-previous", "order": 3, "delay": 0.7, "duration": 0.45, "effect_options": { "direction": "in_slightly" } }
       }
     }
   }

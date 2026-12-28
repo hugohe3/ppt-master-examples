@@ -3,109 +3,420 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4
+      "duration": 0.4,
+      "sound": null
     },
     "animation": {
       "effect": "none",
       "duration": 0.5,
       "stagger": 0.2,
-      "trigger": "with-previous"
+      "trigger": "after-previous"
     }
   },
   "slides": {
     "01_cover": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      },
       "groups": {
-        "cover-hero": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.7 },
-        "cover-kicker": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.15, "duration": 0.4 },
-        "cover-title": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.35, "duration": 0.6 },
-        "cover-hook": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.7, "duration": 0.5 },
-        "cover-meta": { "effect": "entrance_fade", "trigger": "with-previous", "order": 5, "delay": 0.95, "duration": 0.45 }
+        "cover-photo": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.8
+        },
+        "cover-meta": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.45,
+          "duration": 0.4
+        },
+        "cover-title": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.25,
+          "duration": 0.65
+        },
+        "cover-stat": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.7,
+          "duration": 0.5
+        }
       }
     },
     "02_thesis": {
       "groups": {
-        "p02-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "p02-indications": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.55 },
-        "p02-four-dimensions": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.45, "duration": 0.55 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "indication-map": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.5
+        },
+        "thesis-stat": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.4,
+          "duration": 0.5
+        },
+        "contest-grid": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.55,
+          "duration": 0.5
+        }
       }
     },
-    "03_section_market": {
-      "transition": { "effect": "fade", "duration": 0.5 },
+    "03_market": {
       "groups": {
-        "p03-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.7 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "market-size-mix": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.6
+        },
+        "penetration-strip": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "up"
+          },
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.45
+        },
+        "market-insights": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.7,
+          "duration": 0.5
+        }
       }
     },
-    "04_market_mix": {
+    "04_structure": {
       "groups": {
-        "p04-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "market-mix-2030": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.6 },
-        "p04-insights": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.45, "duration": 0.5 },
-        "p04-penetration": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.65, "duration": 0.45 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "increment-panel": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "increment-split": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.55
+        },
+        "mix-panel": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.5,
+          "duration": 0.45
+        },
+        "revenue-mix": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.65,
+          "duration": 0.55
+        }
       }
     },
-    "05_insight_mix": {
+    "05_divider_clinical": {
+      "transition": {
+        "effect": "reveal",
+        "duration": 0.7
+      },
       "groups": {
-        "p05-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "p05-increment": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.15, "duration": 0.6 },
-        "p05-structure": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.45, "duration": 0.6 }
+        "divider-photo": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.8
+        },
+        "divider-heading": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.6
+        },
+        "divider-stat": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.5
+        }
       }
     },
-    "06_section_pipeline": {
-      "transition": { "effect": "fade", "duration": 0.5 },
+    "06_scatter": {
       "groups": {
-        "p06-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.7 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "drug-efficacy-safety": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.55
+        },
+        "quadrant-rail": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.5
+        }
       }
     },
-    "07_drug_positioning": {
+    "07_funnel": {
       "groups": {
-        "p07-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "drug-positioning": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.55 },
-        "p07-index": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.5, "duration": 0.5 },
-        "p07-annotation": { "effect": "entrance_fade", "trigger": "with-previous", "order": 4, "delay": 0.7, "duration": 0.4 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "rd-funnel": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.6
+        },
+        "funnel-notes": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.5,
+          "duration": 0.5
+        },
+        "funnel-insight": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.75,
+          "duration": 0.45
+        }
       }
     },
-    "08_rd_funnel": {
+    "08_routes": {
       "groups": {
-        "p08-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "p08-scale": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.15, "duration": 0.4 },
-        "p08-funnel": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.3, "duration": 0.6 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "route-injection": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "route-oral": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.55
+        }
       }
     },
-    "09_routes": {
+    "09_divider_landscape": {
+      "transition": {
+        "effect": "reveal",
+        "duration": 0.7
+      },
       "groups": {
-        "routes": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.55 },
-        "p09-scrims": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.0, "duration": 0.4 },
-        "p09-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.3, "duration": 0.5 },
-        "p09-injection": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.42, "duration": 0.5 },
-        "p09-oral": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 5, "delay": 0.58, "duration": 0.5 }
+        "divider-photo": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.8
+        },
+        "divider-heading": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.6
+        },
+        "divider-stat": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.5
+        }
       }
     },
-    "10_section_competition": {
-      "transition": { "effect": "fade", "duration": 0.5 },
+    "10_swot": {
       "groups": {
-        "p10-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.7 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "swot-s": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.45
+        },
+        "swot-w": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.3,
+          "duration": 0.45
+        },
+        "swot-o": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.45,
+          "duration": 0.45
+        },
+        "swot-t": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.6,
+          "duration": 0.45
+        },
+        "patent-sidebar": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.75,
+          "duration": 0.5
+        }
       }
     },
-    "11_patent_swot": {
+    "11_landscape": {
       "groups": {
-        "p11-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "p11-timeline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.5 },
-        "p11-swot": { "effect": "entrance_fade", "trigger": "with-previous", "order": 3, "delay": 0.4, "duration": 0.55 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "pharma-tier-table": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.55
+        },
+        "insight-line": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.45
+        }
       }
     },
-    "12_capacity_tiers": {
+    "12_actions": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      },
       "groups": {
-        "p12-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "capacity-tiers": { "effect": "entrance_fade", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.6 }
-      }
-    },
-    "13_decision_lines": {
-      "transition": { "effect": "fade", "duration": 0.5 },
-      "groups": {
-        "p13-headline": { "effect": "entrance_fade", "trigger": "with-previous", "order": 1, "delay": 0.0, "duration": 0.5 },
-        "p13-line-01": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 2, "delay": 0.2, "duration": 0.5 },
-        "p13-line-02": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 3, "delay": 0.4, "duration": 0.5 },
-        "p13-line-03": { "effect": "entrance_rise_up", "trigger": "with-previous", "order": 4, "delay": 0.6, "duration": 0.5 }
+        "title-block": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "action-1": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.5
+        },
+        "action-2": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.38,
+          "duration": 0.5
+        },
+        "action-3": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.56,
+          "duration": 0.5
+        },
+        "closing": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.8,
+          "duration": 0.5
+        }
       }
     }
   }

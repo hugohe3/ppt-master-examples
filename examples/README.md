@@ -4,7 +4,7 @@
 
 > Example artifacts are frozen snapshots of the workflow and capability boundary that generated them. Their `design_spec.md` and `spec_lock.md` files may retain rules that were later relaxed; they are historical evidence, not current SVG authoring authority. Use [`shared-standards.md`](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/references/shared-standards.md) for current required, forbidden, and conditional rules.
 
-**[Browse all 87 decks and 1,200 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 75 decks with 1,000 slides. The other 12 decks and 200 slides live in [`benchmarks/`](../benchmarks/).
+**[Browse all 87 decks and 1,197 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 87 decks with 1,197 slides. The other 0 decks and 0 slides live in [`benchmarks/`](../benchmarks/).
 
 `projects[].generatedAt` records the date when the final PPTX export was generated, using the ISO `YYYY-MM-DD` format. It is distinct from the repository import date and the catalog-level `updated` date.
 

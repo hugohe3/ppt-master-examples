@@ -1,10 +1,10 @@
 # ppt169_ds_02_glp1_biotech
 
-DeepSeek-Flash Showcase #02 · 13 slides · 16:9
+DeepSeek-Flash Showcase #02 · 12 slides · 16:9
 
-Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-27 23:41 CST · 24m05s · 31.60 Qoder credits
+Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-28 CST · 25m58s · 66.18 Qoder credits
 
-A curved-mask injection pen cover and dark clinical chapter dividers anchor an equity research deck pairing native charts, tables, and an injection-vs-oral macro split across clinical data and pipeline supply.
+Nine curated clinical and pharmaceutical photographs anchor deep-emerald chapter spreads and an injection-vs-oral comparison, paired with 2 native Excel charts, 1 native competitive-landscape table, and 27.7% non-fade choreography.
 
 The concise [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
 

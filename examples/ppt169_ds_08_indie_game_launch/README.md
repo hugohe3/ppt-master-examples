@@ -1,10 +1,10 @@
 # ppt169_ds_08_indie_game_launch
 
-DeepSeek-Flash Showcase #08 · 14 slides · 16:9
+DeepSeek-Flash Showcase #08 · 13 slides · 16:9
 
-Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-27 23:41 CST · 25m27s · 27.90 Qoder credits
+Qoder CLI · PPT Master v8.3.0 · Quick Mode · 2026-12-28 CST · 19m57s · 38.79 Qoder credits
 
-Four cohesive pixel-art visual plates (silhouette cover, sky-dock, market square, and a three-panel lantern harbor) drive a high-contrast zine pitch covering gameplay loops, peer benchmarks, and launch milestones.
+High-contrast Brutalist zine typography and 5 pixel-art scenes (including a B080 study spread and a 3-scene gameplay loop) drive a 13-slide indie pitch deck with crisp player-review tags, a bold 3M-CNY closing poster, and 58.1% non-fade motion.
 
 The concise [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
 
