@@ -1,49 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Microsoft YaHei">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="cover" font-family="Arial, Microsoft YaHei" font-size="20">
   <defs>
-    <linearGradient id="coverFade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0A1020" stop-opacity="1"/>
-      <stop offset="0.3" stop-color="#0A1020" stop-opacity="0.97"/>
-      <stop offset="0.42" stop-color="#0A1020" stop-opacity="0.72"/>
-      <stop offset="0.52" stop-color="#0A1020" stop-opacity="0.22"/>
-      <stop offset="0.6" stop-color="#0A1020" stop-opacity="0"/>
+    <linearGradient id="cover-scrim-left" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050A12" stop-opacity="0.98"/>
+      <stop offset="0.42" stop-color="#050A12" stop-opacity="0.95"/>
+      <stop offset="0.56" stop-color="#050A12" stop-opacity="0.82"/>
+      <stop offset="0.72" stop-color="#050A12" stop-opacity="0.38"/>
+      <stop offset="0.86" stop-color="#050A12" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="rlvrGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5AF0D4"/>
-      <stop offset="1" stop-color="#6FA8FF"/>
+    <linearGradient id="cover-scrim-bottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.56" stop-color="#050A12" stop-opacity="0"/>
+      <stop offset="1" stop-color="#050A12" stop-opacity="0.90"/>
     </linearGradient>
   </defs>
-
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0A1020"/>
-
-  <g id="cover-hero" data-pptx-bounds="0 0 1280 720">
-    <image href="../images/cover_hero.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" data-pptx-alt="蓝图风格概念图：右侧算力层阵经五级流水线闸门汇入发光推理闭环，左侧为深蓝留白"/>
-    <rect x="0" y="0" width="1280" height="720" fill="url(#coverFade)"/>
+  <rect id="bg-base" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070C16"/>
+  <g id="cover-photo" data-pptx-bounds="0 0 1280 720">
+    <image href="../images/cover_compute_aisle.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
   </g>
-
-  <g id="cover-top" data-pptx-bounds="64 32 1160 40" font-family="Consolas, Microsoft YaHei">
-    <text x="64" y="56" font-size="15" letter-spacing="2.2" fill="#4FE3C8">INTERNAL TECH SHARING · 2026</text>
-    <text x="1216" y="56" text-anchor="end" font-size="12.5" letter-spacing="1.4" fill="#8FA1BC">DOC. LLM-POSTTRAIN / REV 12.2026</text>
+  <rect id="cover-scrim-left-rect" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#cover-scrim-left)"/>
+  <rect id="cover-scrim-bottom-rect" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#cover-scrim-bottom)"/>
+  <g id="cover-eyebrow" data-pptx-bounds="72 50 440 26" fill="#3FD9EA">
+    <rect x="72" y="56" width="8" height="8"/>
+    <text x="90" y="67" font-family="Consolas, Microsoft YaHei" font-size="13.5" letter-spacing="2.2">INTERNAL TECH SHARE · 2026</text>
   </g>
-
-  <g id="cover-title" data-pptx-bounds="56 168 520 340">
-    <text x="64" y="208" font-family="Consolas, Microsoft YaHei" font-size="16" letter-spacing="2.2" fill="#A8B8CE">LLM POST-TRAINING × TEST-TIME COMPUTE</text>
-    <text x="64" y="282" font-family="Arial, Microsoft YaHei" font-size="48" font-weight="bold" fill="#EAF1FB">从 Pre-Training</text>
-    <text x="60" y="400" font-family="Arial Black, Microsoft YaHei" font-size="100" font-weight="bold" fill="#EAF1FB">到 <tspan fill="url(#rlvrGrad)">RLVR</tspan></text>
-    <text x="64" y="458" font-family="Arial, Microsoft YaHei" font-size="27" font-weight="bold" fill="#EAF1FB">大模型后训练与推理扩展工程实践</text>
-    <rect x="64" y="482" width="56" height="3" fill="#4FE3C8"/>
-    <line x1="132" y1="483.5" x2="472" y2="483.5" stroke="#2C4064" stroke-width="1"/>
+  <g id="cover-title" data-pptx-bounds="72 150 680 206" fill="#F4F8FF" font-size="82" font-weight="bold">
+    <text x="72" y="228">从 Pre-Training</text>
+    <text x="72" y="326">到 <tspan fill="#3FD9EA">RLVR</tspan></text>
   </g>
-
-  <g id="cover-meta" data-pptx-bounds="64 508 560 80">
-    <text x="64" y="534" font-family="Consolas, Microsoft YaHei" font-size="12.5" letter-spacing="1.4" fill="#4FE3C8">面向对象</text>
-    <text x="152" y="534" font-size="16" fill="#C9D5E6">大模型算法工程师 · AI Infra 架构师 · 研发技术负责人</text>
-    <text x="64" y="570" font-family="Consolas, Microsoft YaHei" font-size="12.5" letter-spacing="1.4" fill="#4FE3C8">目标用途</text>
-    <text x="152" y="570" font-size="16" fill="#C9D5E6">内部技术分享会 · 团队工程实践参考手册</text>
+  <g id="cover-lede" data-pptx-bounds="72 360 590 200">
+    <text x="72" y="388" font-size="28" fill="#D6E2F3">大模型后训练与推理扩展工程实践</text>
+    <rect x="72" y="410" width="56" height="3" fill="#3FD9EA"/>
+    <text x="72" y="448" font-size="19" fill="#B4C5DC">2025–2026 的核心突破：RLVR 与 Test-Time Compute<tspan x="72" dy="30">让模型在数学证明、代码修复、工具执行等可自动校验环境中</tspan><tspan x="72" dy="30">自我探索、反思纠错，用更小的基础参数释放出</tspan><tspan x="72" dy="30">接近旗舰级的复杂推理上限。</tspan></text>
   </g>
-
-  <g id="cover-foot" data-pptx-bounds="64 662 1152 32">
-    <rect x="1150" y="666" width="66" height="22" fill="#0A1020" fill-opacity="0.82"/>
-    <text x="64" y="682" font-family="Consolas, Microsoft YaHei" font-size="13.5" letter-spacing="1" fill="#8FA1BC">4 ACTS · 9 SESSIONS · 15 SLIDES · 工程实践参考</text>
-    <text x="1216" y="682" text-anchor="end" font-family="Consolas, Microsoft YaHei" font-size="12" letter-spacing="1.2" fill="#A8B8CE">01 / 15</text>
+  <g id="cover-meta" data-pptx-bounds="72 560 580 80">
+    <line x1="72" y1="566" x2="620" y2="566" stroke="#263C5A" stroke-width="1"/>
+    <text x="72" y="596" font-size="17.5" fill="#A9BAD3"><tspan font-family="Consolas, Microsoft YaHei" font-size="13.5" fill="#3FD9EA" letter-spacing="2">面向</tspan><tspan dx="16">大模型算法工程师 · AI Infra 架构师 · 研发技术负责人</tspan></text>
+    <text x="72" y="624" font-size="17.5" fill="#A9BAD3"><tspan font-family="Consolas, Microsoft YaHei" font-size="13.5" fill="#3FD9EA" letter-spacing="2">用途</tspan><tspan dx="16">内部技术分享会 · 团队工程实践参考手册</tspan></text>
+  </g>
+  <g id="cover-folio" data-pptx-bounds="940 648 276 52" font-family="Consolas, Microsoft YaHei" text-anchor="end">
+    <text x="1216" y="664" font-size="12.5" letter-spacing="1.6" fill="#7A8FAC">FIG. 01 — GPU COMPUTE AISLE</text>
+    <text x="1216" y="692" font-size="13" fill="#8FA4C2">01 / 16</text>
   </g>
 </svg>

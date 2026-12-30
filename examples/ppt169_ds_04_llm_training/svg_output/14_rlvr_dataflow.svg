@@ -1,77 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0A1020"/>
-
-  <g id="header" data-pptx-bounds="64 36 1158 94">
-    <text x="64" y="56" font-family="Consolas, Microsoft YaHei" font-size="12.5" letter-spacing="2.2" fill="#4FE3C8">08 / RLVR DATAFLOW · 协同数据流</text>
-    <text x="64" y="102" font-size="34" font-weight="bold" fill="#EAF1FB">RLVR 异步训练—采样—沙箱三方协同数据流</text>
-    <text x="1216" y="101" text-anchor="end" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.4" fill="#8FA1BC">SEC 08 · ACT IV</text>
-    <line x1="64" y1="126" x2="1216" y2="126" stroke="#22314F" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Microsoft YaHei" font-size="20">
+  <defs>
+    <marker id="p14-tip-cyan" orient="auto" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="20" refY="10">
+      <path d="M 0 0 L 20 10 L 0 20 Z" fill="#3FD9EA"/>
+    </marker>
+    <marker id="p14-tip-amber" orient="auto" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="20" refY="10">
+      <path d="M 0 0 L 20 10 L 0 20 Z" fill="#FFB454"/>
+    </marker>
+  </defs>
+  <rect id="bg-base" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070C16"/>
+  <g id="p14-header" data-pptx-bounds="64 44 1152 90">
+    <rect x="64" y="56" width="8" height="8" fill="#3FD9EA"/>
+    <text x="82" y="67" font-family="Consolas, Microsoft YaHei" font-size="13.5" letter-spacing="2.2" fill="#3FD9EA">04 · RLVR 数据流 / ASYNC TRI-PARTY LOOP</text>
+    <text x="64" y="104" font-size="34" font-weight="bold" fill="#EDF3FC">RLVR 异步闭环：Rollout → 沙箱验证 → 策略更新 → 权重广播</text>
+    <line x1="64" y1="126" x2="1216" y2="126" stroke="#1B2A42" stroke-width="1"/>
   </g>
-
-  <g id="cluster-rollout" data-pptx-bounds="140 160 330 180">
-    <path d="M140 160 H452 L470 178 V340 H140 Z" fill="#101C30" stroke="#2C4064" stroke-width="1.2"/>
-    <text x="162" y="192" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.4" fill="#6FA8FF">CLUSTER A · ROLLOUT</text>
-    <use data-icon="tabler-outline/server" x="414" y="176" width="26" height="26" stroke="#6FA8FF" stroke-width="1.75" fill="none"/>
-    <text x="162" y="226" font-size="22" font-weight="bold" fill="#EAF1FB">Rollout 推理集群</text>
-    <line x1="162" y1="242" x2="448" y2="242" stroke="#22314F" stroke-width="1"/>
-    <text x="162" y="274" font-size="16" fill="#C9D5E6">拉取最新策略权重<tspan x="162" dy="24">对每个复杂问题并行采样</tspan><tspan x="162" dy="24">8–16 条完整思考与代码轨迹</tspan></text>
+  <g id="p14-card-rollout" data-pptx-bounds="64 168 396 168">
+    <rect x="64" y="168" width="396" height="168" rx="6" fill="#0D1A2E" stroke="#2A4468" stroke-width="1"/>
+    <rect x="64" y="168" width="396" height="3" fill="#3FD9EA"/>
+    <circle cx="100" cy="206" r="17" fill="none" stroke="#3FD9EA" stroke-width="1.5"/>
+    <text x="100" y="212" font-size="17" font-weight="bold" fill="#3FD9EA" text-anchor="middle">1</text>
+    <text x="130" y="214" font-size="22" font-weight="bold" fill="#EDF3FC">Rollout 推理集群</text>
+    <text x="88" y="250" font-family="Consolas, Microsoft YaHei" font-size="12.5" letter-spacing="1.2" fill="#3FD9EA">ROLLOUT · vLLM / SGLang 异步生成</text>
+    <text x="88" y="286" font-size="17" fill="#A9BAD3">拉取最新策略权重，对每个复杂问题<tspan x="88" dy="26">并行采样 8–16 条完整思考与代码轨迹</tspan></text>
   </g>
-
-  <g id="cluster-sandbox" data-pptx-bounds="810 160 330 180">
-    <path d="M810 160 H1122 L1140 178 V340 H810 Z" fill="#101C30" stroke="#6B4A1E" stroke-width="1.4"/>
-    <text x="832" y="192" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.4" fill="#FFB454">CLUSTER B · SANDBOX</text>
-    <use data-icon="tabler-outline/flask" x="1084" y="176" width="26" height="26" stroke="#FFB454" stroke-width="1.75" fill="none"/>
-    <text x="832" y="226" font-size="22" font-weight="bold" fill="#EAF1FB">隔离沙箱验证集群</text>
-    <line x1="832" y1="242" x2="1118" y2="242" stroke="#4A3A22" stroke-width="1"/>
-    <text x="832" y="274" font-size="16" fill="#C9D5E6">并发编译运行单元测试<tspan x="832" dy="24">与形式化校验器</tspan><tspan x="832" dy="24">返回 0/1 确定性得分与格式惩罚</tspan></text>
+  <g id="p14-card-sandbox" data-pptx-bounds="820 168 396 168">
+    <rect x="820" y="168" width="396" height="168" rx="6" fill="#0D1A2E" stroke="#2A4468" stroke-width="1"/>
+    <rect x="820" y="168" width="396" height="3" fill="#3FD9EA"/>
+    <circle cx="856" cy="206" r="17" fill="none" stroke="#3FD9EA" stroke-width="1.5"/>
+    <text x="856" y="212" font-size="17" font-weight="bold" fill="#3FD9EA" text-anchor="middle">2</text>
+    <text x="886" y="214" font-size="22" font-weight="bold" fill="#EDF3FC">隔离沙箱验证集群</text>
+    <text x="844" y="250" font-family="Consolas, Microsoft YaHei" font-size="12.5" letter-spacing="1.2" fill="#3FD9EA">SANDBOX · 单元测试 / 形式化校验器</text>
+    <text x="844" y="286" font-size="17" fill="#A9BAD3">并发编译运行单元测试与形式化校验器<tspan x="844" dy="26">返回 0/1 确定性得分与格式惩罚</tspan></text>
   </g>
-
-  <g id="cluster-training" data-pptx-bounds="475 474 330 194">
-    <path d="M475 480 H787 L805 498 V660 H475 Z" fill="#101C30" stroke="#2C4064" stroke-width="1.2"/>
-    <text x="497" y="512" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.4" fill="#4FE3C8">CLUSTER C · POLICY TRAIN</text>
-    <use data-icon="tabler-outline/cpu" x="749" y="496" width="26" height="26" stroke="#4FE3C8" stroke-width="1.75" fill="none"/>
-    <text x="497" y="546" font-size="22" font-weight="bold" fill="#EAF1FB">策略训练集群</text>
-    <line x1="497" y1="562" x2="783" y2="562" stroke="#22314F" stroke-width="1"/>
-    <text x="497" y="592" font-size="16" fill="#C9D5E6">按组内相对优势（GRPO）<tspan x="497" dy="23">更新模型参数</tspan><tspan x="497" dy="23">每 N 步经 RDMA 异步广播</tspan><tspan x="497" dy="23">新权重回推理集群</tspan></text>
+  <g id="p14-card-train" data-pptx-bounds="419 468 442 168">
+    <rect x="419" y="468" width="442" height="168" rx="6" fill="#0D1A2E" stroke="#2A4468" stroke-width="1"/>
+    <rect x="419" y="468" width="442" height="3" fill="#FFB454"/>
+    <circle cx="455" cy="506" r="17" fill="none" stroke="#FFB454" stroke-width="1.5"/>
+    <text x="455" y="512" font-size="17" font-weight="bold" fill="#FFB454" text-anchor="middle">3</text>
+    <text x="485" y="514" font-size="22" font-weight="bold" fill="#EDF3FC">策略训练集群</text>
+    <text x="443" y="550" font-family="Consolas, Microsoft YaHei" font-size="12.5" letter-spacing="1.2" fill="#FFB454">POLICY TRAINING · GRPO</text>
+    <text x="443" y="586" font-size="17" fill="#A9BAD3">按组内相对优势（GRPO）更新模型参数<tspan x="443" dy="26">每 N 步经 RDMA 异步广播新权重回推理集群</tspan></text>
   </g>
-
-  <g id="flow1" data-pptx-bounds="482 158 320 76">
-    <text x="640" y="180" text-anchor="middle" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.6" fill="#8FA1BC">FLOW 01 · PARALLEL SAMPLING</text>
-    <text x="640" y="206" text-anchor="middle" font-size="16.5" font-weight="bold" fill="#EAF1FB">并行采样 8–16 条完整轨迹</text>
-    <line x1="484" y1="224" x2="792" y2="224" stroke="#6FA8FF" stroke-width="2.2"/>
-    <path d="M781 217 L795 224 L781 231 Z" fill="#6FA8FF"/>
+  <g id="p14-flow" data-pptx-bounds="116 218 830 312">
+    <line x1="466" y1="252" x2="800" y2="252" stroke="#3FD9EA" stroke-width="12" stroke-opacity="0.15"/>
+    <line x1="466" y1="252" x2="800" y2="252" stroke="#3FD9EA" stroke-width="4" marker-end="url(#p14-tip-cyan)"/>
+    <text x="633" y="234" font-size="16" fill="#C3D2E6" text-anchor="middle">完整思考与代码轨迹</text>
+    <path d="M 928 338 C 928 430 900 492 850 509" fill="none" stroke="#3FD9EA" stroke-width="12" stroke-opacity="0.15"/>
+    <path d="M 928 338 C 928 430 900 492 850 509" fill="none" stroke="#3FD9EA" stroke-width="4" marker-end="url(#p14-tip-cyan)"/>
+    <text x="880" y="410" font-size="16" fill="#C3D2E6" text-anchor="end">0/1 确定性得分</text>
+    <text x="880" y="434" font-size="16" fill="#C3D2E6" text-anchor="end">与格式惩罚</text>
+    <path d="M 419 524 C 345 524 296 462 268 352" fill="none" stroke="#FFB454" stroke-width="12" stroke-opacity="0.14"/>
+    <path d="M 419 524 C 345 524 296 462 268 352" fill="none" stroke="#FFB454" stroke-width="4" marker-end="url(#p14-tip-amber)"/>
+    <text x="262" y="436" font-size="16" font-weight="bold" fill="#FFB454" text-anchor="end">每 N 步经 RDMA</text>
+    <text x="262" y="460" font-size="16" font-weight="bold" fill="#FFB454" text-anchor="end">异步广播新权重</text>
   </g>
-
-  <g id="flow2" data-pptx-bounds="752 340 460 140">
-    <path d="M856 344 Q 846 420 760 478" fill="none" stroke="#FFB454" stroke-width="2.2"/>
-    <path d="M756 480 L764 466.4 L771.5 478 Z" fill="#FFB454"/>
-    <text x="876" y="392" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.6" fill="#8FA1BC">FLOW 02 · VERIFY</text>
-    <text x="876" y="420" font-size="16.5" font-weight="bold" fill="#EAF1FB">返回 0/1 确定性得分</text>
-    <text x="876" y="446" font-size="16" fill="#C9D5E6">与格式惩罚</text>
+  <g id="p14-hub" data-pptx-bounds="568 316 144 148">
+    <circle cx="640" cy="390" r="70" fill="none" stroke="#1E3A5A" stroke-width="1" stroke-dasharray="3 6"/>
+    <circle cx="640" cy="390" r="58" fill="#0B1828" stroke="#2C4C70" stroke-width="1.5"/>
+    <text x="640" y="386" font-family="Consolas, Microsoft YaHei" font-size="23" font-weight="bold" fill="#3FD9EA" text-anchor="middle">GRPO</text>
+    <text x="640" y="410" font-size="14.5" fill="#A9BAD3" text-anchor="middle">组内相对优势</text>
   </g>
-
-  <g id="flow3" data-pptx-bounds="84 340 500 140">
-    <path d="M546 478 Q 512 414 436 346" fill="none" stroke="#4FE3C8" stroke-width="2.4"/>
-    <path d="M434 344 L449.1 348.1 L439.7 358.5 Z" fill="#4FE3C8"/>
-    <circle cx="505" cy="432" r="3" fill="#4FE3C8"/>
-    <circle cx="478" cy="398" r="3" fill="#4FE3C8"/>
-    <circle cx="458" cy="372" r="2.6" fill="#4FE3C8"/>
-    <text x="88" y="392" font-family="Consolas, Microsoft YaHei" font-size="11.5" letter-spacing="1.6" fill="#8FA1BC">FLOW 03 · WEIGHT SYNC</text>
-    <text x="88" y="420" font-size="17" font-weight="bold" fill="#EAF1FB">每 N 步 · RDMA 异步广播</text>
-    <text x="88" y="448" font-size="16.5" fill="#4FE3C8">最新策略权重回推理集群</text>
+  <g id="p14-source" data-pptx-bounds="64 646 820 20">
+    <text x="64" y="660" font-size="12.5" fill="#6E85A6">来源：内部技术分享资料《从 Pre-Training 到 RLVR》· 第八节 RLVR 异步训练—采样—沙箱三方协同数据流</text>
   </g>
-
-  <g id="emblem" data-pptx-bounds="552 300 176 180">
-    <circle cx="640" cy="390" r="86" fill="none" stroke="#22314F" stroke-width="1.2"/>
-    <circle cx="640" cy="390" r="62" fill="#101C30" stroke="#4FE3C8" stroke-width="1.4"/>
-    <text x="640" y="364" text-anchor="middle" font-family="Consolas, Microsoft YaHei" font-size="10.5" letter-spacing="1.4" fill="#8FA1BC">ASYNC RLVR LOOP</text>
-    <text x="640" y="392" text-anchor="middle" font-family="Consolas, Microsoft YaHei" font-size="23" font-weight="bold" fill="#4FE3C8">GRPO</text>
-    <text x="640" y="416" text-anchor="middle" font-size="14.5" fill="#A8B8CE">组内相对优势</text>
-  </g>
-
-  <g id="footer" data-pptx-bounds="64 674 1152 30">
-    <a href="#slide-2"><text x="64" y="692" font-family="Consolas, Microsoft YaHei" font-size="12" fill="#8FA1BC">← 目录</text></a>
-    <text x="138" y="692" font-family="Consolas, Microsoft YaHei" font-size="11.5" fill="#8FA1BC">从 Pre-Training 到 RLVR · 大模型后训练与推理扩展工程实践</text>
-    <text x="1216" y="692" text-anchor="end" font-family="Consolas, Microsoft YaHei" font-size="12" fill="#8FA1BC">14 / 15</text>
+  <g id="p14-footer" data-pptx-bounds="64 676 1152 30">
+    <line x1="64" y1="676" x2="1216" y2="676" stroke="#16263E" stroke-width="1"/>
+    <text x="64" y="697" font-size="12.5" fill="#6E85A6">从 Pre-Training 到 RLVR · 大模型后训练与推理扩展工程实践</text>
+    <text x="1216" y="697" font-family="Consolas, Microsoft YaHei" font-size="12.5" fill="#6E85A6" text-anchor="end">14 / 16</text>
   </g>
 </svg>

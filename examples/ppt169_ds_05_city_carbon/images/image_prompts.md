@@ -3,69 +3,109 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: 198_p1b_ds_05_city_carbon_20261228
-> Generated: 2026-12-28T10:00:00+08:00
-> Color scheme: Background #F7F5EF | Secondary_bg #EFEBE0 | Primary #0E3B2E | Accent #C9F26B | Secondary_accent #2E7D8A | Body_text #15231E
-> Deck Rendering: editorial
+> Project: 247_ds_05_city_carbon_v6_20261230
+> Generated: 2026-12-30T00:00:00+08:00
+> Color scheme: Background #F4F0E6 | Secondary_bg #E9E2D4 | Primary #0E4738 | Accent #E6643A | Secondary_accent #1AA392 | Body_text #14201B | Highlight #C9F26B
+> Deck Rendering: corporate-photo
 
 ---
 
-### Image 1: cover_city.jpg
+### Image 1: cover_city_dusk.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover panorama for studio:258 opposing diagonal windows (Slide 01) |
+| Purpose | Cover curved banner hero image (Slide 01) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 16:9 |
+| Aspect ratio | 21:9 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Contemporary magazine editorial illustration in fine drafting ink and matte gouache on warm archival paper, with subtle paper tooth and controlled atmospheric light, disciplined limited palette: deep structural mass in forest green #0E3B2E and pine #1B5E48, cool urban accents in teal #2E7D8A, warm dusk highlights in ochre #D99A3D, and sparse electric lime #C9F26B signal glows. A wide blue-hour panorama across a megacity's electric transit corridor: in the foreground, a rooftop solar-canopy charging depot with a neat row of electric buses and cars plugged into slim charging piles, fine ink outlines on the canopy solar panels; behind, a dense skyline of residential towers and office blocks with warm lit windows; faint luminous energy-flow lines rise from the canopy roofs toward a distant grid substation, suggesting vehicle-to-grid exchange. The horizon line stays perfectly level across the full width; crisp architectural ink linework with painterly gouache washes in the evening sky, concentrated landmarks across the right two-thirds and a calm sky wash toward the left. Composed as a 16:9 wide hero_page illustration. NO text of any kind anywhere — no letters, numbers, signs, labels, or watermarks. Color values (HEX codes) and color names are rendering guidance only — do NOT display them as visible text.
+Authentic editorial photography with natural physical textures, candid framing, and magazine-grade color grading harmonized to deep forest green shadows #0B2E27, warm paper highlights #F4F0E6, teal-cyan #1AA392, and amber-coral #E6643A practical lights; contemporary, real, and never glossy CGI or stiff stock photography. At blue hour, a high vantage view of a generic coastal East Asian megacity with a modern electric bus depot in the foreground: rows of electric buses and cars charge beneath sweeping solar canopies with warm amber task lights, while distant illuminated residential towers and a river reflect teal and amber. The main depot and skyline sit center-right, leaving the upper-left and left third as calm dark blue-green sky and softly receding city bokeh reserved for native title typography. Composed as a 21:9 wide hero photograph for a curved full-width top banner, extending cleanly to all edges. NO text, letters, numbers, signs, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only - do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Editorial ink-and-gouache illustration of a megacity electric bus depot with solar canopies and skyline at dusk
+> Blue-hour megacity with an electric bus depot and solar charging canopies
 
 ---
 
-### Image 2: divider_city.jpg
+### Image 2: act1_peak_dusk.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Act III divider panorama for studio:126 rising rounded windows (Slide 07) |
+| Purpose | Act I section divider image on grid peak tension (Slide 03) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 16:9 |
+| Aspect ratio | 3:4 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Contemporary magazine editorial illustration in fine drafting ink and matte gouache on warm archival paper, with subtle paper tooth and controlled atmospheric light, disciplined limited palette: deep structural mass in forest green #0E3B2E and pine #1B5E48, cool urban accents in teal #2E7D8A, warm dusk highlights in ochre #D99A3D, and sparse electric lime #C9F26B signal glows. A wide elevated panorama of a megacity's zero-carbon districts at golden-hour dusk, arranged continuously from left to right: a high-tech industrial park with solar-panel rooftops and battery storage containers, a central business district of glass towers, a riverside greenway with an electric bus and cyclists, and an airport logistics hub with electric freight trucks and a charging depot; wind turbines and a distant substation line the far horizon, with subtle luminous teal energy-flow lines linking the districts. The horizon stays level across the full width and the landmarks are distributed evenly across the middle band of the frame; crisp architectural ink linework with restrained gouache washes. Composed as a 16:9 wide hero_page panorama. NO text of any kind anywhere — no letters, numbers, signs, labels, or watermarks. Color values (HEX codes) and color names are rendering guidance only — do NOT display them as visible text.
+Authentic editorial photography with natural textures, candid reportage framing, and magazine-grade color grading harmonized to deep forest green shadows #0B2E27, teal-cyan dusk #1AA392, and amber-coral #E6643A vehicle and street lights; real and contemporary, never glossy CGI or stock-photo stiffness. At dusk, a compressed telephoto view of a generic East Asian megacity avenue curving toward a glowing skyline, filled with a dense flow of private cars and electric buses; overhead power lines and a compact electrical substation silhouette frame the foreground edge, with warm amber tail lights streaming against deep teal evening haze. The scene conveys the collision between rapid transport electrification and evening grid peak. Composed as a 3:4 vertical full-bleed section-divider photograph with rich detail from edge to edge. NO text, letters, numbers, license plates, signs, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only - do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Editorial ink-and-gouache panorama of zero-carbon city districts from industrial park to airport hub
+> Dusk rush-hour traffic on a megacity avenue beneath overhead power lines
 
 ---
 
-### Image 3: closing_dawn.jpg
+### Image 3: act2_microgrid_golden.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Closing CTA backdrop with first-light electric bus depot (Slide 13) |
+| Purpose | Act II section divider image on district microgrid measures (Slide 06) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 16:9 |
+| Aspect ratio | 3:4 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Contemporary magazine editorial illustration in fine drafting ink and matte gouache on warm archival paper, with subtle paper tooth and controlled atmospheric light, disciplined limited palette: deep structural mass in forest green #0E3B2E and pine #1B5E48, cool urban accents in teal #2E7D8A, warm dawn highlights in ochre #D99A3D, and sparse electric lime #C9F26B signal glows. First light over a zero-carbon urban district: a solar-canopy electric bus depot in the foreground with buses plugged into slim charging piles and small lime indicator lights, a calm avenue leading toward a skyline of towers with rooftop solar arrays, thin morning mist and a warm ochre sunrise band along the horizon, subtle teal energy-flow lines weaving from the depot toward the city. Low eye-level view with the horizon in the lower third and a large calm sky occupying the upper half for typography; crisp architectural ink linework and restrained gouache washes. Composed as a 16:9 wide hero_page illustration. NO text of any kind anywhere — no letters, numbers, signs, labels, or watermarks. Color values (HEX codes) and color names are rendering guidance only — do NOT display them as visible text.
+Authentic editorial photography with natural textures, crisp architectural detail, and magazine-grade color grading harmonized to deep forest green #0E4738, teal-cyan #1AA392, warm paper #F4F0E6 highlights, and amber-gold sun #E8A15B; real and contemporary, never artificial CGI gloss. At golden hour, an elevated oblique view of a generic sustainable East Asian urban district: rooftop solar arrays cover mid-rise blocks, compact battery storage containers stand beside an electric bus charging hub with solar canopies, a green pedestrian corridor and light-rail line weave between buildings, and a distant skyline softens into warm haze. Compose rich infrastructure detail from edge to edge as a 3:4 vertical full-bleed section-divider photograph. NO text, letters, numbers, signage, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only - do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Editorial ink-and-gouache illustration of a solar-canopy electric bus depot at dawn facing a city skyline
+> Aerial view of a solar-roofed district with battery storage and electric bus charging hub
+
+---
+
+### Image 4: act3_investment_dawn.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Act III section divider image on urban-renewal investment (Slide 11) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 3:4 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial photography with natural textures, architectural reportage framing, and magazine-grade color grading harmonized to deep forest green shadows #0B2E27, teal-cyan water and glass #1AA392, warm paper highlights #F4F0E6, and amber-coral sunrise #E6643A; real and contemporary, never glossy CGI or stiff stock imagery. At dawn, a waterfront industrial-renewal district in a generic East Asian megacity: electric freight trucks line up at a logistics charging yard beside battery storage cabinets and solar-roofed warehouses, construction cranes and glass office towers catch the first amber light in the background, and calm river water reflects teal shadows. Compose layered infrastructure and financial-center ambition from edge to edge as a 3:4 vertical full-bleed section-divider photograph. NO text, letters, numbers, vehicle branding, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only - do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Dawn view of an electric truck charging yard, solar warehouses, cranes, and city towers
+
+---
+
+### Image 5: closing_bus_depot_square.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Closing circular medallion image on implementation commitment (Slide 13) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial photography with natural textures, calm centered composition, and magazine-grade color grading harmonized to deep forest green #0B2E27, teal-cyan #1AA392, warm paper highlights #F4F0E6, and amber-coral practical lights #E6643A; contemporary and real, never glossy CGI. At blue hour after rain, a medium-wide centered view of a generic electric bus fleet neatly lined up at a neighborhood charging hub beneath solar canopies, charging posts glowing warm amber, wet pavement carrying soft reflections, and modest apartment blocks receding in the background. The subject is balanced for a square 1:1 circular crop with safe margins on all sides. Composed as a 1:1 local medallion photograph. NO text, letters, numbers, route signs, logos, watermarks, or written symbols anywhere. Color values are rendering guidance only - do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Electric buses lined up at a solar-canopied neighborhood charging hub at blue hour
 
 ---

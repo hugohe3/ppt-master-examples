@@ -4,7 +4,7 @@
 
 > Example artifacts are frozen snapshots of the workflow and capability boundary that generated them. Their `design_spec.md` and `spec_lock.md` files may retain rules that were later relaxed; they are historical evidence, not current SVG authoring authority. Use [`shared-standards.md`](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/references/shared-standards.md) for current required, forbidden, and conditional rules.
 
-**[Browse all 88 decks and 1,207 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 76 decks with 1,007 slides. The other 12 decks and 200 slides live in [`benchmarks/`](../benchmarks/).
+**[Browse all 89 decks and 1,236 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 76 decks with 1,017 slides. The other 13 decks and 219 slides live in [`benchmarks/`](../benchmarks/).
 
 `projects[].generatedAt` records the date when the final PPTX export was generated, using the ISO `YYYY-MM-DD` format. It is distinct from the repository import date and the catalog-level `updated` date.
 
@@ -26,18 +26,19 @@ Each example follows this layout:
 └── svg_final/           # Self-contained preview SVGs (icons + images embedded)
 ```
 
-The [DeepSeek-Flash Showcase](https://hugohe3.github.io/ppt-master-examples/?filter=deepseek-flash) exports one compressed, delivery-verified PPTX per deck (including native Excel charts and PowerPoint tables wherever used). Each deck includes its unmodified brief in `sources/source.md` and its concise prompt in `sources/prompt.txt`. Only the local path to the brief has changed. The catalog records each run in `deepseekMeta` and summarizes all ten in `showcases.deepseek_flash`. The `showcase` field is independent of the topic in `style`.
+The [DeepSeek-Flash Showcase](https://hugohe3.github.io/ppt-master-examples/?filter=deepseek-flash) exports compressed, delivery-verified PPTX files per deck (including native Excel charts and PowerPoint tables wherever used; `#05` provides both the plain DrawingML shapes file and the `_native_charts_tables` file for side-by-side comparison). Each deck includes its unmodified brief in `sources/source.md` and its concise zero-steering prompt in `sources/prompt.txt`. Only the local path to the brief has changed. The catalog records each run in `deepseekMeta` and summarizes all ten in `showcases.deepseek_flash`. The `showcase` field is independent of the topic in `style`.
 
 ## [Pritzker 2026 model benchmark](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)
 
-Twelve runs cover 200 slides. On December 27, all nine active models were re-run on PPT Master v8.3.0 (`Quick` default) with a single zero-steering simple prompt (156 slides total); `GPT-6.2-Sol` retains its December 18 v7.3.0 record. The [protocol](../benchmarks/README.md) also identifies two historical controls.
+Thirteen runs cover 219 slides. Ten active models ran in `Quick` default mode with the same zero-steering simple prompt (**Gemini 4 Helium** and **Gemini 4 Neon** on PPT Master v8.4.0 on December 30; eight peer models on v8.3.0 on December 27; 175 slides total); `GPT-6.2-Sol` retains its December 18 v7.3.0 record. The [protocol](../benchmarks/README.md) also identifies two historical controls.
 
 | Model (effort) | Runtime | Version | Mode | Slides | Time | Credits | Charts | Tables | Shapes | Morph | Images |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Gemini 4 Helium (XHigh)](../benchmarks/ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.4.0 | Quick | 18 | 10m38s | — | 0 | 1 | 41 | 3 | 27 |
+| [Gemini 4 Neon (XHigh)](../benchmarks/ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.4.0 | Quick | 16 | 16m28s | — | 0 | 1 | 21 | 3 | 26 |
 | [GPT-6.3-Astra (ultra+fast)](../benchmarks/ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | v8.3.0 | Quick | 17 | 12m51s | — | 0 | 0 | 10 | 3 | 27 |
 | [Kimi-K3.1-Pro](../benchmarks/ppt169_pritzker_2026_kimi_k31_pro/) | Qoder CLI | v8.3.0 | Quick | 15 | 16m52s | — | 0 | 0 | 0 | 0 | 21 |
 | [Claude Sonnet 5.5 (High)](../benchmarks/ppt169_pritzker_2026_claude_sonnet55/) | Antigravity CLI | v8.3.0 | Quick | 22 | 17m54s | — | 0 | 0 | 15 | 0 | 48 |
-| [Gemini 4 Neon (XHigh)](../benchmarks/ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.3.0 | Quick | 15 | 20m22s | — | 0 | 1 | 17 | 0 | 27 |
 | [GLM-5.4](../benchmarks/ppt169_pritzker_2026_glm54/) | Qoder CLI | v8.3.0 | Quick | 15 | 33m07s | — | 0 | 0 | 82 | 0 | 18 |
 | [MiniMax-M4](../benchmarks/ppt169_pritzker_2026_minimax_m4/) | Qoder CLI | v8.3.0 | Quick | 24 | 40m35s | — | 0 | 0 | 1 | 0 | 40 |
 | [Qwen4-Max](../benchmarks/ppt169_pritzker_2026_qwen4_max/) | Qoder CLI | v8.3.0 | Quick | 12 | 28m43s | — | 0 | 0 | 48 | 1 | 36 |
