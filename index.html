@@ -730,15 +730,17 @@
     <nav class="nav">
         <div class="nav-content">
             <button class="nav-btn active" data-filter="all">All</button>
+            <button class="nav-btn" data-filter="benchmark">Model Benchmarks</button>
             <button class="nav-btn" data-filter="deepseek-flash">DeepSeek-Flash Showcase</button>
+            <button class="nav-btn" data-filter="formats">Multi-Format</button>
+            <button class="nav-btn" data-filter="multilingual">Multilingual</button>
+            <button class="nav-btn" data-filter="capabilities">Workflows &amp; Features</button>
             <button class="nav-btn" data-filter="business">Business</button>
+            <button class="nav-btn" data-filter="data">Data</button>
             <button class="nav-btn" data-filter="technology">Technology</button>
             <button class="nav-btn" data-filter="education">Science &amp; Education</button>
-            <button class="nav-btn" data-filter="data">Data</button>
             <button class="nav-btn" data-filter="culture">Culture</button>
             <button class="nav-btn" data-filter="design">Art &amp; Design</button>
-            <button class="nav-btn" data-filter="formats">Social &amp; Print Formats</button>
-            <button class="nav-btn" data-filter="benchmark">Model Benchmarks</button>
         </div>
     </nav>
 
@@ -778,15 +780,17 @@
                 templates: 'Templates',
                 filters: {
                     all: 'All',
+                    benchmark: 'Model Benchmarks',
                     'deepseek-flash': 'DeepSeek-Flash Showcase',
+                    formats: 'Multi-Format',
+                    multilingual: 'Multilingual',
+                    capabilities: 'Workflows & Features',
                     business: 'Business',
+                    data: 'Data',
                     technology: 'Technology',
                     education: 'Science & Education',
-                    data: 'Data',
                     culture: 'Culture',
-                    design: 'Art & Design',
-                    formats: 'Social & Print Formats',
-                    benchmark: 'Model Benchmarks'
+                    design: 'Art & Design'
                 },
                 benchmarkSource: 'Source article',
                 periods: { 'off-peak': 'Off-Peak', peak: 'Peak', recorded: 'Recorded' },
@@ -830,15 +834,17 @@
                 templates: '模板',
                 filters: {
                     all: '全部',
+                    benchmark: '多模型评测',
                     'deepseek-flash': 'DeepSeek-Flash 专项实测',
+                    formats: '多尺寸画布',
+                    multilingual: '多语种',
+                    capabilities: '专项能力',
                     business: '商业',
+                    data: '数据',
                     technology: '科技',
                     education: '科普教育',
-                    data: '数据',
                     culture: '文化',
-                    design: '设计美学',
-                    formats: '社媒与印刷',
-                    benchmark: '多模型评测'
+                    design: '设计美学'
                 },
                 benchmarkSource: '评测原文',
                 periods: { 'off-peak': '错峰', peak: '高峰', recorded: '实测' },
@@ -1004,19 +1010,19 @@
             grid.innerHTML = `<div class="project-card"><div class="card-content"><h3 class="card-title">${t.loadErrTitle}</h3><p class="card-desc">${t.loadErrDesc}</p></div></div>`;
         }
 
-        // Example ids start with their canvas (ppt169_, a4_, story_, ...); every
-        // canvas other than a 16:9 or 4:3 slide is a social or print format.
-        const SLIDE_CANVASES = new Set(['ppt169', 'ppt43']);
-
-        function isSocialOrPrintFormat(project) {
-            return !SLIDE_CANVASES.has(project.id.split('_')[0]);
+        // Example ids start with their canvas (ppt169_, ppt43_, a4_, story_, ...);
+        // every canvas other than standard 16:9 highlights multi-format support.
+        function isMultiFormatCanvas(project) {
+            return project.id.split('_')[0] !== 'ppt169';
         }
 
-        // Showcase membership and canvas format are independent of the topic.
+        // Showcase membership, canvas format, and purpose tags are independent of topic.
         function matchesFilter(project, filter) {
             if (filter === 'all') return true;
-            if (filter === 'formats') return isSocialOrPrintFormat(project);
-            return project.style === filter || project.showcase === filter;
+            if (filter === 'formats') return isMultiFormatCanvas(project);
+            return project.style === filter
+                || project.showcase === filter
+                || (Array.isArray(project.purposes) && project.purposes.includes(filter));
         }
 
         function updateFilterCounts() {

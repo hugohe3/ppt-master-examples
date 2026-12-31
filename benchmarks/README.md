@@ -1,6 +1,6 @@
 # Model Benchmarks（多模型评测对比）
 
-[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **89 套、1,236 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题作品 **13 套、219 页**，其中 **11 个活跃模型**（共 **189 页**，含在 **PPT Master v8.4.1** 下生成的 Claude Opus 5.5、GPT-6.3-Astra 与 Gemini 4 Helium，在 **v8.4.0** 下生成的 Gemini 4 Neon，及 12 月 27 日在 **v8.3.0** 下重跑的 7 个模型）均使用同一句零引导极简提示词，另保留 2 套早期对照样本。
+[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **58 套、864 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题 **11 个活跃模型**（共 **189 页**，含在 **PPT Master v8.4.1** 下生成的 Claude Opus 5.5、GPT-6.3-Astra 与 Gemini 4 Helium，在 **v8.4.0** 下生成的 Gemini 4 Neon，及 12 月 27 日在 **v8.3.0** 下重跑的 7 个模型），均使用同一句零引导极简提示词。
 
 ## 基准题与统一提示词（`pritzker_2026`）
 
@@ -13,7 +13,7 @@
 请根据 https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw 制作一份中文 PPT。
 ```
 
-> 自 v8.3.0 起，Quick Mode 即为默认主线，不再区分“完整提示词”与“快速提示词”两套脚本；全部活跃模型均基于同一篇原文与配图独立生成。历史对照作品在 `examples.json` 中保留原提示词记录。
+> 自 v8.3.0 起，Quick Mode 即为默认主线，不再区分“完整提示词”与“快速提示词”两套脚本；全部活跃模型均基于同一篇原文与配图独立生成。
 
 ## 有运行记录的 11 套活跃作品
 
@@ -36,13 +36,6 @@
 \*`Gemini 4 Helium (XHigh)` 用时为完成环境依赖安装与代理确认后的活跃生成时长（含等待用户确认的总耗时为 `29m00s`），全程无内容、配色或版式干预。积分列仅在运行时提供独立积分回执时填写，其余标「—」（12 月 27 日批次 Qoder CLI 未开 `-o stream-json`，未采集到独立积分回执）。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计，形状按非矩形预设形状统计，Morph 按转场页数统计，媒体图按 PPTX 中嵌入的图片文件计数。
 
 入库时对图片与 PPTX 媒体执行无损结构的有损体积压缩（长边 ≤1600px、JPEG Q82），同步 `svg_output/` 相对路径并生成自包含 `svg_final/`，经 `pptx_delivery_check.py` 逐套验证 0 阻断；所有正文、版式、动画与讲稿保持模型原稿。
-
-## 历史对照作品（2 套）
-
-| 目录 | 赛道 | 模型 / 运行时 | 页数 | 日期 |
-|---|---|---|---|---|
-| `ppt169_pritzker_2026_masters` | `legacy_default` | Antigravity (Gemini 4 Neon XHigh · Guided) | 15 | 2026-12-10 |
-| `ppt169_pritzker_2026_quick` | `legacy_quick` | Quick Generate | 15 | 2026-12-25 |
 
 ## 评测项目轻量化入库规范
 
