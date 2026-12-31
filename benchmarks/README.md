@@ -1,6 +1,6 @@
 # Model Benchmarks（多模型评测对比）
 
-[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **89 套、1,235 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题作品 **13 套、218 页**，其中 **10 个活跃模型**（共 **174 页**，含 12 月 31 日在 **PPT Master v8.4.1** 下更新的 Gemini 4 Helium、12 月 30 日在 **v8.4.0** 下更新的 Gemini 4 Neon，及 12 月 27 日在 **v8.3.0** 下重跑的 8 个模型）均使用同一句零引导极简提示词，另保留 1 套 v7.3.0 历史模型样本与 2 套早期对照样本。
+[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **90 套、1,251 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题作品 **14 套、234 页**，其中 **11 个活跃模型**（共 **190 页**，含 12 月 31 日在 **PPT Master v8.4.1** 下新增的 Claude Opus 5.5 与更新的 Gemini 4 Helium、12 月 30 日在 **v8.4.0** 下更新的 Gemini 4 Neon，及 12 月 27 日在 **v8.3.0** 下重跑的 8 个模型）均使用同一句零引导极简提示词，另保留 1 套 v7.3.0 历史模型样本与 2 套早期对照样本。
 
 ## 基准题与统一提示词（`pritzker_2026`）
 
@@ -15,12 +15,13 @@
 
 > 自 v8.3.0 起，Quick Mode 即为默认主线，不再区分“完整提示词”与“快速提示词”两套脚本；本批 9 套新稿均基于同一篇预先转换的原文与配图（`--copy` 只读导入）独立生成。历史对照作品在 `examples.json` 中保留原提示词记录。
 
-## 有运行记录的 11 套作品
+## 有运行记录的 12 套作品
 
-10 个活跃模型均在默认 Quick Mode 下使用同一句零引导极简提示词自主跑完并一次通过交付校验：2026 年 12 月 31 日在 **PPT Master v8.4.1**（`d30c0e26`）下更新 **Gemini 4 Helium (XHigh)**（首次含 2 张原生 Excel 图表、8 枚透明 AI 手绘建筑徽记）；2026 年 12 月 30 日在 **PPT Master v8.4.0**（`837ebe1c`）下更新 **Gemini 4 Neon (XHigh)**；其余 8 个模型保留 12 月 27 日的 **v8.3.0**（`abdb748e`）基线；`GPT-6.2-Sol` 保留 12 月 18 日的 v7.3.0 历史记录。
+11 个活跃模型均在默认 Quick Mode 下使用同一句零引导极简提示词自主跑完并一次通过交付校验：2026 年 12 月 31 日在 **PPT Master v8.4.1**（`d30c0e26`）下新增 **Claude Opus 5.5 (High)**（含 1 张原生 Excel 图表、1 张原生合并单元格表、AI 双档底面与 3 枚手绘水彩建筑徽章）并更新 **Gemini 4 Helium (XHigh)**（首次含 2 张原生 Excel 图表、8 枚透明 AI 手绘建筑徽记）；2026 年 12 月 30 日在 **PPT Master v8.4.0**（`837ebe1c`）下更新 **Gemini 4 Neon (XHigh)**；其余 8 个模型保留 12 月 27 日的 **v8.3.0**（`abdb748e`）基线；`GPT-6.2-Sol` 保留 12 月 18 日的 v7.3.0 历史记录。
 
 | 模型（档位） | 运行时 | 版本 | 模式 | 页数 | 用时 | 积分 | 原生图表 | 原生表格 | 非矩形形状 | Morph 页 | 媒体图 |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Claude Opus 5.5 (High)](./ppt169_pritzker_2026_claude_opus55/) | Antigravity CLI | v8.4.1 | Quick | 16 | 30m01s | — | 1 | 1 | 28 | 2 | 29 |
 | [Gemini 4 Helium (XHigh)](./ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.4.1 | Quick | 17 | 9m47s\* | — | 2 | 1 | 5 | 2 | 36 |
 | [Gemini 4 Neon (XHigh)](./ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.4.0 | Quick | 16 | 16m28s | — | 0 | 1 | 21 | 3 | 26 |
 | [GPT-6.3-Astra (ultra+fast)](./ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | v8.3.0 | Quick | 17 | 12m51s | — | 0 | 0 | 10 | 3 | 27 |
