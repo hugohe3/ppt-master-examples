@@ -1,0 +1,12 @@
+# Scenario: Strict 1:1 Verbatim Beautify Before/After (v8.4.1+ Quick Mode)
+
+Prompt:
+对吉林省自然资源厅 20 页真实公开政策解读原稿（sources/jilin_geohazard_project_rules_policy.pptx）执行严苛 1:1 Beautify 美化重构：页数与页序严格 1:1、5,797 个可见字符 100% 逐字保留零增删；继承并同色系提纯自然资源厅官方「政务蓝 + 生态青绿」VI 配色基因（克制暗红仅留给法定红线与法定时限），8 张原图按原页位修正比例完整复用，关键条款升级为原生 PowerPoint 表格与互锁流程 Preset，纯 fade 切页无页内动画。
+
+CLI:
+python3 skills/ppt-master/scripts/project_manager.py init jilin_geohazard_v841_beautify --format ppt169 --quick-generate
+python3 skills/ppt-master/scripts/project_manager.py import-sources <project_path> sources/jilin_geohazard_project_rules_policy.pptx
+python3 skills/ppt-master/scripts/beautify_inventory.py <project_path>/analysis/jilin_geohazard_project_rules_policy.slide_library.json --images <project_path>/images/image_manifest.json -o <project_path>/analysis/beautify_inventory.json
+python3 skills/ppt-master/scripts/project_manager.py quick-verify <project_path> --native-charts-and-tables --with-notes -t fade -a none --image-sizing display --json
+python3 skills/ppt-master/scripts/beautify_inventory.py <project_path>/analysis/beautify_inventory.json --verify <project_path>/validation/preview/draft.pptx
+python3 skills/ppt-master/scripts/svg_to_pptx.py <project_path> --publish-draft

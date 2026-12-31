@@ -1,0 +1,10 @@
+# Scenario: Mixed Messy Raw Folder -> B2B Bid Defense Deck (v8.4.1+ Quick Mode)
+
+Prompt:
+把客户发来的零散投标资料目录（含 3 个 Sheet 的 Excel 用电与光储测算表、Word 版 RFP 与现场踏勘纪要、老板口头要求 txt 和 5 张现场实拍图）直接吃进项目，梳理核心痛点、技术路线、财务测算与实施节点，做一份面向华东智造园评审委员会的正式 B2B 投标答辩 PPT。
+
+CLI:
+python3 skills/ppt-master/scripts/project_manager.py init mixed_folder_microgrid_rfp --format ppt169 --quick-generate
+python3 skills/ppt-master/scripts/project_manager.py import-sources <project_path> <raw_folder>
+python3 skills/ppt-master/scripts/project_manager.py quick-verify <project_path> --native-charts-and-tables --with-notes -t fade -a none --image-sizing display --json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <project_path> --publish-draft

@@ -1,0 +1,9 @@
+# Scenario: Same English arXiv PDF -> Printable A4/A0 Academic Conference Poster (v8.4.1+)
+
+Prompt:
+基于同一篇英文论文原件（arXiv:2501.12948v2, DeepSeek-R1），一源双媒介重构为 1 页竖版 A4（1240×1754, 1:√2 同 A0/A1 学术海报比例）可打印学术会议海报：包含 GRPO 核心公式（原生 OMML）、20 组基准成绩原生 Excel 条形图、蒸馏模型对照原生表格、四阶段方法论流图与指向论文原址的真实可扫二维码（静态印刷交付，无讲稿无动画）。
+
+CLI:
+python3 skills/ppt-master/scripts/project_manager.py init arxiv_deepseek_r1_poster --format a4 --quick-generate
+python3 skills/ppt-master/scripts/project_manager.py quick-verify <project_path> --native-charts-and-tables --no-notes --no-animations --image-sizing display --json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <project_path> --publish-draft

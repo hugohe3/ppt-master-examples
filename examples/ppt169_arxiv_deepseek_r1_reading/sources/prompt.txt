@@ -1,0 +1,10 @@
+# Scenario: Real English arXiv PDF -> Chinese Academic Reading Deck (v8.4.1+ Quick Mode)
+
+Prompt:
+导入最新英文论文 PDF（arXiv:2501.12948v2, DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning, Jan 2026），制作一份面向 AI 实验室组会与工程团队的中文深度精读 PPT：覆盖 GRPO 数学推导（原生 OMML 公式）、R1-Zero 涌现与四阶段训练管线、AIME/MATH/SWE-bench/GPQA 基准对照（原生 Excel 图表 + 原生表格）以及蒸馏小模型实证结论，纯 fade 切页无页内动画。
+
+CLI:
+python3 skills/ppt-master/scripts/project_manager.py init arxiv_deepseek_r1_reading --format ppt169 --quick-generate
+python3 skills/ppt-master/scripts/project_manager.py import-sources <project_path> paper.pdf
+python3 skills/ppt-master/scripts/project_manager.py quick-verify <project_path> --native-charts-and-tables --with-notes -t fade -a none --image-sizing display --json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <project_path> --publish-draft

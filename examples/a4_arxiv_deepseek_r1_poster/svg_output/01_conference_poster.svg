@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1754" lang="zh-CN" font-family="Calibri, Microsoft YaHei" data-pptx-page-role="cover">
+  <defs>
+    <linearGradient id="poster-masthead-grad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="70%" stop-color="#0F2238"/>
+      <stop offset="100%" stop-color="#173354"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm archival journal paper ground (matches Reading Deck 100%) -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1240" height="1754" fill="#F7F6F2"/>
+
+  <!-- Full-bleed Oxford Navy Masthead Banner (text safely inside >=75px print margins) -->
+  <rect id="masthead-bg" data-pptx-role="decoration" x="0" y="0" width="1240" height="258" fill="url(#poster-masthead-grad)"/>
+  <rect id="masthead-top-rule" data-pptx-role="decoration" x="0" y="0" width="1240" height="8" fill="#B53423"/>
+
+  <g id="poster-masthead" data-pptx-bounds="75 28 1090 218">
+    <text x="75" y="54" font-family="Consolas, Microsoft YaHei" font-size="16" font-weight="bold" fill="#E86F5C" letter-spacing="1.2">ARXIV:2501.12948V2 [CS.CL] · 4 JAN 2026 · ACADEMIC CONFERENCE POSTER</text>
+    <text x="75" y="108" font-family="Cambria, Microsoft YaHei" font-size="40" font-weight="bold" fill="#F4F6F9">DeepSeek-R1：通过强化学习激励大语言模型推理能力</text>
+    <text x="75" y="142" font-family="Cambria, Microsoft YaHei" font-size="19" font-style="italic" fill="#B8CBE0">Incentivizing Reasoning Capability in LLMs via Reinforcement Learning · DeepSeek-AI · 671B MoE · MIT</text>
+
+    <line x1="75" y1="162" x2="1165" y2="162" stroke="#284669" stroke-width="1.5"/>
+
+    <!-- 3 Hero Conference KPI Anchors -->
+    <text x="75" y="206" font-family="Cambria, Microsoft YaHei" font-size="34" font-weight="bold" fill="#5BA4E6">79.8%</text>
+    <text x="192" y="196" font-size="17" font-weight="bold" fill="#F4F6F9">
+      <tspan x="192" dy="0">AIME 2024 Pass@1</tspan>
+      <tspan x="192" dy="24" font-weight="normal" fill="#A8BACF">持平 OpenAI o1-1217 (79.2%)</tspan>
+    </text>
+
+    <line x1="452" y1="176" x2="452" y2="232" stroke="#284669" stroke-width="1"/>
+
+    <text x="476" y="206" font-family="Cambria, Microsoft YaHei" font-size="34" font-weight="bold" fill="#4DC8B8">96.3%</text>
+    <text x="594" y="196" font-size="17" font-weight="bold" fill="#F4F6F9">
+      <tspan x="594" dy="0">Codeforces 人类百分位</tspan>
+      <tspan x="594" dy="24" font-weight="normal" fill="#A8BACF">2029 Rating · LCB 65.9%</tspan>
+    </text>
+
+    <line x1="824" y1="176" x2="824" y2="232" stroke="#284669" stroke-width="1"/>
+
+    <text x="848" y="206" font-family="Cambria, Microsoft YaHei" font-size="34" font-weight="bold" fill="#E86F5C">$294K</text>
+    <text x="970" y="196" font-size="17" font-weight="bold" fill="#F4F6F9">
+      <tspan x="970" dy="0">全部后训练成本</tspan>
+      <tspan x="970" dy="24" font-weight="normal" fill="#A8BACF">147K H800h (Table 7)</tspan>
+    </text>
+  </g>
+
+  <!-- ROW 1 LEFT: 01 Motivation & DeepSeek-R1-Zero Emergence -->
+  <g id="poster-sec1-motivation" data-pptx-bounds="75 278 468 338">
+    <rect x="75" y="278" width="468" height="338" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <rect x="75" y="278" width="468" height="5" fill="#B53423"/>
+    <use data-icon="tabler-outline/sparkles" x="95" y="298" width="24" height="24" fill="#B53423"/>
+    <text x="128" y="318" font-family="Cambria, Microsoft YaHei" font-size="22" font-weight="bold" fill="#0F2238">01 · 研究动机与 R1-Zero 涌现</text>
+    <line x1="95" y1="332" x2="523" y2="332" stroke="#E5E1D8" stroke-width="1"/>
+
+    <text x="95" y="362" font-size="19" fill="#1B2430">
+      <tspan x="95" dy="0">传统长思维链依赖人工标注轨迹，受限于扩展</tspan>
+      <tspan x="95" dy="28">成本与人类上限。我们在 V3-Base 上跳过 SFT，</tspan>
+      <tspan x="95" dy="28">仅靠纯规则奖励运行 GRPO（10,400 步），</tspan>
+      <tspan x="95" dy="28">验证大模型能否自主演化出高级推理策略。</tspan>
+    </text>
+
+    <!-- Highlighted Aha Quote & Emergence Numbers -->
+    <rect x="95" y="482" width="428" height="108" fill="#FDF1EF" stroke="#E5B4AC" stroke-width="1"/>
+    <text x="112" y="514" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" font-style="italic" fill="#9E2B1C">
+      <tspan x="112" dy="0">“Wait, wait. That’s an aha moment I can flag.”</tspan>
+      <tspan x="112" dy="29" font-family="Calibri, Microsoft YaHei" font-size="18" font-weight="normal" font-style="normal" fill="#1B2430">• AIME 2024：15.6% → 77.9%（Cons@16 86.7%）</tspan>
+      <tspan x="112" dy="27" font-family="Calibri, Microsoft YaHei" font-size="18" font-weight="normal" font-style="normal" fill="#1B2430">• 反思词频 5–7× 增长；MATH L5 由 55%→90%</tspan>
+    </text>
+  </g>
+
+  <!-- ROW 1 RIGHT: 02 GRPO Core Mathematical Objective (Native OMML) -->
+  <g id="poster-sec2-grpo-frame" data-pptx-bounds="564 278 601 338">
+    <rect x="564" y="278" width="601" height="338" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <rect x="564" y="278" width="601" height="5" fill="#1B4980"/>
+    <use data-icon="tabler-outline/math" x="584" y="298" width="24" height="24" fill="#1B4980"/>
+    <text x="616" y="318" font-family="Cambria, Microsoft YaHei" font-size="22" font-weight="bold" fill="#0F2238">02 · GRPO 核心优化目标（Eq. 1–3）</text>
+    <line x1="584" y1="332" x2="1145" y2="332" stroke="#E5E1D8" stroke-width="1"/>
+
+    <rect x="584" y="544" width="561" height="54" fill="#EDEBE4"/>
+    <text x="600" y="577" font-size="15" fill="#0F2238">
+      <tspan font-weight="bold" fill="#1B4980">核心优势：</tspan>
+      <tspan>省去 671B Value 模型 · 无偏 KL 入 Loss · lr=3e-6 · β=0.001 · G=16</tspan>
+    </text>
+  </g>
+
+  <!-- Native OMML Eq. 1 (GRPO Objective) -->
+  <g id="poster-eq-grpo" data-pptx-replace-with="formula"
+     data-pptx-x="580" data-pptx-y="340" data-pptx-width="569" data-pptx-height="112"
+     data-pptx-bounds="580 340 569 112">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\begin{aligned}\\mathcal{J}_{GRPO}(\\theta) &= \\mathbb{E}\\left[q \\sim P(Q), \\{o_i\\}_{i=1}^{G} \\sim \\pi_{\\theta_{old}}(O|q)\\right] \\\\ &\\quad \\frac{1}{G}\\sum_{i=1}^{G}\\left(\\min\\left(\\frac{\\pi_\\theta(o_i|q)}{\\pi_{\\theta_{old}}(o_i|q)}A_i,\\ \\mathrm{clip}\\left(\\frac{\\pi_\\theta(o_i|q)}{\\pi_{\\theta_{old}}(o_i|q)}, 1-\\varepsilon, 1+\\varepsilon\\right)A_i\\right) - \\beta\\mathbb{D}_{KL}\\left(\\pi_\\theta \\| \\pi_{ref}\\right)\\right)\\end{aligned}",
+       "display":"block","font_size":16,"color":"#0F2238","align":"center"}
+    ]]></metadata>
+    <text x="864" y="382" font-family="Cambria, Microsoft YaHei" font-size="16" fill="#0F2238" text-anchor="middle">
+      <tspan x="864" dy="0">J_GRPO(θ) = E[q ~ P(Q), {o₁,…,o_G} ~ π_θold(O|q)]</tspan>
+      <tspan x="864" dy="36" font-size="14">(1/G) Σ [ min((π_θ/π_θold)·A_i, clip(·, 1−ε, 1+ε)·A_i) − β·D_KL(π_θ || π_ref) ]</tspan>
+    </text>
+  </g>
+
+  <!-- Native OMML Eq. 2 & Eq. 3 -->
+  <g id="poster-eq-kl" data-pptx-replace-with="formula"
+     data-pptx-x="580" data-pptx-y="464" data-pptx-width="310" data-pptx-height="66"
+     data-pptx-bounds="580 464 310 66">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathbb{D}_{KL} = \\frac{\\pi_{ref}}{\\pi_\\theta} - \\log\\frac{\\pi_{ref}}{\\pi_\\theta} - 1",
+       "display":"block","font_size":16,"color":"#1F7A6E","align":"left"}
+    ]]></metadata>
+    <text x="586" y="504" font-family="Cambria, Microsoft YaHei" font-size="16" fill="#1F7A6E">D_KL = π_ref/π_θ − log(π_ref/π_θ) − 1</text>
+  </g>
+
+  <g id="poster-eq-adv" data-pptx-replace-with="formula"
+     data-pptx-x="898" data-pptx-y="464" data-pptx-width="252" data-pptx-height="66"
+     data-pptx-bounds="898 464 252 66">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"A_i = \\frac{r_i - \\mathrm{mean}(\\{r_j\\})}{\\mathrm{std}(\\{r_j\\})}",
+       "display":"block","font_size":16,"color":"#B53423","align":"left"}
+    ]]></metadata>
+    <text x="902" y="504" font-family="Cambria, Microsoft YaHei" font-size="16" fill="#B53423">A_i = (r_i − mean(r)) / std(r)</text>
+  </g>
+
+  <!-- ROW 2 FULL WIDTH: 03 Four-Stage Training Pipeline (Solid-Massing Native Presets) -->
+  <g id="poster-sec3-pipeline" data-pptx-bounds="75 636 1090 238">
+    <rect x="75" y="636" width="1090" height="238" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <rect x="75" y="636" width="1090" height="5" fill="#1F7A6E"/>
+    <use data-icon="tabler-outline/arrows-split" x="95" y="654" width="24" height="24" fill="#1F7A6E"/>
+    <text x="128" y="674" font-family="Cambria, Microsoft YaHei" font-size="22" font-weight="bold" fill="#0F2238">03 · DeepSeek-R1 四阶段训练管线（Fig. 2 &amp; Table 3, 5, 7）</text>
+    <text x="1145" y="674" font-family="Consolas, Microsoft YaHei" font-size="16" font-weight="bold" fill="#B53423" text-anchor="end">Total Cost: 147K H800h · $294K</text>
+
+    <!-- 4 Interlocking Solid-Massing Native Presets -->
+    <g id="p-st1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="95 692 264 68" data-pptx-av-adj="val 26000" fill="#1B4980" stroke="none">
+    <path d="M 95 692 L 341.32 692 L 359 726 L 341.32 760 L 95 760 Z"/>
+    </g>
+    <text x="216" y="722" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="216" dy="0">Stage 1 · 冷启动 SFT</tspan>
+      <tspan x="216" dy="23" font-family="Consolas, Microsoft YaHei" font-size="15" font-weight="normal" fill="#D6E6F7">V3-Base → R1-Dev1</tspan>
+    </text>
+
+    <g id="p-st2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="354 692 268 68" data-pptx-av-adj="val 26000" fill="#1F7A6E" stroke="none">
+    <path d="M 354 692 L 604.32 692 L 622 726 L 604.32 760 L 354 760 L 371.68 726 Z"/>
+    </g>
+    <text x="490" y="722" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="490" dy="0">Stage 2 · 推理 RL</tspan>
+      <tspan x="490" dy="23" font-family="Consolas, Microsoft YaHei" font-size="15" font-weight="normal" fill="#FFFFFF">Dev1 → R1-Dev2</tspan>
+    </text>
+
+    <g id="p-st3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="618 692 268 68" data-pptx-av-adj="val 26000" fill="#2C5E8A" stroke="none">
+    <path d="M 618 692 L 868.32 692 L 886 726 L 868.32 760 L 618 760 L 635.68 726 Z"/>
+    </g>
+    <text x="754" y="722" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="754" dy="0">Stage 3 · 拒绝采样 SFT</tspan>
+      <tspan x="754" dy="23" font-family="Consolas, Microsoft YaHei" font-size="15" font-weight="normal" fill="#D6E6F7">V3-Base → R1-Dev3</tspan>
+    </text>
+
+    <g id="p-st4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="882 692 263 68" data-pptx-av-adj="val 26000" fill="#B53423" stroke="none">
+    <path d="M 882 692 L 1127.32 692 L 1145 726 L 1127.32 760 L 882 760 L 899.68 726 Z"/>
+    </g>
+    <text x="1016" y="722" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="1016" dy="0">Stage 4 · 全场景 RL</tspan>
+      <tspan x="1016" dy="23" font-family="Consolas, Microsoft YaHei" font-size="15" font-weight="normal" fill="#FFFFFF">Dev3 → DeepSeek-R1</tspan>
+    </text>
+
+    <!-- 4 Aligned Stage Summaries -->
+    <text x="95" y="790" font-size="17" fill="#1B2430">
+      <tspan x="95" dy="0" font-weight="bold" fill="#1B4980">千条级对话式长 CoT</tspan>
+      <tspan x="95" dy="25">IF-Eval 46.6→71.7%</tspan>
+      <tspan x="95" dy="24" fill="#526071">消除杂乱格式建立可读性</tspan>
+    </text>
+    <line x1="354" y1="774" x2="354" y2="854" stroke="#E5E1D8" stroke-width="1"/>
+
+    <text x="370" y="790" font-size="17" fill="#1B2430">
+      <tspan x="370" dy="0" font-weight="bold" fill="#1F7A6E">规则 + 语言一致奖励</tspan>
+      <tspan x="370" dy="25">ε=10 · AIME 59→74.0%</tspan>
+      <tspan x="370" dy="24" fill="#526071">解决中英混杂 · MMLU-Pro 83.8</tspan>
+    </text>
+    <line x1="622" y1="774" x2="622" y2="854" stroke="#E5E1D8" stroke-width="1"/>
+
+    <text x="638" y="790" font-size="17" fill="#1B2430">
+      <tspan x="638" dy="0" font-weight="bold" fill="#2C5E8A">804,745 混合 SFT 样本</tspan>
+      <tspan x="638" dy="25">数学 395K · 代码 211K</tspan>
+      <tspan x="638" dy="24" fill="#526071">通用 178K · Aider 25.6→44.8</tspan>
+    </text>
+    <line x1="888" y1="774" x2="888" y2="854" stroke="#E5E1D8" stroke-width="1"/>
+
+    <text x="904" y="790" font-size="17" fill="#1B2430">
+      <tspan x="904" dy="0" font-weight="bold" fill="#B53423">1,700 步全场景对齐</tspan>
+      <tspan x="904" dy="25">T=0.7 · 偏好 RM 限 400 步</tspan>
+      <tspan x="904" dy="24" fill="#526071">AlpacaEval 87.6 · Arena 92.3</tspan>
+    </text>
+  </g>
+
+  <!-- ROW 3 FULL WIDTH: 04 Key Frontier Benchmark Native Excel Chart (Table 8) -->
+  <g id="poster-sec4-header" data-pptx-bounds="75 888 1090 40">
+    <use data-icon="tabler-outline/chart-line" x="75" y="892" width="24" height="24" fill="#1B4980"/>
+    <text x="108" y="912" font-family="Cambria, Microsoft YaHei" font-size="22" font-weight="bold" fill="#0F2238">04 · 前沿基准实证对比（Table 8 逐字核对 · 单位 %）</text>
+    <text x="1165" y="912" font-size="17" fill="#526071" text-anchor="end">新鲜竞赛泛化：AIME 2025 75% · USAMO 256.7 (&gt;251.5 晋级线)</text>
+  </g>
+
+  <g id="poster-benchmark-chart" data-pptx-bounds="75 930 1090 292" font-size="16" fill="#1B2430" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" data-pptx-fallback-sha256="6b0f0207c1c67a69ed5475eb65a50f63d329871793bc18efa1734b49f9022523"><metadata type="application/json">{"x":75,"y":930,"width":1090,"height":292,"style":{"colors":["#1B4980","#B53423","#1F7A6E","#8C9BA8"],"font_family":"Calibri, Microsoft YaHei","axis_font_size":16,"axis_title_font_size":16,"legend_font_size":16,"grid_color":"#E5E1D8"},"categories":["AIME 2024","MATH-500","GPQA Diamond","LiveCodeBench","SWE Verified"],"show_legend":true,"legend_position":"top","axis_titles":{"value":"Pass@1 / Resolved (%)"},"plot_area":{"x":160.91,"y":1022.8,"width":988.09,"height":163.2},"axes":{"category":{"label_position":"low","color":"#1B2430"},"value":{"minimum":0.0,"maximum":100.0,"major_unit":20.0,"number_format":"0\"%\"","label_position":"low","major_gridlines":true,"color":"#526071","cross_between":"between"}},"type":"column","grouping":"clustered","gap_width":60,"overlap":-12,"series":[{"name":"DeepSeek-R1","values":[79.8,97.3,71.5,65.9,49.2]},{"name":"OpenAI o1-1217","values":[79.2,96.4,75.7,63.4,48.9]},{"name":"DeepSeek-V3","values":[39.2,90.2,59.1,36.2,42.0]},{"name":"GPT-4o-0513","values":[9.3,74.6,49.9,32.9,38.8]}],"data_labels":{"show_value":true,"number_format":"0.0\"%\"","position":"outside_end","font_size":16,"color":"#1B2430","bold":true},"name":"poster-benchmark-chart"}</metadata><g id="poster-benchmark-chart-chartArea"><!-- chart-plot-area: object=poster-benchmark-chart x=160.91 y=1022.8 width=988.09 height=163.2 --><g id="poster-benchmark-chart-legend"><rect x="343.5" y="936.72" width="12.8" height="10.56" fill="#1B4980" /><text x="363.5" y="946">DeepSeek-R1</text><rect x="482.43" y="936.72" width="12.8" height="10.56" fill="#B53423" /><text x="502.43" y="946">OpenAI o1-1217</text><rect x="643.29" y="936.72" width="12.8" height="10.56" fill="#1F7A6E" /><text x="663.29" y="946">DeepSeek-V3</text><rect x="782.64" y="936.72" width="12.8" height="10.56" fill="#8C9BA8" /><text x="802.64" y="946">GPT-4o-0513</text></g><g id="poster-benchmark-chart-value-axis"><text x="75" y="977.2" fill="#1B4980" font-weight="bold">Pass@1 / Resolved (%)</text><text x="150.51" y="1190" text-anchor="end" fill="#526071">0%</text><line x1="160.91" x2="1149" y1="1186" y2="1186" stroke="#526071" stroke-width="1.35" /><text x="150.51" y="1157.36" text-anchor="end" fill="#526071">20%</text><text x="150.51" y="1124.72" text-anchor="end" fill="#526071">40%</text><text x="150.51" y="1092.08" text-anchor="end" fill="#526071">60%</text><text x="150.51" y="1059.44" text-anchor="end" fill="#526071">80%</text><text x="150.51" y="1026.8" text-anchor="end" fill="#526071">100%</text></g><g id="poster-benchmark-chart-grid" stroke="#E5E1D8"><line x1="160.91" x2="1149" y1="1153.36" y2="1153.36" /><line x1="160.91" x2="1149" y1="1120.72" y2="1120.72" /><line x1="160.91" x2="1149" y1="1088.08" y2="1088.08" /><line x1="160.91" x2="1149" y1="1055.44" y2="1055.44" /><line x1="160.91" x2="1149" y1="1022.8" y2="1022.8" /></g><g id="poster-benchmark-chart-categories" text-anchor="middle"><text x="259.72" y="1211.6">AIME 2024</text><text x="457.34" y="1211.6">MATH-500</text><text x="654.95" y="1211.6">GPQA Diamond</text><text x="852.57" y="1211.6">LiveCodeBench</text><text x="1050.19" y="1211.6">SWE Verified</text></g><g id="poster-benchmark-chart-bars"><rect x="172.86" y="1055.77" width="39.84" height="130.23" fill="#1B4980" /><rect x="217.49" y="1056.75" width="39.84" height="129.25" fill="#B53423" /><rect x="262.11" y="1122.03" width="39.84" height="63.97" fill="#1F7A6E" /><rect x="306.73" y="1170.82" width="39.84" height="15.18" fill="#8C9BA8" /><rect x="370.48" y="1027.21" width="39.84" height="158.79" fill="#1B4980" /><rect x="415.1" y="1028.68" width="39.84" height="157.32" fill="#B53423" /><rect x="459.73" y="1038.79" width="39.84" height="147.21" fill="#1F7A6E" /><rect x="504.35" y="1064.25" width="39.84" height="121.75" fill="#8C9BA8" /><rect x="568.1" y="1069.31" width="39.84" height="116.69" fill="#1B4980" /><rect x="612.72" y="1062.46" width="39.84" height="123.54" fill="#B53423" /><rect x="657.35" y="1089.55" width="39.84" height="96.45" fill="#1F7A6E" /><rect x="701.97" y="1104.56" width="39.84" height="81.44" fill="#8C9BA8" /><rect x="765.72" y="1078.45" width="39.84" height="107.55" fill="#1B4980" /><rect x="810.34" y="1082.53" width="39.84" height="103.47" fill="#B53423" /><rect x="854.96" y="1126.92" width="39.84" height="59.08" fill="#1F7A6E" /><rect x="899.59" y="1132.31" width="39.84" height="53.69" fill="#8C9BA8" /><rect x="963.33" y="1105.71" width="39.84" height="80.29" fill="#1B4980" /><rect x="1007.96" y="1106.2" width="39.84" height="79.8" fill="#B53423" /><rect x="1052.58" y="1117.46" width="39.84" height="68.54" fill="#1F7A6E" /><rect x="1097.2" y="1122.68" width="39.84" height="63.32" fill="#8C9BA8" /><text x="192.78" y="1043.77" text-anchor="middle" font-weight="bold">79.8%</text><text x="237.41" y="1044.75" text-anchor="middle" font-weight="bold">79.2%</text><text x="282.03" y="1110.03" text-anchor="middle" font-weight="bold">39.2%</text><text x="326.65" y="1158.82" text-anchor="middle" font-weight="bold">9.3%</text><text x="390.4" y="1015.21" text-anchor="middle" font-weight="bold">97.3%</text><text x="435.02" y="1016.68" text-anchor="middle" font-weight="bold">96.4%</text><text x="479.65" y="1026.79" text-anchor="middle" font-weight="bold">90.2%</text><text x="524.27" y="1052.25" text-anchor="middle" font-weight="bold">74.6%</text><text x="588.02" y="1057.31" text-anchor="middle" font-weight="bold">71.5%</text><text x="632.64" y="1050.46" text-anchor="middle" font-weight="bold">75.7%</text><text x="677.27" y="1077.55" text-anchor="middle" font-weight="bold">59.1%</text><text x="721.89" y="1092.56" text-anchor="middle" font-weight="bold">49.9%</text><text x="785.64" y="1066.45" text-anchor="middle" font-weight="bold">65.9%</text><text x="830.26" y="1070.53" text-anchor="middle" font-weight="bold">63.4%</text><text x="874.88" y="1114.92" text-anchor="middle" font-weight="bold">36.2%</text><text x="919.51" y="1120.31" text-anchor="middle" font-weight="bold">32.9%</text><text x="983.26" y="1093.71" text-anchor="middle" font-weight="bold">49.2%</text><text x="1027.88" y="1094.2" text-anchor="middle" font-weight="bold">48.9%</text><text x="1072.5" y="1105.46" text-anchor="middle" font-weight="bold">42.0%</text><text x="1117.13" y="1110.68" text-anchor="middle" font-weight="bold">38.8%</text></g></g></g>
+
+  <!-- ROW 4 FULL WIDTH: 05 Distillation Summary Native Table (Table 15 & 16 Verbatim) -->
+  <g id="poster-sec5-header" data-pptx-bounds="75 1238 1090 40">
+    <use data-icon="tabler-outline/database" x="75" y="1242" width="24" height="24" fill="#1F7A6E"/>
+    <text x="108" y="1262" font-family="Cambria, Microsoft YaHei" font-size="22" font-weight="bold" fill="#0F2238">05 · 小模型蒸馏迁移 vs 同尺寸纯 RL（Table 15 &amp; 16）</text>
+    <text x="1165" y="1262" font-size="17" fill="#B53423" font-weight="bold" text-anchor="end">32B 蒸馏全面领先 10K 步纯 RL（72.6 vs 47.0）</text>
+  </g>
+
+  <g id="poster-distill-table" data-pptx-bounds="75 1280 1090 270" font-size="17" fill="#1B2430" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" data-pptx-fallback-sha256="bf615c397a214270aabc89683a37aaa7f5b86f4e4773169e9cae7aeeba31d603"><metadata type="application/json">{"x":75,"y":1280,"width":1090,"height":270,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[433.5714,102.5714,101.5714,118.5714,78.5714,150.5714,104.5714],"row_heights":[38.5714,38.5714,38.5714,38.5714,38.5714,38.5714,38.5714],"style":{"font_family":"Calibri, Microsoft YaHei","font_size":17,"band_row":false,"padding":{"top":6.8,"bottom":6.8,"left":13.6,"right":13.6}},"defaults":{"cell":{"fill":"#F3F1EA","color":"#1B2430","bold":false,"align":"r","borders":{"bottom":{"style":"solid","color":"#D4CFC4","width":1},"top":{"style":"solid","color":"#D4CFC4","width":1}}}},"cell_styles":{"cell-1":{"fill":"#E6E7E4","bold":true,"align":"l","borders":{"bottom":{"style":"solid","color":"#1B4980","width":1.6}}},"cell-2":{"fill":"#E6E7E4","bold":true,"borders":{"bottom":{"style":"solid","color":"#1B4980","width":1.6}}},"cell-3":{"align":"l","borders":{"bottom":{"style":"solid","color":"#D4CFC4","width":1},"top":{"style":"solid","color":"#1B4980","width":1.6}}},"cell-4":{"borders":{"bottom":{"style":"solid","color":"#D4CFC4","width":1},"top":{"style":"solid","color":"#1B4980","width":1.6}}},"cell-5":{"fill":"#D7DBDC","color":"#1B4980","bold":true,"align":"l"},"cell-6":{"fill":"#D7DBDC","color":"#1B4980","bold":true}},"columns":[{"text":"模型（基座 / 路线）","cell_style":"cell-1"},{"text":"AIME@1","cell_style":"cell-2"},{"text":"cons@64","cell_style":"cell-2"},{"text":"MATH-500","cell_style":"cell-2"},{"text":"GPQA","cell_style":"cell-2"},{"text":"LiveCodeBench","cell_style":"cell-2"},{"text":"CF Rating","cell_style":"cell-1"}],"rows":[[{"text":"GPT-4o-0513（闭源非推理基线）","cell_style":"cell-3"},{"text":"9.3","cell_style":"cell-4"},{"text":"13.4","cell_style":"cell-4"},{"text":"74.6","cell_style":"cell-4"},{"text":"49.9","cell_style":"cell-4"},{"text":"32.9","cell_style":"cell-4"},{"text":"759","cell_style":"cell-3"}],[{"text":"DeepSeek-R1-Distill-Qwen-1.5B（纯 SFT 蒸馏）","fill":"#EAE9E3","align":"l"},{"text":"28.9","fill":"#EAE9E3"},{"text":"52.7","fill":"#EAE9E3"},{"text":"83.9","fill":"#EAE9E3"},{"text":"33.8","fill":"#EAE9E3"},{"text":"16.9","fill":"#EAE9E3"},{"text":"954","fill":"#EAE9E3","align":"l"}],[{"text":"DeepSeek-R1-Distill-Qwen-7B（纯 SFT 蒸馏）","align":"l"},{"text":"55.5"},{"text":"83.3"},{"text":"92.8"},{"text":"49.1"},{"text":"37.6"},{"text":"1189","align":"l"}],[{"text":"DeepSeek-R1-Distill-Qwen-32B（纯 SFT 蒸馏）","cell_style":"cell-5"},{"text":"72.6","cell_style":"cell-6"},{"text":"83.3","cell_style":"cell-6"},{"text":"94.3","cell_style":"cell-6"},{"text":"62.1","cell_style":"cell-6"},{"text":"57.2","cell_style":"cell-6"},{"text":"1691","cell_style":"cell-5"}],[{"text":"Qwen2.5-32B-Zero（同基座 10K 步纯 RL 对照）","align":"l"},{"text":"47.0"},{"text":"60.0"},{"text":"91.6"},{"text":"55.0"},{"text":"40.2"},{"text":"-","align":"l"}],[{"text":"DeepSeek-R1-Distill-Llama-70B（纯 SFT 蒸馏）","fill":"#EAE9E3","align":"l"},{"text":"70.0","fill":"#EAE9E3"},{"text":"86.7","fill":"#EAE9E3"},{"text":"94.5","fill":"#EAE9E3"},{"text":"65.2","fill":"#EAE9E3"},{"text":"57.5","fill":"#EAE9E3"},{"text":"1633","fill":"#EAE9E3","align":"l"}]],"name":"poster-distill-table"}</metadata><rect x="75" y="1280" width="1090" height="38.57" fill="#E6E7E4" /><rect x="75" y="1318.57" width="1090" height="38.57" fill="#F3F1EA" /><rect x="75" y="1357.14" width="1090" height="38.57" fill="#EAE9E3" /><rect x="75" y="1395.71" width="1090" height="38.57" fill="#F3F1EA" /><rect x="75" y="1434.29" width="1090" height="38.57" fill="#D7DBDC" /><rect x="75" y="1472.86" width="1090" height="38.57" fill="#F3F1EA" /><rect x="75" y="1511.43" width="1090" height="38.57" fill="#EAE9E3" /><line stroke="#1B4980" x1="75" x2="1165" y1="1318.57" y2="1318.57" stroke-width="1.6" /><line stroke="#D4CFC4" x1="75" x2="1165" y1="1357.14" y2="1357.14" /><line stroke="#D4CFC4" x1="75" x2="1165" y1="1395.71" y2="1395.71" /><line stroke="#D4CFC4" x1="75" x2="1165" y1="1434.29" y2="1434.29" /><line stroke="#D4CFC4" x1="75" x2="1165" y1="1472.86" y2="1472.86" /><line stroke="#D4CFC4" x1="75" x2="1165" y1="1511.43" y2="1511.43" /><line stroke="#D4CFC4" x1="75" x2="1165" y1="1550" y2="1550" /><text x="88.6" font-weight="bold" y="1304.9">模型（基座 / 路线）</text><text x="597.54" font-weight="bold" text-anchor="end" y="1304.9">AIME@1</text><text x="699.11" font-weight="bold" text-anchor="end" y="1304.9">cons@64</text><text x="817.69" font-weight="bold" text-anchor="end" y="1304.9">MATH-500</text><text x="896.26" font-weight="bold" text-anchor="end" y="1304.9">GPQA</text><text x="1046.83" font-weight="bold" text-anchor="end" y="1304.9">LiveCodeBench</text><text x="1074.03" font-weight="bold" y="1304.9">CF Rating</text><text x="88.6" y="1343.47">GPT-4o-0513（闭源非推理基线）</text><text x="597.54" text-anchor="end" y="1343.47">9.3</text><text x="699.11" text-anchor="end" y="1343.47">13.4</text><text x="817.69" text-anchor="end" y="1343.47">74.6</text><text x="896.26" text-anchor="end" y="1343.47">49.9</text><text x="1046.83" text-anchor="end" y="1343.47">32.9</text><text x="1074.03" y="1343.47">759</text><text x="88.6" y="1382.04">DeepSeek-R1-Distill-Qwen-1.5B（纯 SFT 蒸馏）</text><text x="597.54" text-anchor="end" y="1382.04">28.9</text><text x="699.11" text-anchor="end" y="1382.04">52.7</text><text x="817.69" text-anchor="end" y="1382.04">83.9</text><text x="896.26" text-anchor="end" y="1382.04">33.8</text><text x="1046.83" text-anchor="end" y="1382.04">16.9</text><text x="1074.03" y="1382.04">954</text><text x="88.6" y="1420.61">DeepSeek-R1-Distill-Qwen-7B（纯 SFT 蒸馏）</text><text x="597.54" text-anchor="end" y="1420.61">55.5</text><text x="699.11" text-anchor="end" y="1420.61">83.3</text><text x="817.69" text-anchor="end" y="1420.61">92.8</text><text x="896.26" text-anchor="end" y="1420.61">49.1</text><text x="1046.83" text-anchor="end" y="1420.61">37.6</text><text x="1074.03" y="1420.61">1189</text><text x="88.6" fill="#1B4980" font-weight="bold" y="1459.18">DeepSeek-R1-Distill-Qwen-32B（纯 SFT 蒸馏）</text><text x="597.54" fill="#1B4980" font-weight="bold" text-anchor="end" y="1459.18">72.6</text><text x="699.11" fill="#1B4980" font-weight="bold" text-anchor="end" y="1459.18">83.3</text><text x="817.69" fill="#1B4980" font-weight="bold" text-anchor="end" y="1459.18">94.3</text><text x="896.26" fill="#1B4980" font-weight="bold" text-anchor="end" y="1459.18">62.1</text><text x="1046.83" fill="#1B4980" font-weight="bold" text-anchor="end" y="1459.18">57.2</text><text x="1074.03" fill="#1B4980" font-weight="bold" y="1459.18">1691</text><text x="88.6" y="1497.75">Qwen2.5-32B-Zero（同基座 10K 步纯 RL 对照）</text><text x="597.54" text-anchor="end" y="1497.75">47.0</text><text x="699.11" text-anchor="end" y="1497.75">60.0</text><text x="817.69" text-anchor="end" y="1497.75">91.6</text><text x="896.26" text-anchor="end" y="1497.75">55.0</text><text x="1046.83" text-anchor="end" y="1497.75">40.2</text><text x="1074.03" y="1497.75">-</text><text x="88.6" y="1536.32">DeepSeek-R1-Distill-Llama-70B（纯 SFT 蒸馏）</text><text x="597.54" text-anchor="end" y="1536.32">70.0</text><text x="699.11" text-anchor="end" y="1536.32">86.7</text><text x="817.69" text-anchor="end" y="1536.32">94.5</text><text x="896.26" text-anchor="end" y="1536.32">65.2</text><text x="1046.83" text-anchor="end" y="1536.32">57.5</text><text x="1074.03" y="1536.32">1633</text></g>
+
+  <!-- ROW 5 FOOTER: Key Takeaways, Failed Attempts, Links & Deterministic QR Plate -->
+  <g id="poster-footer-band" data-pptx-bounds="75 1568 940 132">
+    <rect x="75" y="1568" width="1090" height="132" fill="#0F2238"/>
+    <text x="98" y="1598" font-family="Cambria, Microsoft YaHei" font-size="19" font-weight="bold" fill="#E86F5C">关键启示与失败教训（Sec. 6 &amp; App. G）</text>
+    <text x="98" y="1626" font-size="17" fill="#D2DFEE">
+      <tspan x="98" dy="0">• PRM（步骤难定义 + Reward Hacking）与 MCTS（搜索空间爆炸）在大规模训练中折戟；</tspan>
+      <tspan x="98" dy="25">• 实践坚持 Zero-Shot（Few-Shot 降质）；测试时自适应思考均长 8,793 Token（难题 &gt;18K）。</tspan>
+    </text>
+    <text x="98" y="1682" font-family="Consolas, Microsoft YaHei" font-size="14" fill="#8EA7C2">DeepSeek-AI (2026) · arXiv:2501.12948v2 · github.com/deepseek-ai/DeepSeek-R1 · MIT</text>
+  </g>
+
+  <a href="https://arxiv.org/abs/2501.12948">
+    <g id="poster-qr-link" data-pptx-bounds="1032 1576 116 116">
+      <rect x="1032" y="1576" width="116" height="116" fill="#FFFFFF"/>
+      <image href="../images/arxiv_qr.png" x="1043" y="1579" width="94" height="94" preserveAspectRatio="xMidYMid meet"/>
+      <text x="1090" y="1687" font-family="Consolas, Microsoft YaHei" font-size="11" font-weight="bold" fill="#0F2238" text-anchor="middle">arXiv:2501.12948</text>
+    </g>
+  </a>
+</svg>

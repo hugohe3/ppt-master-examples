@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" font-family="Calibri, Microsoft YaHei" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F6F2"/>
+
+  <!-- Morph continuity anchor -->
+  <g id="act2-spine" data-pptx-bounds="64 40 6 58">
+    <rect x="64" y="40" width="6" height="58" fill="#1B4980"/>
+  </g>
+
+  <g id="p08-header" data-pptx-bounds="82 34 1134 78">
+    <text x="82" y="54" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="bold" fill="#1B4980" letter-spacing="1">ACT II · SECTION 3, FIGURE 2 &amp; TABLE 5, 7</text>
+    <text x="82" y="92" font-family="Cambria, Microsoft YaHei" font-size="28" font-weight="bold" fill="#0F2238">四阶段训练管线、多源奖励公式与 $294K 算力账本</text>
+    <line x1="64" y1="108" x2="1216" y2="108" stroke="#D4CFC4" stroke-width="1.5"/>
+  </g>
+
+  <!-- Top Full-Width Solid-Massing 4-Stage Pipeline (Figure 2) -->
+  <g id="p08-pipeline-flow" data-pptx-bounds="64 124 1152 246">
+    <!-- 4 Solid-Massing Interlocking Directional Presets -->
+    <g id="st1-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="64 128 290 76" data-pptx-av-adj="val 28000" fill="#1B4980" stroke="none">
+    <path d="M 64 128 L 332.72 128 L 354 166 L 332.72 204 L 64 204 Z"/>
+    </g>
+    <text x="196" y="160" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="196" dy="0">Stage 1 · 冷启动 SFT</tspan>
+      <tspan x="196" dy="24" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="normal" fill="#D6E6F7">V3-Base → R1-Dev1</tspan>
+    </text>
+
+    <g id="st2-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="348 128 294 76" data-pptx-av-adj="val 28000" fill="#1F7A6E" stroke="none">
+    <path d="M 348 128 L 620.72 128 L 642 166 L 620.72 204 L 348 204 L 369.28 166 Z"/>
+    </g>
+    <text x="496" y="160" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="496" dy="0">Stage 2 · 推理导向 RL</tspan>
+      <tspan x="496" dy="24" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="normal" fill="#FFFFFF">R1-Dev1 → R1-Dev2</tspan>
+    </text>
+
+    <g id="st3-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="636 128 294 76" data-pptx-av-adj="val 28000" fill="#2C5E8A" stroke="none">
+    <path d="M 636 128 L 908.72 128 L 930 166 L 908.72 204 L 636 204 L 657.28 166 Z"/>
+    </g>
+    <text x="784" y="160" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="784" dy="0">Stage 3 · 拒绝采样 SFT</tspan>
+      <tspan x="784" dy="24" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="normal" fill="#D6E6F7">V3-Base → R1-Dev3</tspan>
+    </text>
+
+    <g id="st4-shape" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="924 128 292 76" data-pptx-av-adj="val 28000" fill="#B53423" stroke="none">
+    <path d="M 924 128 L 1194.72 128 L 1216 166 L 1194.72 204 L 924 204 L 945.28 166 Z"/>
+    </g>
+    <text x="1072" y="160" font-family="Cambria, Microsoft YaHei" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+      <tspan x="1072" dy="0">Stage 4 · 全场景 RL</tspan>
+      <tspan x="1072" dy="24" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="normal" fill="#FFFFFF">R1-Dev3 → DeepSeek-R1</tspan>
+    </text>
+
+    <!-- 4 Aligned Specification Columns Below Stages -->
+    <rect x="64" y="216" width="276" height="148" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <text x="80" y="246" font-size="16" fill="#1B2430">
+      <tspan x="80" dy="0" font-weight="bold" fill="#1B4980">千条级可读长 CoT</tspan>
+      <tspan x="80" dy="28">从 R1-Zero 采样经人工与</tspan>
+      <tspan x="80" dy="24">V3 精修，建立清晰对话风</tspan>
+      <tspan x="80" dy="24">格；2–3 ep，lr 5e-5→5e-6。</tspan>
+    </text>
+
+    <rect x="356" y="216" width="276" height="148" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <text x="372" y="246" font-size="16" fill="#1B2430">
+      <tspan x="372" dy="0" font-weight="bold" fill="#1F7A6E">规则 + 语言一致奖励</tspan>
+      <tspan x="372" dy="28">引入大裁剪率 ε=10 防止</tspan>
+      <tspan x="372" dy="24">梯度过度截断；T=1.0，</tspan>
+      <tspan x="372" dy="24">G=16，每 400 步更新 Ref。</tspan>
+    </text>
+
+    <rect x="648" y="216" width="276" height="148" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <text x="664" y="246" font-size="16" fill="#1B2430">
+      <tspan x="664" dy="0" font-weight="bold" fill="#2C5E8A">804,745 混合样本（Table 5）</tspan>
+      <tspan x="664" dy="28">Math 395K · Code 211K</tspan>
+      <tspan x="664" dy="24">General 178K · STEM 10K</tspan>
+      <tspan x="664" dy="24">Logic 10K · 均长 5,355 tok。</tspan>
+    </text>
+
+    <rect x="940" y="216" width="276" height="148" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <text x="956" y="246" font-size="16" fill="#1B2430">
+      <tspan x="956" dy="0" font-weight="bold" fill="#B53423">1,700 步混合对齐（T=0.7）</tspan>
+      <tspan x="956" dy="28">推理用规则奖励，通用引入</tspan>
+      <tspan x="956" dy="24">偏好 RM（仅最后 400 步，</tspan>
+      <tspan x="956" dy="24">严防 Reward Hacking）。</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Left: Native OMML Equations (7) & (8) + Reward Models -->
+  <g id="p08-reward-plate" data-pptx-bounds="64 388 686 286">
+    <rect x="64" y="388" width="686" height="286" fill="#FFFFFF" stroke="#D4CFC4" stroke-width="1"/>
+    <rect x="64" y="388" width="686" height="4" fill="#1F7A6E"/>
+    <text x="86" y="416" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="bold" fill="#1F7A6E">EQ. (7) 语言一致奖励 &amp; EQ. (8) 第二阶段综合奖励 (P.7–8)</text>
+    <line x1="86" y1="564" x2="728" y2="564" stroke="#E5E1D8" stroke-width="1"/>
+    <text x="86" y="592" font-size="16" fill="#1B2430">
+      <tspan x="86" dy="0" font-weight="bold" fill="#0F2238">通用奖励模型（Sec. 3.1）：</tspan>
+      <tspan x="86" dy="26">Helpful RM（66K 配对 Pairwise，仅评最终摘要防干扰 CoT）</tspan>
+      <tspan x="86" dy="26">Safety RM（106K 逐点 Pointwise，覆盖全过程思考与摘要）</tspan>
+    </text>
+  </g>
+
+  <g id="eq-lang-reward" data-pptx-replace-with="formula"
+     data-pptx-x="86" data-pptx-y="428" data-pptx-width="640" data-pptx-height="62"
+     data-pptx-bounds="86 428 640 62">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{Reward}_{\\mathrm{language}} = \\frac{\\mathrm{Num}(\\mathrm{Words}_{\\mathrm{target}})}{\\mathrm{Num}(\\mathrm{Words})}",
+       "display":"block","font_size":18,"color":"#1F7A6E","align":"left"}
+    ]]></metadata>
+    <text x="88" y="466" font-family="Cambria, Microsoft YaHei" font-size="18" fill="#1F7A6E">Reward_language = Num(Words_target) / Num(Words)</text>
+  </g>
+
+  <g id="eq-stage2-reward" data-pptx-replace-with="formula"
+     data-pptx-x="86" data-pptx-y="498" data-pptx-width="640" data-pptx-height="56"
+     data-pptx-bounds="86 498 640 56">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{Reward} = \\mathrm{Reward}_{\\mathrm{reasoning}} + \\mathrm{Reward}_{\\mathrm{general}} + \\mathrm{Reward}_{\\mathrm{language}}",
+       "display":"block","font_size":18,"color":"#0F2238","align":"left"}
+    ]]></metadata>
+    <text x="88" y="534" font-family="Cambria, Microsoft YaHei" font-size="18" fill="#0F2238">Reward = Reward_reasoning + Reward_general + Reward_language</text>
+  </g>
+
+  <!-- Bottom Right: Table 7 Training Cost Ledger -->
+  <g id="p08-cost-card" data-pptx-bounds="774 388 442 286">
+    <rect x="774" y="388" width="442" height="286" fill="#0F2238"/>
+    <text x="796" y="418" font-family="Consolas, Microsoft YaHei" font-size="14" font-weight="bold" fill="#E86F5C">TABLE 7 · 后训练算力成本 (H800 $2/GPUh)</text>
+    <line x1="796" y1="430" x2="1194" y2="430" stroke="#284669" stroke-width="1"/>
+
+    <text x="796" y="464" font-size="16" fill="#D2DFEE">DeepSeek-R1-Zero（512卡 · 198h）</text>
+    <text x="1194" y="464" font-family="Consolas, Microsoft YaHei" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="end">101K h · $202K</text>
+    <line x1="796" y1="478" x2="1194" y2="478" stroke="#1E3B5C" stroke-width="1"/>
+
+    <text x="796" y="510" font-size="16" fill="#D2DFEE">SFT 数据生成与拒绝采样</text>
+    <text x="1194" y="510" font-family="Consolas, Microsoft YaHei" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="end">5K h · $10K</text>
+    <line x1="796" y1="524" x2="1194" y2="524" stroke="#1E3B5C" stroke-width="1"/>
+
+    <text x="796" y="556" font-size="16" fill="#D2DFEE">DeepSeek-R1 训练（512卡 · 80h）</text>
+    <text x="1194" y="556" font-family="Consolas, Microsoft YaHei" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="end">41K h · $82K</text>
+    <line x1="796" y1="574" x2="1194" y2="574" stroke="#3D638C" stroke-width="1.5"/>
+
+    <text x="796" y="618" font-family="Cambria, Microsoft YaHei" font-size="22" font-weight="bold" fill="#F4F6F9">后训练总计</text>
+    <text x="1194" y="618" font-family="Cambria, Microsoft YaHei" font-size="28" font-weight="bold" fill="#E86F5C" text-anchor="end">147K h · $294K</text>
+    <text x="796" y="652" font-size="16" fill="#A8BACF">以极低增量成本在 671B 基座上释放前沿推理。</text>
+  </g>
+
+  <text id="p08-footer" data-pptx-role="footer" x="64" y="698" font-family="Consolas, Microsoft YaHei" font-size="12" fill="#6F7D8C">Source: DeepSeek-R1 (arXiv:2501.12948v2), Sec. 3.1–3.2, Fig. 2, Table 5 &amp; Table 7 (App. B.4.4)</text>
+  <text id="p08-pagenum" data-pptx-role="page-number" x="1216" y="698" font-family="Consolas, Microsoft YaHei" font-size="12" fill="#6F7D8C" text-anchor="end">08 / 14</text>
+</svg>
