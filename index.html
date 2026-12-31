@@ -1497,6 +1497,7 @@
                     <p>${escapeHtml(body)}</p>
                 </div>`).join('');
 
+            const hasMoreFormats = projects.some(p => isMultiFormatCanvas(p) && p.campaign !== 'tea_exhibition_2026');
             hub.innerHTML = `
                 <div class="campaign-banner">
                     <span class="campaign-eyebrow">${escapeHtml(t.campaignEyebrow)}</span>
@@ -1513,7 +1514,7 @@
                     </div>
                 </div>
                 ${actsHtml}
-                <h3 class="more-formats-heading">${escapeHtml(t.moreFormatsTitle)}</h3>
+                ${hasMoreFormats ? `<h3 class="more-formats-heading">${escapeHtml(t.moreFormatsTitle)}</h3>` : ''}
             `;
         }
 
