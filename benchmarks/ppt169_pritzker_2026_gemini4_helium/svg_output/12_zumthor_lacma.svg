@@ -1,60 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Calibri, Microsoft YaHei">
-  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F1EA"/>
-  <line id="top-rule" data-pptx-role="decoration" x1="64" y1="54" x2="1216" y2="54" stroke="#C9C1B3" stroke-width="1"/>
-  <line id="bottom-rule" data-pptx-role="decoration" x1="64" y1="678" x2="1216" y2="678" stroke="#C9C1B3" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Arial, Hiragino Sans GB">
+  <defs>
+    <clipPath id="cp-lacma-band">
+      <rect x="56" y="164" width="1168" height="222" rx="2"/>
+    </clipPath>
+    <clipPath id="cp-lacma-pav">
+      <rect x="56" y="458" width="406" height="184" rx="2"/>
+    </clipPath>
+    <clipPath id="cp-lacma-win">
+      <rect x="484" y="458" width="406" height="184" rx="2"/>
+    </clipPath>
+  </defs>
 
-  <g id="lacma-header" data-pptx-bounds="64 20 1152 30" data-pptx-role="header" font-family="Consolas, Microsoft YaHei" font-size="13">
-    <text x="64" y="40" font-weight="bold" fill="#9E532E" letter-spacing="1.4">ACT III  ·  CASE 06  ·  PETER ZUMTHOR (2009)</text>
-    <text x="1216" y="40" text-anchor="end" fill="#5A5D60">12 / 18</text>
+  <rect id="bg-rect" x="0" y="0" width="1280" height="720" fill="#F5F2EC"/>
+  <image id="bg-tex" data-pptx-role="background" href="../images/bg_gallery_warm.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Folio header -->
+  <g id="folio-12" data-pptx-role="header" data-pptx-bounds="56 26 1168 28">
+    <text x="56" y="42" font-size="11.5" fill="#3D3A35" letter-spacing="1.6">ACT III · 时间与土地 · 06 / 08</text>
+    <text x="1224" y="42" font-size="11.5" fill="#3D3A35" text-anchor="end">2026年5月4日开放 · 洛杉矶威尔希尔大道</text>
+    <line x1="56" y1="52" x2="1224" y2="52" stroke="#BDB5A8" stroke-width="0.9"/>
+    <path d="M56 48 V56 M1224 48 V56" stroke="#1C1E21" stroke-width="1.2"/>
   </g>
 
-  <g id="lacma-title" data-pptx-bounds="64 62 1152 82">
-    <text x="64" y="120" font-family="Cambria, Microsoft YaHei" font-size="56" font-weight="bold" fill="#9E532E">06</text>
-    <text x="150" y="96" font-family="Cambria, Microsoft YaHei" font-size="30" font-weight="bold" fill="#1A1D20">洛杉矶 LACMA 大卫·格芬画廊</text>
-    <text x="150" y="128" font-size="18" fill="#5A5D60">彼得·卒姆托 · 20年打磨的诗意艺术方舟（2026年5月4日开放）</text>
+  <!-- Heading -->
+  <g id="p12-heading" data-pptx-bounds="56 62 1168 92">
+    <text x="56" y="126" font-family="Georgia, Songti SC" font-size="68" font-weight="bold" fill="#80776A">06</text>
+    <text x="150" y="92" font-size="14" font-weight="bold" fill="#2D4A59" letter-spacing="0.8">彼得·卒姆托 · 2009年普利兹克奖得主</text>
+    <text x="150" y="132" font-family="Georgia, Songti SC" font-size="33" font-weight="bold" fill="#1C1E21">洛杉矶LACMA大卫·格芬画廊</text>
+    <text x="688" y="130" font-size="19" fill="#8C3C22">20年打磨的诗意艺术方舟</text>
+    <image href="../images/stamp_lacma_gallery.png" x="1008" y="84" width="214" height="64" preserveAspectRatio="xMidYMid meet"/>
   </g>
 
-  <!-- Full-width Horizontal Band mirroring the building spanning Wilshire Blvd! -->
-  <g id="lacma-panorama" data-pptx-bounds="0 150 1280 264">
-    <image href="../images/640_16.jpg" x="0" y="150" width="1280" height="236" preserveAspectRatio="xMidYMid slice"/>
-    <defs>
-      <linearGradient id="lacma-scrim" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stop-color="#16181A" stop-opacity="0.9"/>
-        <stop offset="45%" stop-color="#16181A" stop-opacity="0.72"/>
-        <stop offset="72%" stop-color="#16181A" stop-opacity="0"/>
-      </linearGradient>
-    </defs>
-    <rect x="0" y="150" width="760" height="236" fill="url(#lacma-scrim)"/>
-    <text x="64" y="336" font-family="Cambria, Microsoft YaHei" font-size="24" font-style="italic" font-weight="bold" fill="#F4F1EA">“建筑是场所的诗意容器。”</text>
-    <text x="64" y="366" font-size="16" fill="#F4F1EA">横跨威尔希尔大道，取代四座分散旧馆</text>
-    <text x="1216" y="408" text-anchor="end" font-size="14" fill="#5A5D60">鸟瞰全景 · 图源：Archdaily，摄影：Iwan Baan</text>
+  <!-- Horizontal sweeping aerial horizon band -->
+  <g id="p12-photo-band" data-pptx-bounds="56 164 1168 242">
+    <image href="../images/640_16.jpg" x="56" y="164" width="1168" height="222" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-lacma-band)"/>
+    <text x="1224" y="401" font-size="11" fill="#3D3A35" text-anchor="end">图源：Archdaily / Iwan Baan</text>
   </g>
 
-  <!-- Lower 3-Column Evidence: Metrics + Exterior Concrete + Curved Glass Interior -->
-  <g id="lacma-metrics" data-pptx-bounds="64 426 392 234">
-    <text x="64" y="476" font-family="Cambria, Microsoft YaHei" font-size="40" font-weight="bold" fill="#9E532E">20 年</text>
-    <text x="180" y="472" font-size="17" font-weight="bold" fill="#1A1D20">反复打磨</text>
-    <text x="64" y="514" font-family="Cambria, Microsoft YaHei" font-size="32" font-weight="bold" fill="#1A1D20">$7.24亿</text>
-    <text x="208" y="510" font-size="16" fill="#5A5D60">≈ 32,293㎡</text>
-    <line x1="64" y1="534" x2="436" y2="534" stroke="#C9C1B3" stroke-width="1"/>
-    <text x="64" y="566" font-size="17" fill="#2B2E31">由七座极简清水混凝土亭错落排布，
-      <tspan x="64" dy="28">下方留出开阔公共空间。摒弃艺术品</tspan>
-      <tspan x="64" dy="28">等级划分，古典与当代自由平等对话。</tspan>
-    </text>
+  <!-- Architectural KPI bar directly under horizon band -->
+  <g id="p12-kpi-bar" data-pptx-bounds="56 402 1168 44">
+    <line x1="56" y1="444" x2="1224" y2="444" stroke="#BDB5A8" stroke-width="0.9"/>
+    <text x="56" y="432" font-size="24" font-weight="bold" fill="#8C3C22">20年</text>
+    <text x="122" y="431" font-size="16" fill="#3D3A35">反复打磨成一座时代丰碑</text>
+
+    <line x1="364" y1="408" x2="364" y2="438" stroke="#BDB5A8" stroke-width="0.9"/>
+    <text x="386" y="432" font-size="24" font-weight="bold" fill="#1C1E21">$7.24亿</text>
+    <text x="488" y="431" font-size="16" fill="#3D3A35">总造价</text>
+
+    <line x1="588" y1="408" x2="588" y2="438" stroke="#BDB5A8" stroke-width="0.9"/>
+    <text x="610" y="432" font-size="24" font-weight="bold" fill="#2D4A59">32,293 m²</text>
+    <text x="748" y="431" font-size="16" fill="#3D3A35">347,600 平方英尺</text>
+
+    <line x1="916" y1="408" x2="916" y2="438" stroke="#BDB5A8" stroke-width="0.9"/>
+    <text x="938" y="432" font-size="24" font-weight="bold" fill="#1C1E21">7亭 → 替4楼</text>
+    <text x="1084" y="431" font-size="16" fill="#3D3A35">悬浮大道上方</text>
   </g>
 
-  <g id="lacma-exterior" data-pptx-bounds="478 426 360 234">
-    <image href="../images/640_17.jpg" x="478" y="426" width="360" height="202" preserveAspectRatio="xMidYMid slice"/>
-    <text x="478" y="652" font-size="14" fill="#5A5D60">清水混凝土亭子与下方公共广场</text>
+  <!-- Bottom evidence pair + spatial concept prose -->
+  <g id="p12-photo-pav" data-pptx-bounds="56 458 406 206">
+    <image href="../images/640_17.jpg" x="56" y="458" width="406" height="184" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-lacma-pav)"/>
+    <text x="56" y="659" font-size="11.5" fill="#3D3A35">图源：Archdaily / Iwan Baan</text>
   </g>
 
-  <g id="lacma-interior" data-pptx-bounds="856 426 360 234">
-    <image href="../images/640_18.jpg" x="856" y="426" width="360" height="202" preserveAspectRatio="xMidYMid slice"/>
-    <text x="856" y="652" font-size="14" fill="#5A5D60">环绕玻璃窗消解城市与展馆边界</text>
+  <g id="p12-photo-win" data-pptx-bounds="484 458 406 206">
+    <image href="../images/640_18.jpg" x="484" y="458" width="406" height="184" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-lacma-win)"/>
+    <text x="484" y="659" font-size="11.5" fill="#3D3A35">图源：Archdaily / Iwan Baan</text>
   </g>
 
-  <g id="lacma-footer" data-pptx-bounds="64 686 1152 24" data-pptx-role="footer" font-size="13">
-    <text x="64" y="702" fill="#5A5D60">图源：Archdaily  ·  摄影：Iwan Baan  ·  总面积 347,600 平方英尺</text>
-    <a href="#slide-2"><text x="1216" y="702" text-anchor="end" font-family="Consolas, Microsoft YaHei" fill="#9E532E">⌂ 返回总览</text></a>
+  <g id="p12-prose" data-pptx-bounds="914 462 310 184">
+    <text x="914" y="486" font-size="16" font-weight="bold" fill="#2D4A59">打破传统层级化格局</text>
+    <text x="914" y="518" font-size="16.5" fill="#1C1E21">七个极简混凝土亭子错落<tspan x="914" dy="26">排布，下方留出开阔公共</tspan><tspan x="914" dy="26">活动、餐饮与展厅空间。</tspan></text>
+    <text x="914" y="608" font-size="16" fill="#3D3A35">摒弃艺术品等级划分，令<tspan x="914" dy="24">古典与当代艺术平等对话。</tspan></text>
+  </g>
+
+  <!-- Quote strip + footer -->
+  <g id="p12-quote" data-pptx-bounds="56 676 1060 30">
+    <line x1="56" y1="674" x2="1224" y2="674" stroke="#BDB5A8" stroke-width="0.9"/>
+    <text x="56" y="699" font-family="Georgia, Songti SC" font-size="16" font-style="italic" fill="#1C1E21">“建筑是场所的诗意容器。”</text>
+    <text x="272" y="699" font-size="16" fill="#3D3A35">— 彼得·卒姆托</text>
+  </g>
+
+  <g id="p12-footer" data-pptx-role="page-number" data-pptx-bounds="1140 682 84 22">
+    <text x="1224" y="699" font-size="11.5" fill="#3D3A35" text-anchor="end">12 / 17</text>
   </g>
 </svg>

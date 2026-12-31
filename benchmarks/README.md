@@ -1,6 +1,6 @@
 # Model Benchmarks（多模型评测对比）
 
-[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **89 套、1,236 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题作品 **13 套、219 页**，其中 **10 个活跃模型**（共 **175 页**，含 12 月 30 日在 **PPT Master v8.4.0** 下生成的 Gemini 4 Helium 与 Gemini 4 Neon，及 12 月 27 日在 **v8.3.0** 下重跑的 8 个模型）均使用同一句零引导极简提示词，另保留 1 套 v7.3.0 历史模型样本与 2 套早期对照样本。
+[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **89 套、1,235 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题作品 **13 套、218 页**，其中 **10 个活跃模型**（共 **174 页**，含 12 月 31 日在 **PPT Master v8.4.1** 下更新的 Gemini 4 Helium、12 月 30 日在 **v8.4.0** 下更新的 Gemini 4 Neon，及 12 月 27 日在 **v8.3.0** 下重跑的 8 个模型）均使用同一句零引导极简提示词，另保留 1 套 v7.3.0 历史模型样本与 2 套早期对照样本。
 
 ## 基准题与统一提示词（`pritzker_2026`）
 
@@ -17,11 +17,11 @@
 
 ## 有运行记录的 11 套作品
 
-10 个活跃模型均在默认 Quick Mode 下使用同一句零引导极简提示词自主跑完并一次通过交付校验：2026 年 12 月 30 日在 **PPT Master v8.4.0**（`837ebe1c`）下新增 **Gemini 4 Helium (XHigh)** 并更新 **Gemini 4 Neon (XHigh)**；其余 8 个模型保留 12 月 27 日的 **v8.3.0**（`abdb748e`）基线；`GPT-6.2-Sol` 保留 12 月 18 日的 v7.3.0 历史记录。
+10 个活跃模型均在默认 Quick Mode 下使用同一句零引导极简提示词自主跑完并一次通过交付校验：2026 年 12 月 31 日在 **PPT Master v8.4.1**（`d30c0e26`）下更新 **Gemini 4 Helium (XHigh)**（首次含 2 张原生 Excel 图表、8 枚透明 AI 手绘建筑徽记）；2026 年 12 月 30 日在 **PPT Master v8.4.0**（`837ebe1c`）下更新 **Gemini 4 Neon (XHigh)**；其余 8 个模型保留 12 月 27 日的 **v8.3.0**（`abdb748e`）基线；`GPT-6.2-Sol` 保留 12 月 18 日的 v7.3.0 历史记录。
 
 | 模型（档位） | 运行时 | 版本 | 模式 | 页数 | 用时 | 积分 | 原生图表 | 原生表格 | 非矩形形状 | Morph 页 | 媒体图 |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Gemini 4 Helium (XHigh)](./ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.4.0 | Quick | 18 | 10m38s | — | 0 | 1 | 41 | 3 | 27 |
+| [Gemini 4 Helium (XHigh)](./ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.4.1 | Quick | 17 | 9m47s\* | — | 2 | 1 | 5 | 2 | 36 |
 | [Gemini 4 Neon (XHigh)](./ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.4.0 | Quick | 16 | 16m28s | — | 0 | 1 | 21 | 3 | 26 |
 | [GPT-6.3-Astra (ultra+fast)](./ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | v8.3.0 | Quick | 17 | 12m51s | — | 0 | 0 | 10 | 3 | 27 |
 | [Kimi-K3.1-Pro](./ppt169_pritzker_2026_kimi_k31_pro/) | Qoder CLI | v8.3.0 | Quick | 15 | 16m52s | — | 0 | 0 | 0 | 0 | 21 |
@@ -33,7 +33,7 @@
 | [DeepSeek-Flash](./ppt169_pritzker_2026_deepseek_flash/) | Qoder CLI | v8.3.0 | Quick | 21 | 23m56s | — | 0 | 0 | 12 | 0 | 26 |
 | [GPT-6.2-Sol (max)](./ppt169_pritzker_2026_gpt62_sol/) | Codex CLI | v7.3.0 | Default | 14 | 24m33s | — | 0 | 1 | 17 | 1 | 26 |
 
-积分列仅在运行时提供独立积分回执时填写，其余标「—」（12 月 27 日批次 Qoder CLI 未开 `-o stream-json`，未采集到独立积分回执）。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计，形状按非矩形预设形状统计，Morph 按转场页数统计，媒体图按 PPTX 中嵌入的图片文件计数。
+\*`Gemini 4 Helium (XHigh)` 用时为完成环境依赖安装与代理确认后的活跃生成时长（含等待用户确认的总耗时为 `29m00s`），全程无内容、配色或版式干预。积分列仅在运行时提供独立积分回执时填写，其余标「—」（12 月 27 日批次 Qoder CLI 未开 `-o stream-json`，未采集到独立积分回执）。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计，形状按非矩形预设形状统计，Morph 按转场页数统计，媒体图按 PPTX 中嵌入的图片文件计数。
 
 入库时对图片与 PPTX 媒体执行无损结构的有损体积压缩（长边 ≤1600px、JPEG Q82），同步 `svg_output/` 相对路径并生成自包含 `svg_final/`，经 `pptx_delivery_check.py` 逐套验证 0 阻断；所有正文、版式、动画与讲稿保持模型原稿。
 
