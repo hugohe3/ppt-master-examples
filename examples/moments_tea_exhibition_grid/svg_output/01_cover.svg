@@ -3,8 +3,8 @@
     <linearGradient id="cover-scrim" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1B201D" stop-opacity="0.93"/>
       <stop offset="30%" stop-color="#1B201D" stop-opacity="0.82"/>
-      <stop offset="45%" stop-color="#1B201D" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#1B201D" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#1B201D" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#1B201D" stop-opacity="0.22"/>
       <stop offset="73%" stop-color="#1B201D" stop-opacity="0.86"/>
       <stop offset="100%" stop-color="#1B201D" stop-opacity="0.96"/>
     </linearGradient>
@@ -15,6 +15,12 @@
     <linearGradient id="side-vignette-r" x1="0" y1="0" x2="1" y2="0">
       <stop offset="82%" stop-color="#1B201D" stop-opacity="0"/>
       <stop offset="100%" stop-color="#1B201D" stop-opacity="0.58"/>
+    </linearGradient>
+    <linearGradient id="gold-rule-cover" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C2935B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#C2935B" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#C2935B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C2935B" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -32,28 +38,30 @@
   <path id="deco-corner-bl" data-pptx-role="decoration" d="M148 970 V1004 H182" fill="none" stroke="#C2935B" stroke-width="2" stroke-opacity="0.72"/>
   <path id="deco-corner-br" data-pptx-role="decoration" d="M898 1004 H932 V970" fill="none" stroke="#C2935B" stroke-width="2" stroke-opacity="0.72"/>
 
-  <!-- Top Editorial Header -->
-  <g id="cover-title-block" data-pptx-bounds="160 106 640 250">
-    <text x="164" y="138" font-size="24" fill="#C2935B" letter-spacing="2">中国六大茶类文化特展 · 九宫格图鉴</text>
-    <text x="160" y="246" font-family="Cambria, SimSun" font-size="84" font-weight="bold" fill="#F6F2E9" letter-spacing="8">一叶六境</text>
-    <text x="164" y="308" font-family="Cambria, Microsoft YaHei" font-size="38" fill="#EFE8D8">中国六大茶类</text>
-    <line x1="164" y1="342" x2="332" y2="342" stroke="#C2935B" stroke-width="3"/>
+  <!-- Centered Ceremonial Editorial Header -->
+  <g id="cover-title-block" data-pptx-bounds="160 100 760 236">
+    <text x="540" y="130" font-size="24" fill="#C2935B" text-anchor="middle" letter-spacing="2">中国六大茶类文化特展 · 九宫格图鉴</text>
+    <text x="540" y="232" font-family="Cambria, SimSun" font-size="88" font-weight="bold" fill="#F6F2E9" text-anchor="middle" letter-spacing="10">一叶六境</text>
+    <text x="540" y="294" font-family="Cambria, Microsoft YaHei" font-size="36" fill="#EFE8D8" text-anchor="middle" letter-spacing="4">中国六大茶类</text>
+    <rect x="300" y="320" width="224" height="1.5" fill="url(#gold-rule-cover)"/>
+    <polygon points="540,315 546,321 540,327 534,321" fill="#C2935B"/>
+    <rect x="556" y="320" width="224" height="1.5" fill="url(#gold-rule-cover)"/>
   </g>
 
-  <!-- Vermilion Square Seal -->
-  <g id="cover-seal" data-pptx-bounds="826 154 90 90">
-    <rect x="828" y="156" width="86" height="86" rx="4" fill="#A63A2B"/>
-    <rect x="835" y="163" width="72" height="72" rx="2" fill="none" stroke="#F6F2E9" stroke-width="1.5" stroke-opacity="0.48"/>
-    <text x="888" y="193" font-family="Cambria, SimSun" font-size="27" font-weight="bold" fill="#F6F2E9" text-anchor="middle">一<tspan x="888" dy="33">叶</tspan></text>
-    <text x="854" y="193" font-family="Cambria, SimSun" font-size="27" font-weight="bold" fill="#F6F2E9" text-anchor="middle">六<tspan x="854" dy="33">境</tspan></text>
+  <!-- Classical Colophon Vermilion Seal Flanking Title -->
+  <g id="cover-seal" data-pptx-bounds="816 154 84 84">
+    <rect x="818" y="156" width="80" height="80" rx="4" fill="#A63A2B"/>
+    <rect x="824" y="162" width="68" height="68" rx="2" fill="none" stroke="#F6F2E9" stroke-width="1.5" stroke-opacity="0.48"/>
+    <text x="874" y="191" font-family="Cambria, SimSun" font-size="25" font-weight="bold" fill="#F6F2E9" text-anchor="middle">一<tspan x="874" dy="30">叶</tspan></text>
+    <text x="842" y="191" font-family="Cambria, SimSun" font-size="25" font-weight="bold" fill="#F6F2E9" text-anchor="middle">六<tspan x="842" dy="30">境</tspan></text>
   </g>
 
-  <!-- Quiet Location Tag at Edge of Scenic Tea-Terrace Opening -->
-  <g id="cover-terrace-caption" data-pptx-bounds="560 680 356 36">
-    <text x="914" y="706" font-size="22" fill="#F6F2E9" fill-opacity="0.92" text-anchor="end">实景 · 杭州西湖龙井生态茶园</text>
+  <!-- Quiet Location Tag Centered Above Lower Ribbon -->
+  <g id="cover-terrace-caption" data-pptx-bounds="320 684 440 36">
+    <text x="540" y="712" font-size="22" fill="#F6F2E9" fill-opacity="0.92" text-anchor="middle">实景 · 杭州西湖龙井生态茶园</text>
   </g>
 
-  <!-- Lower Charcoal Stone Anchor: Six-Tea Spectrum Bar & Authority Hook -->
+  <!-- Lower Charcoal Stone Anchor: Six-Tea Spectrum Bar & Centered Authority Hook -->
   <g id="cover-spectrum-ribbon" data-pptx-bounds="160 742 760 14">
     <rect x="160" y="744" width="118" height="8" rx="2" fill="#4A7C59"/>
     <rect x="288" y="744" width="118" height="8" rx="2" fill="#B8A88A"/>
@@ -64,10 +72,9 @@
   </g>
 
   <g id="cover-hook-block" data-pptx-bounds="160 778 760 198">
-    <text x="164" y="824" font-family="Cambria, Microsoft YaHei" font-size="40" font-weight="bold" fill="#F6F2E9">同源鲜叶 · 一叶生六境</text>
-    <text x="164" y="878" font-size="28" fill="#DED7C8">沿绿白黄青红黑发酵光谱，读懂工艺与冲泡之道</text>
-    <line x1="164" y1="908" x2="916" y2="908" stroke="#C2935B" stroke-width="1" stroke-opacity="0.45"/>
-    <use data-icon="tabler-outline/award" x="164" y="928" width="28" height="28" fill="#C2935B"/>
-    <text x="202" y="952" font-size="24" fill="#C2935B">国标 GB/T 30766-2014《茶叶分类》 · 1 / 9</text>
+    <text x="540" y="824" font-family="Cambria, Microsoft YaHei" font-size="42" font-weight="bold" fill="#F6F2E9" text-anchor="middle">同源鲜叶 · 一叶生六境</text>
+    <text x="540" y="876" font-size="28" fill="#DED7C8" text-anchor="middle">沿绿白黄青红黑发酵光谱，读懂工艺与冲泡之道</text>
+    <line x1="220" y1="908" x2="860" y2="908" stroke="#C2935B" stroke-width="1" stroke-opacity="0.45"/>
+    <text x="540" y="952" font-size="24" fill="#C2935B" text-anchor="middle">国标 GB/T 30766-2014《茶叶分类》 · 1 / 9</text>
   </g>
 </svg>
