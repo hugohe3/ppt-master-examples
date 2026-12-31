@@ -340,7 +340,94 @@
         .slide-container object {
             width: 100%;
             height: auto;
-            min-height: 400px;
+            min-height: 360px;
+            max-height: 76vh;
+            object-fit: contain;
+        }
+
+        /* 13-Format Multi-Format Campaign Switcher Strip */
+        .campaign-switcher {
+            background: linear-gradient(135deg, rgba(53, 97, 67, 0.14) 0%, rgba(22, 22, 26, 0.96) 60%, rgba(166, 58, 43, 0.10) 100%);
+            border: 1px solid rgba(194, 147, 91, 0.34);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 22px;
+        }
+        .campaign-switcher-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px 14px;
+            margin-bottom: 10px;
+        }
+        .campaign-switcher-label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #dfba86;
+            letter-spacing: 0.03em;
+        }
+        .campaign-switcher-hublink {
+            font-size: 0.76rem;
+            color: var(--primary-light);
+            text-decoration: none;
+        }
+        .campaign-switcher-hublink:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+        .campaign-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 10px;
+        }
+        .campaign-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            background: rgba(13, 13, 15, 0.75);
+            border: 1px solid var(--border);
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .campaign-pill:hover {
+            color: var(--text);
+            border-color: rgba(194, 147, 91, 0.55);
+        }
+        .campaign-pill.active {
+            color: #fff;
+            background: rgba(194, 147, 91, 0.24);
+            border-color: #dfba86;
+            font-weight: 600;
+        }
+        .campaign-pill small {
+            opacity: 0.75;
+            font-size: 0.68rem;
+        }
+        .campaign-active-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 14px;
+            font-size: 0.78rem;
+            color: #c8c8d2;
+            padding-top: 8px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .campaign-active-meta code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.72rem;
+            color: #dfba86;
+            background: rgba(13, 13, 15, 0.8);
+            padding: 2px 7px;
+            border-radius: 5px;
+            border: 1px solid var(--border);
         }
     </style>
 </head>
@@ -459,6 +546,9 @@
                 </div>
                 <div id="viewerBenchmarkPrompt" class="hidden max-w-3xl mx-auto mt-4 px-4 py-3 rounded-xl text-left text-xs leading-relaxed" style="background: var(--surface); border: 1px solid var(--border); color: var(--text);"></div>
             </div>
+
+            <!-- 13-Format Multi-Format Campaign Switcher -->
+            <div id="campaignSwitcher" class="hidden campaign-switcher slide-enter"></div>
 
             <!-- Slide Viewer -->
             <div id="slideViewerContainer" class="flex flex-col lg:flex-row gap-6 slide-enter">
@@ -643,7 +733,7 @@
 
         // State
         const galleryFilter = new URLSearchParams(window.location.search).get('filter');
-        const filteredGallery = galleryFilter === 'benchmark' || galleryFilter === 'deepseek-flash';
+        const filteredGallery = galleryFilter === 'benchmark' || galleryFilter === 'deepseek-flash' || galleryFilter === 'formats';
         let collections = [];
         let benchmarksMeta = {};
         let currentCollection = null;
@@ -687,6 +777,7 @@
                     document.getElementById('viewerDescription').textContent = collectionDescription(currentCollection);
                     document.getElementById('viewerGeneratedAt').textContent = generationLabel(currentCollection.generatedAt);
                     renderDownloads(currentCollection);
+                    renderCampaignSwitcher(currentCollection);
                 }
             }
         }
@@ -804,8 +895,9 @@
             const addItem = (url, label, labelZh, title, titleZh) => {
                 if (typeof url !== 'string') return;
                 const cleanUrl = url.trim();
-                const local = cleanUrl.match(/^examples\/([\w-]+)\/sources\/[\w-]+\.(?:txt|png)$/i);
-                if (!/^https?:\/\//i.test(cleanUrl) && !(local && local[1] === collection.id)) return;
+                const local = cleanUrl.match(/^examples\/([\w-]+)\/sources\/[\w.-]+\.(?:txt|md|png)$/i);
+                const sharedCampaign = cleanUrl.match(/^examples\/tea_campaign_shared\/[\w.-]+\.(?:txt|md|json)$/i);
+                if (!/^https?:\/\//i.test(cleanUrl) && !(local && local[1] === collection.id) && !sharedCampaign) return;
                 if (seen.has(cleanUrl)) return;
                 seen.add(cleanUrl);
                 const resolvedLabel = isZh
@@ -1029,12 +1121,69 @@
             // Set theme color
             document.getElementById('progressBar').style.background = `linear-gradient(90deg, ${collection.color} 0%, ${collection.color}cc 100%)`;
 
+            renderCampaignSwitcher(collection);
             generateThumbnails();
             generateOverview();
             updateSlide();
             renderDropdown();
 
             window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderCampaignSwitcher(collection) {
+            const box = document.getElementById('campaignSwitcher');
+            if (!box) return;
+            if (!collection || collection.campaign !== 'tea_exhibition_2026') {
+                box.classList.add('hidden');
+                box.innerHTML = '';
+                return;
+            }
+            const siblings = collections
+                .filter(c => c.campaign === 'tea_exhibition_2026' && c.campaignMeta)
+                .sort((a, b) => (a.campaignMeta.act - b.campaignMeta.act) || (a.campaignMeta.actOrder - b.campaignMeta.actOrder));
+            if (siblings.length <= 1) {
+                box.classList.add('hidden');
+                return;
+            }
+            const isZh = currentLang === 'zh';
+            const cm = collection.campaignMeta;
+            const label = isZh
+                ? `🍵 一叶六境特展 · 1+12 全渠道原生画布一键切换（共 ${siblings.length} 种尺寸）`
+                : `🍵 One Leaf · Six Worlds — 1-Click 13-Format Campaign Switcher`;
+            const hubText = isZh ? '查看四幕故事总览 →' : 'View 4-Act Story Hub →';
+            const pills = siblings.map(item => {
+                const m = item.campaignMeta;
+                const active = item.id === collection.id ? ' active' : '';
+                const shortName = isZh ? m.titleShortZh : m.titleShortEn;
+                return `<button type="button" class="campaign-pill${active}" data-switch-id="${escapeHtml(item.id)}">
+                    <span>${item.icon || ''} ${escapeHtml(shortName)}</span>
+                    <small>${escapeHtml(m.ratio)}</small>
+                </button>`;
+            }).join('');
+            const roleText = isZh ? cm.roleZh : cm.roleEn;
+            const prodText = isZh ? cm.prodLabelZh : cm.prodLabelEn;
+            box.innerHTML = `
+                <div class="campaign-switcher-top">
+                    <span class="campaign-switcher-label">${escapeHtml(label)}</span>
+                    <a class="campaign-switcher-hublink" href="index.html?filter=formats">${escapeHtml(hubText)}</a>
+                </div>
+                <div class="campaign-pills">${pills}</div>
+                <div class="campaign-active-meta">
+                    <code>--format ${escapeHtml(cm.format)} (${escapeHtml(cm.dim)})</code>
+                    <span>${escapeHtml(prodText)}</span>
+                    <span>·</span>
+                    <span>${escapeHtml(roleText)}</span>
+                </div>
+            `;
+            box.querySelectorAll('[data-switch-id]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const target = collections.find(c => c.id === btn.dataset.switchId);
+                    if (target && target.id !== currentCollection?.id) {
+                        openCollection(target);
+                    }
+                });
+            });
+            box.classList.remove('hidden');
         }
 
         // Switch collection from dropdown

@@ -1,0 +1,9 @@
+# 一叶六境特展 · 9:16 竖屏快刷科普卡片（8 帧）
+# Format: --format story (1080×1920, 9:16)
+
+Prompt:
+基于母版 PPT 与共享物料包，为《一叶六境》特展制作 8 帧 1080×1920 竖屏 Story 科普卡片（--format story）。严格避开顶部 240px 与底部 300px 平台 UI 遮挡区，6 张单茶竖卡全部采用 x=540 光学中轴对称排布、居中透明水彩徽章与 112px 英雄水温大字；纯静态交付（--no-notes --no-animations）。
+
+CLI Commands:
+python3 skills/ppt-master/scripts/project_manager.py init story_tea_exhibition_vertical --quick-generate --format story
+python3 skills/ppt-master/scripts/project_manager.py quick-verify projects/story_tea_exhibition_vertical --no-notes --no-animations --image-sizing display --json

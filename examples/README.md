@@ -4,7 +4,7 @@
 
 > Example artifacts are frozen snapshots of the workflow and capability boundary that generated them. Their `design_spec.md` and `spec_lock.md` files may retain rules that were later relaxed; they are historical evidence, not current SVG authoring authority. Use [`shared-standards.md`](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/references/shared-standards.md) for current required, forbidden, and conditional rules.
 
-**[Browse all 58 decks and 865 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 47 decks with 675 slides (37 purpose-curated examples covering multi-format canvases, multilingual decks, specialized workflows/features, and domain benchmarks, plus 10 DeepSeek-Flash showcase runs). The other 11 decks and 190 slides live in [`benchmarks/`](../benchmarks/).
+**[Browse all 71 decks and 948 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 60 decks with 758 slides (including the **1+12 Multi-Format Tea Exhibition Campaign** — 13 native formats / 83 pages built from [`tea_campaign_shared/`](./tea_campaign_shared/), 37 purpose-curated examples, and 10 DeepSeek-Flash showcase runs). The other 11 decks and 190 slides live in [`benchmarks/`](../benchmarks/).
 
 `projects[].generatedAt` records the date when the final PPTX export was generated, using the ISO `YYYY-MM-DD` format. It is distinct from the repository import date and the catalog-level `updated` date.
 
