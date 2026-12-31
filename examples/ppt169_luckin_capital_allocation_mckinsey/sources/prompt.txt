@@ -1,0 +1,27 @@
+【场景说明 / Workflow Showcase】
+本案例演示 PPT Master v8.4.1+ 的「PDF 视觉参考（全页总览 + 按需高清单页）+ 独立主题一手调研 → 原生可编辑咨询汇报 PPTX」端到端实战工作流：
+1. 视觉参考（100% 内容隔离）：一份公开的 57 页 16:9 麦肯锡简报 PDF（McKinsey & Company, COVID-19: Briefing materials, 2020-03-25，原始公开链接与 SHA-256 见 reference_visual_breakdown.md）。全程零正文提取、零品牌标识移植、零原内容复用，仅提取配色文法、排版层级与版式节奏。
+2. 独立新选题（100% 一手财报核验）：《瑞幸中国下一轮增长投向哪里？——2027–2028 年自提、外送与开店的资本配置决策》，数据全部核平自瑞幸、星巴克与霸王茶姬 9 份公开 SEC / 发行人原件（见 source.md 与 data_csv.zip）。
+3. 零页数限制：未在提示词中锁死页数；AI 先用升级后的 inspect-reference 看完全部 57 页分页总览图，吸收原稿 P01/P03/P04/P05/P07/P16/P21/P23/P25/P35/P56 等咨询版式原型后，按董事会叙事逻辑自然成稿 18 页。
+
+【用户提示词 / User Prompt】
+请只参考这份麦肯锡 PDF（reference_mckinsey.pdf）的视觉风格、配色层级、字体气质与版式节奏（不要复用原 PDF 的任何正文、数据、Logo 或主题），基于 sources/source.md 与 sources/data/ 中的一手财报数据，为董事会制作一份《瑞幸中国下一轮增长投向哪里？——2027–2028 年自提、外送与开店的资本配置决策》中文战略汇报 PPTX。
+
+【完整复现 CLI 流程 / Reproducible CLI Pipeline】
+# 1. 环境预检（声明 PDF 视觉参考能力）
+python3 skills/ppt-master/scripts/preflight.py --profile quick --require pdf-reference
+
+# 2. 初始化 Quick Mode 项目并导入独立内容底稿（严禁将视觉参考 PDF 混入 import-sources）
+python3 skills/ppt-master/scripts/project_manager.py init luckin_capital_allocation_mckinsey --quick-generate --format ppt169
+python3 skills/ppt-master/scripts/project_manager.py import-sources <project_path> sources/source.md
+
+# 3. 两阶段视觉参考检查（先 100% 全页 4×4 分页总览，再对选定原型页出 1440px 高清特写）
+# Pass 1：全量扫描 57/57 页矢量色板/字体，生成 4 张分页总览 contact_sheet_01..04.png（~1.9s）
+python3 skills/ppt-master/scripts/project_manager.py inspect-reference <project_path> reference_mckinsey.pdf --json
+# Pass 2：看完 4 张全页总览后，精准点选 11 页标志性咨询版式出 1440px 高清单页
+python3 skills/ppt-master/scripts/project_manager.py inspect-reference <project_path> reference_mckinsey.pdf --pages 1,3,4,5,7,16,21,23,35,56,57 --json
+
+# 4. 校验原生数据图表、一键验收并发布已验证草稿（高密度咨询/董事会汇报仅保留克制页间切换、不做页内对象动画）
+python3 skills/ppt-master/scripts/data_visual_svg.py verify <project_path> --json
+python3 skills/ppt-master/scripts/project_manager.py quick-verify <project_path> --native-charts-and-tables --with-notes --with-animations -a none --image-sizing display --json
+python3 skills/ppt-master/scripts/svg_to_pptx.py <project_path> --publish-draft
