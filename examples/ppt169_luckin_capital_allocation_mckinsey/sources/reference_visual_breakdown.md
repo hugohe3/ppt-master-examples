@@ -3,7 +3,7 @@
 - **参考样本**：McKinsey & Company — *COVID-19: Briefing materials — Global health and crisis response*（2020-03-25，57 页，16:9 `960 × 540 pt`）
 - **公开原件链接**：[American-Hellenic Chamber of Commerce 公开托管原件](https://www.amcham.gr/wp-content/uploads/2020/04/mckinsey.pdf)
 - **文件完整性核验**：`2,795,156 bytes`（PDF 1.6），SHA-256 `8bc4d7768f16a413b0453fed43c4026ae1c855c4a3728703a1a5195cc1d6f706`
-- **版权与隔离声明**：原 PDF 版权归 McKinsey & Company 所有，公开可读未授予二次分发权，因此本示例仓库**不分发原 PDF 文件及原页截图**；用户可通过上方官方公开链接下载并运行 `project_manager.py inspect-reference` 一键复现。生成稿件 **0 处复用**原 PDF 的任何正文、疫情内容、商标标识或原图，仅迁移视觉设计文法。
+- **参考原件与内容隔离声明**：[本地参考原件 `reference_mckinsey.pdf`](./reference_mckinsey.pdf)（2.67 MB，57 页）仅作视觉风格对照研究与复现 `project_manager.py inspect-reference` 流程使用，原 PDF 版权归 McKinsey & Company 所有。生成稿件 **0 处复用**原 PDF 的任何正文、疫情内容、商标标识或原图，仅迁移视觉设计文法。
 
 ---
 
