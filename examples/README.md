@@ -4,7 +4,7 @@
 
 > Example artifacts are frozen snapshots of the workflow and capability boundary that generated them. Their `design_spec.md` and `spec_lock.md` files may retain rules that were later relaxed; they are historical evidence, not current SVG authoring authority. Use [`shared-standards.md`](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/references/shared-standards.md) for current required, forbidden, and conditional rules.
 
-**[Browse all 58 decks and 864 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 47 decks with 675 slides (37 purpose-curated examples covering multi-format canvases, multilingual decks, specialized workflows/features, and domain benchmarks, plus 10 DeepSeek-Flash showcase runs). The other 11 decks and 189 slides live in [`benchmarks/`](../benchmarks/).
+**[Browse all 58 decks and 865 slides](https://hugohe3.github.io/ppt-master-examples/)**. The gallery reads [`examples.json`](./examples.json) for project metadata, generation dates, tags and slide listings. This directory contains 47 decks with 675 slides (37 purpose-curated examples covering multi-format canvases, multilingual decks, specialized workflows/features, and domain benchmarks, plus 10 DeepSeek-Flash showcase runs). The other 11 decks and 190 slides live in [`benchmarks/`](../benchmarks/).
 
 `projects[].generatedAt` records the date when the final PPTX export was generated, using the ISO `YYYY-MM-DD` format. It is distinct from the repository import date and the catalog-level `updated` date.
 
@@ -30,14 +30,14 @@ The [DeepSeek-Flash Showcase](https://hugohe3.github.io/ppt-master-examples/?fil
 
 ## [Pritzker 2026 model benchmark](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)
 
-Eleven active models cover 189 slides in `Quick` default mode with the same zero-steering simple prompt (**Claude Opus 5.5**, **GPT-6.3-Astra**, and **Gemini 4 Helium** on PPT Master v8.4.1 on December 30–31; **Gemini 4 Neon** on v8.4.0 on December 30; seven peer models on v8.3.0 on December 27). See the [protocol](../benchmarks/README.md).
+Eleven active models cover 190 slides in `Quick` default mode with the same zero-steering simple prompt (**Gemini 4 Neon**, **Claude Opus 5.5**, **GPT-6.3-Astra**, and **Gemini 4 Helium** on PPT Master v8.4.1 on December 30–31; seven peer models on v8.3.0 on December 27). See the [protocol](../benchmarks/README.md).
 
 | Model (effort) | Runtime | Version | Mode | Slides | Time | Credits | Charts | Tables | Shapes | Morph | Images |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Gemini 4 Neon (XHigh)](../benchmarks/ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.4.1 | Quick | 17 | 21m03s | — | 1 | 1 | 21 | 2 | 33 |
 | [Claude Opus 5.5 (High)](../benchmarks/ppt169_pritzker_2026_claude_opus55/) | Antigravity CLI | v8.4.1 | Quick | 16 | 30m01s | — | 1 | 1 | 28 | 2 | 29 |
 | [GPT-6.3-Astra (max)](../benchmarks/ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | v8.4.1 | Quick | 16 | 18m50s | — | 0 | 1 | 19 | 3 | 25 |
 | [Gemini 4 Helium (XHigh)](../benchmarks/ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.4.1 | Quick | 17 | 9m47s\* | — | 2 | 1 | 5 | 2 | 36 |
-| [Gemini 4 Neon (XHigh)](../benchmarks/ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.4.0 | Quick | 16 | 16m28s | — | 0 | 1 | 21 | 3 | 26 |
 | [Kimi-K3.1-Pro](../benchmarks/ppt169_pritzker_2026_kimi_k31_pro/) | Qoder CLI | v8.3.0 | Quick | 15 | 16m52s | — | 0 | 0 | 0 | 0 | 21 |
 | [Claude Sonnet 5.5 (High)](../benchmarks/ppt169_pritzker_2026_claude_sonnet55/) | Antigravity CLI | v8.3.0 | Quick | 22 | 17m54s | — | 0 | 0 | 15 | 0 | 48 |
 | [GLM-5.4](../benchmarks/ppt169_pritzker_2026_glm54/) | Qoder CLI | v8.3.0 | Quick | 15 | 33m07s | — | 0 | 0 | 82 | 0 | 18 |
