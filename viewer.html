@@ -259,7 +259,8 @@
             max-width: 100%;
         }
 
-        .theater-mode .slide-container object {
+        .theater-mode .slide-container object,
+        .theater-mode .slide-container img {
             max-height: 75vh;
             width: auto;
             margin: 0 auto;
@@ -271,7 +272,8 @@
                 max-width: 90vw !important;
             }
 
-            .slide-container object {
+            .slide-container object,
+            .slide-container img {
                 max-height: 70vh;
             }
         }
@@ -559,6 +561,10 @@
                             class="w-full rounded-lg fade-in cursor-pointer" onclick="toggleFullscreen()">
                             <p class="text-center text-gray-500 py-10">Loading SVG...</p>
                         </object>
+                        <img id="mainSlideImg" src="" alt=""
+                            class="hidden max-w-full rounded-lg fade-in cursor-pointer mx-auto"
+                            style="max-height: 82vh; width: auto; object-fit: contain;"
+                            onclick="toggleFullscreen()">
                     </div>
 
                     <!-- Navigation Controls -->
@@ -644,6 +650,7 @@
         <object id="fullscreenImage" data="" type="image/svg+xml" class="fade-in">
             <p>Loading SVG...</p>
         </object>
+        <img id="fullscreenImg" src="" alt="" class="hidden fade-in">
         <button onclick="event.stopPropagation(); nextSlide()"
             class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center text-white transition-colors">
             <i class="fas fa-chevron-right"></i>
@@ -745,6 +752,22 @@
 
         function projectRoot(collection) {
             return collection?.root || 'examples';
+        }
+
+        function projectFolderId(collection) {
+            return String(collection?.folder || collection?.id || '').split('/')[0];
+        }
+
+        function slidePreviewUrl(collection, slide) {
+            if (!slide || !slide.preview) return '';
+            return encodeURI(`${projectRoot(collection)}/${projectFolderId(collection)}/${slide.preview}`);
+        }
+
+        function collectionCoverPreviewUrl(collection) {
+            if (collection?.coverPreview) {
+                return encodeURI(`${projectRoot(collection)}/${projectFolderId(collection)}/${collection.coverPreview}`);
+            }
+            return slidePreviewUrl(collection, collection?.slides?.[0]);
         }
 
         function detectInitialLang() {
@@ -895,7 +918,7 @@
             const addItem = (url, label, labelZh, title, titleZh) => {
                 if (typeof url !== 'string') return;
                 const cleanUrl = url.trim();
-                const local = cleanUrl.match(/^examples\/([\w-]+)\/sources\/[\w.-]+\.(?:txt|md|png)$/i);
+                const local = cleanUrl.match(/^examples\/([\w-]+)\/(?:sources\/[\w.-]+\.(?:txt|md|png)|audio\/[\w.-]+\.srt|(?:narration_)?animations\.json)$/i);
                 const sharedCampaign = cleanUrl.match(/^examples\/tea_campaign_shared\/[\w.-]+\.(?:txt|md|json)$/i);
                 if (!/^https?:\/\//i.test(cleanUrl) && !(local && local[1] === collection.id) && !sharedCampaign) return;
                 if (seen.has(cleanUrl)) return;
@@ -1005,13 +1028,17 @@
             grid.innerHTML = collections.map(collection => {
                 const cover = collection.cover || collection.slides[0]?.file || '';
                 const coverPath = encodeURI(`${projectRoot(collection)}/${collection.folder}/${cover}`);
+                const previewPath = collectionCoverPreviewUrl(collection);
+                const coverMedia = previewPath
+                    ? `<img src="${previewPath}" alt="${escapeHtml(collection.title)}" loading="lazy" decoding="async" class="w-full h-full object-contain">`
+                    : `<object data="${coverPath}" type="image/svg+xml" class="w-full h-full object-contain" style="pointer-events:none">
+                            <div class="w-full h-full flex items-center justify-center text-3xl" style="opacity: 0.5;">${collection.icon}</div>
+                        </object>`;
                 const collectionUrl = `viewer.html?project=${encodeURIComponent(collection.id)}`;
                 return `
                 <a href="${collectionUrl}" data-collection-id="${collection.id}" class="collection-card rounded-xl overflow-hidden" style="background: var(--surface);">
                     <div class="relative" style="aspect-ratio: 16 / 9; background: var(--darker); border-bottom: 1px solid var(--border);">
-                        <object data="${coverPath}" type="image/svg+xml" class="w-full h-full object-contain" style="pointer-events:none">
-                            <div class="w-full h-full flex items-center justify-center text-3xl" style="opacity: 0.5;">${collection.icon}</div>
-                        </object>
+                        ${coverMedia}
                         <div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md text-xs font-medium"
                              style="background: rgba(13, 13, 15, 0.85); color: var(--text); border: 1px solid var(--border); backdrop-filter: blur(8px);">
                             ${t.slidesCount(collection.slides.length)}
@@ -1248,13 +1275,17 @@
 
             container.innerHTML = currentCollection.slides.map((slide, index) => {
                 const slidePath = encodeURI(basePath + slide.file);
+                const previewPath = slidePreviewUrl(currentCollection, slide);
+                const media = previewPath
+                    ? `<img src="${previewPath}" alt="${escapeHtml(slide.title)}" loading="lazy" decoding="async" class="w-full h-auto block">`
+                    : `<object data="${slidePath}" type="image/svg+xml" class="w-full" style="pointer-events:none">
+                        <div class="w-full h-16 flex items-center justify-center bg-gray-100">📄</div>
+                    </object>`;
                 return `
                 <div class="thumbnail rounded-lg overflow-hidden border-2 ${index === 0 ? 'border-brand-500' : 'border-transparent'}" 
                      onclick="goToSlide(${index})" 
                      id="thumb-${index}">
-                    <object data="${slidePath}" type="image/svg+xml" class="w-full" style="pointer-events:none">
-                        <div class="w-full h-16 flex items-center justify-center bg-gray-100">📄</div>
-                    </object>
+                    ${media}
                     <div class="px-2 py-1 bg-gray-50 text-xs text-gray-600 truncate">
                         ${index + 1}. ${slide.title}
                     </div>
@@ -1271,12 +1302,16 @@
 
             container.innerHTML = currentCollection.slides.map((slide, index) => {
                 const slidePath = encodeURI(basePath + slide.file);
+                const previewPath = slidePreviewUrl(currentCollection, slide);
+                const media = previewPath
+                    ? `<img src="${previewPath}" alt="${escapeHtml(slide.title)}" loading="lazy" decoding="async" class="w-full h-auto rounded-lg block">`
+                    : `<object data="${slidePath}" type="image/svg+xml" class="w-full rounded-lg" style="pointer-events:none">
+                        <div class="w-full h-24 flex items-center justify-center bg-gray-100">📄</div>
+                    </object>`;
                 return `
                 <div class="glass rounded-xl p-2 shadow-md hover:shadow-lg transition-shadow cursor-pointer" 
                      onclick="goToSlide(${index}); window.scrollTo({top: 0, behavior: 'smooth'})">
-                    <object data="${slidePath}" type="image/svg+xml" class="w-full rounded-lg" style="pointer-events:none">
-                        <div class="w-full h-24 flex items-center justify-center bg-gray-100">📄</div>
-                    </object>
+                    ${media}
                     <div class="mt-2 px-1">
                         <p class="text-sm font-medium text-gray-800 truncate">${index + 1}. ${slide.title}</p>
                         <p class="text-xs text-gray-500 truncate">${slide.desc}</p>
@@ -1292,18 +1327,40 @@
             const slide = currentCollection.slides[currentSlide];
             const basePath = `${projectRoot(currentCollection)}/${currentCollection.folder}/`;
             const slidePath = encodeURI(basePath + slide.file);
+            const previewPath = slidePreviewUrl(currentCollection, slide);
 
             const mainSlide = document.getElementById('mainSlide');
+            const mainSlideImg = document.getElementById('mainSlideImg');
             const fullscreenImage = document.getElementById('fullscreenImage');
+            const fullscreenImg = document.getElementById('fullscreenImg');
 
-            // Update main slide
-            mainSlide.classList.remove('fade-in');
-            void mainSlide.offsetWidth;
-            mainSlide.classList.add('fade-in');
-            mainSlide.data = slidePath;
+            if (previewPath) {
+                mainSlide.classList.add('hidden');
+                mainSlide.removeAttribute('data');
+                mainSlideImg.classList.remove('hidden', 'fade-in');
+                void mainSlideImg.offsetWidth;
+                mainSlideImg.classList.add('fade-in');
+                mainSlideImg.src = previewPath;
+                mainSlideImg.alt = slide.title || '';
 
-            // Update fullscreen
-            fullscreenImage.data = slidePath;
+                fullscreenImage.classList.add('hidden');
+                fullscreenImage.removeAttribute('data');
+                fullscreenImg.classList.remove('hidden');
+                fullscreenImg.src = previewPath;
+                fullscreenImg.alt = slide.title || '';
+            } else {
+                mainSlideImg.classList.add('hidden');
+                mainSlideImg.removeAttribute('src');
+                mainSlide.classList.remove('hidden', 'fade-in');
+                void mainSlide.offsetWidth;
+                mainSlide.classList.add('fade-in');
+                mainSlide.data = slidePath;
+
+                fullscreenImg.classList.add('hidden');
+                fullscreenImg.removeAttribute('src');
+                fullscreenImage.classList.remove('hidden');
+                fullscreenImage.data = slidePath;
+            }
 
             // Update page numbers
             document.getElementById('currentPage').textContent = currentSlide + 1;
