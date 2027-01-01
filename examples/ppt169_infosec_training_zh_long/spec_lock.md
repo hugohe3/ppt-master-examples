@@ -37,7 +37,7 @@
 - warning: #B26A00
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 - title_family: SimSun, Cambria, serif
 - body_family: Microsoft YaHei, Arial, sans-serif
 - body: 24

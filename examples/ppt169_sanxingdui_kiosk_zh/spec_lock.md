@@ -36,7 +36,7 @@
 - grid: #212C27
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 - title_family: SimHei, Arial, sans-serif
 - body_family: Microsoft YaHei, Arial, sans-serif
 - data_family: Consolas, Microsoft YaHei, monospace

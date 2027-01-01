@@ -49,7 +49,7 @@
 - subtitle: 24
 - body: 20
 - annotation: 17
-- font_family: Calibri, Microsoft YaHei
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 
 ## images
 - image_01: images/orn_ring.png | source=user | crop=no-crop

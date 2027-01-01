@@ -31,7 +31,7 @@
 - divider: #A6BDCD
 
 ## typography
-- font_family: Microsoft YaHei, Arial, sans-serif
+- font_family: Space Grotesk, Noto Sans SC / Inter, Noto Sans SC
 - title_family: Microsoft YaHei, Arial, sans-serif
 - body_family: Microsoft YaHei, Arial, sans-serif
 - body: 22

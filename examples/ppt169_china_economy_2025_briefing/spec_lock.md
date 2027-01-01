@@ -40,7 +40,7 @@
 - title: 34
 - subtitle: 22
 - annotation: 14
-- font_family: Arial, Microsoft YaHei
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 
 ## page_rhythm
 - P01: anchor

@@ -36,7 +36,7 @@
 - title: 36
 - subtitle: 24
 - annotation: 14
-- font_family: Segoe UI, Microsoft JhengHei
+- font_family: Source Serif 4, Noto Serif TC / Inter, Noto Sans SC
 
 ## images
 - image_01: images/cover_street_duotone.jpg | source=user | crop=adaptive

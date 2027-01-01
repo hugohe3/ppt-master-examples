@@ -1,6 +1,6 @@
 # Model Benchmarks（多模型评测对比）
 
-[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **58 套、865 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题 **11 个活跃模型**（共 **190 页**，含在 **PPT Master v8.4.1** 下生成的 Gemini 4 Neon、Claude Opus 5.5、GPT-6.3-Astra 与 Gemini 4 Helium，及 12 月 27 日在 **v8.3.0** 下重跑的 7 个模型），均使用同一句零引导极简提示词。
+[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **73 套、978 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题 **11 个活跃模型**（共 **190 页**，含在 **PPT Master v8.4.1** 下生成的 Gemini 4 Neon、Claude Opus 5.5、GPT-6.3-Astra 与 Gemini 4 Helium，及 12 月 27 日在 **v8.3.0** 下重跑的 7 个模型），均使用同一句零引导极简提示词。
 
 ## 基准题与统一提示词（`pritzker_2026`）
 
@@ -35,7 +35,7 @@
 
 \*`Gemini 4 Helium (XHigh)` 用时为完成环境依赖安装与代理确认后的活跃生成时长（含等待用户确认的总耗时为 `29m00s`），全程无内容、配色或版式干预。积分列仅在运行时提供独立积分回执时填写，其余标「—」（12 月 27 日批次 Qoder CLI 未开 `-o stream-json`，未采集到独立积分回执）。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计，形状按非矩形预设形状统计，Morph 按转场页数统计，媒体图按 PPTX 中嵌入的图片文件计数。
 
-入库时对图片与 PPTX 媒体执行无损结构的有损体积压缩（长边 ≤1600px、JPEG Q82），同步 `svg_output/` 相对路径并生成自包含 `svg_final/`，经 `pptx_delivery_check.py` 逐套验证 0 阻断；所有正文、版式、动画与讲稿保持模型原稿。
+入库时对图片与 PPTX 媒体执行无损结构的有损体积压缩（长边 ≤1600px、JPEG Q82），同步 `svg_output/` 相对路径并生成自包含 `svg_final/`，经 `pptx_delivery_check.py` 逐套验证 0 阻断；所有正文、版式、动画与讲稿保持模型原稿。**字体优化说明（v8.5.2）**：全部 11 套评测作品后续统一针对字体进行了专项升级（将旧系统字体映射至 PPT Master v8.5.2 精选 OFL-1.1 开源字库并内嵌 EOT v2.1 真子集，同时生成字体还原 WebP 预览图），未改动原模型的文案、版式构图、配图、原生图表/表格或评测统计数据。
 
 ## 评测项目轻量化入库规范
 

@@ -35,7 +35,7 @@
 - surface: #1E242B
 
 ## typography
-- font_family: Arial, Microsoft YaHei
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 - title_family: Times New Roman, SimSun
 - body_family: Arial, Microsoft YaHei
 - display_family: Times New Roman, SimSun

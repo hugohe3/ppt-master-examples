@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Microsoft YaHei, Arial, sans-serif" font-size="20"
+     font-family="Inter, Noto Sans SC" font-size="20"
      data-pptx-page-role="content">
   <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
   <path id="blueprint-grid" data-pptx-role="decoration"
@@ -11,82 +11,15 @@
 
   <!-- Header -->
   <g id="slide-header" data-pptx-bounds="48 34 1184 94">
-    <text x="48" y="54" font-family="Consolas, monospace" font-size="14" fill="#10B981" letter-spacing="1.5">10 | SELF-HEALING THRESHOLDS, BOUNDARIES &amp; OBSERVABILITY</text>
-    <text x="1232" y="54" font-family="Consolas, monospace" font-size="14" fill="#94A3B8" text-anchor="end">11 / 13</text>
-    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9">自愈机制、默认时限与不可恢复红线</text>
+    <text x="48" y="54" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#10B981" letter-spacing="1.5">10 | SELF-HEALING THRESHOLDS, BOUNDARIES &amp; OBSERVABILITY</text>
+    <text x="1232" y="54" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#94A3B8" text-anchor="end">11 / 13</text>
+    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9" font-family="Space Grotesk, Noto Sans SC">自愈机制、默认时限与不可恢复红线</text>
     <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
   </g>
 
   <!-- Left Top: Native Horizontal Bar Chart (Documented Default Timing Thresholds, 0.0 px calibrated) -->
   <g id="recovery-timers-chart" data-pptx-bounds="48 142 586 356" data-pptx-replace-with="chart" data-pptx-fallback-sha256="849d8ed8ea5409f9fd7c93ad365be43e2d151de217b6171870e977c021cbbe08">
-    <metadata type="application/json">
-      {
-        "name": "recovery-timers-chart",
-        "x": 48,
-        "y": 144,
-        "width": 586,
-        "height": 352,
-        "type": "bar",
-        "grouping": "clustered",
-        "title": {
-          "text": "Kubernetes 默认终止与自愈关键时限（单位：秒）",
-          "font_size": 16,
-          "color": "#F1F5F9"
-        },
-        "categories": ["优雅终止宽限", "崩溃退避上限", "节点驱逐超时", "退避健康重置"],
-        "series": [
-          {
-            "name": "默认时长（秒）",
-            "values": [30, 300, 300, 600],
-            "point_colors": ["#38BDF8", "#F59E0B", "#F43F5E", "#10B981"]
-          }
-        ],
-        "gap_width": 100,
-        "plot_area": {
-          "x": 216,
-          "y": 204,
-          "width": 360,
-          "height": 240
-        },
-        "axes": {
-          "category": {
-            "kind": "text",
-            "position": "left",
-            "visible": true
-          },
-          "value": {
-            "kind": "value",
-            "position": "bottom",
-            "visible": true,
-            "minimum": 0,
-            "maximum": 600,
-            "major_unit": 150,
-            "major_gridlines": true,
-            "cross_between": "between"
-          }
-        },
-        "data_labels": {
-          "show_value": true,
-          "position": "outside_end",
-          "number_format": "0\"s\"",
-          "font_size": 13,
-          "bold": true,
-          "color": "#F1F5F9"
-        },
-        "show_legend": false,
-        "style": {
-          "font_family": "Microsoft YaHei",
-          "colors": ["#38BDF8"],
-          "chart_area_fill": "#0D172B",
-          "plot_area_fill": "#0D172B",
-          "text_color": "#F1F5F9",
-          "axis_color": "#94A3B8",
-          "grid_color": "#1E3252",
-          "title_font_size": 16,
-          "axis_font_size": 13
-        }
-      }
-    </metadata>
+    <metadata type="application/json">{"name":"recovery-timers-chart","x":48,"y":144,"width":586,"height":352,"type":"bar","grouping":"clustered","title":{"text":"Kubernetes 默认终止与自愈关键时限（单位：秒）","font_size":16,"color":"#F1F5F9"},"categories":["优雅终止宽限","崩溃退避上限","节点驱逐超时","退避健康重置"],"series":[{"name":"默认时长（秒）","values":[30,300,300,600],"point_colors":["#38BDF8","#F59E0B","#F43F5E","#10B981"]}],"gap_width":100,"plot_area":{"x":216,"y":204,"width":360,"height":240},"axes":{"category":{"kind":"text","position":"left","visible":true},"value":{"kind":"value","position":"bottom","visible":true,"minimum":0,"maximum":600,"major_unit":150,"major_gridlines":true,"cross_between":"between"}},"data_labels":{"show_value":true,"position":"outside_end","number_format":"0\"s\"","font_size":13,"bold":true,"color":"#F1F5F9"},"show_legend":false,"style":{"font_family":"Inter, Noto Sans SC","colors":["#38BDF8"],"chart_area_fill":"#0D172B","plot_area_fill":"#0D172B","text_color":"#F1F5F9","axis_color":"#94A3B8","grid_color":"#1E3252","title_font_size":16,"axis_font_size":13}}</metadata>
 
     <!-- Chart Frame Backdrop -->
     <rect x="48" y="144" width="586" height="352" rx="6" fill="#0D172B" stroke="#1E3252" stroke-width="1.4"/>
@@ -138,9 +71,9 @@
   <!-- Left Bottom: Signature Self-Healing Pod Replacement Trio (3 disjoint root groups for exit -> entrance motion!) -->
   <g id="heal-pod-crashed" data-pptx-bounds="48 510 184 164">
     <rect x="48" y="512" width="184" height="160" rx="6" fill="#2A121C" stroke="#F43F5E" stroke-width="1.6"/>
-    <text x="140" y="538" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#FB7185" text-anchor="middle">FAILED POD (OLD)</text>
+    <text x="140" y="538" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#FB7185" text-anchor="middle">FAILED POD (OLD)</text>
     <use data-icon="tabler-outline/alert-triangle" x="122" y="550" width="36" height="36" fill="#F43F5E"/>
-    <text x="140" y="610" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: a19f</text>
+    <text x="140" y="610" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: a19f</text>
     <text x="140" y="634" font-size="13" fill="#FDA4AF" text-anchor="middle">节点故障 / 崩溃失败</text>
     <text x="140" y="656" font-size="12" fill="#FB7185" text-anchor="middle">标记终止并摘除</text>
   </g>
@@ -151,14 +84,14 @@
     <text x="341" y="586" font-size="15" font-weight="bold" fill="#38BDF8" text-anchor="middle">控制器调和替换</text>
     <text x="341" y="612" font-size="13" fill="#CBD5E1" text-anchor="middle">检测副本缺口 →</text>
     <text x="341" y="634" font-size="13" fill="#CBD5E1" text-anchor="middle">新建 Pod 重新调度</text>
-    <text x="341" y="656" font-family="Consolas, monospace" font-size="11" fill="#7DD3FC" text-anchor="middle">watch | diff | act</text>
+    <text x="341" y="656" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#7DD3FC" text-anchor="middle">watch | diff | act</text>
   </g>
 
   <g id="heal-pod-replaced" data-pptx-bounds="450 510 184 164">
     <rect x="450" y="512" width="184" height="160" rx="6" fill="#064E3B" stroke="#10B981" stroke-width="1.6"/>
-    <text x="542" y="538" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#34D399" text-anchor="middle">REPLACED POD (NEW)</text>
+    <text x="542" y="538" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#34D399" text-anchor="middle">REPLACED POD (NEW)</text>
     <use data-icon="tabler-outline/circle-check" x="524" y="550" width="36" height="36" fill="#10B981"/>
-    <text x="542" y="610" font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: b74c</text>
+    <text x="542" y="610" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Pod UID: b74c</text>
     <text x="542" y="634" font-size="13" fill="#A7F3D0" text-anchor="middle">全新 UID 健康上线</text>
     <text x="542" y="656" font-size="12" fill="#34D399" text-anchor="middle">探针通过恢复服务</text>
   </g>
@@ -195,22 +128,22 @@
 
     <rect x="672" y="608" width="126" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
     <use data-icon="tabler-outline/network" x="682" y="621" width="20" height="20" fill="#38BDF8"/>
-    <text x="708" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">CoreDNS</text>
+    <text x="708" y="628" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#F1F5F9">CoreDNS</text>
     <text x="708" y="646" font-size="11" fill="#94A3B8">必选 DNS</text>
 
     <rect x="808" y="608" width="142" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
     <use data-icon="simple-icons/prometheus" x="818" y="621" width="20" height="20" fill="#F59E0B"/>
-    <text x="844" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">Prometheus</text>
+    <text x="844" y="628" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#F1F5F9">Prometheus</text>
     <text x="844" y="646" font-size="11" fill="#94A3B8">+ metrics-server</text>
 
     <rect x="960" y="608" width="132" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
     <use data-icon="simple-icons/fluentbit" x="970" y="621" width="20" height="20" fill="#34D399"/>
-    <text x="996" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">Fluent Bit</text>
+    <text x="996" y="628" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#F1F5F9">Fluent Bit</text>
     <text x="996" y="646" font-size="11" fill="#94A3B8">日志汇聚中心</text>
 
     <rect x="1102" y="608" width="110" height="48" rx="4" fill="#070D1A" stroke="#1E3252" stroke-width="1"/>
     <use data-icon="tabler-outline/activity" x="1112" y="621" width="20" height="20" fill="#A78BFA"/>
-    <text x="1138" y="628" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#F1F5F9">UI</text>
+    <text x="1138" y="628" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#F1F5F9">UI</text>
     <text x="1138" y="646" font-size="11" fill="#94A3B8">可选面板</text>
   </g>
 </svg>

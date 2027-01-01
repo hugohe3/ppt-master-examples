@@ -36,7 +36,7 @@
 - grid: #17304A
 
 ## typography
-- font_family: Microsoft YaHei, Consolas, sans-serif
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 - title_family: SimHei, Consolas, sans-serif
 - body_family: Microsoft YaHei, Consolas, sans-serif
 - display_family: SimHei, Consolas, sans-serif

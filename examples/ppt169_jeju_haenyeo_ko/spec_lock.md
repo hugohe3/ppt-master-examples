@@ -38,7 +38,7 @@
 - title: 40
 - subtitle: 28
 - annotation: 16
-- font_family: Segoe UI, Malgun Gothic
+- font_family: Source Serif 4, Noto Sans KR / Inter, Noto Sans KR
 
 ## icons
 - library: tabler-outline

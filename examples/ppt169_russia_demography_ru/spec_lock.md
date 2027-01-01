@@ -40,7 +40,7 @@
 - title: 34
 - subtitle: 22
 - annotation: 14
-- font_family: Arial
+- font_family: Source Serif 4 / Inter
 
 ## icons
 - library: tabler-outline

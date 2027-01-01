@@ -18,7 +18,7 @@
 | Reading Mode | text |
 | Content Strategy | 严格忠于 sources/kubernetes_architecture.md 官方文档事实，零虚构数据；围绕架构脊柱构建递进教学结构、工程蓝图视觉体系与原生动画演示 |
 | Design Style | Engineering Blueprint / Cloud-Native Technical Drawing（深蓝工程图纸、精细网格与尺寸标注、等轴测矢量装配、青紫语义高亮、纯原生矢量与数据图表） |
-| AI Image Acquisition Path | not applicable |
+| AI Image Acquisition Path | manual |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
 | Speaker Notes | enabled — explicit user instruction |

@@ -42,7 +42,7 @@
 - title: 36
 - subtitle: 20
 - annotation: 15
-- font_family: Microsoft YaHei, Segoe UI
+- font_family: Space Grotesk, Noto Sans SC / Inter, Noto Sans SC
 
 ## images
 - image_01: images/cover_iso_fit.jpg | source=user | crop=adaptive

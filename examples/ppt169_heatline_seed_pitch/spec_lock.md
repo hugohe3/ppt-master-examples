@@ -41,7 +41,7 @@
 - title: 38
 - subtitle: 24
 - annotation: 15
-- font_family: Calibri
+- font_family: Space Grotesk / Inter
 
 ## icons
 - library: tabler-outline

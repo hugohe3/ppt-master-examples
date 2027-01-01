@@ -41,7 +41,7 @@
 - title: 36
 - subtitle: 24
 - annotation: 16
-- font_family: Arial, Microsoft YaHei
+- font_family: Space Grotesk, Noto Sans SC / Inter, Noto Sans SC
 
 ## icons
 - library: tabler-outline

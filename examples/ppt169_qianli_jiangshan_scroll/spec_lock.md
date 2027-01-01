@@ -48,7 +48,7 @@
 - body: 20
 - annotation: 16
 - footnote: 13
-- font_family: Arial, Microsoft YaHei, sans-serif
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 
 ## icons
 - library: tabler-outline

@@ -41,7 +41,7 @@
 - image_rendering_behavior: 扁平矢量编辑插画,等宽 1.5px 深蓝轮廓与纯平色块,深度靠体块重叠而非渐变,哑光纸面质感,情绪安静可引用,不含任何品牌标识与文字。
 
 ## typography
-- font_family: Microsoft YaHei
+- font_family: Source Serif 4, Noto Serif SC / Inter, Noto Sans SC
 - title_family: SimSun
 - body_family: Microsoft YaHei
 - en_title_family: Cambria

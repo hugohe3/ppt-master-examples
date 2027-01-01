@@ -45,7 +45,7 @@
 - subtitle: 26
 - annotation: 15
 - code: 16
-- font_family: Segoe UI, sans-serif
+- font_family: Source Serif 4 / Inter
 
 ## icons
 - library: tabler-outline
