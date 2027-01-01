@@ -1,0 +1,1 @@
+解决完无常的网络地址，下一步是如何让有状态应用安全持久化数据。左侧分层栈展示了 Kubernetes 的存储三元解耦模型：Pod 挂载的是命名空间级的存储申请 PVC，PVC 与集群级已供给资源 PV 一一绑定，而 StorageClass 作为管理员定义的动态供给配方，通过标准 CSI 容器存储接口驱动云块存储、NFS 或 Ceph 自动创建底层卷；旧版内置 in-tree 存储插件已经弃用。右侧矩阵列出了四种访问模式：单节点读写的 RWO、多节点只读的 ROX、多节点读写的 RWX 以及严格限定单 Pod 读写的 RWOP。此外，删除 PVC 时 PV 可按 Retain 保留数据或 Delete 同步清理，Recycle 已弃用；卷模式则区分默认的 Filesystem 目录挂载和裸块设备 Block。

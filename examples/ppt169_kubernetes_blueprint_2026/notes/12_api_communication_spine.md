@@ -1,0 +1,1 @@
+这张全链路通信图完整还原了官方架构文档中的流量拓扑，把前面所有组件重新编织进同一张工程网络。顶部客户端 kubectl 经 HTTPS 接入居中的 kube-apiserver，而右侧保存全部集群状态的 etcd 仅通过 gRPC 与 kube-apiserver 独占直连。下方无论是调度器、控制器管理器还是可选的云控制器管理器，亦或是各 Worker 节点上的 kubelet，都只能通过 API Server 订阅 watch 事件并上报状态；容器运行时与 kube-proxy 则在节点本地受控于 kubelet 与 API 规则。正因为全链路没有任何点对点旁路直连，每一项状态变更都是一条统一的 API 事件，赋予了 Kubernetes 极强的可插拔性、可审计性与可观测性。

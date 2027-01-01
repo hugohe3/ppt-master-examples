@@ -1,0 +1,3 @@
+翻过前两幕的高增长篇章，我们在第三幕切换至深蓝转折页，因为2025年之后真正重塑中国新能源汽车出海逻辑的变量已经改变。美国100%的301关税与欧盟最高45.3%的综合税负筑起了贸易高墙，中欧正围绕价格承诺机制探索软着陆，而头部车企的答案则是走向泰国、巴西、匈牙利和西班牙建厂，并自建海外闪充网络。接下来的五页将逐一展开这四条主线。
+
+We pivot visually to deep navy for Act Three because the strategic drivers reshaping China's EV expansion have shifted decisively. Steep US and EU tariff walls now constrain direct vehicle exports, prompting ongoing negotiations over a European minimum import price mechanism while leading OEMs localize manufacturing across Thailand, Brazil, Hungary, and Spain and invest in overseas fast charging. Slides ten through fourteen walk through each pillar in sequence.

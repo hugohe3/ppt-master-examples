@@ -1,151 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Inter, Noto Sans SC" font-size="20"
-     data-pptx-page-role="content">
-  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
-  <path id="blueprint-grid" data-pptx-role="decoration"
-        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
-        fill="none" stroke="#13233D" stroke-width="1"/>
-  <path id="blueprint-frame" data-pptx-role="decoration"
-        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
-        fill="none" stroke="#1E3252" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="56%" r="70%">
+      <stop offset="0%" stop-color="#0C212A"/>
+      <stop offset="56%" stop-color="#091223"/>
+      <stop offset="100%" stop-color="#060B15"/>
+    </radialGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#34D399"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#F59E0B"/>
+    </marker>
+  </defs>
 
-  <!-- Worker Node dashed outer schematic envelope + CRI horizontal link -->
-  <path id="worker-node-envelope" data-pptx-role="decoration"
-        d="M36 204 H1244 V684 H36 Z M237 190 V216 M426 376 H450"
-        fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="6,4" stroke-opacity="0.6"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-glow)"/>
+  <g id="bp-grid" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680">
+    <path d="M160 20V700 M320 20V700 M480 20V700 M640 20V700 M800 20V700 M960 20V700 M1120 20V700 M24 160H1256 M24 320H1256 M24 480H1256 M24 640H1256" stroke="#26436E" stroke-width="1" stroke-opacity="0.20"/>
+    <path d="M80 20V700 M240 20V700 M400 20V700 M560 20V700 M720 20V700 M880 20V700 M1040 20V700 M1200 20V700 M24 80H1256 M24 240H1256 M24 400H1256 M24 560H1256" stroke="#1E3557" stroke-width="0.6" stroke-opacity="0.12"/>
+  </g>
+  <rect id="draft-frame" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#1F3454" stroke-width="1"/>
+  <g id="corner-marks" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.72">
+    <path d="M24 40V20H44 M1236 20H1256V40 M24 680V700H44 M1236 700H1256V680"/>
+  </g>
 
   <!-- Header -->
-  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
-    <text x="48" y="54" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#38BDF8" letter-spacing="1.5">05 | WORKER NODE INTERNALS</text>
-    <text x="1232" y="54" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#94A3B8" text-anchor="end">06 / 13</text>
-    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9" font-family="Space Grotesk, Noto Sans SC">工作节点内部解剖：三大组件与标准接口契约</text>
-    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
+  <g id="p06-header" data-pptx-bounds="52 36 1176 68">
+    <text x="52" y="53" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#10B981" letter-spacing="1.4">ACT II · WORKER NODE // 工作节点内部构造</text>
+    <text x="52" y="89" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#E8EEF7">Worker 节点内部构造：三组件协作运行 Pod</text>
+    <line x1="52" y1="103" x2="124" y2="103" stroke="#10B981" stroke-width="2.2"/>
+    <line x1="124" y1="103" x2="1228" y2="103" stroke="#1F3454" stroke-width="1"/>
   </g>
 
-  <!-- External Upstream Control Plane Link Bar -->
-  <g id="node-apiserver-bar" data-pptx-bounds="48 138 1184 54">
-    <rect x="48" y="140" width="1184" height="50" rx="4" fill="#0B243E" stroke="#38BDF8" stroke-width="1.4"/>
-    <use data-icon="tabler-outline/broadcast" x="66" y="152" width="26" height="26" fill="#38BDF8"/>
-    <text x="104" y="171" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#38BDF8">kube-apiserver</text>
-    <text x="252" y="171" font-size="15" fill="#E0F2FE">（控制平面唯一对接通道：节点内仅 kubelet 持续通过 HTTPS Watch PodSpec 并上报心跳与状态）</text>
+  <!-- Top kube-apiserver Bar -->
+  <g id="p06-api-top" data-pptx-bounds="52 122 1176 42">
+    <rect x="52" y="124" width="1176" height="38" fill="#0B243C" stroke="#38BDF8" stroke-width="1.6"/>
+    <rect x="52" y="124" width="8" height="38" fill="#38BDF8"/>
+    <text x="76" y="149" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#E0F2FE">kube-apiserver</text>
+    <text x="256" y="149" font-size="16" fill="#7DD3FC">下发已调度至本节点的 PodSpec，接收状态与心跳租约</text>
+    <text x="1212" y="149" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#38BDF8" text-anchor="end">CONTROL PLANE</text>
   </g>
 
-  <!-- Pillar 1: kubelet -->
-  <g id="node-kubelet-bay" data-pptx-bounds="48 214 378 352">
-    <g id="p06-bay-kubelet" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 216 378 348" data-pptx-av-adj="val 8000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.6">
-      <path d="M 48 216 L 398.16 216 L 426 243.84 L 426 564 L 48 564 Z"/>
+  <!-- Conduits from API Server into Node -->
+  <g id="p06-api-conduits" data-pptx-bounds="180 162 986 56">
+    <line x1="210" y1="164" x2="210" y2="212" stroke="#34D399" stroke-width="2.2" marker-start="url(#arr-emerald)" marker-end="url(#arr-emerald)"/>
+    <text x="224" y="191" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#6EE7B7">PodSpec / Status</text>
+
+    <line x1="472" y1="212" x2="472" y2="164" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-cyan)"/>
+    <text x="486" y="191" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#7DD3FC">Lease 心跳 (kube-node-lease)</text>
+
+    <line x1="946" y1="164" x2="946" y2="212" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="5 3" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+    <text x="960" y="191" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#FCD34D">Service / EndpointSlice</text>
+  </g>
+
+  <!-- Outer Worker Node Cutaway Frame -->
+  <g id="p06-node-shell" data-pptx-bounds="52 214 1176 424">
+    <rect x="52" y="214" width="1176" height="424" fill="#10B981" fill-opacity="0.045" stroke="#10B981" stroke-width="1.6"/>
+    <rect x="52" y="214" width="268" height="30" fill="#10B981" fill-opacity="0.22"/>
+    <text x="66" y="235" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#6EE7B7">WORKER NODE · 节点内部截面</text>
+    <text x="1212" y="235" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#8BA3C4" text-anchor="end">LINUX HOST · OS KERNEL</text>
+  </g>
+
+  <!-- Component 1: kubelet (Left column, open accent top rule) -->
+  <g id="p06-kubelet" data-pptx-bounds="78 264 344 352">
+    <line x1="78" y1="268" x2="422" y2="268" stroke="#10B981" stroke-width="2.6"/>
+    <use data-icon="tabler-outline/activity-heartbeat" x="78" y="286" width="28" height="28" fill="#34D399"/>
+    <text x="116" y="306" font-family="Space Grotesk, Noto Sans SC" font-size="21" font-weight="bold" fill="#E8EEF7">kubelet</text>
+    <text x="422" y="306" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#34D399" text-anchor="end">NODE AGENT</text>
+
+    <text x="78" y="346" font-size="16" fill="#CBD5E1">• 监听绑定至本节点的 PodSpec</text>
+    <text x="78" y="378" font-size="16" fill="#CBD5E1">• 驱动运行时拉起并监管容器</text>
+    <text x="78" y="410" font-size="16" fill="#CBD5E1">• 执行探针并上报节点/Pod 状态</text>
+    <text x="78" y="442" font-size="16" fill="#CBD5E1">• 经 Lease 租约向控制面发心跳</text>
+
+    <line x1="78" y1="472" x2="412" y2="472" stroke="#1F3454" stroke-width="1"/>
+    <text x="78" y="500" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#6EE7B7">restartPolicy 重启策略</text>
+    <rect x="78" y="514" width="96" height="30" fill="#0B2D24" stroke="#10B981" stroke-width="1"/>
+    <text x="126" y="534" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#6EE7B7" text-anchor="middle">Always</text>
+    <rect x="184" y="514" width="112" height="30" fill="#1C1909" stroke="#F59E0B" stroke-width="1"/>
+    <text x="240" y="534" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#FCD34D" text-anchor="middle">OnFailure</text>
+    <rect x="306" y="514" width="88" height="30" fill="#1D1220" stroke="#8B5CF6" stroke-width="1"/>
+    <text x="350" y="534" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#C4B5FD" text-anchor="middle">Never</text>
+
+    <text x="78" y="578" font-size="16" fill="#9FB0C8">容器退出时由 kubelet 按策略重启</text>
+    <text x="78" y="602" font-size="16" fill="#7DD3FC">→ 退避 100ms 起，封顶 5min</text>
+  </g>
+
+  <!-- Vertical internal connectors -->
+  <g id="p06-internal-wires" data-pptx-bounds="414 336 426 164">
+    <!-- kubelet -> CRI -->
+    <path d="M416 490H454" fill="none" stroke="#34D399" stroke-width="2.4" marker-end="url(#arr-emerald)"/>
+    <text x="435" y="480" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#6EE7B7" text-anchor="middle">CRI</text>
+    <!-- kubelet -> Pod capsule -->
+    <path d="M416 346H454" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-cyan)"/>
+    <!-- kube-proxy -> Pod capsule (clears text line cleanly!) -->
+    <path d="M838 386H798" fill="none" stroke="#F59E0B" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  </g>
+
+  <!-- Morph Seed 3 (P06 -> P07): Pod Capsule Anatomy Unit -->
+  <g id="pod-capsule" data-pptx-bounds="458 264 338 158">
+    <rect x="458" y="264" width="338" height="158" fill="#0B2336" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="458" y="264" width="338" height="30" fill="#0E3452"/>
+    <use data-icon="tabler-outline/cube" x="470" y="269" width="20" height="20" fill="#38BDF8"/>
+    <text x="498" y="285" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#E0F2FE">POD · 最小可调度单元</text>
+
+    <!-- Two containers inside shared NetNS & Volume -->
+    <g id="pod-c1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="cube" data-pptx-frame="480 308 134 62" fill="#0B3B30" stroke="#34D399" stroke-width="1.5">
+    <path d="M 480 323.5 L 598.5 323.5 L 598.5 370 L 480 370 Z" stroke="none"/>
+    <path d="M 598.5 323.5 L 614 308 L 614 354.5 L 598.5 370 Z" fill="#093027" stroke="none"/>
+    <path d="M 480 323.5 L 495.5 308 L 614 308 L 598.5 323.5 Z" fill="#3C6259" stroke="none"/>
+    <path d="M 480 323.5 L 495.5 308 L 614 308 L 614 354.5 L 598.5 370 L 480 370 Z M 480 323.5 L 598.5 323.5 L 614 308 M 598.5 323.5 L 598.5 370" fill="none"/>
     </g>
-    <use data-icon="tabler-outline/server-2" x="68" y="236" width="30" height="30" fill="#38BDF8"/>
-    <text x="110" y="252" font-family="IBM Plex Mono, Noto Sans SC" font-size="18" font-weight="bold" fill="#38BDF8">01 | kubelet</text>
-    <text x="110" y="274" font-size="14" fill="#94A3B8">节点级常驻代理 · 唯一与 API Server 通信</text>
-    <line x1="68" y1="290" x2="404" y2="290" stroke="#1E3252" stroke-width="1"/>
+    <text x="536" y="346" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#E8EEF7" text-anchor="middle">App Container</text>
 
-    <text x="68" y="318" font-size="15" fill="#CBD5E1"><tspan x="68" dy="0">• Watch 分配至本节点的 PodSpec，指挥</tspan><tspan x="80" dy="22">容器运行时拉起容器并持续回报状态</tspan><tspan x="68" dy="28">• 周期执行存活 / 就绪 / 启动健康探针</tspan></text>
+    <g id="pod-c2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="cube" data-pptx-frame="638 308 134 62" fill="#0B3B30" stroke="#10B981" stroke-width="1.5">
+    <path d="M 638 323.5 L 756.5 323.5 L 756.5 370 L 638 370 Z" stroke="none"/>
+    <path d="M 756.5 323.5 L 772 308 L 772 354.5 L 756.5 370 Z" fill="#093027" stroke="none"/>
+    <path d="M 638 323.5 L 653.5 308 L 772 308 L 756.5 323.5 Z" fill="#3C6259" stroke="none"/>
+    <path d="M 638 323.5 L 653.5 308 L 772 308 L 772 354.5 L 756.5 370 L 638 370 Z M 638 323.5 L 756.5 323.5 L 772 308 M 756.5 323.5 L 756.5 370" fill="none"/>
+    </g>
+    <text x="694" y="346" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#E8EEF7" text-anchor="middle">Sidecar</text>
 
-    <!-- restartPolicy Chips -->
-    <text x="68" y="406" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#38BDF8">RESTART POLICY</text>
-    <rect x="68" y="416" width="96" height="30" rx="3" fill="#101E36" stroke="#38BDF8" stroke-width="1"/>
-    <text x="116" y="436" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#E0F2FE" text-anchor="middle">Always</text>
-    <rect x="174" y="416" width="112" height="30" rx="3" fill="#101E36" stroke="#F59E0B" stroke-width="1"/>
-    <text x="230" y="436" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#FBBF24" text-anchor="middle">OnFailure</text>
-    <rect x="296" y="416" width="96" height="30" rx="3" fill="#101E36" stroke="#64748B" stroke-width="1"/>
-    <text x="344" y="436" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#CBD5E1" text-anchor="middle">Never</text>
-
-    <!-- Lease Heartbeat Box -->
-    <rect x="68" y="468" width="336" height="76" rx="4" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
-    <use data-icon="tabler-outline/heartbeat" x="82" y="492" width="26" height="26" fill="#10B981"/>
-    <text x="118" y="498" font-size="15" font-weight="bold" fill="#34D399">Lease 轻量节点心跳</text>
-    <text x="118" y="522" font-size="13" fill="#CBD5E1"><tspan x="118" dy="0">在 kube-node-lease 命名空间更新</tspan><tspan x="118" dy="18">Lease 对象，低开销汇报节点存活</tspan></text>
+    <rect x="476" y="382" width="302" height="26" fill="#091C2C" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="4 3"/>
+    <text x="627" y="400" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC" text-anchor="middle">共享 Network NS + Storage Volumes</text>
   </g>
 
-  <!-- Pillar 2: Container Runtime (CRI) -->
-  <g id="node-runtime-bay" data-pptx-bounds="450 214 380 352">
-    <g id="p06-bay-runtime" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="450 216 380 348" data-pptx-av-adj="val 8000" fill="#0D172B" stroke="#8B5CF6" stroke-width="1.4">
-      <path d="M 450 216 L 802.16 216 L 830 243.84 L 830 564 L 450 564 Z"/>
-    </g>
-    <use data-icon="tabler-outline/plug-connected" x="470" y="236" width="30" height="30" fill="#A78BFA"/>
-    <text x="512" y="252" font-family="IBM Plex Mono, Noto Sans SC" font-size="18" font-weight="bold" fill="#A78BFA">02 | Container Runtime</text>
-    <text x="512" y="274" font-size="14" fill="#94A3B8">容器运行时 · 经由 CRI 标准契约解耦</text>
-    <line x1="470" y1="290" x2="808" y2="290" stroke="#1E3252" stroke-width="1"/>
+  <!-- Component 2: Container Runtime (Center-Bottom) -->
+  <g id="p06-runtime" data-pptx-bounds="458 446 338 170">
+    <line x1="458" y1="450" x2="796" y2="450" stroke="#38BDF8" stroke-width="2.4"/>
+    <use data-icon="tabler-outline/container" x="458" y="468" width="26" height="26" fill="#38BDF8"/>
+    <text x="494" y="487" font-family="Space Grotesk, Noto Sans SC" font-size="19" font-weight="bold" fill="#E8EEF7">Container Runtime</text>
+    <text x="796" y="487" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC" text-anchor="end">CRI</text>
 
-    <text x="470" y="318" font-size="15" fill="#CBD5E1"><tspan x="470" dy="0">• 负责真正拉取镜像并运行容器进程</tspan><tspan x="470" dy="26">• CRI（Container Runtime Interface）</tspan><tspan x="482" dy="22">统一定义 kubelet 与运行时间的接口</tspan></text>
+    <text x="458" y="522" font-size="16" fill="#CBD5E1">标准接口解耦 kubelet 与运行时：</text>
+    <text x="458" y="554" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#34D399">containerd<tspan fill="#8BA3C4" font-weight="normal"> · </tspan>CRI-O<tspan fill="#8BA3C4" font-weight="normal"> · 任意 CRI</tspan></text>
 
-    <!-- Supported Runtimes -->
-    <text x="470" y="406" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#A78BFA">CRI-CONFORMANT RUNTIMES</text>
-    <rect x="470" y="416" width="164" height="40" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
-    <use data-icon="simple-icons/containerd" x="482" y="425" width="22" height="22" fill="#EDE9FE"/>
-    <text x="514" y="441" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#EDE9FE">containerd</text>
-
-    <rect x="646" y="416" width="162" height="40" rx="4" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.2"/>
-    <use data-icon="tabler-outline/box" x="668" y="425" width="22" height="22" fill="#A78BFA"/>
-    <text x="702" y="441" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#EDE9FE">CRI-O</text>
-
-    <!-- Docker v1.24 Boundary Note -->
-    <rect x="470" y="472" width="338" height="72" rx="4" fill="#1E1829" stroke="#F59E0B" stroke-width="1"/>
-    <use data-icon="simple-icons/docker" x="484" y="494" width="26" height="26" fill="#F59E0B"/>
-    <text x="520" y="498" font-size="14" font-weight="bold" fill="#FBBF24">v1.24 重要演进：移除 Docker 内置支持</text>
-    <text x="520" y="520" font-size="13" fill="#CBD5E1"><tspan x="520" dy="0">kubelet 面向 CRI 标准契约而非特定产品，</tspan><tspan x="520" dy="18">Docker Engine 不再作为内置运行时。</tspan></text>
+    <use data-icon="simple-icons/docker" x="458" y="578" width="22" height="22" fill="#FB7185"/>
+    <text x="488" y="596" font-size="16" fill="#FDA4AF">Docker 内置支持于 v1.24 移除</text>
   </g>
 
-  <!-- Pillar 3: kube-proxy & eBPF -->
-  <g id="node-proxy-bay" data-pptx-bounds="854 214 378 352">
-    <g id="p06-bay-proxy" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="854 216 378 348" data-pptx-av-adj="val 8000" fill="#0D172B" stroke="#10B981" stroke-width="1.4">
-      <path d="M 854 216 L 1204.16 216 L 1232 243.84 L 1232 564 L 854 564 Z"/>
-    </g>
-    <use data-icon="tabler-outline/route" x="874" y="236" width="30" height="30" fill="#10B981"/>
-    <text x="916" y="252" font-family="IBM Plex Mono, Noto Sans SC" font-size="18" font-weight="bold" fill="#34D399">03 | kube-proxy</text>
-    <text x="916" y="274" font-size="14" fill="#94A3B8">可选 · 节点级 Service 虚拟 IP 转发</text>
-    <line x1="874" y1="290" x2="1210" y2="290" stroke="#1E3252" stroke-width="1"/>
+  <!-- Component 3: kube-proxy (Right column, optional dashed amber top rule) -->
+  <g id="p06-proxy" data-pptx-bounds="838 264 362 352">
+    <line x1="838" y1="268" x2="1200" y2="268" stroke="#F59E0B" stroke-width="2.4" stroke-dasharray="6 3"/>
+    <use data-icon="tabler-outline/plug-connected" x="838" y="286" width="26" height="26" fill="#FCD34D"/>
+    <text x="874" y="306" font-family="Space Grotesk, Noto Sans SC" font-size="21" font-weight="bold" fill="#FDE68A">kube-proxy</text>
+    <text x="1200" y="306" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#FCD34D" text-anchor="end">OPTIONAL</text>
 
-    <!-- Backends List -->
-    <text x="874" y="314" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#34D399">DATA-PLANE BACKENDS</text>
-    <g font-size="14">
-      <rect x="874" y="324" width="336" height="30" rx="3" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
-      <text x="886" y="344" font-family="IBM Plex Mono, Noto Sans SC" font-weight="bold" fill="#38BDF8">iptables</text>
-      <text x="984" y="344" fill="#CBD5E1">默认 · netfilter 规则，低 CPU</text>
+    <text x="838" y="346" font-size="16" fill="#CBD5E1">维护节点转发规则：Service VIP → Pod IP</text>
+    <text x="838" y="382" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" font-weight="bold" fill="#8BA3C4">BACKENDS 实现后端</text>
 
-      <rect x="874" y="360" width="336" height="30" rx="3" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
-      <text x="886" y="380" font-family="IBM Plex Mono, Noto Sans SC" font-weight="bold" fill="#34D399">IPVS</text>
-      <text x="984" y="380" fill="#CBD5E1">内核 L4 均衡，适合海量 Service</text>
+    <text x="838" y="414" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#38BDF8">iptables</text>
+    <text x="942" y="414" font-size="16" fill="#CBD5E1">默认 · netfilter 开销低</text>
 
-      <rect x="874" y="396" width="336" height="30" rx="3" fill="#101E36" stroke="#1E3252" stroke-width="1"/>
-      <text x="886" y="416" font-family="IBM Plex Mono, Noto Sans SC" font-weight="bold" fill="#A78BFA">nftables</text>
-      <text x="984" y="416" fill="#CBD5E1">现代 netfilter 新一代框架</text>
+    <text x="838" y="446" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#34D399">IPVS</text>
+    <text x="942" y="446" font-size="16" fill="#CBD5E1">内核 L4 · 大规模优</text>
 
-      <rect x="874" y="432" width="336" height="28" rx="3" fill="#1E1824" stroke="#475569" stroke-width="0.9" stroke-dasharray="3,2"/>
-      <text x="886" y="451" font-family="IBM Plex Mono, Noto Sans SC" fill="#94A3B8" text-decoration="line-through">userspace</text>
-      <text x="984" y="451" font-size="13" fill="#94A3B8">旧版用户态转发（性能慢，已废弃）</text>
-    </g>
+    <text x="838" y="478" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#C4B5FD">nftables</text>
+    <text x="942" y="478" font-size="16" fill="#CBD5E1">新集群现代框架</text>
 
-    <!-- eBPF Replacement Callout -->
-    <rect x="874" y="472" width="336" height="72" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
-    <use data-icon="simple-icons/cilium" x="888" y="494" width="26" height="26" fill="#34D399"/>
-    <text x="924" y="498" font-size="14" font-weight="bold" fill="#D1FAE5">eBPF CNI 可完全替代 kube-proxy</text>
-    <text x="924" y="520" font-size="13" fill="#A7F3D0"><tspan x="924" dy="0">Cilium / Calico-eBPF 直接在内核挂载</tspan><tspan x="924" dy="18">eBPF 数据面完成 Service 路由转发。</tspan></text>
+    <text x="838" y="510" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" fill="#FB7185">userspace</text>
+    <text x="942" y="510" font-size="16" fill="#9FB0C8">旧版 · 慢 · 已弃用</text>
+
+    <line x1="838" y1="538" x2="1200" y2="538" stroke="#1F3454" stroke-width="1"/>
+    <use data-icon="simple-icons/cilium" x="838" y="558" width="24" height="24" fill="#38BDF8"/>
+    <text x="872" y="576" font-size="16" font-weight="bold" fill="#E8EEF7">可完全替换</text>
+    <text x="872" y="602" font-size="16" fill="#9FB0C8">Cilium / Calico-eBPF 等 CNI</text>
   </g>
 
-  <!-- Bottom Pod Sandbox Execution Strip -->
-  <g id="node-pod-strip" data-pptx-bounds="48 580 1184 94">
-    <g id="p06-pod-floor" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="48 582 1184 90" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 14000" fill="#101E36" stroke="#1E3252" stroke-width="1.4">
-      <path d="M 48 582 L 1219.4 582 L 1232 594.6 L 1232 672 L 1232 672 L 60.6 672 L 48 659.4 L 48 582 Z"/>
-    </g>
-    <text x="72" y="612" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8">LOCAL POD SANDBOX LAYER</text>
-    <text x="72" y="646" font-size="15" fill="#CBD5E1">共享网络命名空间与存储卷的应用容器在此运行</text>
-
-    <!-- 3 Running Pod Boxes -->
-    <rect x="468" y="598" width="236" height="58" rx="4" fill="#070D1A" stroke="#10B981" stroke-width="1.2"/>
-    <use data-icon="tabler-outline/packages" x="480" y="614" width="24" height="24" fill="#10B981"/>
-    <text x="514" y="622" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#34D399">Pod-A (Multi-Container)</text>
-    <text x="514" y="642" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#94A3B8">app + sidecar | netns</text>
-
-    <rect x="722" y="598" width="236" height="58" rx="4" fill="#070D1A" stroke="#38BDF8" stroke-width="1.2"/>
-    <use data-icon="tabler-outline/box" x="734" y="614" width="24" height="24" fill="#38BDF8"/>
-    <text x="768" y="622" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#E0F2FE">Pod-B (Web Replica)</text>
-    <text x="768" y="642" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#94A3B8">nginx | Service Endpoint</text>
-
-    <rect x="976" y="598" width="236" height="58" rx="4" fill="#070D1A" stroke="#8B5CF6" stroke-width="1.2"/>
-    <use data-icon="tabler-outline/activity" x="988" y="614" width="24" height="24" fill="#A78BFA"/>
-    <text x="1022" y="622" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#EDE9FE">Pod-C (Daemon Agent)</text>
-    <text x="1022" y="642" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#94A3B8">fluent-bit / node-exporter</text>
-  </g>
+  <!-- Shared DWG Title Block -->
+  <line id="footer-rule" data-pptx-role="decoration" x1="24" y1="656" x2="1256" y2="656" stroke="#1F3454" stroke-width="1"/>
+  <text id="footer-src" data-pptx-role="footer" x="44" y="683" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#7E95B5">SOURCE · kubernetes.io / Node Components (2026-05)</text>
+  <rect id="dwg-bg" data-pptx-role="decoration" x="936" y="656" width="320" height="44" fill="#091324" fill-opacity="0.82"/>
+  <line id="dwg-sep1" data-pptx-role="decoration" x1="936" y1="656" x2="936" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <line id="dwg-sep2" data-pptx-role="decoration" x1="1144" y1="656" x2="1144" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <text id="dwg-proj" data-pptx-role="footer" x="950" y="675" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8">K8S ARCH BLUEPRINT</text>
+  <text id="dwg-meta" data-pptx-role="footer" x="950" y="693" font-family="IBM Plex Mono, Noto Sans SC" font-size="10.5" fill="#8BA3C4">WORKER NODE · NTS</text>
+  <text id="dwg-num" data-pptx-role="page-number" x="1200" y="676" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">DWG-06</text>
+  <text id="dwg-idx" data-pptx-role="page-number" x="1200" y="694" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8" text-anchor="middle">06 / 13</text>
 </svg>

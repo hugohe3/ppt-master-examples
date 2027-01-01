@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#101E38"/>
+      <stop offset="60%" stop-color="#091223"/>
+      <stop offset="100%" stop-color="#060B15"/>
+    </radialGradient>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-glow)"/>
+  <g id="bp-grid" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680">
+    <path d="M160 20V700 M320 20V700 M480 20V700 M640 20V700 M800 20V700 M960 20V700 M1120 20V700 M24 160H1256 M24 320H1256 M24 480H1256 M24 640H1256" stroke="#26436E" stroke-width="1" stroke-opacity="0.20"/>
+    <path d="M80 20V700 M240 20V700 M400 20V700 M560 20V700 M720 20V700 M880 20V700 M1040 20V700 M1200 20V700 M24 80H1256 M24 240H1256 M24 400H1256 M24 560H1256" stroke="#1E3557" stroke-width="0.6" stroke-opacity="0.12"/>
+  </g>
+  <rect id="draft-frame" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#1F3454" stroke-width="1"/>
+  <g id="corner-marks" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.72">
+    <path d="M24 40V20H44 M1236 20H1256V40 M24 680V700H44 M1236 700H1256V680"/>
+  </g>
+
+  <!-- Header -->
+  <g id="p10-header" data-pptx-bounds="52 36 1176 68">
+    <text x="52" y="53" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#F59E0B" letter-spacing="1.4">ACT IV · HIGH AVAILABILITY // 高可用拓扑与仲裁</text>
+    <text x="52" y="89" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#E8EEF7">HA 拓扑对比：堆叠式 etcd 与外部独立 etcd</text>
+    <line x1="52" y1="103" x2="124" y2="103" stroke="#F59E0B" stroke-width="2.2"/>
+    <line x1="124" y1="103" x2="1228" y2="103" stroke="#1F3454" stroke-width="1"/>
+  </g>
+
+  <!-- Top Left: Stacked etcd Topology -->
+  <g id="p10-stacked" data-pptx-bounds="52 120 568 230">
+    <line x1="52" y1="124" x2="620" y2="124" stroke="#8B5CF6" stroke-width="2.4"/>
+    <text x="52" y="150" font-family="Space Grotesk, Noto Sans SC" font-size="19" font-weight="bold" fill="#DDD6FE">堆叠式拓扑 (Stacked etcd)</text>
+    <text x="620" y="150" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#C4B5FD" text-anchor="end">架构更简 · 硬件更省</text>
+
+    <!-- 3 AZ co-located nodes -->
+    <rect x="52" y="166" width="174" height="120" fill="#181534" fill-opacity="0.72" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="139" y="186" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#9FB0C8" text-anchor="middle">AZ-A · Host 1</text>
+    <rect x="68" y="198" width="142" height="32" fill="#0B243C" stroke="#38BDF8" stroke-width="1"/>
+    <text x="139" y="219" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">CP / API</text>
+    <rect x="68" y="238" width="142" height="32" fill="#2A115A" stroke="#A78BFA" stroke-width="1"/>
+    <text x="139" y="259" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#DDD6FE" text-anchor="middle">etcd #1</text>
+
+    <rect x="249" y="166" width="174" height="120" fill="#181534" fill-opacity="0.72" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="336" y="186" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#9FB0C8" text-anchor="middle">AZ-B · Host 2</text>
+    <rect x="265" y="198" width="142" height="32" fill="#0B243C" stroke="#38BDF8" stroke-width="1"/>
+    <text x="336" y="219" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">CP / API</text>
+    <rect x="265" y="238" width="142" height="32" fill="#2A115A" stroke="#A78BFA" stroke-width="1"/>
+    <text x="336" y="259" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#DDD6FE" text-anchor="middle">etcd #2</text>
+
+    <rect x="446" y="166" width="174" height="120" fill="#181534" fill-opacity="0.72" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="533" y="186" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#9FB0C8" text-anchor="middle">AZ-C · Host 3</text>
+    <rect x="462" y="198" width="142" height="32" fill="#0B243C" stroke="#38BDF8" stroke-width="1"/>
+    <text x="533" y="219" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">CP / API</text>
+    <rect x="462" y="238" width="142" height="32" fill="#2A115A" stroke="#A78BFA" stroke-width="1"/>
+    <text x="533" y="259" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#DDD6FE" text-anchor="middle">etcd #3</text>
+
+    <line x1="210" y1="254" x2="265" y2="254" stroke="#A78BFA" stroke-width="1.6"/>
+    <line x1="407" y1="254" x2="462" y2="254" stroke="#A78BFA" stroke-width="1.6"/>
+
+    <text x="52" y="316" font-size="16" fill="#CBD5E1">控制平面主机同机部署 etcd 副本（至少 3 台）</text>
+    <text x="52" y="342" font-size="16" fill="#FCD34D">风险：单机宕机同损 CP 与 etcd</text>
+  </g>
+
+  <!-- Top Right: External etcd Topology -->
+  <g id="p10-external" data-pptx-bounds="660 120 568 230">
+    <line x1="660" y1="124" x2="1228" y2="124" stroke="#10B981" stroke-width="2.4"/>
+    <text x="660" y="150" font-family="Space Grotesk, Noto Sans SC" font-size="19" font-weight="bold" fill="#6EE7B7">外部独立拓扑 (External etcd)</text>
+    <text x="1228" y="150" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#34D399" text-anchor="end">故障隔离强 · 硬件更多</text>
+
+    <!-- Upper row: 3 CP Hosts -->
+    <rect x="660" y="166" width="174" height="50" fill="#0B243C" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="747" y="196" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">CP-1 · AZ-A</text>
+
+    <rect x="857" y="166" width="174" height="50" fill="#0B243C" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="944" y="196" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">CP-2 · AZ-B</text>
+
+    <rect x="1054" y="166" width="174" height="50" fill="#0B243C" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="1141" y="196" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">CP-3 · AZ-C</text>
+
+    <!-- Decoupled link -->
+    <line x1="747" y1="216" x2="747" y2="238" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <line x1="944" y1="216" x2="944" y2="238" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <line x1="1141" y1="216" x2="1141" y2="238" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+    <!-- Lower row: 3 Dedicated etcd Hosts -->
+    <g id="ext-etcd-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="680 238 134 48" fill="#0B2D24" stroke="#34D399" stroke-width="1.4">
+    <path d="M 680 244 A 67 6 0 0 0 814 244 L 814 280 A 67 6 0 0 1 680 280 Z" stroke="none"/>
+    <path d="M 680 244 A 67 6 0 0 1 814 244 A 67 6 0 0 1 680 244 Z" fill="#6D817C" stroke="none"/>
+    <path d="M 814 244 A 67 6 0 0 1 680 244 A 67 6 0 0 1 814 244 L 814 280 A 67 6 0 0 1 680 280 L 680 244" fill="none"/>
+    </g>
+    <text x="747" y="272" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#A7F3D0" text-anchor="middle">etcd #1</text>
+
+    <g id="ext-etcd-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="877 238 134 48" fill="#0B2D24" stroke="#34D399" stroke-width="1.4">
+    <path d="M 877 244 A 67 6 0 0 0 1011 244 L 1011 280 A 67 6 0 0 1 877 280 Z" stroke="none"/>
+    <path d="M 877 244 A 67 6 0 0 1 1011 244 A 67 6 0 0 1 877 244 Z" fill="#6D817C" stroke="none"/>
+    <path d="M 1011 244 A 67 6 0 0 1 877 244 A 67 6 0 0 1 1011 244 L 1011 280 A 67 6 0 0 1 877 280 L 877 244" fill="none"/>
+    </g>
+    <text x="944" y="272" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#A7F3D0" text-anchor="middle">etcd #2</text>
+
+    <g id="ext-etcd-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="1074 238 134 48" fill="#0B2D24" stroke="#34D399" stroke-width="1.4">
+    <path d="M 1074 244 A 67 6 0 0 0 1208 244 L 1208 280 A 67 6 0 0 1 1074 280 Z" stroke="none"/>
+    <path d="M 1074 244 A 67 6 0 0 1 1208 244 A 67 6 0 0 1 1074 244 Z" fill="#6D817C" stroke="none"/>
+    <path d="M 1208 244 A 67 6 0 0 1 1074 244 A 67 6 0 0 1 1208 244 L 1208 280 A 67 6 0 0 1 1074 280 L 1074 244" fill="none"/>
+    </g>
+    <text x="1141" y="272" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#A7F3D0" text-anchor="middle">etcd #3</text>
+
+    <text x="660" y="316" font-size="16" fill="#CBD5E1">etcd 独立部署在专用主机集群，故障域完全解耦</text>
+    <text x="660" y="342" font-size="16" fill="#6EE7B7">优势：单 CP 故障不波及 etcd</text>
+  </g>
+
+  <!-- Chart Section Label -->
+  <g id="p10-chart-head" data-pptx-bounds="52 358 760 24">
+    <text x="52" y="376" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8">RAFT QUORUM · etcd 成员数 vs 多数派与容错上限（⌊N/2⌋+1 法则）</text>
+  </g>
+
+  <!-- Native Editable PowerPoint Chart #1: etcd Raft Quorum vs Fault Tolerance -->
+  <g id="p10-etcd-quorum-chart" data-pptx-replace-with="chart" data-pptx-bounds="52 384 760 254" data-pptx-fallback-sha256="98950a068a6334d3d719bdcf6c306e5fe7cf85343bfd4a30f4447c0e2ad09af8">
+    <metadata type="application/json">
+      {
+        "x": 52, "y": 384, "width": 760, "height": 254,
+        "name": "p10-etcd-quorum-chart",
+        "type": "column",
+        "grouping": "clustered",
+        "gap_width": 90,
+        "overlap": -12,
+        "plot_area": {"x": 108, "y": 428, "width": 682, "height": 168},
+        "categories": ["1 成员", "2 成员", "3 成员*", "4 成员", "5 成员*", "6 成员", "7 成员"],
+        "series": [
+          {"name": "Quorum 最低存活数", "values": [1, 2, 2, 3, 3, 4, 4]},
+          {"name": "容忍故障节点数", "values": [0, 0, 1, 1, 2, 2, 3]}
+        ],
+        "data_labels": {
+          "show_value": true,
+          "position": "outside_end",
+          "number_format": "0",
+          "font_size": 12,
+          "color": "#E8EEF7"
+        },
+        "show_legend": true,
+        "legend_position": "top",
+        "legend_font_size": 12.5,
+        "axes": {
+          "category": {
+            "kind": "text",
+            "visible": true,
+            "label_position": "next_to",
+            "font_size": 12.5,
+            "color": "#CBD5E1"
+          },
+          "value": {
+            "kind": "value",
+            "visible": true,
+            "minimum": 0,
+            "maximum": 5,
+            "major_unit": 1,
+            "major_gridlines": true,
+            "number_format": "0",
+            "font_size": 12,
+            "color": "#9FB0C8"
+          }
+        },
+        "style": {
+          "font_family": "Inter, Noto Sans SC",
+          "colors": ["#8B5CF6", "#10B981"],
+          "chart_area_fill": "#091426",
+          "plot_area_fill": "#091426",
+          "text_color": "#CBD5E1",
+          "axis_color": "#3B5274",
+          "grid_color": "#1E3150"
+        }
+      }
+    </metadata>
+    <!-- Matching Visible SVG Fallback -->
+    <rect x="52" y="384" width="760" height="254" fill="#091426" stroke="#1F3454" stroke-width="1"/>
+    <!-- Legend (top) -->
+    <rect x="274" y="399" width="12" height="12" fill="#8B5CF6"/>
+    <text x="292" y="410" font-size="12.5" fill="#CBD5E1">Quorum 最低存活数</text>
+    <rect x="442" y="399" width="12" height="12" fill="#10B981"/>
+    <text x="460" y="410" font-size="12.5" fill="#CBD5E1">容忍故障节点数</text>
+
+    <!-- Gridlines (0..5 over y=596..428, step=33.6) -->
+    <line id="p10-grid-1" x1="108" y1="562.4" x2="790" y2="562.4" stroke="#1E3150" stroke-width="1"/>
+    <line id="p10-grid-2" x1="108" y1="528.8" x2="790" y2="528.8" stroke="#1E3150" stroke-width="1"/>
+    <line id="p10-grid-3" x1="108" y1="495.2" x2="790" y2="495.2" stroke="#1E3150" stroke-width="1"/>
+    <line id="p10-grid-4" x1="108" y1="461.6" x2="790" y2="461.6" stroke="#1E3150" stroke-width="1"/>
+    <line id="p10-grid-5" x1="108" y1="428" x2="790" y2="428" stroke="#1E3150" stroke-width="1"/>
+
+    <!-- Axes -->
+    <line id="p10-axis-y" x1="108" y1="428" x2="108" y2="596" stroke="#3B5274" stroke-width="1"/>
+    <line id="p10-axis-x" x1="108" y1="596" x2="790" y2="596" stroke="#3B5274" stroke-width="1"/>
+
+    <!-- Y Ticks -->
+    <text x="98" y="600" font-size="12" fill="#9FB0C8" text-anchor="end">0</text>
+    <text x="98" y="566.4" font-size="12" fill="#9FB0C8" text-anchor="end">1</text>
+    <text x="98" y="532.8" font-size="12" fill="#9FB0C8" text-anchor="end">2</text>
+    <text x="98" y="499.2" font-size="12" fill="#9FB0C8" text-anchor="end">3</text>
+    <text x="98" y="465.6" font-size="12" fill="#9FB0C8" text-anchor="end">4</text>
+    <text x="98" y="432" font-size="12" fill="#9FB0C8" text-anchor="end">5</text>
+
+    <!-- Bars (slot=97.43, bar=32.26, gap=3.87) -->
+    <!-- Cat 0: cx=156.7 (1, 0) -->
+    <rect x="122.5" y="562.4" width="32.3" height="33.6" fill="#8B5CF6"/>
+    <text x="138.6" y="556" font-size="12" fill="#E8EEF7" text-anchor="middle">1</text>
+    <rect x="158.6" y="596" width="32.3" height="0" fill="#10B981"/>
+    <text x="174.8" y="590" font-size="12" fill="#E8EEF7" text-anchor="middle">0</text>
+    <text x="156.7" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">1 成员</text>
+
+    <!-- Cat 1: cx=254.1 (2, 0) -->
+    <rect x="219.9" y="528.8" width="32.3" height="67.2" fill="#8B5CF6"/>
+    <text x="236.1" y="522" font-size="12" fill="#E8EEF7" text-anchor="middle">2</text>
+    <rect x="256.1" y="596" width="32.3" height="0" fill="#10B981"/>
+    <text x="272.2" y="590" font-size="12" fill="#E8EEF7" text-anchor="middle">0</text>
+    <text x="254.1" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">2 成员</text>
+
+    <!-- Cat 2: cx=351.6 (2, 1) -->
+    <rect x="317.4" y="528.8" width="32.3" height="67.2" fill="#8B5CF6"/>
+    <text x="333.5" y="522" font-size="12" fill="#E8EEF7" text-anchor="middle">2</text>
+    <rect x="353.5" y="562.4" width="32.3" height="33.6" fill="#10B981"/>
+    <text x="369.6" y="556" font-size="12" fill="#E8EEF7" text-anchor="middle">1</text>
+    <text x="351.6" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">3 成员*</text>
+
+    <!-- Cat 3: cx=449.0 (3, 1) -->
+    <rect x="414.8" y="495.2" width="32.3" height="100.8" fill="#8B5CF6"/>
+    <text x="430.9" y="489" font-size="12" fill="#E8EEF7" text-anchor="middle">3</text>
+    <rect x="450.9" y="562.4" width="32.3" height="33.6" fill="#10B981"/>
+    <text x="467.1" y="556" font-size="12" fill="#E8EEF7" text-anchor="middle">1</text>
+    <text x="449.0" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">4 成员</text>
+
+    <!-- Cat 4: cx=546.4 (3, 2) -->
+    <rect x="512.2" y="495.2" width="32.3" height="100.8" fill="#8B5CF6"/>
+    <text x="528.4" y="489" font-size="12" fill="#E8EEF7" text-anchor="middle">3</text>
+    <rect x="548.4" y="528.8" width="32.3" height="67.2" fill="#10B981"/>
+    <text x="564.5" y="522" font-size="12" fill="#E8EEF7" text-anchor="middle">2</text>
+    <text x="546.4" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">5 成员*</text>
+
+    <!-- Cat 5: cx=643.9 (4, 2) -->
+    <rect x="609.7" y="461.6" width="32.3" height="134.4" fill="#8B5CF6"/>
+    <text x="625.8" y="455" font-size="12" fill="#E8EEF7" text-anchor="middle">4</text>
+    <rect x="645.8" y="528.8" width="32.3" height="67.2" fill="#10B981"/>
+    <text x="661.9" y="522" font-size="12" fill="#E8EEF7" text-anchor="middle">2</text>
+    <text x="643.9" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">6 成员</text>
+
+    <!-- Cat 6: cx=741.3 (4, 3) -->
+    <rect x="707.1" y="461.6" width="32.3" height="134.4" fill="#8B5CF6"/>
+    <text x="723.2" y="455" font-size="12" fill="#E8EEF7" text-anchor="middle">4</text>
+    <rect x="743.2" y="495.2" width="32.3" height="100.8" fill="#10B981"/>
+    <text x="759.4" y="489" font-size="12" fill="#E8EEF7" text-anchor="middle">3</text>
+    <text x="741.3" y="618" font-size="12.5" fill="#CBD5E1" text-anchor="middle">7 成员</text>
+  </g>
+
+  <!-- Right Bottom: Open HA Design Takeaways -->
+  <g id="p10-ha-takeaways" data-pptx-bounds="840 384 388 254">
+    <line x1="840" y1="392" x2="840" y2="630" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="860" y="408" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#FCD34D">WHY ODD NUMBERS · 奇数法则</text>
+
+    <text x="860" y="446" font-size="16" font-weight="bold" fill="#E8EEF7">偶数成员零容错收益</text>
+    <text x="860" y="474" font-size="16" fill="#CBD5E1">4 节点与 3 节点同样仅容忍 1 台<tspan x="860" dy="25">故障，却增加额外投票与硬件开销。</tspan></text>
+
+    <line x1="860" y1="522" x2="1220" y2="522" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="860" y="550" font-size="16" font-weight="bold" fill="#6EE7B7">生产标准配置（*）</text>
+    <text x="860" y="578" font-size="16" fill="#CBD5E1">• 3 成员（容错 1）/ 5 成员（容错 2）</text>
+    <text x="860" y="606" font-size="16" fill="#CBD5E1">• 跨可用区（AZ）容灾部署</text>
+    <text x="860" y="632" font-size="16" fill="#9FB0C8">控制面与工作节点分散多可用区</text>
+  </g>
+
+  <!-- Shared DWG Title Block -->
+  <line id="footer-rule" data-pptx-role="decoration" x1="24" y1="656" x2="1256" y2="656" stroke="#1F3454" stroke-width="1"/>
+  <text id="footer-src" data-pptx-role="footer" x="44" y="683" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#7E95B5">SOURCE · kubernetes.io / HA Topologies &amp; Raft Consensus (2026-05)</text>
+  <rect id="dwg-bg" data-pptx-role="decoration" x="936" y="656" width="320" height="44" fill="#091324" fill-opacity="0.82"/>
+  <line id="dwg-sep1" data-pptx-role="decoration" x1="936" y1="656" x2="936" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <line id="dwg-sep2" data-pptx-role="decoration" x1="1144" y1="656" x2="1144" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <text id="dwg-proj" data-pptx-role="footer" x="950" y="675" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8">K8S ARCH BLUEPRINT</text>
+  <text id="dwg-meta" data-pptx-role="footer" x="950" y="693" font-family="IBM Plex Mono, Noto Sans SC" font-size="10.5" fill="#8BA3C4">HA TOPOLOGY · NTS</text>
+  <text id="dwg-num" data-pptx-role="page-number" x="1200" y="676" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">DWG-10</text>
+  <text id="dwg-idx" data-pptx-role="page-number" x="1200" y="694" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8" text-anchor="middle">10 / 13</text>
+</svg>

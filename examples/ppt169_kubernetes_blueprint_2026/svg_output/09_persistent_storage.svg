@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <defs>
+    <radialGradient id="bg-glow" cx="30%" cy="54%" r="68%">
+      <stop offset="0%" stop-color="#0E2034"/>
+      <stop offset="58%" stop-color="#091223"/>
+      <stop offset="100%" stop-color="#060B15"/>
+    </radialGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-glow)"/>
+  <g id="bp-grid" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680">
+    <path d="M160 20V700 M320 20V700 M480 20V700 M640 20V700 M800 20V700 M960 20V700 M1120 20V700 M24 160H1256 M24 320H1256 M24 480H1256 M24 640H1256" stroke="#26436E" stroke-width="1" stroke-opacity="0.20"/>
+    <path d="M80 20V700 M240 20V700 M400 20V700 M560 20V700 M720 20V700 M880 20V700 M1040 20V700 M1200 20V700 M24 80H1256 M24 240H1256 M24 400H1256 M24 560H1256" stroke="#1E3557" stroke-width="0.6" stroke-opacity="0.12"/>
+  </g>
+  <rect id="draft-frame" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#1F3454" stroke-width="1"/>
+  <g id="corner-marks" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.72">
+    <path d="M24 40V20H44 M1236 20H1256V40 M24 680V700H44 M1236 700H1256V680"/>
+  </g>
+
+  <!-- Header -->
+  <g id="p09-header" data-pptx-bounds="52 36 1176 68">
+    <text x="52" y="53" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#10B981" letter-spacing="1.4">ACT III · PERSISTENT STORAGE // 持久化存储与 CSI</text>
+    <text x="52" y="89" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#E8EEF7">持久化存储三元模型：PV / PVC / StorageClass 与 CSI</text>
+    <line x1="52" y1="103" x2="124" y2="103" stroke="#10B981" stroke-width="2.2"/>
+    <line x1="124" y1="103" x2="1228" y2="103" stroke="#1F3454" stroke-width="1"/>
+  </g>
+
+  <!-- Left 45%: Vertical Exploded Storage Binding Stack -->
+  <g id="p09-stack-head" data-pptx-bounds="52 122 526 26">
+    <text x="52" y="140" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#6EE7B7">BINDING STACK · 解耦应用与底层存储后端</text>
+  </g>
+
+  <g id="p09-storage-stack" data-pptx-bounds="52 156 526 404">
+    <!-- Layer 1: Pod -->
+    <g id="st-pod" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="52 158 518 62" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#0B2336" stroke="#38BDF8" stroke-width="1.6">
+    <path d="M 59.44 158 L 562.56 158 L 570 165.44 L 570 220 L 570 220 L 52 220 L 52 220 L 52 165.44 Z"/>
+    </g>
+    <use data-icon="tabler-outline/cube" x="72" y="176" width="26" height="26" fill="#38BDF8"/>
+    <text x="112" y="186" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#E0F2FE">Pod 工作负载</text>
+    <text x="112" y="208" font-size="16" fill="#9FB0C8">模式：Filesystem 或 Block</text>
+    <text x="550" y="194" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC" text-anchor="end">CONSUMER</text>
+
+    <line x1="311" y1="222" x2="311" y2="246" stroke="#38BDF8" stroke-width="2" marker-end="url(#arr-cyan)"/>
+    <text x="326" y="239" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC">挂载声明</text>
+
+    <!-- Layer 2: PVC -->
+    <g id="st-pvc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="52 248 518 62" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#181534" stroke="#8B5CF6" stroke-width="1.6">
+    <path d="M 59.44 248 L 562.56 248 L 570 255.44 L 570 310 L 570 310 L 52 310 L 52 310 L 52 255.44 Z"/>
+    </g>
+    <use data-icon="tabler-outline/file-text" x="72" y="266" width="26" height="26" fill="#C4B5FD"/>
+    <text x="112" y="276" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#DDD6FE">PersistentVolumeClaim (PVC)</text>
+    <text x="112" y="298" font-size="16" fill="#9FB0C8">Namespace 级 · Pod 存储请求</text>
+    <text x="550" y="284" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#C4B5FD" text-anchor="end">NAMESPACED</text>
+
+    <line x1="311" y1="312" x2="311" y2="336" stroke="#34D399" stroke-width="2" marker-start="url(#arr-emerald)" marker-end="url(#arr-emerald)"/>
+    <text x="326" y="329" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#6EE7B7">1:1 绑定</text>
+
+    <!-- Layer 3: PV -->
+    <g id="st-pv" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="52 338 518 62" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#0B2D24" stroke="#10B981" stroke-width="1.6">
+    <path d="M 59.44 338 L 562.56 338 L 570 345.44 L 570 400 L 570 400 L 52 400 L 52 400 L 52 345.44 Z"/>
+    </g>
+    <use data-icon="tabler-outline/disc" x="72" y="356" width="26" height="26" fill="#34D399"/>
+    <text x="112" y="366" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#A7F3D0">PersistentVolume (PV)</text>
+    <text x="112" y="388" font-size="16" fill="#9FB0C8">Cluster 级 · 已供给持久化卷</text>
+    <text x="550" y="374" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#34D399" text-anchor="end">CLUSTER</text>
+
+    <line x1="311" y1="402" x2="311" y2="426" stroke="#34D399" stroke-width="2" marker-start="url(#arr-emerald)"/>
+    <text x="326" y="419" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#6EE7B7">动态创建</text>
+
+    <!-- Layer 4: StorageClass -->
+    <g id="st-sc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="52 428 518 54" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#261D08" stroke="#F59E0B" stroke-width="1.5">
+    <path d="M 58.48 428 L 563.52 428 L 570 434.48 L 570 482 L 570 482 L 52 482 L 52 482 L 52 434.48 Z"/>
+    </g>
+    <use data-icon="tabler-outline/settings" x="72" y="443" width="24" height="24" fill="#FCD34D"/>
+    <text x="110" y="458" font-family="Space Grotesk, Noto Sans SC" font-size="17" font-weight="bold" fill="#FDE68A">StorageClass</text>
+    <text x="234" y="458" font-size="16" fill="#CBD5E1">动态供给配方</text>
+    <text x="550" y="458" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#FCD34D" text-anchor="end">RECIPE</text>
+
+    <!-- Layer 5: CSI Driver + Storage Backends -->
+    <line x1="311" y1="484" x2="311" y2="504" stroke="#38BDF8" stroke-width="1.8" marker-end="url(#arr-cyan)"/>
+    <rect x="52" y="504" width="518" height="52" fill="#0A1B30" stroke="#38BDF8" stroke-width="1.4" stroke-dasharray="5 3"/>
+    <use data-icon="tabler-outline/plug" x="72" y="518" width="24" height="24" fill="#38BDF8"/>
+    <text x="108" y="535" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE">CSI<tspan font-family="Inter, Noto Sans SC" font-weight="normal" fill="#9FB0C8">  → 云块存储 · NFS · Ceph</tspan></text>
+  </g>
+
+  <!-- Bottom Left Note: CSI & In-Tree Deprecation -->
+  <g id="p09-csi-note" data-pptx-bounds="52 574 526 66">
+    <line x1="52" y1="580" x2="52" y2="634" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="68" y="600" font-size="16" font-weight="bold" fill="#FDE68A">现代标准：CSI 容器存储接口</text>
+    <text x="68" y="628" font-size="16" fill="#9FB0C8">旧版内置 (in-tree) 存储插件已弃用</text>
+  </g>
+
+  <line id="p09-v-div" data-pptx-role="decoration" x1="598" y1="126" x2="598" y2="636" stroke="#1F3454" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right 49%: Native Semantic Table #3 (Access Modes) -->
+  <g id="p09-table-head" data-pptx-bounds="622 122 606 28">
+    <text x="622" y="140" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8">ACCESS MODES · 四种访问模式矩阵</text>
+  </g>
+
+  <g id="p09-storage-access-table" data-pptx-replace-with="table" data-pptx-bounds="622 156 606 258" data-pptx-fallback-sha256="98c2eb19d66b1b6b972a14e54194619a04cb40d288139f82d664cb5b411bed59">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "p09-storage-access-table",
+        "x": 622, "y": 156, "width": 606, "height": 258,
+        "column_widths": [210, 126, 270],
+        "row_heights": [46, 53, 53, 53, 53],
+        "defaults": {
+          "cell": {
+            "borders": {
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "top": {"style": "solid", "color": "#1F3454", "width": 1},
+              "bottom": {"style": "solid", "color": "#1F3454", "width": 1}
+            }
+          }
+        },
+        "style": {
+          "header_fill": "#132642",
+          "header_text": "#E0F2FE",
+          "body_fill": "#091426",
+          "body_text": "#CBD5E1",
+          "band_fill": "#0D1B31",
+          "band_row": true,
+          "font_family": "Inter, Noto Sans SC",
+          "header_font_size": 14,
+          "font_size": 15,
+          "padding": {"top": 6, "right": 10, "bottom": 6, "left": 10},
+          "valign": "middle"
+        },
+        "columns": [
+          {"text": "访问模式", "align": "l", "bold": true},
+          {"text": "缩写", "align": "ctr", "bold": true},
+          {"text": "挂载语义与约束", "align": "l", "bold": true}
+        ],
+        "rows": [
+          [
+            {"paragraphs": [{"runs": [{"text": "ReadWriteOnce", "bold": true, "color": "#6EE7B7", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"align": "ctr", "paragraphs": [{"align": "ctr", "runs": [{"text": "RWO", "bold": true, "color": "#34D399", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"text": "单节点读写挂载"}
+          ],
+          [
+            {"paragraphs": [{"runs": [{"text": "ReadOnlyMany", "bold": true, "color": "#7DD3FC", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"align": "ctr", "paragraphs": [{"align": "ctr", "runs": [{"text": "ROX", "bold": true, "color": "#38BDF8", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"text": "多节点只读共享挂载"}
+          ],
+          [
+            {"paragraphs": [{"runs": [{"text": "ReadWriteMany", "bold": true, "color": "#C4B5FD", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"align": "ctr", "paragraphs": [{"align": "ctr", "runs": [{"text": "RWX", "bold": true, "color": "#A78BFA", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"text": "多节点同时读写挂载"}
+          ],
+          [
+            {"paragraphs": [{"runs": [{"text": "ReadWriteOncePod", "bold": true, "color": "#FDE68A", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"align": "ctr", "paragraphs": [{"align": "ctr", "runs": [{"text": "RWOP", "bold": true, "color": "#FCD34D", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 13.5}]}]},
+            {"text": "严格限制单 Pod 读写"}
+          ]
+        ]
+      }
+    </metadata>
+    <!-- Matching Visible SVG Fallback -->
+    <rect x="622" y="156" width="606" height="258" fill="#091426" stroke="#26436E" stroke-width="1"/>
+    <rect x="622" y="156" width="606" height="46" fill="#132642"/>
+    <rect x="622" y="255" width="606" height="53" fill="#0D1B31"/>
+    <rect x="622" y="361" width="606" height="53" fill="#0D1B31"/>
+    <line x1="622" y1="202" x2="1228" y2="202" stroke="#1F3454" stroke-width="1"/>
+    <line x1="622" y1="255" x2="1228" y2="255" stroke="#1F3454" stroke-width="1"/>
+    <line x1="622" y1="308" x2="1228" y2="308" stroke="#1F3454" stroke-width="1"/>
+    <line x1="622" y1="361" x2="1228" y2="361" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="634" y="184" font-size="14" font-weight="bold" fill="#E0F2FE">访问模式</text>
+    <text x="895" y="184" font-size="14" font-weight="bold" fill="#E0F2FE" text-anchor="middle">缩写</text>
+    <text x="968" y="184" font-size="14" font-weight="bold" fill="#E0F2FE">挂载语义与约束</text>
+
+    <text x="634" y="233" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#6EE7B7">ReadWriteOnce</text>
+    <text x="895" y="233" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#34D399" text-anchor="middle">RWO</text>
+    <text x="968" y="233" font-size="15" fill="#CBD5E1">单节点读写挂载</text>
+
+    <text x="634" y="286" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#7DD3FC">ReadOnlyMany</text>
+    <text x="895" y="286" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">ROX</text>
+    <text x="968" y="286" font-size="15" fill="#CBD5E1">多节点只读共享挂载</text>
+
+    <text x="634" y="339" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#C4B5FD">ReadWriteMany</text>
+    <text x="895" y="339" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#A78BFA" text-anchor="middle">RWX</text>
+    <text x="968" y="339" font-size="15" fill="#CBD5E1">多节点同时读写挂载</text>
+
+    <text x="634" y="392" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#FDE68A">ReadWriteOncePod</text>
+    <text x="895" y="392" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" font-weight="bold" fill="#FCD34D" text-anchor="middle">RWOP</text>
+    <text x="968" y="392" font-size="15" fill="#CBD5E1">严格限制单 Pod 读写</text>
+  </g>
+
+  <!-- Right Middle: Reclaim Policies (open hairline rows) -->
+  <g id="p09-reclaim" data-pptx-bounds="622 436 606 116">
+    <text x="622" y="454" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#F59E0B">RECLAIM POLICIES · 删除 PVC 后 PV 如何处置？</text>
+    <line x1="622" y1="464" x2="1228" y2="464" stroke="#1F3454" stroke-width="1"/>
+
+    <rect x="622" y="478" width="184" height="64" fill="#0B221D" fill-opacity="0.72"/>
+    <rect x="622" y="478" width="184" height="4" fill="#10B981"/>
+    <text x="638" y="505" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#6EE7B7">Retain</text>
+    <text x="638" y="530" font-size="16" fill="#CBD5E1">保留数据待人工</text>
+
+    <rect x="833" y="478" width="184" height="64" fill="#2A0F18" fill-opacity="0.72"/>
+    <rect x="833" y="478" width="184" height="4" fill="#F43F5E"/>
+    <text x="849" y="505" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#FDA4AF">Delete</text>
+    <text x="849" y="530" font-size="16" fill="#CBD5E1">随 PVC 一并清理</text>
+
+    <rect x="1044" y="478" width="184" height="64" fill="#1A2232" fill-opacity="0.72"/>
+    <rect x="1044" y="478" width="184" height="4" fill="#8BA3C4"/>
+    <text x="1060" y="505" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" fill="#9FB0C8">Recycle</text>
+    <text x="1060" y="530" font-size="16" fill="#9FB0C8">已弃用旧策略</text>
+  </g>
+
+  <!-- Right Bottom: Volume Modes -->
+  <g id="p09-vol-modes" data-pptx-bounds="622 570 606 70">
+    <line x1="622" y1="572" x2="1228" y2="572" stroke="#1F3454" stroke-width="1"/>
+    <text x="622" y="596" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8">VOLUME MODES · 卷模式</text>
+    <text x="622" y="626" font-size="16" fill="#E8EEF7"><tspan font-family="IBM Plex Mono, Noto Sans SC" font-weight="bold" fill="#7DD3FC">Filesystem</tspan>（默认目录挂载）<tspan fill="#8BA3C4">   vs   </tspan><tspan font-family="IBM Plex Mono, Noto Sans SC" font-weight="bold" fill="#C4B5FD">Block</tspan>（裸块设备）</text>
+  </g>
+
+  <!-- Shared DWG Title Block -->
+  <line id="footer-rule" data-pptx-role="decoration" x1="24" y1="656" x2="1256" y2="656" stroke="#1F3454" stroke-width="1"/>
+  <text id="footer-src" data-pptx-role="footer" x="44" y="683" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#7E95B5">SOURCE · kubernetes.io / Persistent Volumes (2026-05)</text>
+  <rect id="dwg-bg" data-pptx-role="decoration" x="936" y="656" width="320" height="44" fill="#091324" fill-opacity="0.82"/>
+  <line id="dwg-sep1" data-pptx-role="decoration" x1="936" y1="656" x2="936" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <line id="dwg-sep2" data-pptx-role="decoration" x1="1144" y1="656" x2="1144" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <text id="dwg-proj" data-pptx-role="footer" x="950" y="675" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8">K8S ARCH BLUEPRINT</text>
+  <text id="dwg-meta" data-pptx-role="footer" x="950" y="693" font-family="IBM Plex Mono, Noto Sans SC" font-size="10.5" fill="#8BA3C4">STORAGE / CSI · NTS</text>
+  <text id="dwg-num" data-pptx-role="page-number" x="1200" y="676" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">DWG-09</text>
+  <text id="dwg-idx" data-pptx-role="page-number" x="1200" y="694" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8" text-anchor="middle">09 / 13</text>
+</svg>

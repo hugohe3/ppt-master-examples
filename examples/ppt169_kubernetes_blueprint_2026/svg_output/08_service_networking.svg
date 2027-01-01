@@ -1,151 +1,212 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     font-family="Inter, Noto Sans SC" font-size="20"
-     data-pptx-page-role="content">
-  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070D1A"/>
-  <path id="blueprint-grid" data-pptx-role="decoration"
-        d="M80 0V720 M160 0V720 M240 0V720 M320 0V720 M400 0V720 M480 0V720 M560 0V720 M640 0V720 M720 0V720 M800 0V720 M880 0V720 M960 0V720 M1040 0V720 M1120 0V720 M1200 0V720 M0 80H1280 M0 160H1280 M0 240H1280 M0 320H1280 M0 400H1280 M0 480H1280 M0 560H1280 M0 640H1280"
-        fill="none" stroke="#13233D" stroke-width="1"/>
-  <path id="blueprint-frame" data-pptx-role="decoration"
-        d="M24 20H1256V700H24Z M16 20H32 M24 12V28 M1248 20H1264 M1256 12V28 M16 700H32 M24 692V708 M1248 700H1264 M1256 692V708"
-        fill="none" stroke="#1E3252" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#0E1F3A"/>
+      <stop offset="58%" stop-color="#091223"/>
+      <stop offset="100%" stop-color="#060B15"/>
+    </radialGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#34D399"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-glow)"/>
+  <g id="bp-grid" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680">
+    <path d="M160 20V700 M320 20V700 M480 20V700 M640 20V700 M800 20V700 M960 20V700 M1120 20V700 M24 160H1256 M24 320H1256 M24 480H1256 M24 640H1256" stroke="#26436E" stroke-width="1" stroke-opacity="0.20"/>
+    <path d="M80 20V700 M240 20V700 M400 20V700 M560 20V700 M720 20V700 M880 20V700 M1040 20V700 M1200 20V700 M24 80H1256 M24 240H1256 M24 400H1256 M24 560H1256" stroke="#1E3557" stroke-width="0.6" stroke-opacity="0.12"/>
+  </g>
+  <rect id="draft-frame" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#1F3454" stroke-width="1"/>
+  <g id="corner-marks" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.72">
+    <path d="M24 40V20H44 M1236 20H1256V40 M24 680V700H44 M1236 700H1256V680"/>
+  </g>
 
   <!-- Header -->
-  <g id="slide-header" data-pptx-bounds="48 34 1184 94">
-    <text x="48" y="54" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#38BDF8" letter-spacing="1.5">07 | SERVICE NETWORKING, ENDPOINTSLICE &amp; COREDNS</text>
-    <text x="1232" y="54" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#94A3B8" text-anchor="end">08 / 13</text>
-    <text x="48" y="102" font-size="34" font-weight="bold" fill="#F1F5F9" font-family="Space Grotesk, Noto Sans SC">Service 网络抽象：稳定虚拟入口与服务发现</text>
-    <line x1="48" y1="122" x2="1232" y2="122" stroke="#1E3252" stroke-width="1.2"/>
+  <g id="p08-header" data-pptx-bounds="52 36 1176 68">
+    <text x="52" y="53" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8" letter-spacing="1.4">ACT III · SERVICE NETWORKING // 服务发现与流量路径</text>
+    <text x="52" y="89" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#E8EEF7">Service 网络抽象、EndpointSlice 与 CoreDNS</text>
+    <line x1="52" y1="103" x2="124" y2="103" stroke="#38BDF8" stroke-width="2.2"/>
+    <line x1="124" y1="103" x2="1228" y2="103" stroke="#1F3454" stroke-width="1"/>
   </g>
 
-  <!-- Left Top: Layered Service Exposure Stack -->
-  <g id="svc-traffic-stack" data-pptx-bounds="48 142 504 336">
-    <!-- Layer 1: LoadBalancer -->
-    <g id="p08-layer-lb" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 146 504 54" data-pptx-av-adj="val 20000" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.4">
-      <path d="M 48 146 L 541.2 146 L 552 156.8 L 552 200 L 48 200 Z"/>
+  <!-- Top Traffic Flow Schematic (Left -> Right) -->
+  <g id="p08-traffic-flow" data-pptx-bounds="52 122 1176 130">
+    <text x="52" y="140" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#7DD3FC">TRAFFIC PATH · 稳定虚拟入口屏蔽后端 Pod 易变性</text>
+
+    <!-- Stage 1: External Client -->
+    <g id="sv-ext" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="52 158 176 68" data-pptx-av-adj="val 26000" fill="#1A2942" stroke="#647A99" stroke-width="1.3">
+    <path d="M 52 158 L 210.32 158 L 228 192 L 210.32 226 L 52 226 Z"/>
     </g>
-    <use data-icon="tabler-outline/cloud" x="64" y="161" width="24" height="24" fill="#A78BFA"/>
-    <text x="98" y="179" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#EDE9FE">LoadBalancer</text>
-    <text x="234" y="179" font-size="14" fill="#CBD5E1">云控制器供给外部 LB，指向 NodePort</text>
+    <use data-icon="tabler-outline/world" x="64" y="180" width="22" height="22" fill="#9FB0C8"/>
+    <text x="94" y="188" font-size="16" font-weight="bold" fill="#E8EEF7">外部流量</text>
+    <text x="94" y="210" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#9FB0C8">Client</text>
 
-    <!-- Connector 1 -> 2 -->
-    <line x1="300" y1="200" x2="300" y2="214" stroke="#8B5CF6" stroke-width="1.8"/>
-
-    <!-- Layer 2: NodePort -->
-    <g id="p08-layer-np" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 214 504 54" data-pptx-av-adj="val 20000" fill="#0B243E" stroke="#38BDF8" stroke-width="1.4">
-      <path d="M 48 214 L 541.2 214 L 552 224.8 L 552 268 L 48 268 Z"/>
+    <!-- Stage 2: LoadBalancer -->
+    <g id="sv-lb" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="236 158 202 68" data-pptx-av-adj="val 26000" fill="#3B2506" stroke="#F59E0B" stroke-width="1.4">
+    <path d="M 236 158 L 420.32 158 L 438 192 L 420.32 226 L 236 226 L 253.68 192 Z"/>
     </g>
-    <use data-icon="tabler-outline/network" x="64" y="229" width="24" height="24" fill="#38BDF8"/>
-    <text x="98" y="247" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#38BDF8">NodePort</text>
-    <text x="234" y="247" font-size="14" fill="#CBD5E1">全节点开放 30000–32767 → ClusterIP</text>
+    <text x="342" y="188" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#FDE68A" text-anchor="middle">LoadBalancer</text>
+    <text x="342" y="210" font-size="16" fill="#FCD34D" text-anchor="middle">CCM 云 LB</text>
 
-    <!-- Connector 2 -> 3 -->
-    <line x1="300" y1="268" x2="300" y2="282" stroke="#38BDF8" stroke-width="1.8"/>
-
-    <!-- Layer 3: ClusterIP -->
-    <g id="p08-layer-cip" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="48 282 504 54" data-pptx-av-adj="val 20000" fill="#0D172B" stroke="#38BDF8" stroke-width="1.6">
-      <path d="M 48 282 L 541.2 282 L 552 292.8 L 552 336 L 48 336 Z"/>
+    <!-- Stage 3: NodePort -->
+    <g id="sv-np" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="446 158 194 68" data-pptx-av-adj="val 26000" fill="#2A115A" stroke="#A78BFA" stroke-width="1.4">
+    <path d="M 446 158 L 622.32 158 L 640 192 L 622.32 226 L 446 226 L 463.68 192 Z"/>
     </g>
-    <use data-icon="tabler-outline/route" x="64" y="297" width="24" height="24" fill="#38BDF8"/>
-    <text x="98" y="315" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#E0F2FE">ClusterIP</text>
-    <text x="234" y="315" font-size="14" fill="#CBD5E1">默认 · 集群内稳定虚拟 IP 入口</text>
+    <text x="548" y="188" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#DDD6FE" text-anchor="middle">NodePort</text>
+    <text x="548" y="210" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" fill="#C4B5FD" text-anchor="middle">30000–32767</text>
 
-    <!-- Connector 3 -> 4 -->
-    <line x1="300" y1="336" x2="300" y2="354" stroke="#10B981" stroke-width="1.8"/>
-
-    <!-- Layer 4: EndpointSlice -->
-    <g id="p08-layer-eps" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2DiagRect" data-pptx-frame="48 354 504 48" data-pptx-av-adj1="val 0" data-pptx-av-adj2="val 20000" fill="#064E3B" stroke="#10B981" stroke-width="1.5">
-      <path d="M 48 354 L 542.4 354 L 552 363.6 L 552 402 L 552 402 L 57.6 402 L 48 392.4 L 48 354 Z"/>
+    <!-- Stage 4: ClusterIP -->
+    <g id="sv-cip" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="648 158 214 68" data-pptx-av-adj="val 26000" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1.6">
+    <path d="M 648 158 L 844.32 158 L 862 192 L 844.32 226 L 648 226 L 665.68 192 Z"/>
     </g>
-    <use data-icon="tabler-outline/arrows-split" x="64" y="366" width="24" height="24" fill="#34D399"/>
-    <text x="98" y="384" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#34D399">EndpointSlice</text>
-    <text x="234" y="384" font-size="14" fill="#D1FAE5">v1.21 起替代 Endpoints，动态追踪 Pod IP</text>
+    <text x="760" y="188" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E0F2FE" text-anchor="middle">ClusterIP</text>
+    <text x="760" y="210" font-size="16" fill="#7DD3FC" text-anchor="middle">proxy 转发</text>
 
-    <!-- Fan-out to 3 Dynamic Pods -->
-    <line x1="300" y1="402" x2="124" y2="430" stroke="#10B981" stroke-width="1.4"/>
-    <line x1="300" y1="402" x2="300" y2="430" stroke="#10B981" stroke-width="1.4"/>
-    <line x1="300" y1="402" x2="476" y2="430" stroke="#10B981" stroke-width="1.4"/>
-
-    <rect x="48" y="430" width="152" height="44" rx="4" fill="#101E36" stroke="#10B981" stroke-width="1.2"/>
-    <text x="124" y="457" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#34D399" text-anchor="middle">Pod 1 | Ready</text>
-
-    <rect x="224" y="430" width="152" height="44" rx="4" fill="#101E36" stroke="#10B981" stroke-width="1.2"/>
-    <text x="300" y="457" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#34D399" text-anchor="middle">Pod 2 | Ready</text>
-
-    <rect x="400" y="430" width="152" height="44" rx="4" fill="#101E36" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
-    <text x="476" y="457" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#94A3B8" text-anchor="middle">Pod 3 | Rotating</text>
+    <!-- Stage 5: Backend Pods -->
+    <g id="sv-pods-bg" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="892 152 336 80" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#0B221D" stroke="#10B981" stroke-width="1.6">
+    <path d="M 901.6 152 L 1218.4 152 L 1228 161.6 L 1228 232 L 1228 232 L 892 232 L 892 232 L 892 161.6 Z"/>
+    </g>
+    <line x1="864" y1="192" x2="888" y2="192" stroke="#34D399" stroke-width="2.4" marker-end="url(#arr-emerald)"/>
+    <text x="910" y="176" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#6EE7B7">ENDPOINTSLICE → POD IPS</text>
+    <rect x="910" y="186" width="90" height="32" fill="#0B3B30" stroke="#34D399" stroke-width="1"/>
+    <text x="955" y="207" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#E8EEF7" text-anchor="middle">Pod A</text>
+    <rect x="1014" y="186" width="90" height="32" fill="#0B3B30" stroke="#34D399" stroke-width="1"/>
+    <text x="1059" y="207" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#E8EEF7" text-anchor="middle">Pod B</text>
+    <rect x="1118" y="186" width="90" height="32" fill="#0B3B30" stroke="#34D399" stroke-width="1"/>
+    <text x="1163" y="207" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#E8EEF7" text-anchor="middle">Pod C</text>
   </g>
 
-  <!-- Left Middle: CoreDNS Bar (Interactive trigger_shape source for Headless reveal) -->
-  <g id="svc-coredns-bar" data-pptx-bounds="48 490 504 82">
-    <rect x="48" y="492" width="504" height="78" rx="6" fill="#0B243E" stroke="#38BDF8" stroke-width="1.5"/>
-    <use data-icon="tabler-outline/eye" x="64" y="518" width="26" height="26" fill="#38BDF8"/>
-    <text x="102" y="520" font-size="15" font-weight="bold" fill="#F1F5F9">必选集群 DNS（CoreDNS） · 点击检视 Headless</text>
-    <text x="102" y="548" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#7DD3FC">&lt;svc&gt;.&lt;namespace&gt;.svc.cluster.local</text>
+  <!-- Middle Two Open Architectural Callouts: CoreDNS & Headless / EndpointSlice -->
+  <g id="p08-dns-strip" data-pptx-bounds="52 256 756 84">
+    <line x1="52" y1="262" x2="52" y2="332" stroke="#38BDF8" stroke-width="3"/>
+    <use data-icon="tabler-outline/radar" x="70" y="266" width="24" height="24" fill="#38BDF8"/>
+    <text x="104" y="284" font-family="Space Grotesk, Noto Sans SC" font-size="17" font-weight="bold" fill="#E8EEF7">CoreDNS 集群域名解析<tspan font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" font-weight="normal" fill="#7DD3FC">  · 必装插件</tspan></text>
+    <text x="70" y="316" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#38BDF8">&lt;svc&gt;.&lt;ns&gt;.svc.cluster.local</text>
+    <text x="392" y="316" font-size="16" fill="#9FB0C8">稳定 VIP · EndpointSlice 追踪 IP</text>
   </g>
 
-  <!-- Left Bottom: Headless Service Callout (trigger_shape target, non-overlapping!) -->
-  <g id="svc-headless-reveal" data-pptx-bounds="48 584 504 90">
-    <rect x="48" y="586" width="504" height="86" rx="6" fill="#1A1336" stroke="#8B5CF6" stroke-width="1.4"/>
-    <rect x="48" y="586" width="5" height="86" fill="#A78BFA"/>
-    <text x="68" y="614" font-size="15" font-weight="bold" fill="#EDE9FE">Headless Service（clusterIP: None）无虚拟 IP 机制</text>
-    <text x="68" y="638" font-size="13" fill="#CBD5E1"><tspan x="68" dy="0">不分配 ClusterIP 虚拟地址，由 CoreDNS 直接返回各后端 Pod IP 的</tspan><tspan x="68" dy="20">A 记录——StatefulSet 借此为每个有状态副本提供稳定可解析域名。</tspan></text>
+  <g id="headless-toggle-btn" data-pptx-bounds="834 256 394 84">
+    <rect x="834" y="258" width="394" height="78" fill="#181534" fill-opacity="0.72" stroke="#8B5CF6" stroke-width="1.3" stroke-dasharray="5 3"/>
+    <rect x="834" y="258" width="6" height="78" fill="#8B5CF6"/>
+    <text x="854" y="284" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#C4B5FD">Headless Service · 点击高亮</text>
+    <text x="854" y="314" font-size="16" fill="#E8EEF7"><tspan font-family="IBM Plex Mono, Noto Sans SC" fill="#DDD6FE">clusterIP: None</tspan> 直返 Pod A 记录</text>
   </g>
 
-  <!-- Right 54%: Native Semantic Table 3 (Service Types Comparison) -->
-  <g id="service-types-table" data-pptx-bounds="572 142 660 532" data-pptx-replace-with="table" data-pptx-fallback-sha256="d0ff1543e9e6c121121f631f2664d7233adf246fbf7785d3d5c58b9a85fbae79">
-    <metadata type="application/json">{"schema":"ppt-master.semantic-table.v2","name":"service-types-table","x":572,"y":142,"width":660,"height":532,"strict_grid":true,"column_widths":[148,174,338],"row_heights":[52,96,96,96,96,96],"style":{"font_family":"Inter, Noto Sans SC","font_size":14,"header_font_size":14,"header_fill":"#101E36","header_text":"#38BDF8","body_fill":"#0D172B","body_text":"#CBD5E1","band_row":true,"band_fill":"#101E36","padding":{"left":10,"right":10,"top":6,"bottom":6},"valign":"middle"},"defaults":{"cell":{"align":"l","borders":{"top":{"style":"none"},"left":{"style":"none"},"right":{"style":"none"},"bottom":{"style":"solid","color":"#1E3252","width":1}}}},"columns":[{"text":"Service 类型 / 变体","align":"l","bold":true},{"text":"可达范围","align":"l","bold":true},{"text":"路由机制与典型用途","align":"l","bold":true}],"rows":[[{"text":"ClusterIP（默认）","bold":true,"color":"#38BDF8"},{"text":"仅集群内部网络可达"},{"text":"分配 Service CIDR 虚拟 IP，由 kube-proxy 编程 iptables/IPVS 规则，供微服务互调"}],[{"text":"NodePort","bold":true,"color":"#38BDF8"},{"text":"任意节点 IP + 静态端口"},{"text":"在每个节点开放 30000–32767 端口并转至 ClusterIP，适合裸金属暴露或调试"}],[{"text":"LoadBalancer","bold":true,"color":"#A78BFA"},{"text":"公网 / 外部云负载均衡"},{"text":"cloud-controller-manager 供给云 LB，后端通常指向 NodePort，用于云托管生产入口"}],[{"text":"ExternalName","bold":true,"color":"#FBBF24"},{"text":"外部域名 DNS 别名"},{"text":"独立机制，不经 kube-proxy 代理；仅返回指定域名的 DNS CNAME 记录"}],[{"text":"Headless (ClusterIP 变体)","bold":true,"color":"#34D399"},{"text":"集群内直连各 Pod IP"},{"text":"type: ClusterIP + clusterIP: None，无 VIP，DNS 直返 Pod A 记录供 StatefulSet"}]]}</metadata>
-
-    <!-- Header & alternating bands -->
-    <rect x="572" y="142" width="660" height="52" fill="#101E36"/>
-    <rect x="572" y="194" width="660" height="96" fill="#0D172B"/>
-    <rect x="572" y="290" width="660" height="96" fill="#101E36"/>
-    <rect x="572" y="386" width="660" height="96" fill="#0D172B"/>
-    <rect x="572" y="482" width="660" height="96" fill="#101E36"/>
-    <rect x="572" y="578" width="660" height="96" fill="#0D172B"/>
-
-    <!-- Horizontal borders only -->
-    <g stroke="#1E3252" stroke-width="1">
-      <line x1="572" y1="194" x2="1232" y2="194"/>
-      <line x1="572" y1="290" x2="1232" y2="290"/>
-      <line x1="572" y1="386" x2="1232" y2="386"/>
-      <line x1="572" y1="482" x2="1232" y2="482"/>
-      <line x1="572" y1="578" x2="1232" y2="578"/>
-      <line x1="572" y1="674" x2="1232" y2="674"/>
-    </g>
-
-    <!-- Header text -->
-    <g font-size="14" font-weight="bold" fill="#38BDF8">
-      <text x="584" y="173">Service 类型 / 变体</text>
-      <text x="732" y="173">可达范围</text>
-      <text x="906" y="173">路由机制与典型用途</text>
-    </g>
-
-    <!-- Body text (adjacent tspans with zero inter-element whitespace!) -->
-    <g font-size="14" fill="#CBD5E1">
-      <!-- Row 1 -->
-      <text x="584" y="247" font-weight="bold" fill="#38BDF8">ClusterIP（默认）</text>
-      <text x="732" y="247">仅集群内部网络可达</text>
-      <text x="906" y="234"><tspan x="906" dy="0">分配 Service CIDR 虚拟 IP，由 kube-proxy </tspan><tspan x="906" dy="21">编程 iptables/IPVS 规则，供微服务互调</tspan></text>
-
-      <!-- Row 2 -->
-      <text x="584" y="343" font-weight="bold" fill="#38BDF8">NodePort</text>
-      <text x="732" y="334"><tspan x="732" dy="0">任意节点 IP + </tspan><tspan x="732" dy="21">静态端口</tspan></text>
-      <text x="906" y="330"><tspan x="906" dy="0">在每个节点开放 30000–32767 端口并转至 </tspan><tspan x="906" dy="21">ClusterIP，适合裸金属暴露或调试</tspan></text>
-
-      <!-- Row 3 -->
-      <text x="584" y="439" font-weight="bold" fill="#A78BFA">LoadBalancer</text>
-      <text x="732" y="430"><tspan x="732" dy="0">公网 / 外部云</tspan><tspan x="732" dy="21">负载均衡</tspan></text>
-      <text x="906" y="426"><tspan x="906" dy="0">cloud-controller-manager 供给云 LB，后端</tspan><tspan x="906" dy="21">通常指向 NodePort，用于云托管生产入口</tspan></text>
-
-      <!-- Row 4 -->
-      <text x="584" y="535" font-weight="bold" fill="#FBBF24">ExternalName</text>
-      <text x="732" y="526"><tspan x="732" dy="0">外部域名 </tspan><tspan x="732" dy="21">DNS 别名</tspan></text>
-      <text x="906" y="522"><tspan x="906" dy="0">独立机制，不经 kube-proxy 代理；仅返回</tspan><tspan x="906" dy="21">指定域名的 DNS CNAME 记录</tspan></text>
-
-      <!-- Row 5 -->
-      <text x="584" y="622" font-weight="bold" fill="#34D399"><tspan x="584" dy="0">Headless </tspan><tspan x="584" dy="21" font-size="12">(ClusterIP 变体)</tspan></text>
-      <text x="732" y="622"><tspan x="732" dy="0">集群内直连各 </tspan><tspan x="732" dy="21">Pod IP</tspan></text>
-      <text x="906" y="618"><tspan x="906" dy="0">type: ClusterIP + clusterIP: None，</tspan><tspan x="906" dy="21">无 VIP，DNS 直返 Pod A 记录供 StatefulSet</tspan></text>
-    </g>
+  <!-- Pop-up highlight callout for Headless Service (StatefulSets) -->
+  <g id="headless-detail-box" data-pptx-bounds="834 346 394 48">
+    <rect x="834" y="348" width="394" height="44" fill="#231642" stroke="#A78BFA" stroke-width="1.2"/>
+    <text x="852" y="376" font-size="16" fill="#EDE9FE">无 VIP · <tspan font-family="IBM Plex Mono, Noto Sans SC" font-weight="bold" fill="#34D399">StatefulSet</tspan> 独立 DNS</text>
   </g>
+
+  <!-- Native Semantic Table #2: Service Types Matrix -->
+  <g id="p08-table-head" data-pptx-bounds="52 362 760 28">
+    <text x="52" y="382" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8">SERVICE TYPES · 四类服务暴露模式对比</text>
+  </g>
+
+  <g id="p08-service-types-table" data-pptx-replace-with="table" data-pptx-bounds="52 406 1176 230" data-pptx-fallback-sha256="baa74669e4389e06e37d25d5b75a83eb5f4b9e7e0fcb5d027840a46ee0629a17">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "p08-service-types-table",
+        "x": 52, "y": 406, "width": 1176, "height": 230,
+        "column_widths": [224, 300, 652],
+        "row_heights": [46, 46, 46, 46, 46],
+        "defaults": {
+          "cell": {
+            "borders": {
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "top": {"style": "solid", "color": "#1F3454", "width": 1},
+              "bottom": {"style": "solid", "color": "#1F3454", "width": 1}
+            }
+          }
+        },
+        "style": {
+          "header_fill": "#132642",
+          "header_text": "#E0F2FE",
+          "body_fill": "#091426",
+          "body_text": "#CBD5E1",
+          "band_fill": "#0D1B31",
+          "band_row": true,
+          "font_family": "Inter, Noto Sans SC",
+          "header_font_size": 14.5,
+          "font_size": 15.5,
+          "padding": {"top": 5, "right": 14, "bottom": 5, "left": 14},
+          "valign": "middle"
+        },
+        "columns": [
+          {"text": "Service 类型", "align": "l", "bold": true},
+          {"text": "可达范围", "align": "l", "bold": true},
+          {"text": "转发与实现机制", "align": "l", "bold": true}
+        ],
+        "rows": [
+          [
+            {"paragraphs": [{"runs": [{"text": "ClusterIP（默认）", "bold": true, "color": "#7DD3FC", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 14.5}]}]},
+            {"text": "仅集群内部可达"},
+            {"text": "分配 Service CIDR 虚拟 IP；kube-proxy 写入 iptables / IPVS 规则"}
+          ],
+          [
+            {"paragraphs": [{"runs": [{"text": "NodePort", "bold": true, "color": "#C4B5FD", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 14.5}]}]},
+            {"text": "任意节点 IP + 静态端口"},
+            {"text": "在所有节点开放 30000–32767 端口，并将请求路由至内部 ClusterIP"}
+          ],
+          [
+            {"paragraphs": [{"runs": [{"text": "LoadBalancer", "bold": true, "color": "#FDE68A", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 14.5}]}]},
+            {"text": "外部云负载均衡入口"},
+            {"text": "cloud-controller-manager 创建云 LB，后端指向各节点 NodePort"}
+          ],
+          [
+            {"paragraphs": [{"runs": [{"text": "ExternalName", "bold": true, "color": "#6EE7B7", "font_family": "IBM Plex Mono, Noto Sans SC", "font_size": 14.5}]}]},
+            {"text": "DNS 别名跳转"},
+            {"text": "直接返回外部域名 CNAME 记录，不经过 kube-proxy 或集群代理"}
+          ]
+        ]
+      }
+    </metadata>
+    <!-- Matching Visible SVG Fallback -->
+    <rect x="52" y="406" width="1176" height="230" fill="#091426" stroke="#26436E" stroke-width="1"/>
+    <rect x="52" y="406" width="1176" height="46" fill="#132642"/>
+    <rect x="52" y="498" width="1176" height="46" fill="#0D1B31"/>
+    <rect x="52" y="590" width="1176" height="46" fill="#0D1B31"/>
+    <line x1="52" y1="452" x2="1228" y2="452" stroke="#1F3454" stroke-width="1"/>
+    <line x1="52" y1="498" x2="1228" y2="498" stroke="#1F3454" stroke-width="1"/>
+    <line x1="52" y1="544" x2="1228" y2="544" stroke="#1F3454" stroke-width="1"/>
+    <line x1="52" y1="590" x2="1228" y2="590" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="66" y="434" font-size="14.5" font-weight="bold" fill="#E0F2FE">Service 类型</text>
+    <text x="290" y="434" font-size="14.5" font-weight="bold" fill="#E0F2FE">可达范围</text>
+    <text x="590" y="434" font-size="14.5" font-weight="bold" fill="#E0F2FE">转发与实现机制</text>
+
+    <text x="66" y="480" font-family="IBM Plex Mono, Noto Sans SC" font-size="14.5" font-weight="bold" fill="#7DD3FC">ClusterIP（默认）</text>
+    <text x="290" y="480" font-size="15.5" fill="#CBD5E1">仅集群内部可达</text>
+    <text x="590" y="480" font-size="15.5" fill="#CBD5E1">分配 Service CIDR 虚拟 IP；kube-proxy 写入 iptables / IPVS 规则</text>
+
+    <text x="66" y="526" font-family="IBM Plex Mono, Noto Sans SC" font-size="14.5" font-weight="bold" fill="#C4B5FD">NodePort</text>
+    <text x="290" y="526" font-size="15.5" fill="#CBD5E1">任意节点 IP + 静态端口</text>
+    <text x="590" y="526" font-size="15.5" fill="#CBD5E1">在所有节点开放 30000–32767 端口，并将请求路由至内部 ClusterIP</text>
+
+    <text x="66" y="572" font-family="IBM Plex Mono, Noto Sans SC" font-size="14.5" font-weight="bold" fill="#FDE68A">LoadBalancer</text>
+    <text x="290" y="572" font-size="15.5" fill="#CBD5E1">外部云负载均衡入口</text>
+    <text x="590" y="572" font-size="15.5" fill="#CBD5E1">cloud-controller-manager 创建云 LB，后端指向各节点 NodePort</text>
+
+    <text x="66" y="618" font-family="IBM Plex Mono, Noto Sans SC" font-size="14.5" font-weight="bold" fill="#6EE7B7">ExternalName</text>
+    <text x="290" y="618" font-size="15.5" fill="#CBD5E1">DNS 别名跳转</text>
+    <text x="590" y="618" font-size="15.5" fill="#CBD5E1">直接返回外部域名 CNAME 记录，不经过 kube-proxy 或集群代理</text>
+  </g>
+
+  <!-- Shared DWG Title Block -->
+  <line id="footer-rule" data-pptx-role="decoration" x1="24" y1="656" x2="1256" y2="656" stroke="#1F3454" stroke-width="1"/>
+  <text id="footer-src" data-pptx-role="footer" x="44" y="683" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#7E95B5">SOURCE · kubernetes.io / Service Networking (2026-05)</text>
+  <rect id="dwg-bg" data-pptx-role="decoration" x="936" y="656" width="320" height="44" fill="#091324" fill-opacity="0.82"/>
+  <line id="dwg-sep1" data-pptx-role="decoration" x1="936" y1="656" x2="936" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <line id="dwg-sep2" data-pptx-role="decoration" x1="1144" y1="656" x2="1144" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <text id="dwg-proj" data-pptx-role="footer" x="950" y="675" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8">K8S ARCH BLUEPRINT</text>
+  <text id="dwg-meta" data-pptx-role="footer" x="950" y="693" font-family="IBM Plex Mono, Noto Sans SC" font-size="10.5" fill="#8BA3C4">NETWORKING · NTS</text>
+  <text id="dwg-num" data-pptx-role="page-number" x="1200" y="676" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">DWG-08</text>
+  <text id="dwg-idx" data-pptx-role="page-number" x="1200" y="694" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8" text-anchor="middle">08 / 13</text>
 </svg>

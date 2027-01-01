@@ -1,56 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, Noto Sans SC" data-pptx-page-role="content">
-  <rect id="page-ground" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F4EE" />
-  <g id="dossier-rail" data-pptx-role="decoration" data-pptx-bounds="34 48 18 636">
-    <line x1="44" y1="48" x2="44" y2="684" stroke="#D5CEC2" stroke-width="1" />
-    <rect x="38" y="220" width="12" height="34" fill="#C0392B" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F3EB" />
+
+  <line id="dossier-rail" data-pptx-role="decoration" x1="40" y1="36" x2="40" y2="684" stroke="#D5CEC2" stroke-width="1" />
+  <rect id="dossier-tick" data-pptx-role="decoration" x="36" y="46" width="8" height="28" fill="#C0392B" />
+
+  <text id="eyebrow" data-pptx-role="header" x="68" y="56" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#5A6068" letter-spacing="1"><tspan fill="#C0392B" font-weight="bold">02</tspan>  账号与钓鱼防护  ·  多因素认证</text>
+  <g id="title-group" data-pptx-bounds="68 68 1144 48">
+    <text x="68" y="104" font-family="Source Serif 4, Noto Serif SC" font-size="35" font-weight="bold" fill="#1F2A37">短信验证码已不够，防钓鱼要靠抗钓鱼 MFA</text>
   </g>
-  <g id="eyebrow" data-pptx-role="header" data-pptx-bounds="72 66 620 28">
-    <text x="72" y="84" font-size="18" fill="#5A6068" letter-spacing="1">02 账号与密码</text>
+  <line id="header-rule" data-pptx-role="decoration" x1="68" y1="126" x2="1212" y2="126" stroke="#1F2A37" stroke-width="1.5" />
+
+  <g id="mfa-label-head" data-pptx-bounds="68 152 670 36">
+    <text x="68" y="176" font-size="18" font-weight="bold" fill="#1F2A37">三类多因素认证（MFA）的抗攻击能力阶梯</text>
   </g>
-  <g id="page-title" data-pptx-bounds="72 108 1136 76">
-    <text x="72" y="150" font-family="Playfair Display, Noto Serif SC" font-size="44" fill="#1F2A37">短信验证码挡不住今天的攻击者</text>
-    <line x1="72" y1="176" x2="1208" y2="176" stroke="#1F2A37" stroke-width="2" />
+
+  <g id="mfa-tier-1" data-pptx-bounds="68 210 420 112">
+    <g id="mfa-bar-weak" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="68 210 420 112" data-pptx-av-adj="val 24000" fill="#EDE8DE" stroke="none">
+    <path d="M 68 210 L 461.12 210 L 488 266 L 461.12 322 L 68 322 Z" />
+    </g>
+    <rect x="68" y="210" width="8" height="112" fill="#B26A00" />
+    <text x="94" y="246" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#B26A00">弱 · 易被绕过</text>
+    <text x="94" y="278" font-family="Source Serif 4, Noto Serif SC" font-size="22" font-weight="bold" fill="#1F2A37">短信 / 语音验证码</text>
+    <text x="94" y="306" font-size="16" fill="#4A525B">怕 SIM 卡交换、社工套取</text>
   </g>
-  <g id="bypass-divider" data-pptx-role="decoration" data-pptx-bounds="684 226 12 340">
-    <line x1="690" y1="230" x2="690" y2="560" stroke="#D5CEC2" stroke-width="1" />
+
+  <g id="mfa-tier-2" data-pptx-bounds="68 346 536 112">
+    <g id="mfa-bar-mid" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="68 346 536 112" data-pptx-av-adj="val 24000" fill="#1F2A37" stroke="none">
+    <path d="M 68 346 L 577.12 346 L 604 402 L 577.12 458 L 68 458 Z" />
+    </g>
+    <rect x="68" y="346" width="8" height="112" fill="#E57368" />
+    <text x="94" y="382" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#E57368">中 · 怕疲劳轰炸</text>
+    <text x="94" y="414" font-family="Source Serif 4, Noto Serif SC" font-size="22" font-weight="bold" fill="#F4F1EB">App 推送确认（Push MFA）</text>
+    <text x="94" y="442" font-size="16" fill="#CBD5DF">反复弹窗诱骗误点“允许”</text>
   </g>
-  <g id="bypass-vishing" data-pptx-bounds="72 236 600 76">
+
+  <g id="mfa-tier-3" data-pptx-bounds="68 482 652 126">
+    <g id="mfa-bar-strong" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="68 482 652 126" data-pptx-av-adj="val 22000" fill="#1D6A73" stroke="none">
+    <path d="M 68 482 L 692.28 482 L 720 545 L 692.28 608 L 68 608 Z" />
+    </g>
+    <rect x="68" y="482" width="8" height="126" fill="#F4F1EB" />
     
-  <g transform="translate(72, 240) scale(2.5)" fill="#C0392B">
-    <path d="M1 5V1H7V5L4.5 7.5L8.5 11.5L11 9H15V15H11C5.47715 15 1 10.5228 1 5Z" />
+  <g transform="translate(582, 523) scale(1.83333333333)" fill="none" stroke="#F4F1EB" stroke-width="2">
+    <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M11 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 12l0 2.5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="136" y="270" font-size="24" font-weight="bold" fill="#1F2A37">语音钓鱼（vishing）</text>
-    <text x="136" y="300" font-size="18" fill="#5A6068">冒充 IT 服务台打来电话，引导你念出验证码</text>
+    <text x="94" y="520" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#C9ECEF">强 · CISA / FBI 推荐</text>
+    <text x="94" y="556" font-family="Source Serif 4, Noto Serif SC" font-size="24" font-weight="bold" fill="#F4F1EB">FIDO / WebAuthn 或 PKI 密钥</text>
+    <text x="94" y="586" font-size="16" fill="#E7F0F1">绑定域名，抵御钓鱼、推送轰炸与 SIM 卡交换</text>
   </g>
-  <g id="bypass-push" data-pptx-bounds="72 336 600 76">
-    
-  <g transform="translate(72, 340) scale(2.5)" fill="#C0392B">
-    <path d="M0 1H16V13H11L8 16L5 13H0V1Z" />
-  </g>
-    <text x="136" y="370" font-size="24" font-weight="bold" fill="#1F2A37">MFA 推送轰炸</text>
-    <text x="136" y="400" font-size="18" fill="#5A6068">连续发送认证推送，直到你为了清静按下「同意」</text>
-  </g>
-  <g id="bypass-sim" data-pptx-bounds="72 436 600 76">
-    
-  <g transform="translate(72, 440) scale(2.5)" fill="#C0392B">
-    <path d="M 2 2 C 2 0.895431 2.89543 0 4 0 L 12 0 C 13.1046 0 14 0.895431 14 2 L 14 14 C 14 15.1046 13.1046 16 12 16 L 4 16 C 2.89543 16 2 15.1046 2 14 L 2 2 Z M 4 3 L 4 13 L 12 13 L 12 3 L 4 3 Z" />
-  </g>
-    <text x="136" y="470" font-size="24" font-weight="bold" fill="#1F2A37">SIM 卡交换</text>
-    <text x="136" y="500" font-size="18" fill="#5A6068">把你的号码转到攻击者的卡上，短信验证码直接送达</text>
-  </g>
-  <g id="mgm-case" data-pptx-bounds="712 230 496 196">
-    <text x="720" y="250" font-size="18" font-weight="bold" fill="#C0392B" letter-spacing="1">实例</text>
-    <text font-size="24" fill="#232A31" x="720" y="288">拉斯维加斯 MGM、凯撒等赌场</text><text font-size="24" fill="#232A31" x="720" y="322">被攻破，是因为攻击者说服 IT</text><text font-size="24" fill="#232A31" x="720" y="356">服务台人员重置了密码和令牌。</text><text font-size="18" fill="#5A6068" x="720" y="386">CISA·FBI 等七国机构联合预警 AA23-320A</text><text font-size="18" fill="#5A6068" x="720" y="412">2023 年首发、2025 年修订</text></g>
-  <g id="phish-resistant-mfa" data-pptx-bounds="712 434 504 172">
-    <rect x="720" y="440" width="488" height="160" fill="#1D6A73" fill-opacity="0.08" />
-    <rect x="720" y="440" width="4" height="160" fill="#1D6A73" />
-    <text x="748" y="486" font-size="28" font-weight="bold" fill="#1D6A73" font-family="Source Serif 4, Noto Serif SC">要用抗钓鱼的多因素认证</text>
-    <text font-size="24" fill="#232A31" x="748" y="524">FIDO/WebAuthn 或基于 PKI 的 MFA，</text><text font-size="24" fill="#232A31" x="748" y="558">不受推送轰炸和 SIM 卡交换影响。</text></g>
-  <g id="mfa-rule" data-pptx-bounds="72 612 700 46">
-    <text x="72" y="646" font-size="28" fill="#1F2A37">没人有权在电话里让你<tspan font-weight="bold" fill="#C0392B">念出验证码</tspan>。</text>
-  </g>
-  <g id="footer" data-pptx-role="footer" data-pptx-bounds="72 670 1136 24" font-size="16" fill="#8A8478">
-    <text x="72" y="686">来源：CISA·FBI 等联合预警 AA23-320A，2023 年首发、2025 年 7 月修订</text>
-    <text x="1208" y="686" text-anchor="end">10 / 28</text>
-  </g>
+
+  <line id="mfa-col-sep" data-pptx-role="decoration" x1="756" y1="162" x2="756" y2="626" stroke="#D5CEC2" stroke-width="1" />
+
+  <g id="mfa-case-col" data-pptx-bounds="792 152 420 472">
+    <text x="792" y="176" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#C0392B" letter-spacing="1">国际印证案例 · CISA / FBI AA23-320A</text>
+    <text font-family="Source Serif 4, Noto Serif SC" fill="#1F2A37" font-weight="bold" font-size="26" x="792" y="218">Scattered Spider</text><text font-family="Source Serif 4, Noto Serif SC" fill="#1F2A37" font-weight="bold" font-size="26" x="792" y="252">如何攻破 MGM 赌场</text><line x1="792" y1="276" x2="1212" y2="276" stroke="#C0392B" stroke-width="2" />
+
+    <text x="792" y="314" font-size="16" font-weight="bold" fill="#1F2A37">01  语音 + 短信社工</text>
+    <text x="792" y="340" font-size="16" fill="#4A525B">冒充 IT 服务台或员工致电套取凭据</text>
+
+    <text x="792" y="388" font-size="16" font-weight="bold" fill="#1F2A37">02  推送轰炸 + SIM 交换</text>
+    <text x="792" y="414" font-size="16" fill="#4A525B">连续发送 MFA 请求直至对方麻木放行</text>
+
+    <text x="792" y="462" font-size="16" font-weight="bold" fill="#1F2A37">03  说服服务台重置令牌</text>
+    <text x="792" y="488" font-size="16" fill="#4A525B">未强核验身份即重置密码与 MFA 绑定</text>
+
+    <rect x="792" y="522" width="420" height="86" fill="#F2E6E4" />
+    <rect x="792" y="522" width="5" height="86" fill="#C0392B" />
+    <text fill="#C0392B" font-weight="bold" font-size="16" x="814" y="556">铁律：非本人发起的验证弹窗，</text><text fill="#1F2A37" font-weight="bold" font-size="16" x="814" y="582">一律点“拒绝”并立刻报安全值班。</text></g>
+
+  <line id="footer-rule" data-pptx-role="decoration" x1="68" y1="664" x2="1212" y2="664" stroke="#D5CEC2" stroke-width="1" />
+  <text id="source-line" data-pptx-role="footer" x="68" y="688" font-size="12" fill="#5A6068">来源：CISA / FBI 等七国机构联合预警 AA23-320A（2023-11 首发，2025-07 修订）</text>
+  <text id="page-num" data-pptx-role="page-number" x="1212" y="688" text-anchor="end" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#5A6068">10 / 28</text>
 </svg>

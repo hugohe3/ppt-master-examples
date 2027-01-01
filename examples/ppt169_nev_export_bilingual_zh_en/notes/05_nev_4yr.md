@@ -1,0 +1,3 @@
+将时间轴拉长到2022至2025年，中汽协口径下的新能源汽车出口呈现出鲜明的台阶式跃升，而非线性匀速增长。2022年中国整车出口311.1万辆，同比增长54.4%，其中新能源为67.9万辆，同比增长1.2倍。2023年新能源出口跳升至120.3万辆，按原值计算的同比增速约为77.2%。但到了2024年，新能源出口几乎走平，仅录得128.4万辆，同比增长6.7%。随后在2025年再次翻倍至261.5万辆，三年累计扩张约3.85倍，完成了“三年翻番两次”的突破。
+
+Looking across 2022 to 2025 under CAAM's primary calibre, Chinese NEV exports expanded in distinct step changes rather than a smooth line. Starting from 679,000 units in 2022—when total exports were 3.111 million—NEVs jumped to 1.203 million in 2023, an implied gain of 77.2 percent compiled from reported figures. Growth then flattened in 2024 at 1.284 million, up just 6.7 percent, before doubling again to 2.615 million in 2025. Over three years, volume grew roughly 3.85 times.

@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <defs>
+    <radialGradient id="bg-glow" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#0E1D36"/>
+      <stop offset="60%" stop-color="#091223"/>
+      <stop offset="100%" stop-color="#060B15"/>
+    </radialGradient>
+    <linearGradient id="spine-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.35"/>
+      <stop offset="20%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.35"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#A78BFA"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#F59E0B"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#34D399"/>
+    </marker>
+    <filter id="glow-cyan" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-glow)"/>
+  <g id="bp-grid" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680">
+    <path d="M160 20V700 M320 20V700 M480 20V700 M640 20V700 M800 20V700 M960 20V700 M1120 20V700 M24 160H1256 M24 320H1256 M24 480H1256 M24 640H1256" stroke="#26436E" stroke-width="1" stroke-opacity="0.20"/>
+    <path d="M80 20V700 M240 20V700 M400 20V700 M560 20V700 M720 20V700 M880 20V700 M1040 20V700 M1200 20V700 M24 80H1256 M24 240H1256 M24 400H1256 M24 560H1256" stroke="#1E3557" stroke-width="0.6" stroke-opacity="0.12"/>
+  </g>
+  <rect id="draft-frame" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#1F3454" stroke-width="1"/>
+  <g id="corner-marks" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.72">
+    <path d="M24 40V20H44 M1236 20H1256V40 M24 680V700H44 M1236 700H1256V680"/>
+  </g>
+
+  <!-- Header -->
+  <g id="p02-header" data-pptx-bounds="52 36 1110 68">
+    <text x="52" y="53" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8" letter-spacing="1.4">ACT I · CLUSTER TOPOLOGY // 双平面架构</text>
+    <text x="52" y="89" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#E8EEF7">双平面拓扑：控制决策与工作负载彻底解耦</text>
+    <line x1="52" y1="103" x2="124" y2="103" stroke="#38BDF8" stroke-width="2.2"/>
+    <line x1="124" y1="103" x2="1228" y2="103" stroke="#1F3454" stroke-width="1"/>
+  </g>
+
+  <!-- Morph Partner 1A -->
+  <g id="k8s-crest" data-pptx-bounds="1174 40 54 54">
+    <circle cx="1201" cy="67" r="22" fill="#0B1930" stroke="#38BDF8" stroke-width="1.4"/>
+    <use data-icon="simple-icons/kubernetes" x="1187" y="53" width="28" height="28" fill="#38BDF8"/>
+  </g>
+
+  <!-- Control Plane Drafting Zone -->
+  <g id="cp-zone" data-pptx-bounds="186 122 938 158">
+    <rect x="186" y="122" width="938" height="158" fill="#8B5CF6" fill-opacity="0.06" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.65"/>
+    <rect x="186" y="122" width="256" height="28" fill="#8B5CF6" fill-opacity="0.22"/>
+    <text x="198" y="142" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#C4B5FD">CONTROL PLANE · 控制平面</text>
+    <text x="1108" y="142" font-size="16" fill="#9FB0C8" text-anchor="end">生产 HA：≥3 节点跨多可用区</text>
+  </g>
+
+  <!-- Morph Seed 2: Control Plane Components -->
+  <g id="cp-sched" data-pptx-bounds="208 172 204 86">
+    <g id="p02-sched-hex" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="208 172 204 82" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#181534" stroke="#8B5CF6" stroke-width="1.6">
+    <path d="M 217.84 172 L 402.16 172 L 412 181.84 L 412 254 L 412 254 L 208 254 L 208 254 L 208 181.84 Z"/>
+    </g>
+    <use data-icon="tabler-outline/scale" x="220" y="199" width="24" height="24" fill="#C4B5FD"/>
+    <text x="252" y="206" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E8EEF7">scheduler</text>
+    <text x="252" y="232" font-size="16" fill="#A5B4CE">过滤与打分</text>
+  </g>
+
+  <g id="cp-kcm" data-pptx-bounds="430 172 216 86">
+    <g id="p02-kcm-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="430 172 216 82" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#181534" stroke="#8B5CF6" stroke-width="1.6">
+    <path d="M 439.84 172 L 636.16 172 L 646 181.84 L 646 254 L 646 254 L 430 254 L 430 254 L 430 181.84 Z"/>
+    </g>
+    <use data-icon="tabler-outline/refresh" x="442" y="199" width="24" height="24" fill="#C4B5FD"/>
+    <text x="474" y="206" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#E8EEF7">controller-mgr</text>
+    <text x="474" y="232" font-size="16" fill="#A5B4CE">状态调和闭环</text>
+  </g>
+
+  <g id="cp-ccm" data-pptx-bounds="664 172 208 86">
+    <g id="p02-ccm-box" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="664 172 208 82" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#15142C" stroke="#F59E0B" stroke-dasharray="5 3" stroke-width="1.3">
+    <path d="M 673.84 172 L 862.16 172 L 872 181.84 L 872 254 L 872 254 L 664 254 L 664 254 L 664 181.84 Z"/>
+    </g>
+    <use data-icon="tabler-outline/cloud" x="676" y="199" width="24" height="24" fill="#FCD34D"/>
+    <text x="708" y="206" font-family="IBM Plex Mono, Noto Sans SC" font-size="14.5" font-weight="bold" fill="#FDE68A">cloud-cm(可选)</text>
+    <text x="708" y="232" font-size="16" fill="#A5B4CE">云路由 / LB</text>
+  </g>
+
+  <g id="cp-etcd" data-pptx-bounds="896 164 210 98">
+    <g id="p02-etcd-can" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="902 168 78 86" fill="#2E1065" stroke="#A78BFA" stroke-width="1.8">
+    <path d="M 902 177.75 A 39 9.75 0 0 0 980 177.75 L 980 244.25 A 39 9.75 0 0 1 902 244.25 Z" stroke="none"/>
+    <path d="M 902 177.75 A 39 9.75 0 0 1 980 177.75 A 39 9.75 0 0 1 902 177.75 Z" fill="#8270A3" stroke="none"/>
+    <path d="M 980 177.75 A 39 9.75 0 0 1 902 177.75 A 39 9.75 0 0 1 980 177.75 L 980 244.25 A 39 9.75 0 0 1 902 244.25 L 902 177.75" fill="none"/>
+    </g>
+    <use data-icon="simple-icons/etcd" x="927" y="200" width="28" height="28" fill="#DDD6FE"/>
+    <text x="994" y="198" font-family="IBM Plex Mono, Noto Sans SC" font-size="16.5" font-weight="bold" fill="#DDD6FE">etcd</text>
+    <text x="994" y="222" font-size="16" fill="#CBD5E1">Raft KV 存储</text>
+    <text x="994" y="244" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#A78BFA">奇数成员 ≥3</text>
+  </g>
+
+  <!-- Vertical conduits (matching amber marker!) -->
+  <g id="cp-conduits" data-pptx-bounds="296 254 812 72">
+    <line x1="310" y1="258" x2="310" y2="316" stroke="#A78BFA" stroke-width="1.8" marker-start="url(#arr-violet)" marker-end="url(#arr-violet)"/>
+    <line x1="538" y1="258" x2="538" y2="316" stroke="#A78BFA" stroke-width="1.8" marker-start="url(#arr-violet)" marker-end="url(#arr-violet)"/>
+    <line x1="768" y1="258" x2="768" y2="316" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3" marker-start="url(#arr-amber)" marker-end="url(#arr-amber)"/>
+    <line x1="941" y1="258" x2="941" y2="316" stroke="#38BDF8" stroke-width="2.8" marker-start="url(#arr-cyan)" marker-end="url(#arr-cyan)"/>
+    <text x="954" y="294" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#7DD3FC">gRPC 唯一直连</text>
+  </g>
+
+  <!-- Left Client Entry -->
+  <g id="client-entry" data-pptx-bounds="44 306 138 86">
+    <use data-icon="tabler-outline/terminal" x="80" y="310" width="30" height="30" fill="#38BDF8"/>
+    <text x="95" y="362" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E8EEF7" text-anchor="middle">kubectl</text>
+    <text x="95" y="384" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#7DD3FC" text-anchor="middle">HTTPS API</text>
+    <line x1="142" y1="348" x2="182" y2="348" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arr-cyan)"/>
+  </g>
+
+  <!-- Morph Partner 1B & 2A: API Spine -->
+  <g id="spine-bar" data-pptx-bounds="186 320 938 56">
+    <rect x="186" y="320" width="938" height="56" fill="#0B253E" stroke="#38BDF8" stroke-width="2.2" filter="url(#glow-cyan)"/>
+    <rect x="186" y="320" width="938" height="6" fill="url(#spine-grad)"/>
+    <text x="655" y="352" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#E0F2FE" text-anchor="middle" letter-spacing="0.6">kube-apiserver  ·  唯一通信脊柱与状态入口</text>
+    <text x="655" y="370" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC" text-anchor="middle">HTTP REST / WATCH  ·  多实例负载均衡  ·  独占写入 etcd</text>
+  </g>
+
+  <!-- Right Boundary Annotation -->
+  <g id="cloud-boundary" data-pptx-bounds="1136 184 102 186">
+    <path d="M1124 214H1180V256" fill="none" stroke="#F59E0B" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <use data-icon="tabler-outline/world" x="1164" y="264" width="32" height="32" fill="#FCD34D"/>
+    <text x="1180" y="318" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" font-weight="bold" fill="#FCD34D" text-anchor="middle">CLOUD</text>
+    <text x="1180" y="340" font-size="16" fill="#9FB0C8" text-anchor="middle">按需接入</text>
+  </g>
+
+  <!-- Vertical conduits down to Worker Nodes -->
+  <g id="dp-conduits" data-pptx-bounds="316 378 688 52">
+    <line x1="330" y1="382" x2="330" y2="424" stroke="#34D399" stroke-width="1.8" marker-start="url(#arr-emerald)" marker-end="url(#arr-emerald)"/>
+    <line x1="655" y1="382" x2="655" y2="424" stroke="#34D399" stroke-width="1.8" marker-start="url(#arr-emerald)" marker-end="url(#arr-emerald)"/>
+    <line x1="980" y1="382" x2="980" y2="424" stroke="#34D399" stroke-width="1.8" marker-start="url(#arr-emerald)" marker-end="url(#arr-emerald)"/>
+    <text x="344" y="408" font-size="16" fill="#6EE7B7">watch / Lease 心跳</text>
+    <text x="669" y="408" font-size="16" fill="#6EE7B7">PodSpec / 状态上报</text>
+  </g>
+
+  <!-- Data Plane Zone -->
+  <g id="dp-zone" data-pptx-bounds="186 428 938 140">
+    <rect x="186" y="428" width="938" height="140" fill="#10B981" fill-opacity="0.06" stroke="#10B981" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.65"/>
+    <rect x="186" y="428" width="280" height="28" fill="#10B981" fill-opacity="0.20"/>
+    <text x="198" y="448" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#6EE7B7">DATA PLANE · 工作节点池</text>
+    <text x="1108" y="448" font-size="16" fill="#9FB0C8" text-anchor="end">按负载弹性扩缩 · 运行 Pods</text>
+
+    <g id="dp-node-1">
+      <line x1="210" y1="472" x2="466" y2="472" stroke="#10B981" stroke-width="2.2"/>
+      <rect x="210" y="472" width="256" height="80" fill="#0B221D" fill-opacity="0.88"/>
+      <use data-icon="tabler-outline/server" x="224" y="486" width="24" height="24" fill="#34D399"/>
+      <text x="256" y="502" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E8EEF7">Worker Node 01</text>
+      <text x="224" y="527" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" fill="#6EE7B7">kubelet · CRI · proxy</text>
+      <text x="224" y="547" font-size="16" fill="#9FB0C8">Pod A/B 共享网络与卷</text>
+    </g>
+
+    <g id="dp-node-2">
+      <line x1="527" y1="472" x2="783" y2="472" stroke="#10B981" stroke-width="2.2"/>
+      <rect x="527" y="472" width="256" height="80" fill="#0B221D" fill-opacity="0.88"/>
+      <use data-icon="tabler-outline/server" x="541" y="486" width="24" height="24" fill="#34D399"/>
+      <text x="573" y="502" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E8EEF7">Worker Node 02</text>
+      <text x="541" y="527" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" fill="#6EE7B7">kubelet · CRI · proxy</text>
+      <text x="541" y="547" font-size="16" fill="#9FB0C8">Pod C/D 探针与自愈</text>
+    </g>
+
+    <g id="dp-node-n">
+      <line x1="844" y1="472" x2="1100" y2="472" stroke="#10B981" stroke-width="2.2"/>
+      <rect x="844" y="472" width="256" height="80" fill="#0B221D" fill-opacity="0.88"/>
+      <use data-icon="tabler-outline/server-2" x="858" y="486" width="24" height="24" fill="#34D399"/>
+      <text x="890" y="502" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E8EEF7">Worker Node N</text>
+      <text x="858" y="527" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" fill="#6EE7B7">kubelet · CRI · eBPF</text>
+      <text x="858" y="547" font-size="16" fill="#9FB0C8">跨 AZ 容灾自动替换</text>
+    </g>
+  </g>
+
+  <!-- Open Left Side Orientation Key -->
+  <g id="plane-legend" data-pptx-bounds="44 166 128 110">
+    <rect x="44" y="170" width="7" height="36" fill="#8B5CF6"/>
+    <text x="60" y="185" font-size="16" font-weight="bold" fill="#C4B5FD">决策层</text>
+    <text x="60" y="205" font-size="13.5" fill="#9FB0C8">无业务容器</text>
+
+    <rect x="44" y="226" width="7" height="36" fill="#38BDF8"/>
+    <text x="60" y="241" font-size="16" font-weight="bold" fill="#7DD3FC">总线层</text>
+    <text x="60" y="261" font-size="13.5" fill="#9FB0C8">零旁路直连</text>
+  </g>
+  <g id="plane-legend-dp" data-pptx-bounds="44 474 128 48">
+    <rect x="44" y="478" width="7" height="36" fill="#10B981"/>
+    <text x="60" y="493" font-size="16" font-weight="bold" fill="#6EE7B7">执行层</text>
+    <text x="60" y="513" font-size="13.5" fill="#9FB0C8">运行应用 Pod</text>
+  </g>
+
+  <!-- Bottom Key Dimension Metrics (16px legible body) -->
+  <g id="p02-metrics" data-pptx-bounds="52 580 1176 66">
+    <line x1="52" y1="582" x2="1228" y2="582" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="52" y="624" font-family="Space Grotesk, Noto Sans SC" font-size="32" font-weight="bold" fill="#E8EEF7">1+1</text>
+    <text x="128" y="610" font-size="16" font-weight="bold" fill="#C4B5FD">最小可用集群</text>
+    <text x="128" y="632" font-size="16" fill="#9FB0C8">1 控制主机 + 1 工作节点</text>
+
+    <line x1="422" y1="594" x2="422" y2="638" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="450" y="624" font-family="Space Grotesk, Noto Sans SC" font-size="32" font-weight="bold" fill="#34D399">≥3</text>
+    <text x="514" y="610" font-size="16" font-weight="bold" fill="#6EE7B7">生产高可用基准</text>
+    <text x="514" y="632" font-size="16" fill="#9FB0C8">控制节点与奇数 etcd 跨 AZ</text>
+
+    <line x1="818" y1="594" x2="818" y2="638" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="846" y="624" font-family="Space Grotesk, Noto Sans SC" font-size="32" font-weight="bold" fill="#38BDF8">100%</text>
+    <text x="946" y="610" font-size="16" font-weight="bold" fill="#7DD3FC">经 API 脊柱通信</text>
+    <text x="946" y="632" font-size="16" fill="#9FB0C8">etcd 仅接受 API 访问</text>
+  </g>
+
+  <!-- Shared DWG Title Block -->
+  <line id="footer-rule" data-pptx-role="decoration" x1="24" y1="656" x2="1256" y2="656" stroke="#1F3454" stroke-width="1"/>
+  <text id="footer-src" data-pptx-role="footer" x="44" y="683" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#7E95B5">SOURCE · kubernetes.io / Cluster Architecture (2026-05)</text>
+  <rect id="dwg-bg" data-pptx-role="decoration" x="936" y="656" width="320" height="44" fill="#091324" fill-opacity="0.82"/>
+  <line id="dwg-sep1" data-pptx-role="decoration" x1="936" y1="656" x2="936" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <line id="dwg-sep2" data-pptx-role="decoration" x1="1144" y1="656" x2="1144" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <text id="dwg-proj" data-pptx-role="footer" x="950" y="675" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8">K8S ARCH BLUEPRINT</text>
+  <text id="dwg-meta" data-pptx-role="footer" x="950" y="693" font-family="IBM Plex Mono, Noto Sans SC" font-size="10.5" fill="#8BA3C4">TOPOLOGY · NTS</text>
+  <text id="dwg-num" data-pptx-role="page-number" x="1200" y="676" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">DWG-02</text>
+  <text id="dwg-idx" data-pptx-role="page-number" x="1200" y="694" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8" text-anchor="middle">02 / 13</text>
+</svg>

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+  <defs>
+    <radialGradient id="bg-glow" cx="46%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#112442"/>
+      <stop offset="56%" stop-color="#091223"/>
+      <stop offset="100%" stop-color="#060B15"/>
+    </radialGradient>
+    <linearGradient id="spine-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.45"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#A78BFA"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#34D399"/>
+    </marker>
+    <filter id="glow-cyan" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-glow)"/>
+  <g id="bp-grid" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680">
+    <path d="M160 20V700 M320 20V700 M480 20V700 M640 20V700 M800 20V700 M960 20V700 M1120 20V700 M24 160H1256 M24 320H1256 M24 480H1256 M24 640H1256" stroke="#26436E" stroke-width="1" stroke-opacity="0.20"/>
+    <path d="M80 20V700 M240 20V700 M400 20V700 M560 20V700 M720 20V700 M880 20V700 M1040 20V700 M1200 20V700 M24 80H1256 M24 240H1256 M24 400H1256 M24 560H1256" stroke="#1E3557" stroke-width="0.6" stroke-opacity="0.12"/>
+  </g>
+  <rect id="draft-frame" data-pptx-role="decoration" x="24" y="20" width="1232" height="680" fill="none" stroke="#1F3454" stroke-width="1"/>
+  <g id="corner-marks" data-pptx-role="decoration" data-pptx-bounds="24 20 1232 680" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.72">
+    <path d="M24 40V20H44 M1236 20H1256V40 M24 680V700H44 M1236 700H1256V680"/>
+  </g>
+
+  <!-- Header -->
+  <g id="p12-header" data-pptx-bounds="52 36 1106 68">
+    <text x="52" y="53" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" fill="#38BDF8" letter-spacing="1.4">ACT V · UNIFIED COMMUNICATION SPINE // 全链路通信矩阵</text>
+    <text x="52" y="89" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#E8EEF7">每一条集群连线均经 kube-apiserver 中介</text>
+    <line x1="52" y1="103" x2="124" y2="103" stroke="#38BDF8" stroke-width="2.2"/>
+    <line x1="124" y1="103" x2="1228" y2="103" stroke="#1F3454" stroke-width="1"/>
+  </g>
+
+  <!-- Morph Seed 4A (P12 -> P13): Kubernetes Crest -->
+  <g id="k8s-crest" data-pptx-bounds="1174 40 54 54">
+    <circle cx="1201" cy="67" r="22" fill="#0B1930" stroke="#38BDF8" stroke-width="1.4"/>
+    <use data-icon="simple-icons/kubernetes" x="1187" y="53" width="28" height="28" fill="#38BDF8"/>
+  </g>
+
+  <!-- Left Client Entry: kubectl / clients via HTTPS -->
+  <g id="p12-clients" data-pptx-bounds="52 178 234 68">
+    <rect x="52" y="182" width="160" height="58" fill="#0F2038" stroke="#647A99" stroke-width="1.4"/>
+    <use data-icon="tabler-outline/terminal" x="66" y="199" width="24" height="24" fill="#E8EEF7"/>
+    <text x="98" y="209" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#E8EEF7">kubectl</text>
+    <text x="98" y="231" font-size="16" fill="#9FB0C8">Clients</text>
+    <line x1="214" y1="211" x2="294" y2="211" stroke="#38BDF8" stroke-width="2.4" marker-end="url(#arr-cyan)"/>
+    <text x="254" y="201" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#7DD3FC" text-anchor="middle">HTTPS</text>
+  </g>
+
+  <!-- Morph Seed 4B (P12 -> P13): Central Luminous kube-apiserver Spine -->
+  <g id="unified-spine-core" data-pptx-bounds="298 176 382 72">
+    <rect x="298" y="176" width="382" height="72" fill="#0B253E" stroke="#38BDF8" stroke-width="2.6" filter="url(#glow-cyan)"/>
+    <rect x="298" y="176" width="382" height="7" fill="url(#spine-grad)"/>
+    <text x="489" y="212" font-family="Space Grotesk, Noto Sans SC" font-size="22" font-weight="bold" fill="#E0F2FE" text-anchor="middle">kube-apiserver</text>
+    <text x="489" y="236" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC" text-anchor="middle">唯一状态枢纽 · HTTP REST / WATCH</text>
+  </g>
+
+  <!-- Right etcd Cylinder: exclusive gRPC link -->
+  <g id="p12-etcd" data-pptx-bounds="684 166 290 92">
+    <line x1="684" y1="211" x2="776" y2="211" stroke="#38BDF8" stroke-width="11" stroke-opacity="0.16"/>
+    <line x1="684" y1="211" x2="776" y2="211" stroke="#38BDF8" stroke-width="3.2" marker-start="url(#arr-cyan)" marker-end="url(#arr-cyan)"/>
+    <text x="730" y="198" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#7DD3FC" text-anchor="middle">gRPC</text>
+    <text x="730" y="232" font-size="12" fill="#9FB0C8" text-anchor="middle">唯一直连</text>
+
+    <g id="p12-etcd-can" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="can" data-pptx-frame="782 168 186 86" fill="#2A115A" stroke="#A78BFA" stroke-width="2">
+    <path d="M 782 178.75 A 93 10.75 0 0 0 968 178.75 L 968 243.25 A 93 10.75 0 0 1 782 243.25 Z" stroke="none"/>
+    <path d="M 782 178.75 A 93 10.75 0 0 1 968 178.75 A 93 10.75 0 0 1 782 178.75 Z" fill="#7F709C" stroke="none"/>
+    <path d="M 968 178.75 A 93 10.75 0 0 1 782 178.75 A 93 10.75 0 0 1 968 178.75 L 968 243.25 A 93 10.75 0 0 1 782 243.25 L 782 178.75" fill="none"/>
+    </g>
+    <use data-icon="simple-icons/etcd" x="804" y="200" width="30" height="30" fill="#DDD6FE"/>
+    <text x="896" y="216" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#E8EEF7" text-anchor="middle">etcd</text>
+    <text x="896" y="238" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#C4B5FD" text-anchor="middle">ALL STATE</text>
+  </g>
+
+  <!-- Right Insight Callout: Why API-Mediated Matters -->
+  <g id="p12-why-panel" data-pptx-bounds="998 164 230 436">
+    <line x1="998" y1="168" x2="998" y2="594" stroke="#38BDF8" stroke-width="2"/>
+    <text x="1016" y="186" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" font-weight="bold" fill="#38BDF8">ARCHITECTURAL PAYOFF</text>
+
+    <text x="1016" y="232" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#E8EEF7">可插拔</text>
+    <text x="1016" y="260" font-size="16" fill="#9FB0C8">组件彼此解耦，通过<tspan x="1016" dy="24">统一契约按需替换。</tspan></text>
+
+    <line x1="1016" y1="312" x2="1220" y2="312" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="1016" y="348" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#C4B5FD">可观测</text>
+    <text x="1016" y="376" font-size="16" fill="#9FB0C8">每一次状态变迁都是<tspan x="1016" dy="24">一条可追踪 API 事件。</tspan></text>
+
+    <line x1="1016" y1="428" x2="1220" y2="428" stroke="#1F3454" stroke-width="1"/>
+
+    <text x="1016" y="464" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#6EE7B7">零旁路</text>
+    <text x="1016" y="492" font-size="16" fill="#9FB0C8">无组件点对点通信，<tspan x="1016" dy="24">杜绝隐式状态分裂。</tspan></text>
+
+    <text x="1016" y="566" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#FB7185">NO DIRECT BYPASS</text>
+    <text x="1016" y="590" font-size="16" fill="#9FB0C8">全路径受准入管控</text>
+  </g>
+
+  <!-- Vertical Orthogonal Trunk from kube-apiserver down to CP row & Worker row -->
+  <g id="p12-trunk" data-pptx-bounds="162 248 666 232">
+    <!-- Main cyan central trunk -->
+    <line x1="489" y1="252" x2="489" y2="316" stroke="#38BDF8" stroke-width="2.4" marker-start="url(#arr-cyan)"/>
+    <text x="502" y="284" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC">watch / report</text>
+
+    <!-- Branch bar for Control Plane row -->
+    <line x1="176" y1="306" x2="802" y2="306" stroke="#A78BFA" stroke-width="2"/>
+    <line x1="176" y1="306" x2="176" y2="328" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-violet)"/>
+    <line x1="489" y1="306" x2="489" y2="328" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-violet)"/>
+    <line x1="802" y1="306" x2="802" y2="328" stroke="#A78BFA" stroke-width="2" marker-end="url(#arr-violet)"/>
+
+    <!-- Bypass routing around center controller down to Worker bus (kept clearly labeled as API-server watch) -->
+    <path d="M332 306V446" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M646 306V446" fill="none" stroke="#38BDF8" stroke-width="2"/>
+    <line x1="176" y1="446" x2="802" y2="446" stroke="#34D399" stroke-width="2.2"/>
+    <text x="489" y="438" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#6EE7B7" text-anchor="middle">API watch / status 下行与上报总线</text>
+
+    <line x1="176" y1="446" x2="176" y2="472" stroke="#34D399" stroke-width="2" marker-end="url(#arr-emerald)"/>
+    <line x1="489" y1="446" x2="489" y2="472" stroke="#34D399" stroke-width="2" marker-end="url(#arr-emerald)"/>
+    <line x1="802" y1="446" x2="802" y2="472" stroke="#34D399" stroke-width="2" marker-end="url(#arr-emerald)"/>
+  </g>
+
+  <!-- Row 2: Three Control Plane Controllers -->
+  <g id="p12-cp-row" data-pptx-bounds="52 332 874 62">
+    <g id="p12-sched" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="52 334 248 56" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#181534" stroke="#8B5CF6" stroke-width="1.6">
+    <path d="M 58.72 334 L 293.28 334 L 300 340.72 L 300 390 L 300 390 L 52 390 L 52 390 L 52 340.72 Z"/>
+    </g>
+    <text x="176" y="368" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#DDD6FE" text-anchor="middle">kube-scheduler</text>
+
+    <g id="p12-kcm" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="365 334 248 56" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#181534" stroke="#8B5CF6" stroke-width="1.6">
+    <path d="M 371.72 334 L 606.28 334 L 613 340.72 L 613 390 L 613 390 L 365 390 L 365 390 L 365 340.72 Z"/>
+    </g>
+    <text x="489" y="368" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#DDD6FE" text-anchor="middle">controller-mgr</text>
+
+    <g id="p12-ccm" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip2SameRect" data-pptx-frame="678 334 248 56" data-pptx-av-adj1="val 12000" data-pptx-av-adj2="val 0" fill="#1A1508" stroke="#F59E0B" stroke-dasharray="5 3" stroke-width="1.5">
+    <path d="M 684.72 334 L 919.28 334 L 926 340.72 L 926 390 L 926 390 L 678 390 L 678 390 L 678 340.72 Z"/>
+    </g>
+    <text x="802" y="368" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#FDE68A" text-anchor="middle">cloud-cm (可选)</text>
+  </g>
+
+  <!-- Row 3: Worker Nodes 1 / 2 / N (kubelet -> CRI + kube-proxy) -->
+  <g id="p12-workers" data-pptx-bounds="52 474 874 146">
+    <!-- Node 1 -->
+    <rect x="52" y="476" width="248" height="50" fill="#0B2D24" stroke="#10B981" stroke-width="1.6"/>
+    <text x="176" y="507" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#A7F3D0" text-anchor="middle">kubelet (Node 1)</text>
+    <line x1="176" y1="526" x2="176" y2="554" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+    <rect x="52" y="556" width="248" height="56" fill="#091C1B" stroke="#10B981" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="176" y="582" font-size="16" fill="#CBD5E1" text-anchor="middle">Container Runtime</text>
+    <text x="176" y="604" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#6EE7B7" text-anchor="middle">+ kube-proxy</text>
+
+    <!-- Node 2 -->
+    <rect x="365" y="476" width="248" height="50" fill="#0B2D24" stroke="#10B981" stroke-width="1.6"/>
+    <text x="489" y="507" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#A7F3D0" text-anchor="middle">kubelet (Node 2)</text>
+    <line x1="489" y1="526" x2="489" y2="554" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+    <rect x="365" y="556" width="248" height="56" fill="#091C1B" stroke="#10B981" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="489" y="582" font-size="16" fill="#CBD5E1" text-anchor="middle">Container Runtime</text>
+    <text x="489" y="604" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#6EE7B7" text-anchor="middle">+ kube-proxy</text>
+
+    <!-- Node N -->
+    <rect x="678" y="476" width="248" height="50" fill="#0B2D24" stroke="#10B981" stroke-width="1.6"/>
+    <text x="802" y="507" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#A7F3D0" text-anchor="middle">kubelet (Node N)</text>
+    <line x1="802" y1="526" x2="802" y2="554" stroke="#34D399" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+    <rect x="678" y="556" width="248" height="56" fill="#091C1B" stroke="#10B981" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="802" y="582" font-size="16" fill="#CBD5E1" text-anchor="middle">Container Runtime</text>
+    <text x="802" y="604" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#6EE7B7" text-anchor="middle">+ kube-proxy / eBPF</text>
+  </g>
+
+  <!-- Shared DWG Title Block -->
+  <line id="footer-rule" data-pptx-role="decoration" x1="24" y1="656" x2="1256" y2="656" stroke="#1F3454" stroke-width="1"/>
+  <text id="footer-src" data-pptx-role="footer" x="44" y="683" font-family="IBM Plex Mono, Noto Sans SC" font-size="11.5" fill="#7E95B5">SOURCE · kubernetes.io / Component Communication Summary (2026-05)</text>
+  <rect id="dwg-bg" data-pptx-role="decoration" x="936" y="656" width="320" height="44" fill="#091324" fill-opacity="0.82"/>
+  <line id="dwg-sep1" data-pptx-role="decoration" x1="936" y1="656" x2="936" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <line id="dwg-sep2" data-pptx-role="decoration" x1="1144" y1="656" x2="1144" y2="700" stroke="#1F3454" stroke-width="1"/>
+  <text id="dwg-proj" data-pptx-role="footer" x="950" y="675" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8">K8S ARCH BLUEPRINT</text>
+  <text id="dwg-meta" data-pptx-role="footer" x="950" y="693" font-family="IBM Plex Mono, Noto Sans SC" font-size="10.5" fill="#8BA3C4">COMM SPINE · NTS</text>
+  <text id="dwg-num" data-pptx-role="page-number" x="1200" y="676" font-family="IBM Plex Mono, Noto Sans SC" font-size="15.5" font-weight="bold" fill="#38BDF8" text-anchor="middle">DWG-12</text>
+  <text id="dwg-idx" data-pptx-role="page-number" x="1200" y="694" font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#9FB0C8" text-anchor="middle">12 / 13</text>
+</svg>
