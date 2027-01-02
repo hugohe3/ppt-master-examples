@@ -1,0 +1,598 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "duration": 0.5,
+      "stagger": 0.2,
+      "trigger": "after-previous"
+    }
+  },
+  "slides": {
+    "01_couverture": {
+      "groups": {
+        "cover-kicker": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "cover-title-block": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.6
+        },
+        "cover-metrics": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.5
+        }
+      }
+    },
+    "02_sommaire": {
+      "groups": {
+        "toc-header": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "toc-acte-1": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "petal-acte1": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.25,
+          "duration": 0.45
+        },
+        "toc-acte-2": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.45,
+          "duration": 0.45
+        },
+        "petal-acte2": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.5,
+          "duration": 0.45
+        },
+        "toc-acte-3": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.7,
+          "duration": 0.45
+        },
+        "petal-acte3": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 7,
+          "delay": 0.75,
+          "duration": 0.45
+        },
+        "toc-acte-4": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 8,
+          "delay": 0.95,
+          "duration": 0.45
+        },
+        "petal-acte4": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 9,
+          "delay": 1.0,
+          "duration": 0.45
+        }
+      }
+    },
+    "03_acte1_eveil": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "02_sommaire",
+        "pairs": {
+          "castel-facade": {
+            "from": "petal-acte1",
+            "to": "castel-hero"
+          }
+        }
+      },
+      "groups": {
+        "acte1-title": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "acte1-quote": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.45,
+          "duration": 0.5
+        },
+        "acte1-milestones": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.7,
+          "duration": 0.5
+        }
+      }
+    },
+    "04_bing_castel_beranger": {
+      "groups": {
+        "page-header": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "castel-hero": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "milestone-bing": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.4,
+          "duration": 0.5
+        },
+        "milestone-guimard": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.65,
+          "duration": 0.5
+        },
+        "milestone-lavirotte": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.9,
+          "duration": 0.5
+        }
+      }
+    },
+    "05_grammaire_coup_de_fouet": {
+      "groups": {
+        "header-05": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "col-headers-05": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "shift-line": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.5
+        },
+        "shift-material": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.6,
+          "duration": 0.5
+        },
+        "shift-total-art": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.85,
+          "duration": 0.5
+        },
+        "ironwork-plate": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.45,
+          "duration": 0.6
+        }
+      }
+    },
+    "06_acte2_fer_verre": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.65
+      },
+      "groups": {
+        "grand-palais-arches": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.65
+        },
+        "acte2-title": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.3,
+          "duration": 0.55
+        },
+        "acte2-lead": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.5
+        }
+      }
+    },
+    "07_exposition_1900": {
+      "groups": {
+        "header-07": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "chart-header-07": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "expo-paris-attendance": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "up" },
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.65
+        },
+        "chart-note-07": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.65,
+          "duration": 0.45
+        },
+        "grand-palais-card": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.55,
+          "duration": 0.55
+        }
+      }
+    },
+    "08_guimard_metro": {
+      "groups": {
+        "header-08": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "guimard-metro-photo": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.55
+        },
+        "guimard-metro-caption": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.45
+        },
+        "guimard-lead": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.35,
+          "duration": 0.45
+        },
+        "guimard-metro-corpus": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.55,
+          "duration": 0.6
+        },
+        "guimard-protection": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.85,
+          "duration": 0.45
+        }
+      }
+    },
+    "09_cathedrales_verre": {
+      "groups": {
+        "header-09": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "plate-samaritaine": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.55
+        },
+        "info-samaritaine": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.5
+        },
+        "dome-metric-pivot": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.55,
+          "duration": 0.5
+        },
+        "plate-lafayette": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.65,
+          "duration": 0.55
+        },
+        "info-lafayette": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 6,
+          "delay": 0.8,
+          "duration": 0.5
+        }
+      }
+    },
+    "10_acte3_arts_courbe": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.65
+      },
+      "groups": {
+        "acte3-title": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.55
+        },
+        "acte3-body": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.3,
+          "duration": 0.5
+        },
+        "acte3-artists": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.45
+        },
+        "mucha-vitrine": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.25,
+          "duration": 0.65
+        }
+      }
+    },
+    "11_mucha_lalique": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "10_acte3_arts_courbe",
+        "pairs": {
+          "mucha-poster": {
+            "from": "mucha-vitrine",
+            "to": "mucha-vitrine"
+          }
+        }
+      },
+      "groups": {
+        "header-11": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.1,
+          "duration": 0.45
+        },
+        "mucha-label": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.3,
+          "duration": 0.5
+        },
+        "lalique-vitrine": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.5,
+          "duration": 0.55
+        },
+        "lalique-label": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.75,
+          "duration": 0.5
+        }
+      }
+    },
+    "12_paris_ecole_nancy": {
+      "groups": {
+        "header-12": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "pole-paris": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.5
+        },
+        "pole-nancy": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.45,
+          "duration": 0.5
+        },
+        "nancy-vitrine": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.45,
+          "duration": 0.55
+        },
+        "convergence-1912": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 5,
+          "delay": 0.75,
+          "duration": 0.5
+        }
+      }
+    },
+    "13_reperes_patrimoniaux": {
+      "groups": {
+        "header-13": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.45
+        },
+        "back-to-toc": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.15,
+          "duration": 0.4
+        },
+        "paris-art-nouveau-landmarks": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.3,
+          "duration": 0.55
+        },
+        "table-note-13": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.65,
+          "duration": 0.45
+        }
+      }
+    },
+    "14_cloture_heritage": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.65
+      },
+      "groups": {
+        "paris-twilight-capsules": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.65
+        },
+        "ending-title": {
+          "effect": "entrance_rise_up",
+          "trigger": "with-previous",
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.55
+        },
+        "ending-prose": {
+          "effect": "entrance_fade",
+          "trigger": "with-previous",
+          "order": 3,
+          "delay": 0.5,
+          "duration": 0.5
+        },
+        "ending-anchors": {
+          "effect": "entrance_wipe",
+          "effect_options": { "direction": "right" },
+          "trigger": "with-previous",
+          "order": 4,
+          "delay": 0.75,
+          "duration": 0.55
+        }
+      }
+    }
+  }
+}

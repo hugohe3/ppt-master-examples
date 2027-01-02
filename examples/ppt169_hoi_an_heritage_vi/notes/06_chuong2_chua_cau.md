@@ -1,0 +1,1 @@
+Bước sang Chương Hai, chúng ta dừng chân trước biểu tượng kiến trúc gắn liền với tên tuổi Hội An suốt hơn bốn thế kỷ: Chùa Cầu, hay còn gọi là Lai Viễn Kiều, có nghĩa là cầu đón khách phương xa. Khởi dựng vào khoảng năm 1593 trong khu Phố Nhật và vừa khánh thành dự án đại trùng tu ngày mùng ba tháng tám năm 2024, công trình kết tinh sâu sắc cuộc gặp gỡ văn hóa Việt, Nhật và Hoa.
