@@ -1,63 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Source Serif 4', LXGW WenKai">
   <defs>
-    <radialGradient cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#EDF4EE" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0" />
+    <radialGradient id="spring-halo-04" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DCEAE1" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#EBF3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1280" height="720" fill="#FAF6EE" />
-  <g id="p04-specimen-stage" data-pptx-bounds="62 67.5 468.5 578.47">
-    <circle cx="286" cy="362" r="224" fill="url(#gradient-1)" stroke="none" />
-    <image href="../images/elem_lichun.png" x="84" y="92" width="404" height="520" preserveAspectRatio="xMidYMid meet" />
-    <text x="286" y="640.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5A5349">01 / 24 · 立春水彩植物标本</text>
-    <line x1="530" y1="68" x2="530" y2="640" fill="none" stroke="#C9DACB" stroke-width="1" stroke-opacity="1" />
+
+  <!-- Native flat background + Xuan rice-paper texture -->
+  <rect id="bg-base" x="0" y="0" width="1280" height="720" fill="#FAF6EE"/>
+  <image id="xuan-paper-bg" data-pptx-role="background" href="../images/xuan_ground.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Minimal almanac rules & top season indicator -->
+  <rect id="season-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#235D43"/>
+  <line id="spine-rule" data-pptx-role="decoration" x1="518" y1="54" x2="518" y2="652" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="rule-1" data-pptx-role="decoration" x1="560" y1="168" x2="1216" y2="168" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="rule-2" data-pptx-role="decoration" x1="560" y1="364" x2="1216" y2="364" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="footer-rule" data-pptx-role="decoration" x1="64" y1="666" x2="1216" y2="666" stroke="#D8CFC0" stroke-width="1"/>
+
+  <!-- Quiet running header -->
+  <text id="p04-crumb" data-pptx-role="header" x="64" y="48" font-family="Inter, Noto Sans SC Medium" font-size="14" font-weight="normal" fill="#235D43" letter-spacing="1.5">春卷 · 〇一 / 二十四 · 生发之始</text>
+
+  <!-- Morph-ready Ecliptic Progress Ring (01/24 = 15deg arc) -->
+  <g id="ecliptic-dial" data-pptx-bounds="1138 30 78 78">
+    <circle cx="1177" cy="69" r="32" fill="none" stroke="#E2D9CA" stroke-width="6"/>
+    <g id="p04-ecliptic-arc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="1142 34 70 70" data-pptx-av-adj1="val 16200000" data-pptx-av-adj2="val 17100000" data-pptx-av-adj3="val 18000" fill="#235D43" stroke="none">
+    <path d="M 1177 34 A 35 35 0 0 1 1186.06 35.19 L 1182.8 47.36 A 22.4 22.4 0 0 0 1177 46.6 Z"/>
+    </g>
+    <text x="1177" y="75" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#235D43" text-anchor="middle">315°</text>
   </g>
-  <g id="p04-header" data-pptx-bounds="568 58 644 158">
-    <text x="568" y="73.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#2D6A4F">春卷第 1 节 · 岁首启新</text>
-    <text x="568" y="142.4" font-size="64" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">立春</text>
-    <rect x="728" y="108" width="58" height="30" rx="3" fill="#B85038" stroke="none" />
-    <text x="757" y="129" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">节气</text>
-    <rect x="568" y="174" width="644" height="42" rx="2" fill="#EDF4EE" stroke="none" />
-    <use data-icon="tabler-outline/clock" x="584" y="185" size="20" fill="#2D6A4F" stroke-width="2" />
-    <text x="612" y="198.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">2026-02-04 04:02 (UTC+8)</text>
-    <use data-icon="tabler-outline/compass" x="936" y="185" size="20" fill="#2D6A4F" stroke-width="2" />
-    <text x="964" y="198.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#2D6A4F">太阳黄经 315°</text>
+
+  <!-- Left Botanical Specimen Showcase (Open, Unboxed) -->
+  <g id="p04-specimen" data-pptx-bounds="56 80 436 568">
+    <text x="64" y="216" font-family="Ma Shan Zheng" font-size="112" font-weight="normal" fill="#235D43" fill-opacity="0.09">立春</text>
+    <circle cx="274" cy="348" r="196" fill="url(#spring-halo-04)"/>
+    <image href="../images/elem_lichun_fit.png" x="84" y="144" width="380" height="385" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="84" y="556" width="52" height="28" rx="4" fill="#A6442E"/>
+    <text x="110" y="576" font-family="Inter, Noto Sans SC Medium" font-size="14" font-weight="normal" fill="#FAF6EE" text-anchor="middle">节气</text>
+    <text x="148" y="577" font-family="IBM Plex Mono, Noto Sans SC" font-size="18" font-weight="bold" fill="#1F2421">2026-02-04  04:02</text>
+    <text x="84" y="612" font-family="Inter, Noto Sans SC" font-size="15" font-weight="normal" fill="#525B55">太阳黄经 315° · 农历丙午年岁首 · 阳气初升</text>
   </g>
-  <g id="p04-phenology" data-pptx-bounds="567.3 238 645.03 168.7">
-    <use data-icon="tabler-outline/book-2" x="568" y="240" size="20" fill="#2D6A4F" stroke-width="2" />
-    <text x="596" y="253.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#2D6A4F">《月令七十二候》三候物候</text>
-    <rect x="568" y="278" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#2D6A4F" stroke-width="1.4" />
-    <text x="595" y="297.625" font-size="15" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2D6A4F">一候</text>
-    <text x="638" y="294.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">东风解冻</text>
-    <text x="768" y="295.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">东风送暖，凝冬冻土由表及里渐次消融</text>
-    <line x1="568" y1="314" x2="1212" y2="314" fill="none" stroke="#DDD3C2" stroke-width="0.65" stroke-opacity="1" />
-    <rect x="568" y="328" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#2D6A4F" stroke-width="1.4" />
-    <text x="595" y="347.625" font-size="15" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2D6A4F">二候</text>
-    <text x="638" y="344.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">蛰虫始振</text>
-    <text x="768" y="345.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">冬眠土中的蛰虫感知阳气初动而苏醒</text>
-    <line x1="568" y1="364" x2="1212" y2="364" fill="none" stroke="#DDD3C2" stroke-width="0.65" stroke-opacity="1" />
-    <rect x="568" y="378" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#2D6A4F" stroke-width="1.4" />
-    <text x="595" y="397.625" font-size="15" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2D6A4F">三候</text>
-    <text x="638" y="394.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">鱼陟负冰</text>
-    <text x="768" y="395.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">河面坚冰渐裂，游鱼上浮犹负碎冰而行</text>
+
+  <!-- Right Title & Poetic Standfirst -->
+  <g id="p04-title" data-pptx-bounds="560 44 560 112">
+    <text x="560" y="108" font-family="'Source Serif 4', Noto Serif SC" font-size="64" font-weight="bold" fill="#1F2421">立春</text>
+    <text x="708" y="96" font-family="Playfair Display, Noto Serif SC Medium" font-size="22" font-weight="normal" fill="#235D43">Lì Chūn · 岁首迎新</text>
+    <text x="560" y="144" font-size="19" font-weight="normal" fill="#525B55">立，建始也；春木之气始至，故谓之立春。</text>
   </g>
-  <g id="p04-custom-journal" data-pptx-bounds="567.5 433.5 645 166.5">
-    <line x1="568" y1="434" x2="1212" y2="434" fill="none" stroke="#C9DACB" stroke-width="1" stroke-opacity="1" />
-    <use data-icon="tabler-outline/bowl-chopsticks" x="568" y="456" size="20" fill="#2D6A4F" stroke-width="2" />
-    <text x="596" y="469.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#2D6A4F">传统食俗</text>
-    <text x="584" y="509" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">咬春吃春饼、打春鞭土牛</text>
-    <text x="584" y="540.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="286">以薄饼卷生鲜时蔬「咬春」，<tspan x="584" dy="29.45" data-paragraph-join-space="0">民间行打春礼祈愿岁稔丰登。</tspan></text>
-    <rect x="568" y="492" width="3" height="79.5" fill="#2D6A4F" stroke="none" />
-    <rect x="896" y="454" width="316" height="146" rx="2" fill="#FBF0EC" stroke="none" />
-    <rect x="896" y="454" width="4" height="146" fill="#B85038" stroke="none" />
-    <use data-icon="tabler-outline/pencil" x="914" y="470" size="18" fill="#B85038" stroke-width="2" />
-    <text x="940" y="483.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#9B3D27">手账小事</text>
-    <text x="914" y="517" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E" data-pptx-reflow-width="276">卷春饼写春日愿望，为 2026<tspan x="914" dy="31" data-paragraph-join-space="1">岁时手账落笔第一行春</tspan><tspan x="914" dy="31" data-paragraph-join-space="0">日心愿。</tspan></text>
+
+  <!-- Three Phenologies (三候物候) -->
+  <g id="p04-phenology" data-pptx-bounds="560 184 656 168">
+    <use data-icon="tabler-outline/leaf" x="560" y="186" width="20" height="20" fill="#235D43"/>
+    <text x="588" y="202" font-family="Inter, Noto Sans SC Medium" font-size="15" font-weight="normal" fill="#235D43" letter-spacing="1">三候物候 · 《月令七十二候集解》</text>
+
+    <rect x="560" y="220" width="4" height="28" fill="#A6442E"/>
+    <text x="576" y="241" font-family="Inter, Noto Sans SC Medium" font-size="15" font-weight="normal" fill="#A6442E">一候</text>
+    <text x="622" y="242" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">东风解冻</text>
+    <text x="718" y="242" font-size="18" font-weight="normal" fill="#3D4640">和煦春风吹散严寒，冰封河面渐次消融</text>
+
+    <rect x="560" y="266" width="4" height="28" fill="#235D43"/>
+    <text x="576" y="287" font-family="Inter, Noto Sans SC Medium" font-size="15" font-weight="normal" fill="#235D43">二候</text>
+    <text x="622" y="288" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">蛰虫始振</text>
+    <text x="718" y="288" font-size="18" font-weight="normal" fill="#3D4640">冬眠土中的虫蚁感知地暖，在洞中苏醒微动</text>
+
+    <rect x="560" y="312" width="4" height="28" fill="#235D43" fill-opacity="0.65"/>
+    <text x="576" y="333" font-family="Inter, Noto Sans SC Medium" font-size="15" font-weight="normal" fill="#235D43">三候</text>
+    <text x="622" y="334" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">鱼陟负冰</text>
+    <text x="718" y="334" font-size="18" font-weight="normal" fill="#3D4640">水底游鱼上浮至河面，背负尚存碎冰游弋</text>
   </g>
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="67.6 671.6 1144.8 28.4">
-    <line x1="68" y1="672" x2="1212" y2="672" fill="none" stroke="#DDD3C2" stroke-width="0.8" stroke-opacity="1" />
-    <circle cx="74" cy="692" r="3.5" fill="#2D6A4F" stroke="none" />
-    <text x="88" y="694.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">二十四节气 · 全年手账 | 春卷 · 生发 · 立春</text>
-    <text x="1212" y="694.75" font-size="15" font-family="Source Serif 4, LXGW WenKai" text-anchor="end" font-weight="normal" font-style="normal" fill="#2D6A4F">04 / 31</text>
+
+  <!-- Customs (南北食俗) -->
+  <g id="p04-customs" data-pptx-bounds="560 382 656 122">
+    <use data-icon="tabler-outline/bowl-chopsticks" x="560" y="384" width="20" height="20" fill="#A6442E"/>
+    <text x="588" y="400" font-family="Inter, Noto Sans SC Medium" font-size="15" font-weight="normal" fill="#A6442E" letter-spacing="1">岁时食俗 · 咬春与打春</text>
+    <text x="560" y="436" font-size="19" font-weight="normal" fill="#1F2421">南北皆有「咬春」旧俗：烙薄饼卷生菜、萝卜与豆芽作春饼春卷，一口<tspan x="560" dy="30">尝尽春日生机；古时更行「打春」鞭土牛礼，劝课农桑、祈愿丰年。</tspan></text>
   </g>
+
+  <!-- Today's Journal Prompt (今日手账) -->
+  <g id="p04-journal" data-pptx-bounds="560 518 656 126">
+    <rect x="560" y="518" width="656" height="126" rx="8" fill="#EBF3EE"/>
+    <rect x="560" y="518" width="5" height="126" fill="#235D43"/>
+    <use data-icon="tabler-outline/writing" x="584" y="534" width="20" height="20" fill="#235D43"/>
+    <text x="612" y="550" font-family="Inter, Noto Sans SC Medium" font-size="15" font-weight="normal" fill="#235D43" letter-spacing="1">今日手账小事</text>
+    <text x="584" y="586" font-size="19" font-weight="normal" fill="#1F2421">亲手卷一盘时蔬春饼，品尝今年第一口春芽鲜味；在手账扉页写下<tspan x="584" dy="30">三个想在春天发芽的心愿，用轻盈的第一步开启丙午节气年。</tspan></text>
+  </g>
+
+  <!-- Footer -->
+  <text id="p04-footer" data-pptx-role="footer" x="64" y="692" font-family="Inter, Noto Sans SC" font-size="14" font-weight="normal" fill="#525B55">二十四节气 · 全年手账  |  春卷 · 生发</text>
+  <text id="p04-page-num" data-pptx-role="page-number" x="1216" y="692" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="normal" fill="#525B55" text-anchor="end">04 / 31</text>
 </svg>

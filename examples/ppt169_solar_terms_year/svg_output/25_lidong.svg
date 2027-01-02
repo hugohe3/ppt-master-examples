@@ -1,63 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Source Serif 4', LXGW WenKai">
   <defs>
-    <radialGradient cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#EDF2F7" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0" />
+    <radialGradient id="winter-halo-25" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D9E2EC" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#ECEFF4" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1280" height="720" fill="#FAF6EE" />
-  <g id="p25-specimen-stage" data-pptx-bounds="72 67.5 458.5 578.47">
-    <circle cx="286" cy="362" r="214" fill="url(#gradient-1)" stroke="none" />
-    <image href="../images/elem_lidong.png" x="84" y="102" width="404" height="502" preserveAspectRatio="xMidYMid meet" />
-    <text x="286" y="640.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5A5349">19 / 24 · 立冬水彩植物标本</text>
-    <line x1="530" y1="68" x2="530" y2="640" fill="none" stroke="#C8D5E2" stroke-width="1" stroke-opacity="1" />
+
+  <rect id="bg-base" x="0" y="0" width="1280" height="720" fill="#FAF6EE"/>
+  <image id="xuan-paper-bg" data-pptx-role="background" href="../images/xuan_ground.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <rect id="season-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#25415E"/>
+  <line id="spine-rule" data-pptx-role="decoration" x1="518" y1="54" x2="518" y2="652" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="rule-1" data-pptx-role="decoration" x1="560" y1="168" x2="1216" y2="168" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="rule-2" data-pptx-role="decoration" x1="560" y1="364" x2="1216" y2="364" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="footer-rule" data-pptx-role="decoration" x1="64" y1="666" x2="1216" y2="666" stroke="#D8CFC0" stroke-width="1"/>
+
+  <text id="p25-crumb" data-pptx-role="header" x="64" y="48" font-family="Inter, Noto Sans SC Medium" font-size="14" fill="#25415E" letter-spacing="1.5">冬卷 · 一九 / 二十四 · 孟冬始藏</text>
+
+  <!-- Morph-ready Ecliptic Progress Ring (19/24 = 285deg arc) -->
+  <g id="ecliptic-dial" data-pptx-bounds="1138 30 78 78">
+    <circle cx="1177" cy="69" r="32" fill="none" stroke="#E2D9CA" stroke-width="6"/>
+    <g id="p25-ecliptic-arc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="1142 34 70 70" data-pptx-av-adj1="val 16200000" data-pptx-av-adj2="val 11700000" data-pptx-av-adj3="val 18000" fill="#25415E" stroke="none">
+    <path d="M 1177 34 A 35 35 0 0 1 1177 104 A 35 35 0 0 1 1143.19 59.94 L 1155.36 63.2 A 22.4 22.4 0 0 0 1198.64 74.8 A 22.4 22.4 0 0 0 1177 46.6 Z"/>
+    </g>
+    <text x="1177" y="75" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#25415E" text-anchor="middle">225°</text>
   </g>
-  <g id="p25-header" data-pptx-bounds="568 58 644 158">
-    <text x="568" y="73.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#2C4968">冬卷第 1 节 · 万物收藏</text>
-    <text x="568" y="142.4" font-size="64" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">立冬</text>
-    <rect x="728" y="108" width="58" height="30" rx="3" fill="#A83228" stroke="none" />
-    <text x="757" y="129" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">节气</text>
-    <rect x="568" y="174" width="644" height="42" rx="2" fill="#EDF2F7" stroke="none" />
-    <use data-icon="tabler-outline/clock" x="584" y="185" size="20" fill="#2C4968" stroke-width="2" />
-    <text x="612" y="198.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">2026-11-07 17:52 (UTC+8)</text>
-    <use data-icon="tabler-outline/compass" x="936" y="185" size="20" fill="#2C4968" stroke-width="2" />
-    <text x="964" y="198.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#2C4968">太阳黄经 225°</text>
+
+  <!-- Left Botanical Specimen Showcase -->
+  <g id="p25-specimen" data-pptx-bounds="56 80 436 568">
+    <text x="64" y="216" font-family="Ma Shan Zheng" font-size="112" fill="#25415E" fill-opacity="0.09">立冬</text>
+    <circle cx="274" cy="348" r="196" fill="url(#winter-halo-25)"/>
+    <image href="../images/elem_lidong_fit.png" x="74" y="182" width="400" height="327" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="84" y="556" width="52" height="28" rx="4" fill="#9E2B25"/>
+    <text x="110" y="576" font-family="Inter, Noto Sans SC Medium" font-size="14" fill="#FAF6EE" text-anchor="middle">节气</text>
+    <text x="148" y="577" font-family="IBM Plex Mono, Noto Sans SC" font-size="18" font-weight="bold" fill="#1F2421">2026-11-07  17:52</text>
+    <text x="84" y="612" font-family="Inter, Noto Sans SC" font-size="15" fill="#525B55">太阳黄经 225° · 收藏万物 · 寒冬启幕</text>
   </g>
-  <g id="p25-phenology" data-pptx-bounds="567.3 238 645.03 168.7">
-    <use data-icon="tabler-outline/book-2" x="568" y="240" size="20" fill="#2C4968" stroke-width="2" />
-    <text x="596" y="253.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#2C4968">《月令七十二候》三候物候</text>
-    <rect x="568" y="278" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#2C4968" stroke-width="1.4" />
-    <text x="595" y="297.8125" font-size="15.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2C4968">一候</text>
-    <text x="638" y="294.275" font-size="21.5" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">水始冰</text>
-    <text x="806" y="295.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">北国寒潮渐至，浅塘水面初结薄冰</text>
-    <line x1="568" y1="314" x2="1212" y2="314" fill="none" stroke="#DDD3C2" stroke-width="0.65" stroke-opacity="1" />
-    <rect x="568" y="328" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#2C4968" stroke-width="1.4" />
-    <text x="595" y="347.8125" font-size="15.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2C4968">二候</text>
-    <text x="638" y="344.275" font-size="21.5" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">地始冻</text>
-    <text x="806" y="345.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">寒气入土，原野表层渐见凝冻</text>
-    <line x1="568" y1="364" x2="1212" y2="364" fill="none" stroke="#DDD3C2" stroke-width="0.65" stroke-opacity="1" />
-    <rect x="568" y="378" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#2C4968" stroke-width="1.4" />
-    <text x="595" y="397.8125" font-size="15.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2C4968">三候</text>
-    <text x="638" y="394.275" font-size="21.5" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">雉入大水为蜃</text>
-    <text x="806" y="395.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">野雉隐匿林深，古人观海滨大蛤文彩志之</text>
+
+  <!-- Right Title & Lead -->
+  <g id="p25-title" data-pptx-bounds="560 44 560 112">
+    <text x="560" y="108" font-family="'Source Serif 4', Noto Serif SC" font-size="64" font-weight="bold" fill="#1F2421">立冬</text>
+    <text x="708" y="96" font-family="Playfair Display, Noto Serif SC Medium" font-size="22" fill="#25415E">Lì Dōng · 万物收藏，规避寒冷</text>
+    <text x="560" y="144" font-size="19" fill="#525B55">冬，终也，万物收藏也；水冰地冻，生机转入静谧蓄养。</text>
   </g>
-  <g id="p25-custom-journal" data-pptx-bounds="567.5 433.5 645 172.2">
-    <line x1="568" y1="434" x2="1212" y2="434" fill="none" stroke="#C8D5E2" stroke-width="1" stroke-opacity="1" />
-    <use data-icon="tabler-outline/bowl-chopsticks" x="568" y="456" size="20" fill="#2C4968" stroke-width="2" />
-    <text x="596" y="469.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#2C4968">传统食俗</text>
-    <text x="584" y="509" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">立冬补冬、北方吃饺子</text>
-    <text x="584" y="540.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="286">立冬为秋冬交子之时，北方以热<tspan x="584" dy="29.45" data-paragraph-join-space="0">饺子「交子」御寒，民间讲究进</tspan><tspan x="584" dy="29.45" data-paragraph-join-space="0">补养藏精气。</tspan></text>
-    <rect x="568" y="492" width="3" height="108.95" fill="#2C4968" stroke="none" />
-    <rect x="896" y="454" width="316" height="115" rx="2" fill="#FAEEED" stroke="none" />
-    <rect x="896" y="454" width="4" height="115" fill="#A83228" stroke="none" />
-    <use data-icon="tabler-outline/pencil" x="914" y="470" size="18" fill="#A83228" stroke-width="2" />
-    <text x="940" y="483.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#932820">手账小事</text>
-    <text x="914" y="517" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E" data-pptx-reflow-width="276">煮热饺调暖灯开冬日书单，在<tspan x="914" dy="31" data-paragraph-join-space="0">渐长的冬夜里安顿阅读节奏。</tspan></text>
+
+  <!-- Three Phenologies -->
+  <g id="p25-phenology" data-pptx-bounds="560 184 656 168">
+    <use data-icon="tabler-outline/snowflake" x="560" y="186" width="20" height="20" fill="#25415E"/>
+    <text x="588" y="202" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#25415E" letter-spacing="1">三候物候 · 《月令七十二候集解》</text>
+
+    <rect x="560" y="220" width="4" height="28" fill="#9E2B25"/>
+    <text x="576" y="241" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#9E2B25">一候</text>
+    <text x="622" y="242" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">水始冰</text>
+    <text x="718" y="242" font-size="18" fill="#3D4640">北方冷空气频至，清晨河面开始凝结薄冰</text>
+
+    <rect x="560" y="266" width="4" height="28" fill="#25415E"/>
+    <text x="576" y="287" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#25415E">二候</text>
+    <text x="622" y="288" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">地始冻</text>
+    <text x="718" y="288" font-size="18" fill="#3D4640">寒意深入地表土层，田野泥土开始上冻变硬</text>
+
+    <rect x="560" y="312" width="4" height="28" fill="#25415E" fill-opacity="0.65"/>
+    <text x="576" y="333" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#25415E">三候</text>
+    <text x="622" y="334" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">雉入大水为蜃</text>
+    <text x="758" y="334" font-size="18" fill="#3D4640">野鸡匿迹，古人见海滨大蛤纹彩相类</text>
   </g>
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="67.6 671.6 1144.8 28.4">
-    <line x1="68" y1="672" x2="1212" y2="672" fill="none" stroke="#DDD3C2" stroke-width="0.8" stroke-opacity="1" />
-    <circle cx="74" cy="692" r="3.5" fill="#2C4968" stroke="none" />
-    <text x="88" y="694.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">二十四节气 · 全年手账 | 冬卷 · 闭藏 · 立冬</text>
-    <text x="1212" y="694.75" font-size="15" font-family="Source Serif 4, LXGW WenKai" text-anchor="end" font-weight="normal" font-style="normal" fill="#2C4968">25 / 31</text>
+
+  <!-- Customs -->
+  <g id="p25-customs" data-pptx-bounds="560 382 656 122">
+    <use data-icon="tabler-outline/bowl-chopsticks" x="560" y="384" width="20" height="20" fill="#9E2B25"/>
+    <text x="588" y="400" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#9E2B25" letter-spacing="1">岁时食俗 · 立冬补冬与交子饺</text>
+    <text x="560" y="436" font-size="19" fill="#1F2421">「立冬补冬，补嘴空」：北方家家包热腾腾的饺子取秋冬之<tspan x="560" dy="30">「交子」吉意；南方则炖煮姜母鸭、羊肉炉与甘蔗暖身御寒。</tspan></text>
   </g>
+
+  <!-- Journal Prompt -->
+  <g id="p25-journal" data-pptx-bounds="560 518 656 126">
+    <rect x="560" y="518" width="656" height="126" rx="8" fill="#ECEFF4"/>
+    <rect x="560" y="518" width="5" height="126" fill="#25415E"/>
+    <use data-icon="tabler-outline/writing" x="584" y="534" width="20" height="20" fill="#25415E"/>
+    <text x="612" y="550" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#25415E" letter-spacing="1">今日手账小事</text>
+    <text x="584" y="586" font-size="19" fill="#1F2421">夜里煮一盘皮薄馅香的热饺子，把书桌台灯调到柔和暖黄光，<tspan x="584" dy="30">在手账里列一张陪你度过长夜的「冬日慢读书单」。</tspan></text>
+  </g>
+
+  <text id="p25-footer" data-pptx-role="footer" x="64" y="692" font-family="Inter, Noto Sans SC" font-size="14" fill="#525B55">二十四节气 · 全年手账  |  冬卷 · 闭藏</text>
+  <text id="p25-page-num" data-pptx-role="page-number" x="1216" y="692" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#525B55" text-anchor="end">25 / 31</text>
 </svg>

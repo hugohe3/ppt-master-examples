@@ -1,87 +1,87 @@
 # 01_cover
 
-Welcome to Brutalism: An Architectural Field Guide, a visual monograph surveying seventy-five years of raw concrete architecture from nineteen fifty to twenty twenty-six. The central argument of this guide is simple: Brutalism is an ethic of raw structure and civic honesty, not an aesthetic of cruelty. Framed beside London's Barbican Estate, the deck is organized into three parts covering origins and formal anatomy, global civic and campus landmarks, and contemporary reception, heritage battles, and a five-point field checklist.
+Welcome to Brutalism: An Architectural Field Guide. Standing before London's Barbican Estate, seen here through four stepped apertures that echo its own concrete walkways and towers, we begin with a single corrective thesis: Brutalism is an ethic of raw structure, not an aesthetic of cruelty. Across fifteen plates organized into three acts, this monograph traces how the movement emerged in nineteen-fifties Europe, scaled across five continents into civic halls and university campuses, weathered decades of public backlash, and sparked an unexpected revival in the twenty-first century.
 
 ---
 
-# 02_etymology
+# 02_etymology_timeline
 
-To read Brutalist architecture accurately, we have to start with a crucial etymological correction. The movement's name does not come from harshness or aggression; it descends from the Swedish term nybrutalism, coined by architect Hans Asplund in nineteen fifty for Bengt Edman and Lennart Holm's brick Villa Göth in Uppsala, and from the French phrase béton brut, meaning raw board-formed concrete. Alison and Peter Smithson introduced the term into English print in November nineteen fifty-three before completing Hunstanton School in nineteen fifty-four, and critic Reyner Banham cemented the concept in his nineteen fifty-five Architectural Review essay and nineteen sixty-six book Ethic or Aesthetic, building on earlier material honesty in Le Corbusier, Louis Kahn, Mies van der Rohe's nineteen forty-six IIT campus, and Alvar Aalto.
-
----
-
-# 03_decade_boom
-
-Quantitative evidence from Wikipedia's survey of thirty-seven dated built works shows just how concentrated Brutalism's construction boom really was. Forty-nine percent of those profiled works—eighteen of thirty-seven—were built in the nineteen sixties alone, representing a three point six times surge over the five foundational works of the nineteen fifties. While the fifties established early British schools and Swedish brick prototypes, the sixties saw an explosion of welfare-state civic halls, public cultural centers, and higher-education campuses, followed by nine late monuments in the seventies, a steep postmodern retreat to just two works across the eighties and nineties, and a renewed three-work Neobrutalist wave in the two thousands and twenty tens.
+To read Brutalist architecture accurately, we first have to clear up the most common misconception surrounding its name. In nineteen-fifty, Swedish architect Hans Asplund coined the term nybrutalism to describe Bengt Edman and Lennart Holm's brick-and-concrete Villa Göth in Uppsala. Three years later, Alison and Peter Smithson brought the phrase into print in November nineteen-fifty-three and gave it built expression at Hunstanton School in nineteen-fifty-four, leaving structural steel and a campus water tower completely exposed. The turning point arrived in nineteen-fifty-five, when critic Reyner Banham published his manifesto in The Architectural Review, tying French art brut to Le Corbusier's phrase béton brut, meaning raw concrete fresh from timber formwork. By the time Banham published his nineteen-sixty-six book asking whether Brutalism was an ethic or an aesthetic, precursors from Le Corbusier and Louis Kahn to Mies van der Rohe's nineteen-forty-six IIT hall and Alvar Aalto had already cemented raw materiality as a global architectural language.
 
 ---
 
-# 04_banham_triad
+# 03_decade_boom_chart
 
-In nineteen fifty-five, Reyner Banham distilled New Brutalism into three ethical principles: formal legibility of plan, clear exhibition of structure, and materials valued strictly as found. As Peter Smithson memorably put it, the goal was to honor the woodness of the wood and the sandiness of sand. On a real building, that ethic translates into four recognizable anatomical features: poured-in-place béton brut showing timber shuttering grain and tie-rod holes, candidly exposed mechanical services and stair cores, repeating modular volumes with deep overhangs, and Brickalism—proving at Villa Göth and Hunstanton that raw honesty extended well beyond grey concrete into brick, steel, and timber.
-
----
-
-# 05_section_landmarks
-
-Having established Brutalism's vocabulary and structural grammar, Section Two moves into the field across Plates Six through Ten. Here we map the movement's geographic reach across eighty-one surveyed works, compare two defining transatlantic civic monuments side by side, examine the postwar university boom, explore socialist and postcolonial expressions worldwide, and synthesize seven canonical works in a fifty-eight-year archive.
+When did this ethical manifesto become a mass building boom? Looking at the thirty-seven dated built works profiled in our survey, the historical curve has an unmistakable silhouette. After five formative prototypes in the nineteen-fifties, construction surged three-point-six-fold in the nineteen-sixties to eighteen landmarks, accounting for forty-nine percent of the entire archive in a single decade. Post-war welfare housing, municipal halls, and newly chartered universities drove that extraordinary expansion, well above the five-period average of seven-point-four works. Production remained active with nine landmarks through the nineteen-seventies, plunged to just two during the hostile eighties and nineties, and rebounded modestly to three works across the two-thousands and twenty-tens as neobrutalist craft gained renewed respect.
 
 ---
 
-# 06_regional_footprint
+# 04_banham_triad_anatomy
 
-Across eighty-one named Brutalist works cataloged worldwide, Britain with twenty-eight landmarks and the United States with nineteen together represent fifty-eight percent of the total. Yet the remaining thirty-four landmarks prove that raw concrete crossed every political and climatic boundary—spanning Canada with eight, the Balkans and Eastern Bloc with seven, Asia with six, Latin America with five, Australia with four, and four further global works. Three overlapping forces powered this diffusion: Britain's postwar welfare-state cultural investment, North American civic and campus expansion, and egalitarian modernizing symbolism across socialist and postcolonial capitals.
+Before examining the monuments of that boom, let us equip ourselves with Reyner Banham's nineteen-fifty-five diagnostic framework. Banham distilled the movement into three imperatives: formal legibility of the plan, clear exhibition of the structure, and materials valued as found. As co-founder Peter Smithson memorably put it, the goal was to let people feel the woodness of the wood and the sandiness of sand. On the right, those three principles translate into four physical signatures you can spot on the street: poured in-situ béton brut preserving board seams and tie-rod holes; exposed service cylinders and stair towers projecting utility outward; repeated modular bays and deep recessed loggias; and material pluralism—sometimes nicknamed Brickalism—proving that raw red brick, exposed steel trusses, and plate glass belong to the same structural ethic as cast concrete.
+
+---
+
+# 05_section_02_monuments
+
+With Brutalism's vocabulary established, Act Two opens onto its geographic expansion and canonical landmarks across plates six through ten. Here three icons anchor the journey ahead: Boston City Hall and London's Royal National Theatre for civic theatre, UC San Diego's Geisel Library for university patronage, and Belgrade's towering Western City Gate for egalitarian modernism across five continents. Use the five-plate index along the base whenever revisiting the regional dataset, case studies, or canonical dossier table.
+
+---
+
+# 06_global_footprint_bar
+
+Mapping eighty-one named Brutalist works across the globe reveals both the movement's Anglo-American core and its remarkably wide ideological reach. Together, the United Kingdom with twenty-eight works and the United States with nineteen account for fifty-eight percent of the documented canon, fueled by British welfare-state housing, cultural complexes, and American municipal and federal halls. Yet thirty-four landmarks span six other regions: Canada contributes eight campus landmarks, the Balkans and Eastern Bloc seven, Asia six, Latin America five, Australia four, and four more across other global centers. What started as a post-war European debate quickly became an international shorthand for egalitarian public modernity.
 
 ---
 
 # 07_civic_theatre_diptych
 
-Few buildings demonstrate Brutalism's democratic ambition better than these two civic icons seen side by side. In Boston City Hall, designed in nineteen sixty-two by Kallmann, McKinnell and Knowles, cantilevered concrete bays visibly broadcast the council chambers and mayor's office above an open public plaza so citizens can read civic hierarchy directly from the street. Across the Atlantic, Denys Lasdun's Royal National Theatre in London layers horizontal concrete strata and sculptural flytowers along the Thames, turning the building's roof terraces and open foyers into an outdoor civic stage.
+Few buildings dramatize Brutalism's civic ambition better than this transatlantic diptych. On the left, Kallmann McKinnell and Knowles's nineteen-sixty-two Boston City Hall refuses to hide government behind a polite neoclassical facade; instead, boldly projecting concrete bays broadcast the council chamber and mayor's office directly over the public plaza. Across the Atlantic on London's South Bank, Denys Lasdun's nineteen-seventy-six Royal National Theatre translates the same structural honesty into horizontal geography, stacking board-formed concrete terraces and sheer stage flytowers into an open urban stage along the Thames. Both icons prove how raw concrete can organize civic ritual without ornament.
 
 ---
 
 # 08_concrete_university
 
-Postwar enrollment surges and tight public construction budgets made universities Brutalism's single most prolific institutional patron. A textbook example is William Pereira's Geisel Library at UC San Diego, completed in nineteen sixty-nine to seventy, where a cost-driven switch from steel to reinforced concrete produced an unforgettable six-storey inverted ziggurat resting on raw piers. Across the United Kingdom, campus patronage yielded Oxbridge pioneers, James Stirling's Red Trilogy, Basil Spence's Grade One listed Falmer House at Sussex, Denys Lasdun's UEA ziggurats, and Ove Arup's Grade One Kingsgate Bridge in Durham, matched in North America by Paul Rudolph at Yale and UMass Dartmouth, Walter Netsch across Chicago and Northwestern, Toronto's Robarts Library, and Georgetown's Lauinger Library.
+If civic halls gave Brutalism political visibility, the nineteen-sixties university boom gave architects extraordinary sculptural freedom. On the left, William Pereira's Geisel Library at UC San Diego, completed between nineteen-sixty-nine and nineteen-seventy, was originally planned in steel before rising costs forced a pivot to cast-in-place concrete; the magnified detail reveals the muscular diagonal concrete bents carrying its inverted ziggurat crown. Across the United Kingdom, campus patronage spanned Oxbridge pioneers and James Stirling's brick-and-glass Red Trilogy to Grade One listed milestones like Sussex's Falmer House, UEA's stepped ziggurats, and Durham's Kingsgate Bridge. In North America, Paul Rudolph's bush-hammered concrete at Yale and UMass Dartmouth joined Walter Netsch's academic campuses, Toronto's Robarts Library, and Georgetown's Lauinger Library.
 
 ---
 
-# 09_socialist_global
+# 09_socialist_global_brutalism
 
-Looking beyond Anglo-American cities reveals how adaptable raw concrete proved as an emblem of egalitarian modernity. Across Yugoslavia and the Eastern Bloc, planners paired Czechoslovak panelaky housing and Skopje's nineteen seventy-one Goce Delčev dormitory with monumental urban beacons like Mihajlo Mitrović's nineteen seventy-seven Western City Gate—the thirty-six-storey, one hundred seventeen meter Genex Tower rising on the right. Meanwhile, Latin America forged sculptural civic works through Clorindo Testa in Buenos Aires and the Teresa Carreño Cultural Complex in Caracas, Vietnam paired raw frames with tropical louvers in Hanoi and Saigon, and Commonwealth nations plus Turkey erected bold public campuses from Arthur Erickson's Simon Fraser University to Australia's High Court and METU Ankara.
-
----
-
-# 10_canonical_dossier
-
-This comparative field dossier distills fifty-eight years of architectural history into seven canonical landmarks spanning five countries. Reading chronologically down the archive, you can trace Brutalism's material evolution directly: from the raw brick lintels of Uppsala's Villa Göth in nineteen fifty and the exposed steel frame of Hunstanton School in nineteen fifty-four, through the Grade One British campus monuments of Falmer House and Kingsgate Bridge, to Pereira's inverted ziggurat at Geisel Library, Mitrović's skybridge towers in Belgrade, and finally Wang Shu's bamboo-formed concrete and salvaged tile Ningbo Museum in two thousand eight.
+Outside the Anglo-American sphere, raw concrete carried an explicitly egalitarian and modernizing message across four distinct global theaters. In Yugoslavia and the Eastern Bloc, precast Czechoslovak paneláky housing stood alongside Skopje's nineteen-seventy-one Goce Delčev dormitory and Belgrade's unforgettable Western City Gate, seen rising at full height on the right—Mihajlo Mitrović's nineteen-seventy-seven thirty-six-storey, one-hundred-and-seventeen-meter Genex Tower uniting residential and commercial shafts in monumental cast concrete. In Latin America, Clorindo Testa sculpted Buenos Aires's Banco de Londres and National Library while Caracas built the Teresa Carreño Cultural Complex. Across Southeast Asia, Vietnam adapted concrete louvers for Saigon's nineteen-sixty-six Independence Palace and Hanoi's nineteen-eighty-five Friendship Cultural Palace, while Commonwealth and global benchmarks rose from Arthur Erickson's Canadian campuses to the High Court of Australia, METU in Ankara, and South Africa.
 
 ---
 
-# 11_public_backlash
+# 10_canonical_dossier_table
 
-Yet by the late twentieth century, public affection had turned sharply against raw concrete—dramatically captured in the two thousand five UK Channel Four television poll Demolition, where eight of the twelve shortlisted buildings, or sixty-six point seven percent, were Brutalist. Three reinforcing pressures explain that backlash. In damp maritime climates, unsealed concrete absorbed rainwater and developed dark streaks, moss, lichen, and spalling from rusting rebar; chronic council underfunding then linked neglected estates to urban decay and totalitarian clichés, as The Economist observed in twenty fourteen; and enduring critical attacks, echoed as recently as twenty twenty-four by Simon Jenkins, cemented popular suspicion toward monumental concrete blocks.
+To synthesize Act Two, this archival dossier lines up seven canonical landmarks spanning fifty-eight years across five countries. Tracing the table from top to bottom lets you watch the idiom evolve: from Edman and Holm's nineteen-fifty Villa Göth in Uppsala and the Smithsons' nineteen-fifty-four Hunstanton School in Norfolk, through Britain's Grade One listed campus icons Falmer House and Ove Arup's pivoted Kingsgate Bridge, to Pereira's nineteen-seventy Geisel Library and Mitrović's nineteen-seventy-seven Genex Tower in Belgrade. The closing entry, Wang Shu's two-thousand-eight Ningbo Museum—winner of the twenty-twelve Pritzker Prize—signals how raw bamboo-cast concrete and salvaged masonry carried Brutalist honesty cleanly into our own century.
 
 ---
 
-# 12_critics_vs_defenders
+# 11_public_backlash_donut
 
-When we map the Brutalist debate systematically across five criteria, every criticism mirrors a competing architectural defense. Where critics see cold, fortress-like austerity and stained surfaces, defenders point to sculptural shadow play, honest materiality, and deferred maintenance rather than inherent design failure. Where detractors link raw concrete to bureaucratic alienation and broken street grids, supporters highlight its democratic welfare-state origins, open civic plazas, irreplaceable postwar craft, and the compelling contemporary argument of embodied-carbon conservation through adaptive reuse.
+Act Three turns to a sharp historical reversal: why did a movement built for civic idealism provoke such fierce public hostility? The donut chart captures the depth of that backlash—in Channel Four's two-thousand-five UK television vote Demolition, eight of the twelve buildings nominated by the public for destruction, or sixty-six-point-seven percent, were Brutalist. Material physics played a major role: in damp maritime skies, porous untreated concrete developed dark rain streaks, moss, lichen, and spalling rust wherever municipal upkeep stalled. As budget cuts linked bare estates to social decline, The Economist noted in twenty-fourteen how unpopular the style remained, and critic Simon Jenkins reiterated in twenty-twenty-four why neglected concrete monoliths often felt austere and estranged from humane street life.
+
+---
+
+# 12_critics_vs_defenders_table
+
+Yet every indictment of Brutalism mirrors an equally passionate defense, because both sides are looking at the exact same architectural trait. Across five recurring dimensions—aesthetic presence, weathering, politics, urban fit, and heritage—critics read raw concrete as forbidding, streak-prone, bureaucratic, hostile to street edges, and costly to maintain. Defenders counter with sculptural boldness, honest patina harmed only by deferred maintenance, egalitarian welfare origins, integrated civic plazas, and irreplaceable twentieth-century heritage suited to adaptive reuse. Understanding this dialectic helps us evaluate individual buildings on their craft and upkeep rather than reflexively praising or condemning raw concrete.
 
 ---
 
 # 13_saved_or_razed
 
-On the ground, that dialectic has played out as a fierce battle between statutory listing and the wrecking ball. On the left, Preston Bus Station of nineteen sixty-nine stands as a landmark conservation victory, winning Grade Two protection in twenty thirteen alongside Sweden's listing of Villa Göth in nineteen ninety-five, Durham's Dunelm House in twenty twenty-one, and the Southbank Centre's Grade Two listing in twenty twenty-six after a thirty-five-year Twentieth Century Society campaign. On the right, the demolished registry records irreversible losses from Glasgow's Queen Elizabeth Square and Portsmouth's Tricorn Centre to Birmingham Central Library, Robin Hood Gardens, and Welbeck Street, while the twenty twenty-three RAAC concrete crisis at the University of East Anglia underscores urgent engineering risks still facing postwar heritage.
+That critical divide plays out today in real-time battles over demolition and listing. On the left, Preston Bus Station from nineteen-sixty-nine—whose sweeping precast parking decks nearly fell to the wrecking ball before securing Grade Two protection in twenty-thirteen—leads a growing roster of preservation victories alongside Villa Göth in nineteen-ninety-five, Durham's Dunelm House in twenty-twenty-one, and London's Southbank Centre winning Grade Two listing in twenty-twenty-six after a thirty-five-year campaign by the Twentieth Century Society. On the dark ledger to the right stand icons demolished before protection arrived, from Glasgow's Queen Elizabeth Square and Portsmouth's Tricorn Centre to Birmingham Central Library, the Smithsons' Robin Hood Gardens, and Welbeck Street Car Park. Meanwhile, the twenty-twenty-three discovery of reinforced autoclaved aerated concrete, or RAAC, at the University of East Anglia underscores the real structural cost of stewarding post-war slabs.
 
 ---
 
 # 14_neobrutalism_revival
 
-Since twenty fifteen, however, Brutalism has experienced a remarkable cultural and architectural revival. A wave of bestselling monographs and global archives—including Brutal London, This Brutal World, SOS Brutalism, and the Atlas of Brutalist Architecture—reintroduced raw concrete to a new generation, while Pritzker Prize winners Wang Shu at the Ningbo History Museum and Grafton Architects at Lima's UTEC proved raw structure could anchor twenty-first-century cultural icons. Alongside sensitive adaptive reuse at Sheffield's Park Hill, Essex's Silberrad Centre, and Madrid's Colegio Reggio, Wang Shu's full-color bamboo-formwork concrete and recycled wapan brick facade signals a softer, deeply ecological Neobrutalism.
+Remarkably, the decade after twenty-fifteen transformed Brutalism from a punchline into a celebrated global design reference. First came a publishing and archival surge, anchored by Brutal London in twenty-fifteen, This Brutal World in twenty-sixteen, the SOS Brutalism database in twenty-seventeen, and the Atlas of Brutalist Architecture in twenty-eighteen. Second, major prizes validated contemporary raw tectonics: Wang Shu's two-thousand-eight Ningbo Museum—shown on the right with a close-up of its bamboo-formwork concrete meeting recycled wapan brick—preceded his twenty-twelve Pritzker Prize, while Grafton Architects' UTEC Lima campus won the twenty-twenty Pritzker. Finally, projects like Sheffield's Park Hill renewal, Essex's Silberrad Centre, and Madrid's Colegio Reggio show a softer, ecological neobrutalism uniting exposed structure with adaptive reuse and daylight.
 
 ---
 
 # 15_field_checklist
 
-To close this field monograph, keep one guiding thesis in mind the next time you encounter a stark concrete landmark: read raw concrete as an ethic of honesty, utility, and legible structure—not an aesthetic of severity. Use these five observable cues on site to test any building: look for as-found materiality revealing shuttering grain or unadorned brick, exhibited structural frames and exposed mechanical services, legible modular volumes and deep shadow reveals, a bold monolithic silhouette, and an underlying civic or institutional purpose built for collective public life.
+We close with a practical five-point pocket key you can take directly onto the street. Whenever you encounter a stark twentieth- or twenty-first-century landmark, check five cues in sequence: as-found materiality preserving shuttering grain or honest brick and steel; openly exhibited structural piers and external service cores; legible modular volumes expressing interior plan; monolithic cantilevered massing sculpted by deep shadow; and a civic or institutional ethos built for collective public life. Keep our closing thesis in mind as you look up at the concrete: read raw structure as an ethic of honesty, utility, and legibility—not an aesthetic of severity. You can click the badge at lower left anytime to jump straight back to Plate One.

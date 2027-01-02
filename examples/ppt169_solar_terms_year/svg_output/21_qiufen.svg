@@ -1,72 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
-  <defs>
-    <radialGradient cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#F8EFE8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-  <rect width="1280" height="720" fill="#FAF6EE" />
-  <g id="p21-equinox-banner" data-pptx-bounds="67.55 34 1144.9 132.45">
-    <text x="68" y="49.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">秋卷第 4 节 · 平分秋色</text>
-    <text x="68" y="120.4" font-size="64" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">秋分</text>
-    <rect x="224" y="86" width="58" height="30" rx="3" fill="#7D5414" stroke="none" />
-    <text x="253" y="107" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">中气</text>
-    <rect x="324" y="48" width="888" height="96" rx="2" fill="#F8EFE8" stroke="#E4CDBF" stroke-width="0.9" />
-    <rect x="324" y="48" width="5" height="96" fill="#9A6B1E" stroke="none" />
-    <use data-icon="tabler-outline/clock" x="348" y="64" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="376" y="77.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">2026-09-23 08:05 (UTC+8)</text>
-    <use data-icon="tabler-outline/compass" x="694" y="64" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="722" y="77.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">太阳黄经 180°（秋分点）</text>
-    <use data-icon="tabler-outline/sun" x="988" y="64" size="20" fill="#9A6B1E" stroke-width="2" />
-    <text x="1016" y="77.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#7D5414">太阳仰角 68°</text>
-    <line x1="348" y1="114" x2="720" y2="114" fill="none" stroke="#9A6B1E" stroke-width="2" stroke-opacity="1" />
-    <line x1="720" y1="114" x2="1086" y2="114" fill="none" stroke="#A64B24" stroke-width="2" stroke-opacity="1" />
-    <circle cx="720" cy="114" r="6" fill="#A64B24" stroke="#FAF6EE" stroke-width="2" />
-    <text x="1192" y="116.875" font-size="17.5" font-family="Source Serif 4, LXGW WenKai" text-anchor="end" font-weight="normal" font-style="normal" fill="#A64B24">昼夜再平</text>
-    <line x1="68" y1="166" x2="1212" y2="166" fill="none" stroke="#DDD3C2" stroke-width="0.9" stroke-opacity="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Source Serif 4', LXGW WenKai">
+  <rect id="bg-base" x="0" y="0" width="1280" height="720" fill="#FAF6EE"/>
+  <image id="xuan-paper-bg" data-pptx-role="background" href="../images/xuan_ground.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Autumn Equinox Equilibrium Split (180° Meridian) -->
+  <rect id="equinox-right-half" data-pptx-role="decoration" x="640" y="4" width="640" height="716" fill="#F6EFE6" fill-opacity="0.72"/>
+  <line id="equinox-meridian" data-pptx-role="decoration" x1="640" y1="184" x2="640" y2="650" stroke="#96401D" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <rect id="season-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#96401D"/>
+  <line id="header-rule" data-pptx-role="decoration" x1="64" y1="184" x2="1216" y2="184" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="footer-rule" data-pptx-role="decoration" x1="64" y1="666" x2="1216" y2="666" stroke="#D8CFC0" stroke-width="1"/>
+
+  <text id="p21-crumb" data-pptx-role="header" x="64" y="48" font-family="Inter, Noto Sans SC Medium" font-size="14" fill="#96401D" letter-spacing="1.5">秋卷 · 一六 / 二十四 · 二分二至 · 秋色平分</text>
+
+  <!-- Morph-ready Ecliptic Progress Ring (16/24 = 240deg arc) -->
+  <g id="ecliptic-dial" data-pptx-bounds="1138 30 78 78">
+    <circle cx="1177" cy="69" r="32" fill="none" stroke="#D8CFC0" stroke-width="6"/>
+    <g id="p21-ecliptic-arc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="1142 34 70 70" data-pptx-av-adj1="val 16200000" data-pptx-av-adj2="val 9000000" data-pptx-av-adj3="val 18000" fill="#96401D" stroke="none">
+    <path d="M 1177 34 A 35 35 0 0 1 1177 104 A 35 35 0 0 1 1146.69 86.5 L 1157.6 80.2 A 22.4 22.4 0 0 0 1196.4 57.8 A 22.4 22.4 0 0 0 1177 46.6 Z"/>
+    </g>
+    <text x="1177" y="75" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#96401D" text-anchor="middle">180°</text>
   </g>
-  <g id="p21-specimen" data-pptx-bounds="78 191.55 414.45 450.9">
-    <circle cx="272" cy="404" r="190" fill="url(#gradient-1)" stroke="none" />
-    <image href="../images/elem_qiufen.png" x="78" y="194" width="388" height="406" preserveAspectRatio="xMidYMid meet" />
-    <text x="272" y="633.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5A5349">16 / 24 · 秋分水彩植物标本</text>
-    <line x1="492" y1="192" x2="492" y2="642" fill="none" stroke="#E4CDBF" stroke-width="0.9" stroke-opacity="1" />
+
+  <!-- Centered Autumn Equinox Header straddling 180-degree Meridian -->
+  <g id="p21-title" data-pptx-bounds="160 44 960 132">
+    <text x="396" y="108" font-family="'Source Serif 4', Noto Serif SC" font-size="40" font-weight="bold" fill="#855912" text-anchor="end">180°</text>
+    <text x="396" y="132" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#525B55" text-anchor="end">黄经中分</text>
+
+    <text x="640" y="114" font-family="'Source Serif 4', Noto Serif SC" font-size="68" font-weight="bold" fill="#1F2421" text-anchor="middle">秋 分</text>
+
+    <text x="884" y="108" font-family="'Source Serif 4', Noto Serif SC" font-size="40" font-weight="bold" fill="#96401D" text-anchor="start">68°</text>
+    <text x="884" y="132" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#525B55" text-anchor="start">太阳仰角</text>
+
+    <text x="640" y="164" font-family="IBM Plex Mono, Noto Sans SC" font-size="17" font-weight="bold" fill="#96401D" text-anchor="middle">中气 · 2026-09-23 08:05 · 太阳再射赤道，平分九十日秋色</text>
   </g>
-  <g id="p21-phenology" data-pptx-bounds="523.6 192 688.8 180.1">
-    <use data-icon="tabler-outline/book-2" x="524" y="194" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="552" y="207.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">《月令七十二候》三候物候</text>
-    <rect x="524" y="230" width="216" height="141.7" rx="2" fill="#FCF9F2" stroke="#DDD3C2" stroke-width="0.8" />
-    <rect x="524" y="230" width="216" height="3" fill="#A64B24" stroke="none" />
-    <text x="536" y="258.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">一候</text>
-    <text x="536" y="290.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">雷始收声</text>
-    <text x="536" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="192">阳气收敛，秋分后雷声<tspan x="536" dy="26.1" data-paragraph-join-space="0">渐止</tspan></text>
-    <rect x="760" y="230" width="216" height="141.7" rx="2" fill="#FCF9F2" stroke="#DDD3C2" stroke-width="0.8" />
-    <rect x="760" y="230" width="216" height="3" fill="#A64B24" stroke="none" />
-    <text x="772" y="258.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">二候</text>
-    <text x="772" y="290.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">蛰虫坏户</text>
-    <text x="772" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="192">小虫以细土封严洞口备<tspan x="772" dy="26.1" data-paragraph-join-space="0">过冬</tspan></text>
-    <rect x="996" y="230" width="216" height="141.7" rx="2" fill="#FCF9F2" stroke="#DDD3C2" stroke-width="0.8" />
-    <rect x="996" y="230" width="216" height="3" fill="#A64B24" stroke="none" />
-    <text x="1008" y="258.45" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">三候</text>
-    <text x="1008" y="290.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">水始涸</text>
-    <text x="1008" y="321.3" font-size="18" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="192">秋雨渐少，沼泽水洼日<tspan x="1008" dy="26.1" data-paragraph-join-space="0">趋干涸</tspan></text>
+
+  <!-- Center Specimen Straddling the Meridian -->
+  <g id="p21-specimen" data-pptx-bounds="464 202 352 426">
+    <circle cx="640" cy="404" r="168" fill="#FAF6EE" fill-opacity="0.92" stroke="#D8CFC0" stroke-width="1.2"/>
+    <image href="../images/elem_qiufen_fit.png" x="484" y="248" width="312" height="311" preserveAspectRatio="xMidYMid meet"/>
+    <text x="640" y="608" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#855912" text-anchor="middle">桂香浮月 · 昼夜复均而凉意渐深</text>
   </g>
-  <g id="p21-custom-journal" data-pptx-bounds="523.6 383.3 688.8 164.1">
-    <line x1="524" y1="383.7" x2="1212" y2="383.7" fill="none" stroke="#DDD3C2" stroke-width="0.8" stroke-opacity="1" />
-    <use data-icon="tabler-outline/bowl-chopsticks" x="524" y="399.7" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="552" y="413" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">传统食俗</text>
-    <text x="540" y="450.7" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">秋祭月、滚「秋汤」</text>
-    <text x="540" y="481.85" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="316">古俗秋分夕月祈福，岭南采野苋秋<tspan x="540" dy="29.45" data-paragraph-join-space="0">菜与鱼片同滚「秋汤」，寓意洗涤</tspan><tspan x="540" dy="29.45" data-paragraph-join-space="0">秋燥、阖家安康。</tspan></text>
-    <rect x="524" y="433.7" width="3" height="108.95" fill="#A64B24" stroke="none" />
-    <rect x="880" y="397.7" width="332" height="146" rx="2" fill="#FAF3E3" stroke="none" />
-    <rect x="880" y="397.7" width="4" height="146" fill="#9A6B1E" stroke="none" />
-    <use data-icon="tabler-outline/pencil" x="898" y="413.7" size="18" fill="#9A6B1E" stroke-width="2" />
-    <text x="924" y="427" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#7D5414">手账小事</text>
-    <text x="898" y="460.7" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E" data-pptx-reflow-width="292">闻金桂清香煲鲜甜热汤，<tspan x="898" dy="31" data-paragraph-join-space="0">在昼夜等长的温柔秋意里早</tspan><tspan x="898" dy="31" data-paragraph-join-space="0">睡安神。</tspan></text>
+
+  <!-- Left Meridian Column: Three Phenologies -->
+  <g id="p21-phenology" data-pptx-bounds="64 214 374 416">
+    <use data-icon="tabler-outline/moon" x="64" y="216" width="20" height="20" fill="#855912"/>
+    <text x="92" y="232" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#855912" letter-spacing="1">三候物候 · 阴气始盛万物收</text>
+
+    <line x1="64" y1="252" x2="428" y2="252" stroke="#D8CFC0" stroke-width="1"/>
+    <text x="64" y="286" font-family="'Source Serif 4', Noto Serif SC" font-size="22" font-weight="bold" fill="#1F2421">一候 · 雷始收声</text>
+    <text x="64" y="320" font-size="18" fill="#3D4640">春分雷乃发声，秋分阳气收束，<tspan x="64" dy="28">天地间自此不再响起轰鸣夏雷。</tspan></text>
+
+    <line x1="64" y1="370" x2="428" y2="370" stroke="#D8CFC0" stroke-width="1"/>
+    <text x="64" y="404" font-family="'Source Serif 4', Noto Serif SC" font-size="22" font-weight="bold" fill="#1F2421">二候 · 蛰虫坏户</text>
+    <text x="64" y="438" font-size="18" fill="#3D4640">「坏」即培土修补，蛰居虫蚁<tspan x="64" dy="28">衔细泥封窄洞口以抵御将至寒气。</tspan></text>
+
+    <line x1="64" y1="488" x2="428" y2="488" stroke="#D8CFC0" stroke-width="1"/>
+    <text x="64" y="522" font-family="'Source Serif 4', Noto Serif SC" font-size="22" font-weight="bold" fill="#1F2421">三候 · 水始涸</text>
+    <text x="64" y="556" font-size="18" fill="#3D4640">秋雨渐少、风干物燥，溪涧沼<tspan x="64" dy="28">泽水位逐渐下降而显清浅见底。</tspan></text>
   </g>
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="67.6 671.6 1144.8 28.4">
-    <line x1="68" y1="672" x2="1212" y2="672" fill="none" stroke="#DDD3C2" stroke-width="0.8" stroke-opacity="1" />
-    <circle cx="74" cy="692" r="3.5" fill="#A64B24" stroke="none" />
-    <text x="88" y="694.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">二十四节气 · 全年手账 | 秋卷 · 收敛 · 秋分</text>
-    <text x="1212" y="694.75" font-size="15" font-family="Source Serif 4, LXGW WenKai" text-anchor="end" font-weight="normal" font-style="normal" fill="#A64B24">21 / 31</text>
+
+  <!-- Right Meridian Column: Customs & Journal -->
+  <g id="p21-customs" data-pptx-bounds="846 214 370 198">
+    <use data-icon="tabler-outline/bowl-chopsticks" x="846" y="216" width="20" height="20" fill="#96401D"/>
+    <text x="874" y="232" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#96401D" letter-spacing="1">岁时食俗 · 秋祭月与滚秋汤</text>
+    <line x1="846" y1="252" x2="1216" y2="252" stroke="#D8CFC0" stroke-width="1"/>
+    <text x="846" y="290" font-size="19" fill="#1F2421">古有「春祭日，秋祭月」礼制，<tspan x="846" dy="30">中秋赏月正脱胎于秋分夕月；</tspan><tspan x="846" dy="30">岭南采鲜嫩秋菜滚鱼片作「秋</tspan><tspan x="846" dy="30">汤」，祈愿洗涤肝肠、阖家平安。</tspan></text>
   </g>
+
+  <g id="p21-journal" data-pptx-bounds="846 432 370 190">
+    <rect x="846" y="432" width="370" height="190" rx="8" fill="#FAF6EE" stroke="#96401D" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="846" y="432" width="5" height="190" fill="#855912"/>
+    <use data-icon="tabler-outline/writing" x="870" y="450" width="20" height="20" fill="#855912"/>
+    <text x="898" y="466" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#855912" letter-spacing="1">今日手账小事</text>
+    <text x="870" y="502" font-size="19" fill="#1F2421">下班拐进满街金桂飘香的小巷<tspan x="870" dy="30">深吸几口清甜花气，回家慢火</tspan><tspan x="870" dy="30">煲一锅鲜甜温热的时蔬热汤，</tspan><tspan x="870" dy="30">安稳接住平分后的深秋。</tspan></text>
+  </g>
+
+  <text id="p21-footer" data-pptx-role="footer" x="64" y="692" font-family="Inter, Noto Sans SC" font-size="14" fill="#525B55">二十四节气 · 全年手账  |  秋卷 · 收敛</text>
+  <text id="p21-page-num" data-pptx-role="page-number" x="1216" y="692" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#525B55" text-anchor="end">21 / 31</text>
 </svg>

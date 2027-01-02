@@ -1,93 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en" data-pptx-page-role="content" font-family="Inter">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Inter" font-size="18">
   <defs>
-    <linearGradient x1="0.85355339" y1="0.14644661" x2="0.14644661" y2="0.85355339" id="gradient-1">
-      <stop offset="0%" stop-color="#0B1729" />
-      <stop offset="100%" stop-color="#08111E" />
+    <linearGradient id="lockBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08172B"/>
+      <stop offset="55%" stop-color="#050E1B"/>
+      <stop offset="100%" stop-color="#040912"/>
     </linearGradient>
-    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
-      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
-      <path fill="none" stroke="#2DD4EC" stroke-width="0.5" stroke-opacity="0.04" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
-    </pattern>
-    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2DD4EC" />
-    </marker>
-    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22C5A5" />
-    </marker>
+    <radialGradient id="sweepConeGrad" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.46"/>
+      <stop offset="58%" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="beaconGlow" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#2DD4BF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050E1B" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1280" height="720" fill="url(#gradient-1)" />
-  <g id="ambient-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
-    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+
+  <rect id="p05-bg" x="0" y="0" width="1280" height="720" fill="url(#lockBg)"/>
+  <line id="p05-top-rule" data-pptx-role="decoration" x1="72" y1="36" x2="1208" y2="36" stroke="#183252" stroke-width="1"/>
+  <line id="p05-footer-rule" data-pptx-role="decoration" x1="72" y1="670" x2="1208" y2="670" stroke="#152B47" stroke-width="1"/>
+
+  <g id="p05-header" data-pptx-bounds="72 46 1136 86">
+    <text x="72" y="64" font-family="IBM Plex Mono" font-size="14" font-weight="700" letter-spacing="2" fill="#38BDF8">04 · BEAM ACQUISITION &amp; TRACKING</text>
+    <text x="72" y="106" font-family="Space Grotesk" font-size="34" font-weight="700" fill="#F8FAFC">Three-Stage Optical Lock Holds Alignment in Cross-Currents</text>
+    <rect x="72" y="122" width="76" height="3" fill="#38BDF8"/>
   </g>
-  <g id="slide-header" data-pptx-bounds="62.75 34 1153.88 79.25">
-    <text x="64" y="46.75" font-size="15" font-family="IBM Plex Mono" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC">04 · BEAM ACQUISITION &amp; TRACKING</text>
-    <text x="64" y="86.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA" font-family="Space Grotesk">Three-Stage Optical Lock Holds Alignment in Cross-Currents</text>
-    <line x1="64" y1="112" x2="1216" y2="112" fill="none" stroke="#1F3650" stroke-width="1.25" stroke-opacity="1" />
-    <line x1="64" y1="112" x2="214" y2="112" fill="none" stroke="#2DD4EC" stroke-width="2.5" stroke-opacity="1" />
+
+  <g id="p05-sweep-cone" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="pie" data-pptx-frame="78 136 460 460" data-pptx-av-adj1="val 12600000" data-pptx-av-adj2="val 19800000" fill="url(#sweepConeGrad)" stroke="none">
+  <path d="M 108.81 251 A 230 230 0 0 1 507.19 251 L 308 366 Z"/>
   </g>
-  <g id="beacon-reticle" data-pptx-role="background" data-pptx-bounds="75.5 145.5 397 397" fill="none">
-    <circle cx="274" cy="344" r="198" stroke="#1F3650" stroke-width="1" stroke-dasharray="4 6" />
-    <circle cx="274" cy="344" r="162" stroke="#2DD4EC" stroke-width="1.25" stroke-dasharray="8 5" stroke-opacity="0.3" />
-    <line x1="274" y1="310" x2="95.59876682" y2="241" stroke="#2DD4EC" stroke-width="1.5" stroke-dasharray="5 4" stroke-opacity="0.45" />
-    <line x1="274" y1="310" x2="452.40123318" y2="241" stroke="#2DD4EC" stroke-width="1.5" stroke-dasharray="5 4" stroke-opacity="0.45" />
+
+  <g id="p05-optical-core" data-pptx-bounds="98 168 420 406">
+    <ellipse cx="308" cy="368" rx="176" ry="176" fill="url(#beaconGlow)"/>
+    <circle cx="308" cy="386" r="184" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="6,6"/>
+    <circle cx="308" cy="386" r="144" fill="none" stroke="#2DD4BF" stroke-opacity="0.34" stroke-width="1.5"/>
+    <line x1="158" y1="262" x2="178" y2="278" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.5"/>
+    <line x1="458" y1="262" x2="438" y2="278" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="150" y="252" text-anchor="end" font-family="IBM Plex Mono" font-size="13" font-weight="700" fill="#7DD3FC">−60°</text>
+    <text x="308" y="188" text-anchor="middle" font-family="IBM Plex Mono" font-size="13" font-weight="700" fill="#38BDF8">0° BORESIGHT</text>
+    <text x="466" y="252" font-family="IBM Plex Mono" font-size="13" font-weight="700" fill="#7DD3FC">+60°</text>
   </g>
-  <g id="beacon-specimen" data-pptx-bounds="109 162 330 381">
-    <image href="../images/glow_beacon.png" x="109" y="162" width="330" height="381" preserveAspectRatio="xMidYMid meet" />
+
+  <g id="p05-beacon-hero" data-pptx-bounds="196 226 224 340">
+    <image href="../images/sapphire_beacon_fit.png" x="196" y="226" width="224" height="340" preserveAspectRatio="xMidYMid meet"/>
   </g>
-  <g id="beacon-caption" data-pptx-bounds="75.73 559.25 396.54 87.2">
-    <line x1="96" y1="560" x2="452" y2="560" fill="none" stroke="#2DD4EC" stroke-width="1.5" stroke-opacity="0.55" />
-    <text x="274" y="584.75" font-size="15" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2DD4EC">SAPPHIRE DOME · ±60° ACQUISITION HALO</text>
-    <text x="274" y="614.15" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="400">Wide-angle capture beacon detects approaching<tspan x="274" dy="22.95" data-paragraph-join-space="1">AUVs out to 120 m.</tspan></text>
+
+  <g id="p05-beacon-caption" data-pptx-bounds="72 580 472 68">
+    <line x1="148" y1="584" x2="468" y2="584" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="308" y="610" text-anchor="middle" font-family="IBM Plex Mono" font-size="14" font-weight="700" letter-spacing="1.2" fill="#38BDF8">SAPPHIRE DOME · ±60° HALO</text>
+    <text x="308" y="636" text-anchor="middle" font-size="17" fill="#A8BDD4">Captures approaching AUVs out to 120 m.</text>
   </g>
-  <g id="lock-stage-1" data-pptx-bounds="531 143.37 685.63 155.26">
-    <g id="stage-hex-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="532 193 56 56" fill="#132338" stroke="#2DD4EC" stroke-width="2">
-      <path d="M 532 221 L 546 193 L 574 193 L 588 221 L 574 249 L 546 249 Z" />
-    </g>
-    <text x="560" y="228.125" font-size="19" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2DD4EC">01</text>
-    <g id="preset-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="612 144 604 154" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25">
-      <path d="M 612 144 L 1190.33 144 L 1216 169.67 L 1216 298 L 612 298 Z" />
-    </g>
-    <rect x="613" y="160" width="4" height="122" rx="2" fill="#2DD4EC" stroke="none" />
-    <text x="636" y="199.14" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">Wide-Angle Beacon Sweep</text>
-    <rect x="1022" y="177.49" width="166" height="28" rx="4" fill="#132338" stroke="#2DD4EC" stroke-width="1" />
-    <text x="1105" y="197.115" font-size="15" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#2DD4EC">±60° · 120 m</text>
-    <text x="636" y="232.64" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="558">Omnidirectional sapphire dome projects a low-rate acquisition halo,<tspan x="636" dy="23.46" data-paragraph-join-space="1">capturing incoming AUVs out to 120 m without pre-alignment.</tspan></text>
+
+  <g id="p05-stage-1-badge" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="580 194 104 84" data-pptx-av-adj="val 24000" fill="#0E2A47" stroke="#38BDF8" stroke-width="1.5">
+  <path d="M 580 194 L 663.84 194 L 684 236 L 663.84 278 L 580 278 Z"/>
   </g>
-  <g id="lock-stage-2" data-pptx-bounds="531 319.37 685.63 155.26">
-    <g id="stage-hex-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="532 369 56 56" fill="#132338" stroke="#22C5A5" stroke-width="2">
-      <path d="M 532 397 L 546 369 L 574 369 L 588 397 L 574 425 L 546 425 Z" />
-    </g>
-    <text x="560" y="404.125" font-size="19" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#22C5A5">02</text>
-    <g id="preset-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="612 320 604 154" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25">
-      <path d="M 612 320 L 1190.33 320 L 1216 345.67 L 1216 474 L 612 474 Z" />
-    </g>
-    <rect x="613" y="336" width="4" height="122" rx="2" fill="#22C5A5" stroke="none" />
-    <text x="636" y="375.14" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">Quadrant Photodiode Lock</text>
-    <rect x="1022" y="353.49" width="166" height="28" rx="4" fill="#132338" stroke="#22C5A5" stroke-width="1" />
-    <text x="1105" y="373.115" font-size="15" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#22C5A5">2 kHz · &lt; 1 mrad</text>
-    <text x="636" y="408.64" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="558">Four-quadrant APD detector samples beam centroid error at 2 kHz,<tspan x="636" dy="23.46" data-paragraph-join-space="1">converging to sub-milliradian lock within milliseconds.</tspan></text>
+  <g id="p05-stage-1" data-pptx-bounds="580 180 632 126">
+    <text x="626" y="246" text-anchor="middle" font-family="Space Grotesk" font-size="28" font-weight="700" fill="#38BDF8">01</text>
+    <text x="708" y="210" font-family="Space Grotesk" font-size="21" font-weight="700" fill="#F8FAFC">Wide-Angle Beacon Sweep</text>
+    <text x="1208" y="210" text-anchor="end" font-family="IBM Plex Mono" font-size="15" font-weight="700" fill="#38BDF8">±60° · 120 m</text>
+    <text x="708" y="242" fill="#CBD5E1">Sapphire dome projects a wide acquisition halo,<tspan x="708" dy="25">detecting AUVs out to 120 m with no alignment.</tspan></text>
+    <line x1="708" y1="296" x2="1208" y2="296" stroke="#183252" stroke-width="1"/>
   </g>
-  <g id="lock-stage-3" data-pptx-bounds="531 495.37 685.63 155.26">
-    <g id="stage-hex-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="hexagon" data-pptx-frame="532 545 56 56" fill="#132338" stroke="#E89A2C" stroke-width="2">
-      <path d="M 532 573 L 546 545 L 574 545 L 588 573 L 574 601 L 546 601 Z" />
-    </g>
-    <text x="560" y="580.125" font-size="19" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#E89A2C">03</text>
-    <g id="preset-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="612 496 604 154" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25">
-      <path d="M 612 496 L 1190.33 496 L 1216 521.67 L 1216 650 L 612 650 Z" />
-    </g>
-    <rect x="613" y="512" width="4" height="122" rx="2" fill="#E89A2C" stroke="none" />
-    <text x="636" y="551.14" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">Closed-Loop Gimbal Track</text>
-    <rect x="1022" y="529.49" width="166" height="28" rx="4" fill="#132338" stroke="#E89A2C" stroke-width="1" />
-    <text x="1105" y="549.115" font-size="15" font-family="IBM Plex Mono" text-anchor="middle" font-weight="bold" font-style="normal" fill="#E89A2C">1.5 m/s surge</text>
-    <text x="636" y="584.64" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="558">Fast steering actuators reject 1.5 m/s cross-current drift and<tspan x="636" dy="26.22" data-paragraph-join-space="1">thruster sway to hold error-free gigabit optical bursts.</tspan></text>
+
+  <g id="p05-step-1-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="614 296 24 28" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 55000" fill="#38BDF8" stroke="none" fill-opacity="0.85">
+  <path d="M 614 310.8 L 620.96 310.8 L 620.96 296 L 631.04 296 L 631.04 310.8 L 638 310.8 L 626 324 Z"/>
   </g>
-  <g id="lock-spine-links" data-pptx-bounds="558.87 251.87 2.26 290.26" fill="none" stroke-width="2.25" stroke-opacity="1">
-    <line x1="560" y1="253" x2="560" y2="365" stroke="#2DD4EC" marker-end="url(#marker-1)" />
-    <line x1="560" y1="429" x2="560" y2="541" stroke="#22C5A5" marker-end="url(#marker-2)" />
+
+  <g id="p05-stage-2-badge" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="580 344 104 84" data-pptx-av-adj="val 24000" fill="#0B2E3D" stroke="#2DD4BF" stroke-width="1.5">
+  <path d="M 580 344 L 663.84 344 L 684 386 L 663.84 428 L 580 428 Z"/>
   </g>
-  <g id="footer-bar" data-pptx-role="footer" data-pptx-bounds="63.5 671.5 1153 27.3">
-    <line x1="64" y1="672" x2="1216" y2="672" fill="none" stroke="#1F3650" stroke-width="1" stroke-opacity="1" />
-    <text x="64" y="693.9" font-size="14" font-family="IBM Plex Mono" text-anchor="start" font-weight="normal" font-style="normal" fill="#8FAAC2">DEEP-OCEAN PHOTONICS · 470 NM SUBSEA</text>
-    <text x="1216" y="693.9" font-size="14" font-family="IBM Plex Mono" text-anchor="end" font-weight="bold" font-style="normal" fill="#2DD4EC">05 / 08</text>
+  <g id="p05-stage-2" data-pptx-bounds="580 330 632 126">
+    <text x="626" y="396" text-anchor="middle" font-family="Space Grotesk" font-size="28" font-weight="700" fill="#2DD4BF">02</text>
+    <text x="708" y="360" font-family="Space Grotesk" font-size="21" font-weight="700" fill="#F8FAFC">Quadrant Photodiode Lock</text>
+    <text x="1208" y="360" text-anchor="end" font-family="IBM Plex Mono" font-size="15" font-weight="700" fill="#2DD4BF">2 kHz · &lt; 1 mrad</text>
+    <text x="708" y="392" fill="#CBD5E1">Four-quadrant APD samples centroid offset at 2 kHz,<tspan x="708" dy="25">converging to sub-milliradian lock in milliseconds.</tspan></text>
+    <line x1="708" y1="446" x2="1208" y2="446" stroke="#183252" stroke-width="1"/>
   </g>
+
+  <g id="p05-step-2-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="614 446 24 28" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 55000" fill="#2DD4BF" stroke="none" fill-opacity="0.88">
+  <path d="M 614 460.8 L 620.96 460.8 L 620.96 446 L 631.04 446 L 631.04 460.8 L 638 460.8 L 626 474 Z"/>
+  </g>
+
+  <g id="p05-stage-3-badge" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="580 494 104 84" data-pptx-av-adj="val 24000" fill="#2A1E0C" stroke="#F59E0B" stroke-width="1.5">
+  <path d="M 580 494 L 663.84 494 L 684 536 L 663.84 578 L 580 578 Z"/>
+  </g>
+  <g id="p05-stage-3" data-pptx-bounds="580 480 632 132">
+    <text x="626" y="546" text-anchor="middle" font-family="Space Grotesk" font-size="28" font-weight="700" fill="#F59E0B">03</text>
+    <text x="708" y="510" font-family="Space Grotesk" font-size="21" font-weight="700" fill="#F8FAFC">Closed-Loop Gimbal Track</text>
+    <text x="1208" y="510" text-anchor="end" font-family="IBM Plex Mono" font-size="15" font-weight="700" fill="#F59E0B">1.5 m/s surge</text>
+    <text x="708" y="542" fill="#CBD5E1">Fast actuators reject 1.5 m/s surge currents and<tspan x="708" dy="25">thruster sway to sustain error-free gigabit bursts.</tspan></text>
+  </g>
+
+  <text id="p05-footer-text" data-pptx-role="footer" x="72" y="696" font-family="IBM Plex Mono" font-size="12" letter-spacing="1.2" fill="#94A3B8">DEEP-OCEAN PHOTONICS · 470 NM ARCHITECTURE</text>
+  <text id="p05-page-num" data-pptx-role="page-number" x="1208" y="696" text-anchor="end" font-family="IBM Plex Mono" font-size="12" font-weight="700" fill="#38BDF8">05 / 09</text>
 </svg>

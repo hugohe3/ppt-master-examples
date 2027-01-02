@@ -1,54 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="cover" font-family="Inter, Noto Sans SC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="cover" font-family="Inter, Noto Sans SC">
   <defs>
-    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="1280" height="720" />
-    </clipPath>
-    <linearGradient x1="0" y1="0.5" x2="1" y2="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#040A15" stop-opacity="0.76" />
-      <stop offset="16%" stop-color="#040A15" stop-opacity="0.684" />
-      <stop offset="34%" stop-color="#040A15" stop-opacity="0.5472" />
-      <stop offset="52%" stop-color="#040A15" stop-opacity="0.3648" />
-      <stop offset="70%" stop-color="#040A15" stop-opacity="0.19" />
-      <stop offset="86%" stop-color="#040A15" stop-opacity="0.0608" />
-      <stop offset="100%" stop-color="#040A15" stop-opacity="0" />
+    <linearGradient id="s01-scrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070E1A" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#070E1A" stop-opacity="0.86"/>
+      <stop offset="58%" stop-color="#070E1A" stop-opacity="0.48"/>
+      <stop offset="78%" stop-color="#070E1A" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070E1A" stop-opacity="0.0"/>
     </linearGradient>
-    <filter id="shadow-1">
-      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#38BDF8" flood-opacity="0.45" />
-    </filter>
-    <filter id="shadow-2">
-      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#F5A623" flood-opacity="0.5" />
-    </filter>
+    <linearGradient id="s01-bottom-scrim" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#070E1A" stop-opacity="0.88"/>
+      <stop offset="35%" stop-color="#070E1A" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#070E1A" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="s01-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="1.0"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
+    </linearGradient>
   </defs>
-  <rect width="1280" height="720" fill="#040912" />
-  <image href="../images/cover_orbit_earth_fit.jpg" x="-6.99159664" y="0" width="1290.75630252" height="720" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-1)" id="background-1" data-pptx-role="background" />
-  <rect x="0" y="0" width="880" height="720" id="scrim-1" data-pptx-role="decoration" fill="url(#gradient-1)" />
-  <g id="p01-orbital-marks" data-pptx-role="background" data-pptx-bounds="389.94 129.01 571.02 495.06">
-    <path fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 6" stroke-linecap="round" d="M 432.23734359 623.56945314 A 560 560 0 0 1 960.45628185 180.34113687" />
-    <path fill="none" stroke="#2DD4BF" stroke-opacity="0.18" stroke-width="0.8" stroke-linecap="round" d="M 390.3449599 548.40946349 A 620 620 0 0 1 872.33812985 129.41919313" />
-    <circle cx="608" cy="304" r="3.5" fill="#38BDF8" fill-opacity="0.75" stroke="none" filter="url(#shadow-1)" />
+
+  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070E1A"/>
+  <image id="cover-hero-img" data-pptx-role="background" href="../images/cover_beidou_orbit.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="cover-left-scrim" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#s01-scrim)"/>
+  <rect id="cover-bottom-scrim" data-pptx-role="background" x="0" y="420" width="1280" height="300" fill="url(#s01-bottom-scrim)"/>
+
+  <!-- Subtle orbital telemetry framing decoration -->
+  <path id="cover-orbit-arc" data-pptx-role="decoration" d="M 48 52 L 48 668" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+  <rect id="cover-top-tick" data-pptx-role="decoration" x="45" y="96" width="6" height="28" fill="#F59E0B"/>
+  <circle id="cover-node-dot" data-pptx-role="decoration" cx="48" cy="548" r="3.5" fill="#38BDF8"/>
+
+  <!-- Kicker / Classification -->
+  <g id="cover-kicker" data-pptx-bounds="76 92 520 44">
+    <text x="76" y="112" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" font-weight="bold" fill="#38BDF8" letter-spacing="1.8">BEIDOU · BDS-3 GLOBAL</text>
+    <rect x="76" y="126" width="96" height="2.5" fill="#F59E0B"/>
   </g>
-  <g id="p01-kicker" data-pptx-bounds="84 122 283.2 26.4" fill="#38BDF8">
-    <rect x="84" y="134" width="44" height="3.5" rx="1.5" stroke="none" />
-    <text x="142" y="140.7" font-size="22" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="start" font-weight="bold" font-style="normal">BDS · 太空科普专题</text>
+
+  <!-- Monumental Cover Title -->
+  <g id="cover-title" data-pptx-bounds="76 168 620 218">
+    <text x="76" y="246" font-family="Space Grotesk, Noto Sans SC" font-size="76" font-weight="bold" fill="#F8FAFC" letter-spacing="4">北斗</text>
+    <rect x="258" y="218" width="44" height="4" fill="#F59E0B"/>
+    <text x="76" y="330" font-family="Space Grotesk, Noto Sans SC" font-size="46" font-weight="bold" fill="#F1F5F9" letter-spacing="1.5">从一颗星到全球组网</text>
+    <rect x="76" y="354" width="448" height="2" fill="url(#s01-accent-line)"/>
   </g>
-  <g id="p01-title" data-pptx-bounds="84 178 491.84 193.2" font-style="normal" text-anchor="start">
-    <text x="84" y="227.3" font-size="58" font-weight="bold" fill="#F1F5F9" font-family="Space Grotesk, Noto Sans SC">北斗卫星导航系统</text>
-    <text x="84" y="297.3" font-size="20" font-weight="normal" filter="url(#shadow-2)" fill="#1A1917"><tspan x="84" dy="0"><tspan font-size="42" fill="#CBD5E1" font-weight="bold">从一颗星到</tspan><tspan font-size="42" fill="#F5A623" font-weight="bold">全球组网</tspan></tspan></text>
-    <text x="84" y="362.1" font-size="26" font-weight="normal" fill="#CBD5E1">中国自主建设运行的全球卫星导航系统</text>
+
+  <!-- Standfirst Narrative Hook -->
+  <g id="cover-subtitle" data-pptx-bounds="76 382 548 112">
+    <text x="76" y="416" font-size="20" fill="#CBD5E1">
+      <tspan x="76" dy="0">从 2000 年西昌夜空升起的第一颗试验星，到 2020 年</tspan>
+      <tspan x="76" dy="32">三十颗卫星协同组网，一座服务全球的中国时空坐标</tspan>
+      <tspan x="76" dy="32">系如何一步步建成。</tspan>
+    </text>
   </g>
-  <g id="p01-milestones" data-pptx-bounds="82.5 524.5 658.78 85.9">
-    <line x1="84" y1="532" x2="700" y2="532" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.8" />
-    <circle cx="90" cy="532" r="6.5" fill="#94A3B8" stroke="#040912" stroke-width="2" />
-    <text x="84" y="570.4" font-size="24" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#94A3B8">1994</text>
-    <text x="84" y="602.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">立项起步</text>
-    <circle cx="278" cy="532" r="6.5" fill="#2DD4BF" stroke="#040912" stroke-width="2" />
-    <text x="272" y="570.4" font-size="24" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4BF">2000</text>
-    <text x="272" y="602.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">首星升空</text>
-    <circle cx="466" cy="532" r="6.5" fill="#38BDF8" stroke="#040912" stroke-width="2" />
-    <text x="460" y="570.4" font-size="24" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">2020</text>
-    <text x="460" y="602.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">全球开通</text>
-    <circle cx="654" cy="532" r="6.5" fill="#F5A623" stroke="#040912" stroke-width="2" />
-    <text x="648" y="570.4" font-size="24" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#F5A623">2035</text>
-    <text x="648" y="602.7" font-size="22" text-anchor="start" font-weight="normal" font-style="normal" fill="#CBD5E1">时空体系</text>
+
+  <!-- Bottom Telemetry Anchor Strip (Morph anchor into Slide 02) -->
+  <g id="orbital-horizon-accent" data-pptx-bounds="76 544 652 116">
+    <line x1="76" y1="548" x2="710" y2="548" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Metric 1 -->
+    <text x="76" y="592" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#FBBF24">1994—2020</text>
+    <text x="76" y="622" font-size="17" fill="#94A3B8">三步走跨越二十六年</text>
+    <!-- Divider 1 -->
+    <line x1="274" y1="564" x2="274" y2="628" stroke="#334155" stroke-width="1"/>
+    <!-- Metric 2 -->
+    <text x="296" y="592" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#38BDF8">3+3+24</text>
+    <text x="296" y="622" font-size="17" fill="#94A3B8">三类轨道混合星座</text>
+    <!-- Divider 2 -->
+    <line x1="506" y1="564" x2="506" y2="628" stroke="#334155" stroke-width="1"/>
+    <!-- Metric 3 -->
+    <text x="528" y="592" font-family="Space Grotesk, Noto Sans SC" font-size="28" font-weight="bold" fill="#34D399">≤20<tspan font-size="18" font-weight="normal" fill="#A7F3D0"> ns</tspan></text>
+    <text x="528" y="622" font-size="17" fill="#94A3B8">全球公开授时精度</text>
   </g>
 </svg>

@@ -1,65 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en" data-pptx-page-role="content" font-family="Inter">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Inter" font-size="18">
   <defs>
-    <linearGradient x1="0.85355339" y1="0.14644661" x2="0.14644661" y2="0.85355339" id="gradient-1">
-      <stop offset="0%" stop-color="#0B1729" />
-      <stop offset="100%" stop-color="#08111E" />
+    <linearGradient id="burstBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#010204"/>
+      <stop offset="61%" stop-color="#010204"/>
+      <stop offset="72%" stop-color="#061224"/>
+      <stop offset="100%" stop-color="#091930"/>
     </linearGradient>
-    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
-      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
-      <path fill="none" stroke="#2DD4EC" stroke-width="0.5" stroke-opacity="0.04" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
-    </pattern>
+    <filter id="reticleGlow">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#38BDF8" flood-opacity="0.45"/>
+    </filter>
   </defs>
-  <rect width="1280" height="720" fill="url(#gradient-1)" />
-  <g id="ambient-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
-    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+
+  <rect id="p04-bg" x="0" y="0" width="1280" height="720" fill="url(#burstBg)"/>
+  <line id="p04-top-rule" data-pptx-role="decoration" x1="72" y1="36" x2="1208" y2="36" stroke="#162F4F" stroke-width="1"/>
+  <line id="p04-wing-divider" data-pptx-role="decoration" x1="816" y1="154" x2="816" y2="646" stroke="#183252" stroke-width="1"/>
+  <line id="p04-footer-rule" data-pptx-role="decoration" x1="72" y1="670" x2="1208" y2="670" stroke="#152B47" stroke-width="1"/>
+
+  <g id="p04-header" data-pptx-bounds="72 46 1136 86">
+    <text x="72" y="64" font-family="IBM Plex Mono" font-size="14" font-weight="700" letter-spacing="2" fill="#38BDF8">03 · OPTICAL DATA LINK</text>
+    <text x="72" y="106" font-family="Space Grotesk" font-size="34" font-weight="700" fill="#F8FAFC">Coherent Optical Bursts Close AUV Offloads in Seconds</text>
+    <rect x="72" y="122" width="76" height="3" fill="#38BDF8"/>
   </g>
-  <g id="slide-header" data-pptx-bounds="62.75 34 1153.88 79.25">
-    <text x="64" y="46.75" font-size="15" font-family="IBM Plex Mono" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC">03 · OPTICAL DATA LINK</text>
-    <text x="64" y="86.6" font-size="36" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA" font-family="Space Grotesk">Coherent Optical Bursts Close AUV Offloads in Seconds</text>
-    <line x1="64" y1="112" x2="1216" y2="112" fill="none" stroke="#1F3650" stroke-width="1.25" stroke-opacity="1" />
-    <line x1="64" y1="112" x2="214" y2="112" fill="none" stroke="#2DD4EC" stroke-width="2.5" stroke-opacity="1" />
+
+  <g id="p04-gif-viewport" data-pptx-bounds="56 160 736 414">
+    <image href="../images/optical_pulse_link.gif" x="56" y="160" width="736" height="414" preserveAspectRatio="xMidYMid meet"/>
+    <path d="M56 182 V160 H78 M770 160 H792 V182 M56 552 V574 H78 M770 574 H792 V552" fill="none" stroke="#38BDF8" stroke-opacity="0.50" stroke-width="1.5"/>
+    <circle cx="78" cy="180" r="4" fill="#38BDF8" filter="url(#reticleGlow)"/>
+    <text x="92" y="185" font-family="IBM Plex Mono" font-size="13" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">LIVE 9-FRAME · 470 NM PULSE LOOP</text>
   </g>
-  <g id="optical-gif-stage" data-pptx-bounds="62.25 135.5 643.5 400.25">
-    <rect x="64" y="136" width="640" height="32" rx="4" fill="#132338" stroke="#2C5275" stroke-width="1" />
-    <circle cx="82" cy="152" r="4.5" fill="#2DD4EC" stroke="none" />
-    <text x="96" y="157.625" font-size="15" font-family="IBM Plex Mono" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC">LIVE OPTICAL PULSE SIMULATION · 9-FRAME 470 NM BURST LOOP</text>
-    <rect x="63" y="173" width="642" height="362" rx="4" fill="#07111D" stroke="#2C5275" stroke-width="1.5" />
-    <image href="../images/optical_pulse_link.gif" x="64" y="174" width="640" height="360" preserveAspectRatio="xMidYMid meet" />
+
+  <g id="p04-optical-core" data-pptx-bounds="468 296 164 164" fill="none" stroke-width="1.5">
+    <circle cx="550" cy="378" r="78" stroke="#38BDF8" stroke-opacity="0.32" stroke-dasharray="6,6"/>
+    <circle cx="550" cy="378" r="56" stroke="#2DD4BF" stroke-opacity="0.45"/>
   </g>
-  <g id="zero-tether-banner" data-pptx-bounds="63.37 549.37 641.26 103.26">
-    <rect x="64" y="550" width="640" height="102" rx="6" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25" />
-    <rect x="64" y="551" width="5" height="100" rx="2" fill="#22C5A5" stroke="none" />
-    <use data-icon="tabler-outline/layers-linked" x="86" y="583" size="32" fill="#22C5A5" stroke-width="2" />
-    <text x="134" y="579.525" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#22C5A5">Zero-Tether 4,000 m Autonomous Docking</text>
-    <text x="134" y="608.025" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="552">Eliminates fragile wet-mate plugs—AUVs hover inside beam range,<tspan x="134" dy="22.27" data-paragraph-join-space="1">dump logs, and resume patrol.</tspan></text>
+
+  <g id="p04-docking-caption" data-pptx-bounds="72 582 728 74">
+    <line x1="72" y1="586" x2="788" y2="586" stroke="#183252" stroke-width="1"/>
+    <text x="72" y="612" font-family="IBM Plex Mono" font-size="14" font-weight="700" letter-spacing="1.2" fill="#2DD4BF">ZERO-TETHER 4,000 M DOCKING</text>
+    <text x="72" y="640" fill="#CBD5E1">No wet-mate plugs — AUVs hover in beam range to offload logs.</text>
   </g>
-  <g id="telemetry-callout-1" data-pptx-bounds="731.37 135.37 485.26 157.26">
-    <rect x="732" y="136" width="484" height="156" rx="6" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25" />
-    <rect x="732" y="137" width="5" height="154" rx="2" fill="#2DD4EC" stroke="none" />
-    <use data-icon="tabler-outline/waves-electricity" x="1162" y="152.775" size="30" fill="#2DD4EC" stroke-width="2" />
-    <text x="756" y="179.675" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#2DD4EC" font-family="Space Grotesk">470 nm</text>
-    <text x="756" y="215.425" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">Peak Transmittance Band</text>
-    <text x="756" y="244.925" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="440">Aligns tightly with the minimum absorption window<tspan x="756" dy="25.65" data-paragraph-join-space="1">of deep pelagic seawater.</tspan></text>
+
+  <g id="p04-kpi-band" data-pptx-bounds="842 158 366 150">
+    <use data-icon="tabler-outline/wave-sine" x="1176" y="170" width="28" height="28" fill="#38BDF8"/>
+    <text x="842" y="210" font-family="Space Grotesk" font-size="46" font-weight="700" fill="#38BDF8">470<tspan font-size="22" font-weight="600" fill="#7DD3FC"> nm</tspan></text>
+    <text x="842" y="242" font-family="Space Grotesk" font-size="19" font-weight="700" fill="#F8FAFC">Peak Transmittance Band</text>
+    <text x="842" y="270" fill="#CBD5E1">Aligns with the minimum absorption<tspan x="842" dy="25">window of deep pelagic seawater.</tspan></text>
   </g>
-  <g id="telemetry-callout-2" data-pptx-bounds="731.37 315.37 485.26 157.26">
-    <rect x="732" y="316" width="484" height="156" rx="6" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25" />
-    <rect x="732" y="317" width="5" height="154" rx="2" fill="#22C5A5" stroke="none" />
-    <use data-icon="tabler-outline/bolt" x="1162" y="332.775" size="30" fill="#22C5A5" stroke-width="2" />
-    <text x="756" y="359.675" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#22C5A5" font-family="Space Grotesk">1.2 Gbps</text>
-    <text x="756" y="395.425" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">10 GB Sonar Offload in 67 s</text>
-    <text x="756" y="424.925" font-size="17" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="440">Downloads complete multibeam bathymetry archives<tspan x="756" dy="22.95" data-paragraph-join-space="1">during a single hover pass.</tspan></text>
+
+  <g id="p04-kpi-rate" data-pptx-bounds="842 324 366 154">
+    <line x1="842" y1="324" x2="1208" y2="324" stroke="#183252" stroke-width="1"/>
+    <use data-icon="tabler-outline/bolt" x="1176" y="342" width="28" height="28" fill="#2DD4BF"/>
+    <text x="842" y="384" font-family="Space Grotesk" font-size="46" font-weight="700" fill="#2DD4BF">1.2<tspan font-size="22" font-weight="600" fill="#5EEAD4"> Gbps</tspan></text>
+    <text x="842" y="416" font-family="Space Grotesk" font-size="19" font-weight="700" fill="#F8FAFC">10 GB Sonar Offload in 67 s</text>
+    <text x="842" y="444" fill="#CBD5E1">Transfers full multibeam sonar<tspan x="842" dy="25">archives in one hovering pass.</tspan></text>
   </g>
-  <g id="telemetry-callout-3" data-pptx-bounds="731.37 495.37 485.26 157.26">
-    <rect x="732" y="496" width="484" height="156" rx="6" fill="#0E1A2B" stroke="#1F3650" stroke-width="1.25" />
-    <rect x="732" y="497" width="5" height="154" rx="2" fill="#E89A2C" stroke="none" />
-    <use data-icon="tabler-outline/clock" x="1162" y="512.775" size="30" fill="#E89A2C" stroke-width="2" />
-    <text x="756" y="539.675" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#E89A2C" font-family="Space Grotesk">&lt; 45 µs</text>
-    <text x="756" y="575.425" font-size="21" text-anchor="start" font-weight="bold" font-style="normal" fill="#F2F7FA">Real-Time Teleoperation</text>
-    <text x="756" y="604.925" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#B7CADB" data-pptx-reflow-width="440">Supports closed-loop subsea manipulator control<tspan x="756" dy="25.65" data-paragraph-join-space="1">with near-zero link lag.</tspan></text>
+
+  <g id="p04-kpi-latency" data-pptx-bounds="842 494 366 154">
+    <line x1="842" y1="494" x2="1208" y2="494" stroke="#183252" stroke-width="1"/>
+    <use data-icon="tabler-outline/clock" x="1176" y="512" width="28" height="28" fill="#F59E0B"/>
+    <text x="842" y="554" font-family="Space Grotesk" font-size="46" font-weight="700" fill="#F59E0B">&lt; 45<tspan font-family="Inter" font-size="22" font-weight="600" fill="#FCD34D"> μs</tspan></text>
+    <text x="842" y="586" font-family="Space Grotesk" font-size="19" font-weight="700" fill="#F8FAFC">Real-Time Teleoperation</text>
+    <text x="842" y="614" fill="#CBD5E1">Supports closed-loop robotic<tspan x="842" dy="25">control with near-zero link lag.</tspan></text>
   </g>
-  <g id="footer-bar" data-pptx-role="footer" data-pptx-bounds="63.5 671.5 1153 27.3">
-    <line x1="64" y1="672" x2="1216" y2="672" fill="none" stroke="#1F3650" stroke-width="1" stroke-opacity="1" />
-    <text x="64" y="693.9" font-size="14" font-family="IBM Plex Mono" text-anchor="start" font-weight="normal" font-style="normal" fill="#8FAAC2">DEEP-OCEAN PHOTONICS · 470 NM SUBSEA</text>
-    <text x="1216" y="693.9" font-size="14" font-family="IBM Plex Mono" text-anchor="end" font-weight="bold" font-style="normal" fill="#2DD4EC">04 / 08</text>
-  </g>
+
+  <text id="p04-footer-text" data-pptx-role="footer" x="72" y="696" font-family="IBM Plex Mono" font-size="12" letter-spacing="1.2" fill="#94A3B8">DEEP-OCEAN PHOTONICS · 470 NM ARCHITECTURE</text>
+  <text id="p04-page-num" data-pptx-role="page-number" x="1208" y="696" text-anchor="end" font-family="IBM Plex Mono" font-size="12" font-weight="700" fill="#38BDF8">04 / 09</text>
 </svg>

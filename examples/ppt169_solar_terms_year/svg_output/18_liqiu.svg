@@ -1,63 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Source Serif 4', LXGW WenKai">
   <defs>
-    <radialGradient cx="0.5" cy="0.5" r="0.5" fx="0.5" fy="0.5" id="gradient-1">
-      <stop offset="0%" stop-color="#F8EFE8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0" />
+    <radialGradient id="autumn-halo-18" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2DFC8" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#F6EFE6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1280" height="720" fill="#FAF6EE" />
-  <g id="p18-specimen-stage" data-pptx-bounds="68 67.5 462.5 578.47">
-    <circle cx="286" cy="362" r="218" fill="url(#gradient-1)" stroke="none" />
-    <image href="../images/elem_liqiu.png" x="84" y="102" width="404" height="502" preserveAspectRatio="xMidYMid meet" />
-    <text x="286" y="640.1875" font-size="16.5" text-anchor="middle" font-weight="normal" font-style="normal" fill="#5A5349">13 / 24 · 立秋水彩植物标本</text>
-    <line x1="530" y1="68" x2="530" y2="640" fill="none" stroke="#E4CDBF" stroke-width="1" stroke-opacity="1" />
+
+  <rect id="bg-base" x="0" y="0" width="1280" height="720" fill="#FAF6EE"/>
+  <image id="xuan-paper-bg" data-pptx-role="background" href="../images/xuan_ground.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+
+  <rect id="season-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#96401D"/>
+  <line id="spine-rule" data-pptx-role="decoration" x1="518" y1="54" x2="518" y2="652" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="rule-1" data-pptx-role="decoration" x1="560" y1="168" x2="1216" y2="168" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="rule-2" data-pptx-role="decoration" x1="560" y1="364" x2="1216" y2="364" stroke="#D8CFC0" stroke-width="1"/>
+  <line id="footer-rule" data-pptx-role="decoration" x1="64" y1="666" x2="1216" y2="666" stroke="#D8CFC0" stroke-width="1"/>
+
+  <text id="p18-crumb" data-pptx-role="header" x="64" y="48" font-family="Inter, Noto Sans SC Medium" font-size="14" fill="#96401D" letter-spacing="1.5">秋卷 · 一三 / 二十四 · 孟秋启序</text>
+
+  <!-- Morph-ready Ecliptic Progress Ring (13/24 = 195deg arc) -->
+  <g id="ecliptic-dial" data-pptx-bounds="1138 30 78 78">
+    <circle cx="1177" cy="69" r="32" fill="none" stroke="#E2D9CA" stroke-width="6"/>
+    <g id="p18-ecliptic-arc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="blockArc" data-pptx-frame="1142 34 70 70" data-pptx-av-adj1="val 16200000" data-pptx-av-adj2="val 6300000" data-pptx-av-adj3="val 18000" fill="#96401D" stroke="none">
+    <path d="M 1177 34 A 35 35 0 0 1 1177 104 A 35 35 0 0 1 1167.94 102.81 L 1171.2 90.64 A 22.4 22.4 0 0 0 1182.8 47.36 A 22.4 22.4 0 0 0 1177 46.6 Z"/>
+    </g>
+    <text x="1177" y="75" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" font-weight="bold" fill="#96401D" text-anchor="middle">135°</text>
   </g>
-  <g id="p18-header" data-pptx-bounds="568 58 644 158">
-    <text x="568" y="73.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">秋卷第 1 节 · 一叶知秋</text>
-    <text x="568" y="142.4" font-size="64" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">立秋</text>
-    <rect x="728" y="108" width="58" height="30" rx="3" fill="#7D5414" stroke="none" />
-    <text x="757" y="129" font-size="16" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">节气</text>
-    <rect x="568" y="174" width="644" height="42" rx="2" fill="#F8EFE8" stroke="none" />
-    <use data-icon="tabler-outline/clock" x="584" y="185" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="612" y="198.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">2026-08-07 19:43 (UTC+8)</text>
-    <use data-icon="tabler-outline/compass" x="936" y="185" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="964" y="198.725" font-size="18.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">太阳黄经 135°</text>
+
+  <!-- Left Botanical Specimen Showcase -->
+  <g id="p18-specimen" data-pptx-bounds="56 68 436 580">
+    <text x="64" y="156" font-family="Ma Shan Zheng" font-size="88" fill="#96401D" fill-opacity="0.10">立秋</text>
+    <circle cx="274" cy="364" r="186" fill="url(#autumn-halo-18)"/>
+    <image href="../images/elem_liqiu_fit.png" x="92" y="182" width="364" height="354" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="84" y="556" width="52" height="28" rx="4" fill="#855912"/>
+    <text x="110" y="576" font-family="Inter, Noto Sans SC Medium" font-size="14" fill="#FAF6EE" text-anchor="middle">节气</text>
+    <text x="148" y="577" font-family="IBM Plex Mono, Noto Sans SC" font-size="18" font-weight="bold" fill="#1F2421">2026-08-07  19:43</text>
+    <text x="84" y="612" font-family="Inter, Noto Sans SC" font-size="15" fill="#525B55">太阳黄经 135° · 一叶知秋 · 暑去凉来</text>
   </g>
-  <g id="p18-phenology" data-pptx-bounds="567.3 238 645.03 168.7">
-    <use data-icon="tabler-outline/book-2" x="568" y="240" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="596" y="253.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">《月令七十二候》三候物候</text>
-    <rect x="568" y="278" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#A64B24" stroke-width="1.4" />
-    <text x="595" y="297.8125" font-size="15.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#A64B24">一候</text>
-    <text x="638" y="294.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">凉风至</text>
-    <text x="768" y="295.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">风意渐脱酷暑燥热，早晚微有清凉</text>
-    <line x1="568" y1="314" x2="1212" y2="314" fill="none" stroke="#DDD3C2" stroke-width="0.65" stroke-opacity="1" />
-    <rect x="568" y="328" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#A64B24" stroke-width="1.4" />
-    <text x="595" y="347.8125" font-size="15.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#A64B24">二候</text>
-    <text x="638" y="344.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">白露降</text>
-    <text x="768" y="345.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">大地清晨水汽凝结，叶尖渐见微露</text>
-    <line x1="568" y1="364" x2="1212" y2="364" fill="none" stroke="#DDD3C2" stroke-width="0.65" stroke-opacity="1" />
-    <rect x="568" y="378" width="54" height="28" rx="3" fill="#FCF9F2" stroke="#A64B24" stroke-width="1.4" />
-    <text x="595" y="397.8125" font-size="15.5" text-anchor="middle" font-weight="bold" font-style="normal" fill="#A64B24">三候</text>
-    <text x="638" y="394.7" font-size="22" font-family="Source Serif 4, LXGW WenKai" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E">寒蝉鸣</text>
-    <text x="768" y="395.725" font-size="18.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">感阴寒蝉栖枝齐鸣，报知秋信已来</text>
+
+  <!-- Right Title & Lead -->
+  <g id="p18-title" data-pptx-bounds="560 44 560 112">
+    <text x="560" y="108" font-family="'Source Serif 4', Noto Serif SC" font-size="64" font-weight="bold" fill="#1F2421">立秋</text>
+    <text x="708" y="96" font-family="Playfair Display, Noto Serif SC Medium" font-size="22" fill="#96401D">Lì Qiū · 梧桐一叶报秋声</text>
+    <text x="560" y="144" font-size="19" fill="#525B55">秋，揫也；物于此而揫敛也，天地自繁盛转入沉淀成熟。</text>
   </g>
-  <g id="p18-custom-journal" data-pptx-bounds="567.5 433.5 645 172.2">
-    <line x1="568" y1="434" x2="1212" y2="434" fill="none" stroke="#E4CDBF" stroke-width="1" stroke-opacity="1" />
-    <use data-icon="tabler-outline/bowl-chopsticks" x="568" y="456" size="20" fill="#A64B24" stroke-width="2" />
-    <text x="596" y="469.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#A64B24">传统食俗</text>
-    <text x="584" y="509" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#23211E">贴秋膘与啃秋吃瓜</text>
-    <text x="584" y="540.15" font-size="19" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349" data-pptx-reflow-width="286">北方以炖肉「贴秋膘」补回苦夏<tspan x="584" dy="29.45" data-paragraph-join-space="0">亏耗，江南与京津盛行「啃秋」</tspan><tspan x="584" dy="29.45" data-paragraph-join-space="0">食西瓜辞暑。</tspan></text>
-    <rect x="568" y="492" width="3" height="108.95" fill="#A64B24" stroke="none" />
-    <rect x="896" y="454" width="316" height="115" rx="2" fill="#FAF3E3" stroke="none" />
-    <rect x="896" y="454" width="4" height="115" fill="#9A6B1E" stroke="none" />
-    <use data-icon="tabler-outline/pencil" x="914" y="470" size="18" fill="#9A6B1E" stroke-width="2" />
-    <text x="940" y="483.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#7D5414">手账小事</text>
-    <text x="914" y="517" font-size="20" text-anchor="start" font-weight="normal" font-style="normal" fill="#23211E" data-pptx-reflow-width="276">夹梧桐落叶做书签，把初秋第<tspan x="914" dy="31" data-paragraph-join-space="0">一片飘落的树叶封存进页间。</tspan></text>
+
+  <!-- Three Phenologies -->
+  <g id="p18-phenology" data-pptx-bounds="560 184 656 168">
+    <use data-icon="tabler-outline/wind" x="560" y="186" width="20" height="20" fill="#96401D"/>
+    <text x="588" y="202" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#96401D" letter-spacing="1">三候物候 · 《月令七十二候集解》</text>
+
+    <rect x="560" y="220" width="4" height="28" fill="#855912"/>
+    <text x="576" y="241" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#855912">一候</text>
+    <text x="622" y="242" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">凉风至</text>
+    <text x="718" y="242" font-size="18" fill="#3D4640">刮风时不再满是燥热，早晚微风渐带清凉</text>
+
+    <rect x="560" y="266" width="4" height="28" fill="#96401D"/>
+    <text x="576" y="287" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#96401D">二候</text>
+    <text x="622" y="288" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">白露降</text>
+    <text x="718" y="288" font-size="18" fill="#3D4640">昼夜温差初显，清晨草叶与大地泛起薄雾清露</text>
+
+    <rect x="560" y="312" width="4" height="28" fill="#96401D" fill-opacity="0.65"/>
+    <text x="576" y="333" font-family="Inter, Noto Sans SC Medium" font-size="15" fill="#96401D">三候</text>
+    <text x="622" y="334" font-family="'Source Serif 4', Noto Serif SC" font-size="20" font-weight="bold" fill="#1F2421">寒蝉鸣</text>
+    <text x="718" y="334" font-size="18" fill="#3D4640">感阴而鸣的寒蝉开始低吟，告知炎夏行将落幕</text>
   </g>
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="67.6 671.6 1144.8 28.4">
-    <line x1="68" y1="672" x2="1212" y2="672" fill="none" stroke="#DDD3C2" stroke-width="0.8" stroke-opacity="1" />
-    <circle cx="74" cy="692" r="3.5" fill="#A64B24" stroke="none" />
-    <text x="88" y="694.75" font-size="15" text-anchor="start" font-weight="normal" font-style="normal" fill="#5A5349">二十四节气 · 全年手账 | 秋卷 · 收敛 · 立秋</text>
-    <text x="1212" y="694.75" font-size="15" font-family="Source Serif 4, LXGW WenKai" text-anchor="end" font-weight="normal" font-style="normal" fill="#A64B24">18 / 31</text>
+
+  <!-- Customs -->
+  <g id="p18-customs" data-pptx-bounds="560 382 656 122">
+    <use data-icon="tabler-outline/bowl-chopsticks" x="560" y="384" width="20" height="20" fill="#855912"/>
+    <text x="588" y="400" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#855912" letter-spacing="1">岁时食俗 · 贴秋膘与啃秋吃瓜</text>
+    <text x="560" y="436" font-size="19" fill="#1F2421">北方「贴秋膘」以炖肉饺子补回苦夏清减的元气；江浙与津门<tspan x="560" dy="30">则流行立秋日「啃秋」吃西瓜香瓜，借清甜瓜汁送走残余暑热。</tspan></text>
   </g>
+
+  <!-- Journal Prompt -->
+  <g id="p18-journal" data-pptx-bounds="560 518 656 126">
+    <rect x="560" y="518" width="656" height="126" rx="8" fill="#F6EFE6"/>
+    <rect x="560" y="518" width="5" height="126" fill="#96401D"/>
+    <use data-icon="tabler-outline/writing" x="584" y="534" width="20" height="20" fill="#96401D"/>
+    <text x="612" y="550" font-family="Inter, Noto Sans SC Medium" font-size="16" fill="#96401D" letter-spacing="1">今日手账小事</text>
+    <text x="584" y="586" font-size="19" fill="#1F2421">散步时拾起一枚脉络舒展的梧桐落叶，拂净尘土夹进正在读的<tspan x="584" dy="30">书页里做一枚秋日书签，记下秋风初起时的心境。</tspan></text>
+  </g>
+
+  <text id="p18-footer" data-pptx-role="footer" x="64" y="692" font-family="Inter, Noto Sans SC" font-size="14" fill="#525B55">二十四节气 · 全年手账  |  秋卷 · 收敛</text>
+  <text id="p18-page-num" data-pptx-role="page-number" x="1216" y="692" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#525B55" text-anchor="end">18 / 31</text>
 </svg>
