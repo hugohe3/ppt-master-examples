@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.5
+    },
+    "animation": {
+      "effect": "none",
+      "duration": 0.45,
+      "trigger": "with-previous"
+    }
+  },
+  "slides": {
+    "01_aperture": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.6
+      },
+      "groups": {
+        "cover-kicker": {
+          "effect": "entrance_fade",
+          "duration": 0.5,
+          "delay": 0.1,
+          "trigger": "with-previous"
+        },
+        "cover-caption": {
+          "effect": "entrance_rise_up",
+          "duration": 0.6,
+          "delay": 0.25,
+          "trigger": "with-previous"
+        },
+        "cover-play-badge": {
+          "effect": "entrance_fade",
+          "duration": 0.5,
+          "delay": 0.45,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "02_breakout": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "01_aperture",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p02-header": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.25,
+          "trigger": "with-previous"
+        },
+        "p02-bottom": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.4,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "03_parallax_zoom": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "02_breakout",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "wordmark": {
+            "from": "bg-word",
+            "to": "bg-word"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p03-kicker": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.4,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        },
+        "p03-spec-1": {
+          "effect": "entrance_rise_up",
+          "duration": 0.45,
+          "delay": 0.28,
+          "trigger": "with-previous"
+        },
+        "p03-spec-2": {
+          "effect": "entrance_rise_up",
+          "duration": 0.45,
+          "delay": 0.42,
+          "trigger": "with-previous"
+        },
+        "p03-spec-3": {
+          "effect": "entrance_rise_up",
+          "duration": 0.45,
+          "delay": 0.56,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "04_odometer_start": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "03_parallax_zoom",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "wordmark": {
+            "from": "bg-word",
+            "to": "bg-word"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p04-copy": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.25,
+          "trigger": "with-previous"
+        },
+        "odo-frame": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.35,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "05_odometer_roll": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.9
+      },
+      "morph": {
+        "from": "04_odometer_start",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "wordmark": {
+            "from": "bg-word",
+            "to": "bg-word"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "odo-t": {
+            "from": "odo-tens",
+            "to": "odo-tens"
+          },
+          "odo-o": {
+            "from": "odo-ones",
+            "to": "odo-ones"
+          },
+          "odo-m": {
+            "from": "odo-mask",
+            "to": "odo-mask"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p05-copy": {
+          "effect": "entrance_fade",
+          "duration": 0.4,
+          "delay": 0.35,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "06_carousel_01": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "05_odometer_roll",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p06-header": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        },
+        "card-1": {
+          "effect": "entrance_rise_up",
+          "duration": 0.5,
+          "delay": 0.25,
+          "trigger": "with-previous"
+        },
+        "card-2": {
+          "effect": "entrance_fly",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.45,
+          "delay": 0.35,
+          "trigger": "with-previous"
+        },
+        "card-3": {
+          "effect": "entrance_fly",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.45,
+          "delay": 0.45,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "07_carousel_02": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "06_carousel_01",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "halo": {
+            "from": "focus-halo",
+            "to": "focus-halo"
+          },
+          "c1": {
+            "from": "card-1",
+            "to": "card-1"
+          },
+          "c2": {
+            "from": "card-2",
+            "to": "card-2"
+          },
+          "c3": {
+            "from": "card-3",
+            "to": "card-3"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p07-header": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "08_carousel_03": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "07_carousel_02",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "halo": {
+            "from": "focus-halo",
+            "to": "focus-halo"
+          },
+          "c1": {
+            "from": "card-1",
+            "to": "card-1"
+          },
+          "c2": {
+            "from": "card-2",
+            "to": "card-2"
+          },
+          "c3": {
+            "from": "card-3",
+            "to": "card-3"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p08-header": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        },
+        "btn-trigger-morph": {
+          "effect": "entrance_fade",
+          "duration": 0.4,
+          "delay": 0.35,
+          "trigger": "with-previous"
+        },
+        "btn-trigger-xml": {
+          "effect": "entrance_fade",
+          "duration": 0.4,
+          "delay": 0.45,
+          "trigger": "with-previous"
+        },
+        "drawer-morph": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "duration": 0.4,
+          "trigger": "on-click",
+          "trigger_shape": "btn-trigger-morph"
+        },
+        "drawer-xml": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "down"
+          },
+          "duration": 0.4,
+          "trigger": "on-click",
+          "trigger_shape": "btn-trigger-xml"
+        }
+      }
+    },
+    "09_loupe_scan": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "08_carousel_03",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p09-header": {
+          "effect": "entrance_fade",
+          "duration": 0.4,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        },
+        "p09-reticle": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.45,
+          "delay": 0.35,
+          "trigger": "with-previous"
+        },
+        "p09-loupe": {
+          "effect": "entrance_zoom",
+          "duration": 0.45,
+          "delay": 0.4,
+          "trigger": "with-previous"
+        },
+        "p09-specs": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.55,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "10_academic_flip": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "09_loupe_scan",
+        "pairs": {
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          }
+        }
+      },
+      "groups": {
+        "p10-header": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        },
+        "p10-spectrum-chart": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.25,
+          "trigger": "with-previous"
+        },
+        "p10-formula-title": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.3,
+          "trigger": "with-previous"
+        },
+        "p10-fresnel-formula": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.3,
+          "trigger": "with-previous"
+        },
+        "p10-params": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.35,
+          "trigger": "with-previous"
+        },
+        "p10-source": {
+          "effect": "entrance_fade",
+          "duration": 0.3,
+          "delay": 0.4,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "11_dark_return": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.8
+      },
+      "morph": {
+        "from": "10_academic_flip",
+        "pairs": {
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          }
+        }
+      },
+      "groups": {
+        "p11-header": {
+          "effect": "entrance_fade",
+          "duration": 0.4,
+          "delay": 0.2,
+          "trigger": "with-previous"
+        },
+        "p11-optical-index-chart": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.3,
+          "trigger": "with-previous"
+        },
+        "p11-note": {
+          "effect": "entrance_fade",
+          "duration": 0.35,
+          "delay": 0.4,
+          "trigger": "with-previous"
+        }
+      }
+    },
+    "12_finale_converge": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.9
+      },
+      "morph": {
+        "from": "11_dark_return",
+        "pairs": {
+          "backdrop": {
+            "from": "backdrop-img",
+            "to": "backdrop-img"
+          },
+          "glow": {
+            "from": "glow-orb",
+            "to": "glow-orb"
+          },
+          "ring-out": {
+            "from": "ring-outer",
+            "to": "ring-outer"
+          },
+          "ring-in": {
+            "from": "ring-inner",
+            "to": "ring-inner"
+          },
+          "wordmark": {
+            "from": "bg-word",
+            "to": "bg-word"
+          },
+          "lens": {
+            "from": "hero-lens",
+            "to": "hero-lens"
+          },
+          "curtain": {
+            "from": "curtain-mask",
+            "to": "curtain-mask"
+          },
+          "slab": {
+            "from": "white-slab",
+            "to": "white-slab"
+          }
+        }
+      },
+      "groups": {
+        "p12-kicker": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.25,
+          "trigger": "with-previous"
+        },
+        "p12-summary": {
+          "effect": "entrance_fade",
+          "duration": 0.5,
+          "delay": 0.4,
+          "trigger": "with-previous"
+        },
+        "p12-replay-btn": {
+          "effect": "entrance_rise_up",
+          "duration": 0.5,
+          "delay": 0.55,
+          "trigger": "with-previous"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     lang="zh-CN" data-pptx-page-role="content"
+     font-family="Inter, Noto Sans SC">
+  <defs>
+    <linearGradient id="pulse-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="glow-pulse" x="-30%" y="-40%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#38BDF8" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="720" fill="#070D1A"/>
+  <g id="white-curtain" data-pptx-bounds="1300 0 1280 720" data-pptx-morph-staging="true">
+    <rect x="1300" y="0" width="1280" height="720" fill="#FFFFFF" stroke="#38BDF8" stroke-width="3"/>
+  </g>
+
+  <g id="drafting-grid" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720">
+    <path d="M48 52 H1232 M48 676 H1232 M56 226 H1224 M56 446 H1224" stroke="#182C4A" stroke-width="1"/>
+    <path d="M56 226 H1224" stroke="#1E466E" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M24 24 H36 M24 24 V36 M1256 24 H1244 M1256 24 V36 M24 696 H36 M24 696 V684 M1256 696 H1244 M1256 696 V684" stroke="#284770" stroke-width="1.5"/>
+  </g>
+
+  <g id="page-header" data-pptx-role="header" data-pptx-bounds="48 16 1184 28"
+     font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#38BDF8">
+    <text x="48" y="36" letter-spacing="1.2">DWG-06  ·  1D REQUEST PIPELINE</text>
+    <text x="1232" y="36" text-anchor="end" letter-spacing="1">MORPH  5 / 9</text>
+  </g>
+
+  <g id="slide-title" data-pptx-bounds="48 62 1184 82">
+    <text x="48" y="102" font-family="Space Grotesk, Noto Sans SC" font-size="30" font-weight="bold" fill="#F8FAFC">二维转一维：集群拓扑展平为水平请求流水线</text>
+    <text x="48" y="134" font-size="17" fill="#CBD5E1">一次 Pod 创建请求从左至右穿透五级主干；旁路控制与副本沿底部同步轨待命</text>
+  </g>
+
+  <!-- Dedicated packet pulse lane label + animated moving capsule (path_right!) -->
+  <g id="lane-label" data-pptx-bounds="56 174 360 26">
+    <text x="56" y="192" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#7DD3FC" letter-spacing="1">CRITICAL PATH  ·  PACKET FLOW LANE</text>
+  </g>
+
+  <g id="packet-pulse" data-pptx-bounds="88 206 142 36">
+    <rect x="90" y="208" width="138" height="32" rx="16" fill="url(#pulse-grad)" filter="url(#glow-pulse)"/>
+    <text x="159" y="229" text-anchor="middle" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" font-weight="bold" fill="#041522">REQ #8042 →</text>
+  </g>
+
+  <!-- Solid-massing pipeline stage bridge arrows -->
+  <g id="pipe-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="256 315 36 32" fill="#0E3454" stroke="#38BDF8" stroke-width="1.4">
+  <path d="M 256 323 L 276 323 L 276 315 L 292 331 L 276 347 L 276 339 L 256 339 Z"/>
+  </g>
+  <g id="pipe-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="500 315 36 32" fill="#211844" stroke="#8B5CF6" stroke-width="1.4">
+  <path d="M 500 323 L 520 323 L 520 315 L 536 331 L 520 347 L 520 339 L 500 339 Z"/>
+  </g>
+  <g id="pipe-arrow-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="744 315 36 32" fill="#0A332B" stroke="#10B981" stroke-width="1.4">
+  <path d="M 744 323 L 764 323 L 764 315 L 780 331 L 764 347 L 764 339 L 744 339 Z"/>
+  </g>
+  <g id="pipe-arrow-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="988 315 36 32" fill="#33230A" stroke="#F59E0B" stroke-width="1.4">
+  <path d="M 988 323 L 1008 323 L 1008 315 L 1024 331 L 1008 347 L 1008 339 L 988 339 Z"/>
+  </g>
+
+  <!-- Focus ring stretched into a horizontal pipeline ribbon -->
+  <g id="focus-ring" data-pptx-bounds="40 258 1200 146" fill="none">
+    <rect x="44" y="262" width="1192" height="138" rx="14" stroke="#38BDF8" stroke-width="2" stroke-dasharray="10 6"/>
+    <path d="M44 288 V262 H70 M1210 262 H1236 V288 M44 374 V400 H70 M1210 400 H1236 V374" stroke="#7DD3FC" stroke-width="3.2"/>
+  </g>
+
+  <!-- 5-Stage Horizontal Pipeline (Main Row) -->
+  <g id="mod-client" data-pptx-bounds="56 276 194 110">
+    <rect x="56" y="276" width="194" height="110" rx="9" fill="#132035" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="56" y="276" width="194" height="6" rx="3" fill="#94A3B8"/>
+    <use data-icon="tabler-outline/terminal" x="74" y="298" width="24" height="24" fill="#CBD5E1"/>
+    <text x="108" y="317" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#94A3B8">STAGE 01</text>
+    <text x="74" y="348" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#F1F5F9">Client</text>
+    <text x="74" y="372" font-size="16" fill="#CBD5E1">发起创建请求</text>
+  </g>
+
+  <g id="mod-api" data-pptx-bounds="300 276 194 110">
+    <rect x="300" y="276" width="194" height="110" rx="9" fill="#0E3454" stroke="#38BDF8" stroke-width="2.4"/>
+    <rect x="300" y="276" width="194" height="6" rx="3" fill="#38BDF8"/>
+    <use data-icon="tabler-outline/network" x="318" y="298" width="24" height="24" fill="#7DD3FC"/>
+    <text x="352" y="317" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#7DD3FC">STAGE 02</text>
+    <text x="318" y="348" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#F0F9FF">API Spine</text>
+    <text x="318" y="372" font-size="16" fill="#7DD3FC">鉴权与准入</text>
+  </g>
+
+  <g id="mod-sched" data-pptx-bounds="544 276 194 110">
+    <rect x="544" y="276" width="194" height="110" rx="9" fill="#1E1538" stroke="#8B5CF6" stroke-width="2"/>
+    <rect x="544" y="276" width="194" height="6" rx="3" fill="#8B5CF6"/>
+    <use data-icon="tabler-outline/git-branch" x="562" y="298" width="24" height="24" fill="#C4B5FD"/>
+    <text x="596" y="317" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#C4B5FD">STAGE 03</text>
+    <text x="562" y="348" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#F5F3FF">Scheduler</text>
+    <text x="562" y="372" font-size="16" fill="#C4B5FD">优选并绑定</text>
+  </g>
+
+  <g id="mod-w1" data-pptx-bounds="788 276 194 110">
+    <rect x="788" y="276" width="194" height="110" rx="9" fill="#082721" stroke="#10B981" stroke-width="2"/>
+    <rect x="788" y="276" width="194" height="6" rx="3" fill="#10B981"/>
+    <use data-icon="tabler-outline/server" x="806" y="298" width="24" height="24" fill="#6EE7B7"/>
+    <text x="840" y="317" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#6EE7B7">STAGE 04</text>
+    <text x="806" y="348" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#ECFDF5">Worker A</text>
+    <text x="806" y="372" font-size="16" fill="#6EE7B7">拉镜像启容器</text>
+  </g>
+
+  <g id="mod-etcd" data-pptx-bounds="1032 276 194 110">
+    <rect x="1032" y="276" width="194" height="110" rx="9" fill="#2A1E0A" stroke="#F59E0B" stroke-width="2"/>
+    <rect x="1032" y="276" width="194" height="6" rx="3" fill="#F59E0B"/>
+    <use data-icon="tabler-outline/database" x="1050" y="298" width="24" height="24" fill="#FCD34D"/>
+    <text x="1084" y="317" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" fill="#FCD34D">STAGE 05</text>
+    <text x="1050" y="348" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#FFFBEB">etcd</text>
+    <text x="1050" y="372" font-size="16" fill="#FCD34D">持久化终态</text>
+  </g>
+
+  <!-- Sync rail vertical guide ticks -->
+  <g id="sync-guides" data-pptx-role="decoration" data-pptx-bounds="250 400 780 90">
+    <path d="M294 402 V486 M640 402 V486 M986 402 V486" stroke="#284770" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+
+  <g id="sync-rail-label" data-pptx-bounds="56 418 420 24">
+    <text x="56" y="436" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" fill="#94A3B8" letter-spacing="1">ASYNC WATCH  &amp;  STANDBY SYNC RAIL</text>
+  </g>
+
+  <!-- Remaining 3 Modules docked cleanly on bottom sync rail -->
+  <g id="mod-ctrl" data-pptx-bounds="164 490 260 78">
+    <rect x="164" y="490" width="260" height="78" rx="8" fill="#1B1633" stroke="#A78BFA" stroke-width="1.8"/>
+    <rect x="164" y="490" width="6" height="78" rx="3" fill="#A78BFA"/>
+    <use data-icon="tabler-outline/refresh" x="184" y="515" width="26" height="26" fill="#DDD6FE"/>
+    <text x="224" y="523" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#F5F3FF">Controller</text>
+    <text x="224" y="549" font-size="16" fill="#C4B5FD">异步调谐副本终态</text>
+  </g>
+
+  <g id="mod-w2" data-pptx-bounds="510 490 260 78">
+    <rect x="510" y="490" width="260" height="78" rx="8" fill="#06201B" stroke="#059669" stroke-width="1.8"/>
+    <rect x="510" y="490" width="6" height="78" rx="3" fill="#059669"/>
+    <use data-icon="tabler-outline/server" x="530" y="515" width="26" height="26" fill="#34D399"/>
+    <text x="570" y="523" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#ECFDF5">Worker B</text>
+    <text x="570" y="549" font-size="16" fill="#6EE7B7">AZ-B 恢复 · 同步中</text>
+  </g>
+
+  <g id="mod-w3" data-pptx-bounds="856 490 260 78">
+    <rect x="856" y="490" width="260" height="78" rx="8" fill="#092C25" stroke="#34D399" stroke-width="1.8"/>
+    <rect x="856" y="490" width="6" height="78" rx="3" fill="#34D399"/>
+    <use data-icon="tabler-outline/server" x="876" y="515" width="26" height="26" fill="#A7F3D0"/>
+    <text x="916" y="523" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#ECFDF5">Worker C</text>
+    <text x="916" y="549" font-size="16" fill="#A7F3D0">AZ-C · 并行承接</text>
+  </g>
+
+  <g id="pipeline-footer-note" data-pptx-bounds="56 598 1168 48">
+    <path d="M56 600 H1224" stroke="#1E3454" stroke-width="1"/>
+    <text x="56" y="630" font-size="16" fill="#CBD5E1">从网状拓扑直接展平为单向流水线，便于定位<tspan font-weight="bold" fill="#7DD3FC">鉴权、排队、镜像拉取、Raft 落盘</tspan>四类端到端延迟热点。</text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="48 684 1184 24"
+     font-family="IBM Plex Mono, Noto Sans SC" font-size="11" fill="#94A3B8">
+    <text x="48" y="700">PPT MASTER v8.6.0  ·  LIVE ARCHITECTURE MORPH SHOWCASE</text>
+    <text id="page-number-06" x="1232" y="700" text-anchor="end" data-pptx-role="page-number">06 / 10</text>
+  </g>
+</svg>
