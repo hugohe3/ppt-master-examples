@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="p08-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF" />
+
+  
+  <g id="p08-header" data-pptx-bounds="64 26 1152 80">
+    <text x="64" y="42" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">05 · INJECTING SEQUENCE ORDER</text>
+    <text x="64" y="80" font-family="'Source Serif 4', serif" font-size="32" font-weight="bold" fill="#0E2540">Sinusoidal Positional Encoding: Multi-Scale Geometric Clocks</text>
+    <line x1="64" y1="98" x2="1216" y2="98" stroke="#C9C3B4" stroke-width="1" />
+  </g>
+
+  
+  <rect id="p08-eq-band" data-pptx-role="decoration" x="64" y="110" width="1152" height="92" fill="#ECE8DD" />
+  <line id="p08-eq-top" data-pptx-role="decoration" x1="64" y1="110" x2="1216" y2="110" stroke="#C9C3B4" stroke-width="1" />
+  <line id="p08-eq-bot" data-pptx-role="decoration" x1="64" y1="202" x2="1216" y2="202" stroke="#C9C3B4" stroke-width="1" />
+
+  <g id="p08-eq-pe" data-pptx-replace-with="formula" data-pptx-x="88" data-pptx-y="116" data-pptx-width="1104" data-pptx-height="80" data-pptx-bounds="88 116 1104 80">
+    <metadata type="application/json">
+      {"latex": "PE_{(\\mathrm{pos},\\,2i)} = \\sin\\!\\left(\\frac{\\mathrm{pos}}{10000^{2i/d_{\\mathrm{model}}}}\\right), \\qquad PE_{(\\mathrm{pos},\\,2i+1)} = \\cos\\!\\left(\\frac{\\mathrm{pos}}{10000^{2i/d_{\\mathrm{model}}}}\\right)", "display": "block", "font_size": 24, "color": "#0E2540", "align": "center"}
+    </metadata>
+    <text x="640" y="164" text-anchor="middle" font-family="'Source Serif 4', serif" font-size="23" font-weight="bold" fill="#0E2540">PE(pos, 2i) = sin(pos / 10000^(2i/d_model)),   PE(pos, 2i+1) = cos(pos / 10000^(2i/d_model))</text>
+  </g>
+
+  
+  <g id="p08-chart-title" data-pptx-bounds="64 214 736 32">
+    <text x="64" y="236" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#0E2540">SINUSOIDAL CHANNELS ACROSS POSITIONS (d_model = 512)</text>
+  </g>
+
+  
+  <g id="pe-waveforms-chart" data-pptx-bounds="64 248 736 412" font-size="15" fill="#132338" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" font-family="Inter" data-pptx-fallback-sha256="20193120fc3e60670fbd0489139d2343454cdfc8b60372b5254c39e7432e84be"><metadata type="application/json">{"x":64,"y":248,"width":736,"height":412,"style":{"colors":["#0E2540","#3E6B99","#C2781A"],"font_family":"Inter","axis_font_size":15,"axis_title_font_size":15,"legend_font_size":15,"grid_color":"#D8D2C5"},"categories":["0","2","4","6","8","10","12","14","16","18","20","22","24"],"show_legend":true,"legend_position":"top","axis_titles":{"value":"Encoding Value"},"plot_area":{"x":140.22,"y":320.0,"width":644.78,"height":306.25},"axes":{"category":{"label_position":"low","color":"#132338"},"value":{"minimum":-1.5,"maximum":1.5,"major_unit":0.5,"number_format":"0.0","label_position":"low","major_gridlines":true,"color":"#4B5A6E","cross_between":"between"}},"type":"line","series":[{"name":"2i = 32 (short λ)","values":[0.0,0.902,0.778,-0.23,-0.977,-0.613,0.448,1.0,0.414,-0.642,-0.969,-0.194,0.802],"line_width":3},{"name":"2i = 64 (mid λ)","values":[0.0,0.591,0.954,0.947,0.574,-0.021,-0.608,-0.96,-0.94,-0.557,0.041,0.624,0.965],"line_width":3},{"name":"2i = 128 (long λ)","values":[0.0,0.199,0.389,0.565,0.717,0.841,0.932,0.985,1.0,0.974,0.909,0.808,0.675],"line_width":3}],"line_style":"lineMarker","marker_size":8,"name":"pe-waveforms-chart"}</metadata><g id="pe-waveforms-chart-chartArea"><g id="pe-waveforms-chart-legend"><rect x="203.45" y="254.3" width="12" height="9.9" fill="#0E2540" /><text x="222.2" y="263">2i = 32 (short λ)</text><rect x="367.1" y="254.3" width="12" height="9.9" fill="#3E6B99" /><text x="385.85" y="263">2i = 64 (mid λ)</text><rect x="520.41" y="254.3" width="12" height="9.9" fill="#C2781A" /><text x="539.16" y="263">2i = 128 (long λ)</text></g><g id="pe-waveforms-chart-value-axis"><text x="64" y="292.25" fill="#0E2540" font-weight="bold">Encoding Value</text><text x="130.47" y="630" text-anchor="end" fill="#4B5A6E">-1.5</text><text x="130.47" y="578.96" text-anchor="end" fill="#4B5A6E">-1.0</text><text x="130.47" y="527.92" text-anchor="end" fill="#4B5A6E">-0.5</text><text x="130.47" y="476.88" text-anchor="end" fill="#4B5A6E">0.0</text><line x1="140.22" x2="785" y1="473.12" y2="473.12" stroke="#4B5A6E" stroke-width="1.35" /><text x="130.47" y="425.83" text-anchor="end" fill="#4B5A6E">0.5</text><text x="130.47" y="374.79" text-anchor="end" fill="#4B5A6E">1.0</text><text x="130.47" y="323.75" text-anchor="end" fill="#4B5A6E">1.5</text></g><g id="pe-waveforms-chart-grid" stroke="#D8D2C5"><line x1="140.22" x2="785" y1="626.25" y2="626.25" /><line x1="140.22" x2="785" y1="575.21" y2="575.21" /><line x1="140.22" x2="785" y1="524.17" y2="524.17" /><line x1="140.22" x2="785" y1="422.08" y2="422.08" /><line x1="140.22" x2="785" y1="371.04" y2="371.04" /><line x1="140.22" x2="785" y1="320" y2="320" /></g><g id="pe-waveforms-chart-categories" text-anchor="middle"><text x="165.02" y="650.25">0</text><text x="214.62" y="650.25">2</text><text x="264.22" y="650.25">4</text><text x="313.81" y="650.25">6</text><text x="363.41" y="650.25">8</text><text x="413.01" y="650.25">10</text><text x="462.61" y="650.25">12</text><text x="512.21" y="650.25">14</text><text x="561.81" y="650.25">16</text><text x="611.41" y="650.25">18</text><text x="661" y="650.25">20</text><text x="710.6" y="650.25">22</text><text x="760.2" y="650.25">24</text></g><g id="pe-waveforms-chart-lines"><path d="M 165.02 473.12 L 214.62 381.05 L 264.22 393.7 L 313.81 496.6 L 363.41 572.86 L 413.01 535.7 L 462.61 427.39 L 512.21 371.04 L 561.81 430.86 L 611.41 538.66 L 661 572.04 L 710.6 492.93 L 760.2 391.25" stroke="#0E2540" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="165.02" cy="473.12" r="4" fill="#0E2540" /><circle cx="214.62" cy="381.05" r="4" fill="#0E2540" /><circle cx="264.22" cy="393.7" r="4" fill="#0E2540" /><circle cx="313.81" cy="496.6" r="4" fill="#0E2540" /><circle cx="363.41" cy="572.86" r="4" fill="#0E2540" /><circle cx="413.01" cy="535.7" r="4" fill="#0E2540" /><circle cx="462.61" cy="427.39" r="4" fill="#0E2540" /><circle cx="512.21" cy="371.04" r="4" fill="#0E2540" /><circle cx="561.81" cy="430.86" r="4" fill="#0E2540" /><circle cx="611.41" cy="538.66" r="4" fill="#0E2540" /><circle cx="661" cy="572.04" r="4" fill="#0E2540" /><circle cx="710.6" cy="492.93" r="4" fill="#0E2540" /><circle cx="760.2" cy="391.25" r="4" fill="#0E2540" /><path d="M 165.02 473.12 L 214.62 412.79 L 264.22 375.74 L 313.81 376.45 L 363.41 414.53 L 413.01 475.27 L 462.61 535.19 L 512.21 571.12 L 561.81 569.08 L 611.41 529.99 L 661 468.94 L 710.6 409.42 L 760.2 374.61" stroke="#3E6B99" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="165.02" cy="473.12" r="4" fill="#3E6B99" /><circle cx="214.62" cy="412.79" r="4" fill="#3E6B99" /><circle cx="264.22" cy="375.74" r="4" fill="#3E6B99" /><circle cx="313.81" cy="376.45" r="4" fill="#3E6B99" /><circle cx="363.41" cy="414.53" r="4" fill="#3E6B99" /><circle cx="413.01" cy="475.27" r="4" fill="#3E6B99" /><circle cx="462.61" cy="535.19" r="4" fill="#3E6B99" /><circle cx="512.21" cy="571.12" r="4" fill="#3E6B99" /><circle cx="561.81" cy="569.08" r="4" fill="#3E6B99" /><circle cx="611.41" cy="529.99" r="4" fill="#3E6B99" /><circle cx="661" cy="468.94" r="4" fill="#3E6B99" /><circle cx="710.6" cy="409.42" r="4" fill="#3E6B99" /><circle cx="760.2" cy="374.61" r="4" fill="#3E6B99" /><path d="M 165.02 473.12 L 214.62 452.81 L 264.22 433.41 L 313.81 415.45 L 363.41 399.93 L 413.01 387.27 L 462.61 377.98 L 512.21 372.57 L 561.81 371.04 L 611.41 373.7 L 661 380.33 L 710.6 390.64 L 760.2 404.22" stroke="#C2781A" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="165.02" cy="473.12" r="4" fill="#C2781A" /><circle cx="214.62" cy="452.81" r="4" fill="#C2781A" /><circle cx="264.22" cy="433.41" r="4" fill="#C2781A" /><circle cx="313.81" cy="415.45" r="4" fill="#C2781A" /><circle cx="363.41" cy="399.93" r="4" fill="#C2781A" /><circle cx="413.01" cy="387.27" r="4" fill="#C2781A" /><circle cx="462.61" cy="377.98" r="4" fill="#C2781A" /><circle cx="512.21" cy="372.57" r="4" fill="#C2781A" /><circle cx="561.81" cy="371.04" r="4" fill="#C2781A" /><circle cx="611.41" cy="373.7" r="4" fill="#C2781A" /><circle cx="661" cy="380.33" r="4" fill="#C2781A" /><circle cx="710.6" cy="390.64" r="4" fill="#C2781A" /><circle cx="760.2" cy="404.22" r="4" fill="#C2781A" /></g><g id="pe-waveforms-chart-annotations"><line x1="140.22" x2="785" y1="473.12" y2="473.12" stroke="#7A9FC2" stroke-width="1.6" stroke-dasharray="6 4" /><text x="781" y="466.97" text-anchor="end" fill="#58738D" font-size="12.3" font-weight="bold">Zero Axis</text></g></g></g>
+
+  <line id="p08-vdiv" data-pptx-role="decoration" x1="822" y1="224" x2="822" y2="660" stroke="#C9C3B4" stroke-width="1" />
+
+  
+  <g id="p08-editorial" data-pptx-bounds="846 218 370 444">
+    <text x="846" y="238" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">01 · WHY INJECT ORDER?</text>
+    <text font-size="18" fill="#132338" x="846" y="266">
+      Pure self-attention treats tokens as
+      </text><text font-size="18" fill="#132338" x="846" y="291"><tspan>an unordered set. Adding PE vectors</tspan>
+      </text><text font-size="18" fill="#132338" x="846" y="316"><tspan>of width d_model = 512 encodes</tspan>
+      </text><text font-size="18" fill="#132338" x="846" y="341"><tspan>exact sequence index at zero cost.</tspan>
+    </text><line x1="846" y1="364" x2="1216" y2="364" stroke="#D4CEC0" stroke-width="1" />
+
+    <text x="846" y="394" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">02 · LINEAR RELATIVE SHIFTS</text>
+    <text font-size="18" fill="#132338" x="846" y="422">
+      For any fixed offset k, PE(pos + k)
+      </text><text font-size="18" fill="#132338" x="846" y="447"><tspan>is a linear function of PE(pos) —</tspan>
+      </text><text font-size="18" fill="#132338" x="846" y="472"><tspan>aiding relative-position learning</tspan>
+      </text><text font-size="18" fill="#132338" x="846" y="497"><tspan>and extrapolation beyond training.</tspan>
+    </text><line x1="846" y1="520" x2="1216" y2="520" stroke="#D4CEC0" stroke-width="1" />
+
+    <text x="846" y="550" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">03 · SPECTRUM &amp; PARITY</text>
+    <text font-size="18" fill="#132338" x="846" y="578">
+      Wavelengths span 2π to 10000·2π.
+      </text><text font-size="18" fill="#132338" x="846" y="603"><tspan>Learned embeddings achieved nearly</tspan>
+      </text><text font-size="18" fill="#132338" x="846" y="628"><tspan>identical BLEU in ablations.</tspan>
+    </text></g>
+
+  
+  <g id="p08-footer" data-pptx-role="footer" data-pptx-bounds="64 682 1152 24" font-size="12" fill="#4B5A6E">
+    <text x="64" y="698">Source: Vaswani et al. (2017), §3.5 &amp; Table 3(E) · Exact sinusoidal evaluation at d_model = 512 across positions 0–24</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace">08 / 15</text>
+  </g>
+</svg>

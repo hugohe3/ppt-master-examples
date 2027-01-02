@@ -1,11 +1,9 @@
-# ppt169_nev_export_bilingual_zh_en
+# 中国新能源汽车出海 2025 / China's NEV Exports 2025 (`ppt169_nev_export_bilingual_zh_en`)
 
-- Canvas format: ppt169 (1280×720, 15 slides, Bilingual `zh-CN` / `en-US`, `business`)
-- Rebuilt: 2027-01-01 (PPT Master v8.6.0 Quick Mode, Gemini 4 Helium XHigh; zero new AI images)
-- Visual style: Bilingual Gazette (`双语公报`) — publication white + deep maritime navy dividers (`#0E3A66`) + signal orange (`#D4541E`) + overseas teal (`#2E7D8F`), zero stroked card boxes (`0.00` panels/slide), strict CAAM vs. CPCA dual-calibre discipline
-- Typography: v8.6.0 curated OFL-1.1 (`Playfair Display`, `Noto Serif SC`, `Inter`, `Noto Sans SC`, `IBM Plex Mono`) — 10 EOT v2.1 subset `.fntdata` parts embedded (`448 KiB`)
-- Native craft:
-  - **4 editable native PowerPoint charts** (`P04` doughnut, `P05` 4-year column, `P07` top-3 markets bar, `P10` combined US/EU tariff stacked bar) + **3 bilingual native semantic tables** (`P06`, `P08`, `P13`)
-  - **1 offline Natural Earth Robinson world map** (`P12` via `geo_map.py`), **14 clickable official source links** (`P15`)
-  - **6 deterministic Morph transitions**, **3 interactive `trigger_shape` click comparisons** (`P11`, `P14`), and full 15-slide bilingual speaker notes
-  - Export: `exports/ppt169_nev_export_bilingual_zh_en.pptx` (`pptx_delivery_check`: 0 blockers, 0 warnings)
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 15 页中英双语数据新闻公报《中国新能源汽车出海 2025 / China's NEV Exports 2025》（PPT Master v8.6.0+ Quick Mode 彩色分角色 Studio 召回重制，Gemini 4 Neon XHigh，仅 870 KB）。旧版 9 处彩条彻底归零（stripes=0、RGB3=0/15），采纳 8 组雕塑构图（含 6 组 studio:*：P01 滚装船 S 曲线封面 studio:115、P02 扇形三联目录 studio:271、P03 尖角分隔 studio:206、P08 四阶梯海外工厂 studio:380、P12 六连闪充拱窗 studio:126、P13 斜切开窗 studio:411，加 B506/B450），配 6 张原生 Excel 图表（33/33 零漂移）、2 张原生双语表（48/48 格）、离线 Natural Earth 罗宾森全球航线地图、-t fade -a none 冷静报刊翻页与 5 族 OFL 双语嵌字（0 阻断 / 0 警告）。
+
+## Exports
+
+- `exports/ppt169_nev_export_bilingual_zh_en.pptx`

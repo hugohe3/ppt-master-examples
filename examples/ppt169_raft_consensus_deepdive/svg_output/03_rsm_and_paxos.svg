@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC', sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#F6F8FB"/>
+  <line id="hdr-rule" data-pptx-role="decoration" x1="64" y1="110" x2="1216" y2="110" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="mid-rule" data-pptx-role="decoration" x1="64" y1="364" x2="1216" y2="364" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="col-rule" data-pptx-role="decoration" x1="612" y1="382" x2="612" y2="668" stroke="#CBD5E1" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="64 30 1040 72" font-weight="bold">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#1E4B73" letter-spacing="1.4">01 · PROBLEM SPACE · §2–§3 · FIGURE 1</text>
+    <text x="64" y="90" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#142030">复制状态机模型与 Paxos 的双重困境</text>
+  </g>
+
+  <g id="page-num" data-pptx-role="page-number" data-pptx-bounds="1130 40 86 32">
+    <text x="1216" y="60" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#475569">03 / 14</text>
+  </g>
+
+  <!-- Upper Band: Replicated State Machine Pipeline (Fig. 1) -->
+  <g id="rsm-client" data-pptx-bounds="64 166 142 132">
+    <rect id="node-client" x="64" y="166" width="142" height="132" rx="4" fill="#163859"/>
+    <use data-icon="tabler-outline/terminal" x="117" y="182" width="36" height="36" fill="#58D0EC"/>
+    <text x="135" y="246" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="bold" fill="#FFFFFF">Client</text>
+    <text x="135" y="274" text-anchor="middle" font-size="16" fill="#E2E8F0">提交写指令</text>
+  </g>
+
+  <g id="rsm-arrow-1" data-pptx-bounds="216 212 50 40">
+    <g id="preset-arr-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="216 212 50 40" fill="#B45309" stroke="none">
+    <path d="M 216 222 L 246 222 L 246 212 L 266 232 L 246 252 L 246 242 L 216 242 Z"/>
+    </g>
+  </g>
+
+  <g id="rsm-consensus-log" data-pptx-bounds="276 128 458 218">
+    <rect id="node-consensus" x="276" y="128" width="458" height="218" rx="4" fill="#FFFFFF" stroke="#163859" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/arrows-exchange" x="294" y="142" width="24" height="24" fill="#163859"/>
+    <text x="326" y="161" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#163859">共识模块与复制日志 · Replicated Log</text>
+    <line x1="294" y1="176" x2="716" y2="176" stroke="#E2E8F0" stroke-width="1"/>
+
+    <rect x="294" y="190" width="78" height="62" rx="2" fill="#163859"/>
+    <text x="333" y="213" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#CBD5E1">IDX 1</text>
+    <text x="333" y="238" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#FFFFFF">x←3</text>
+
+    <rect x="379" y="190" width="78" height="62" rx="2" fill="#163859"/>
+    <text x="418" y="213" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#CBD5E1">IDX 2</text>
+    <text x="418" y="238" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#FFFFFF">y←1</text>
+
+    <rect x="464" y="190" width="78" height="62" rx="2" fill="#1E4B73"/>
+    <text x="503" y="213" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E0F2FE">IDX 3</text>
+    <text x="503" y="238" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#FFFFFF">y←9</text>
+
+    <rect x="549" y="190" width="78" height="62" rx="2" fill="#1E4B73"/>
+    <text x="588" y="213" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E0F2FE">IDX 4</text>
+    <text x="588" y="238" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#FFFFFF">x←2</text>
+
+    <rect x="634" y="190" width="82" height="62" rx="2" fill="#B45309"/>
+    <text x="675" y="213" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">NEW</text>
+    <text x="675" y="238" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#FFFFFF">x←0</text>
+
+    <line x1="294" y1="268" x2="716" y2="268" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="294" y="294" font-size="16" fill="#142030">多副本严格同序落盘，屏蔽宕机与乱序
+      <tspan x="294" dy="25" font-size="15" fill="#475569">代表系统：Chubby · ZooKeeper · GFS / HDFS</tspan>
+    </text>
+  </g>
+
+  <g id="rsm-arrow-2" data-pptx-bounds="744 212 50 40">
+    <g id="preset-arr-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="744 212 50 40" fill="#163859" stroke="none">
+    <path d="M 744 222 L 774 222 L 774 212 L 794 232 L 774 252 L 774 242 L 744 242 Z"/>
+    </g>
+  </g>
+
+  <g id="rsm-statemachine" data-pptx-bounds="804 166 204 134">
+    <rect id="node-sm" x="804" y="166" width="204" height="134" rx="4" fill="#0E1C2C"/>
+    <use data-icon="tabler-outline/cpu" x="888" y="184" width="36" height="36" fill="#58D0EC"/>
+    <text x="906" y="246" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="bold" fill="#FFFFFF">确定性状态机</text>
+    <text x="906" y="274" text-anchor="middle" font-size="16" fill="#CBD5E1">依序执行输出同果</text>
+  </g>
+
+  <g id="rsm-cluster-3d" data-pptx-bounds="1024 128 192 216">
+    <image href="../images/iso_rack_fit.png" x="1026" y="130" width="188" height="156" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1120" y="310" text-anchor="middle" font-family="'Inter', 'Noto Sans SC Medium'" font-size="16" fill="#163859">多机副本集群</text>
+    <text x="1120" y="334" text-anchor="middle" font-size="15" fill="#475569">过半存活即可用</text>
+  </g>
+
+  <!-- Lower Left: 4 Practical Consensus Properties (Unboxed Editorial 2x2) -->
+  <g id="consensus-props" data-pptx-bounds="64 380 532 288">
+    <text x="64" y="404" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="bold" fill="#163859">实用共识的四项核心性质（§2）</text>
+
+    <text x="64" y="446" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="22" font-weight="bold" fill="#B45309">01</text>
+    <text x="102" y="444" font-family="'Inter', 'Noto Sans SC Medium'" font-size="17" fill="#142030">非拜占庭安全</text>
+    <text x="64" y="472" font-size="16" fill="#334155">延迟、分区、丢包、乱序下
+      <tspan x="64" dy="24">绝不返回任何错误结果</tspan>
+    </text>
+
+    <text x="334" y="446" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="22" font-weight="bold" fill="#B45309">02</text>
+    <text x="372" y="444" font-family="'Inter', 'Noto Sans SC Medium'" font-size="17" fill="#142030">多数派高可用</text>
+    <text x="334" y="472" font-size="16" fill="#334155">过半节点存活且连通时
+      <tspan x="334" dy="24">集群持续保持完全可用</tspan>
+    </text>
+
+    <line x1="64" y1="522" x2="584" y2="522" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="64" y="562" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="22" font-weight="bold" fill="#163859">03</text>
+    <text x="102" y="560" font-family="'Inter', 'Noto Sans SC Medium'" font-size="17" fill="#142030">零物理时钟依赖</text>
+    <text x="64" y="588" font-size="16" fill="#334155">安全性不依赖时钟同步，
+      <tspan x="64" dy="24">时钟漂移仅影响可用性</tspan>
+    </text>
+
+    <text x="334" y="562" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="22" font-weight="bold" fill="#163859">04</text>
+    <text x="372" y="560" font-family="'Inter', 'Noto Sans SC Medium'" font-size="17" fill="#142030">常规单轮提交</text>
+    <text x="334" y="588" font-size="16" fill="#334155">单轮多数派 RPC 即提交，
+      <tspan x="334" dy="24">慢节点绝不拖累整体</tspan>
+    </text>
+  </g>
+
+  <!-- Lower Right: Paxos Dilemma + Chubby Editorial Quote -->
+  <g id="paxos-dilemma" data-pptx-bounds="638 380 578 290">
+    <text x="638" y="404" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="bold" fill="#142030">Paxos 的双重结构性困境（§3）</text>
+
+    <text x="638" y="440" font-size="16" fill="#334155"><tspan font-family="'IBM Plex Mono', 'Noto Sans SC'" font-weight="bold" fill="#B45309">01 极度晦涩：</tspan>Single-Decree 两阶段耦合难分解，
+      <tspan x="638" dy="25">叠加 Multi-Paxos 后复杂度陡增；作者耗时近一年吃透。</tspan>
+    </text>
+
+    <text x="638" y="502" font-size="16" fill="#334155"><tspan font-family="'IBM Plex Mono', 'Noto Sans SC'" font-weight="bold" fill="#B45309">02 架构失配：</tspan>对称 P2P 与顺序日志相悖且缺工程细节，
+      <tspan x="638" dy="25">真实系统被迫大幅重构，导致实现偏离理论证明。</tspan>
+    </text>
+
+    <line x1="638" y1="564" x2="638" y2="638" stroke="#163859" stroke-width="2.5"/>
+    <text x="656" y="580" font-size="16" font-style="italic" fill="#142030">“Paxos 算法描述与真实世界系统的需求之间存在巨大鸿沟……
+      <tspan x="656" dy="26">最终落地的系统将建立在一个未经证明的协议之上。”</tspan>
+      <tspan x="656" dy="28" font-style="normal" font-size="14" fill="#475569">— Google Chubby 团队 · 引用自论文 §3 [4]</tspan>
+    </text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 684 1152 24">
+    <text x="64" y="700" font-size="12" fill="#475569">Source: Diego Ongaro &amp; John Ousterhout, "In Search of an Understandable Consensus Algorithm", USENIX ATC '14, §2–§3, Fig. 1.</text>
+  </g>
+</svg>

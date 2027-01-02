@@ -1,156 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
   <defs>
-  <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#14355E" /></marker>
-  <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D99326" /></marker>
-  <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4A74A8" /></marker>
+    <marker id="navy-tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#264D78" />
+    </marker>
+    <marker id="bronze-tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#8C4E07" />
+    </marker>
   </defs>
 
-  
-  <rect id="bg-paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F9FC" />
-  <path id="draft-rules" data-pptx-role="decoration" d="M64 112 H1216 M64 672 H1216" stroke="#CBD5E1" stroke-width="1" fill="none" />
+  <rect id="p06-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF" />
 
   
-  <g id="slide-header" data-pptx-bounds="64 28 1152 78">
-    <text x="64" y="48" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#4B5D73" letter-spacing="1.2">ACT 02 · CORE MECHANISM</text>
-    <text x="64" y="90" font-family="'Space Grotesk', sans-serif" font-size="34" font-weight="700" fill="#14355E">Scaled Dot-Product Attention &amp; 1/√d_k Scaling</text>
-    <text x="1216" y="48" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#4B5D73">FIG. 2.2 · VARIANCE PROOF</text>
+  <g id="p06-header" data-pptx-bounds="64 26 1152 80">
+    <text x="64" y="42" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">03 · CORE EQUATION</text>
+    <text x="64" y="80" font-family="'Source Serif 4', serif" font-size="32" font-weight="bold" fill="#0E2540">Scaled Dot-Product Attention &amp; Gradient Stability</text>
+    <line x1="64" y1="98" x2="1216" y2="98" stroke="#C9C3B4" stroke-width="1" />
   </g>
 
   
-  <g id="sdp-attention-focus" data-pptx-bounds="64 128 396 78">
-    <rect x="64" y="128" width="396" height="78" rx="6" fill="#0D223F" />
-    <rect x="64" y="128" width="6" height="78" rx="2" fill="#E8B252" />
-    
-  <g transform="translate(86, 146)" fill="none" stroke="#E8B252" stroke-width="2">
-    <path d="M19 5h-7l-4 14l-3 -6h-2" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M14 13l6 6" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M14 19l6 -6" stroke-linecap="round" stroke-linejoin="round" />
-  </g>
-    <text x="120" y="158" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#E8B252" letter-spacing="0.8">SINGLE-HEAD PRIMITIVE</text>
-    <text x="120" y="186" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Q, K, V Routing Pipeline</text>
-  </g>
+  <rect id="p06-eq-band" data-pptx-role="decoration" x="64" y="112" width="1152" height="106" fill="#ECE8DD" />
+  <line id="p06-eq-top" data-pptx-role="decoration" x1="64" y1="112" x2="1216" y2="112" stroke="#C9C3B4" stroke-width="1" />
+  <line id="p06-eq-bot" data-pptx-role="decoration" x1="64" y1="218" x2="1216" y2="218" stroke="#C9C3B4" stroke-width="1" />
 
-  
-  <g id="sdp-head-core" data-pptx-bounds="64 220 396 436">
-    <rect x="64" y="220" width="396" height="436" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
-
-    
-    <g id="sdp-matmul2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="122 242 280 46" data-pptx-av-adj="val 16000" fill="#14355E" stroke="none">
-    <path d="M 122 249.36 A 7.36 7.36 0 0 1 129.36 242 L 394.64 242 A 7.36 7.36 0 0 1 402 249.36 L 402 280.64 A 7.36 7.36 0 0 1 394.64 288 L 129.36 288 A 7.36 7.36 0 0 1 122 280.64 Z" />
-    </g>
-    <text x="262" y="271" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">MatMul (Weights · V)</text>
-
-    
-    <g id="sdp-softmax" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="122 316 200 44" data-pptx-av-adj="val 16000" fill="#4A74A8" stroke="none">
-    <path d="M 122 323.04 A 7.04 7.04 0 0 1 129.04 316 L 314.96 316 A 7.04 7.04 0 0 1 322 323.04 L 322 352.96 A 7.04 7.04 0 0 1 314.96 360 L 129.04 360 A 7.04 7.04 0 0 1 122 352.96 Z" />
-    </g>
-    <text x="222" y="344" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">SoftMax</text>
-
-    
-    <g id="sdp-mask" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="122 388 200 42" data-pptx-av-adj="val 16000" fill="#E8EFF7" stroke="#4A74A8" stroke-width="1.5">
-    <path d="M 122 394.72 A 6.72 6.72 0 0 1 128.72 388 L 315.28 388 A 6.72 6.72 0 0 1 322 394.72 L 322 423.28 A 6.72 6.72 0 0 1 315.28 430 L 128.72 430 A 6.72 6.72 0 0 1 122 423.28 Z" />
-    </g>
-    <text x="222" y="415" text-anchor="middle" font-size="16" font-weight="700" fill="#14355E">Mask (opt. −∞)</text>
-
-    
-    <g id="sdp-scale" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="122 458 200 48" data-pptx-av-adj="val 16000" fill="#D99326" stroke="none">
-    <path d="M 122 465.68 A 7.68 7.68 0 0 1 129.68 458 L 314.32 458 A 7.68 7.68 0 0 1 322 465.68 L 322 498.32 A 7.68 7.68 0 0 1 314.32 506 L 129.68 506 A 7.68 7.68 0 0 1 122 498.32 Z" />
-    </g>
-    <text x="222" y="488" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#0D223F">Scale (1 / √d_k)</text>
-
-    
-    <g id="sdp-matmul1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="122 534 200 44" data-pptx-av-adj="val 16000" fill="#14355E" stroke="none">
-    <path d="M 122 541.04 A 7.04 7.04 0 0 1 129.04 534 L 314.96 534 A 7.04 7.04 0 0 1 322 541.04 L 322 570.96 A 7.04 7.04 0 0 1 314.96 578 L 129.04 578 A 7.04 7.04 0 0 1 122 570.96 Z" />
-    </g>
-    <text x="222" y="562" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">MatMul (Q · K<tspan baseline-shift="super" font-size="11">T</tspan>)</text>
-
-    
-    <g id="sdp-q" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="104 604 82 36" data-pptx-av-adj="val 20000" fill="#E8EFF7" stroke="#14355E" stroke-width="1.5">
-    <path d="M 104 611.2 A 7.2 7.2 0 0 1 111.2 604 L 178.8 604 A 7.2 7.2 0 0 1 186 611.2 L 186 632.8 A 7.2 7.2 0 0 1 178.8 640 L 111.2 640 A 7.2 7.2 0 0 1 104 632.8 Z" />
-    </g>
-    <text x="145" y="628" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">Q</text>
-
-    <g id="sdp-k" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="206 604 82 36" data-pptx-av-adj="val 20000" fill="#E8EFF7" stroke="#14355E" stroke-width="1.5">
-    <path d="M 206 611.2 A 7.2 7.2 0 0 1 213.2 604 L 280.8 604 A 7.2 7.2 0 0 1 288 611.2 L 288 632.8 A 7.2 7.2 0 0 1 280.8 640 L 213.2 640 A 7.2 7.2 0 0 1 206 632.8 Z" />
-    </g>
-    <text x="247" y="628" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">K</text>
-
-    <g id="sdp-v" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="342 604 82 36" data-pptx-av-adj="val 20000" fill="#FDF4E3" stroke="#D99326" stroke-width="1.5">
-    <path d="M 342 611.2 A 7.2 7.2 0 0 1 349.2 604 L 416.8 604 A 7.2 7.2 0 0 1 424 611.2 L 424 632.8 A 7.2 7.2 0 0 1 416.8 640 L 349.2 640 A 7.2 7.2 0 0 1 342 632.8 Z" />
-    </g>
-    <text x="383" y="628" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">V</text>
-
-    
-    <g id="sdp-c1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="145 578 77 26" data-pptx-start-shape-id="sdp-q" data-pptx-start-site="0" data-pptx-end-shape-id="sdp-matmul1" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 1182)">
-    <path d="M 145 578 L 222 604" marker-end="url(#marker-1)" />
-    </g>
-    <g id="sdp-c2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="222 578 25 26" data-pptx-start-shape-id="sdp-k" data-pptx-start-site="0" data-pptx-end-shape-id="sdp-matmul1" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(-1 0 0 -1 469 1182)">
-    <path d="M 222 578 L 247 604" marker-end="url(#marker-1)" />
-    </g>
-    <g id="sdp-c3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="222 506 0 28" data-pptx-start-shape-id="sdp-matmul1" data-pptx-start-site="0" data-pptx-end-shape-id="sdp-scale" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 1040)">
-    <path d="M 222 506 L 222 534" marker-end="url(#marker-1)" />
-    </g>
-    <g id="sdp-c4" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="222 430 0 28" data-pptx-start-shape-id="sdp-scale" data-pptx-start-site="0" data-pptx-end-shape-id="sdp-mask" data-pptx-end-site="2" fill="none" stroke="#D99326" stroke-width="2.5" transform="matrix(1 0 0 -1 0 888)">
-    <path d="M 222 430 L 222 458" marker-end="url(#marker-2)" />
-    </g>
-    <g id="sdp-c5" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="222 360 0 28" data-pptx-start-shape-id="sdp-mask" data-pptx-start-site="0" data-pptx-end-shape-id="sdp-softmax" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 748)">
-    <path d="M 222 360 L 222 388" marker-end="url(#marker-3)" />
-    </g>
-    <g id="sdp-c6" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="222 288 40 28" data-pptx-start-shape-id="sdp-softmax" data-pptx-start-site="0" data-pptx-end-shape-id="sdp-matmul2" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 604)">
-    <path d="M 222 288 L 262 316" marker-end="url(#marker-1)" />
-    </g>
-    <path d="M 383 604 L 383 290" fill="none" stroke="#D99326" stroke-width="2.5" marker-end="url(#marker-2)" />
-  </g>
-
-  
-  <g id="sdp-eq-card" data-pptx-bounds="490 128 726 154">
-    <rect x="490" y="128" width="726" height="154" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <rect x="490" y="128" width="726" height="5" rx="2" fill="#14355E" />
-    <text x="514" y="156" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#4B5D73">CANONICAL FORMULATION (EQ. 1)</text>
-    <text x="514" y="264" font-size="18" fill="#162231">Q and K (dim d_k) score similarity; softmax weights values V (dim d_v).</text>
-  </g>
-  <g id="formula-scaled-dot" data-pptx-replace-with="formula" data-pptx-x="510" data-pptx-y="168" data-pptx-width="686" data-pptx-height="72" data-pptx-bounds="510 168 686 72">
+  <g id="p06-eq-attention" data-pptx-replace-with="formula" data-pptx-x="140" data-pptx-y="120" data-pptx-width="1000" data-pptx-height="90" data-pptx-bounds="140 120 1000 90">
     <metadata type="application/json">
-      {"latex":"\\mathrm{Attention}(Q, K, V) = \\mathrm{softmax}\\!\\left(\\frac{Q K^{\\top}}{\\sqrt{d_k}}\\right) V","display":"block","font_size":28,"color":"#14355E","align":"center"}
+      {"latex": "\\operatorname{Attention}(Q, K, V) = \\operatorname{softmax}\\!\\left(\\frac{Q K^{\\top}}{\\sqrt{d_k}}\\right) V", "display": "block", "font_size": 32, "color": "#0E2540", "align": "center"}
     </metadata>
-    <text x="853" y="214" text-anchor="middle" font-family="'Cambria', serif" font-size="28" font-weight="700" fill="#14355E">Attention(Q, K, V) = softmax(QKᵀ / √d_k) V</text>
+    <text x="640" y="176" text-anchor="middle" font-family="'Source Serif 4', serif" font-size="32" font-weight="bold" fill="#0E2540">Attention(Q, K, V) = softmax(QK^T / √d_k) V</text>
   </g>
 
   
-  <g id="sdp-proof-card" data-pptx-bounds="490 298 726 168">
-    <rect x="490" y="298" width="726" height="168" rx="6" fill="#FDF4E3" stroke="#D99326" stroke-width="1.2" />
-    <rect x="490" y="298" width="6" height="168" rx="2" fill="#D99326" />
-    <text x="516" y="326" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#14355E">WHY DIVIDE BY √d_k? · VARIANCE PROOF</text>
-    <text font-size="18" fill="#162231" x="516" y="424">If qᵢ, kᵢ ~ (0, 1), then q·k grows to variance d_k = 64.</text><text font-size="18" fill="#162231" x="516" y="450">Dividing by √d_k = 8 restores unit variance before softmax.</text></g>
-  <g id="formula-variance-proof" data-pptx-replace-with="formula" data-pptx-x="512" data-pptx-y="336" data-pptx-width="682" data-pptx-height="66" data-pptx-bounds="512 336 682 66">
+  <line id="p06-vdiv" data-pptx-role="decoration" x1="596" y1="242" x2="596" y2="660" stroke="#C9C3B4" stroke-width="1" />
+
+  
+  <g id="p06-pipeline" data-pptx-bounds="64 240 508 424">
+    <text x="64" y="260" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#0E2540">COMPUTATIONAL FLOW</text>
+
+    
+    <text x="172" y="294" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#0E2540">Q</text>
+    <text x="292" y="294" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#0E2540">K</text>
+    <text x="466" y="294" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#8C4E07">V</text>
+
+    
+    <path d="M 172 302 L 172 324" fill="none" stroke="#264D78" stroke-width="2" marker-end="url(#navy-tip)" />
+    <path d="M 292 302 L 292 324" fill="none" stroke="#264D78" stroke-width="2" marker-end="url(#navy-tip)" />
+
+    
+    <g id="sdp-matmul1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="108 330 248 44" data-pptx-av-adj="val 16000" fill="#173659" stroke="none">
+    <path d="M 108 330 L 348.96 330 L 356 337.04 L 356 374 L 108 374 Z" />
+    </g>
+    <text x="232" y="358" text-anchor="middle" font-size="17" font-weight="bold" fill="#F5F2EA">MatMul (Q · K<tspan baseline-shift="super" font-size="12">T</tspan>)</text>
+
+    <g id="sdp-down1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="223 378 18 22" data-pptx-av-adj1="val 45000" data-pptx-av-adj2="val 48000" fill="#3E6B99" stroke="none">
+    <path d="M 223 391.36 L 227.95 391.36 L 227.95 378 L 236.05 378 L 236.05 391.36 L 241 391.36 L 232 400 Z" />
+    </g>
+
+    
+    <g id="sdp-scale" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="108 404 248 46" data-pptx-av-adj="val 16000" fill="#8F5008" stroke="none">
+    <path d="M 108 404 L 348.64 404 L 356 411.36 L 356 450 L 108 450 Z" />
+    </g>
+    <text x="232" y="433" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Scale (÷ √d_k)</text>
+
+    <g id="sdp-down2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="223 454 18 22" data-pptx-av-adj1="val 45000" data-pptx-av-adj2="val 48000" fill="#C2781A" stroke="none">
+    <path d="M 223 467.36 L 227.95 467.36 L 227.95 454 L 236.05 454 L 236.05 467.36 L 241 467.36 L 232 476 Z" />
+    </g>
+
+    
+    <line x1="108" y1="494" x2="356" y2="494" stroke="#3E6B99" stroke-width="2" stroke-dasharray="6 4" />
+    <text x="232" y="489" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#173659">Mask (decoder only · −∞)</text>
+
+    <g id="sdp-down3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="223 502 18 22" data-pptx-av-adj1="val 45000" data-pptx-av-adj2="val 48000" fill="#3E6B99" stroke="none">
+    <path d="M 223 515.36 L 227.95 515.36 L 227.95 502 L 236.05 502 L 236.05 515.36 L 241 515.36 L 232 524 Z" />
+    </g>
+
+    
+    <g id="sdp-softmax" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="108 528 248 44" data-pptx-av-adj="val 16000" fill="#264D78" stroke="none">
+    <path d="M 108 528 L 348.96 528 L 356 535.04 L 356 572 L 108 572 Z" />
+    </g>
+    <text x="232" y="556" text-anchor="middle" font-size="17" font-weight="bold" fill="#F5F2EA">SoftMax (row weights)</text>
+
+    <g id="sdp-down4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="223 576 18 22" data-pptx-av-adj1="val 45000" data-pptx-av-adj2="val 48000" fill="#173659" stroke="none">
+    <path d="M 223 589.36 L 227.95 589.36 L 227.95 576 L 236.05 576 L 236.05 589.36 L 241 589.36 L 232 598 Z" />
+    </g>
+
+    
+    <g id="sdp-matmul2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="108 602 414 48" data-pptx-av-adj="val 14000" fill="#0E2540" stroke="none">
+    <path d="M 108 602 L 515.28 602 L 522 608.72 L 522 650 L 108 650 Z" />
+    </g>
+    <text x="315" y="632" text-anchor="middle" font-size="17" font-weight="bold" fill="#E8B85F">MatMul with V → Context Vectors</text>
+
+    
+    <path d="M 466 302 L 466 594" fill="none" stroke="#8C4E07" stroke-width="2.5" marker-end="url(#bronze-tip)" />
+    <text x="478" y="446" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#4B5A6E">n × d_v</text>
+  </g>
+
+  
+  <g id="p06-eq-variance" data-pptx-replace-with="formula" data-pptx-x="628" data-pptx-y="314" data-pptx-width="588" data-pptx-height="72" data-pptx-bounds="628 314 588 72">
     <metadata type="application/json">
-      {"latex":"\\mathrm{Var}(q \\cdot k) = d_k \\;\\Rightarrow\\; \\mathrm{Var}\\!\\left(\\frac{q \\cdot k}{\\sqrt{d_k}}\\right) = 1","display":"block","font_size":24,"color":"#14355E","align":"center"}
+      {"latex": "\\operatorname{Var}(q \\cdot k) = d_k \\implies \\operatorname{Var}\\!\\left(\\frac{q \\cdot k}{\\sqrt{d_k}}\\right) = 1", "display": "block", "font_size": 24, "color": "#0E2540", "align": "left"}
     </metadata>
-    <text x="853" y="378" text-anchor="middle" font-family="'Cambria', serif" font-size="24" font-weight="700" fill="#14355E">Var(q · k) = d_k  ⇒  Var(q · k / √d_k) = 1</text>
+    <text x="628" y="356" font-family="'Source Serif 4', serif" font-size="24" font-weight="bold" fill="#0E2540">Var(q · k) = d_k  →  Var(q · k / √d_k) = 1</text>
   </g>
 
   
-  <g id="sdp-gradient-contrast" data-pptx-bounds="490 482 726 174">
-    
-    <rect x="490" y="482" width="352" height="174" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <text x="512" y="510" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#4B5D73">Unscaled QK<tspan baseline-shift="super" font-size="12">T</tspan> (Large d_k)</text>
-    
-    <line x1="512" y1="572" x2="820" y2="572" stroke="#CBD5E1" stroke-width="1" />
-    <path d="M512 568 H640 C656 568 662 528 676 528 H820" stroke="#64748B" stroke-width="3" fill="none" />
-    <circle cx="772" cy="528" r="5" fill="#64748B" />
-    <text x="772" y="550" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#4B5D73">grad ≈ 0 (flat)</text>
-    <text font-size="18" fill="#162231" x="512" y="608">Extreme dot products push</text><text font-size="18" fill="#162231" x="512" y="633">softmax into tiny gradients.</text><rect x="864" y="482" width="352" height="174" rx="6" fill="#FFFFFF" stroke="#14355E" stroke-width="1.5" />
-    <text x="886" y="510" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#14355E">Scaled QK<tspan baseline-shift="super" font-size="12">T</tspan> / √d_k (Var = 1)</text>
-    <line x1="886" y1="572" x2="1194" y2="572" stroke="#CBD5E1" stroke-width="1" />
-    <rect x="996" y="524" width="88" height="48" fill="#FDF4E3" />
-    <path d="M886 568 C954 568 986 560 1040 548 C1094 536 1126 528 1194 528" stroke="#14355E" stroke-width="3" fill="none" />
-    <circle cx="1040" cy="548" r="5.5" fill="#D99326" />
-    <text x="1126" y="554" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#14355E">active slope</text>
-    <text font-size="18" fill="#162231" x="886" y="608">Balanced logits keep training</text><text font-size="18" fill="#162231" x="886" y="633">gradients crisp and stable.</text></g>
+  <g id="p06-variance-notes" data-pptx-bounds="628 240 588 418">
+    <text x="628" y="260" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">WHY SCALE BY 1 / √d_k?</text>
+    <text x="628" y="298" font-family="'Source Serif 4', serif" font-size="25" font-weight="bold" fill="#0E2540">Preventing Softmax Saturation</text>
+
+    <line x1="628" y1="398" x2="1216" y2="398" stroke="#D4CEC0" stroke-width="1" />
+
+    <text x="628" y="428" font-size="18" font-weight="bold" fill="#0E2540">01 · Vanishing Gradients at Large d_k</text>
+    <text font-size="18" fill="#132338" x="628" y="454">
+      For independent zero-mean unit-variance entries, q · k has
+      </text><text font-size="18" fill="#132338" x="628" y="479"><tspan>variance d_k — pushing softmax into flat tails where</tspan>
+      </text><text font-size="18" fill="#132338" x="628" y="504"><tspan>gradients nearly vanish.</tspan>
+    </text><text x="628" y="542" font-size="18" font-weight="bold" fill="#8C4E07">02 · Restoring Unit Scale (Base: √64 = 8)</text>
+    <text font-size="18" fill="#132338" x="628" y="568">
+      Dividing scores by √d_k stabilizes training without adding
+      </text><text font-size="18" fill="#132338" x="628" y="593"><tspan>parameters, while dense matrix multiplies run far faster</tspan>
+      </text><text font-size="18" fill="#132338" x="628" y="618"><tspan>on GPUs than additive MLP attention.</tspan>
+    </text></g>
 
   
-  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 680 1152 24" font-family="'IBM Plex Mono', monospace" font-size="12">
-    <text x="64" y="698" fill="#4B5D73">Source: Vaswani et al. (NeurIPS 2017) · Section 3.2.1 &amp; Footnote 4</text>
-    <text x="1216" y="698" text-anchor="end" font-weight="700" fill="#14355E">06 / 15</text>
+  <g id="p06-footer" data-pptx-role="footer" data-pptx-bounds="64 682 1152 24" font-size="12" fill="#4B5A6E">
+    <text x="64" y="698">Source: Vaswani et al. (2017), §3.2.1 Equation (1) &amp; Footnote 4 · Base: d_k = d_v = 64</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace">06 / 15</text>
   </g>
 </svg>

@@ -1,3 +1,0 @@
-进入第一幕：规模跃升与统计口径。接下来的三页回答两个最常被中外团队问到的问题：第一，为什么新能源汽车已经成为中国汽车出口的唯一增长引擎；第二，为什么同一年度在公开报道中会出现261.5万辆和343万辆两个数字。让我们先从2025年整车出口动力结构开始拆解。
-
-Act One addresses scale and statistical calibre rigor. Over the next three slides, we answer two questions frequently raised by cross-border teams: why new energy vehicles became the sole engine of China's export expansion, and why two distinct official counts—2.615 million and 3.43 million—circulate for the same year. Let us start with the 2025 powertrain mix.

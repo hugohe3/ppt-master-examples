@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="p07-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+
+  <!-- Header -->
+  <g id="p07-header" data-pptx-bounds="64 26 1152 80">
+    <text x="64" y="42" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">04 · SUB-LAYER MECHANICS</text>
+    <text x="64" y="80" font-family="'Source Serif 4', serif" font-size="32" font-weight="bold" fill="#0E2540">Multi-Head Subspaces &amp; Position-Wise Feed-Forward</text>
+    <line x1="64" y1="98" x2="1216" y2="98" stroke="#C9C3B4" stroke-width="1"/>
+  </g>
+
+  <line id="p07-vdiv" data-pptx-role="decoration" x1="664" y1="118" x2="664" y2="662" stroke="#C9C3B4" stroke-width="1"/>
+
+  <!-- LEFT: OMML Block #4 & #5 (Multi-Head Equations) -->
+  <g id="p07-eq-mha" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="152" data-pptx-width="576" data-pptx-height="46" data-pptx-bounds="64 152 576 46">
+    <metadata type="application/json"><![CDATA[
+      {"latex": "\\operatorname{MultiHead}(Q,K,V) = \\operatorname{Concat}(\\operatorname{head}_1,\\dots,\\operatorname{head}_h)W^O", "display": "block", "font_size": 19, "color": "#0E2540", "align": "left"}
+    ]]></metadata>
+    <text x="64" y="182" font-family="'Source Serif 4', serif" font-size="19" font-weight="bold" fill="#0E2540">MultiHead(Q,K,V) = Concat(head₁,…,head_h) W^O</text>
+  </g>
+
+  <g id="p07-eq-head" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="202" data-pptx-width="576" data-pptx-height="46" data-pptx-bounds="64 202 576 46">
+    <metadata type="application/json"><![CDATA[
+      {"latex": "\\operatorname{head}_i = \\operatorname{Attention}(QW_i^Q,\\; KW_i^K,\\; VW_i^V)", "display": "block", "font_size": 19, "color": "#8C4E07", "align": "left"}
+    ]]></metadata>
+    <text x="64" y="232" font-family="'Source Serif 4', serif" font-size="19" font-weight="bold" fill="#8C4E07">head_i = Attention(Q W_i^Q, K W_i^K, V W_i^V)</text>
+  </g>
+
+  <!-- LEFT: Parallel Multi-Head Schematic (Clean Blueprint Labels Outside Blocks) -->
+  <g id="p07-mha-zone" data-pptx-bounds="64 116 576 548">
+    <text x="64" y="138" font-family="'Source Serif 4', serif" font-size="23" font-weight="bold" fill="#0E2540">Parallel Multi-Head Projection (h = 8)</text>
+
+    <!-- Open Input Column + Solid Spine Bars -->
+    <text x="114" y="302" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0E2540">Q, K, V</text>
+    <g id="mha-in" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="84 316 60 88" data-pptx-av-adj="val 18000" fill="#0E2540" stroke="none">
+    <path d="M 84 316 L 133.2 316 L 144 326.8 L 144 404 L 84 404 Z"/>
+    </g>
+    <text x="114" y="428" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#4B5A6E">d = 512</text>
+
+    <g id="mha-arr1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="156 348 38 24" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 48000" fill="#3E6B99" stroke="none">
+    <path d="M 156 354.96 L 182.48 354.96 L 182.48 348 L 194 360 L 182.48 372 L 182.48 365.04 L 156 365.04 Z"/>
+    </g>
+
+    <!-- 4 visual parallel tracks representing h=8 heads -->
+    <g id="mha-h1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="206 270 184 36" data-pptx-av-adj="val 22000" fill="#173659" stroke="none">
+    <path d="M 206 270 L 382.08 270 L 390 288 L 382.08 306 L 206 306 Z"/>
+    </g>
+    <text x="292" y="294" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#F5F2EA">Head 1 (d=64)</text>
+
+    <g id="mha-h2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="206 316 184 36" data-pptx-av-adj="val 22000" fill="#264D78" stroke="none">
+    <path d="M 206 316 L 382.08 316 L 390 334 L 382.08 352 L 206 352 Z"/>
+    </g>
+    <text x="292" y="340" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#F5F2EA">Head 2 (d=64)</text>
+
+    <g id="mha-h3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="206 362 184 36" data-pptx-av-adj="val 22000" fill="#3E6B99" stroke="none">
+    <path d="M 206 362 L 382.08 362 L 390 380 L 382.08 398 L 206 398 Z"/>
+    </g>
+    <text x="292" y="386" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#F5F2EA">Head 3 … 7</text>
+
+    <g id="mha-h8" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="206 408 184 36" data-pptx-av-adj="val 22000" fill="#8F5008" stroke="none">
+    <path d="M 206 408 L 382.08 408 L 390 426 L 382.08 444 L 206 444 Z"/>
+    </g>
+    <text x="292" y="432" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#FFFFFF">Head 8 (d=64)</text>
+
+    <g id="mha-arr2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="402 348 38 24" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 48000" fill="#C2781A" stroke="none">
+    <path d="M 402 354.96 L 428.48 354.96 L 428.48 348 L 440 360 L 428.48 372 L 428.48 365.04 L 402 365.04 Z"/>
+    </g>
+
+    <!-- Open Output Concat Column -->
+    <text x="536" y="302" text-anchor="middle" font-size="17" font-weight="bold" fill="#0E2540">Concat + W<tspan baseline-shift="super" font-size="12">O</tspan></text>
+    <g id="mha-concat" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="454 316 164 88" data-pptx-av-adj="val 16000" fill="#ECE8DD" stroke="#0E2540" stroke-width="1.5">
+    <path d="M 454 316 L 603.92 316 L 618 330.08 L 618 404 L 454 404 Z"/>
+    </g>
+    <text x="536" y="366" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#8C4E07">8 × 64 → 512</text>
+    <text x="536" y="428" text-anchor="middle" font-size="15" fill="#4B5A6E">Linear projection</text>
+
+    <line x1="64" y1="472" x2="640" y2="472" stroke="#D4CEC0" stroke-width="1"/>
+
+    <text x="64" y="504" font-size="18" font-weight="bold" fill="#0E2540">Joint Subspace Attending at Constant Cost</text>
+    <text x="64" y="532" font-size="18" fill="#132338">
+      Parallel heads prevent averaging from blurring distinct
+      <tspan x="64" dy="26">syntactic or coreference relations across positions.</tspan>
+      <tspan x="64" dy="30">Because each head shrinks to d_k = d_v = d_model / h = 64,</tspan>
+      <tspan x="64" dy="26">total compute matches one full-dimension head.</tspan>
+    </text>
+  </g>
+
+  <!-- RIGHT: OMML Block #6 (Position-Wise FFN Equation) -->
+  <g id="p07-eq-ffn" data-pptx-replace-with="formula" data-pptx-x="694" data-pptx-y="164" data-pptx-width="522" data-pptx-height="64" data-pptx-bounds="694 164 522 64">
+    <metadata type="application/json"><![CDATA[
+      {"latex": "\\operatorname{FFN}(x) = \\max(0,\\; xW_1 + b_1)\\,W_2 + b_2", "display": "block", "font_size": 21, "color": "#0E2540", "align": "left"}
+    ]]></metadata>
+    <text x="694" y="202" font-family="'Source Serif 4', serif" font-size="21" font-weight="bold" fill="#0E2540">FFN(x) = max(0, xW₁ + b₁)W₂ + b₂</text>
+  </g>
+
+  <!-- RIGHT: FFN Expansion-Contraction Schematic (Clean Blueprint Labels Outside Blocks) -->
+  <g id="p07-ffn-zone" data-pptx-bounds="694 116 522 548">
+    <text x="694" y="138" font-family="'Source Serif 4', serif" font-size="23" font-weight="bold" fill="#0E2540">Position-Wise Feed-Forward Network</text>
+
+    <!-- Input bar -->
+    <text x="748" y="302" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0E2540">x_t</text>
+    <g id="ffn-in" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="712 316 72 88" data-pptx-av-adj="val 18000" fill="#173659" stroke="none">
+    <path d="M 712 316 L 771.04 316 L 784 328.96 L 784 404 L 712 404 Z"/>
+    </g>
+    <text x="748" y="428" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#4B5A6E">512</text>
+
+    <g id="ffn-arr1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="800 348 48 24" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 48000" fill="#C2781A" stroke="none">
+    <path d="M 800 354.96 L 836.48 354.96 L 836.48 348 L 848 360 L 836.48 372 L 836.48 365.04 L 800 365.04 Z"/>
+    </g>
+
+    <!-- Tall 4x inner expansion solid block -->
+    <text x="955" y="274" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#8C4E07">4× INNER EXPANSION · ReLU</text>
+    <g id="ffn-mid" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="868 290 174 134" data-pptx-av-adj="val 14000" fill="#8F5008" stroke="none">
+    <path d="M 868 290 L 1023.24 290 L 1042 308.76 L 1042 424 L 868 424 Z"/>
+    </g>
+    <text x="955" y="366" text-anchor="middle" font-family="'Source Serif 4', serif" font-size="26" font-weight="bold" fill="#FFFFFF">d_ff = 2048</text>
+    <text x="955" y="446" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#4B5A6E">W₁, b₁ → max(0, ·) → W₂, b₂  (Big: 4096)</text>
+
+    <g id="ffn-arr2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="1058 348 48 24" data-pptx-av-adj1="val 42000" data-pptx-av-adj2="val 48000" fill="#264D78" stroke="none">
+    <path d="M 1058 354.96 L 1094.48 354.96 L 1094.48 348 L 1106 360 L 1094.48 372 L 1094.48 365.04 L 1058 365.04 Z"/>
+    </g>
+
+    <!-- Output bar -->
+    <text x="1158" y="302" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0E2540">y_t</text>
+    <g id="ffn-out" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="snip1Rect" data-pptx-frame="1122 316 72 88" data-pptx-av-adj="val 18000" fill="#0E2540" stroke="none">
+    <path d="M 1122 316 L 1181.04 316 L 1194 328.96 L 1194 404 L 1122 404 Z"/>
+    </g>
+    <text x="1158" y="428" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#4B5A6E">512</text>
+
+    <line x1="694" y1="472" x2="1216" y2="472" stroke="#D4CEC0" stroke-width="1"/>
+
+    <text x="694" y="504" font-size="18" font-weight="bold" fill="#0E2540">Identical Per Position, Distinct Per Layer</text>
+    <text x="694" y="532" font-size="18" fill="#132338">
+      Applied identically to every token position — equivalent
+      <tspan x="694" dy="26">to two 1×1 convolutions separated by a ReLU nonlinearity.</tspan>
+      <tspan x="694" dy="30">Parameters are shared across positions within a layer,</tspan>
+      <tspan x="694" dy="26">while each of the N = 6 layers learns its own weights.</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p07-footer" data-pptx-role="footer" data-pptx-bounds="64 682 1152 24" font-size="12" fill="#4B5A6E">
+    <text x="64" y="698">Source: Vaswani et al. (2017), §3.2.2 &amp; §3.3 · Base: h = 8, d_k = 64, d_ff = 2048; Big: h = 16, d_ff = 4096</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace">07 / 15</text>
+  </g>
+</svg>

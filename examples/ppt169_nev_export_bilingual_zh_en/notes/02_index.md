@@ -1,3 +1,0 @@
-本简报共分为三幕十五页。第一幕从第四页到第六页聚焦出口总量、四年台阶式序列以及中汽协与乘联分会的双口径核对。第二幕覆盖第七页至第八页，解析乘联分会口径下的目的国榜单变化、均价下行与前五大出海车企。第三幕从第九页转入深蓝转折页，梳理美国301关税与欧盟反补贴税、2026年欧盟价格承诺框架进展、全球四大海外工厂与6000座闪充站建设计划，并在第十五页附上全部可点击的原始来源链接。您可以直接点击左侧快速跳转项进入核心表格与来源页面。
-
-This briefing is organized into three acts across fifteen slides. Act One covers export volume mix, the four-year step-change trajectory, and the CAAM versus CPCA dual-calibre audit. Act Two examines top destination markets, the decline in average selling price, and the top five OEM exporters. Act Three pivots on a dark navy divider into US and EU tariff walls, the 2026 EU minimum import price framework, four flagship overseas manufacturing hubs, BYD's 6,000-station charging plan, and fourteen clickable source links on slide fifteen.

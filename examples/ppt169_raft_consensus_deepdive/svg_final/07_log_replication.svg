@@ -1,230 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC', sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#F6F8FB" />
+  <line id="hdr-rule" data-pptx-role="decoration" x1="64" y1="110" x2="1216" y2="110" stroke="#CBD5E1" stroke-width="1" />
+  <line id="mid-h-rule" data-pptx-role="decoration" x1="64" y1="452" x2="1216" y2="452" stroke="#CBD5E1" stroke-width="1" />
+  <line id="bot-v-rule" data-pptx-role="decoration" x1="640" y1="470" x2="640" y2="668" stroke="#CBD5E1" stroke-width="1" />
 
-  
-  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1524" />
-  <rect id="top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#0EA5E9" />
-  <line id="hdr-rule" data-pptx-role="decoration" x1="56" y1="98" x2="1224" y2="98" stroke="#283C54" stroke-width="1" />
-  <line id="v-split" data-pptx-role="decoration" x1="832" y1="114" x2="832" y2="664" stroke="#283C54" stroke-width="1" />
-  <line id="fig7-rule" data-pptx-role="decoration" x1="56" y1="490" x2="816" y2="490" stroke="#283C54" stroke-width="1" />
-  <line id="ftr-rule" data-pptx-role="decoration" x1="56" y1="680" x2="1224" y2="680" stroke="#283C54" stroke-width="1" />
+  <g id="header" data-pptx-bounds="64 30 1040 72" font-weight="bold">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#1E4B73" letter-spacing="1.4">02 · CORE MECHANICS · §5.3 · FIGURE 6–7</text>
+    <text x="64" y="90" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#142030">单向日志复制、提交界线与冲突修复</text>
+  </g>
 
-  
-  <g id="page-header" data-pptx-bounds="56 22 840 74" font-weight="bold">
-    <text x="56" y="40" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#38BDF8" letter-spacing="1.0">
-      PART 02 · LOG REPLICATION // §5.3 · FIGURE 6 &amp; FIGURE 7
-    </text>
-    <text x="56" y="82" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="29" fill="#F1F5F9">
-      §5.3 日志复制：Fig. 6 提交界线与 Fig. 7 冲突回溯
-    </text>
+  <g id="page-num" data-pptx-role="page-number" data-pptx-bounds="1130 40 86 32">
+    <text x="1216" y="60" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#475569">07 / 14</text>
   </g>
 
   
-  <g id="term-state-hud" data-pptx-bounds="916 22 308 64">
-    <rect x="916" y="22" width="308" height="64" rx="4" fill="#122033" stroke="#0EA5E9" stroke-width="1.5" />
-    <rect x="1120" y="80" width="96" height="4" rx="2" fill="#0EA5E9" />
-    <text x="932" y="44" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12" font-weight="bold" fill="#38BDF8" letter-spacing="0.6">
-      STATE HUD · STEP 3/3 · REPLICATE
-    </text>
-    <text x="932" y="70" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16.5" font-weight="bold" fill="#F1F5F9">
-      TERM 3 · COMMIT INDEX = 7
-    </text>
+  <g id="fig6-log-matrix" data-pptx-bounds="64 122 1152 316">
+    
+    <text x="64" y="144" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">Figure 6 五节点日志快照（Term 3 · 索引 1–8）</text>
+
+    <rect x="462" y="130" width="14" height="14" fill="#163859" />
+    <text x="482" y="143" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#142030">T1</text>
+    <rect x="520" y="130" width="14" height="14" fill="#1E4B73" />
+    <text x="540" y="143" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#142030">T2</text>
+    <rect x="578" y="130" width="14" height="14" fill="#B45309" />
+    <text x="598" y="143" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#142030">T3（现主）</text>
+
+    <text x="1032" y="144" text-anchor="end" font-family="'Inter', 'Noto Sans SC Medium'" font-size="15" fill="#163859">← 已提交（1–7 · 3/5 多数派）</text>
+    <text x="1064" y="144" font-family="'Inter', 'Noto Sans SC Medium'" font-size="15" fill="#B45309">未提交 →</text>
+
+    
+    <text x="276" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">1</text>
+    <text x="394" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">2</text>
+    <text x="512" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">3</text>
+    <text x="630" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">4</text>
+    <text x="748" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">5</text>
+    <text x="866" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">6</text>
+    <text x="984" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#475569">7</text>
+    <text x="1108" y="172" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#B45309">8</text>
+
+    
+    <line x1="1048" y1="156" x2="1048" y2="432" stroke="#B45309" stroke-width="2" stroke-dasharray="6 4" />
+
+    
+    <text x="64" y="210" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#B45309">S1 · Leader</text>
+    <rect x="224" y="182" width="104" height="42" rx="2" fill="#163859" /><text x="276" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T1 · x←3</text>
+    <rect x="342" y="182" width="104" height="42" rx="2" fill="#163859" /><text x="394" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T1 · y←1</text>
+    <rect x="460" y="182" width="104" height="42" rx="2" fill="#163859" /><text x="512" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T1 · y←9</text>
+    <rect x="578" y="182" width="104" height="42" rx="2" fill="#1E4B73" /><text x="630" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T2 · x←2</text>
+    <rect x="696" y="182" width="104" height="42" rx="2" fill="#B45309" /><text x="748" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T3 · x←0</text>
+    <rect x="814" y="182" width="104" height="42" rx="2" fill="#B45309" /><text x="866" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T3 · y←7</text>
+    <rect x="932" y="182" width="104" height="42" rx="2" fill="#B45309" /><text x="984" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T3 · x←5</text>
+    <rect x="1058" y="182" width="104" height="42" rx="2" fill="#9A3412" stroke="#F5A623" stroke-width="1.2" stroke-dasharray="4 2" /><text x="1110" y="208" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FFFFFF">T3 · x←4</text>
+    
+  <g transform="translate(1180, 191)" fill="none" stroke="#163859" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+    
+    <text x="64" y="260" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#163859">S2 · Follower</text>
+    <rect x="224" y="232" width="104" height="42" rx="2" fill="#163859" /><text x="276" y="258" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · x←3</text>
+    <rect x="342" y="232" width="104" height="42" rx="2" fill="#163859" /><text x="394" y="258" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←1</text>
+    <rect x="460" y="232" width="104" height="42" rx="2" fill="#163859" /><text x="512" y="258" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←9</text>
+    <rect x="578" y="232" width="104" height="42" rx="2" fill="#1E4B73" /><text x="630" y="258" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T2 · x←2</text>
+    <rect x="696" y="232" width="104" height="42" rx="2" fill="#B45309" /><text x="748" y="258" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · x←0</text>
+    <rect x="814" y="232" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="932" y="232" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="1058" y="232" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+
+    
+    <text x="64" y="310" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#163859">S3 · Follower</text>
+    <rect x="224" y="282" width="104" height="42" rx="2" fill="#163859" /><text x="276" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · x←3</text>
+    <rect x="342" y="282" width="104" height="42" rx="2" fill="#163859" /><text x="394" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←1</text>
+    <rect x="460" y="282" width="104" height="42" rx="2" fill="#163859" /><text x="512" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←9</text>
+    <rect x="578" y="282" width="104" height="42" rx="2" fill="#1E4B73" /><text x="630" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T2 · x←2</text>
+    <rect x="696" y="282" width="104" height="42" rx="2" fill="#B45309" /><text x="748" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · x←0</text>
+    <rect x="814" y="282" width="104" height="42" rx="2" fill="#B45309" /><text x="866" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · y←7</text>
+    <rect x="932" y="282" width="104" height="42" rx="2" fill="#B45309" /><text x="984" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · x←5</text>
+    <rect x="1058" y="282" width="104" height="42" rx="2" fill="#9A3412" stroke="#F5A623" stroke-width="1.2" stroke-dasharray="4 2" /><text x="1110" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · x←4</text>
+    
+  <g transform="translate(1180, 291)" fill="none" stroke="#163859" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+    
+    <text x="64" y="360" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#475569">S4 · Follower</text>
+    <rect x="224" y="332" width="104" height="42" rx="2" fill="#163859" /><text x="276" y="358" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · x←3</text>
+    <rect x="342" y="332" width="104" height="42" rx="2" fill="#163859" /><text x="394" y="358" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←1</text>
+    <rect x="460" y="332" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="578" y="332" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="696" y="332" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="814" y="332" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="932" y="332" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    <rect x="1058" y="332" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+
+    
+    <text x="64" y="410" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#163859">S5 · Follower</text>
+    <rect x="224" y="382" width="104" height="42" rx="2" fill="#163859" /><text x="276" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · x←3</text>
+    <rect x="342" y="382" width="104" height="42" rx="2" fill="#163859" /><text x="394" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←1</text>
+    <rect x="460" y="382" width="104" height="42" rx="2" fill="#163859" /><text x="512" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T1 · y←9</text>
+    <rect x="578" y="382" width="104" height="42" rx="2" fill="#1E4B73" /><text x="630" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T2 · x←2</text>
+    <rect x="696" y="382" width="104" height="42" rx="2" fill="#B45309" /><text x="748" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · x←0</text>
+    <rect x="814" y="382" width="104" height="42" rx="2" fill="#B45309" /><text x="866" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · y←7</text>
+    <rect x="932" y="382" width="104" height="42" rx="2" fill="#B45309" /><text x="984" y="408" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#FFFFFF">T3 · x←5</text>
+    <rect x="1058" y="382" width="104" height="42" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3" />
+    
+  <g transform="translate(1180, 391)" fill="none" stroke="#163859" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
   </g>
 
   
-  <g id="log-legend" data-pptx-bounds="56 106 764 30" font-size="16">
-    <rect x="56" y="113" width="16" height="16" rx="2" fill="#1D6FA5" stroke="#38BDF8" stroke-width="1" />
-    <text x="78" y="128" fill="#F1F5F9">已提交（实体蓝 · 3/5）</text>
+  <g id="log-matching-proof" data-pptx-bounds="64 466 554 206">
+    <text x="64" y="488" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="bold" fill="#163859">Log Matching 性质：两步数学归纳</text>
 
-    <rect x="292" y="113" width="16" height="16" rx="2" fill="#122033" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 2" />
-    <text x="314" y="128" fill="#CBD5E1">未提交（虚线空心 · 2/5）</text>
-
-    <rect x="546" y="113" width="16" height="16" rx="2" fill="#2B2114" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="3 2" />
-    <text x="568" y="128" fill="#F59E0B">冲突尾（待截断）</text>
-  </g>
-
-  
-  <g id="fig6-log-matrix" data-pptx-bounds="56 142 764 342" font-family="'IBM Plex Mono', 'Noto Sans SC'">
-    
-    <text x="100" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#94A3B8">NODE</text>
-    <text x="192" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#CBD5E1">1</text>
-    <text x="275" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#CBD5E1">2</text>
-    <text x="358" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#CBD5E1">3</text>
-    <text x="441" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#CBD5E1">4</text>
-    <text x="524" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#CBD5E1">5</text>
-    <text x="607" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#CBD5E1">6</text>
-    <text x="690" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#38BDF8">7</text>
-    <text x="779" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#94A3B8">8</text>
-
-    
-    <rect x="56" y="172" width="88" height="50" rx="4" fill="#0EA5E9" />
-    <text x="100" y="194" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#0B1524">S1</text>
-    <text x="100" y="213" text-anchor="middle" font-size="12" font-weight="bold" fill="#0B1524">LEADER</text>
-
-    <rect x="154" y="172" width="77" height="50" rx="3" fill="#1D6FA5" stroke="#38BDF8" stroke-width="1" />
-    <text x="192" y="191" text-anchor="middle" font-size="13" fill="#FFFFFF">T1</text>
-    <text x="192" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">x←3</text>
-
-    <rect x="237" y="172" width="77" height="50" rx="3" fill="#1D6FA5" stroke="#38BDF8" stroke-width="1" />
-    <text x="275" y="191" text-anchor="middle" font-size="13" fill="#FFFFFF">T1</text>
-    <text x="275" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">y←1</text>
-
-    <rect x="320" y="172" width="77" height="50" rx="3" fill="#1D6FA5" stroke="#38BDF8" stroke-width="1" />
-    <text x="358" y="191" text-anchor="middle" font-size="13" fill="#FFFFFF">T1</text>
-    <text x="358" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">y←9</text>
-
-    <rect x="403" y="172" width="77" height="50" rx="3" fill="#175D8C" stroke="#38BDF8" stroke-width="1" />
-    <text x="441" y="191" text-anchor="middle" font-size="13" fill="#FFFFFF">T2</text>
-    <text x="441" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">x←2</text>
-
-    <rect x="486" y="172" width="77" height="50" rx="3" fill="#0C4A7A" stroke="#38BDF8" stroke-width="1.2" />
-    <text x="524" y="191" text-anchor="middle" font-size="13" fill="#E0F2FE">T3</text>
-    <text x="524" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">x←0</text>
-
-    <rect x="569" y="172" width="77" height="50" rx="3" fill="#0C4A7A" stroke="#38BDF8" stroke-width="1.2" />
-    <text x="607" y="191" text-anchor="middle" font-size="13" fill="#E0F2FE">T3</text>
-    <text x="607" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">y←7</text>
-
-    <rect x="652" y="172" width="77" height="50" rx="3" fill="#0C4A7A" stroke="#38BDF8" stroke-width="1.5" />
-    <text x="690" y="191" text-anchor="middle" font-size="13" fill="#E0F2FE">T3</text>
-    <text x="690" y="213" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">x←5</text>
-
-    
-    <rect x="742" y="172" width="74" height="50" rx="3" fill="#122033" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 3" />
-    <text x="779" y="191" text-anchor="middle" font-size="13" fill="#CBD5E1">T3</text>
-    <text x="779" y="213" text-anchor="middle" font-size="16" fill="#CBD5E1">x←4</text>
-
-    
-    <rect x="56" y="232" width="88" height="46" rx="4" fill="#16263A" stroke="#475569" stroke-width="1" />
-    <text x="100" y="261" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#CBD5E1">S2</text>
-    <rect x="154" y="232" width="77" height="46" rx="3" fill="#15476B" /><text x="192" y="261" text-anchor="middle" font-size="16" fill="#F1F5F9">x←3</text>
-    <rect x="237" y="232" width="77" height="46" rx="3" fill="#15476B" /><text x="275" y="261" text-anchor="middle" font-size="16" fill="#F1F5F9">y←1</text>
-    <rect x="320" y="232" width="77" height="46" rx="3" fill="#15476B" /><text x="358" y="261" text-anchor="middle" font-size="16" fill="#F1F5F9">y←9</text>
-    <rect x="403" y="232" width="77" height="46" rx="3" fill="#123D5E" /><text x="441" y="261" text-anchor="middle" font-size="16" fill="#F1F5F9">x←2</text>
-    <rect x="486" y="232" width="77" height="46" rx="3" fill="#0F3554" /><text x="524" y="261" text-anchor="middle" font-size="16" fill="#F1F5F9">x←0</text>
-
-    
-    <rect x="56" y="288" width="88" height="46" rx="4" fill="#16263A" stroke="#0EA5E9" stroke-width="1" />
-    <text x="100" y="317" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#F1F5F9">S3</text>
-    <rect x="154" y="288" width="77" height="46" rx="3" fill="#15476B" /><text x="192" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">x←3</text>
-    <rect x="237" y="288" width="77" height="46" rx="3" fill="#15476B" /><text x="275" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">y←1</text>
-    <rect x="320" y="288" width="77" height="46" rx="3" fill="#15476B" /><text x="358" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">y←9</text>
-    <rect x="403" y="288" width="77" height="46" rx="3" fill="#123D5E" /><text x="441" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">x←2</text>
-    <rect x="486" y="288" width="77" height="46" rx="3" fill="#0F3554" /><text x="524" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">x←0</text>
-    <rect x="569" y="288" width="77" height="46" rx="3" fill="#0F3554" /><text x="607" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">y←7</text>
-    <rect x="652" y="288" width="77" height="46" rx="3" fill="#0F3554" /><text x="690" y="317" text-anchor="middle" font-size="16" fill="#F1F5F9">x←5</text>
-    <rect x="742" y="288" width="74" height="46" rx="3" fill="#122033" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 3" />
-    <text x="779" y="317" text-anchor="middle" font-size="16" fill="#CBD5E1">x←4</text>
-
-    
-    <rect x="56" y="344" width="88" height="46" rx="4" fill="#16263A" stroke="#475569" stroke-width="1" />
-    <text x="100" y="373" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#CBD5E1">S4</text>
-    <rect x="154" y="344" width="77" height="46" rx="3" fill="#15476B" /><text x="192" y="373" text-anchor="middle" font-size="16" fill="#F1F5F9">x←3</text>
-    <rect x="237" y="344" width="77" height="46" rx="3" fill="#15476B" /><text x="275" y="373" text-anchor="middle" font-size="16" fill="#F1F5F9">y←1</text>
-
-    
-    <rect x="56" y="400" width="88" height="46" rx="4" fill="#16263A" stroke="#0EA5E9" stroke-width="1" />
-    <text x="100" y="429" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#F1F5F9">S5</text>
-    <rect x="154" y="400" width="77" height="46" rx="3" fill="#15476B" /><text x="192" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">x←3</text>
-    <rect x="237" y="400" width="77" height="46" rx="3" fill="#15476B" /><text x="275" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">y←1</text>
-    <rect x="320" y="400" width="77" height="46" rx="3" fill="#15476B" /><text x="358" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">y←9</text>
-    <rect x="403" y="400" width="77" height="46" rx="3" fill="#123D5E" /><text x="441" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">x←2</text>
-    <rect x="486" y="400" width="77" height="46" rx="3" fill="#0F3554" /><text x="524" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">x←0</text>
-    <rect x="569" y="400" width="77" height="46" rx="3" fill="#0F3554" /><text x="607" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">y←7</text>
-    <rect x="652" y="400" width="77" height="46" rx="3" fill="#0F3554" /><text x="690" y="429" text-anchor="middle" font-size="16" fill="#F1F5F9">x←5</text>
-
-    
-    <line x1="735" y1="154" x2="735" y2="454" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6 4" />
-    <text x="728" y="476" text-anchor="end" font-size="15.5" font-weight="bold" fill="#38BDF8">
-      ← commitIndex = 7（S1/S3/S5 达 3/5）
-    </text>
-    <text x="742" y="476" font-size="15" fill="#94A3B8">未提交</text>
-  </g>
-
-  
-  <g id="fig7-conflict-base" data-pptx-bounds="56 502 760 162">
-    <text x="56" y="520" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#F59E0B">
-      FIGURE 7 · 冲突回溯与截断修复（nextIndex 回退至公共前缀）
-    </text>
-    <rect x="56" y="534" width="88" height="46" rx="4" fill="#16263A" stroke="#64748B" stroke-width="1" />
-    <text x="100" y="563" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="15.5" font-weight="bold" fill="#F1F5F9">冲突从节点</text>
-
-    <rect x="154" y="534" width="77" height="46" rx="3" fill="#15476B" /><text x="192" y="563" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15.5" fill="#F1F5F9">1:T1</text>
-    <rect x="237" y="534" width="77" height="46" rx="3" fill="#15476B" /><text x="275" y="563" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15.5" fill="#F1F5F9">2:T1</text>
-    <rect x="320" y="534" width="77" height="46" rx="3" fill="#15476B" /><text x="358" y="563" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15.5" fill="#F1F5F9">3:T1</text>
-
-    <text fill="#F1F5F9" font-size="16.5" x="56" y="618">
-      前驱 (idx=3, T1) 校验匹配 → 保留公共前缀 1–3，
-      </text><text fill="#F1F5F9" font-size="16.5" x="56" y="644"><tspan>右侧旧主未提交分歧尾部（idx 4–6）直接截断并覆写新主日志。</tspan>
+    <text x="64" y="520" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#B45309">归纳基（同位同任期）：</text>
+    <text font-size="17" fill="#334155" x="64" y="544">Leader 在同任期同索引至多建 1 条日志且永不挪动，
+      </text><text font-size="17" fill="#334155" x="64" y="569"><tspan>故同索引同任期必然存储完全相同的指令。</tspan>
+    </text><text x="64" y="604" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#163859">归纳步（前驱校验）：</text>
+    <text font-size="17" fill="#334155" x="64" y="628">AppendEntries 必校验 (prevLogIndex, prevLogTerm)，
+      </text><text font-size="17" fill="#334155" x="64" y="653"><tspan>匹配即归纳证明此前全部前缀日志严格一致。</tspan>
     </text></g>
 
   
-  <g id="conflict-tail-truncate" data-pptx-bounds="403 534 414 52">
-    <rect x="403" y="534" width="77" height="46" rx="3" fill="#2B2114" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="5 3" />
-    <text x="441" y="563" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15.5" font-weight="bold" fill="#F59E0B">4:T2×</text>
+  <g id="fig7-conflict-repair" data-pptx-bounds="666 466 550 206">
+    <text x="666" y="488" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="bold" fill="#142030">Figure 7 冲突回溯与按任期跳跃优化</text>
 
-    <rect x="486" y="534" width="77" height="46" rx="3" fill="#2B2114" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="5 3" />
-    <text x="524" y="563" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15.5" font-weight="bold" fill="#F59E0B">5:T2×</text>
-
-    <rect x="569" y="534" width="77" height="46" rx="3" fill="#2B2114" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="5 3" />
-    <text x="607" y="563" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15.5" font-weight="bold" fill="#F59E0B">6:T3×</text>
-
-    <rect x="658" y="540" width="154" height="34" rx="4" fill="#F59E0B" />
-    <text x="735" y="563" text-anchor="middle" font-size="16" font-weight="bold" fill="#0B1524">截断旧主冲突尾</text>
-  </g>
-
-  
-  <g id="log-matching-induction" data-pptx-bounds="852 114 372 302">
-    <rect x="852" y="114" width="372" height="302" rx="5" fill="#122033" stroke="#283C54" stroke-width="1" />
-    <rect x="852" y="114" width="372" height="4" fill="#0EA5E9" />
-    
-  <g transform="translate(872, 136)" fill="none" stroke="#38BDF8" stroke-width="2">
-    <path d="M19 8.268a2 2 0 0 1 1 1.732v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h3" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M5 15.734a2 2 0 0 1 -1 -1.734v-8a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-3" stroke-linecap="round" stroke-linejoin="round" />
-  </g>
-    <text x="904" y="155" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#38BDF8">
-      LOG MATCHING · 两步归纳
-    </text>
-    <text x="872" y="192" font-size="19" font-weight="bold" fill="#F1F5F9">前缀完全一致的数学保证</text>
-
-    <text x="872" y="228" font-size="17" font-weight="bold" fill="#38BDF8">① 同索引同任期必存同指令</text>
-    <text fill="#CBD5E1" font-size="16.5" x="872" y="256">
-      Leader 在同任期同位置至多建 1 条
-      </text><text fill="#CBD5E1" font-size="16.5" x="872" y="281"><tspan>条目，且写入后位置永不挪动。</tspan>
-    </text><text x="872" y="316" font-size="17" font-weight="bold" fill="#38BDF8">② 前驱校验归纳证明全前缀</text>
-    <text fill="#CBD5E1" font-size="16.5" x="872" y="344">
-      AppendEntries 校验前驱索引与任期，
-      </text><text fill="#CBD5E1" font-size="16.5" x="872" y="369"><tspan>通过即归纳证明前置日志完全一致。</tspan>
+    <text x="666" y="520" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#B45309">单向强制截断覆写：</text>
+    <text font-size="17" fill="#334155" x="666" y="544">前驱不匹配则递减 nextIndex 回溯至最大公共前缀，
+      </text><text font-size="17" fill="#334155" x="666" y="569"><tspan>Follower 截断旧主冲突尾部并覆写新主日志。</tspan>
+    </text><text x="666" y="604" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#163859">批量任期跳跃优化：</text>
+    <text font-size="17" fill="#334155" x="666" y="628">拒绝响应附带冲突任期及首索引，Leader 可按任期
+      </text><text font-size="17" fill="#334155" x="666" y="653"><tspan>整段跳跃回退，大幅减少逐条往返开销。</tspan>
     </text></g>
 
-  <g id="conflict-optimization" data-pptx-bounds="852 432 372 232">
-    <rect x="852" y="432" width="372" height="232" rx="5" fill="#122033" stroke="#283C54" stroke-width="1" />
-    <rect x="852" y="432" width="372" height="4" fill="#F59E0B" />
-    
-  <g transform="translate(872, 454)" fill="none" stroke="#F59E0B" stroke-width="2">
-    <path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M7 8l0 8" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M9 18h6a2 2 0 0 0 2 -2v-5" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M14 14l3 -3l3 3" stroke-linecap="round" stroke-linejoin="round" />
-  </g>
-    <text x="904" y="473" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#F59E0B">
-      FAST BACKTRACK · 优化
-    </text>
-    <text x="872" y="510" font-size="19" font-weight="bold" fill="#F1F5F9">按任期整段跳跃回退</text>
-    <text fill="#CBD5E1" font-size="16.5" x="872" y="542">
-      基础协议每次拒绝递减 nextIndex 1 格；
-      </text><text fill="#CBD5E1" font-size="16.5" x="872" y="568"><tspan>优化版拒绝时附带冲突任期及首索引，</tspan>
-      </text><text fill="#CBD5E1" font-size="16.5" x="872" y="594"><tspan>Leader 每次往返跨越整任期，降 RTT。</tspan>
-    </text></g>
-
-  
-  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="56 686 1168 24" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12">
-    <text x="56" y="704" fill="#94A3B8">
-      SOURCE: ONGARO &amp; OUSTERHOUT, USENIX ATC ’14, §5.3 LOG REPLICATION, FIGURE 6 &amp; FIGURE 7
-    </text>
-    <text x="1224" y="704" text-anchor="end" font-weight="bold" fill="#38BDF8">
-      07 / 14
-    </text>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 684 1152 24">
+    <text x="64" y="700" font-size="12" fill="#475569">Source: Ongaro &amp; Ousterhout, USENIX ATC '14, §5.3, Figures 6 &amp; 7 (Log Replication &amp; Conflict Resolution).</text>
   </g>
 </svg>

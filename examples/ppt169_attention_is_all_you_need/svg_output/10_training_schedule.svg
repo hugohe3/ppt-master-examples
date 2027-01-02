@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="p10-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF"/>
+
+  <!-- Header -->
+  <g id="p10-header" data-pptx-bounds="64 26 1152 80">
+    <text x="64" y="42" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">06 · OPTIMIZATION &amp; REGULARIZATION</text>
+    <text x="64" y="80" font-family="'Source Serif 4', serif" font-size="32" font-weight="bold" fill="#0E2540">Warmup-Decay Schedule &amp; Eight-GPU Training Recipe</text>
+    <line x1="64" y1="98" x2="1216" y2="98" stroke="#C9C3B4" stroke-width="1"/>
+  </g>
+
+  <!-- LEFT TOP: Native OMML Block #8 (Noam LR Schedule Equation F027) -->
+  <g id="p10-eq-lrate" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="112" data-pptx-width="716" data-pptx-height="60" data-pptx-bounds="64 112 716 60">
+    <metadata type="application/json"><![CDATA[
+      {"latex": "\\operatorname{lrate} = d_{\\mathrm{model}}^{-0.5} \\cdot \\min\\!\\left(\\mathrm{step}^{-0.5},\\; \\mathrm{step} \\cdot \\mathrm{warmup\\_steps}^{-1.5}\\right)", "display": "block", "font_size": 20, "color": "#0E2540", "align": "left"}
+    ]]></metadata>
+    <text x="64" y="148" font-family="'Source Serif 4', serif" font-size="20" font-weight="bold" fill="#0E2540">lrate = d_model^(-0.5) · min(step^(-0.5), step · warmup_steps^(-1.5))</text>
+  </g>
+
+  <g id="p10-chart-caption" data-pptx-bounds="64 176 716 28">
+    <text x="64" y="196" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#4B5A6E">LEARNING RATE SCHEDULE (×10<tspan baseline-shift="super" font-size="10">-4</tspan> · WARMUP = 4,000 STEPS)</text>
+  </g>
+
+  <!-- LEFT: Native Excel Chart #2 (Exact Noam LR Curve F027) -->
+  <g id="noam-lrate-chart" data-pptx-bounds="64 206 716 452" font-size="15" fill="#132338" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" font-family="Inter" data-pptx-fallback-sha256="1236d1b69bc11d5d83402ed57bc47c3b1934e45f2725dffd5837dc162c535a6f"><metadata type="application/json">{"x":64,"y":206,"width":716,"height":452,"style":{"colors":["#C2781A","#173659"],"font_family":"Inter","axis_font_size":15,"axis_title_font_size":15,"legend_font_size":15,"grid_color":"#D8D2C5"},"categories":["0","1k","2k","4k","8k","16k","32k","64k","100k"],"show_legend":true,"legend_position":"top","axis_titles":{"value":"LR (×10⁻⁴)"},"plot_area":{"x":119.23,"y":278.0,"width":645.77,"height":346.25},"axes":{"category":{"label_position":"low","color":"#132338"},"value":{"minimum":0.0,"maximum":8.0,"major_unit":2.0,"number_format":"0","label_position":"low","major_gridlines":true,"color":"#4B5A6E","cross_between":"between"}},"type":"line","series":[{"name":"Base (d_model = 512)","values":[0.0,1.75,3.49,6.99,4.94,3.49,2.47,1.75,1.4],"line_width":3,"data_labels":{"font_size":15,"number_format":"0.00","bold":true,"points":[{"idx":8,"position":"above","show_value":true,"color":"#9D6318"}]}},{"name":"Big (d_model = 1024)","values":[0.0,1.24,2.47,4.94,3.49,2.47,1.75,1.24,0.99],"line_width":3,"data_labels":{"font_size":15,"number_format":"0.00","bold":true,"points":[{"idx":8,"position":"below","show_value":true,"color":"#173659"}]}}],"line_style":"lineMarker","marker_size":8,"name":"noam-lrate-chart"}</metadata><g id="noam-lrate-chart-chartArea"><!-- chart-plot-area: object=noam-lrate-chart x=119.23 y=278 width=645.77 height=346.25 --><g id="noam-lrate-chart-legend"><rect x="230.64" y="212.3" width="12" height="9.9" fill="#C2781A" /><text x="249.39" y="221">Base (d_model = 512)</text><rect x="435.01" y="212.3" width="12" height="9.9" fill="#173659" /><text x="453.76" y="221">Big (d_model = 1024)</text></g><g id="noam-lrate-chart-value-axis"><text x="64" y="250.25" fill="#9D6318" font-weight="bold">LR (×10⁻⁴)</text><text x="109.48" y="628" text-anchor="end" fill="#4B5A6E">0</text><line x1="119.23" x2="765" y1="624.25" y2="624.25" stroke="#4B5A6E" stroke-width="1.35" /><text x="109.48" y="541.44" text-anchor="end" fill="#4B5A6E">2</text><text x="109.48" y="454.88" text-anchor="end" fill="#4B5A6E">4</text><text x="109.48" y="368.31" text-anchor="end" fill="#4B5A6E">6</text><text x="109.48" y="281.75" text-anchor="end" fill="#4B5A6E">8</text></g><g id="noam-lrate-chart-grid" stroke="#D8D2C5"><line x1="119.23" x2="765" y1="537.69" y2="537.69" /><line x1="119.23" x2="765" y1="451.12" y2="451.12" /><line x1="119.23" x2="765" y1="364.56" y2="364.56" /><line x1="119.23" x2="765" y1="278" y2="278" /></g><g id="noam-lrate-chart-categories" text-anchor="middle"><text x="155.1" y="648.25">0</text><text x="226.85" y="648.25">1k</text><text x="298.61" y="648.25">2k</text><text x="370.36" y="648.25">4k</text><text x="442.11" y="648.25">8k</text><text x="513.87" y="648.25">16k</text><text x="585.62" y="648.25">32k</text><text x="657.37" y="648.25">64k</text><text x="729.12" y="648.25">100k</text></g><g id="noam-lrate-chart-lines"><path d="M 155.1 624.25 L 226.85 548.51 L 298.61 473.2 L 370.36 321.71 L 442.11 410.44 L 513.87 473.2 L 585.62 517.35 L 657.37 548.51 L 729.12 563.66" stroke="#C2781A" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="155.1" cy="624.25" r="4" fill="#C2781A" /><circle cx="226.85" cy="548.51" r="4" fill="#C2781A" /><circle cx="298.61" cy="473.2" r="4" fill="#C2781A" /><circle cx="370.36" cy="321.71" r="4" fill="#C2781A" /><circle cx="442.11" cy="410.44" r="4" fill="#C2781A" /><circle cx="513.87" cy="473.2" r="4" fill="#C2781A" /><circle cx="585.62" cy="517.35" r="4" fill="#C2781A" /><circle cx="657.37" cy="548.51" r="4" fill="#C2781A" /><circle cx="729.12" cy="563.66" r="4" fill="#C2781A" /><path d="M 155.1 624.25 L 226.85 570.58 L 298.61 517.35 L 370.36 410.44 L 442.11 473.2 L 513.87 517.35 L 585.62 548.51 L 657.37 570.58 L 729.12 581.4" stroke="#173659" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="155.1" cy="624.25" r="4" fill="#173659" /><circle cx="226.85" cy="570.58" r="4" fill="#173659" /><circle cx="298.61" cy="517.35" r="4" fill="#173659" /><circle cx="370.36" cy="410.44" r="4" fill="#173659" /><circle cx="442.11" cy="473.2" r="4" fill="#173659" /><circle cx="513.87" cy="517.35" r="4" fill="#173659" /><circle cx="585.62" cy="548.51" r="4" fill="#173659" /><circle cx="657.37" cy="570.58" r="4" fill="#173659" /><circle cx="729.12" cy="581.4" r="4" fill="#173659" /><text x="729.12" y="548.41" text-anchor="middle" fill="#9D6318" font-weight="bold">1.40</text><text x="729.12" y="604.15" text-anchor="middle" fill="#173659" font-weight="bold">0.99</text></g><g id="noam-lrate-chart-annotations"><circle cx="370.36" cy="321.71" r="4.2" fill="#8C4E07" stroke="#F7F5EF" stroke-width="1.5" /><text x="396.36" y="298.79" fill="#8C4E07" font-size="12.3" font-weight="bold">Peak: 6.99×10⁻⁴ at 4k</text><line x1="370.36" y1="321.71" x2="392.36" y2="295.71" stroke="#8C4E07" stroke-width="1.4" /></g></g></g>
+
+  <line id="p10-vdiv" data-pptx-role="decoration" x1="802" y1="118" x2="802" y2="660" stroke="#C9C3B4" stroke-width="1"/>
+
+  <!-- RIGHT: Unboxed Hairline Training Specification Ledger (F013-F015) -->
+  <g id="p10-recipe-ledger" data-pptx-bounds="828 116 388 546">
+    <!-- Block 1: Corpora & Batching -->
+    <g id="p10-icon-data">
+      <use data-icon="tabler-outline/book" x="828" y="118" width="22" height="22" fill="#8C4E07"/>
+    </g>
+    <text x="858" y="135" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">01 · CORPORA &amp; BATCHES</text>
+    <text x="828" y="166" font-size="18" fill="#132338">
+      EN–DE: 4.5M pairs, ~37K shared BPE.
+      <tspan x="828" dy="26">EN–FR: 36M pairs, 32K word-piece.</tspan>
+      <tspan x="828" dy="26">Batches: ~25K source + ~25K target</tspan>
+      <tspan x="828" dy="24">tokens grouped by sequence length.</tspan>
+    </text>
+
+    <line x1="828" y1="268" x2="1216" y2="268" stroke="#D4CEC0" stroke-width="1"/>
+
+    <!-- Block 2: Hardware & Wall-Clock -->
+    <g id="p10-icon-hw">
+      <use data-icon="tabler-outline/cpu" x="828" y="286" width="22" height="22" fill="#0E2540"/>
+    </g>
+    <text x="858" y="303" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#0E2540">02 · HARDWARE &amp; SCHEDULE</text>
+    <text x="828" y="334" font-size="18" fill="#132338">
+      Single node with 8× NVIDIA P100s.
+      <tspan x="828" dy="26">Base: 0.4 s/step × 100K ≈ 12 hours.</tspan>
+      <tspan x="828" dy="26">Big: 1.0 s/step × 300K ≈ 3.5 days.</tspan>
+    </text>
+
+    <line x1="828" y1="418" x2="1216" y2="418" stroke="#D4CEC0" stroke-width="1"/>
+
+    <!-- Block 3: Adam & Regularization -->
+    <g id="p10-icon-reg">
+      <use data-icon="tabler-outline/math" x="828" y="436" width="22" height="22" fill="#8C4E07"/>
+    </g>
+    <text x="858" y="453" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">03 · ADAM &amp; REGULARIZATION</text>
+    <text x="828" y="484" font-size="18" fill="#132338">
+      Adam: β₁ = 0.9, β₂ = 0.98, ε = 10⁻⁹.
+      <tspan x="828" dy="26">Linear warmup over 4,000 steps,</tspan>
+      <tspan x="828" dy="24">then inverse-square-root decay.</tspan>
+      <tspan x="828" dy="28">Dropout P_drop = 0.1 (0.3 Big EN–FR).</tspan>
+      <tspan x="828" dy="26">Label smoothing ε_ls = 0.1 stabilizes</tspan>
+      <tspan x="828" dy="24">target probability calibration.</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p10-footer" data-pptx-role="footer" data-pptx-bounds="64 682 1152 24" font-size="12" fill="#4B5A6E">
+    <text x="64" y="698">Source: Vaswani et al. (2017), §5.1–§5.4 · WMT 2014 training corpora, 8× NVIDIA P100 hardware &amp; Adam hyperparameters</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace">10 / 15</text>
+  </g>
+</svg>

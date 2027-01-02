@@ -1,11 +1,9 @@
-# ppt169_arabic_coffee_ar
+# القهوة العربية (`ppt169_arabic_coffee_ar`)
 
-- Canvas format: ppt169 (1280×720, 15 slides, Arabic RTL `ar-SA`, `culture`)
-- Rebuilt: 2027-01-01 (PPT Master v8.6.0 Quick Mode, Gemini 4 Helium XHigh)
-- Visual style: Majlis Editorial (`مجلس الضيافة`) — deep roast espresso, warm parchment cream, burnished brass gold, Arabic-safe typefaces (`Times New Roman` + `Tahoma`), zero Latin/CJK-only OFL faces on Arabic runs
-- Native craft:
-  - **2 editable native PowerPoint charts** (`P13`: 5-region pure coffee horizontal bar chart + fruiting-tree donut chart, 2 embedded `.xlsx` workbooks)
-  - **2 RTL native semantic tables** (`P08` regional roast/spice matrix, `P14` 5-region Jazan production ledger)
-  - **1 Boolean cutout** (`P09` 12-diamond mashrabiya aperture mask revealing mountain terraces) + **19 Office preset shapes** + **11 `phosphor-duotone` icons**
-  - **3 deterministic Morph transitions** (`P01→P02`, `P04→P05`, `P11→P12`), **70** calm automatic animations, **4** chapter slide-jump links (`P02`), **322** `lang="ar-SA"` & **256** `rtl="1"` runs, and full 15-slide Arabic speaker notes
-  - Export: `exports/ppt169_arabic_coffee_ar.pptx` (`pptx_delivery_check`: 0 blockers, 0 warnings)
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 15 页阿拉伯语从右到左（RTL，`ar-SA`，200 处 `rtl="1"` 段落）非遗文化专讲《القهوة العربية》（PPT Master v8.6.0+ Quick Mode 彩色分角色 Studio 召回重制，Gemini 4 Neon XHigh）。严格顺应 RTL 右起阅读动线采纳 8 组伊斯兰建筑感构图（含 5 组 studio:*：P01 尖拱封面 studio:206、P02 弧面目录 studio:96、P03 三联径向拱门 studio:271、P11 六连阿拉伯拱窗梯田全景 studio:126、P15 四联礼仪扇形拱结语 studio:414，加 P05 D 拱 B506、P06 半圆穹顶四联 C044、P07 对向双拱 C030），新增 2 幅离线 geo_map.py 阿拉伯半岛 UNESCO 五国与沙特咖啡带地图、2 张 MEWA 原生 Excel 图表、1 张 RTL 原生区域风味表、4 组确定性 Morph 与 15 页阿拉伯语讲稿（15/15 零错零警，0 缺字 / 0 阻断）。
+
+## Exports
+
+- `exports/ppt169_arabic_coffee_ar.pptx`

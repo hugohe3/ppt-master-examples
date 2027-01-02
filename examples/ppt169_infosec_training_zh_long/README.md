@@ -1,11 +1,9 @@
-# ppt169_infosec_training_zh_long
+# 信息安全意识培训（2026 版 · 新员工必修） (`ppt169_infosec_training_zh_long`)
 
-- Canvas format: ppt169 (1280×720, 28 slides, Simplified Chinese `zh-CN`, `education`)
-- Rebuilt: 2027-01-01 (PPT Master v8.6.0 Quick Mode, Gemini 4 Helium XHigh)
-- Visual style: Editorial Training (`纸墨 × 朱红`) — open paper-and-ink editorial rhythm, consistent left archive rail across all 28 slides, 6 bespoke palette-matched editorial gouache illustrations integrated seamlessly into cover & 5 chapter dividers
-- Typography: v8.6.0 curated OFL-1.1 (`Playfair Display`, `Source Serif 4`, `Noto Serif SC`, `Inter`, `Noto Sans SC`, `IBM Plex Mono`) — 10 EOT v2.1 subset `.fntdata` parts embedded (`652 KiB`)
-- Native craft:
-  - **5 editable native PowerPoint charts** + **5 embedded `.xlsx` workbooks** (`P04`, `P05`, `P12`×2, `P16`)
-  - **5 native semantic tables** (`P06`, `P09`, `P20`, `P22`, `P26`) + **19 solid-massing Office preset shapes** + **23 `tabler-outline` icons**
-  - **5 cross-chapter deterministic Morph transitions**, P02 clickable TOC & P28 return jumps, **3 interactive `trigger_shape` click-to-reveal quiz answers** (`P28`), and full 28-slide trainer notes
-  - Export: `exports/ppt169_infosec_training_zh_long.pptx` (`pptx_delivery_check`: 0 blockers, 0 warnings)
+- **Slides**: 28 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 企业级 28 页五章信息安全意识培训长课件（PPT Master v8.6.0+ Quick Mode 彩色分角色 Studio 召回 + 极净无框重制，Gemini 4 Neon XHigh）。旧版 24 处方框彩条彻底归零（stripes=0、stroked_panels=0、被框文本仅 1.0%、RGB3=0%），全稿采纳 8 组雕塑构图（含 4 组 studio:*：P01 阶梯封面 studio:380、P02 五菱形联动目录 studio:227、P08 斜胶囊钓鱼 studio:258、P19 十字泪滴法秤 studio:398，加 B450/C003/B527/B201），内嵌 5 张原生 Excel 图表（DBIR/IBM/CNCERT 2026）、5 张原生法规与口令对比表（120/120 格）、13 处原生预设箭头、P01–P27 纯淡入切换 + P28 三组职场情景点击揭晓随堂测验与 7 族 OFL 嵌字（28/28 零错零警，0 阻断）。
+
+## Exports
+
+- `exports/ppt169_infosec_training_zh_long.pptx`

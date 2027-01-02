@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC', sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#102032"/>
+  <line id="hdr-rule" data-pptx-role="decoration" x1="64" y1="110" x2="1138" y2="110" stroke="#284463" stroke-width="1"/>
+  <line id="bot-rule" data-pptx-role="decoration" x1="64" y1="504" x2="1216" y2="504" stroke="#284463" stroke-width="1"/>
+  <line id="bot-v-rule" data-pptx-role="decoration" x1="616" y1="520" x2="616" y2="668" stroke="#284463" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="64 30 980 72" font-weight="bold">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#58D0EC" letter-spacing="1.4">03 · SAFETY DEEP-DIVE · §5.4.1–§5.4.2 · FIGURE 8</text>
+    <text x="64" y="90" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#F8FAFC">Figure 8 提交陷阱：为何绝不能直接提交旧任期条目</text>
+  </g>
+
+  <g id="page-num" data-pptx-role="page-number" data-pptx-bounds="1050 40 86 32">
+    <text x="1136" y="60" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#94A3B8">09 / 14</text>
+  </g>
+
+  <!-- Morph Partner docked cleanly from P08 -->
+  <g id="morph-shield" data-pptx-bounds="1156 22 58 85">
+    <image href="../images/iso_shield_fit.png" x="1156" y="22" width="58" height="85" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- Stage (a) -->
+  <g id="fig8-stage-a" data-pptx-bounds="64 128 202 356">
+    <text x="64" y="152" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#58D0EC">(a) 初始复制</text>
+    <text x="64" y="178" font-size="16" fill="#CBD5E1">S1(T2) 写 2:T2</text>
+    <text x="64" y="202" font-size="16" fill="#A9BDD4">并部分复制给 S2</text>
+
+    <line x1="64" y1="220" x2="264" y2="220" stroke="#284463" stroke-width="1"/>
+    <!-- S1..S5 mini rows -->
+    <text x="64" y="252" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#F5A623">S1</text>
+    <rect x="98" y="232" width="44" height="30" rx="2" fill="#234568"/><text x="120" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="148" y="232" width="44" height="30" rx="2" fill="#326696"/><text x="170" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+
+    <text x="64" y="294" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S2</text>
+    <rect x="98" y="274" width="44" height="30" rx="2" fill="#234568"/><text x="120" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="148" y="274" width="44" height="30" rx="2" fill="#326696"/><text x="170" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+
+    <text x="64" y="336" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S3</text>
+    <rect x="98" y="316" width="44" height="30" rx="2" fill="#234568"/><text x="120" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="64" y="378" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S4</text>
+    <rect x="98" y="358" width="44" height="30" rx="2" fill="#234568"/><text x="120" y="378" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="64" y="420" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S5</text>
+    <rect x="98" y="400" width="44" height="30" rx="2" fill="#234568"/><text x="120" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="64" y="464" font-size="15" fill="#94A3B8">仅存 2/5 · 未提交</text>
+  </g>
+
+  <g id="arr-a-b" data-pptx-bounds="272 308 26 24">
+    <g id="p-ab" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="272 308 26 24" fill="#3B6B98" stroke="none">
+    <path d="M 272 314 L 286 314 L 286 308 L 298 320 L 286 332 L 286 326 L 272 326 Z"/>
+    </g>
+  </g>
+
+  <!-- Stage (b) -->
+  <g id="fig8-stage-b" data-pptx-bounds="306 128 202 356">
+    <text x="306" y="152" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#58D0EC">(b) S5 当选 T3</text>
+    <text x="306" y="178" font-size="16" fill="#CBD5E1">S1 宕机，S5 凭</text>
+    <text x="306" y="202" font-size="16" fill="#A9BDD4">S3/S4/S5 票写 T3</text>
+
+    <line x1="306" y1="220" x2="506" y2="220" stroke="#284463" stroke-width="1"/>
+    <text x="306" y="252" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#94A3B8">S1</text>
+    <rect x="340" y="232" width="44" height="30" rx="2" fill="#234568"/><text x="362" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="390" y="232" width="44" height="30" rx="2" fill="#326696"/><text x="412" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">2</text>
+
+    <text x="306" y="294" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S2</text>
+    <rect x="340" y="274" width="44" height="30" rx="2" fill="#234568"/><text x="362" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="390" y="274" width="44" height="30" rx="2" fill="#326696"/><text x="412" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">2</text>
+
+    <text x="306" y="336" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S3</text>
+    <rect x="340" y="316" width="44" height="30" rx="2" fill="#234568"/><text x="362" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="306" y="378" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S4</text>
+    <rect x="340" y="358" width="44" height="30" rx="2" fill="#234568"/><text x="362" y="378" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="306" y="420" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#F5A623">S5</text>
+    <rect x="340" y="400" width="44" height="30" rx="2" fill="#234568"/><text x="362" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="390" y="400" width="44" height="30" rx="2" fill="#B45309"/><text x="412" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="306" y="464" font-size="15" fill="#F5A623">S5 独占更高任期 T3</text>
+  </g>
+
+  <g id="arr-b-c" data-pptx-bounds="514 308 26 24">
+    <g id="p-bc" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="514 308 26 24" fill="#3B6B98" stroke="none">
+    <path d="M 514 314 L 528 314 L 528 308 L 540 320 L 528 332 L 528 326 L 514 326 Z"/>
+    </g>
+  </g>
+
+  <!-- Stage (c) -->
+  <g id="fig8-stage-c" data-pptx-bounds="548 128 206 356">
+    <text x="548" y="152" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#F5A623">(c) 陷阱临界点</text>
+    <text x="548" y="178" font-size="16" fill="#CBD5E1">S1 重启当选 T4</text>
+    <text x="548" y="202" font-size="16" fill="#F5A623">复制旧 2:T2 至 S3</text>
+
+    <line x1="548" y1="220" x2="752" y2="220" stroke="#284463" stroke-width="1"/>
+    <text x="548" y="252" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#58D0EC">S1</text>
+    <rect x="582" y="232" width="42" height="30" rx="2" fill="#234568"/><text x="603" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="630" y="232" width="42" height="30" rx="2" fill="#326696"/><text x="651" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+    <rect x="678" y="232" width="42" height="30" rx="2" fill="#1E4B73" stroke="#58D0EC" stroke-width="1.2"/><text x="699" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#58D0EC">4</text>
+
+    <text x="548" y="294" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S2</text>
+    <rect x="582" y="274" width="42" height="30" rx="2" fill="#234568"/><text x="603" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="630" y="274" width="42" height="30" rx="2" fill="#326696"/><text x="651" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+
+    <text x="548" y="336" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S3</text>
+    <rect x="582" y="316" width="42" height="30" rx="2" fill="#234568"/><text x="603" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="630" y="316" width="42" height="30" rx="2" fill="#326696"/><text x="651" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">2</text>
+
+    <text x="548" y="378" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S4</text>
+    <rect x="582" y="358" width="42" height="30" rx="2" fill="#234568"/><text x="603" y="378" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="548" y="420" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#94A3B8">S5</text>
+    <rect x="582" y="400" width="42" height="30" rx="2" fill="#234568"/><text x="603" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="630" y="400" width="42" height="30" rx="2" fill="#B45309"/><text x="651" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="548" y="464" font-size="15" font-weight="bold" fill="#F5A623">2:T2 已 3/5，但不可提交!</text>
+  </g>
+
+  <g id="arr-c-d" data-pptx-bounds="760 308 26 24">
+    <g id="p-cd" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="760 308 26 24" fill="#E05A2B" stroke="none">
+    <path d="M 760 314 L 774 314 L 774 308 L 786 320 L 774 332 L 774 326 L 760 326 Z"/>
+    </g>
+  </g>
+
+  <!-- Stage (d) Danger Path -->
+  <g id="fig8-stage-d" data-pptx-bounds="792 128 202 356">
+    <rect x="792" y="128" width="202" height="356" rx="4" fill="#1C1B24" stroke="#E05A2B" stroke-width="1.8" stroke-dasharray="6 3"/>
+    <text x="806" y="154" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#FB923C">(d) 危险：覆写已提交</text>
+    <text x="806" y="180" font-size="15" fill="#FDE68A">S1 宕机，S5 凭 T3&gt;T2</text>
+    <text x="806" y="204" font-size="15" fill="#FED7AA">胜选并覆写 2:T2！</text>
+
+    <text x="806" y="252" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#94A3B8">S1</text>
+    <rect x="838" y="232" width="42" height="30" rx="2" fill="#234568"/><text x="859" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="886" y="232" width="42" height="30" rx="2" fill="#C2410C"/><text x="907" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="806" y="294" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S2</text>
+    <rect x="838" y="274" width="42" height="30" rx="2" fill="#234568"/><text x="859" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="886" y="274" width="42" height="30" rx="2" fill="#C2410C"/><text x="907" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="806" y="336" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S3</text>
+    <rect x="838" y="316" width="42" height="30" rx="2" fill="#234568"/><text x="859" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="886" y="316" width="42" height="30" rx="2" fill="#C2410C"/><text x="907" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="806" y="378" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S4</text>
+    <rect x="838" y="358" width="42" height="30" rx="2" fill="#234568"/><text x="859" y="378" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="886" y="358" width="42" height="30" rx="2" fill="#C2410C"/><text x="907" y="378" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="806" y="420" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#FB923C">S5</text>
+    <rect x="838" y="400" width="42" height="30" rx="2" fill="#234568"/><text x="859" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="886" y="400" width="42" height="30" rx="2" fill="#C2410C"/><text x="907" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">3</text>
+
+    <text x="806" y="464" font-size="15" font-weight="bold" fill="#FB923C">击穿安全性！</text>
+  </g>
+
+  <!-- Stage (e) Safe Rule -->
+  <g id="fig8-stage-e" data-pptx-bounds="1010 128 206 356">
+    <rect x="1010" y="128" width="206" height="356" rx="4" fill="#13293F" stroke="#58D0EC" stroke-width="1.8"/>
+    <text x="1024" y="154" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#58D0EC">(e) 安全：提交 T4</text>
+    <text x="1024" y="180" font-size="15" fill="#E0F2FE">先复制当前任期 3:T4</text>
+    <text x="1024" y="204" font-size="15" fill="#A9BDD4">过半后连带提交 2:T2</text>
+
+    <text x="1024" y="252" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#58D0EC">S1</text>
+    <rect x="1054" y="232" width="40" height="30" rx="2" fill="#234568"/><text x="1074" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="1099" y="232" width="40" height="30" rx="2" fill="#326696"/><text x="1119" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">2</text>
+    <rect x="1144" y="232" width="44" height="30" rx="2" fill="#0369A1"/><text x="1166" y="252" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+
+    <text x="1024" y="294" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S2</text>
+    <rect x="1054" y="274" width="40" height="30" rx="2" fill="#234568"/><text x="1074" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="1099" y="274" width="40" height="30" rx="2" fill="#326696"/><text x="1119" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">2</text>
+    <rect x="1144" y="274" width="44" height="30" rx="2" fill="#0369A1"/><text x="1166" y="294" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+
+    <text x="1024" y="336" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S3</text>
+    <rect x="1054" y="316" width="40" height="30" rx="2" fill="#234568"/><text x="1074" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="1099" y="316" width="40" height="30" rx="2" fill="#326696"/><text x="1119" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">2</text>
+    <rect x="1144" y="316" width="44" height="30" rx="2" fill="#0369A1"/><text x="1166" y="336" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">4</text>
+
+    <text x="1024" y="378" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A9BDD4">S4</text>
+    <rect x="1054" y="358" width="40" height="30" rx="2" fill="#234568"/><text x="1074" y="378" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+
+    <text x="1024" y="420" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#94A3B8">S5</text>
+    <rect x="1054" y="400" width="40" height="30" rx="2" fill="#234568"/><text x="1074" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#E2E8F0">1</text>
+    <rect x="1099" y="400" width="40" height="30" rx="2" fill="#B45309"/><text x="1119" y="420" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#FFFFFF">3</text>
+
+    <text x="1024" y="464" font-size="15" font-weight="bold" fill="#58D0EC">S5 再无法胜选！</text>
+  </g>
+
+  <!-- Bottom Unboxed Two-Rule Synthesis -->
+  <g id="safety-rules-synthesis" data-pptx-bounds="64 520 1152 150">
+    <text x="64" y="546" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#F5A623">§5.4.1 选举限制（日志新旧判定）</text>
+    <text x="64" y="578" font-size="17" fill="#E2E8F0">候选人末条日志必须至少与投票者一样新：先比较末任期号，
+      <tspan x="64" dy="28">大者更新；末任期相同则日志较长者更新。</tspan>
+      <tspan x="64" dy="28" fill="#A9BDD4">确保新主上任即持全部已提交日志，无需反向补日志。</tspan>
+    </text>
+
+    <text x="644" y="546" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#58D0EC">§5.4.2 当前任期提交铁律</text>
+    <text x="644" y="578" font-size="17" fill="#E2E8F0">仅允许对 log[N].term == currentTerm 的条目按多数派计数提交；
+      <tspan x="644" dy="28">一旦当前任期 T4 提交，旧任期条目借 Log Matching 间接提交，</tspan>
+      <tspan x="644" dy="28" fill="#A9BDD4">且始终保留原始任期号，彻底封堵 Figure 8(d) 覆写路径。</tspan>
+    </text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 684 1152 24">
+    <text x="64" y="700" font-size="12" fill="#94A3B8">Source: Ongaro &amp; Ousterhout, USENIX ATC '14, §5.4.1–§5.4.2, Figure 8 (Committed Entry Overwrite Counterexample).</text>
+  </g>
+</svg>

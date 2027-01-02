@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC', sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#F6F8FB"/>
+  <line id="hdr-rule" data-pptx-role="decoration" x1="64" y1="110" x2="1216" y2="110" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="mid-v-rule" data-pptx-role="decoration" x1="676" y1="128" x2="676" y2="668" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="left-h-rule" data-pptx-role="decoration" x1="64" y1="418" x2="652" y2="418" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="right-h-rule" data-pptx-role="decoration" x1="700" y1="382" x2="1216" y2="382" stroke="#CBD5E1" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="64 30 1040 72" font-weight="bold">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#1E4B73" letter-spacing="1.4">04 · PRODUCTION EXTENSIONS · §6–§8 · FIGURE 10–13</text>
+    <text x="64" y="90" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#142030">成员变更、独立 CoW 快照与线性一致客户端</text>
+  </g>
+
+  <g id="page-num" data-pptx-role="page-number" data-pptx-bounds="1130 40 86 32">
+    <text x="1216" y="60" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#475569">11 / 14</text>
+  </g>
+
+  <!-- Left Upper: §6 Joint Consensus Schematic (Fig. 10-11) -->
+  <g id="joint-consensus" data-pptx-bounds="64 124 590 282">
+    <text x="64" y="146" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">§6 集群成员变更与两阶段共同一致（Fig. 10–11）</text>
+
+    <use data-icon="tabler-outline/alert-triangle" x="64" y="160" width="20" height="20" fill="#B45309"/>
+    <text x="92" y="176" font-size="16" fill="#334155"><tspan font-weight="bold" fill="#B45309">直接切换裂脑（Fig. 10）：</tspan>3→5 节点无法原子同步，
+      <tspan x="92" dy="22">S1+S2（2/3）与 S3–S5（3/5）可在同任期选出双主。</tspan>
+    </text>
+
+    <!-- Phase 1: C_old -->
+    <g id="jc-phase-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="64 214 176 86" data-pptx-av-adj="val 14000" fill="#1E4B73" stroke="none">
+    <path d="M 64 214 L 227.96 214 L 240 257 L 227.96 300 L 64 300 Z"/>
+    </g>
+    <text x="142" y="250" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#FFFFFF">C_old</text>
+    <text x="142" y="276" text-anchor="middle" font-size="14" fill="#E0F2FE">旧配置多数派</text>
+
+    <!-- Phase 2: C_old,new -->
+    <g id="jc-phase-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="246 214 216 86" data-pptx-av-adj="val 12000" fill="#B45309" stroke="none">
+    <path d="M 246 214 L 451.68 214 L 462 257 L 451.68 300 L 246 300 L 256.32 257 Z"/>
+    </g>
+    <text x="356" y="250" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#FFFFFF">C_old,new</text>
+    <text x="356" y="276" text-anchor="middle" font-size="14" fill="#FFFFFF">新旧双重多数派</text>
+
+    <!-- Phase 3: C_new -->
+    <g id="jc-phase-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="468 214 184 86" data-pptx-av-adj="val 14000" fill="#0E1C2C" stroke="none">
+    <path d="M 468 214 L 639.96 214 L 652 257 L 639.96 300 L 468 300 L 480.04 257 Z"/>
+    </g>
+    <text x="562" y="250" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="bold" fill="#58D0EC">C_new</text>
+    <text x="562" y="276" text-anchor="middle" font-size="14" fill="#E2E8F0">新配置无缝接管</text>
+
+    <text x="64" y="336" font-size="17" fill="#142030">配置<tspan font-weight="bold" fill="#163859">入日志即生效</tspan>：过渡期选举与提交须过新旧双多数，
+      <tspan x="64" dy="26" fill="#475569">待 C_old,new 提交后再写 C_new，全程不停服无双主。</tspan>
+    </text>
+  </g>
+
+  <!-- Left Lower: 3 Practical Boundaries (Unboxed) -->
+  <g id="membership-boundaries" data-pptx-bounds="64 432 590 238">
+    <text x="64" y="454" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#1E4B73">三项工程实操边界</text>
+
+    <text x="64" y="486" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#B45309">01</text>
+    <text x="102" y="485" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#142030">Non-Voting 预热：</tspan>新节点先无投票权追平日志，
+      <tspan x="102" dy="24">待追齐后再纳入表决，避免可用性中断。</tspan>
+    </text>
+
+    <text x="64" y="550" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">02</text>
+    <text x="102" y="549" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#142030">原主坚持退位：</tspan>不在 C_new 的原 Leader 坚持复制
+      <tspan x="102" dy="24">直到 C_new 提交后再立即退位下线。</tspan>
+    </text>
+
+    <text x="64" y="614" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#1E4B73">03</text>
+    <text x="102" y="613" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#142030">最小超时屏蔽：</tspan>收现主心跳后最小选举超时内忽略
+      <tspan x="102" dy="24">外部 RequestVote，屏蔽已移除旧节点干扰。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Upper: §7 Independent CoW Snapshot + 3D Snapshot Disk -->
+  <g id="cow-snapshot" data-pptx-bounds="700 124 516 244">
+    <text x="700" y="146" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">§7 各节点独立 CoW 快照（Fig. 12–13）</text>
+    <text x="700" y="182" font-size="17" fill="#334155">达字节阈值后各自独立落盘：
+      <tspan x="700" dy="26">状态机状态 + lastIncludedIdx/Term</tspan>
+      <tspan x="700" dy="26">+ 最新集群成员配置，截断旧日志。</tspan>
+    </text>
+    <text x="700" y="276" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#163859">fork() 写时复制：</tspan>后台异步写盘
+      <tspan x="700" dy="26">不阻塞前台请求；极慢节点触发</tspan>
+      <tspan x="700" dy="26">InstallSnapshot 分块追平并重置计时。</tspan>
+    </text>
+    <image href="../images/iso_snapshot_fit.png" x="1058" y="156" width="154" height="199" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+  <!-- Right Lower: §8 Linearizable Client Semantics (Unboxed) -->
+  <g id="linearizable-client" data-pptx-bounds="700 400 516 270">
+    <text x="700" y="424" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#142030">§8 线性一致客户端三项语义保障</text>
+
+    <text x="700" y="462" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#B45309">01</text>
+    <text x="738" y="461" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#142030">路由与重定向：</tspan>命中 Follower 即返回最近
+      <tspan x="738" dy="24">leaderId，超时无响应则重新探测集群。</tspan>
+    </text>
+
+    <text x="700" y="530" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">02</text>
+    <text x="738" y="529" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#142030">幂等防双写：</tspan>指令带唯一序列号，状态机
+      <tspan x="738" dy="24">记最近已执行序号，重试直返缓存响应。</tspan>
+    </text>
+
+    <text x="700" y="598" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#1E4B73">03</text>
+    <text x="738" y="597" font-size="17" fill="#334155"><tspan font-weight="bold" fill="#142030">无日志线性读：</tspan>任期初提交空 no-op 锚定
+      <tspan x="738" dy="24">commitIndex，读前多数派心跳确权。</tspan>
+    </text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 684 1152 24">
+    <text x="64" y="700" font-size="12" fill="#475569">Source: Ongaro &amp; Ousterhout, USENIX ATC '14, §6–§8, Figures 10–13 (Joint Consensus, Snapshotting &amp; Client Interaction).</text>
+  </g>
+</svg>

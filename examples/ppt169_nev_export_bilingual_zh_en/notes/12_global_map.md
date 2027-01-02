@@ -1,3 +1,0 @@
-这张采用Natural Earth中性海岸线生成的罗宾森投影示意图，将乘联分会口径下的前三大出口目的国与四大海外本地化生产基地放在同一全球视野中。橙色空心环标注了2025年整车出口前三大市场：墨西哥、俄罗斯与阿联酋。青色实心圆点与虚线航路则勾勒出四大重点建厂节点：东南亚的泰国罗勇府、拉美的巴西卡马萨里、以及欧洲的匈牙利塞格德与西班牙巴塞罗那。需要说明的是，该底图仅作地理方位与航路示意，并非政区标准图。
-
-This schematic Robinson-projection basemap plots both demand hubs and localization sites on one canvas. Orange rings mark CPCA's top three total-vehicle export destinations—Mexico, Russia, and the UAE—while teal pins trace four flagship manufacturing plants linked from China: Rayong in Thailand, Camaçari in Brazil, Szeged in Hungary, and Barcelona in Spain. The coastline map serves purely as a schematic spatial reference rather than a political boundary map.

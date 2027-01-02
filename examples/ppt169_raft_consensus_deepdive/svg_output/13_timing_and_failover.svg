@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC', sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#F6F8FB"/>
+  <line id="hdr-rule" data-pptx-role="decoration" x1="64" y1="110" x2="1216" y2="110" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="rail-v-rule" data-pptx-role="decoration" x1="836" y1="128" x2="836" y2="668" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="formula-h-rule" data-pptx-role="decoration" x1="64" y1="242" x2="812" y2="242" stroke="#CBD5E1" stroke-width="1"/>
+
+  <g id="header" data-pptx-bounds="64 30 1040 72" font-weight="bold">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#1E4B73" letter-spacing="1.4">04 · TIMING &amp; AVAILABILITY · §5.6 &amp; §9.3 · FIGURE 16</text>
+    <text x="64" y="90" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#142030">可用性时序不等式与 5 节点故障恢复实证</text>
+  </g>
+
+  <g id="page-num" data-pptx-role="page-number" data-pptx-bounds="1130 40 86 32">
+    <text x="1216" y="60" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#475569">13 / 14</text>
+  </g>
+
+  <!-- Top-Left: Native OMML Block Formula (§5.6 Broadcast Timing Inequality) -->
+  <g id="formula-label" data-pptx-bounds="64 122 748 26">
+    <text x="64" y="142" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#1E4B73">§5.6 可用性三级量级不等式（原生 OMML · 安全性零时钟依赖）</text>
+  </g>
+
+  <g id="p13-timing-inequality" data-pptx-replace-with="formula"
+     data-pptx-x="64" data-pptx-y="150" data-pptx-width="748" data-pptx-height="52"
+     data-pptx-bounds="64 150 748 52">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\text{broadcastTime} \\ll \\text{electionTimeout} \\ll \\text{MTBF}",
+       "display":"block","font_size":28,"color":"#163859","align":"left"}
+    ]]></metadata>
+    <text x="64" y="186" font-family="'Noto Sans SC'" font-size="28" font-weight="bold" fill="#163859">broadcastTime ≪ electionTimeout ≪ MTBF</text>
+  </g>
+
+  <g id="formula-scales" data-pptx-bounds="64 206 748 28">
+    <text x="64" y="226" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#475569">典型量级：0.5–20 ms（广播 RPC）   ·   10–500 ms（选举超时）   ·   数月以上（服务器 MTBF）</text>
+  </g>
+
+  <!-- Bottom-Left: Native Excel Chart #2 (USENIX ATC '14 Fig. 16 Bottom CDF) -->
+  <g id="chart-title-2" data-pptx-bounds="64 252 748 26">
+    <text x="64" y="272" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">Figure 16（下）4 组超时配置宕机无主耗时 CDF（累计完成率 %）</text>
+  </g>
+
+  <g id="p13-failover-cdf" data-pptx-bounds="64 284 748 384" font-size="14" fill="#142030" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" font-family="'Inter', 'Noto Sans SC'" data-pptx-fallback-sha256="81d7ae033e32dbf3108ee13a7ecc850e613fb9e52b36dececb49210b2481f4e8"><metadata type="application/json">{"x":64,"y":284,"width":748,"height":384,"style":{"colors":["#64748B","#3B82B6","#163859","#B45309"],"font_family":"'Inter', 'Noto Sans SC'","axis_font_size":14,"axis_title_font_size":14,"legend_font_size":14,"grid_color":"#CBD5E1"},"categories":["0ms","50ms","100ms","150ms","200ms","250ms","300ms","350ms"],"show_legend":true,"legend_position":"top","axis_titles":{"value":"累计完成率（%）"},"plot_area":{"x":145.33,"y":351.2,"width":652.67,"height":285.3},"axes":{"category":{"label_position":"low","color":"#142030"},"value":{"minimum":0.0,"maximum":125.0,"major_unit":25.0,"number_format":"0\"%\"","label_position":"low","major_gridlines":true,"color":"#475569","cross_between":"between"}},"type":"line","series":[{"name":"12–24 ms (均35)","values":[0,82,97,99,100,100,100,100],"line_width":3},{"name":"50–100 ms (P50 67)","values":[0,14,94,98,100,100,100,100],"line_width":3},{"name":"100–200 ms (P50 120)","values":[0,0,22,74,96,100,100,100],"line_width":3},{"name":"150–300 ms 推荐","values":[0,0,0,28,68,89,97,100],"line_width":3}],"line_style":"lineMarker","marker_size":8,"name":"p13-failover-cdf"}</metadata><g id="p13-failover-cdf-chartArea"><!-- chart-plot-area: object=p13-failover-cdf x=145.33 y=351.2 width=652.67 height=285.3 --><g id="p13-failover-cdf-legend"><rect x="98.66" y="289.88" width="11.2" height="9.24" fill="#64748B" /><text x="116.16" y="298">12–24 ms (均35)</text><rect x="257.56" y="289.88" width="11.2" height="9.24" fill="#3B82B6" /><text x="275.06" y="298">50–100 ms (P50 67)</text><rect x="439.87" y="289.88" width="11.2" height="9.24" fill="#163859" /><text x="457.37" y="298">100–200 ms (P50 120)</text><rect x="638.94" y="289.88" width="11.2" height="9.24" fill="#B45309" /><text x="656.44" y="298">150–300 ms 推荐</text></g><g id="p13-failover-cdf-value-axis"><text x="64" y="325.3" fill="#5B6A7F" font-weight="bold">累计完成率（%）</text><text x="136.23" y="640" text-anchor="end" fill="#475569">0%</text><line x1="145.33" x2="798" y1="636.5" y2="636.5" stroke="#475569" stroke-width="1.35" /><text x="136.23" y="582.94" text-anchor="end" fill="#475569">25%</text><text x="136.23" y="525.88" text-anchor="end" fill="#475569">50%</text><text x="136.23" y="468.82" text-anchor="end" fill="#475569">75%</text><text x="136.23" y="411.76" text-anchor="end" fill="#475569">100%</text><text x="136.23" y="354.7" text-anchor="end" fill="#475569">125%</text></g><g id="p13-failover-cdf-grid" stroke="#CBD5E1"><line x1="145.33" x2="798" y1="579.44" y2="579.44" /><line x1="145.33" x2="798" y1="522.38" y2="522.38" /><line x1="145.33" x2="798" y1="465.32" y2="465.32" /><line x1="145.33" x2="798" y1="408.26" y2="408.26" /><line x1="145.33" x2="798" y1="351.2" y2="351.2" /></g><g id="p13-failover-cdf-categories" text-anchor="middle"><text x="186.12" y="658.9">0ms</text><text x="267.71" y="658.9">50ms</text><text x="349.29" y="658.9">100ms</text><text x="430.87" y="658.9">150ms</text><text x="512.46" y="658.9">200ms</text><text x="594.04" y="658.9">250ms</text><text x="675.62" y="658.9">300ms</text><text x="757.21" y="658.9">350ms</text></g><g id="p13-failover-cdf-lines"><path d="M 186.12 636.5 L 267.71 449.34 L 349.29 415.11 L 430.87 410.54 L 512.46 408.26 L 594.04 408.26 L 675.62 408.26 L 757.21 408.26" stroke="#64748B" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="186.12" cy="636.5" r="4" fill="#64748B" /><circle cx="267.71" cy="449.34" r="4" fill="#64748B" /><circle cx="349.29" cy="415.11" r="4" fill="#64748B" /><circle cx="430.87" cy="410.54" r="4" fill="#64748B" /><circle cx="512.46" cy="408.26" r="4" fill="#64748B" /><circle cx="594.04" cy="408.26" r="4" fill="#64748B" /><circle cx="675.62" cy="408.26" r="4" fill="#64748B" /><circle cx="757.21" cy="408.26" r="4" fill="#64748B" /><path d="M 186.12 636.5 L 267.71 604.55 L 349.29 421.95 L 430.87 412.82 L 512.46 408.26 L 594.04 408.26 L 675.62 408.26 L 757.21 408.26" stroke="#3B82B6" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="186.12" cy="636.5" r="4" fill="#3B82B6" /><circle cx="267.71" cy="604.55" r="4" fill="#3B82B6" /><circle cx="349.29" cy="421.95" r="4" fill="#3B82B6" /><circle cx="430.87" cy="412.82" r="4" fill="#3B82B6" /><circle cx="512.46" cy="408.26" r="4" fill="#3B82B6" /><circle cx="594.04" cy="408.26" r="4" fill="#3B82B6" /><circle cx="675.62" cy="408.26" r="4" fill="#3B82B6" /><circle cx="757.21" cy="408.26" r="4" fill="#3B82B6" /><path d="M 186.12 636.5 L 267.71 636.5 L 349.29 586.29 L 430.87 467.6 L 512.46 417.39 L 594.04 408.26 L 675.62 408.26 L 757.21 408.26" stroke="#163859" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="186.12" cy="636.5" r="4" fill="#163859" /><circle cx="267.71" cy="636.5" r="4" fill="#163859" /><circle cx="349.29" cy="586.29" r="4" fill="#163859" /><circle cx="430.87" cy="467.6" r="4" fill="#163859" /><circle cx="512.46" cy="417.39" r="4" fill="#163859" /><circle cx="594.04" cy="408.26" r="4" fill="#163859" /><circle cx="675.62" cy="408.26" r="4" fill="#163859" /><circle cx="757.21" cy="408.26" r="4" fill="#163859" /><path d="M 186.12 636.5 L 267.71 636.5 L 349.29 636.5 L 430.87 572.59 L 512.46 481.3 L 594.04 433.37 L 675.62 415.11 L 757.21 408.26" stroke="#B45309" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="186.12" cy="636.5" r="4" fill="#B45309" /><circle cx="267.71" cy="636.5" r="4" fill="#B45309" /><circle cx="349.29" cy="636.5" r="4" fill="#B45309" /><circle cx="430.87" cy="572.59" r="4" fill="#B45309" /><circle cx="512.46" cy="481.3" r="4" fill="#B45309" /><circle cx="594.04" cy="433.37" r="4" fill="#B45309" /><circle cx="675.62" cy="415.11" r="4" fill="#B45309" /><circle cx="757.21" cy="408.26" r="4" fill="#B45309" /></g><g id="p13-failover-cdf-annotations"><line x1="145.33" x2="798" y1="522.38" y2="522.38" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 4" /><text x="794" y="516.64" text-anchor="end" fill="#475569" font-size="11.48" font-weight="bold">P50</text><circle cx="512.46" cy="481.3" r="4.2" fill="#B45309" stroke="#F6F8FB" stroke-width="1.5" /><text x="538.46" y="508.17" fill="#B45309" font-size="11.48" font-weight="bold">推荐配置 200ms 达 68%</text><line x1="512.46" y1="481.3" x2="534.46" y2="505.3" stroke="#B45309" stroke-width="1.4" /></g></g></g>
+
+  <!-- Right 35%: Fig. 16 Top Randomization Live-Lock Elimination -->
+  <g id="livelock-rail" data-pptx-bounds="860 124 356 544">
+    <text x="860" y="146" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">Figure 16（上）随机化消活锁</text>
+    <text x="860" y="172" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#475569">5 节点集群 · broadcastTime ≈ 15 ms</text>
+
+    <line x1="860" y1="192" x2="1216" y2="192" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="860" y="218" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#B45309">150–150 ms（0 ms 随机化）</text>
+    <text x="860" y="264" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="bold" fill="#C2410C">&gt; 10,000 ms</text>
+    <text x="860" y="294" font-size="17" fill="#334155">100 次试验持续反复选票瓜分。</text>
+
+    <line x1="860" y1="316" x2="1216" y2="316" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="860" y="342" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#B45309">150–155 ms（仅 +5 ms 抖动）</text>
+    <text x="860" y="388" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="bold" fill="#B45309">287 ms <tspan font-size="18">（35× 提速）</tspan></text>
+    <text x="860" y="418" font-size="17" fill="#334155">极小抖动即中位骤降并击碎活锁。</text>
+
+    <line x1="860" y1="440" x2="1216" y2="440" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="860" y="466" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#163859">150–200 ms（+50 ms 抖动）</text>
+    <text x="860" y="512" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="bold" fill="#163859">513 ms <tspan font-size="18" font-weight="normal">最坏值</tspan></text>
+    <text x="860" y="542" font-size="17" fill="#334155">1,000 次连续试验最坏仅半秒恢复。</text>
+
+    <line x1="860" y1="566" x2="1216" y2="566" stroke="#163859" stroke-width="1.5"/>
+    <text x="860" y="596" font-size="17" fill="#142030"><tspan font-weight="bold" fill="#B45309">生产建议：</tspan>150–300 ms（P50 171ms）
+      <tspan x="860" dy="26" fill="#475569">避开 12–24 ms 逼近广播延迟引发</tspan>
+      <tspan x="860" dy="26" fill="#475569">的无谓频繁主切，平衡稳健与时延。</tspan>
+    </text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 684 1152 24">
+    <text x="64" y="700" font-size="12" fill="#475569">Source: Ongaro &amp; Ousterhout, USENIX ATC '14, §5.6 &amp; §9.3, Figure 16 (Leader Election Failover Timing &amp; CDF).</text>
+  </g>
+</svg>

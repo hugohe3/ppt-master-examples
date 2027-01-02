@@ -1,50 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="cover" font-family="Inter, Noto Sans SC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN"
+     data-pptx-page-role="cover" data-pptx-studies="C099"
+     font-family="'Inter', 'Noto Sans SC'">
   <defs>
-    <clipPath id="emblem-clip-p01">
-      <circle cx="118" cy="96" r="38"/>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="65%" stop-color="#F2F6FB"/>
+      <stop offset="100%" stop-color="#E6EFF8"/>
+    </linearGradient>
+    <linearGradient id="peak-back" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C4E86"/>
+      <stop offset="100%" stop-color="#073359"/>
+    </linearGradient>
+    <linearGradient id="peak-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E629C"/>
+      <stop offset="100%" stop-color="#0D4B80"/>
+    </linearGradient>
+    <linearGradient id="peak-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A7CB2"/>
+      <stop offset="100%" stop-color="#1F5F96"/>
+    </linearGradient>
+    <clipPath id="emblem-clip">
+      <rect x="64" y="54" width="66" height="66" rx="10" ry="10"/>
     </clipPath>
-    <linearGradient id="cover-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#083B66"/>
-      <stop offset="56%" stop-color="#0C4E86"/>
-      <stop offset="100%" stop-color="#11668B"/>
-    </linearGradient>
-    <linearGradient id="cover-accent-bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#169270"/>
-      <stop offset="100%" stop-color="#4FA8C8"/>
-    </linearGradient>
+    <filter id="soft-lift" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#073359" flood-opacity="0.12"/>
+    </filter>
   </defs>
 
-  <rect id="p01-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#cover-grad)"/>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#bg-grad)"/>
 
-  <g id="p01-contours" data-pptx-role="decoration" data-pptx-bounds="620 0 660 720">
-    <path d="M 740 0 C 780 140 940 210 1060 150 C 1150 105 1220 130 1280 180" fill="none" stroke="#4FA8C8" stroke-width="1.4" stroke-opacity="0.34"/>
-    <path d="M 690 0 C 745 180 935 265 1090 190 C 1170 152 1235 185 1280 235" fill="none" stroke="#4FA8C8" stroke-width="1.3" stroke-opacity="0.28"/>
-    <path d="M 640 0 C 710 220 930 320 1120 232 C 1190 200 1245 240 1280 295" fill="none" stroke="#4FA8C8" stroke-width="1.2" stroke-opacity="0.22"/>
-    <path d="M 820 720 C 890 560 1020 460 1180 420 C 1225 408 1255 390 1280 370" fill="none" stroke="#3BB28D" stroke-width="1.4" stroke-opacity="0.34"/>
-    <path d="M 885 720 C 950 585 1065 500 1210 465 C 1240 458 1264 446 1280 434" fill="none" stroke="#3BB28D" stroke-width="1.3" stroke-opacity="0.26"/>
-    <path d="M 950 720 C 1015 612 1110 542 1245 512 C 1262 508 1272 502 1280 496" fill="none" stroke="#3BB28D" stroke-width="1.2" stroke-opacity="0.20"/>
-    <line x1="1196" y1="56" x2="1196" y2="664" stroke="#8CE3C8" stroke-width="1" stroke-opacity="0.32"/>
-    <line x1="80" y1="168" x2="1196" y2="168" stroke="#8CE3C8" stroke-width="1" stroke-opacity="0.32"/>
-    <line x1="80" y1="540" x2="1196" y2="540" stroke="#8CE3C8" stroke-width="1" stroke-opacity="0.32"/>
+  <!-- Adopted study C099 (triple-peak-silhouettes): architectural geological landform planes -->
+  <path id="c099-ridge-echo" data-pptx-role="decoration"
+        d="M 1063.96 154.0 L 1280 431.0 M 738.56 356.0 L 948.0 624.0"
+        fill="none" stroke="#C8D8E8" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path id="c099-peak-3" data-pptx-role="decoration"
+        d="M 1063.96 181.44 L 1280 458.38 L 1280 720 L 643.84 720 Z"
+        fill="url(#peak-back)"/>
+  <path id="c099-peak-2" data-pptx-role="decoration"
+        d="M 738.56 383.04 L 1000.96 720 L 476.16 720 Z"
+        fill="url(#peak-mid)" stroke="#F7F9FC" stroke-width="2.5"/>
+  <path id="c099-peak-1" data-pptx-role="decoration"
+        d="M 530.56 518.40 L 687.36 720 L 373.76 720 Z"
+        fill="url(#peak-front)" stroke="#F7F9FC" stroke-width="2.5"/>
+  <line id="top-edge-rule" data-pptx-role="decoration" x1="0" y1="6" x2="1280" y2="6" stroke="#0C4E86" stroke-width="12"/>
+  <line id="seal-datum" data-pptx-role="decoration" x1="64" y1="156" x2="1216" y2="156" stroke="#D2DFEC" stroke-width="1"/>
+
+  <g id="agency-header" data-pptx-bounds="64 52 560 72">
+    <rect x="62" y="52" width="70" height="70" rx="11" ry="11" fill="#FFFFFF" stroke="#C8D5E3" stroke-width="1.5" filter="url(#soft-lift)"/>
+    <image href="../images/1.jpeg" x="64" y="54" width="66" height="66" preserveAspectRatio="xMidYMid meet" clip-path="url(#emblem-clip)"/>
+    <text x="150" y="83" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="23" font-weight="bold" fill="#073359">吉林省自然资源厅</text>
+    <text x="150" y="109" font-size="17" font-weight="normal" fill="#4A5A70">Department of Natural Resources of Jilin Province</text>
   </g>
 
-  <rect id="p01-emerald-spine" data-pptx-role="decoration" x="0" y="0" width="14" height="720" fill="#169270"/>
-  <rect id="p01-title-rail" data-pptx-role="decoration" x="80" y="232" width="6" height="194" fill="#169270"/>
-
-  <g id="p01-agency-header" data-pptx-bounds="76 54 700 86">
-    <circle cx="118" cy="96" r="41" fill="#FFFFFF" fill-opacity="0.18" stroke="#8CE3C8" stroke-width="1.6"/>
-    <image href="../images/1.jpeg" x="80" y="58" width="76" height="76" preserveAspectRatio="xMidYMid slice" clip-path="url(#emblem-clip-p01)"/>
-    <text x="178" y="90" font-family="Source Serif 4, Noto Serif SC" font-size="28" font-weight="bold" fill="#FFFFFF" letter-spacing="2">吉林省自然资源厅</text>
-    <text x="178" y="124" font-family="Source Serif 4, Noto Serif SC" font-size="18.5" fill="#B7E4D8" letter-spacing="0.3">Department of Natural Resources of Jilin Province</text>
+  <g id="cover-title" data-pptx-bounds="64 218 712 246">
+    <rect x="64" y="222" width="64" height="5" fill="#B84A24"/>
+    <text x="64" y="298" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="48" font-weight="bold" fill="#073359">吉林省地质灾害治理工程<tspan x="64" dy="66">项目管理办法</tspan></text>
+    <line x1="64" y1="392" x2="260" y2="392" stroke="#C8D5E3" stroke-width="1.5"/>
+    <text x="64" y="446" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="32" font-weight="bold" fill="#B84A24" letter-spacing="4">政策解读</text>
   </g>
 
-  <g id="p01-title-block" data-pptx-bounds="110 226 1080 232">
-    <text x="116" y="298" font-family="Playfair Display, Noto Serif SC" font-size="52" font-weight="bold" fill="#FFFFFF" letter-spacing="2"><tspan x="116" dy="0">吉林省地质灾害治理工程项目管理办法</tspan><tspan x="116" dy="96" font-family="Source Serif 4, Noto Serif SC" font-size="40" fill="#8CE3C8" letter-spacing="6">政策解读</tspan></text>
-    <rect x="116" y="434" width="140" height="4.5" fill="#169270"/>
-    <rect x="264" y="435" width="400" height="1.5" fill="url(#cover-accent-bar)" fill-opacity="0.8"/>
-  </g>
-
-  <g id="p01-provenance" data-pptx-bounds="80 564 520 104">
-    <text x="80" y="604" font-family="Source Serif 4, Noto Serif SC" font-size="24" font-weight="bold" fill="#FFFFFF" letter-spacing="3"><tspan x="80" dy="0">吉林省自然资源厅</tspan><tspan x="80" dy="38" font-size="20" font-weight="normal" fill="#B7E4D8" letter-spacing="2">2024年3月</tspan></text>
+  <g id="cover-meta" data-pptx-bounds="64 568 320 92">
+    <line x1="64" y1="572" x2="280" y2="572" stroke="#0C4E86" stroke-width="2"/>
+    <text x="64" y="612" font-size="22" font-weight="bold" fill="#1A2433">吉林省自然资源厅</text>
+    <text x="64" y="646" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="20" font-weight="normal" fill="#4A5A70">2024年3月</text>
   </g>
 </svg>

@@ -3,93 +3,162 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4
+      "duration": 0.45
     },
     "animation": {
-      "effect": "none"
+      "effect": "entrance_fade",
+      "trigger": "with-previous",
+      "duration": 0.45
     }
   },
   "slides": {
-    "06_leader_election": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.75
-      },
-      "morph": {
-        "from": "05_fsm_and_terms",
-        "pairs": {
-          "term-state-hud": {
-            "from": "term-state-hud",
-            "to": "term-state-hud"
-          }
-        }
-      },
+    "01_cover": {
+      "transition": { "effect": "none" },
       "groups": {
-        "rpc-request-vote": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "left"
-          },
-          "trigger": "after-previous",
-          "delay": 0.25,
-          "duration": 0.6,
-          "order": 1
-        },
-        "quorum-confirm": {
-          "effect": "entrance_fade",
-          "trigger": "after-previous",
-          "delay": 0.2,
-          "duration": 0.45,
-          "order": 2
-        }
+        "cover-kicker": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "cover-title": { "effect": "entrance_rise_up", "order": 2, "delay": 0.1, "duration": 0.55 },
+        "cover-capsules": { "effect": "entrance_fade", "order": 3, "delay": 0.2, "duration": 0.65 },
+        "cover-subtitle": { "effect": "entrance_fade", "order": 4, "delay": 0.35, "duration": 0.45 },
+        "cover-metrics": { "effect": "entrance_fade", "order": 5, "delay": 0.5, "duration": 0.45 },
+        "cover-meta": { "effect": "entrance_fade", "order": 6, "delay": 0.6, "duration": 0.4 }
+      }
+    },
+    "02_toc_roadmap": {
+      "groups": {
+        "toc-arch-photo": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "toc-arch-caption": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "header": { "effect": "entrance_fade", "order": 3, "delay": 0.1, "duration": 0.4 },
+        "toc-act-1": { "effect": "entrance_fade", "order": 4, "delay": 0.25, "duration": 0.4 },
+        "toc-act-2": { "effect": "entrance_fade", "order": 5, "delay": 0.4, "duration": 0.4 },
+        "toc-act-3": { "effect": "entrance_fade", "order": 6, "delay": 0.55, "duration": 0.4 },
+        "toc-act-4": { "effect": "entrance_fade", "order": 7, "delay": 0.7, "duration": 0.4 }
+      }
+    },
+    "03_rsm_and_paxos": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "rsm-client": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "rsm-arrow-1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.3, "duration": 0.35 },
+        "rsm-consensus-log": { "effect": "entrance_fade", "order": 4, "delay": 0.4, "duration": 0.45 },
+        "rsm-arrow-2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "delay": 0.55, "duration": 0.35 },
+        "rsm-statemachine": { "effect": "entrance_fade", "order": 6, "delay": 0.65, "duration": 0.4 },
+        "rsm-cluster-3d": { "effect": "entrance_rise_up", "order": 7, "delay": 0.75, "duration": 0.5 },
+        "consensus-props": { "effect": "entrance_fade", "order": 8, "delay": 0.95, "duration": 0.45 },
+        "paxos-dilemma": { "effect": "entrance_fade", "order": 9, "delay": 1.15, "duration": 0.45 }
+      }
+    },
+    "04_decomposition_and_rpc": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "design-philosophy": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.45 },
+        "msg-surface-kpi": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.45 },
+        "table-heading": { "effect": "entrance_fade", "order": 4, "delay": 0.45, "duration": 0.35 },
+        "p04-rpc-contract": { "effect": "entrance_fade", "order": 5, "delay": 0.55, "duration": 0.5 },
+        "term-iron-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "delay": 0.85, "duration": 0.45 }
+      }
+    },
+    "05_act2_core_mechanism_divider": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.55 },
+      "groups": {
+        "section-kicker": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "hero-logstack-3d": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.6 },
+        "stack-coord": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.4 },
+        "act2-chapters": { "effect": "entrance_fade", "order": 4, "delay": 0.45, "duration": 0.45 }
+      }
+    },
+    "06_fsm_and_election": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "fsm-diagram": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.45 },
+        "term-clock": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.4, "duration": 0.5 },
+        "election-race": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.65, "duration": 0.55 },
+        "election-rationale": { "effect": "entrance_fade", "order": 5, "delay": 0.95, "duration": 0.45 }
       }
     },
     "07_log_replication": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": {
-          "morph_by": "object"
-        },
-        "duration": 0.75
-      },
-      "morph": {
-        "from": "06_leader_election",
-        "pairs": {
-          "term-state-hud": {
-            "from": "term-state-hud",
-            "to": "term-state-hud"
-          }
-        }
-      },
       "groups": {
-        "conflict-tail-truncate": {
-          "effect": "exit_fade",
-          "trigger": "after-previous",
-          "delay": 1.1,
-          "duration": 0.65,
-          "order": 1
-        }
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "fig6-log-matrix": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.55 },
+        "log-matching-proof": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.45 },
+        "fig7-conflict-repair": { "effect": "entrance_fade", "order": 4, "delay": 0.75, "duration": 0.45 }
       }
     },
-    "09_safety_invariants": {
+    "08_act3_safety_divider": {
+      "transition": { "effect": "push", "effect_options": { "direction": "left" }, "duration": 0.55 },
       "groups": {
-        "ans-q1": {
-          "effect": "entrance_fade",
-          "trigger": "on-click",
-          "trigger_shape": "btn-q1",
-          "duration": 0.4,
-          "order": 1
-        },
-        "ans-q2": {
-          "effect": "entrance_fade",
-          "trigger": "on-click",
-          "trigger_shape": "btn-q2",
-          "duration": 0.4,
-          "order": 2
+        "section-kicker": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "morph-shield": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.6 },
+        "shield-coord": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.4 },
+        "act3-chapters": { "effect": "entrance_fade", "order": 4, "delay": 0.45, "duration": 0.45 }
+      }
+    },
+    "09_fig8_commit_trap": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
+      "morph": {
+        "from": "08_act3_safety_divider",
+        "pairs": {
+          "safety-shield": { "from": "morph-shield", "to": "morph-shield" }
         }
+      },
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "fig8-stage-a": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.4 },
+        "arr-a-b": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.35, "duration": 0.25 },
+        "fig8-stage-b": { "effect": "entrance_fade", "order": 4, "delay": 0.45, "duration": 0.4 },
+        "arr-b-c": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "delay": 0.6, "duration": 0.25 },
+        "fig8-stage-c": { "effect": "entrance_fade", "order": 6, "delay": 0.7, "duration": 0.4 },
+        "arr-c-d": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 7, "delay": 0.85, "duration": 0.25 },
+        "fig8-stage-d": { "effect": "entrance_fade", "order": 8, "delay": 0.95, "duration": 0.45 },
+        "fig8-stage-e": { "effect": "entrance_rise_up", "order": 9, "delay": 1.2, "duration": 0.5 },
+        "safety-rules-synthesis": { "effect": "entrance_fade", "order": 10, "delay": 1.45, "duration": 0.45 }
+      }
+    },
+    "10_safety_invariants": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "p10-safety-invariants": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.5 },
+        "proof-q1": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.45 },
+        "proof-q2": { "effect": "entrance_fade", "order": 4, "delay": 0.75, "duration": 0.45 }
+      }
+    },
+    "11_membership_and_snapshot": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "joint-consensus": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.15, "duration": 0.5 },
+        "membership-boundaries": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.45 },
+        "cow-snapshot": { "effect": "entrance_rise_up", "order": 4, "delay": 0.65, "duration": 0.5 },
+        "linearizable-client": { "effect": "entrance_fade", "order": 5, "delay": 0.9, "duration": 0.45 }
+      }
+    },
+    "12_empirical_teaching": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "chart-title-1": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.35 },
+        "p12-teaching-survey": { "effect": "entrance_fade", "order": 3, "delay": 0.25, "duration": 0.5 },
+        "chart-1-takeaway": { "effect": "entrance_fade", "order": 4, "delay": 0.5, "duration": 0.4 },
+        "teaching-kpis": { "effect": "entrance_fade", "order": 5, "delay": 0.65, "duration": 0.45 }
+      }
+    },
+    "13_timing_and_failover": {
+      "groups": {
+        "header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.35 },
+        "formula-label": { "effect": "entrance_fade", "order": 2, "delay": 0.1, "duration": 0.3 },
+        "p13-timing-inequality": { "effect": "entrance_fade", "order": 3, "delay": 0.2, "duration": 0.45 },
+        "formula-scales": { "effect": "entrance_fade", "order": 4, "delay": 0.35, "duration": 0.35 },
+        "chart-title-2": { "effect": "entrance_fade", "order": 5, "delay": 0.45, "duration": 0.35 },
+        "p13-failover-cdf": { "effect": "entrance_fade", "order": 6, "delay": 0.55, "duration": 0.5 },
+        "livelock-rail": { "effect": "entrance_fade", "order": 7, "delay": 0.8, "duration": 0.45 }
+      }
+    },
+    "14_ending_synthesis": {
+      "transition": { "effect": "fade", "duration": 0.55 },
+      "groups": {
+        "ending-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "ending-monoliths": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.6 },
+        "ending-metrics": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.45 },
+        "related-work": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45 },
+        "closing-quote": { "effect": "entrance_rise_up", "order": 5, "delay": 0.75, "duration": 0.5 },
+        "return-toc": { "effect": "entrance_fade", "order": 6, "delay": 0.95, "duration": 0.4 }
       }
     }
   }

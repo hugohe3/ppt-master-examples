@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC', sans-serif">
+  <rect id="bg" x="0" y="0" width="1280" height="720" fill="#F6F8FB" />
+  <line id="hdr-rule" data-pptx-role="decoration" x1="64" y1="110" x2="1216" y2="110" stroke="#CBD5E1" stroke-width="1" />
+  <line id="mid-h-rule" data-pptx-role="decoration" x1="64" y1="436" x2="1216" y2="436" stroke="#CBD5E1" stroke-width="1" />
+  <line id="bot-v-rule" data-pptx-role="decoration" x1="640" y1="454" x2="640" y2="668" stroke="#CBD5E1" stroke-width="1" />
+
+  <g id="header" data-pptx-bounds="64 30 1040 72" font-weight="bold">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#1E4B73" letter-spacing="1.4">03 · SAFETY DEEP-DIVE · §5.4.3 · FIGURE 3 &amp; FIGURE 9</text>
+    <text x="64" y="90" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#142030">五大全局安全不变量与反证法核查</text>
+  </g>
+
+  <g id="page-num" data-pptx-role="page-number" data-pptx-bounds="1130 40 86 32">
+    <text x="1216" y="60" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="bold" fill="#475569">10 / 14</text>
+  </g>
+
+  
+  <g id="p10-safety-invariants" data-pptx-bounds="64 124 1152 296" font-size="14" fill="#142030" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" font-family="'Inter', 'Noto Sans SC'" data-pptx-fallback-sha256="3d34eebd4e026a29c54cfaa2cc468c2cd74e466355ea8dc324cbf265ea9ea42c"><metadata type="application/json">{"x":64,"y":124,"width":1152,"height":296,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[236.5033,419.6026,411.9735,83.9205],"row_heights":[46.0667,46.0667,46.0667,46.0667,65.6667,46.0667],"style":{"font_family":"'Inter', 'Noto Sans SC'","font_size":14,"band_row":false,"padding":{"top":5.6,"bottom":5.6,"left":11.2,"right":11.2}},"defaults":{"cell":{"fill":"#FFFFFF","color":"#142030","bold":false,"align":"l","borders":{"bottom":{"style":"solid","color":"#CBD5E1","width":1},"top":{"style":"solid","color":"#CBD5E1","width":1}}}},"cell_styles":{"cell-1":{"fill":"#F1F3F5","bold":true,"borders":{"bottom":{"style":"solid","color":"#163859","width":1.6}}},"cell-2":{"borders":{"bottom":{"style":"solid","color":"#CBD5E1","width":1},"top":{"style":"solid","color":"#163859","width":1.6}}}},"columns":[{"text":"安全不变量（Figure 3）","cell_style":"cell-1"},{"text":"论文精确定义","cell_style":"cell-1"},{"text":"核心保障机制","cell_style":"cell-1"},{"text":"章节","cell_style":"cell-1"}],"rows":[[{"text":"Election Safety","cell_style":"cell-2"},{"text":"任意给定任期内，至多只能选出一位 Leader","cell_style":"cell-2"},{"text":"每节点每任期至多投 1 票 + 任意两多数派必交集","cell_style":"cell-2"},{"text":"§5.2","cell_style":"cell-2"}],[{"text":"Leader Append-Only","fill":"#F6F6F7"},{"text":"Leader 绝不删除或覆写自身日志，只追加新条目","fill":"#F6F6F7"},{"text":"强领导者单向数据流 + 仅截断 Follower 冲突尾部","fill":"#F6F6F7"},{"text":"§5.3","fill":"#F6F6F7"}],[{"text":"Log Matching"},{"text":"两日志同索引同任期必存同指令且所有前缀一致"},{"text":"AppendEntries 前驱 (prevLogIndex/Term) 归纳校验"},{"text":"§5.3"}],[{"text":"Leader Completeness","fill":"#F6F6F7"},{"text":"某任期已提交条目必存于所有更高任期 Leader 日志中","fill":"#F6F6F7"},{"text":"投票新旧限制（§5.4.1）+ 仅计数提交当前任期（§5.4.2）","fill":"#F6F6F7"},{"text":"§5.4","fill":"#F6F6F7"}],[{"text":"State Machine Safety"},{"text":"任一节点应用某索引条目后，他机绝不同索引应用他值"},{"text":"Leader Completeness + 严格按日志索引顺序应用"},{"text":"§5.4.3"}]],"name":"p10-safety-invariants"}</metadata><rect x="64" y="124" width="1152" height="46.07" fill="#F1F3F5" /><rect x="64" y="170.07" width="1152" height="46.07" fill="#FFFFFF" /><rect x="64" y="216.13" width="1152" height="46.07" fill="#F6F6F7" /><rect x="64" y="262.2" width="1152" height="46.07" fill="#FFFFFF" /><rect x="64" y="308.27" width="1152" height="65.67" fill="#F6F6F7" /><rect x="64" y="373.93" width="1152" height="46.07" fill="#FFFFFF" /><line stroke="#163859" x1="64" x2="1216" y1="170.07" y2="170.07" stroke-width="1.6" /><line stroke="#CBD5E1" x1="64" x2="1216" y1="216.13" y2="216.13" /><line stroke="#CBD5E1" x1="64" x2="1216" y1="262.2" y2="262.2" /><line stroke="#CBD5E1" x1="64" x2="1216" y1="308.27" y2="308.27" /><line stroke="#CBD5E1" x1="64" x2="1216" y1="373.93" y2="373.93" /><line stroke="#CBD5E1" x1="64" x2="1216" y1="420" y2="420" /><text x="75.2" font-weight="bold" y="151.65">安全不变量（Figure 3）</text><text x="311.7" font-weight="bold" y="151.65">论文精确定义</text><text x="731.31" font-weight="bold" y="151.65">核心保障机制</text><text x="1143.28" font-weight="bold" y="151.65">章节</text><text x="75.2" y="197.72">Election Safety</text><text x="311.7" y="197.72">任意给定任期内，至多只能选出一位 Leader</text><text x="731.31" y="197.72">每节点每任期至多投 1 票 + 任意两多数派必交集</text><text x="1143.28" y="197.72">§5.2</text><text x="75.2" y="243.79">Leader Append-Only</text><text x="311.7" y="243.79">Leader 绝不删除或覆写自身日志，只追加新条目</text><text x="731.31" y="243.79">强领导者单向数据流 + 仅截断 Follower 冲突尾部</text><text x="1143.28" y="243.79">§5.3</text><text x="75.2" y="289.85">Log Matching</text><text x="311.7" y="289.85">两日志同索引同任期必存同指令且所有前缀一致</text><text x="731.31" y="289.85">AppendEntries 前驱 (prevLogIndex/Term) 归纳校验</text><text x="1143.28" y="289.85">§5.3</text><text x="75.2" y="345.72">Leader Completeness</text><text x="311.7" y="345.72">某任期已提交条目必存于所有更高任期 Leader 日志中</text><text x="731.31" y="335.92">投票新旧限制（§5.4.1）+ 仅计数提交当前任期</text><text x="731.31" y="355.52">（§5.4.2）</text><text x="1143.28" y="345.72">§5.4</text><text x="75.2" y="401.59">State Machine Safety</text><text x="311.7" y="401.59">任一节点应用某索引条目后，他机绝不同索引应用他值</text><text x="731.31" y="401.59">Leader Completeness + 严格按日志索引顺序应用</text><text x="1143.28" y="401.59">§5.4.3</text></g>
+
+  
+  <g id="proof-q1" data-pptx-bounds="64 452 554 218">
+    <text x="64" y="476" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#B45309">Q1 · 多数派交集反证 Leader Completeness（Fig. 9）</text>
+
+    
+    <rect x="64" y="492" width="166" height="32" rx="3" fill="#163859" />
+    <text x="147" y="513" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">T提交 <tspan font-family="'Noto Sans SC'">∩</tspan> U投票 ≥ S3</text>
+    <text x="242" y="514" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#B45309">→</text>
+    <rect x="256" y="492" width="146" height="32" rx="3" fill="#1E4B73" />
+    <text x="329" y="513" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">U 日志 ≥ S3</text>
+    <text x="414" y="514" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#B45309">→</text>
+    <rect x="428" y="492" width="184" height="32" rx="3" fill="#B45309" />
+    <text x="520" y="513" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#FFFFFF">Log Matching 矛盾!</text>
+
+    <text font-size="17" fill="#334155" x="64" y="556">反设最小更高任期 U 不含任期 T 已提交条目：公共投票者 S3
+      </text><text font-size="17" fill="#334155" x="64" y="583"><tspan>必先收条目再授票给 U，故 U 日志至少一样新（同末任期更长</tspan>
+      </text><text font-size="17" fill="#334155" x="64" y="610"><tspan>或更高末任期由其创建主含条目），由 Log Matching 导出矛盾。</tspan>
+    </text></g>
+
+  
+  <g id="proof-q2" data-pptx-bounds="664 452 552 218">
+    <text x="664" y="476" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#163859">Q2 · 为何 Leader 绝不覆写自身日志仍能收敛</text>
+
+    <text font-size="17" fill="#334155" x="664" y="516">选举限制与约 400 行 TLA+ 形式化证明确保新主上任即
+      </text><text font-size="17" fill="#334155" x="664" y="543"><tspan>持有全部已提交条目，绝不存在必须撤销的已提交冲突。</tspan>
+    </text><line x1="664" y1="564" x2="1216" y2="564" stroke="#CBD5E1" stroke-width="1" />
+    <text x="664" y="608" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="40" font-weight="bold" fill="#163859">400</text>
+    <text x="748" y="596" font-family="'Inter', 'Noto Sans SC Medium'" font-size="16" fill="#142030">行 TLA+ 形式化安全证明（§9.2）</text>
+    <text x="748" y="622" font-size="16" fill="#475569">一切未提交分歧仅留在 Follower 端单向截断覆写</text>
+  </g>
+
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 684 1152 24">
+    <text x="64" y="700" font-size="12" fill="#475569">Source: Ongaro &amp; Ousterhout, USENIX ATC '14, §5.4.3, §9.2, Figures 3 &amp; 9 (Safety Invariants &amp; TLA+ Proof).</text>
+  </g>
+</svg>
