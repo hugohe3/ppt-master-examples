@@ -1,14 +1,9 @@
-# ppt169_ds_09_sleep_courseware
+# 睡眠、昼夜节律与高效学习 · 神经科学课件 (`ppt169_ds_09_sleep_courseware`)
 
-DeepSeek-Flash Showcase #09 · 16 slides · 16:9
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 睡眠科学与昼夜节律 15 页高校科普课件（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，仅 32.44 积分、较旧版省 36%）。采纳 studio:115 S 曲线构图且 box_stripes=0，配 4 张原生可编辑 Excel 图表、1 张原生生理对照表与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 28m21s · 50.50 Qoder credits
+## Exports
 
-A twilight B450 starry-bedroom cover and C014/B450/B506 spreads frame a 16-slide sleep neuroscience lecture with 5-cycle hypnogram, caffeine decay curve, 1 native 48h retention chart, and 1 native myth-busting table.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_09_sleep_courseware.pptx) includes 1 editable Excel chart(s) and 1 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_09_sleep_courseware.pptx`

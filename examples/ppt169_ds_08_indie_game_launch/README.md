@@ -1,14 +1,9 @@
-# ppt169_ds_08_indie_game_launch
+# 星港纪事 · 独立像素游戏全球发行路演 (`ppt169_ds_08_indie_game_launch`)
 
-DeepSeek-Flash Showcase #08 · 14 slides · 16:9
+- **Slides**: 14 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 独立像素冒险游戏《星港纪事》14 页全球发售路演（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，51.55 积分）。全程统一星夜深蓝像素冒险视觉（RGB3=0%），配 5 张原生可编辑 Excel 图表（转化漏斗/对标散点/词频条图/预算分布/平台环形图）、像素场景插画与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 18m46s · 37.99 Qoder credits
+## Exports
 
-Zero-steering prompt builds a full-bleed pixel-art harbor cover and airship finale across 14 pitch slides packed with 6 native Excel charts (funnel, benchmark scatter, budget stack, platform share, and review tags).
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_08_indie_game_launch.pptx) includes 6 editable Excel chart(s) and 0 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_08_indie_game_launch.pptx`

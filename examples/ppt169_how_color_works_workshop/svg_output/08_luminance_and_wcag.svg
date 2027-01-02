@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F7F5"/>
+
+  <g id="p08-header" data-pptx-bounds="64 28 1030 92">
+    <text x="64" y="44" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#C2410C" letter-spacing="1.4">ACT 02 · ACCESSIBILITY MATHEMATICS</text>
+    <text x="64" y="90" font-family="'Source Serif 4', serif" font-size="34" font-weight="bold" fill="#18181B">Relative Luminance &amp; WCAG 2.1 Contrast Thresholds</text>
+    <line x1="64" y1="110" x2="1216" y2="110" stroke="#D4D4D8" stroke-width="1"/>
+  </g>
+
+  <a href="#slide-2">
+    <g id="p08-back-link" data-pptx-bounds="1116 28 100 28">
+      <rect x="1116" y="28" width="100" height="28" fill="#F7F7F5" fill-opacity="0.01"/>
+      <text x="1216" y="46" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#52525B">← MAP</text>
+    </g>
+  </a>
+
+  <!-- Left Formula Heading + Channel Weight Breakdown -->
+  <g id="p08-lum-label" data-pptx-bounds="64 124 610 34">
+    <text x="64" y="148" font-size="19" font-weight="bold" fill="#18181B">1. Relative Luminance (Linearized sRGB)</text>
+  </g>
+
+  <!-- Native Editable Office Math (OMML) Block Formula #1 -->
+  <g id="p08-lum-formula" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="162" data-pptx-width="610" data-pptx-height="60" data-pptx-bounds="64 162 610 60">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"L = 0.2126 R + 0.7152 G + 0.0722 B","display":"block","font_size":28,"color":"#1E3A8A","align":"left"}
+    ]]></metadata>
+    <text x="64" y="202" font-family="'Source Serif 4', serif" font-size="28" font-weight="bold" fill="#1E3A8A">L = 0.2126R + 0.7152G + 0.0722B</text>
+  </g>
+
+  <g id="p08-channel-weights" data-pptx-bounds="64 232 610 116">
+    <!-- Exact proportional luminance contribution bar (width=600) -->
+    <rect x="64" y="236" width="128" height="28" fill="#C2410C"/>
+    <rect x="194" y="236" width="428" height="28" fill="#15803D"/>
+    <rect x="624" y="236" width="44" height="28" fill="#1D4ED8"/>
+    <text x="128" y="256" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">21.3% R</text>
+    <text x="408" y="256" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#FFFFFF">71.5% Green dominates brightness</text>
+    <text x="646" y="256" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="bold" fill="#FFFFFF">7%</text>
+    <text x="64" y="294" font-size="18" fill="#3F3F46">Channels are gamma-linearized first; green carries 10×<tspan x="64" dy="24">more luminance weight than blue.</tspan></text>
+  </g>
+
+  <line id="p08-top-rule" data-pptx-role="decoration" x1="700" y1="128" x2="700" y2="344" stroke="#D4D4D8" stroke-width="1"/>
+
+  <!-- Right Formula Heading + Precision Rules -->
+  <g id="p08-cr-label" data-pptx-bounds="726 124 490 34">
+    <text x="726" y="148" font-size="19" font-weight="bold" fill="#18181B">2. WCAG Contrast Ratio (Zero Hue Term)</text>
+  </g>
+
+  <!-- Native Editable Office Math (OMML) Block Formula #2 -->
+  <g id="p08-cr-formula" data-pptx-replace-with="formula" data-pptx-x="726" data-pptx-y="158" data-pptx-width="490" data-pptx-height="96" data-pptx-bounds="726 158 490 96">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"CR = \\frac{L_1 + 0.05}{L_2 + 0.05}","display":"block","font_size":30,"color":"#18181B","align":"left"}
+    ]]></metadata>
+    <text x="726" y="216" font-family="'Source Serif 4', serif" font-size="28" font-weight="bold" fill="#18181B">CR =</text>
+    <text x="886" y="192" text-anchor="middle" font-family="'Source Serif 4', serif" font-size="24" font-weight="bold" fill="#18181B">L₁ + 0.05</text>
+    <line x1="812" y1="204" x2="960" y2="204" stroke="#18181B" stroke-width="2"/>
+    <text x="886" y="234" text-anchor="middle" font-family="'Source Serif 4', serif" font-size="24" font-weight="bold" fill="#18181B">L₂ + 0.05</text>
+  </g>
+
+  <g id="p08-cr-notes" data-pptx-bounds="726 264 490 84">
+    <text x="726" y="288" font-size="18" fill="#3F3F46">Spans <tspan font-weight="bold" fill="#18181B">1:1</tspan> (identical) to <tspan font-weight="bold" fill="#18181B">21:1</tspan> (black on white).<tspan x="726" dy="26">Never round up: <tspan font-weight="bold" fill="#C2410C">4.499:1 fails</tspan> a 4.5:1 AA bar.</tspan></text>
+  </g>
+
+  <!-- Native Editable Record Table #2: WCAG 2.1 Thresholds -->
+  <g id="p08-wcag-table" data-pptx-bounds="64 366 1152 298" font-size="16" fill="#18181B" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" font-family="Inter" data-pptx-fallback-sha256="ced1faf242315a8556fc198da5ca089f129b03f219f0c451ef4ba4f81bad231e"><metadata type="application/json">{"x":64,"y":366,"width":1152,"height":298,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[161.28,103.68,230.4,172.8,483.84],"row_heights":[49.6667,49.6667,49.6667,49.6667,49.6667,49.6667],"style":{"font_family":"Inter","font_size":16,"band_row":false,"padding":{"top":6.4,"bottom":6.4,"left":12.8,"right":12.8}},"defaults":{"cell":{"fill":"#E6E6E2","color":"#18181B","bold":false,"align":"l","borders":{"bottom":{"style":"solid","color":"#D4D4D8","width":1},"top":{"style":"solid","color":"#D4D4D8","width":1}}}},"cell_styles":{"cell-1":{"fill":"#E2E4E4","bold":true,"borders":{"bottom":{"style":"solid","color":"#1E3A8A","width":1.6}}},"cell-2":{"fill":"#D4D7DE","color":"#1E3A8A","bold":true,"borders":{"bottom":{"style":"solid","color":"#D4D4D8","width":1},"top":{"style":"solid","color":"#1E3A8A","width":1.6}}}},"columns":[{"text":"Criterion","cell_style":"cell-1"},{"text":"Level","cell_style":"cell-1"},{"text":"Target Element","cell_style":"cell-1"},{"text":"Min. Ratio","cell_style":"cell-1"},{"text":"Scope &amp; Size Threshold","cell_style":"cell-1"}],"rows":[[{"text":"SC 1.4.3","cell_style":"cell-2"},{"text":"AA","cell_style":"cell-2"},{"text":"Normal text","cell_style":"cell-2"},{"text":"≥ 4.5 : 1","cell_style":"cell-2"},{"text":"Body text below 18 pt regular or 14 pt bold","cell_style":"cell-2"}],[{"text":"SC 1.4.3"},{"text":"AA"},{"text":"Large text"},{"text":"≥ 3.0 : 1"},{"text":"≥ 18 pt (~24 px) regular or ≥ 14 pt (~18.5 px) bold"}],[{"text":"SC 1.4.6","fill":"#EFEFEA"},{"text":"AAA","fill":"#EFEFEA"},{"text":"Normal text","fill":"#EFEFEA"},{"text":"≥ 7.0 : 1","fill":"#EFEFEA"},{"text":"Enhanced contrast target for dense reading copy","fill":"#EFEFEA"}],[{"text":"SC 1.4.6"},{"text":"AAA"},{"text":"Large text"},{"text":"≥ 4.5 : 1"},{"text":"Enhanced contrast target for display headlines"}],[{"text":"SC 1.4.11","fill":"#EFEFEA"},{"text":"AA","fill":"#EFEFEA"},{"text":"UI &amp; graphics","fill":"#EFEFEA"},{"text":"≥ 3.0 : 1","fill":"#EFEFEA"},{"text":"Icons, chart lines, and form borders vs. adjacent","fill":"#EFEFEA"}]],"name":"p08-wcag-table"}</metadata><rect x="64" y="366" width="1152" height="49.67" fill="#E2E4E4" /><rect x="64" y="415.67" width="1152" height="49.67" fill="#D4D7DE" /><rect x="64" y="465.33" width="1152" height="49.67" fill="#E6E6E2" /><rect x="64" y="515" width="1152" height="49.67" fill="#EFEFEA" /><rect x="64" y="564.67" width="1152" height="49.67" fill="#E6E6E2" /><rect x="64" y="614.33" width="1152" height="49.67" fill="#EFEFEA" /><line stroke="#1E3A8A" x1="64" x2="1216" y1="415.67" y2="415.67" stroke-width="1.6" /><line stroke="#D4D4D8" x1="64" x2="1216" y1="465.33" y2="465.33" /><line stroke="#D4D4D8" x1="64" x2="1216" y1="515" y2="515" /><line stroke="#D4D4D8" x1="64" x2="1216" y1="564.67" y2="564.67" /><line stroke="#D4D4D8" x1="64" x2="1216" y1="614.33" y2="614.33" /><line stroke="#D4D4D8" x1="64" x2="1216" y1="664" y2="664" /><text x="76.8" font-weight="bold" y="396.11">Criterion</text><text x="238.08" font-weight="bold" y="396.11">Level</text><text x="341.76" font-weight="bold" y="396.11">Target Element</text><text x="572.16" font-weight="bold" y="396.11">Min. Ratio</text><text x="744.96" font-weight="bold" y="396.11">Scope &amp; Size Threshold</text><text x="76.8" fill="#1E3A8A" font-weight="bold" y="445.78">SC 1.4.3</text><text x="238.08" fill="#1E3A8A" font-weight="bold" y="445.78">AA</text><text x="341.76" fill="#1E3A8A" font-weight="bold" y="445.78">Normal text</text><text x="572.16" fill="#1E3A8A" font-weight="bold" y="445.78">≥ 4.5 : 1</text><text x="744.96" fill="#1E3A8A" font-weight="bold" y="445.78">Body text below 18 pt regular or 14 pt bold</text><text x="76.8" y="495.45">SC 1.4.3</text><text x="238.08" y="495.45">AA</text><text x="341.76" y="495.45">Large text</text><text x="572.16" y="495.45">≥ 3.0 : 1</text><text x="744.96" y="495.45">≥ 18 pt (~24 px) regular or ≥ 14 pt (~18.5 px) bold</text><text x="76.8" y="545.11">SC 1.4.6</text><text x="238.08" y="545.11">AAA</text><text x="341.76" y="545.11">Normal text</text><text x="572.16" y="545.11">≥ 7.0 : 1</text><text x="744.96" y="545.11">Enhanced contrast target for dense reading copy</text><text x="76.8" y="594.78">SC 1.4.6</text><text x="238.08" y="594.78">AAA</text><text x="341.76" y="594.78">Large text</text><text x="572.16" y="594.78">≥ 4.5 : 1</text><text x="744.96" y="594.78">Enhanced contrast target for display headlines</text><text x="76.8" y="644.45">SC 1.4.11</text><text x="238.08" y="644.45">AA</text><text x="341.76" y="644.45">UI &amp; graphics</text><text x="572.16" y="644.45">≥ 3.0 : 1</text><text x="744.96" y="644.45">Icons, chart lines, and form borders vs. adjacent</text></g>
+
+  <g id="p08-footer" data-pptx-role="footer" data-pptx-bounds="64 684 1060 24">
+    <text x="64" y="700" font-size="12" fill="#71717A">Sources: W3C WCAG 2.1 — Relative Luminance; Understanding SC 1.4.3, SC 1.4.6 &amp; SC 1.4.11.</text>
+  </g>
+  <g id="p08-page-num" data-pptx-role="page-number" data-pptx-bounds="1140 684 76 24">
+    <text x="1216" y="700" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#71717A">08 / 14</text>
+  </g>
+</svg>

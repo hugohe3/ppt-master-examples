@@ -1,6 +1,6 @@
 # Model Benchmarks（多模型评测对比）
 
-[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **73 套、978 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题 **11 个活跃模型**（共 **190 页**，含在 **PPT Master v8.4.1** 下生成的 Gemini 4 Neon、Claude Opus 5.5、GPT-6.3-Astra 与 Gemini 4 Helium，及 12 月 27 日在 **v8.3.0** 下重跑的 7 个模型），均使用同一句零引导极简提示词。
+[在线画廊](https://hugohe3.github.io/ppt-master-examples/)共 **85 套、1,174 页**。[多模型评测](https://hugohe3.github.io/ppt-master-examples/?filter=benchmark)收录普利兹克建筑美学同题 **11 个活跃模型**（共 **190 页**，含 2027 年 1 月 2 日在 **PPT Master v8.6.0+** 下重跑的 Gemini 4 Neon、Gemini 4 Helium 与 GPT-6.3-Astra，v8.4.1 下的 Claude Opus 5.5，及 12 月 27 日在 **v8.3.0** 下重跑的 7 个模型），均使用同一句零引导极简提示词。
 
 ## 基准题与统一提示词（`pritzker_2026`）
 
@@ -17,14 +17,14 @@
 
 ## 有运行记录的 11 套活跃作品
 
-11 个活跃模型均在默认 Quick Mode 下使用同一句零引导极简提示词自主跑完并一次通过交付校验：2026 年 12 月 30–31 日在 **PPT Master v8.4.1**（`d30c0e26`）下新增 **Claude Opus 5.5 (High)** 并更新 **Gemini 4 Neon (XHigh)**、**GPT-6.3-Astra (max)** 与 **Gemini 4 Helium (XHigh)**；其余 7 个模型保留 12 月 27 日的 **v8.3.0**（`abdb748e`）基线。
+11 个活跃模型均在默认 Quick Mode 下使用同一句零引导极简提示词自主跑完并一次通过交付校验：2027 年 1 月 2 日在 **PPT Master v8.6.0+**（`2930d1c2`）下全新重跑更新 **Gemini 4 Neon (XHigh)**、**Gemini 4 Helium (XHigh)** 与 **GPT-6.3-Astra (max)**；**Claude Opus 5.5 (High)** 保留 v8.4.1 实测记录，其余 7 个模型保留 12 月 27 日的 **v8.3.0**（`abdb748e`）基线。
 
 | 模型（档位） | 运行时 | 版本 | 模式 | 页数 | 用时 | 积分 | 原生图表 | 原生表格 | 非矩形形状 | Morph 页 | 媒体图 |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Gemini 4 Neon (XHigh)](./ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.4.1 | Quick | 17 | 21m03s | — | 1 | 1 | 21 | 2 | 33 |
+| [Gemini 4 Neon (XHigh)](./ppt169_pritzker_2026_gemini4_neon/) | Antigravity | v8.6.0+ | Quick | 17 | 19m07s | — | 1 | 1 | 44 | 2 | 40 |
 | [Claude Opus 5.5 (High)](./ppt169_pritzker_2026_claude_opus55/) | Antigravity CLI | v8.4.1 | Quick | 16 | 30m01s | — | 1 | 1 | 28 | 2 | 29 |
-| [GPT-6.3-Astra (max)](./ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | v8.4.1 | Quick | 16 | 18m50s | — | 0 | 1 | 19 | 3 | 25 |
-| [Gemini 4 Helium (XHigh)](./ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.4.1 | Quick | 17 | 9m47s\* | — | 2 | 1 | 5 | 2 | 36 |
+| [GPT-6.3-Astra (max)](./ppt169_pritzker_2026_gpt63_astra/) | Codex CLI | v8.6.0+ | Quick | 16 | 16m12s | — | 0 | 1 | 8 | 1 | 24 |
+| [Gemini 4 Helium (XHigh)](./ppt169_pritzker_2026_gemini4_helium/) | Antigravity | v8.6.0+ | Quick | 17 | 11m11s | — | 1 | 1 | 41 | 3 | 47 |
 | [Kimi-K3.1-Pro](./ppt169_pritzker_2026_kimi_k31_pro/) | Qoder CLI | v8.3.0 | Quick | 15 | 16m52s | — | 0 | 0 | 0 | 0 | 21 |
 | [Claude Sonnet 5.5 (High)](./ppt169_pritzker_2026_claude_sonnet55/) | Antigravity CLI | v8.3.0 | Quick | 22 | 17m54s | — | 0 | 0 | 15 | 0 | 48 |
 | [GLM-5.4](./ppt169_pritzker_2026_glm54/) | Qoder CLI | v8.3.0 | Quick | 15 | 33m07s | — | 0 | 0 | 82 | 0 | 18 |
@@ -33,9 +33,9 @@
 | [Kimi-K3.2-Flash](./ppt169_pritzker_2026_kimi_k32_flash/) | Qoder CLI | v8.3.0 | Quick | 15 | 18m05s | — | 0 | 1 | 17 | 0 | 36 |
 | [DeepSeek-Flash](./ppt169_pritzker_2026_deepseek_flash/) | Qoder CLI | v8.3.0 | Quick | 21 | 23m56s | — | 0 | 0 | 12 | 0 | 26 |
 
-\*`Gemini 4 Helium (XHigh)` 用时为完成环境依赖安装与代理确认后的活跃生成时长（含等待用户确认的总耗时为 `29m00s`），全程无内容、配色或版式干预。积分列仅在运行时提供独立积分回执时填写，其余标「—」（12 月 27 日批次 Qoder CLI 未开 `-o stream-json`，未采集到独立积分回执）。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计，形状按非矩形预设形状统计，Morph 按转场页数统计，媒体图按 PPTX 中嵌入的图片文件计数。
+说明：`GPT-6.3-Astra (max)`（`v8.6.0+`）模型原稿采用高饱和荧光酸绿强调色 `#DFFE55`，经审稿确认后仅将该单一强调色值微调为建筑洞石金 `#E5CFA0`，其余 16 页版式、7 组构图研究（含 4 组 `studio:*`）、文案与表格均 100% 保持模型原稿。积分列仅在运行时提供独立积分回执时填写，其余标「—」（12 月 27 日批次 Qoder CLI 未开 `-o stream-json`，未采集到独立积分回执）。图表按嵌入 Excel 工作簿的原生图表统计，表格按 PowerPoint 原生表格统计，形状按非矩形预设形状统计，Morph 按转场页数统计，媒体图按 PPTX 中嵌入的图片文件计数。
 
-入库时对图片与 PPTX 媒体执行无损结构的有损体积压缩（长边 ≤1600px、JPEG Q82），同步 `svg_output/` 相对路径并生成自包含 `svg_final/`，经 `pptx_delivery_check.py` 逐套验证 0 阻断；所有正文、版式、动画与讲稿保持模型原稿。**字体优化说明（v8.6.0）**：全部 11 套评测作品后续统一针对字体进行了专项升级（将旧系统字体映射至 PPT Master v8.6.0 精选 OFL-1.1 开源字库并内嵌 EOT v2.1 真子集，同时生成字体还原 WebP 预览图），未改动原模型的文案、版式构图、配图、原生图表/表格或评测统计数据。
+入库时对图片与 PPTX 媒体执行无损结构的有损体积压缩（长边 ≤1600px、JPEG Q82），同步 `svg_output/` 相对路径并生成自包含 `svg_final/`，经 `pptx_delivery_check.py` 逐套验证 0 阻断；所有正文、版式、动画与讲稿保持模型原稿。**字体说明（v8.6.0+）**：3 套 `v8.6.0+` 重跑作品原生内置 OFL-1.1 开源字库与 EOT v2.1 真子集嵌入；其余 8 套早期作品已统一完成字体专项升级，未改动原模型的文案、版式构图、配图、原生图表/表格或评测统计数据。
 
 ## 评测项目轻量化入库规范
 

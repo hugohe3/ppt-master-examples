@@ -1,22 +1,9 @@
-# ppt169_tokaido_shinkansen_60_ja
+# 東海道新幹線 60年 (`ppt169_tokaido_shinkansen_60_ja`)
 
-- Canvas format: `ppt169` (1280×720)
-- Regenerated: 2026-12-25 (PPT Master `v8.1.0`, Guided Mode, Antigravity)
-- Source: JR Central official fact sheets (2026), news releases (2012, 2017, 2024), N700S vehicle documentation, and the Japan Society of Mechanical Engineers journal (2017) compiled in `sources/tokaido_shinkansen_60_research.md` + `.facts.json`. Every metric carries its source and year; analytical framings are marked 整理
-- Style: Showa commemorative-poster look — warm Washi paper (`#F5EFE2`), Shinkansen indigo (`#1F3A6B`), vermilion sun accent (`#C94A29` / `#A8381B`), ochre gold (`#C89B3C`), framed poster borders, and a deep-indigo closing monument (`P15`)
-- Language: Japanese throughout (`ja-JP`, `Times New Roman, Yu Mincho` headings + `Segoe UI, Yu Gothic` body)
-- Pages (15): arched Showa cover poster, 5-chapter interactive TOC, 4-pillar overview, 1964 opening morning, Tokyo–Osaka travel-time line chart, 7-generation rolling-stock table (`0系 → N700S`), 3-phase technical breakthroughs, Nozomi hourly frequency column chart, fiscal-year passenger-km area chart, 86% vs 14% air-share donut & `1/8` energy / `1/12` CO₂ boolean badges, full-bleed duotone dusk-rails safety divider, 3-tier TERRAS earthquake early-warning architecture, seismic protection & renewal, Chuo Shinkansen 500 km/h circular dawn illustration, and commemorative closing
-- Native objects: 4 native charts with embedded Excel workbooks (line, column, area, donut), 1 native rolling-stock comparison table, 31 native preset shapes + 6 bound connectors + 2 boolean subtractions, 8 external primary-source URLs + 5 internal `#slide-N` jumps (69 `hlinkClick` bindings), 20 synced `tabler-outline` vector icons (35 placements), and 4 reused Showa illustrations; `exports/` carries both the regular DrawingML build and `_native_charts_tables.pptx`
-- Motion & notes: 9 deterministic adjacent-page Morph transitions (7 paired `!!` anchors) + restrained entrances (`animations.json`), and Japanese speaker notes across all 15 slides (`notes/`)
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 《東海道新幹線 60年の軌跡》日语纪念专刊（15 页日语 ja-JP，PPT Master v8.6.0+ Quick Mode + 彩色分角色 Studio 构图召回重制，Gemini 4 Neon XHigh）。全稿 15 页严格据 JR 東海 / 日本機械学会誌一次数据，采纳 8 组雕塑构图（含 5 组 studio:*：P01 富士山黎明六连上升拱窗封面 studio:126、P02 六时代斜切爬升可点击目录 studio:183、P08 透视收束双翼东京站 studio:265、P11 四柱阶梯高架安全扉页 studio:380、P15 磁悬浮对向斜角双胶囊收尾 studio:258，加 B506/C030/C022），配 5 张原生 Excel 图表（49/49）、2 张原生表（44/44）、geo_map.py 本州双轨走廊地图、跨页 Morph、15 页日语讲稿与 4 族 OFL 日语子集嵌入（仅 222 KB，0 缺字 / 0 阻断 / 0 警告）。
 
-## Directories
+## Exports
 
-- `design_spec.md`, `spec_lock.md`, `svg_output/`, `svg_final/`, `icons/`, `images/`, `notes/`, `sources/`, `analysis/`, `animations.json`, `exports/`
-
-## Regenerate the PPTX
-
-```bash
-python3 skills/ppt-master/scripts/svg_quality_checker.py <this_dir> --canonical-authoring --stage final --receipt json
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir>
-python3 skills/ppt-master/scripts/svg_to_pptx.py <this_dir> --native-charts-and-tables
-```
+- `exports/ppt169_tokaido_shinkansen_60_ja.pptx`

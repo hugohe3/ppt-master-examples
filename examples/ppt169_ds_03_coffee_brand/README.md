@@ -1,14 +1,9 @@
-# ppt169_ds_03_coffee_brand
+# 山谷烘焙 · 2026 新品与全渠道策略 (`ppt169_ds_03_coffee_brand`)
 
-DeepSeek-Flash Showcase #03 · 14 slides · 16:9
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 精品咖啡品牌 15 页品牌策展与单店模型手册（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，仅 36.97 积分、较旧版省 45%）。实现 RGB3=0%、dL<8=0%、box_stripes=0，采纳 studio:115 与 B201 构图，配 1 张原生单店经济表、克制烘焙暖褐/深绿双色体系与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 25m13s · 67.34 Qoder credits
+## Exports
 
-Warm editorial paper paired with a B450 curved-edge cover, C014/B506/studio:380 chapter spreads, and a C063 triple-slanted finale presents a 14-slide coffee brand launch with 1 native funnel chart and 2 native financial tables.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_03_coffee_brand.pptx) includes 1 editable Excel chart(s) and 2 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_03_coffee_brand.pptx`

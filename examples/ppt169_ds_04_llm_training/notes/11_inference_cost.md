@@ -1,1 +1,0 @@
-再看线上高并发推理服务的四项核心成本结构，合计 100%。Decode 自回归逐字生成占 46%，受限于显存带宽，是最大的一块，也是 FP8 量化加投机采样的最大降本区。Prefill 提示词首字计算占 28%，通过 Prefix Caching 可以压降 60% 以上。KV Cache 显存占用与换入换出占 18%，是 MLA 和 GQA 这类压缩架构的关键战场。剩下 8% 是沙箱工具调用与网络调度开销。一句话总结降本抓手：Prefix Caching 压 Prefill，FP8 量化和投机采样压 Decode，MLA 与 GQA 压 KV Cache。

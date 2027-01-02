@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": {
+      "effect": "fade",
+      "duration": 0.45
+    },
+    "animation": {
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous"
+    }
+  },
+  "slides": {
+    "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.5 },
+      "groups": {
+        "cover-display-numerals": { "effect": "entrance_fade", "order": 1, "duration": 0.55, "delay": 0.0, "trigger": "with-previous" },
+        "cover-hero-whale": { "effect": "entrance_rise_up", "order": 2, "duration": 0.75, "delay": 0.25, "trigger": "with-previous" },
+        "cover-title-block": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.45, "trigger": "with-previous" },
+        "cover-colophon": { "effect": "entrance_fade", "order": 4, "duration": 0.45, "delay": 0.6, "trigger": "with-previous" }
+      }
+    },
+    "02_vertical_scale": {
+      "groups": {
+        "p02-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p02-metrics-strip": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.2, "trigger": "with-previous" },
+        "p02-bathymetry-diagram": { "effect": "entrance_fade", "order": 3, "duration": 0.6, "delay": 0.4, "trigger": "with-previous" }
+      }
+    },
+    "03_five_zones_matrix": {
+      "groups": {
+        "p03-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p03-zones-matrix": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" },
+        "depth-gauge-marker": { "effect": "entrance_fade", "order": 3, "duration": 0.35, "delay": 0.35, "trigger": "with-previous" }
+      }
+    },
+    "04_threshold_200m": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "03_five_zones_matrix",
+        "pairs": {
+          "bathymetric-depth-marker": {
+            "from": "depth-gauge-marker",
+            "to": "depth-gauge-marker"
+          }
+        }
+      },
+      "groups": {
+        "p04-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p04-display-200m": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.15, "trigger": "with-previous" },
+        "p04-hero-manta": { "effect": "entrance_rise_up", "order": 3, "duration": 0.75, "delay": 0.3, "trigger": "with-previous" },
+        "p04-insights-row": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.55, "trigger": "with-previous" }
+      }
+    },
+    "05_light_attenuation": {
+      "groups": {
+        "p05-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p05-formula-label": { "effect": "entrance_fade", "order": 2, "duration": 0.4, "delay": 0.15, "trigger": "with-previous" },
+        "beer-lambert-formula": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.25, "trigger": "with-previous" },
+        "p05-formula-params": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.4, "trigger": "with-previous" },
+        "p05-spectral-strata": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 5, "duration": 0.65, "delay": 0.5, "trigger": "with-previous" }
+      }
+    },
+    "06_pressure_thermocline": {
+      "groups": {
+        "p06-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p06-pressure-temp-chart": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" },
+        "p06-eq-label": { "effect": "entrance_fade", "order": 3, "duration": 0.4, "delay": 0.35, "trigger": "with-previous" },
+        "hydrostatic-formula": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.4, "trigger": "with-previous" },
+        "p06-physics-notes": { "effect": "entrance_fade", "order": 5, "duration": 0.5, "delay": 0.55, "trigger": "with-previous" },
+        "depth-gauge-marker": { "effect": "entrance_fade", "order": 6, "duration": 0.35, "delay": 0.6, "trigger": "with-previous" }
+      }
+    },
+    "07_threshold_1000m": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
+      "morph": {
+        "from": "06_pressure_thermocline",
+        "pairs": {
+          "bathymetric-depth-marker": {
+            "from": "depth-gauge-marker",
+            "to": "depth-gauge-marker"
+          }
+        }
+      },
+      "groups": {
+        "p07-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p07-display-1000m": { "effect": "entrance_fade", "order": 2, "duration": 0.5, "delay": 0.15, "trigger": "with-previous" },
+        "p07-hero-squid": { "effect": "entrance_rise_up", "order": 3, "duration": 0.75, "delay": 0.3, "trigger": "with-previous" },
+        "p07-insights-row": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.55, "trigger": "with-previous" }
+      }
+    },
+    "08_spatial_mismatch": {
+      "groups": {
+        "p08-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p08-depth-share-chart": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" },
+        "p08-seafloor-panel": { "effect": "entrance_fade", "order": 3, "duration": 0.55, "delay": 0.4, "trigger": "with-previous" }
+      }
+    },
+    "09_pacific_trenches_map": {
+      "groups": {
+        "p09-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p09-trenches-map": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" },
+        "p09-tectonic-note": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.4, "trigger": "with-previous" },
+        "p09-ranked-ledger": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.5, "trigger": "with-previous" }
+      }
+    },
+    "10_hydrothermal_vents": {
+      "transition": { "effect": "fade", "duration": 0.65 },
+      "groups": {
+        "p10-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p10-vent-photo": { "effect": "entrance_fade", "order": 2, "duration": 0.6, "delay": 0.15, "trigger": "with-previous" },
+        "p10-plate-caption": { "effect": "entrance_fade", "order": 3, "duration": 0.4, "delay": 0.25, "trigger": "with-previous" },
+        "p10-thermal-contrast": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.35, "trigger": "with-previous" },
+        "p10-chemo-facts": { "effect": "entrance_fade", "order": 5, "duration": 0.5, "delay": 0.55, "trigger": "with-previous" },
+        "depth-gauge-marker": { "effect": "entrance_fade", "order": 6, "duration": 0.35, "delay": 0.6, "trigger": "with-previous" }
+      }
+    },
+    "11_challenger_deep_10909m": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.9
+      },
+      "morph": {
+        "from": "10_hydrothermal_vents",
+        "pairs": {
+          "bathymetric-depth-marker": {
+            "from": "depth-gauge-marker",
+            "to": "depth-gauge-marker"
+          }
+        }
+      },
+      "groups": {
+        "p11-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p11-display-10909m": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.15, "trigger": "with-previous" },
+        "p11-hero-submersible": { "effect": "entrance_rise_up", "order": 3, "duration": 0.75, "delay": 0.3, "trigger": "with-previous" },
+        "p11-specs-row": { "effect": "entrance_fade", "order": 4, "duration": 0.5, "delay": 0.55, "trigger": "with-previous" }
+      }
+    },
+    "12_submersible_milestones": {
+      "groups": {
+        "p12-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p12-milestones-chart": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" },
+        "p12-timeline-ledger": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.45, "trigger": "with-previous" }
+      }
+    },
+    "13_extreme_adaptations": {
+      "groups": {
+        "p13-header": { "effect": "entrance_fade", "order": 1, "duration": 0.45, "delay": 0.0, "trigger": "with-previous" },
+        "p13-adaptation-matrix": { "effect": "entrance_fade", "order": 2, "duration": 0.55, "delay": 0.2, "trigger": "with-previous" },
+        "p13-verdict": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.45, "trigger": "with-previous" }
+      }
+    },
+    "14_seabed_2030_epilogue": {
+      "transition": { "effect": "fade", "duration": 0.65 },
+      "groups": {
+        "p14-horizon-arch": { "effect": "entrance_fade", "order": 1, "duration": 0.6, "delay": 0.0, "trigger": "with-previous" },
+        "p14-header": { "effect": "entrance_fade", "order": 2, "duration": 0.45, "delay": 0.15, "trigger": "with-previous" },
+        "p14-hero-metric": { "effect": "entrance_fade", "order": 3, "duration": 0.5, "delay": 0.3, "trigger": "with-previous" },
+        "p14-pillars": { "effect": "entrance_fade", "order": 4, "duration": 0.55, "delay": 0.5, "trigger": "with-previous" }
+      }
+    }
+  }
+}

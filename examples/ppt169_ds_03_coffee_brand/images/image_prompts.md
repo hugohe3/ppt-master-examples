@@ -3,9 +3,9 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: 245_ds_03_coffee_brand_v6_20261230
-> Generated: 2026-12-30T00:00:00Z
-> Color scheme: Background #F4EEE2 | Secondary_bg #EAE1D0 | Primary #241C17 | Accent #B8572B | Secondary_accent #44594A | Body_text #241C17
+> Project: 376_ds_03_coffee_brand_c408_20270102
+> Generated: 2027-01-02T10:00:00+08:00
+> Color scheme: Background #F5EFE4 | Secondary_bg #E9DFCC | Primary #223B31 | Accent #C2592F | Secondary_accent #C89B52 | Body_text #2B211A
 > Deck Rendering: corporate-photo
 
 ---
@@ -14,67 +14,7 @@
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover peak 3 - mountain coffee valley at dawn (Slide 01) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 3:2 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial travel photograph of steep terraced coffee hills in a mountain valley at first light, viewed from a high ridge: layered ridgelines fade into soft morning mist, neat rows of coffee shrubs following the contours of the slope, a few tall shade trees, warm golden sunlight grazing the terraces while the valley floor stays in cool shadow. Color grading harmonized to warm cream #F4EEE2 highlights, deep espresso #241C17 shadows, and muted valley green #44594A midtones with a faint terracotta #B8572B warmth at the horizon. Shot with a medium telephoto lens, deep focus, natural film grain, magazine-grade restraint, no people in the foreground. Composed as a 1536x1024 photograph for local use inside a tall peak-shaped crop, keeping the main ridge and sky clearly readable across the central band. NO text, letters, numbers, logos, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Terraced coffee hills in a misty mountain valley at dawn
-
----
-
-### Image 2: cover_pour.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Cover peak 2 - hand pour-over brewing (Slide 01) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 3:2 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial still-life photograph of hand pour-over coffee brewing: a matte ceramic V60 dripper on a glass carafe, a thin stream of hot water falling from a gooseneck kettle onto the blooming coffee bed, gentle steam rising, dark roasted coffee grounds glistening; warm side light from a window against a softly blurred cream plaster wall. Palette graded to cream #F4EEE2, espresso #241C17, terracotta #B8572B and muted valley green #44594A accents, shallow depth of field, natural film grain. Composed as a 1536x1024 photograph for local use inside a peak-shaped crop, with the kettle and dripper centered and the entire action kept inside the central 80% of the frame. NO text, letters, numbers, logos, watermarks or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Gooseneck kettle pouring water over a V60 dripper
-
----
-
-### Image 3: cover_beans.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Cover peak 1 - roasted beans and cherries macro (Slide 01) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 3:2 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial macro photograph of freshly medium-roasted coffee beans heaped on a linen cloth beside a few ripe red coffee cherries, one bean in sharp focus showing its center crease and warm oily surface, soft directional morning light from the left, deep gentle shadows; palette graded to cream #F4EEE2 linen, espresso #241C17 beans, terracotta #B8572B cherry highlights, muted valley green #44594A leaf accent in the blurred background, natural film grain. Composed as a 1536x1024 photograph for local use inside a small peak-shaped crop, with the single sharpest bean near the center. NO text, letters, numbers, logos, watermarks or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Macro of roasted coffee beans beside ripe coffee cherries
-
----
-
-### Image 4: div1_products.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Act 01 divider - specialty coffee product still life (Slide 05) |
+| Purpose | Cover hero band - mountain coffee valley at dawn (Slide 01) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 21:9 |
@@ -83,18 +23,98 @@ Authentic editorial macro photograph of freshly medium-roasted coffee beans heap
 
 **Prompt**:
 
-Authentic editorial still-life photograph, wide horizontal composition: a specialty coffee product arrangement on a pale linen table by a large window in soft morning light — a small clear glass jar of freeze-dried coffee granules, three kraft-paper drip coffee bags, a slim amber glass bottle of cold-brew concentrate, a ceramic cup of black coffee, scattered coffee beans and one dried coffee leaf; warm directional sunlight from the right casting long soft shadows across the cloth. Color grading harmonized to cream #F4EEE2 ground, espresso #241C17 shadows, terracotta #B8572B warm accents, muted valley green #44594A details. Medium format look, natural film grain, generous negative space on the left third as calm shadowed linen for text overlay. Composed as a 1920x823 photograph for hero_page use inside a wide curved field. NO text, letters, numbers, logos, signs, watermarks or written symbols anywhere; generic unbranded packaging. Color values are rendering guidance only — do not display HEX codes or color names as text.
+Authentic editorial landscape photography with natural textures and restrained warm color grading harmonized to deep pine-green shadows #223B31, soft cream morning mist #F5EFE4, terracotta earth accents #C2592F, and honey-gold first light #C89B52. An elevated wide view across a mountain valley at first light: sculpted coffee terraces follow the contours of layered ridges on both sides, low mist drifting along the valley floor, rows of coffee shrubs catching golden honey light along their crests, a few scattered tall shade trees on the ridgelines, soft atmospheric haze giving depth to three receding ridge layers. The upper sky band is pale cream and calm. Quiet, serene, magazine-grade color grading, natural grain, no people, no buildings. Composed as a 21:9 wide panoramic hero photograph extending cleanly to all edges. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Specialty coffee products arranged on linen in morning light
+> Dawn light over terraced coffee hills in a misty valley
 
 ---
 
-### Image 5: div2_city.jpg
+### Image 2: act1_cherries.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Act 02 divider - city coffee bar panorama (Slide 08) |
+| Purpose | Act I divider - ripe coffee cherries on the branch (Slide 03) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial macro photography with natural textures and warm color grading harmonized to deep pine-green foliage #223B31, ripe terracotta-red coffee cherries #C2592F, and cream highlights #F5EFE4. A close-up of a coffee branch heavy with ripe red coffee cherries clustered along a slender stem, a few deep green leaves catching soft morning side light from the left, the background dissolving into deep green shade with warm honey light bokeh #C89B52. Shallow depth of field, several cherries in sharp focus showing natural waxy skin with tiny dew drops, fresh and calm. Quiet magazine-grade color grading. Composed as a 1:1 square hero photograph extending cleanly to all edges. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Close-up of ripe red coffee cherries on a branch
+
+---
+
+### Image 3: act2_products.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Act II divider - coffee product still life, unbranded (Slide 06) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial still-life photography with natural textures and warm color grading harmonized to deep pine-green accents #223B31, warm cream plaster #F5EFE4, terracotta #C2592F, and honey-amber glass #C89B52. A quiet editorial still life on a warm cream plaster ledge: one clear glass jar filled with freeze-dried coffee granules with a plain blank unprinted kraft-paper label, three flat paper drip-filter coffee sachets standing upright in a neat row beside it, and one small amber glass bottle of coffee concentrate; a loosely folded oat-colored linen cloth underneath and a few scattered roasted coffee beans. Soft window light from the upper left, gentle long shadows, matte natural materials, shallow depth of field. Calm and refined, magazine-grade. Composed as a 1:1 square hero photograph extending cleanly to all edges. NO text, letters, numbers, logos, printed labels, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Unbranded still life of freeze-dried coffee jar, drip sachets and concentrate bottle
+
+---
+
+### Image 4: act3_cafe.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Act III divider - pour-over bar counter (Slide 09) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial photography with natural textures and warm color grading harmonized to a deep pine-green wall #223B31, cream ceramics #F5EFE4, terracotta cups #C2592F, and warm honey light #C89B52. Inside a quiet minimalist specialty coffee bar, a barista's hands hold a matte black gooseneck kettle and pour a thin steady stream of water over a white ceramic pour-over dripper set on a wooden brew bar; steam rises softly into a shaft of morning window light from the left, a row of terracotta cups sits on the counter, the deep pine-green wall behind falls into soft shadow. Candid and calm, no faces visible, shallow depth of field on the pour, no signage. Composed as a 1:1 square hero photograph extending cleanly to all edges. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Barista pouring water from a gooseneck kettle over a pour-over dripper
+
+---
+
+### Image 5: act4_cup.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Act IV divider - cup of black coffee with flavor card (Slide 12) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+Authentic editorial still-life photography with natural textures and warm color grading harmonized to deep pine-green accents #223B31, cream ceramic #F5EFE4, terracotta #C2592F, and soft honey daylight #C89B52. A calm top-down editorial still life on a cream linen tablecloth: one cream ceramic cup of black coffee with a fine golden crema ring, a small blank unprinted kraft flavor card lying beside it, a few scattered roasted coffee beans, and the edge of a terracotta saucer; crisp soft daylight from the left with gentle natural shadows. Quiet and refined, magazine-grade. Composed as a 1:1 square hero photograph extending cleanly to all edges. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> Top-down cup of black coffee with a blank flavor card and scattered beans
+
+---
+
+### Image 6: closing_pour.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Closing hero - moody pour-over stream for the three principles (Slide 15) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 16:9 |
@@ -103,89 +123,9 @@ Authentic editorial still-life photograph, wide horizontal composition: a specia
 
 **Prompt**:
 
-Authentic editorial photograph, wide horizontal panorama: the interior of a contemporary specialty coffee bar in the city at dusk — a long warm-lit counter with a polished espresso machine, ceramic cups lined up, a glass pastry case, hanging pendant lamps glowing amber, floor-to-ceiling windows revealing soft blue-hour street reflections and blurred city lights beyond; a barista's hands visible at the edge of frame. Color grading harmonized to deep espresso #241C17 shadows, cream #F4EEE2 window light, terracotta #B8572B lamp glow, muted valley green #44594A detail. Shot on a 35mm lens at eye level, deep focus, natural film grain, magazine-grade restraint; keep the counter horizon line continuous across the full width. Composed as a 1920x1080 photograph for hero_page use spanning two diagonal capsule crops. NO text, letters, numbers, logos, signs, watermarks or written symbols anywhere; generic unbranded interior. Color values are rendering guidance only — do not display HEX codes or color names as text.
+Authentic editorial photography with moody natural textures and warm color grading harmonized to deep pine-green darkness #223B31, espresso brown #2B211A, cream highlights #F5EFE4, and a warm terracotta glow #C2592F. A dark, atmospheric close-up of a pour-over in progress: hot water streaming from a matte black gooseneck kettle spout into a dark ceramic dripper, delicate steam curling upward, illuminated by a single warm rim light from the right against a deep pine-green shadowed background with a faint amber glow. Slow, quiet, cinematic, high contrast, with generous dark negative space across the left half of the frame. Composed as a 16:9 wide hero photograph extending cleanly to all edges. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Contemporary coffee bar counter glowing at dusk
-
----
-
-### Image 6: div3_season.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Act 03 divider - coffee cupping table from above (Slide 11) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 5:4 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial photograph from directly above: a specialty coffee cupping table on warm dark wood — a row of white cupping bowls filled with dark coffee and floating grounds, cupping spoons on a small tray, a bowl of ripe red coffee cherries, scattered green coffee beans, three dried autumn leaves at the edge, a folded cream linen napkin; soft diffused window light from the upper left with gentle shadows. Color grading harmonized to cream #F4EEE2 ceramics, espresso #241C17 coffee, terracotta #B8572B cherries, muted valley green #44594A leaf accent on a warm walnut #3A2A1F table. Natural film grain, magazine still-life restraint; keep each quadrant of the frame visually complete because the image is shown through four petal-shaped windows. Composed as a 1440x1152 photograph for hero_page use. NO text, letters, numbers, logos, watermarks or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Top-down view of a coffee cupping table with bowls and cherries
-
----
-
-### Image 7: principle_craft.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Ending panel 1 - product craft / cherry sorting (Slide 14) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 3:4 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial photograph, vertical composition: close view of hands sorting freshly picked red coffee cherries over a woven basket at a wooden sorting table in soft daylight, a few green and overripe cherries set aside, subtle motion in the hands, shallow depth of field with the sorting table sharp; color grading harmonized to cream #F4EEE2 light, espresso #241C17 shadows, terracotta #B8572B cherries, muted valley green #44594A basket and cloth accents, natural film grain, documentary craft mood. Composed as a 1024x1365 photograph for local use inside a tall slanted panel, keeping the hands and cherries in the upper-middle of the frame. NO text, letters, numbers, logos, watermarks or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Hands sorting red coffee cherries over a woven basket
-
----
-
-### Image 8: principle_subscribe.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Ending panel 2 - subscription mailer boxes and drip bags (Slide 14) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 3:4 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial photograph, vertical composition: a neat flat-lay stack of unbranded kraft-paper mailer boxes and drip coffee bag sachets on a cream linen surface, one open box with tissue paper and a row of fresh drip bags inside, a small glass vial of coffee beans beside it, soft directional daylight from the top left casting gentle shadows; warm palette graded to cream #F4EEE2, espresso #241C17, terracotta #B8572B and muted valley green #44594A. Generous negative space at the top, natural film grain, calm subscription-unboxing mood. Composed as a 1024x1365 photograph for local use inside a tall slanted panel. NO text, letters, numbers, logos, watermarks or written symbols anywhere; generic unbranded boxes and sachets. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Kraft mailer boxes and drip coffee sachets laid out on linen
-
----
-
-### Image 9: principle_visual.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Ending panel 3 - restrained visual expression still life (Slide 14) |
-| Page role | local |
-| Text policy | none |
-| Aspect ratio | 3:4 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic editorial still-life photograph, vertical composition: a minimal matte coffee box standing like a small art book on a cream plaster pedestal, next to a single flavor card with a simple abstract contour-line print and a white ceramic cup of black coffee, one dried leaf; soft window light from the right creating calm long shadows against a warm cream wall. Palette graded to cream #F4EEE2, espresso #241C17, terracotta #B8572B and muted valley green #44594A; restrained gallery-like styling, natural film grain. Composed as a 1024x1365 photograph for local use inside a tall slanted panel, with the box and card centered and generous calm space. NO text, letters, numbers, logos, watermarks or written symbols anywhere; the card shows only an abstract contour drawing. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Minimal coffee box and contour-print card on a plaster pedestal
+> Dark moody close-up of water pouring into a coffee dripper
 
 ---

@@ -1,111 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC" font-size="20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
   <defs>
-    <linearGradient id="p05-ghost-fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1B3856" />
-      <stop offset="1" stop-color="#0D1B2F" />
+    <linearGradient id="p05Hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12252C" />
+      <stop offset="1" stop-color="#0B1519" />
     </linearGradient>
+    <marker id="p05Arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#F2643D" />
+    </marker>
   </defs>
-  <rect id="bg-base" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070C16" />
-  <rect id="p05-focus-panel" data-pptx-role="decoration" x="754" y="142" width="240" height="430" rx="8" fill="#0B1829" stroke="#2B5A79" stroke-width="1" />
-  <g id="p05-header" data-pptx-bounds="64 44 1152 90">
-    <rect x="64" y="56" width="8" height="8" fill="#3FD9EA" />
-    <text x="82" y="67" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" letter-spacing="2.2" fill="#3FD9EA">01 · 五阶段全链路 / FIVE-STAGE PIPELINE</text>
-    <text x="64" y="104" font-size="34" font-weight="bold" fill="#EDF3FC" font-family="Space Grotesk, Noto Sans SC">五阶段全链路：从 15–30T 清洗语料到线上低延迟服务</text>
-    <line x1="64" y1="126" x2="1216" y2="126" stroke="#1B2A42" stroke-width="1" />
+  <rect id="p05-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F0E6" />
+
+  <g id="p05-header" data-pptx-bounds="64 30 1152 36">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.8" fill="#BD4324">§02 / 09 · 五阶段全链路训练流水线</text>
+    <text x="1216" y="50" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.8" fill="#5F6E72">POST-TRAINING × TEST-TIME COMPUTE</text>
+    <line x1="64" y1="64" x2="1216" y2="64" stroke="#CFC7B8" stroke-width="1" />
   </g>
-  <g id="p05-stage-1" data-pptx-bounds="64 158 216 480">
-    <g id="preset-chevron-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 158 216 52" data-pptx-av-adj="val 50000" fill="#10213A" stroke="#2A4468" stroke-width="1">
-    <path d="M 64 158 L 254 158 L 280 184 L 254 210 L 64 210 L 90 184 Z" />
-    </g>
-    <text x="172" y="190" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" letter-spacing="1.4" fill="#9FB6D3" text-anchor="middle">STAGE 01</text>
+
+  <g id="p05-title" data-pptx-bounds="64 76 1152 72">
+    <text x="64" y="110" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="36" font-weight="700" fill="#112026">五阶段全链路：从语料底座到可验证 RLVR</text>
+    <text x="64" y="142" font-family="'Noto Sans SC'" font-size="19" fill="#56656A">现代大模型把知识底座、长文退火、格式冷启动、结果验证与蒸馏部署串成一条连续流水线。</text>
+  </g>
+
+  <g id="p05-rail" data-pptx-bounds="64 170 1152 100">
+    <text x="64" y="188" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.6" fill="#BD4324">TRAINING PIPELINE / STAGE 01 → 05</text>
+    <text x="1216" y="188" text-anchor="end" font-family="'Noto Sans SC'" font-size="15" fill="#56656A">能力逐级放大，Stage 04 为结果驱动的枢纽</text>
+    <line x1="164" y1="264" x2="164" y2="284" stroke="#C9C0B1" stroke-width="1.3" />
+    <line x1="381" y1="256" x2="381" y2="284" stroke="#C9C0B1" stroke-width="1.3" />
+    <line x1="606" y1="248" x2="606" y2="284" stroke="#C9C0B1" stroke-width="1.3" />
+    <line x1="869" y1="234" x2="869" y2="272" stroke="#F2643D" stroke-width="1.6" />
+    <line x1="1120" y1="242" x2="1120" y2="284" stroke="#C9C0B1" stroke-width="1.3" />
+    <path d="M 164 250 L 381 242 L 606 234 L 869 220 L 1120 228 L 1170 232" fill="none" stroke="#F2643D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#p05Arrow)" />
+    <circle cx="164" cy="250" r="13" fill="#F4F0E6" stroke="#F2643D" stroke-width="2.2" />
+    <circle cx="381" cy="242" r="13" fill="#F4F0E6" stroke="#F2643D" stroke-width="2.2" />
+    <circle cx="606" cy="234" r="13" fill="#F4F0E6" stroke="#F2643D" stroke-width="2.2" />
+    <circle cx="869" cy="220" r="14" fill="#F2643D" stroke="#F2643D" stroke-width="2.2" />
+    <circle cx="1120" cy="228" r="13" fill="#F4F0E6" stroke="#F2643D" stroke-width="2.2" />
+    <text x="164" y="254.5" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="9.5" font-weight="700" fill="#B84324">01</text>
+    <text x="381" y="246.5" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="9.5" font-weight="700" fill="#B84324">02</text>
+    <text x="606" y="238.5" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="9.5" font-weight="700" fill="#B84324">03</text>
+    <text x="869" y="225" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="9.5" font-weight="700" fill="#FFF4EA">04</text>
+    <text x="1120" y="232.5" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="9.5" font-weight="700" fill="#B84324">05</text>
+  </g>
+
+  <g id="p05-stage1" data-pptx-bounds="64 284 200 356">
+    <text x="64" y="300" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.6" fill="#146773">STAGE 01</text>
     
-  <g transform="translate(64, 228)" fill="none" stroke="#3FD9EA" stroke-width="2">
+  <g transform="translate(238, 286)" fill="none" stroke="#B84324" stroke-width="2">
     <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M4 6v6a8 3 0 0 0 16 0v-6" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M4 12v6a8 3 0 0 0 16 0v-6" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="98" y="247" font-size="18.5" font-weight="bold" fill="#EDF3FC">大规模预训练</text>
-    <text x="64" y="276" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" letter-spacing="1" fill="#7A8FAC">PRE-TRAINING</text>
-    <line x1="64" y1="290" x2="280" y2="290" stroke="#1B2C45" stroke-width="1" />
-    <text x="64" y="322" font-size="17" font-weight="bold" fill="#3FD9EA">15–30T 高质量清洗语料</text>
-    <text fill="#A9BAD3" font-size="17" x="64" y="356">建立世界知识与通用语言</text><text fill="#A9BAD3" font-size="17" x="64" y="382">表征底座</text><text x="280" y="556" font-family="IBM Plex Mono, Noto Sans SC" font-size="50" font-weight="bold" fill="url(#p05-ghost-fade)" text-anchor="end">01</text>
+    <text x="64" y="348" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="44" font-weight="700" fill="#6C7B7D">01</text>
+    <text x="64" y="386" font-family="'Noto Sans SC'" font-size="22" font-weight="700" fill="#112026">大规模预训练</text>
+    <text x="64" y="408" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.3" fill="#56656A">PRE-TRAINING</text>
+    <text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="64" y="440">15–30T 高质量</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="64" y="465">清洗语料，建立世界知识</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="64" y="490">与通用语言表征底座。</text><line x1="64" y1="584" x2="252" y2="584" stroke="#CFC7B8" stroke-width="1" />
+    <text x="64" y="606" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16.5" font-weight="700" fill="#112026">15–30T 语料</text>
+    <text x="64" y="629" font-family="'Noto Sans SC'" font-size="16" fill="#4D5C61">世界知识 · 语言底座</text>
   </g>
-  <g id="p05-stage-2" data-pptx-bounds="298 158 216 480">
-    <g id="preset-chevron-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="298 158 216 52" data-pptx-av-adj="val 50000" fill="#10213A" stroke="#2A4468" stroke-width="1">
-    <path d="M 298 158 L 488 158 L 514 184 L 488 210 L 298 210 L 324 184 Z" />
-    </g>
-    <text x="406" y="190" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" letter-spacing="1.4" fill="#9FB6D3" text-anchor="middle">STAGE 02</text>
+
+  <g id="p05-stage2" data-pptx-bounds="274 284 214 356">
+    <text x="274" y="300" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.6" fill="#146773">STAGE 02</text>
     
-  <g transform="translate(298, 228)" fill="none" stroke="#3FD9EA" stroke-width="2">
-    <path d="M10 13.5a4 4 0 1 0 4 0v-8.5a2 2 0 0 0 -4 0v8.5" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M10 9l4 0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(462, 286)" fill="none" stroke="#B84324" stroke-width="2">
+    <path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6 4v4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6 12v8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 16a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 4v10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 18v2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 4v1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 9v11" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="332" y="247" font-size="18.5" font-weight="bold" fill="#EDF3FC">中期退火与长文扩展</text>
-    <text x="298" y="276" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" letter-spacing="1" fill="#7A8FAC">MID-TRAINING / ANNEALING</text>
-    <line x1="298" y1="290" x2="514" y2="290" stroke="#1B2C45" stroke-width="1" />
-    <text x="298" y="322" font-size="17" font-weight="bold" fill="#3FD9EA">128K–256K 长上下文</text>
-    <text fill="#A9BAD3" font-size="17" x="298" y="356">混入高密度代码、数学与</text><text fill="#A9BAD3" font-size="17" x="298" y="382">长上下文数据；学习率</text><text fill="#A9BAD3" font-size="17" x="298" y="408">余弦退火收口</text><text x="514" y="556" font-family="IBM Plex Mono, Noto Sans SC" font-size="50" font-weight="bold" fill="url(#p05-ghost-fade)" text-anchor="end">02</text>
+    <text x="274" y="348" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="44" font-weight="700" fill="#6C7B7D">02</text>
+    <text x="274" y="386" font-family="'Noto Sans SC'" font-size="22" font-weight="700" fill="#112026">中期退火与长文扩展</text>
+    <text x="274" y="408" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.3" fill="#56656A">MID-TRAINING / ANNEALING</text>
+    <text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="274" y="440">混入高密度代码、</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="274" y="465">数学与 128K–256K</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="274" y="490">长上下文数据，学习率</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="274" y="515">余弦退火收口。</text><line x1="274" y1="584" x2="482" y2="584" stroke="#CFC7B8" stroke-width="1" />
+    <text x="274" y="606" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16.5" font-weight="700" fill="#112026">128K–256K 上下文</text>
+    <text x="274" y="629" font-family="'Noto Sans SC'" font-size="16" fill="#4D5C61">代码 / 数学 · 余弦退火</text>
   </g>
-  <g id="p05-stage-3" data-pptx-bounds="532 158 216 480">
-    <g id="preset-chevron-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="532 158 216 52" data-pptx-av-adj="val 50000" fill="#10213A" stroke="#2A4468" stroke-width="1">
-    <path d="M 532 158 L 722 158 L 748 184 L 722 210 L 532 210 L 558 184 Z" />
-    </g>
-    <text x="640" y="190" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" letter-spacing="1.4" fill="#9FB6D3" text-anchor="middle">STAGE 03</text>
+
+  <g id="p05-stage3" data-pptx-bounds="498 284 216 356">
+    <text x="498" y="300" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.6" fill="#146773">STAGE 03</text>
     
-  <g transform="translate(532, 228)" fill="none" stroke="#3FD9EA" stroke-width="2">
-    <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M13.5 6.5l4 4" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(690, 286)" fill="none" stroke="#B84324" stroke-width="2">
+    <path d="M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M17.5 16a3.5 3.5 0 0 0 0 -7h-.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6.5 16a3.5 3.5 0 0 1 0 -7h.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="566" y="247" font-size="18.5" font-weight="bold" fill="#EDF3FC">监督微调冷启动</text>
-    <text x="532" y="276" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" letter-spacing="1" fill="#7A8FAC">COLD-START SFT</text>
-    <line x1="532" y1="290" x2="748" y2="290" stroke="#1B2C45" stroke-width="1" />
-    <text x="532" y="322" font-size="17" font-weight="bold" fill="#3FD9EA">数万条 Long-CoT 轨迹</text>
-    <text fill="#A9BAD3" font-size="17" x="532" y="356">以高质量长思维链示范</text><text fill="#A9BAD3" font-size="17" x="532" y="382">轨迹，教会规范输出格式</text><text fill="#A9BAD3" font-size="17" x="532" y="408">与初步反思模式</text><text x="748" y="556" font-family="IBM Plex Mono, Noto Sans SC" font-size="50" font-weight="bold" fill="url(#p05-ghost-fade)" text-anchor="end">03</text>
+    <text x="498" y="348" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="44" font-weight="700" fill="#6C7B7D">03</text>
+    <text x="498" y="386" font-family="'Noto Sans SC'" font-size="22" font-weight="700" fill="#112026">监督微调冷启动</text>
+    <text x="498" y="408" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.3" fill="#56656A">COLD-START SFT</text>
+    <text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="498" y="440">数万条精选高质量</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="498" y="465">长思维链（Long-CoT）</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="498" y="490">示范轨迹，教会模型</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="498" y="515">规范输出格式与初步</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="498" y="540">反思模式。</text><line x1="498" y1="584" x2="708" y2="584" stroke="#CFC7B8" stroke-width="1" />
+    <text x="498" y="606" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16.5" font-weight="700" fill="#112026">数万条 Long-CoT</text>
+    <text x="498" y="629" font-family="'Noto Sans SC'" font-size="16" fill="#4D5C61">格式规范 · 初步反思模式</text>
   </g>
-  <g id="p05-stage-4" data-pptx-bounds="766 158 219 480">
-    <g id="preset-chevron-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="766 158 216 52" data-pptx-av-adj="val 50000" fill="#3FD9EA" stroke="#3FD9EA" stroke-width="1">
-    <path d="M 766 158 L 956 158 L 982 184 L 956 210 L 766 210 L 792 184 Z" />
-    </g>
-    <text x="874" y="190" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" font-weight="bold" letter-spacing="1.4" fill="#06131F" text-anchor="middle">STAGE 04</text>
+
+  <g id="p05-stage4" data-pptx-bounds="724 272 290 364">
+    <rect x="724" y="272" width="290" height="364" fill="url(#p05Hot)" />
+    <rect x="724" y="272" width="290" height="4" fill="#FF6B43" />
+    <text x="744" y="298" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.6" fill="#63C9D2">STAGE 04 · 枢纽</text>
     
-  <g transform="translate(766, 228)" fill="none" stroke="#3FD9EA" stroke-width="2">
+  <g transform="translate(966, 284)" fill="none" stroke="#FF7A55" stroke-width="2">
     <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M15 19l2 2l4 -4" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="800" y="247" font-size="18.5" font-weight="bold" fill="#EDF3FC">可验证强化学习</text>
-    <text x="766" y="276" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" letter-spacing="1" fill="#3FD9EA">RLVR / GRPO</text>
-    <line x1="766" y1="290" x2="982" y2="290" stroke="#2B5A79" stroke-width="1" />
-    <text x="766" y="322" font-size="17" font-weight="bold" fill="#3FD9EA">代码沙箱 + 数学校验器</text>
-    <text fill="#C3D2E6" font-size="17" x="766" y="356">按结果正确性给稀疏确定</text><text fill="#C3D2E6" font-size="17" x="766" y="382">奖励，激发自发回溯、验算</text><text fill="#C3D2E6" font-size="17" x="766" y="408">与策略涌现</text><text x="982" y="556" font-family="IBM Plex Mono, Noto Sans SC" font-size="50" font-weight="bold" fill="url(#p05-ghost-fade)" text-anchor="end">04</text>
+    <text x="744" y="352" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="46" font-weight="700" fill="#FF6B43">04</text>
+    <text x="744" y="390" font-family="'Noto Sans SC'" font-size="22.5" font-weight="700" fill="#F4EDE0">可验证强化学习</text>
+    <text x="744" y="412" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.3" fill="#9DB7B9">RLVR / GRPO</text>
+    <text fill="#D6DFDD" font-family="'Noto Sans SC'" font-size="16.5" x="744" y="446">接入代码沙箱与数学校验器，按</text><text fill="#D6DFDD" font-family="'Noto Sans SC'" font-size="16.5" x="744" y="472">结果正确性给稀疏确定奖励，激发</text><text fill="#D6DFDD" font-family="'Noto Sans SC'" font-size="16.5" x="744" y="498">自发回溯、验算与策略涌现。</text><line x1="744" y1="566" x2="994" y2="566" stroke="#365057" stroke-width="1" />
+    <text x="744" y="594" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16.5" font-weight="700" fill="#FF8A68">代码沙箱 + 校验器</text>
+    <text x="744" y="622" font-family="'Noto Sans SC'" font-size="16" fill="#D2DCDA">0/1 稀疏奖励 · 回溯与验算</text>
   </g>
-  <g id="p05-stage-5" data-pptx-bounds="1000 158 219 480">
-    <g id="preset-chevron-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="1000 158 216 52" data-pptx-av-adj="val 50000" fill="#10213A" stroke="#2A4468" stroke-width="1">
-    <path d="M 1000 158 L 1190 158 L 1216 184 L 1190 210 L 1000 210 L 1026 184 Z" />
-    </g>
-    <text x="1108" y="190" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" letter-spacing="1.4" fill="#9FB6D3" text-anchor="middle">STAGE 05</text>
+
+  <g id="p05-stage5" data-pptx-bounds="1024 284 192 356">
+    <text x="1024" y="300" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.6" fill="#146773">STAGE 05</text>
     
-  <g transform="translate(1000, 228)" fill="none" stroke="#3FD9EA" stroke-width="2">
-    <path d="M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3 -5a9 9 0 0 0 6 -8a3 3 0 0 0 -3 -3a9 9 0 0 0 -8 6a6 6 0 0 0 -5 3" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M7 14a6 6 0 0 0 -3 6a6 6 0 0 0 6 -3" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M14 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(1192, 286)" fill="none" stroke="#B84324" stroke-width="2">
+    <path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 12l8 -4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 12l0 9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 12l-8 -4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M16 5.25l-8 4.5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="1034" y="247" font-size="18.5" font-weight="bold" fill="#EDF3FC">蒸馏与对齐量化</text>
-    <text x="1000" y="276" font-family="IBM Plex Mono, Noto Sans SC" font-size="12" letter-spacing="1" fill="#7A8FAC">DISTILLATION &amp; ALIGNMENT</text>
-    <line x1="1000" y1="290" x2="1216" y2="290" stroke="#1B2C45" stroke-width="1" />
-    <text x="1000" y="322" font-size="17" font-weight="bold" fill="#3FD9EA">FP8 量化 + 安全拒绝</text>
-    <text fill="#A9BAD3" font-size="17" x="1000" y="356">将大模型推理轨迹蒸馏至</text><text fill="#A9BAD3" font-size="17" x="1000" y="382">轻量快模型，叠加安全拒绝</text><text fill="#A9BAD3" font-size="17" x="1000" y="408">与 FP8 量化，推向线上</text><text fill="#A9BAD3" font-size="17" x="1000" y="434">低延迟服务</text><text x="1216" y="556" font-family="IBM Plex Mono, Noto Sans SC" font-size="50" font-weight="bold" fill="url(#p05-ghost-fade)" text-anchor="end">05</text>
+    <text x="1024" y="348" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="44" font-weight="700" fill="#6C7B7D">05</text>
+    <text x="1024" y="386" font-family="'Noto Sans SC'" font-size="22" font-weight="700" fill="#112026">蒸馏与对齐量化</text>
+    <text x="1024" y="408" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="11.5" letter-spacing="0.3" fill="#56656A">DISTILL &amp; ALIGN</text>
+    <text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="1024" y="440">将大模型推理轨迹蒸馏</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="1024" y="465">至轻量快模型，叠加安全</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="1024" y="490">拒绝与 FP8 量化，推向</text><text fill="#3F4F54" font-family="'Noto Sans SC'" font-size="16" x="1024" y="515">线上低延迟服务。</text><line x1="1024" y1="584" x2="1216" y2="584" stroke="#CFC7B8" stroke-width="1" />
+    <text x="1024" y="606" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16.5" font-weight="700" fill="#112026">FP8 + 安全拒绝</text>
+    <text x="1024" y="629" font-family="'Noto Sans SC'" font-size="16" fill="#4D5C61">轻量快模型 · 低延迟</text>
   </g>
-  <g id="p05-statement" data-pptx-bounds="64 586 1152 46">
-    <line x1="64" y1="590" x2="1216" y2="590" stroke="#1B2C45" stroke-width="1" />
-    <rect x="64" y="598" width="3" height="32" fill="#3FD9EA" />
-    <text x="80" y="620" font-weight="bold" fill="#DCE7F6">五阶段层层收口：数据底座 → 长文退火 → 冷启动 SFT → RLVR 推理上限 → 线上低延迟服务</text>
-  </g>
-  <g id="p05-source" data-pptx-bounds="64 646 760 20">
-    <text x="64" y="660" font-size="12.5" fill="#6E85A6">来源：内部技术分享资料《从 Pre-Training 到 RLVR》· 第二节 五阶段全链路训练流水线</text>
-  </g>
-  <g id="p05-footer" data-pptx-bounds="64 676 1152 30">
-    <line x1="64" y1="676" x2="1216" y2="676" stroke="#16263E" stroke-width="1" />
-    <text x="64" y="697" font-size="12.5" fill="#6E85A6">从 Pre-Training 到 RLVR · 大模型后训练与推理扩展工程实践</text>
-    <text x="1216" y="697" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#6E85A6" text-anchor="end">05 / 16</text>
+
+  <g id="p05-folio" data-pptx-bounds="64 672 1152 44">
+    <line x1="64" y1="680" x2="1216" y2="680" stroke="#CFC7B8" stroke-width="1" />
+    <text x="64" y="702" font-family="'Noto Sans SC'" font-size="11.5" fill="#56656A">来源：内部技术分享资料《从 Pre-Training 到 RLVR：大模型后训练与推理扩展工程实践》</text>
+    <text x="1216" y="702" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" fill="#4C5D61">05 / 15</text>
   </g>
 </svg>

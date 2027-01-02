@@ -1,14 +1,9 @@
-# ppt169_ds_04_llm_training
+# 从 Pre-Training 到 RLVR · 后训练工程实践 (`ppt169_ds_04_llm_training`)
 
-DeepSeek-Flash Showcase #04 · 16 slides · 16:9
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 大语言模型训练全链路 15 页工程手册（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，仅 44.01 积分、较旧版省 32%）。采用明暗双色技术手账节奏，含 2 张原生 Excel 图表与 2 张原生 PowerPoint 表格、零彩条无框卡片、稳重纯切换与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 27m03s · 64.80 Qoder credits
+## Exports
 
-A B527 circular-medallion dark-tech cover leads a 16-slide LLM post-training engineering deck with restrained typography, 2 native Excel charts (test-time scaling & decode cost donut), and 1 alignment comparison table.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_04_llm_training.pptx) includes 2 editable Excel chart(s) and 1 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_04_llm_training.pptx`

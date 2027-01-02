@@ -3,9 +3,9 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: 250_ds_08_indie_game_launch_v6_20261230
-> Generated: 2026-12-30T00:00:00
-> Color scheme: Background #0B1026 | Secondary_bg #151D42 | Primary #FFC857 | Accent #FF6B5F | Secondary_accent #3FE0C5 | Body_text #F4F1E8
+> Project: 368_ds_08_indie_game_launch_c408_20270102
+> Generated: 2027-01-02T09:40:00+08:00
+> Color scheme: Background #0B1026 | Secondary_bg #141B3C | Primary #FFC857 | Accent #5CE1E6 | Secondary_accent #FF7A6B | Body_text #F2EDE4
 > Deck Rendering: pixel-art
 
 ---
@@ -14,7 +14,7 @@
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover full-bleed backdrop (Slide 01): floating starport harbor at night |
+| Purpose | Cover full-bleed pixel-art hero: floating starport harbor at night (Slide 01) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 16:9 |
@@ -23,149 +23,152 @@
 
 **Prompt**:
 
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines, limited palette shading and classic dithered sky transitions. Full-bleed night vista of a floating starport harbor above a sea of clouds: a weathered old airship with a patchwork balloon and warm glowing portholes is moored at a lantern-lit floating dock, a tall lighthouse with a glowing gold beacon stands on the right third, clustered pixel houses, a tea house and a marketplace glow with warm windows, terraced sky-farms and hanging banners line the wooden decks, tiny pixel residents walk along the plank paths. Layered indigo mountains and small floating star islands recede into the distance under a deep night sky of chunky pixel stars and one big dithered crescent moon. Core palette: deep night indigo #0B1026 sky, #151D42 cloud and shadow planes, warm lantern gold #FFC857 beacons and window light, beacon coral #FF6B5F flags and accents, mint-teal #3FE0C5 crystals and sparks, cream #F4F1E8 highlights. Keep the upper-left third of the sky as calm dark open space reserved for native title typography, and let the harbor detail cluster across the right and lower portions. Composed as a 16:9 full-bleed hero_page backdrop. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+16-bit retro pixel-art scene with a strict visible pixel grid, chunky blocky forms, hard stepped shading and no anti-aliasing, in a limited palette anchored on deep indigo night #0B1026, navy #141B3C, lantern amber #FFC857, luminous cyan #5CE1E6, warm cream #F2EDE4 and a restrained coral #FF7A6B accent. Wide cinematic view of a cozy floating starport harbor suspended above a soft sea of night clouds: weathered timber piers and rope bridges connect a lantern-lit lighthouse, a small domed tea house, a workshop and glowing greenhouse plots; a patched old airship is moored at the right-hand pier; a huge star-filled sky with a ringed planet arcs overhead. Stepped pixel shading separates lit tops from dark undersides. The upper-left third of the frame stays calm deep-indigo sky with only a few dim single-pixel stars as a quiet zone reserved for native title typography, while the harbor occupies the lower-right two-thirds. Composed as a 1280x720 full-bleed hero_page backdrop. NO text, letters, numbers, signs, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
 
 **Alt Text**:
-> Night pixel-art vista of a floating starport harbor with moored airship, lighthouse and lantern-lit houses
+> Pixel-art floating starport harbor at night with lighthouse, tea house, greenhouse plots and a moored airship
 
 ---
 
-### Image 2: loop_explore.jpg
+### Image 2: div_product.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Core loop ring 01 explore scene (Slide 03) |
+| Purpose | Act I divider full-bleed visual: airship exploring six floating eco-islands (Slide 03) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+16-bit retro pixel-art scene with a strict visible pixel grid, chunky blocky forms, hard stepped shading and no anti-aliasing, in a limited palette anchored on deep indigo night #0B1026, navy #141B3C, lantern amber #FFC857, luminous cyan #5CE1E6, warm cream #F2EDE4 and a restrained coral #FF7A6B accent. An old patched airship with warm lit portholes and a glowing lantern at its prow sails through a twilight sky above a scattered chain of six distinct floating eco-islands — a forest island, a cyan crystal island, an autumn-grove island, a mushroom island, a small desert-ruin island and an ice-bloom island — each with stepped cliff undersides and tiny pixel trees and huts; a dotted trail of tiny star-lights curves from the airship toward a distant island on the horizon. The left 42% of the frame stays calm dark indigo sky with only sparse dim stars as a quiet zone reserved for native title typography; the airship and the island chain fill the right side with warm lantern and cyan crystal glows. Composed as a 1280x720 full-bleed hero_page backdrop. NO text, letters, numbers, signs, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
+
+**Alt Text**:
+> Pixel-art airship sailing above six floating eco-islands with a trail of star-lights
+
+---
+
+### Image 3: div_proof.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Act II divider full-bleed visual: lantern festival with pixel residents on the starport decks (Slide 05) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+16-bit retro pixel-art scene with a strict visible pixel grid, chunky blocky forms, hard stepped shading and no anti-aliasing, in a limited palette anchored on deep indigo night #0B1026, navy #141B3C, lantern amber #FFC857, luminous cyan #5CE1E6, warm cream #F2EDE4 and a restrained coral #FF7A6B accent. A joyful lantern festival night on the decks of the floating starport harbor: dozens of tiny charming pixel villagers gather in small groups along lantern-strung timber decks around the domed tea house and a small stage, while glowing amber and cyan wish-lanterns float upward into the starry indigo sky like rising constellations; the lighthouse beam sweeps softly in the far background. The left 42% of the frame stays calm deep-indigo night sky with faint pixel stars as a quiet zone reserved for native title typography; the festival crowd, deck and rising lanterns fill the right side with warm amber light. Composed as a 1280x720 full-bleed hero_page backdrop. NO text, letters, numbers, signs, banners with writing, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
+
+**Alt Text**:
+> Pixel-art lantern festival with tiny villagers on the floating starport decks and wish-lanterns rising into the night sky
+
+---
+
+### Image 4: div_launch.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Act III divider full-bleed visual: dawn launch, airship fleet departing along a bright route (Slide 09) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+16-bit retro pixel-art scene with a strict visible pixel grid, chunky blocky forms, hard stepped shading and no anti-aliasing, in a limited palette anchored on deep indigo #0B1026, navy #141B3C, lantern amber #FFC857, luminous cyan #5CE1E6, warm cream #F2EDE4 and a restrained coral #FF7A6B accent. Dawn launch at the floating starport: the lighthouse beam cuts across a sunrise sky of stepped amber, coral and deep-indigo bands, and a small fleet of airships departs from the timber piers, following a bright glowing route ribbon that arcs across the sky toward the rising sun and a distant ringed planet on the horizon; tiny pixel harbor buildings sit on floating island silhouettes below. The left 42% of the frame stays calm dark dawn sky with sparse stars as a quiet zone reserved for native title typography; the lighthouse, fleet and glowing route ribbon fill the right side. Composed as a 1280x720 full-bleed hero_page backdrop. NO text, letters, numbers, signs, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
+
+**Alt Text**:
+> Pixel-art dawn launch with an airship fleet leaving the starport along a glowing route ribbon toward the sunrise
+
+---
+
+### Image 5: closing_sunrise.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Closing full-bleed visual: airship ascending toward a morning star at sunrise (Slide 14) |
+| Page role | hero_page |
+| Text policy | none |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
+| Status | Generated |
+
+**Prompt**:
+
+16-bit retro pixel-art scene with a strict visible pixel grid, chunky blocky forms, hard stepped shading and no anti-aliasing, in a limited palette anchored on deep indigo #0B1026, navy #141B3C, lantern amber #FFC857, luminous cyan #5CE1E6, warm cream #F2EDE4 and a restrained coral #FF7A6B accent. Sunrise at the floating starport seen from the harbor: a single patched airship with a warm lantern prow ascends toward a bright morning star in a sky of stepped amber, coral and pale cream bands above the remaining deep-indigo night; the lighthouse silhouette and floating-island rooftops form a low stepped horizon along the bottom edge, with a soft sea of clouds below. The upper-left and center-left of the frame stay calm pale-dawn sky with very few pixel stars as a quiet zone reserved for native closing typography; the ascending airship sits right of center. Composed as a 1280x720 full-bleed hero_page backdrop. NO text, letters, numbers, signs, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
+
+**Alt Text**:
+> Pixel-art airship ascending toward a bright morning star above the starport at sunrise
+
+---
+
+### Image 6: illus_sheet.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | Transparent 2x2 illustration sheet sliced into four pixel-art spot illustrations for the gameplay loop and KPI pages |
 | Page role | local |
 | Text policy | none |
-| Aspect ratio | 4:3 |
-| Image size | 1K |
+| Aspect ratio | 1:1 |
+| Image size | 2K |
+| Background | transparent |
+| Slice grid (ROWSxCOLS) | 2x2 |
+| Slice names | airship,harbor,villager,blueprint |
 | Status | Generated |
 
 **Prompt**:
 
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines and limited palette shading. A side-view in-game landscape vignette: a small retro airship with a flickering searchlight glides toward a floating star island, where mossy ruins, a glowing blueprint chest, clusters of coral and mint ore crystals, and drifting bottled letters rest among pixel grass and broken rope bridges, with the deep night sky and chunky stars behind. Core palette: deep night indigo #0B1026 sky, #151D42 shadow planes, warm lantern gold #FFC857 light and beacons, beacon coral #FF6B5F accents, mint-teal #3FE0C5 crystals, cream #F4F1E8 highlights. Composed as a 4:3 local scene vignette with the island and airship filling the frame edge to edge, no border and no interface bars. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+A single 1024x1024 sheet of four separate 16-bit pixel-art spot illustrations arranged in a 2x2 grid on a fully transparent background, each element centered inside its own invisible cell at about 60% of the cell size with generous transparent empty margins on every side; no grid lines, no frames, no panels, no background tiles, no ground shadows, no text. Shared palette anchored on navy #141B3C and deep indigo #0B1026 tones with lantern amber #FFC857 highlights, luminous cyan #5CE1E6 glows, warm cream #F2EDE4 accents and a touch of coral #FF7A6B; crisp open silhouettes and chunky stepped pixel forms with hard edges and no anti-aliasing. Top-left cell: a small patched old airship seen from the side, cream-and-amber hull with a tiny glowing lantern at its prow. Top-right cell: a compact floating harbor module island carrying a tiny lighthouse, a domed tea house and a glowing greenhouse plot. Bottom-left cell: a cheerful pixel villager bust portrait wearing a harbor keeper's scarf and cap. Bottom-right cell: a rolled star-map blueprint scroll beside a cluster of glowing cyan crystal ore and a small brass compass. Each element stands alone on transparent surroundings. Composed as a 1024x1024 transparent local illustration sheet. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
 
 **Alt Text**:
-> Pixel-art airship approaching a floating star island with ruins, blueprint chest and glowing ore
+> Sheet of four pixel-art spot illustrations: airship, harbor module island, villager portrait, blueprint and crystal ore
 
 ---
 
-### Image 3: loop_build.jpg
+### Image 7: bg_content.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Core loop ring 02 build scene (Slide 03) |
+| Purpose | Quiet content-page ground texture for dense chart, table and diagram pages |
 | Page role | local |
 | Text policy | none |
-| Aspect ratio | 4:3 |
-| Image size | 1K |
+| Aspect ratio | 16:9 |
+| Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines and limited palette shading. A floating harbor platform scene at night: newly built starport modules standing on a deck of pixel planks — a small lighthouse, a cozy tea house with paper lanterns, a workshop with a crane lifting a wooden module into place, and terraced sky-farm plots with glowing crops — strings of lanterns stretched between them and tiny pixel residents carrying blocks and tools, ladders and scaffolds at the module edges, chunky pixel stars in the deep sky behind. Core palette: deep night indigo #0B1026 sky, #151D42 shadow planes, warm lantern gold #FFC857 window light, beacon coral #FF6B5F flags, mint-teal #3FE0C5 glow accents, cream #F4F1E8 highlights. Composed as a 4:3 local scene vignette filling the frame edge to edge, no border and no interface bars. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+A quiet 16-bit pixel-art deep-space ground texture: a near-black indigo #0B1026 field with a very subtle ordered-dither gradient that grows slightly lighter toward the lower-right corner in navy #141B3C, scattered sparse single-pixel stars in dim cream and faint cyan at very low density and low contrast, and absolutely no focal objects, no planets, no clouds and no bright clusters. The center and left areas stay calm and dark so dense native charts, tables and typography can sit on top; the surface reads as quiet retro depth without competing with content. Composed as a 1280x720 full-bleed quiet content backdrop. NO text, letters, numbers, signs, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
 
 **Alt Text**:
-> Pixel-art harbor platform with lighthouse, tea house, workshop crane and sky farm modules being built
+> Quiet dark pixel-art space texture with sparse dim stars and a subtle dithered navy gradient
 
 ---
 
-### Image 4: loop_story.jpg
+### Image 8: bg_anchor.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Core loop ring 03 resident story scene (Slide 03) |
+| Purpose | Anchor-page ground texture for thesis, KPI and financing-ask pages |
 | Page role | local |
 | Text policy | none |
-| Aspect ratio | 4:3 |
-| Image size | 1K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines and limited palette shading. A cozy harbor plaza festival at night: a ring of diverse tiny pixel residents — a capped mechanic, a librarian holding a book, a cat-eared baker, a small round robot and an elder with a cane — gathered around a small lantern-lit stage with bunting flags, tiny pixel fireworks blooming above the rooftops and floating paper sky lanterns drifting upward, food stalls and glowing windows behind. Warm community mood, joyful and intimate. Core palette: deep night indigo #0B1026 sky, #151D42 shadow planes, warm lantern gold #FFC857 lantern glow, beacon coral #FF6B5F bunting and fireworks, mint-teal #3FE0C5 sparks, cream #F4F1E8 highlights. Composed as a 4:3 local scene vignette filling the frame edge to edge, no border and no interface bars. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Pixel-art harbor festival with diverse residents gathered around a lantern-lit plaza stage
-
----
-
-### Image 5: section_market.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Section divider ACT 01 market validation backdrop (Slide 04) |
-| Page role | hero_page |
-| Text policy | none |
 | Aspect ratio | 16:9 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines, limited palette shading and classic dithered sky transitions. A vast night sky above a floating starport: a long procession of dozens of small airships, each carrying a tiny glowing lantern, sails across the starry sky toward the harbor lighthouse from the right side, while the floating docks below are crowded with moored airships and tiny welcoming residents waving. A huge dithered pale moon and stacked pixel cloud bands sit on the lower horizon; the lighthouse beacon sweeps gold across the cloud tops. Core palette: deep night indigo #0B1026 sky, #151D42 cloud planes, warm lantern gold #FFC857 fleet lights and beacon, beacon coral #FF6B5F flags, mint-teal #3FE0C5 sparks, cream #F4F1E8 highlights. Keep the upper-left half of the sky as calm deep indigo open space reserved for an oversized native numeral and title, with the airship fleet streaming through the right and lower portions. Composed as a 16:9 full-bleed hero_page section backdrop. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
+An atmospheric 16-bit pixel-art backdrop for an anchor page: deep indigo night #0B1026 with a wide soft dithered amber #FFC857 nebula glow blooming in the lower-right corner and a faint luminous cyan #5CE1E6 haze along the top edge, sparse pixel stars of varying brightness, and a low stepped horizon of distant floating-island silhouettes in navy #141B3C along the bottom edge. The upper-left two-thirds of the frame stays calm, dark and uncluttered for native typography and KPI numbers; texture adds depth without competing. Composed as a 1280x720 full-bleed anchor backdrop. NO text, letters, numbers, signs, watermarks, UI elements, or written symbols anywhere. Color values and HEX codes are rendering guidance only — do not display them as visible text or labels.
 
 **Alt Text**:
-> Pixel-art fleet of lantern airships sailing across a starry sky toward the starport harbor
-
----
-
-### Image 6: section_plan.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Section divider ACT 02 launch plan backdrop (Slide 07) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 16:9 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines, limited palette shading and classic dithered sky transitions. A floating starport shipyard at night: a large old airship sits in a timber dry-dock cradle being outfitted, wooden scaffolding wrapped around its hull, a lattice crane lowering a patchwork balloon panel, a worktable covered with rolled charts and brass tools, stacked crates and rivet barrels, pixel engineers holding lanterns and a small round robot assistant carrying rivets, the lighthouse glow behind. Core palette: deep night indigo #0B1026 sky, #151D42 shadow planes, warm lantern gold #FFC857 work lights, beacon coral #FF6B5F signal flags and crane accents, mint-teal #3FE0C5 sparks, cream #F4F1E8 highlights. Keep the upper-left third of the sky as calm dark open space reserved for native typography, with the dry-dock scene filling the right and lower portions. Composed as a 16:9 full-bleed hero_page section backdrop. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Pixel-art night shipyard where a large airship is being outfitted in a floating dry dock
-
----
-
-### Image 7: section_voices.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Section divider ACT 03 player voices continuous scene behind diamond windows (Slide 11) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 16:9 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines and limited palette shading. A lively festival street in the floating harbor at night, rich with continuous detail across the entire width: a row of tiny shops and tea houses with glowing lantern windows, a small open-air stage with two pixel musicians performing, strings of paper lanterns and bunting overhead, pixel residents eating, chatting, laughing and dancing along the wooden promenade, a cat-like townsfolk carrying a fish bun, a small round robot holding balloons, an elder telling a story by a lamp post, the lighthouse and starry deep indigo sky above the rooftops. Core palette: deep night indigo #0B1026 sky, #151D42 shadow planes, warm lantern gold #FFC857 lantern glow and window light, beacon coral #FF6B5F bunting and accents, mint-teal #3FE0C5 balloons and sparkles, cream #F4F1E8 highlights. The scene is an even, edge-to-edge panoramic strip of lively street with no single dominant focal object, so any portion stays interesting. Composed as a 16:9 full-bleed hero_page section backdrop. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Pixel-art festival harbor street at night with lanterns, shops, performers and residents
-
----
-
-### Image 8: ending_dawn.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Ending full-bleed dawn backdrop (Slide 14) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 16:9 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Authentic retro 16-bit pixel art on a crisp discrete pixel grid with zero anti-aliasing or soft blur, clean pixel-stepped silhouettes, subtle one-pixel darker outlines, limited palette shading and classic dithered sky transitions. A dawn vista of a floating starport harbor: a bright pixel sun rises at the horizon over the cloud sea in the left third, spreading banded dithered sky of pale cream #FBF1DC, morning gold #F0A93B and dawn coral #E8553E, while the floating harbor docks, lantern houses and lighthouse on the lower-left glow softly in the morning light with cool teal #178C86 shadows in the wooden platforms. One airship lifts off from the harbor and sails toward the sun, leaving a soft stepped pixel cloud trail. Core palette: pale cream #FBF1DC sky bands, morning gold #F0A93B sunlight and windows, dawn coral #E8553E sky bands and streaks, teal #178C86 harbor shadows, deep indigo #0B1026 only for the highest sky edge. Keep the right-middle area of the bright sky as calm open space reserved for native closing typography, with the sun, harbor and departing airship in the left and lower-left. Composed as a 16:9 full-bleed hero_page ending backdrop. NO text, letters, numbers, signs, watermarks, or written symbols anywhere. Color values are rendering guidance only — do not display HEX codes or color names as text.
-
-**Alt Text**:
-> Pixel-art dawn over the floating starport harbor with an airship departing toward the rising sun
+> Dark pixel-art anchor ground with a soft amber nebula glow in the lower-right and a low island silhouette horizon
 
 ---

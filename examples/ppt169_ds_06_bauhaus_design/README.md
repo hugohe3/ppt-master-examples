@@ -1,14 +1,9 @@
-# ppt169_ds_06_bauhaus_design
+# 包豪斯百年 · 从魏玛工坊到数字设计语言 (`ppt169_ds_06_bauhaus_design`)
 
-DeepSeek-Flash Showcase #06 · 15 slides · 16:9
+- **Slides**: 16 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 包豪斯百年设计运动 16 页建筑与教学谱系专刊（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，仅 37.79 积分、较旧版省 25%）。等明度冲突从 73.3% 归零至 0%、box_stripes=0，融汇 27 幅建筑/器物档案图、2 张原生 Excel 图表、2 张原生表与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 24m20s · 50.65 Qoder credits
+## Exports
 
-Zero-steering prompt natively resolves into an authentic Bauhaus primary-color grid cover across 15 slides with concentric Vorkurs curriculum geometry, a cobalt ×9 pause, 2 native Excel charts, and 1 native lineage table.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_06_bauhaus_design.pptx) includes 2 editable Excel chart(s) and 1 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image sources](images/image_sources.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_06_bauhaus_design.pptx`

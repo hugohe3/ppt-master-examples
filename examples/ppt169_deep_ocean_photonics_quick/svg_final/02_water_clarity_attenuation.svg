@@ -1,67 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="Inter" font-size="18">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
   <defs>
-    <linearGradient id="pelagicBg" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0%" stop-color="#091B33"/>
-      <stop offset="48%" stop-color="#061121"/>
-      <stop offset="100%" stop-color="#040A14"/>
-    </linearGradient>
-    <radialGradient id="formulaGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.09"/>
-      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.03"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="p02-bg-glow" cx="0.72" cy="0.24" r="0.58">
+      <stop offset="0%" stop-color="#0D2F47" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#060E18" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <rect id="p02-bg" x="0" y="0" width="1280" height="720" fill="url(#pelagicBg)"/>
-  <ellipse id="p02-formula-aura" data-pptx-role="decoration" cx="1012" cy="242" rx="190" ry="76" fill="url(#formulaGlow)"/>
-  <line id="p02-top-rule" data-pptx-role="decoration" x1="72" y1="36" x2="1208" y2="36" stroke="#183252" stroke-width="1"/>
-  <line id="p02-col-divider" data-pptx-role="decoration" x1="792" y1="156" x2="792" y2="640" stroke="#183252" stroke-width="1"/>
-  <line id="p02-footer-rule" data-pptx-role="decoration" x1="72" y1="670" x2="1208" y2="670" stroke="#152B47" stroke-width="1"/>
+  <rect width="1280" height="720" fill="#060E18" />
+  <rect id="p02-ambient-glow" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#p02-bg-glow)" />
+  <line id="p02-top-rule" data-pptx-role="decoration" x1="64" y1="148" x2="1216" y2="148" stroke="#1B344D" stroke-width="1" />
+  <line id="p02-col-divider" data-pptx-role="decoration" x1="494" y1="170" x2="494" y2="646" stroke="#1B344D" stroke-width="1" />
 
-  <g id="p02-header" data-pptx-bounds="72 46 1136 88">
-    <text x="72" y="64" font-family="IBM Plex Mono" font-size="14" font-weight="700" letter-spacing="2" fill="#38BDF8">01 · OPTICAL PHYSICS</text>
-    <text x="72" y="108" font-family="Space Grotesk" font-size="34" font-weight="700" fill="#F8FAFC">Blue-Green Clarity Extends Optical Reach Nearly 10×</text>
-    <rect x="72" y="124" width="76" height="3" fill="#38BDF8"/>
+  
+  <g id="p02-header" data-pptx-bounds="64 34 1152 106">
+    <text x="64" y="48" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" letter-spacing="1.6" fill="#22D3EE">01 · SUBSEA OPTICAL PHYSICS</text>
+    <text x="64" y="92" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="bold" fill="#F0F6FC">Water Clarity Governs Optical Reach Nearly Tenfold</text>
+    <text x="64" y="126" font-size="18" fill="#94B2CC">Beer-Lambert exponential decay for a 5 W, 470 nm link at 100 Mbps (BER &lt; 10⁻⁶)</text>
   </g>
 
-  <g id="p02-chart-header" data-pptx-bounds="72 154 700 56">
-    <text x="72" y="177" font-family="Space Grotesk" font-size="20" font-weight="700" fill="#E2EDF8">100 Mbps Optical Link Reach by Jerlov Water Clarity</text>
-    <text x="72" y="203" font-size="17" fill="#A8BDD4">Error-free range (m) · 5 W 470 nm TX · BER &lt; 10<tspan baseline-shift="super" font-size="12">−6</tspan></text>
+  
+  <g id="p02-beer-lambert-formula" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="186" data-pptx-width="412" data-pptx-height="92" data-pptx-bounds="64 186 412 92">
+    <metadata type="application/json">
+      {"latex":"I(r) = I_0 e^{-c(\\lambda)r},\\quad c(\\lambda) = a(\\lambda) + b(\\lambda)","display":"block","font_size":22,"color":"#22D3EE","align":"left"}
+    </metadata>
+    <text font-weight="bold" font-size="22" font-family="'Cambria Math', serif" fill="#22D3EE" x="64" y="218">I(r) = I₀ e⁻ᶜ⁽λ⁾ʳ</text><text font-weight="bold" font-size="22" font-family="'Cambria Math', serif" fill="#22D3EE" x="64" y="252">c(λ) = a(λ) + b(λ)</text></g>
+
+  
+  <g id="p02-physics-notes" data-pptx-bounds="64 162 412 492">
+    <text x="64" y="176" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" letter-spacing="1.1" fill="#6B8AA6">BEER-LAMBERT ATTENUATION LAW</text>
+    <line x1="64" y1="286" x2="464" y2="286" stroke="#1B344D" stroke-width="1" />
+
+    
+  <g transform="translate(64, 308)" fill="none" stroke="#22D3EE" stroke-width="2">
+    <path d="M3 12c.576 -.643 1.512 -1.017 2.5 -1c.988 -.017 1.924 .357 2.5 1c.576 .643 1.512 1.017 2.5 1c.988 .017 1.924 -.357 2.5 -1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 16c.576 -.643 1.512 -1.017 2.5 -1c.988 -.017 1.924 .357 2.5 1c.576 .643 1.512 1.017 2.5 1c.988 .017 1.924 -.357 2.5 -1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 8c.576 -.643 1.512 -1.017 2.5 -1c.988 -.017 1.924 .357 2.5 1c.576 .643 1.512 1.017 2.5 1c.988 .017 1.924 -.357 2.5 -1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M20 7l-3 5h4l-3 5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-
-  <g id="jerlov-optical-reach" data-pptx-bounds="72 218 698 384" font-size="16" fill="#F1F5F9" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" data-pptx-fallback-sha256="bcaef3b601200446e1e166721b587f6d67774f95641ac5c260f3728b6c7ebbe6"><metadata type="application/json">{"x":72,"y":218,"width":698,"height":384,"style":{"colors":["#38BDF8"],"font_family":"Inter","axis_font_size":16,"axis_title_font_size":16,"legend_font_size":16},"categories":["Jerlov I (Abyssal)","Jerlov IB (Open)","Jerlov II (Shelf)","Jerlov 1C (Coastal)","Jerlov 5C (Harbor)"],"axis_titles":{"value":"Error-Free Optical Range (m)"},"plot_area":{"x":241.0,"y":232.4,"width":491.92,"height":304.8},"axes":{"category":{"label_position":"low","color":"#F1F5F9"},"value":{"minimum":0.0,"maximum":125.0,"major_unit":25.0,"number_format":"0\"m\"","label_position":"high","major_gridlines":false,"color":"#A8BDD4","cross_between":"between"}},"type":"bar","grouping":"clustered","gap_width":80,"overlap":-12,"series":[{"name":"100 Mbps Optical Reach","values":[108,82,54,28,11]}],"data_labels":{"show_value":true,"number_format":"0\"m\"","position":"outside_end","font_size":16,"color":"#F1F5F9","bold":true},"name":"jerlov-optical-reach"}</metadata><g id="jerlov-optical-reach-chartArea"><!-- chart-plot-area: object=jerlov-optical-reach x=241 y=232.4 width=491.92 height=304.8 --><g id="jerlov-optical-reach-value-axis"><text x="421" y="594.8" text-anchor="middle" fill="#38BDF8" font-weight="bold">Error-Free Optical Range (m)</text><text x="241" y="562.8" text-anchor="middle" fill="#A8BDD4">0m</text><line x1="241" x2="241" y1="232.4" y2="537.2" stroke="#A8BDD4" stroke-width="1.35" /><text x="339.39" y="562.8" text-anchor="middle" fill="#A8BDD4">25m</text><text x="437.77" y="562.8" text-anchor="middle" fill="#A8BDD4">50m</text><text x="536.15" y="562.8" text-anchor="middle" fill="#A8BDD4">75m</text><text x="634.54" y="562.8" text-anchor="middle" fill="#A8BDD4">100m</text><text x="732.92" y="562.8" text-anchor="middle" fill="#A8BDD4">125m</text></g><g id="jerlov-optical-reach-grid" /><g id="jerlov-optical-reach-categories"><text x="72" y="266.88">Jerlov I (Abyssal)</text><text x="72" y="327.84">Jerlov IB (Open)</text><text x="72" y="388.8">Jerlov II (Shelf)</text><text x="72" y="449.76">Jerlov 1C (Coastal)</text><text x="72" y="510.72">Jerlov 5C (Harbor)</text></g><g id="jerlov-optical-reach-bars"><rect x="241" y="245.95" width="425.02" height="33.87" fill="#38BDF8" /><rect x="241" y="306.91" width="322.7" height="33.87" fill="#38BDF8" /><rect x="241" y="367.87" width="212.51" height="33.87" fill="#38BDF8" /><rect x="241" y="428.83" width="110.19" height="33.87" fill="#38BDF8" /><rect x="241" y="489.79" width="43.29" height="33.87" fill="#38BDF8" /><text x="674.02" y="266.88" font-weight="bold">108m</text><text x="571.7" y="327.84" font-weight="bold">82m</text><text x="461.51" y="388.8" font-weight="bold">54m</text><text x="359.19" y="449.76" font-weight="bold">28m</text><text x="292.29" y="510.72" font-weight="bold">11m</text></g><g id="jerlov-optical-reach-annotations"><line x1="634.54" x2="634.54" y1="232.4" y2="537.2" stroke="#2DD4BF" stroke-width="1.6" stroke-dasharray="6 4" /><text x="640.54" y="531.3" fill="#2DD4BF" font-size="13.12" font-weight="bold">100 m Handoff</text></g></g></g>
-
-  <text id="p02-chart-source" data-pptx-role="footer" x="72" y="636" font-size="14" fill="#94A3B8">Scenario propagation model across Jerlov optical water types (I through 5C).</text>
-
-  <g id="p02-formula-frame" data-pptx-bounds="816 156 392 162">
-    <path d="M816 182 V160 H840 M1184 160 H1208 V182 M816 294 V316 H840 M1184 316 H1208 V294" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
-    <text x="832" y="185" font-family="IBM Plex Mono" font-size="13" font-weight="700" letter-spacing="1.4" fill="#38BDF8">BEER-LAMBERT ATTENUATION LAW</text>
-    <text x="832" y="302" font-size="17" fill="#A8BDD4">c(λ) = a(λ) + b(λ) · loss + scatter</text>
+    <text x="98" y="326" font-size="20" font-weight="bold" fill="#F0F6FC">Pelagic Window: c(λ) ≈ 0.04 m⁻¹</text>
+    <text font-size="18" fill="#94B2CC" x="98" y="356">Clear abyssal Jerlov I water reaches</text><text font-size="18" fill="#94B2CC" x="98" y="381">108 m at 100 Mbps (BER &lt; 10⁻⁶).</text><g transform="translate(64, 418)" fill="none" stroke="#E8A838" stroke-width="2">
+    <path d="M3 12h4l3 8l4 -16l3 8h4" stroke-linecap="round" stroke-linejoin="round" />
   </g>
+    <text x="98" y="436" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#F0F6FC">Particulate Scattering Penalty</text>
+    <text font-size="18" fill="#94B2CC" x="98" y="466">Shoreward turbidity cuts optical</text><text font-size="18" fill="#94B2CC" x="98" y="491">reach nearly 10× down to 11 m.</text><line x1="64" y1="522" x2="464" y2="522" stroke="#1B344D" stroke-width="1" />
 
-  <g id="p02-beer-lambert-omml" data-pptx-replace-with="formula" data-pptx-x="832" data-pptx-y="202" data-pptx-width="360" data-pptx-height="74" data-pptx-bounds="832 202 360 74">
-    <metadata type="application/json">{"latex":"I(z) = I_0 \\, e^{-c(\\lambda)z}","display":"block","font_size":30,"color":"#F8FAFC","align":"center"}</metadata>
-    <text x="1012" y="252" text-anchor="middle" font-size="30" font-weight="600" fill="#F8FAFC">I(z) = I<tspan baseline-shift="sub" font-size="20">0</tspan> · e<tspan baseline-shift="super" font-size="20">−c(λ)z</tspan></text>
+    <text x="64" y="574" font-family="'Space Grotesk', sans-serif" font-size="40" font-weight="bold" fill="#E8A838">1,000–10,000×</text>
+    <text font-size="18" fill="#F0F6FC" x="64" y="608">Bandwidth over subsea acoustics</text><text font-size="18" fill="#94B2CC" x="64" y="633">even across coastal scattering zones.</text></g>
+
+  
+  <g id="p02-reach-chart" data-pptx-bounds="516 170 700 478" font-size="17" fill="#F0F6FC" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" font-family="Inter" data-pptx-fallback-sha256="6f4469547cdf2ff8706dee74ed8a67f6324d664463fa922e04ab6248f0f1a6de"><metadata type="application/json">{"x":516,"y":170,"width":700,"height":478,"style":{"colors":["#22D3EE"],"font_family":"Inter","axis_font_size":17,"axis_title_font_size":17,"legend_font_size":17},"categories":["Jerlov I (Abyssal)","Jerlov IB (Open Ocean)","Continental Shelf","Coastal Water","Turbid Harbor"],"axis_titles":{"value":"100 Mbps Optical Reach (m) at BER &lt; 10⁻⁶"},"plot_area":{"x":736.26,"y":185.3,"width":440.25,"height":393.85},"axes":{"category":{"label_position":"low","color":"#F0F6FC"},"value":{"minimum":0.0,"maximum":125.0,"major_unit":25.0,"number_format":"0\"m\"","label_position":"high","major_gridlines":false,"color":"#94B2CC","cross_between":"between"}},"type":"bar","grouping":"clustered","gap_width":80,"overlap":-12,"series":[{"name":"470 nm Reach (m)","values":[108,82,54,28,11],"point_colors":["#22D3EE","#0EA5E9","#0284C7","#1D6FA5","#3B5B78"]}],"data_labels":{"show_value":true,"number_format":"0\"m\"","position":"outside_end","font_size":17,"color":"#F0F6FC","bold":true},"name":"p02-reach-chart"}</metadata><g id="p02-reach-chart-chartArea"><g id="p02-reach-chart-value-axis"><text x="866" y="640.35" text-anchor="middle" fill="#22D3EE" font-weight="bold">100 Mbps Optical Reach (m) at BER &lt; 10⁻⁶</text><text x="736.26" y="606.35" text-anchor="middle" fill="#94B2CC">0m</text><line x1="736.26" x2="736.26" y1="185.3" y2="579.15" stroke="#94B2CC" stroke-width="1.35" /><text x="824.31" y="606.35" text-anchor="middle" fill="#94B2CC">25m</text><text x="912.36" y="606.35" text-anchor="middle" fill="#94B2CC">50m</text><text x="1000.41" y="606.35" text-anchor="middle" fill="#94B2CC">75m</text><text x="1088.46" y="606.35" text-anchor="middle" fill="#94B2CC">100m</text><text x="1176.51" y="606.35" text-anchor="middle" fill="#94B2CC">125m</text></g><g id="p02-reach-chart-grid" /><g id="p02-reach-chart-categories"><text x="516" y="228.94">Jerlov I (Abyssal)</text><text x="516" y="307.71">Jerlov IB (Open Ocean)</text><text x="516" y="386.48">Continental Shelf</text><text x="516" y="465.25">Coastal Water</text><text x="516" y="544.01">Turbid Harbor</text></g><g id="p02-reach-chart-bars"><rect x="736.26" y="202.8" width="380.38" height="43.76" fill="#22D3EE" /><rect x="736.26" y="281.57" width="288.8" height="43.76" fill="#0EA5E9" /><rect x="736.26" y="360.34" width="190.19" height="43.76" fill="#0284C7" /><rect x="736.26" y="439.11" width="98.62" height="43.76" fill="#1D6FA5" /><rect x="736.26" y="517.88" width="38.74" height="43.76" fill="#3B5B78" /><text x="1125.14" y="228.94" font-weight="bold">108m</text><text x="1033.57" y="307.71" font-weight="bold">82m</text><text x="934.95" y="386.48" font-weight="bold">54m</text><text x="843.38" y="465.25" font-weight="bold">28m</text><text x="783.51" y="544.01" font-weight="bold">11m</text></g><g id="p02-reach-chart-annotations"><line x1="1088.46" x2="1088.46" y1="185.3" y2="579.15" stroke="#E8A838" stroke-width="1.6" stroke-dasharray="6 4" /><text x="1082.46" y="572.88" text-anchor="end" fill="#E8A838" font-size="13.94" font-weight="bold">100 m handoff zone</text></g></g></g>
+
+  
+  <g id="p02-footer" data-pptx-role="footer" data-pptx-bounds="64 676 1152 24" fill="#6B8AA6" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <text x="64" y="692">SCENARIO DATA · 5 W 470 nm LINK BUDGET · JERLOV CLASSIFICATION</text>
+    <text x="1216" y="692" text-anchor="end">02 / 09</text>
   </g>
-
-  <g id="p02-insight-1" data-pptx-bounds="816 340 392 88">
-    <rect x="816" y="344" width="3" height="76" fill="#38BDF8"/>
-    <text x="834" y="364" font-family="Space Grotesk" font-size="19" font-weight="700" fill="#F8FAFC">Abyssal Absorption Minimum</text>
-    <text x="834" y="392" fill="#CBD5E1">Attenuation c(λ) nears 0.04 m<tspan baseline-shift="super" font-size="12">−1</tspan><tspan x="834" dy="25">in clear Jerlov I deep water.</tspan></text>
-  </g>
-
-  <g id="p02-insight-2" data-pptx-bounds="816 446 392 88">
-    <rect x="816" y="450" width="3" height="76" fill="#F59E0B"/>
-    <text x="834" y="470" font-family="Space Grotesk" font-size="19" font-weight="700" fill="#F8FAFC">Coastal Scattering Ceiling</text>
-    <text x="834" y="498" fill="#CBD5E1">Particulate scattering b(λ) cuts<tspan x="834" dy="25">turbid harbor reach to 11 m.</tspan></text>
-  </g>
-
-  <g id="p02-insight-3" data-pptx-bounds="816 552 392 88">
-    <rect x="816" y="556" width="3" height="76" fill="#2DD4BF"/>
-    <text x="834" y="576" font-family="Space Grotesk" font-size="19" font-weight="700" fill="#F8FAFC">3–4 Orders of Magnitude Gain</text>
-    <text x="834" y="604" fill="#CBD5E1">470 nm links beat acoustics by<tspan x="834" dy="25">1,000–10,000× at BER &lt; 10</tspan><tspan baseline-shift="super" font-size="12">−6</tspan><tspan>.</tspan></text>
-  </g>
-
-  <text id="p02-footer-text" data-pptx-role="footer" x="72" y="696" font-family="IBM Plex Mono" font-size="12" letter-spacing="1.2" fill="#94A3B8">DEEP-OCEAN PHOTONICS · 470 NM ARCHITECTURE</text>
-  <text id="p02-page-num" data-pptx-role="page-number" x="1208" y="696" text-anchor="end" font-family="IBM Plex Mono" font-size="12" font-weight="700" fill="#38BDF8">02 / 09</text>
 </svg>

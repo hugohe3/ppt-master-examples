@@ -1,14 +1,9 @@
-# ppt169_ds_07_quantum_blueprint
+# 超导量子计算机工程蓝图 · 从制冷机到纠错 (`ppt169_ds_07_quantum_blueprint`)
 
-DeepSeek-Flash Showcase #07 · 15 slides · 16:9
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 量子计算硬件路线 15 页纯矢量工程蓝图（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，51.66 积分，仅 310 KB 极致轻量）。旧版 12 处彩条框彻底归零，全套 0 位图纯 DrawingML 蓝图网格配 2 张原生 Excel 图表、1 张原生规格表与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 27m06s · 51.14 Qoder credits
+## Exports
 
-Zero-steering prompt adopts a pure navy engineering-blueprint aesthetic across 15 slides covering a 5-stage dilution refrigerator schematic, <1.1μs QEC loop, 0.1% threshold pause, and 2 native Excel scaling/BOM charts.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_07_quantum_blueprint.pptx) includes 2 editable Excel chart(s) and 0 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_07_quantum_blueprint.pptx`

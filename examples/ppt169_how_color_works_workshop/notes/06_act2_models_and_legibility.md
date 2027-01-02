@@ -1,0 +1,1 @@
+With light physics and mixing mechanics established, Act Two turns to perceptual color models and the mathematics of legibility. Over the next twenty-five minutes you will see why hue catches attention while relative luminance carries readability, and why color-only signals fail roughly one in twelve men.

@@ -1,14 +1,9 @@
-# ppt169_ds_01_dunhuang_art
+# 敦煌色谱 · 莫高窟壁画与千年修复 (`ppt169_ds_01_dunhuang_art`)
 
-DeepSeek-Flash Showcase #01 · 16 slides · 16:9
+- **Slides**: 16 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 莫高窟 16 页壁画美学与科学修复特展（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导一轮生成，仅 43.97 积分）。采用大石窟拱窗封面、圆形藻井目录、拱窗崖壁与六朝横向胶片演进，配 3 张原生可编辑 Excel 图表（矿物色谱/五类病害占比/十年限流双轴趋势）、飞天氧化化学机制图、无彩条编辑版式与 5 族 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 32m00s · 95.73 Qoder credits
+## Exports
 
-A studio:67 diamond-aperture cover with studio:383/196/85 and B201 sculpted chapter spreads frames 16 Mogao exhibition slides, 4 native Excel charts (mineral pigments, deterioration breakdown, visitor-cap reach), and 108 object animations.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_01_dunhuang_art.pptx) includes 4 editable Excel chart(s) and 0 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image sources](images/image_sources.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_01_dunhuang_art.pptx`

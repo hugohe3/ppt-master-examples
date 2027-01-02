@@ -1,86 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC" font-size="20">
-  <rect id="bg-base" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070C16" />
-  <g id="p04-header" data-pptx-bounds="64 44 1152 90">
-    <rect x="64" y="56" width="8" height="8" fill="#3FD9EA" />
-    <text x="82" y="67" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" letter-spacing="2.2" fill="#3FD9EA">01 · 范式转移 / PARADIGM SHIFT</text>
-    <text x="64" y="104" font-size="34" font-weight="bold" fill="#EDF3FC" font-family="Space Grotesk, Noto Sans SC">范式转移：训练期 Scaling 与推理期 Scaling 的双轮驱动</text>
-    <line x1="64" y1="126" x2="1216" y2="126" stroke="#1B2A42" stroke-width="1" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+  <defs>
+    <linearGradient id="p04Engine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102128" />
+      <stop offset="1" stop-color="#0A1418" />
+    </linearGradient>
+    <marker id="p04Arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,1 10,5 0,9" fill="#F2643D" />
+    </marker>
+  </defs>
+  <rect id="p04-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F4F0E6" />
+
+  <g id="p04-header" data-pptx-bounds="64 30 1152 36">
+    <text x="64" y="50" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.8" fill="#BD4324">§01 / 09 · 范式转移</text>
+    <text x="1216" y="50" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.8" fill="#5F6E72">POST-TRAINING × TEST-TIME COMPUTE</text>
+    <line x1="64" y1="64" x2="1216" y2="64" stroke="#CFC7B8" stroke-width="1" />
   </g>
-  <g id="p04-era-past" data-pptx-bounds="64 158 328 442">
-    <rect x="64" y="158" width="328" height="442" rx="6" fill="#0A1424" stroke="#1A2A42" stroke-width="1" />
-    <text x="88" y="196" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" letter-spacing="2" fill="#7A8FAC">BEFORE 2024</text>
-    <text x="88" y="238" font-size="24" font-weight="bold" fill="#B7C7DD">训练期 Scaling 主导</text>
-    <text fill="#93A8C4" font-size="18" x="88" y="280">大模型能力跃升主要依靠预训练</text><text fill="#93A8C4" font-size="18" x="88" y="308">阶段堆叠参数与万亿 Token</text><rect x="88" y="348" width="128" height="36" rx="4" fill="#101D32" stroke="#243A58" stroke-width="1" />
-    <text x="152" y="371" font-size="15" fill="#B7C7DD" text-anchor="middle">堆叠参数</text>
-    <rect x="228" y="348" width="140" height="36" rx="4" fill="#101D32" stroke="#243A58" stroke-width="1" />
-    <text x="298" y="371" font-size="15" fill="#B7C7DD" text-anchor="middle">万亿 Token</text>
-    <circle cx="228" cy="494" r="62" fill="none" stroke="#27446A" stroke-width="1.5" />
-    <text x="228" y="490" font-size="19" font-weight="bold" fill="#A9BCD6" text-anchor="middle">训练期</text>
-    <text x="228" y="514" font-size="14" fill="#7A8FAC" text-anchor="middle">单轮驱动</text>
+
+  <g id="p04-title" data-pptx-bounds="64 76 1152 72">
+    <text x="64" y="110" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="36" font-weight="700" fill="#112026">范式转移：训练期与推理期的双轮驱动</text>
+    <text x="64" y="142" font-family="'Noto Sans SC'" font-size="19" fill="#56656A">2024 年以前靠参数与 Token 堆叠；2025–2026 年的核心突破，来自 RLVR 与测试时推理扩展。</text>
   </g>
-  <g id="p04-transition" data-pptx-bounds="398 312 68 76">
-    <text x="431" y="332" font-family="IBM Plex Mono, Noto Sans SC" font-size="10" letter-spacing="0.6" fill="#7A8FAC" text-anchor="middle">2024→2026</text>
-    <g id="preset-chevron-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="416 346 32 38" data-pptx-av-adj="val 50000" fill="#3FD9EA" stroke="none">
-    <path d="M 416 346 L 432 346 L 448 365 L 432 384 L 416 384 L 432 365 Z" />
-    </g>
+
+  <g id="p04-left" data-pptx-bounds="64 176 420 402">
+    <text x="64" y="196" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" letter-spacing="0.7" fill="#146773">BEFORE 2024 / TRAINING-TIME SCALING</text>
+    <text x="64" y="246" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="700" fill="#112026">在预训练里堆出能力</text>
+    <text fill="#4D5B60" font-family="'Noto Sans SC'" font-size="19" x="64" y="294">堆叠参数与万亿 Token，</text><text fill="#4D5B60" font-family="'Noto Sans SC'" font-size="19" x="64" y="323">是大模型能力跃升的主要路径。</text><line x1="64" y1="540" x2="336" y2="540" stroke="#112026" stroke-width="1.3" />
+    <rect x="64" y="474" width="48" height="66" fill="#A7B5B2" />
+    <rect x="128" y="446" width="48" height="94" fill="#7F9797" />
+    <rect x="192" y="414" width="48" height="126" fill="#55797C" />
+    <rect x="256" y="380" width="48" height="160" fill="#20434A" />
+    <text x="64" y="568" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#56656A">参数量 × 万亿 Token → 单轴扩张</text>
   </g>
-  <g id="p04-era-now" data-pptx-bounds="470 180 746 110">
-    <text x="470" y="196" font-family="IBM Plex Mono, Noto Sans SC" font-size="13.5" letter-spacing="2" fill="#3FD9EA">2025 — 2026 · CORE BREAKTHROUGH</text>
-    <text x="470" y="240" font-size="30" font-weight="bold" fill="#EDF3FC" font-family="Space Grotesk, Noto Sans SC">RLVR × Test-Time Compute 双轮驱动</text>
+
+  <g id="p04-bridge" data-pptx-bounds="336 368 176 52">
+    <text x="346" y="386" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" letter-spacing="0.5" fill="#B84324">2025 拐点</text>
+    <line x1="346" y1="404" x2="503" y2="404" stroke="#F2643D" stroke-width="3" marker-end="url(#p04Arrow)" />
   </g>
-  <g id="p04-driver-rlvr" data-pptx-bounds="470 262 352 140">
-    <rect x="470" y="262" width="352" height="138" rx="6" fill="#0E1D33" stroke="#263E60" stroke-width="1" />
-    <rect x="470" y="262" width="352" height="3" fill="#3FD9EA" />
+
+  <g id="p04-engine" data-pptx-bounds="512 176 704 396">
+    <rect x="512" y="176" width="704" height="396" fill="url(#p04Engine)" />
+    <rect x="512" y="176" width="704" height="4" fill="#FF6B43" />
+    <text x="540" y="210" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" letter-spacing="0.7" fill="#5EC4CE">2025–2026 / 核心突破</text>
+    <text x="1188" y="210" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.7" fill="#8DA1A3">DUAL ENGINE</text>
+
+    <circle cx="790" cy="350" r="126" fill="none" stroke="#FF6B43" stroke-width="1.2" stroke-opacity="0.30" stroke-dasharray="2,5" />
+    <circle cx="790" cy="350" r="110" fill="#FF6B43" fill-opacity="0.06" stroke="#FF6B43" stroke-width="3.5" />
+    <circle cx="790" cy="350" r="95" fill="none" stroke="#FF6B43" stroke-width="1" stroke-opacity="0.24" />
+    <text x="790" y="342" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="700" fill="#F5EEE1">RLVR</text>
+    <text x="790" y="372" text-anchor="middle" font-family="'Noto Sans SC'" font-size="17" fill="#F1E9DA">可验证强化学习</text>
+    <text x="790" y="399" text-anchor="middle" font-family="'Noto Sans SC'" font-size="14.5" fill="#B9C8C7">自我探索 · 反思纠错</text>
+
+    <circle cx="990" cy="390" r="112" fill="none" stroke="#4DBDCA" stroke-width="1.2" stroke-opacity="0.28" stroke-dasharray="2,5" />
+    <circle cx="990" cy="390" r="98" fill="#4DBDCA" fill-opacity="0.07" stroke="#4DBDCA" stroke-width="3.5" />
+    <circle cx="990" cy="390" r="84" fill="none" stroke="#4DBDCA" stroke-width="1" stroke-opacity="0.24" />
+    <text x="990" y="382" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="21" font-weight="700" fill="#F5EEE1">TEST-TIME</text>
+    <text x="990" y="410" text-anchor="middle" font-family="'Noto Sans SC'" font-size="18.5" fill="#F1E9DA">推理扩展</text>
+    <text x="990" y="432" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" letter-spacing="0.7" fill="#7BD3DB">COMPUTE</text>
+
+    <line x1="540" y1="500" x2="1188" y2="500" stroke="#32464B" stroke-width="1" />
+    <text x="540" y="523" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" letter-spacing="0.6" fill="#9EB1B3">可验证环境 / VERIFIABLE ENVIRONMENTS</text>
     
-  <g transform="translate(492, 284) scale(1.16666666667)" fill="none" stroke="#3FD9EA" stroke-width="2">
-    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M15 19l2 2l4 -4" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(556, 532) scale(0.916666666667)" fill="none" stroke="#D9D0C2" stroke-width="2">
+    <path d="M19 5h-7l-4 14l-3 -6h-2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 13l6 6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 19l6 -6" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="532" y="306" font-size="20.5" font-weight="bold" fill="#EDF3FC">后训练可验证强化学习</text>
-    <text x="532" y="331" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" letter-spacing="1.4" fill="#3FD9EA">RLVR · POST-TRAINING RL</text>
-    <text fill="#A9BAD3" font-size="18" x="492" y="362">在可自动校验环境中自我探索、</text><text fill="#A9BAD3" font-size="18" x="492" y="389">反思纠错</text></g>
-  <g id="p04-driver-ttc" data-pptx-bounds="844 262 372 140">
-    <rect x="844" y="262" width="372" height="138" rx="6" fill="#0E1D33" stroke="#263E60" stroke-width="1" />
-    <rect x="844" y="262" width="372" height="3" fill="#FFB454" />
+    <text x="588" y="550" font-family="'Noto Sans SC'" font-size="18" fill="#EFE7D8">数学证明</text>
     
-  <g transform="translate(866, 284) scale(1.16666666667)" fill="none" stroke="#FFB454" stroke-width="2">
-    <path d="M3 12h4l3 8l4 -16l3 8h4" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(790, 532) scale(0.916666666667)" fill="none" stroke="#D9D0C2" stroke-width="2">
+    <path d="M7 8l-4 4l4 4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M17 8l4 4l-4 4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 4l-4 16" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="906" y="306" font-size="20.5" font-weight="bold" fill="#EDF3FC">测试时推理扩展</text>
-    <text x="906" y="331" font-family="IBM Plex Mono, Noto Sans SC" font-size="13" letter-spacing="1.4" fill="#FFB454">TEST-TIME COMPUTE</text>
-    <text fill="#A9BAD3" font-size="18" x="866" y="362">推理期 Scaling：在测试时</text><text fill="#A9BAD3" font-size="18" x="866" y="389">投入推理算力</text></g>
-  <g id="p04-mechanism" data-pptx-bounds="470 424 746 124">
-    <rect x="470" y="428" width="292" height="116" rx="6" fill="#0C182B" stroke="#223A5C" stroke-width="1" />
-    <text x="486" y="462" font-size="18" font-weight="bold" fill="#EDF3FC">① 可自动校验的环境</text>
-    <rect x="486" y="484" width="76" height="32" rx="4" fill="#12233B" stroke="#2C4A6E" stroke-width="1" />
-    <text x="524" y="505" font-size="14.5" fill="#C3D2E6" text-anchor="middle">数学证明</text>
-    <rect x="568" y="484" width="76" height="32" rx="4" fill="#12233B" stroke="#2C4A6E" stroke-width="1" />
-    <text x="606" y="505" font-size="14.5" fill="#C3D2E6" text-anchor="middle">代码修复</text>
-    <rect x="650" y="484" width="76" height="32" rx="4" fill="#12233B" stroke="#2C4A6E" stroke-width="1" />
-    <text x="688" y="505" font-size="14.5" fill="#C3D2E6" text-anchor="middle">工具执行</text>
-    <g id="preset-chevron-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="768 470 26 32" data-pptx-av-adj="val 50000" fill="#3FD9EA" stroke="none">
-    <path d="M 768 470 L 781 470 L 794 486 L 781 502 L 768 502 L 781 486 Z" />
-    </g>
-    <rect x="798" y="428" width="180" height="116" rx="6" fill="#0C182B" stroke="#223A5C" stroke-width="1" />
-    <text x="814" y="472" font-size="18" font-weight="bold" fill="#EDF3FC">② 自我探索</text>
-    <text x="814" y="498" font-size="18" font-weight="bold" fill="#EDF3FC">反思纠错</text>
-    <g id="preset-chevron-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="984 470 26 32" data-pptx-av-adj="val 50000" fill="#3FD9EA" stroke="none">
-    <path d="M 984 470 L 997 470 L 1010 486 L 997 502 L 984 502 L 997 486 Z" />
-    </g>
-    <rect x="1014" y="428" width="202" height="116" rx="6" fill="#0C182B" stroke="#2E5875" stroke-width="1" />
-    <text x="1030" y="470" font-size="17.5" font-weight="bold" fill="#EDF3FC">③ 更小基础参数</text>
-    <text x="1030" y="498" font-size="17" font-weight="bold" fill="#3FD9EA">接近旗舰级推理上限</text>
+    <text x="822" y="550" font-family="'Noto Sans SC'" font-size="18" fill="#EFE7D8">代码修复</text>
+    
+  <g transform="translate(1016, 532) scale(0.916666666667)" fill="none" stroke="#D9D0C2" stroke-width="2">
+    <path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-  <g id="p04-statement" data-pptx-bounds="470 574 746 46">
-    <rect x="470" y="578" width="3" height="34" fill="#3FD9EA" />
-    <text x="486" y="601" font-weight="bold" fill="#DCE7F6">2025–2026 的核心突破：让模型在可自动校验环境中自我探索、反思纠错</text>
+    <text x="1048" y="550" font-family="'Noto Sans SC'" font-size="18" fill="#EFE7D8">工具执行</text>
   </g>
-  <g id="p04-source" data-pptx-bounds="64 646 760 20">
-    <text x="64" y="660" font-size="12.5" fill="#6E85A6">来源：内部技术分享资料《从 Pre-Training 到 RLVR》· 第一节 范式转移</text>
+
+  <g id="p04-claim" data-pptx-bounds="64 592 1152 52">
+    <line x1="64" y1="598" x2="1216" y2="598" stroke="#F2643D" stroke-width="2" />
+    <text x="64" y="628" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" letter-spacing="0.7" fill="#BD4324">CORE CLAIM /</text>
+    <text x="184" y="629" font-family="'Noto Sans SC'" font-size="25" font-weight="700" fill="#112026">更小的基础参数，释放接近旗舰级的复杂推理上限。</text>
+    <text x="1216" y="628" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#56656A">RLVR × TEST-TIME COMPUTE</text>
   </g>
-  <g id="p04-footer" data-pptx-bounds="64 676 1152 30">
-    <line x1="64" y1="676" x2="1216" y2="676" stroke="#16263E" stroke-width="1" />
-    <text x="64" y="697" font-size="12.5" fill="#6E85A6">从 Pre-Training 到 RLVR · 大模型后训练与推理扩展工程实践</text>
-    <text x="1216" y="697" font-family="IBM Plex Mono, Noto Sans SC" font-size="12.5" fill="#6E85A6" text-anchor="end">04 / 16</text>
+
+  <g id="p04-folio" data-pptx-bounds="64 672 1152 44">
+    <line x1="64" y1="680" x2="1216" y2="680" stroke="#CFC7B8" stroke-width="1" />
+    <text x="64" y="702" font-family="'Noto Sans SC'" font-size="11.5" fill="#56656A">来源：内部技术分享资料《从 Pre-Training 到 RLVR：大模型后训练与推理扩展工程实践》</text>
+    <text x="1216" y="702" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" fill="#4C5D61">04 / 15</text>
   </g>
 </svg>

@@ -1,12 +1,9 @@
-# ppt169_pritzker_2026_gemini4_helium
+# Gemini 4 Helium (XHigh) · 11 分钟极速零中断、五重雕塑构图与三组 Morph (`ppt169_pritzker_2026_gemini4_helium`)
 
-- **Model**: Gemini 4 Helium (XHigh)
-- **Runtime**: Antigravity
-- **PPT Master**: v8.4.1 (`d30c0e26`)
-- **Mode**: Quick (Default)
-- **Slides**: 17
-- **Duration**: 9m47s* (active generation after env/proxy setup; 29m00s total wall clock incl. waiting for user approval)
-- **Native Objects**: 2 Excel charts + 1 PowerPoint table (63 cells) + 5 Office presets + 2 deterministic Morph pairs
-- **Media**: 36 embedded images (25 article photos + 2 AI gallery grounds + 8 transparent AI ink-and-gouache architectural vignettes + 1 Natural Earth vector world map)
-- **Source**: https://mp.weixin.qq.com/s/_ahpUeyo-L7tc9fSpT9-qw
-- **Notes**: Refreshed from v8.4.0 (`837ebe1c`, 18 slides) to v8.4.1 (`d30c0e26`, 17 slides). Session included brief user approvals only for installing missing `uharfbuzz` and enabling `--allow-private-hosts` for a local Fake-IP proxy; zero content, palette, or layout steering.
+- **Slides**: 17 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: Gemini 4 Helium (XHigh)（Antigravity）在 PPT Master v8.6.0+ 默认 Quick Mode 下仅用时 11m11s 无中断完成 17 页建筑策展画册（0 阻断 / 0 警告，RGB3=0%，box_stripes=0）。全稿采纳 5 组雕塑构图（含 studio:205 双倾斜胶片与 B485、C030、C063、C014），含 1 张原生 Excel 图表、1 张原生全景对照表、3 组确定性跨页 Morph、三圆布尔交集建筑哲学图、7 处实体感 Office 预设形状与 OFL 字体子集嵌入。
+
+## Exports
+
+- `exports/ppt169_pritzker_2026_gemini4_helium.pptx`

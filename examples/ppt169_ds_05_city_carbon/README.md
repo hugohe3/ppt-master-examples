@@ -1,15 +1,9 @@
-# ppt169_ds_05_city_carbon
+# 零碳交通与微电网 · 城市更新白皮书 (`ppt169_ds_05_city_carbon`)
 
-DeepSeek-Flash Showcase #05 · 13 slides · 16:9
+- **Slides**: 16 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 城市碳中和 16 页政策路线与减排核算报告（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，51.35 积分）。等明度冲突大降且零彩条框，含 2 张原生 Excel 图表、1 张原生核算表、纯页面切换与 OFL 字体子集嵌入（0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 15m27s · 32.59 Qoder credits
+## Exports
 
-A C014 curved skyline cover and restrained B450/B506/C003/B527 spreads frame a 13-slide V2G decarbonization blueprint, published as a matched plain-shapes + native-charts-and-tables pair (3 Excel charts & 1 native ledger table).
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint (editable shapes)](exports/ppt169_ds_05_city_carbon.pptx) — DrawingML shapes version (0 native charts/tables).
-- [PowerPoint (native charts & tables)](exports/ppt169_ds_05_city_carbon_native_charts_tables.pptx) — includes 3 editable Excel chart(s) and 1 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_05_city_carbon.pptx`

@@ -6,303 +6,287 @@
       "duration": 0.45
     },
     "animation": {
-      "effect": "entrance_fade",
+      "effect": "none",
       "duration": 0.5,
-      "trigger": "with-previous",
-      "stagger": 0.2
+      "trigger": "with-previous"
     }
   },
   "slides": {
-    "01_kiosk_home": {
+    "01_cover": {
       "groups": {
-        "cover-kicker": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "cover-title": { "effect": "entrance_rise_up", "order": 2, "delay": 0.1, "duration": 0.6 },
-        "cover-lead": { "effect": "entrance_fade", "order": 3, "delay": 0.28, "duration": 0.5 },
-        "cover-metrics": { "effect": "entrance_fade", "order": 4, "delay": 0.35, "duration": 0.55 },
-        "entry-zones": { "effect": "entrance_rise_up", "order": 5, "delay": 0.45, "duration": 0.45 },
-        "entry-pits": { "effect": "entrance_rise_up", "order": 6, "delay": 0.55, "duration": 0.45 },
-        "entry-artifacts": { "effect": "entrance_rise_up", "order": 7, "delay": 0.65, "duration": 0.45 },
-        "entry-visitor": { "effect": "entrance_rise_up", "order": 8, "delay": 0.75, "duration": 0.45 }
-      }
-    },
-    "02_three_zones": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "01_kiosk_home",
-        "pairs": {
-          "museum-hero-exterior": {
-            "from": "cover-exterior-hero",
-            "to": "zones-exterior-banner"
-          }
-        }
-      },
-      "groups": {
-        "zones-header": { "effect": "entrance_fade", "order": 1, "delay": 0.25, "duration": 0.5 },
-        "zones-date-tag": { "effect": "entrance_fade", "order": 2, "delay": 0.35, "duration": 0.45 },
-        "zone-card-1": { "effect": "entrance_rise_up", "order": 3, "delay": 0.45, "duration": 0.5 },
-        "zone-card-2": { "effect": "entrance_rise_up", "order": 4, "delay": 0.6, "duration": 0.5 },
-        "zone-card-3": { "effect": "entrance_rise_up", "order": 5, "delay": 0.75, "duration": 0.5 },
-        "zones-shortcuts-label": { "effect": "entrance_fade", "order": 6, "delay": 0.9, "duration": 0.35 },
-        "zones-shortcut-pits": { "effect": "entrance_fade", "order": 7, "delay": 0.92, "duration": 0.35 },
-        "zones-shortcut-gold": { "effect": "entrance_fade", "order": 8, "delay": 0.96, "duration": 0.35 },
-        "zones-shortcut-scale": { "effect": "entrance_fade", "order": 9, "delay": 1.0, "duration": 0.35 },
-        "zones-shortcut-table": { "effect": "entrance_fade", "order": 10, "delay": 1.04, "duration": 0.35 }
-      }
-    },
-    "03_century_timeline": {
-      "transition": { "effect": "push", "duration": 0.55 },
-      "groups": {
-        "ch1-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "tl-spine-band": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.2, "duration": 0.7 },
-        "tl-m1": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m2": { "effect": "entrance_fade", "order": 4, "delay": 0.75, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m3": { "effect": "entrance_fade", "order": 5, "delay": 1.05, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m4": { "effect": "entrance_fade", "order": 6, "delay": 1.35, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m5": { "effect": "entrance_fade", "order": 7, "delay": 1.65, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m6": { "effect": "entrance_fade", "order": 8, "delay": 1.95, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m7": { "effect": "entrance_fade", "order": 9, "delay": 2.25, "duration": 0.35, "after_effect": { "type": "dim", "color": "#5E6760" } },
-        "tl-m8": { "effect": "entrance_fade", "order": 10, "delay": 2.55, "duration": 0.45 },
-        "ch1-c14-strip": { "effect": "entrance_rise_up", "order": 11, "delay": 2.75, "duration": 0.5 }
-      }
-    },
-    "04_pits_comparison": {
-      "groups": {
-        "pits-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "pits-conflict-kpi": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.5 },
-        "pits-matrix-table": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.55 }
-      }
-    },
-    "05_royal_city": {
-      "transition": { "effect": "push", "duration": 0.55 },
-      "groups": {
-        "ch2-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "rc-stage-flow": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.2, "duration": 0.75 },
-        "rc-gold-banner": { "effect": "entrance_rise_up", "order": 3, "delay": 0.55, "duration": 0.55 }
-      }
-    },
-    "06_gold_weight_chart": {
-      "groups": {
-        "gw-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "gold-weight-chart": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
-        "gw-disclosure": { "effect": "entrance_rise_up", "order": 3, "delay": 0.35, "duration": 0.5 },
-        "gw-alloy": { "effect": "entrance_rise_up", "order": 4, "delay": 0.5, "duration": 0.5 }
-      }
-    },
-    "07_artifact_gallery": {
-      "transition": { "effect": "reveal", "duration": 0.55 },
-      "groups": {
-        "gal-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "gallery-standing-photo": { "effect": "entrance_rise_up", "order": 2, "delay": 0.12, "duration": 0.5 },
-        "gal-label-1": { "effect": "entrance_fade", "order": 3, "delay": 0.22, "duration": 0.4 },
-        "gal-card-2": { "effect": "entrance_rise_up", "order": 4, "delay": 0.24, "duration": 0.5 },
-        "gal-card-3": { "effect": "entrance_rise_up", "order": 5, "delay": 0.36, "duration": 0.5 },
-        "gal-card-4": { "effect": "entrance_rise_up", "order": 6, "delay": 0.48, "duration": 0.5 },
-        "gal-sub-1": { "effect": "entrance_fade", "order": 7, "delay": 0.62, "duration": 0.4 },
-        "gal-sub-2": { "effect": "entrance_fade", "order": 8, "delay": 0.72, "duration": 0.4 },
-        "gal-sub-3": { "effect": "entrance_fade", "order": 9, "delay": 0.82, "duration": 0.4 }
-      }
-    },
-    "08_standing_figure": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "07_artifact_gallery",
-        "pairs": {
-          "standing-figure-hero": {
-            "from": "gallery-standing-photo",
-            "to": "sf-hero-photo"
-          }
-        }
-      },
-      "groups": {
-        "sf-header": { "effect": "entrance_fade", "order": 1, "delay": 0.25, "duration": 0.45 },
-        "sf-dimensions": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "delay": 0.4, "duration": 0.45 },
-            { "effect": "emphasis_grow_shrink", "effect_options": { "size": 104 }, "order": 3, "delay": 0.9, "duration": 0.45, "auto_reverse": true }
-          ]
-        },
-        "sf-highlights": { "effect": "entrance_rise_up", "order": 4, "delay": 0.6, "duration": 0.5 },
-        "sf-curator-btn": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.4 },
-        "sf-curator-panel": {
+        "cover-title-block": {
           "effect": "entrance_fade",
-          "order": 6,
+          "duration": 0.55,
           "delay": 0.0,
+          "order": 1
+        },
+        "cover-cta-enter": {
+          "effect": "entrance_fade",
           "duration": 0.45,
-          "trigger": "on-click",
-          "trigger_shape": "sf-curator-btn"
+          "delay": 0.25,
+          "order": 2
+        },
+        "cover-quick-links": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.35,
+          "order": 3
+        },
+        "cover-metrics-strip": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.45,
+          "order": 4
         }
       }
     },
-    "09_sacred_tree": {
+    "04_section_archaeology": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.55
+      },
+      "groups": {
+        "arch-panorama": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "left"
+          },
+          "duration": 0.6,
+          "delay": 0.0,
+          "order": 1
+        },
+        "chapter-01-intro": {
+          "effect": "entrance_fade",
+          "duration": 0.55,
+          "delay": 0.2,
+          "order": 2
+        }
+      }
+    },
+    "05_archaeology_timeline": {
+      "groups": {
+        "timeline-spine-1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.35,
+          "delay": 0.0,
+          "order": 1
+        },
+        "timeline-spine-2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.35,
+          "delay": 0.1,
+          "order": 2
+        },
+        "timeline-spine-3": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.35,
+          "delay": 0.2,
+          "order": 3
+        },
+        "timeline-spine-4": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.35,
+          "delay": 0.3,
+          "order": 4
+        },
+        "timeline-spine-5": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.35,
+          "delay": 0.4,
+          "order": 5
+        },
+        "timeline-stage-labels": {
+          "effect": "entrance_fade",
+          "duration": 0.4,
+          "delay": 0.35,
+          "order": 6
+        },
+        "c14-breakthrough": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.55,
+          "order": 7
+        }
+      }
+    },
+    "07_section_treasures_depth": {
+      "transition": {
+        "effect": "fade",
+        "duration": 0.55
+      },
+      "groups": {
+        "monumental-display-type": {
+          "effect": "entrance_fade",
+          "duration": 0.55,
+          "delay": 0.0,
+          "order": 1
+        },
+        "morph-bronze-mask": {
+          "effect": "entrance_zoom",
+          "effect_options": {
+            "direction": "in_slightly"
+          },
+          "duration": 0.6,
+          "delay": 0.15,
+          "order": 2
+        },
+        "chapter-02-kicker": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.35,
+          "order": 3
+        },
+        "treasures-jump-rail": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.45,
+          "order": 4
+        }
+      }
+    },
+    "08_artifact_protruding_mask": {
       "transition": {
         "effect": "morph",
-        "effect_options": { "morph_by": "object" },
+        "effect_options": {
+          "morph_by": "object"
+        },
         "duration": 0.85
       },
       "morph": {
-        "from": "08_standing_figure",
+        "from": "07_section_treasures_depth",
         "pairs": {
-          "exhibit-stage-backdrop": {
-            "from": "exhibit-stage-backdrop",
-            "to": "exhibit-stage-backdrop"
+          "sanxingdui-bronze-mask": {
+            "from": "morph-bronze-mask",
+            "to": "morph-bronze-mask"
           }
         }
       },
       "groups": {
-        "tr-hero-photo": { "effect": "entrance_fade", "order": 1, "delay": 0.2, "duration": 0.55 },
-        "tr-header": { "effect": "entrance_fade", "order": 2, "delay": 0.3, "duration": 0.45 },
-        "tr-dimensions": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.45 },
-            { "effect": "emphasis_grow_shrink", "effect_options": { "size": 104 }, "order": 4, "delay": 0.95, "duration": 0.45, "auto_reverse": true }
-          ]
-        },
-        "tr-anatomy": { "effect": "entrance_rise_up", "order": 5, "delay": 0.62, "duration": 0.5 },
-        "tree-curator-btn": { "effect": "entrance_fade", "order": 6, "delay": 0.8, "duration": 0.4 },
-        "tree-curator-panel": {
+        "mask-dimensions": {
           "effect": "entrance_fade",
-          "order": 7,
-          "delay": 0.0,
           "duration": 0.45,
-          "trigger": "on-click",
-          "trigger_shape": "tree-curator-btn"
-        }
-      }
-    },
-    "10_protruding_mask": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "09_sacred_tree",
-        "pairs": {
-          "exhibit-stage-backdrop": {
-            "from": "exhibit-stage-backdrop",
-            "to": "exhibit-stage-backdrop"
-          }
-        }
-      },
-      "groups": {
-        "mk-header": { "effect": "entrance_fade", "order": 1, "delay": 0.2, "duration": 0.45 },
-        "mk-hero-stat": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "delay": 0.35, "duration": 0.45 },
-            { "effect": "emphasis_grow_shrink", "effect_options": { "size": 105 }, "order": 3, "delay": 0.9, "duration": 0.45, "auto_reverse": true }
-          ]
+          "delay": 0.25,
+          "order": 1
         },
-        "mk-cutout-hero": { "effect": "entrance_zoom", "order": 4, "delay": 0.25, "duration": 0.65 },
-        "mk-callout-left-1": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 5, "delay": 0.55, "duration": 0.45 },
-        "mk-callout-left-2": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "order": 6, "delay": 0.7, "duration": 0.45 },
-        "mk-callout-right-1": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 7, "delay": 0.55, "duration": 0.45 },
-        "mk-callout-right-2": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 8, "delay": 0.7, "duration": 0.45 },
-        "mask-curator-btn": { "effect": "entrance_fade", "order": 9, "delay": 0.9, "duration": 0.4 },
-        "mask-curator-panel": {
+        "mask-placard": {
           "effect": "entrance_fade",
-          "order": 10,
-          "delay": 0.0,
-          "duration": 0.45,
-          "trigger": "on-click",
-          "trigger_shape": "mask-curator-btn"
+          "duration": 0.5,
+          "delay": 0.35,
+          "order": 2
         }
       }
     },
-    "11_gold_scepter": {
-      "transition": {
-        "effect": "morph",
-        "effect_options": { "morph_by": "object" },
-        "duration": 0.85
-      },
-      "morph": {
-        "from": "10_protruding_mask",
-        "pairs": {
-          "exhibit-stage-backdrop": {
-            "from": "exhibit-stage-backdrop",
-            "to": "exhibit-stage-backdrop"
-          }
-        }
-      },
+    "09_artifact_standing_figure": {
       "groups": {
-        "sc-header": { "effect": "entrance_fade", "order": 1, "delay": 0.2, "duration": 0.45 },
-        "sc-dims": {
-          "effects": [
-            { "effect": "entrance_fade", "order": 2, "delay": 0.35, "duration": 0.45 },
-            { "effect": "emphasis_grow_shrink", "effect_options": { "size": 104 }, "order": 3, "delay": 0.9, "duration": 0.45, "auto_reverse": true }
-          ]
+        "standing-figure-vitrine": {
+          "effect": "entrance_fade",
+          "duration": 0.5,
+          "delay": 0.0,
+          "order": 1
         },
-        "sc-rod-photo": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.3, "duration": 0.65 },
-        "sc-motif-zoom": { "effect": "entrance_fade", "order": 5, "delay": 0.55, "duration": 0.45 },
-        "sc-reading-1": { "effect": "entrance_rise_up", "order": 6, "delay": 0.65, "duration": 0.45 },
-        "sc-reading-2": { "effect": "entrance_rise_up", "order": 7, "delay": 0.8, "duration": 0.45 },
-        "scepter-curator-btn": { "effect": "entrance_fade", "order": 8, "delay": 0.9, "duration": 0.4 },
-        "scepter-curator-panel": {
+        "standing-figure-monograph": {
           "effect": "entrance_fade",
-          "order": 9,
-          "delay": 0.0,
-          "duration": 0.45,
-          "trigger": "on-click",
-          "trigger_shape": "scepter-curator-btn"
+          "duration": 0.5,
+          "delay": 0.2,
+          "order": 2
         }
       }
     },
-    "12_new_pit_stars": {
+    "10_artifact_sacred_tree": {
       "groups": {
-        "np-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "np-k5-panel": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.5 },
-        "np-k3-panel": { "effect": "entrance_rise_up", "order": 3, "delay": 0.3, "duration": 0.5 },
-        "np-width-compare": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.5, "duration": 0.55 }
+        "sacred-tree-vitrine": {
+          "effect": "entrance_fade",
+          "duration": 0.5,
+          "delay": 0.0,
+          "order": 1
+        },
+        "sacred-tree-monograph": {
+          "effect": "entrance_fade",
+          "duration": 0.5,
+          "delay": 0.2,
+          "order": 2
+        }
       }
     },
-    "13_three_treasures": {
+    "11_artifact_gold_scepter": {
       "groups": {
-        "tt-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "tt-col-1": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.5 },
-        "tt-col-2": { "effect": "entrance_rise_up", "order": 3, "delay": 0.32, "duration": 0.5 },
-        "tt-col-3": { "effect": "entrance_rise_up", "order": 4, "delay": 0.49, "duration": 0.5 }
+        "scepter-panoramic-vitrine": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "duration": 0.65,
+          "delay": 0.0,
+          "order": 1
+        },
+        "scepter-commentary": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.3,
+          "order": 2
+        }
       }
     },
-    "14_scale_comparison": {
+    "12_gold_scepter_motif": {
       "groups": {
-        "scl-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "artifact-scale-chart": { "effect": "entrance_fade", "order": 2, "delay": 0.18, "duration": 0.55 },
-        "scl-thumbs-head": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.35 },
-        "scl-thumb-tree": { "effect": "entrance_rise_up", "order": 4, "delay": 0.36, "duration": 0.4 },
-        "scl-thumb-sf": { "effect": "entrance_rise_up", "order": 5, "delay": 0.46, "duration": 0.4 },
-        "scl-thumb-scepter": { "effect": "entrance_rise_up", "order": 6, "delay": 0.56, "duration": 0.4 },
-        "scl-thumb-mask": { "effect": "entrance_rise_up", "order": 7, "delay": 0.66, "duration": 0.4 },
-        "scl-basis-note": { "effect": "entrance_fade", "order": 8, "delay": 0.72, "duration": 0.45 }
+        "scepter-overview-photo": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.0,
+          "order": 1
+        },
+        "scepter-motif-zoom": {
+          "effect": "entrance_zoom",
+          "effect_options": {
+            "direction": "in_slightly"
+          },
+          "duration": 0.5,
+          "delay": 0.2,
+          "order": 2
+        },
+        "scepter-decoding": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.4,
+          "order": 3
+        }
       }
     },
-    "15_quick_lookup_table": {
+    "16_ending_official_portal": {
       "groups": {
-        "ld-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "artifacts-ledger-table": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
-        "ld-jump-label": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.35 },
-        "ld-j1": { "effect": "entrance_fade", "order": 4, "delay": 0.38, "duration": 0.3 },
-        "ld-j2": { "effect": "entrance_fade", "order": 5, "delay": 0.42, "duration": 0.3 },
-        "ld-j3": { "effect": "entrance_fade", "order": 6, "delay": 0.46, "duration": 0.3 },
-        "ld-j4": { "effect": "entrance_fade", "order": 7, "delay": 0.5, "duration": 0.3 },
-        "ld-j5": { "effect": "entrance_fade", "order": 8, "delay": 0.54, "duration": 0.3 },
-        "ld-j6": { "effect": "entrance_fade", "order": 9, "delay": 0.58, "duration": 0.3 }
-      }
-    },
-    "16_visitor_info": {
-      "groups": {
-        "vi-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "visitor-info-table": { "effect": "entrance_fade", "order": 2, "delay": 0.18, "duration": 0.55 },
-        "vi-ext-card": { "effect": "entrance_rise_up", "order": 3, "delay": 0.3, "duration": 0.5 },
-        "vi-link-official": { "effect": "entrance_rise_up", "order": 4, "delay": 0.45, "duration": 0.45 },
-        "vi-link-gov": { "effect": "entrance_rise_up", "order": 5, "delay": 0.58, "duration": 0.45 },
-        "vi-link-arch": { "effect": "entrance_rise_up", "order": 6, "delay": 0.71, "duration": 0.45 }
+        "ending-arch-vista": {
+          "effect": "entrance_fade",
+          "duration": 0.55,
+          "delay": 0.0,
+          "order": 1
+        },
+        "ending-portal-copy": {
+          "effect": "entrance_fade",
+          "duration": 0.55,
+          "delay": 0.15,
+          "order": 2
+        },
+        "official-website-cta": {
+          "effect": "entrance_fade",
+          "duration": 0.45,
+          "delay": 0.35,
+          "order": 3
+        }
       }
     }
   }

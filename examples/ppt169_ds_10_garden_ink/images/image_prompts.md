@@ -3,118 +3,58 @@
 > Auto-generated from `image_prompts.json` by `image_gen.py --render-md`.
 > Do not hand-edit — re-run the command to refresh.
 
-> Project: 252_ds_10_garden_ink_v6_20261230
-> Generated: 2026-12-30T04:00:00Z
-> Color scheme: Background #F5F0E4 | Secondary_bg #E9E1CF | Primary #24231E | Accent #A63D2B | Secondary_accent #5B7F68 | Body_text #24231E
-> Deck Rendering: custom Chinese shuimo ink-wash on xuan rice paper (basis: watercolor + ink-notes)
+> Project: 385_ds_10_garden_ink_2930_20270102
+> Generated: 2027-01-02T12:00:00+08:00
+> Color scheme: Background #F5F0E3 | Secondary_bg #EBE4D2 | Primary #1E2421 | Accent #A63E2C | Secondary_accent #4F7C6D | Body_text #242A26
+> Deck Rendering: custom: Chinese ink-wash and light mineral colour (shuimo dancai) on warm rice paper — translucent ink and mineral-pigment washes with wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched paper-white breathing space, calm literati stillness (anchored on watercolor + ink-notes)
 
 ---
 
-### Image 1: cover_scene.jpg
+### Image 1: p01_cover_scene.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Cover background scene revealed through six staggered brushstroke windows (Slide 01) |
+| Purpose | Cover brushstroke-window panorama (Slide 01) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 5:4 |
+| Aspect ratio | 4:3 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for rocks and wood — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A panoramic classical Jiangnan garden scene that reads continuously across the whole frame: on the left a long whitewashed garden wall with a round moon gate opening onto dark still water; in the center a calm pond with softly reflected white wall and willow branches; on the right a small waterside pavilion with upturned eaves among bamboo and twisted pines beside craggy pale rocks; in the far upper right, distant misty hills with the faint silhouette of a pagoda; thin horizontal bands of pale mist drift across the scene; mineral green foliage washes, warm ochre rock washes, diluted ink shadows. Key landmarks (moon gate, pavilion, pagoda) are spread evenly left to right across the middle band so the continuous scene stays readable when seen through six staggered horizontal brushstroke-shaped openings. Composed as a 5:4 hero_page scene. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with at most a tiny whisper of cinnabar #A63E2C; calm, still, literati mood; no frame, no border. Subject: a serene classical Jiangnan scholar's garden across still water, seen from a low eye-level vantage — at the left third a long whitewashed wall with dark grey tile coping and a round moon gate; in the middle a calm pond mirroring the wall, with a Taihu scholar rock and a leaning old pine at the bank; at the right third an upturned-eave waterside pavilion on stone posts with a cluster of bamboo; beyond the wall a slender distant pagoda and layered misty hills fade in pale diluted ink. One continuous horizontal landscape whose key subjects are spread evenly from left to right, the waterline running across the middle of the frame, soft morning light, pale mist and paper-white sky in the upper area. Composed as a 1536x1152 px image for hero_page use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Ink-wash Jiangnan garden panorama with moon gate, pond and pavilion
+> 水墨淡彩江南园林长卷：粉墙月洞门、池水、水榭、竹丛与远塔
 
 ---
 
-### Image 2: div_liang.jpg
+### Image 2: p02_wash.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Section 1 divider right panel — still pond mirror (Slide 04) |
+| Purpose | TOC faint distant-hills wash band (Slide 02) |
 | Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 4:5 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage and water tints, warm ochre (#8A6B48) for rocks and wood — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A quiet ink-wash view across a mirror-still classical garden pond: translucent ink and mineral-green lotus leaves with two small lotus flowers in the lower foreground; in the middle the whitewashed garden wall with dark tile coping and a waterside pavilion with upturned eaves reflected in the glassy water; pale weeping willow strands entering from the upper left; faint mist over the far shore; delicate dry-brush ripple lines on the water surface. The mirror-like water occupies nearly half of the composition, expressing the stillness of a water mirror. Composed as a 4:5 portrait hero_page scene with calm water and mist in the upper third leaving breathing room. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
-
-**Alt Text**:
-> Ink-wash lotus pond with pavilion reflection
-
----
-
-### Image 3: div_zaoyuan_scene.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Section 2 divider continuous scene behind diamond lattice windows (Slide 07) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 5:4 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for rocks and wood — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A continuous classical Jiangnan garden view: tall slender bamboo stalks with soft mineral-green leaves across the middle, a craggy pale Taihu rock rising center-left with its characteristic holes and hollows, a whitewashed wall with a dark grey tile cap running behind them, stepping stones on dark mossy ground, and the upturned eave corner of a pavilion at the right edge; pale mist softening the upper area. The scene must be evenly detailed across the entire frame because it is viewed through a lattice of small diamond-shaped window openings with gaps between them. Composed as a 5:4 hero_page scene. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
-
-**Alt Text**:
-> Ink-wash bamboo, Taihu rock and white wall garden scene
-
----
-
-### Image 4: div_tongjin.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Section 4 divider full-bleed — modern minimal courtyard ink-wash (Slide 13) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 16:9 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for stone — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A contemporary minimalist courtyard inspired by modern Suzhou architecture, rendered in restrained ink-wash: a long pure-white wall with a thin dark-grey tiled coping running along its top edge occupies the middle band; on the right side a geometric dark-steel lattice of diamond and hexagonal window frames; soft bamboo leaf shadows cast onto the white wall in diluted ink grey; in front a still rectangular water court with one pale angular stone and its clear reflection; above, a slender dark steel roof line against pale sky. Enormous quiet white wall space, very few marks, modern, serene, geometric. The left third of the frame stays calm and pale for native typography overlay. Composed as a 16:9 hero_page scene. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
-
-**Alt Text**:
-> Ink-wash modern courtyard with white wall, steel lattice and bamboo shadows
-
----
-
-### Image 5: liuyuan_path.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Five-beat garden rhythm wide band (Slide 09) |
-| Page role | local |
 | Text policy | none |
 | Aspect ratio | 21:9 |
-| Image size | 2K |
+| Image size | 1K |
 | Status | Generated |
 
 **Prompt**:
 
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage and water, warm ochre (#8A6B48) for rocks and timber — and a rare tiny touch of cinnabar red (#A63D2B); calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A wide panoramic passage from a dim covered corridor into a bright water courtyard: on the left, a dim narrow covered corridor with dark timber posts and a row of lattice windows in a white wall letting through patches of light and sparse bamboo shadow; the corridor turns toward an opening at center-right that reveals a bright wide pond, a pavilion with upturned eaves reflected in the water, and a layered pale artificial mountain; strong tonal contrast between the dim ink-grey enclosed corridor at left and the luminous open water court at right; a few steps and paving lines lead the eye through the opening. The main subject (bright pond and pavilion) sits in the right-center band; keep all key content in the upper two-thirds because the lower edge will be cropped by a diagonal edge. Composed as a 21:9 wide local panorama. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
+Chinese ink-wash (shuimo) landscape band on warm aged rice paper: a very sparse, pale horizontal wash of distant Jiangnan hills painted in two or three diluted grey-green ink layers fading into mist, a faint low waterline and a few tiny hazy trees; the entire upper two-thirds stays almost untouched warm rice-paper white #F5F0E3; extremely low contrast, quiet, atmospheric, minimal strokes; palette restricted to diluted pine-soot ink #1E2421, pale stone-green #4F7C6D and #8BAE9E on paper white #F5F0E3; no frame, no border. Composed as a 1344x576 px image for hero_page use as a faint backdrop strip. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Ink-wash dim corridor opening onto bright pond pavilion
+> 淡墨远山与水面横带
 
 ---
 
-### Image 6: dark_mist.jpg
+### Image 3: p03_opening.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Opening quote page dark ink backdrop (Slide 02) |
+| Purpose | Opening mood hero: sitting in the hall, exhausting the springs and ravines (Slide 03) |
 | Page role | hero_page |
 | Text policy | none |
 | Aspect ratio | 16:9 |
@@ -123,89 +63,333 @@ Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory
 
 **Prompt**:
 
-A deep dark ink atmosphere in Chinese shuimo ink-wash style for a solemn chapter opening, dominated by near-black charcoal and indigo-ink tones (#1E211C, #24231E): layers of dark mountain silhouettes receding into ink mist, a faint pale-grey mist band between the ridges, a few black pine silhouettes and the dim outline of a small pavilion on a rocky outcrop in the lower-left corner; the entire right and upper-right two-thirds remain calm, nearly empty dark mist with very low contrast; subtle xuan paper grain barely visible in the darkness; mood solemn, contemplative, before dawn. Composed as a 16:9 hero_page backdrop with a large quiet dark field on the right for light native typography. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with at most a tiny whisper of cinnabar #A63E2C; calm, still, literati mood; no frame, no border. Subject: the view from inside a dim, open timber hall — a scholar's seat under a shadowed roof — looking outward through wide open lattice doors across a sunlit garden: a still pond in the middle ground, a rockery island with an upturned-eave pavilion, whitewashed walls with dark tiles, bamboo and pines, and layered distant mountain ridges dissolving into pale mist. The shaded hall interior appears only as a dark timber pillar and sill at the extreme left edge; the left third of the image is quiet pale mist and untouched rice paper kept calm for overlaid typography; bright garden light spills into the dim interior. Composed as a 1920x1080 px image for hero_page use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Dark ink mist mountains with faint pavilion silhouette
+> 自堂筵内望向园林池水、假山亭榭与远山的淡彩水墨
 
 ---
 
-### Image 7: ending_ink.jpg
+### Image 4: p05_section_scene.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Closing page spacious ink horizon (Slide 16) |
+| Purpose | Volume II divider scene: water garden with winding corridor (Slide 05) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 16:9 |
+| Aspect ratio | 3:4 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for land — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A vast, quiet ink-wash lake horizon: one tiny waterside pavilion on a low spit of land with two leaning pines at the left-center; a single small boat far out on the misty water to the right; three pale diluted ranges of distant hills fading into the empty paper sky; wide untouched rice-paper space above and below, only a few dry-brush water lines; serene, spacious, pointing beyond the frame. Composed as a 16:9 hero_page scene with the central and upper area mostly empty paper for native typography. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with at most a tiny whisper of cinnabar #A63E2C; calm, still, literati mood; no frame, no border. Subject: a spacious Jiangnan water garden seen from a quiet corner — a broad calm pond filling the lower half with soft reflections; a winding covered corridor with white wall and lattice windows following the left bank; an island rockery with a small pavilion and a zigzag bridge in the middle distance; weeping willows and bamboo; open, expansive, sparse composition with water as the bone and pavilions facing each other across it; pale sky and paper-white mist above. Composed as a 1152x1536 px image for hero_page use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Vast quiet ink-wash lake with tiny pavilion and boat
+> 以水为骨的江南水园：曲廊粉墙、岛屿亭榭与倒影
 
 ---
 
-### Image 8: toc_moon.jpg
+### Image 5: p08_methods_sheet.png
 
 | Attribute | Value |
 |---|---|
-| Purpose | TOC rising semicircle window scene (Slide 03) |
-| Page role | hero_page |
-| Text policy | none |
-| Aspect ratio | 16:9 |
-| Image size | 2K |
-| Status | Generated |
-
-**Prompt**:
-
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for rocks and wood — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A distant calm view across a misty garden pond toward a small waterside pavilion with upturned eaves slightly right of center among low trees, with the faint silhouette of a pagoda on the far horizon and pale layered hills; soft reflections on the still water below; all main subjects sit in the middle band of the frame, centered horizontally. Composed as a 16:9 hero_page scene that will be viewed through a rising semicircular window. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
-
-**Alt Text**:
-> Distant ink-wash pond view with pavilion and pagoda
-
----
-
-### Image 9: garden_traditional.jpg
-
-| Attribute | Value |
-|---|---|
-| Purpose | Traditional Jiangnan garden panel on modern resonance page (Slide 14) |
+| Purpose | Illustration sheet for four garden spatial methods, 2x2 slices (Slide 08) |
 | Page role | local |
 | Text policy | none |
-| Aspect ratio | 4:5 |
+| Aspect ratio | 1:1 |
 | Image size | 2K |
+| Background | transparent |
+| Slice grid (ROWSxCOLS) | 2x2 |
+| Slice names | method_jiejing,method_kuangjing,method_loujing,method_gejing |
 | Status | Generated |
 
 **Prompt**:
 
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for rocks and timber — and a rare tiny touch of cinnabar red (#A63D2B); calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. A traditional Jiangnan garden corner in vertical composition: a whitewashed wall with a round moon gate slightly left of center, through which bamboo leaves and a craggy pale Taihu rock are visible; a winding covered corridor corner with a dark tiled roof at the right edge; soft dappled bamboo shadows on the white wall; a few stepping stones in the lower foreground; ink-wash foliage with mineral-green accents; the upper area calm pale wall and shadow. Composed as a 4:5 portrait local image. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
+Four separate self-contained Chinese ink-wash and light mineral-colour vignettes arranged in a 2x2 grid on a pure transparent background (no paper backdrop, no wash filling the cells), painted with translucent ink and mineral-pigment washes, expressive dry-brush ink contours, palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E and a tiny whisper of cinnabar #A63E2C. Each vignette is centered within its quadrant at about 65% of the cell size, with wide empty transparent margins of at least 10% on every side; the quadrants are clearly separated; absolutely no grid lines, no panels, no borders, no frames, no cards, no circles around cells, and nothing touches any cell edge. Top-left: a low whitewashed wall with dark tiles and garden trees, and far beyond it a slender multi-tier Chinese pagoda rising in pale mist, borrowed into the view. Top-right: a white wall with a round moon gate, and through the round opening a few bamboo stalks and a Taihu scholar rock framed like a painting. Bottom-left: a white wall with an ornamental ice-crack lattice window, through the lattice glimpses of bamboo leaves, a rock and dappled shadows, partly hidden. Bottom-right: a tall jagged Taihu scholar rock screen standing before a turning white wall and a narrow passage, with only a corner of dark eaves and bamboo peeking beyond, intentionally concealing the view. Pure transparent ground everywhere around and between the four isolated brushwork vignettes (repeated). Composed as a 1536x1536 px sheet for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Ink-wash traditional garden wall with moon gate and bamboo
+> 借景、框景、漏景、隔景四幅水墨淡彩小景
 
 ---
 
-### Image 10: div_zaoyuan_clean.jpg
+### Image 6: p09_gaoyuan.jpg
 
 | Attribute | Value |
 |---|---|
-| Purpose | Section 2 divider continuous garden scene seen through diamond windows (Slide 07) |
+| Purpose | Three-distances triptych: gaoyuan high distance (Slide 09) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash landscape in the manner of Northern Song monumental shan-shui on warm aged rice paper: translucent ink washes with dry-brush rock texture, restrained palette of pine-soot ink #1E2421, muted stone-green #4F7C6D and pale grey-green #8BAE9E on warm paper white #F5F0E3; no frame, no border. Subject: high-distance (gaoyuan) composition — a towering craggy mountain peak fills the upper frame, seen from its very foot looking up, steep, precipitous and awe-inspiring; at the bottom edge a tiny low pavilion and a few small pines sit close against the mountain base, emphasizing enormous scale through near-large, far-small contrast; crisp ink texture on the great rock face, pale mist at the mountain waist, mostly untouched paper sky. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 高远：自山下仰望山巅，山脚低矮亭轩与巨峰对比
+
+---
+
+### Image 7: p09_shenyuan.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Three-distances triptych: shenyuan deep distance (Slide 09) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash landscape in the manner of Northern Song monumental shan-shui on warm aged rice paper: translucent ink washes with dry-brush rock texture, restrained palette of pine-soot ink #1E2421, muted stone-green #4F7C6D and pale grey-green #8BAE9E on warm paper white #F5F0E3; no frame, no border. Subject: deep-distance (shenyuan) composition — the viewer peeks from behind a dark foreground mountain shoulder into successive overlapping ridges and valleys receding one behind another; a winding stream and a hidden path disappear behind layered peaks; a small pavilion half hidden among trees in the middle ground; mist between the ranges; many ink layers from dark foreground to pale distance, conveying hidden depth, winding seclusion and continuous unfolding. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 深远：自山前窥山后，群峰层叠、溪径隐现
+
+---
+
+### Image 8: p09_pingyuan.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Three-distances triptych: pingyuan level distance (Slide 09) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash landscape in the manner of Northern Song monumental shan-shui on warm aged rice paper: translucent ink washes with dry-brush texture, restrained palette of pine-soot ink #1E2421, muted stone-green #4F7C6D and pale grey-green #8BAE9E on warm paper white #F5F0E3; no frame, no border. Subject: level-distance (pingyuan) composition — from a low near bank looking across a wide, calm expanse of water toward low gentle hills resting on a far horizon; the horizon sits low and flat across the frame; sparse delicate trees on the near bank, a low flat-roofed waterside pavilion, a few distant reeds; broad pale washes, ample empty sky and water, tranquil, spacious and serene. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 平远：自近山望远山，开阔水面、低平远山与水榭
+
+---
+
+### Image 9: p10_garden_scene.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Garden scene seen through the Volume III moon-gate aperture (Slide 10) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with at most a tiny whisper of cinnabar #A63E2C; calm, still, literati mood; no frame, no border. Subject: a bright, tranquil Jiangnan garden court seen at human eye level — a still pond with clean reflections of a white wall and dark tile coping, a small upturned-eave pavilion by the water, green bamboo and a leaning pine, a Taihu rock at the pond edge; soft morning light; bright warm paper tones and fresh stone-green; centered, calm, balanced composition since it will be viewed through a circular moon-gate opening. Composed as a 1024x1024 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 月洞门内望见的明净园景：池水、水榭、竹与太湖石
+
+---
+
+### Image 10: p11_beat1.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Liuyuan walk sequence beat 1: dust and noise recede at the plain gate (Slide 11) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, quiet palette of pine-soot ink #1E2421, muted stone-green #4F7C6D and pale grey-green #8BAE9E; calm literati mood; no frame, no border. Subject: a modest, understated entrance of a classical Suzhou garden in a quiet old lane — a plain long whitewashed wall and a simple dark-tiled gatehouse with a closed wooden door, stone steps, a hint of grey brick paving, bare and restrained ornament; low-key, hushed, still, as if street noise stops at the door. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 第一重：朴素粉墙黑瓦门楼，街巷喧闹骤停
+
+---
+
+### Image 11: p11_beat2.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Liuyuan walk sequence beat 2: compressed winding corridor and sky well (Slide 11) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, restrained palette of pine-soot ink #1E2421, muted stone-green #4F7C6D and pale grey-green #8BAE9E, generous untouched warm rice-paper white #F5F0E3; calm literati mood; no frame, no border. Subject: a narrow, dim covered corridor inside a classical Suzhou garden — a long slim sky-well courtyard and a bending passage barely wide enough for two people; latticed windows along the wall leak a few slivers of green bamboo and small spots of light onto the shadowed floor; compressed, low and taut space; ink-dark tones with sparse bright accents. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 第二重：狭长天井与曲折长廊，漏窗透出竹影光斑
+
+---
+
+### Image 12: p11_beat3.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Liuyuan walk sequence beat 3: light-dark turn at the old-trees courtyard (Slide 11) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, restrained palette of pine-soot ink #1E2421, muted stone-green #4F7C6D and pale grey-green #8BAE9E, generous untouched warm rice-paper white #F5F0E3; calm literati mood; no frame, no border. Subject: a small, quiet courtyard in a classical Suzhou garden where old trees interlace their branches overhead; dappled light shifting from shade into a patch of brightness on a white wall and mossy paving; a tiny square court; bark and branches in confident dry-brush ink with a few green leaves; still, intimate, a brief pause in the walk. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 第三重：古木交柯小庭，光影由暗转明
+
+---
+
+### Image 13: p11_beat4.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Liuyuan walk sequence beat 4: sudden opening at the central pond (Slide 11) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with a tiny whisper of cinnabar #A63E2C; calm literati mood; no frame, no border. Subject: a sudden, expansive reveal — a broad open pond in a classical Suzhou garden, clear reflections of an upturned-eave waterside hall and sky, a tall rockery main peak of layered Taihu stones with small pines rising at the water's edge, a small bridge; bright, spacious, open and dramatic after confinement, wide luminous washes. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 第四重：豁然开朗，宽阔水池、倒影亭阁与叠石主峰
+
+---
+
+### Image 14: p11_beat5.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Liuyuan walk sequence beat 5: climb high and look back (Slide 11) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with a tiny whisper of cinnabar #A63E2C; calm literati mood; no frame, no border. Subject: a view from a hilltop pavilion looking back down over a classical Suzhou garden — layers of whitewashed walls and dark tiled roof ridges half hidden among lush green tree canopies, winding paths, distant rooftops and mist beyond; open elevated vantage, lingering calm, a few birds in the pale sky. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 第五重：登亭回望，层层粉墙屋脊掩映于绿荫
+
+---
+
+### Image 15: p12_five_ink.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Five-ink palette scene: white wall, bamboo, water, tiles, one cinnabar accent (Slide 12) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 3:4 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, and a single restrained accent of cinnabar #A63E2C; calm, still, literati mood; no frame, no border. Subject: a vertical study of the classic Jiangnan palette — a broad whitewashed wall in warm paper white with a dark tiled coping, bamboo sprigs and their soft shadows on the wall, a still stone-green pond at its foot, wet dark Taihu rock and dark grey roof tiles in pine-ink tones, and one single touch of cinnabar: a red maple branch leaning in from the upper corner or two red carp in the water; one quiet vertical composition gathering paper white, stone-green, bamboo-green, pine-ink grey and one cinnabar accent. Composed as a 896x1152 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 粉墙竹影、池水、黛瓦墨石与一点朱砂红枫的五墨场景
+
+---
+
+### Image 16: p13_section_scene.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Volume IV divider: contemporary minimalist Jiangnan scene (Slide 13) |
 | Page role | hero_page |
 | Text policy | none |
-| Aspect ratio | 5:4 |
+| Aspect ratio | 16:9 |
 | Image size | 2K |
 | Status | Generated |
 
 **Prompt**:
 
-Chinese shuimo ink-wash illustration on warm xuan rice paper (#F5F0E4 soft ivory), translucent diluted ink washes with wet-on-wet bleeding and dry-brush texture, faint visible paper fibers, muted mineral accents — mineral green (#5B7F68) for foliage, warm ochre (#8A6B48) for rocks and wood — and a rare tiny touch of cinnabar red (#A63D2B); vast untouched paper left as mist and sky, calm Song-dynasty literati stillness, soft edges where washes fade into bare paper, no hard rectangular borders. An open, unobstructed classical Jiangnan garden view filling the whole frame evenly: tall slender bamboo stalks with soft mineral-green leaves across the left and center, a tall craggy pale Taihu rock rising slightly left of center with its characteristic holes and hollows, a whitewashed garden wall with a dark grey tile cap running behind them, flat stepping stones and mossy ground along the bottom, the upturned eave corner of a wooden pavilion with one small red lantern at the right edge; pale mist softening the upper area. Rich, evenly distributed detail across the entire frame with repeating bamboo clusters and rock textures from left to right; absolutely no foreground lines, bars, frames, grids, or objects between the viewer and the scene. Composed as a 5:4 hero_page scene. NO text, letters, numbers, calligraphy, seals, stamps, watermarks, borders, or written symbols anywhere in the image. Color values (HEX codes) and color names are rendering guidance only — do NOT display HEX codes or color names as text.
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, crisp controlled ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, a whisper of cinnabar #A63E2C; calm, spare, modern mood; no frame, no border. Subject: contemporary Jiangnan minimalist architecture — crisp geometric white wall planes on a dark granite base, a steel-and-timber lattice screen casting fine geometric light shadows, a few slender bamboo, a low slab-stone landscape arrangement set against the white wall like a flat ink painting, a shallow still water mirror in front; spare, quiet, clean; the left 42% is calm pale paper-white mist and open wall kept free for overlaid typography; light from the upper left; no people. Composed as a 1920x1080 px image for hero_page use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
 
 **Alt Text**:
-> Ink-wash bamboo grove, Taihu rock, white wall and pavilion eave
+> 当代江南极简意象：几何粉墙、格栅光影、片石与静水
+
+---
+
+### Image 17: p14_classic.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Comparison left: traditional Jiangnan garden (Slide 14) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, expressive dry-brush ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, with a tiny whisper of cinnabar #A63E2C; calm literati mood; no frame, no border. Subject: a classical Suzhou garden — a winding covered corridor with latticed windows following a white wall, opening onto a pond with a zigzag stone bridge, a Taihu rockery and an upturned-eave pavilion, old trees and bamboo; organic, asymmetric, layered, gentle morning light. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 传统江南园林：曲廊漏窗、曲桥池水、假山亭榭
+
+---
+
+### Image 18: p14_modern.jpg
+
+| Attribute | Value |
+|---|---|
+| Purpose | Comparison right: contemporary oriental minimalist courtyard (Slide 14) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 4:3 |
+| Image size | 1K |
+| Status | Generated |
+
+**Prompt**:
+
+Chinese ink-wash and light mineral-colour (shuimo dancai) illustration on warm aged rice paper: translucent ink and mineral-pigment washes with soft wet-on-wet bleeding, crisp controlled ink contours, generous untouched warm rice-paper white #F5F0E3 breathing space, restrained palette of pine-soot ink #1E2421, stone-green and bamboo-green #4F7C6D, pale grey-green #8BAE9E, a whisper of cinnabar #A63E2C; calm, spare, modern mood; no frame, no border. Subject: a contemporary oriental minimalist courtyard — clean geometric white wall planes, a dark stone slab landscape composition set against the wall, slender bamboo in a gravel bed, a thin steel lattice casting crisp geometric shadows, a still shallow reflecting pool; spare, rectilinear, quiet, generous empty white space. Composed as a 1024x768 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 当代东方极简庭院：几何粉墙、片石、格栅光影与静水
+
+---
+
+### Image 19: p15_bamboo.png
+
+| Attribute | Value |
+|---|---|
+| Purpose | Ending page ink-wash bamboo sprig accent (Slide 15) |
+| Page role | local |
+| Text policy | none |
+| Aspect ratio | 1:1 |
+| Image size | 1K |
+| Background | transparent |
+| Status | Generated |
+
+**Prompt**:
+
+A single graceful Chinese ink-wash bamboo sprig: two or three slender stalks with clusters of leaves painted in confident dark-grey brush strokes with light grey-green and stone-green washes (pine-soot ink #1E2421, stone-green #4F7C6D, pale grey-green #8BAE9E), painted as isolated brushwork on a pure transparent background (no paper backdrop, no ground wash, no frame, no box), positioned slightly right of center with generous transparent margin all around; elegant, sparse, literati brush feeling. Composed as a 1024x1024 px image for local use. NO text of any kind anywhere — no letters, numbers, Chinese characters, calligraphy, seals, red stamps, signatures, watermarks, or written symbols. Color values are rendering guidance only — do not display HEX codes or color names as text.
+
+**Alt Text**:
+> 一枝水墨竹叶
 
 ---

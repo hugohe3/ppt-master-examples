@@ -1,14 +1,9 @@
-# ppt169_ds_10_garden_ink
+# 咫尺千里 · 宋代江南园林与山水空间哲学 (`ppt169_ds_10_garden_ink`)
 
-DeepSeek-Flash Showcase #10 · 16 slides · 16:9
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 《咫尺千里》江南园林与宋元山水 15 页水墨空间哲学专刊（PPT Master v8.6.0+ Quick Mode，Qoder CLI DeepSeek-Flash 零引导生成，仅 30.83 积分）。P01 四条横向条窗水墨长卷封面配竖排书法、P02 古籍竖排目录、P04 凡尔赛中轴 vs 江南园林平面图、P06 原生尺度表+双原生柱图、P07 暗底网师园平面、P08 四种花窗借框漏隔、P10 暗底月洞门与 P12 五墨留白原生堆叠条图（共 3 图表 + 1 表，RGB3=0%，stripes=0，5 族 OFL 嵌字，0 阻断 / 0 警告）。
 
-Qoder CLI · PPT Master v8.4.0 · Quick Mode · 2026-12-30 CST · 34m17s · 54.99 Qoder credits
+## Exports
 
-Zero-steering prompt creates a vertical-title ink-wash scroll cover with 33 images across five distinct B450/C003/studio:383/B506/B201 spreads, a 5-window wandering sequence, 3 native Excel charts, and 1 native garden-scale table.
-
-The concise zero-steering [prompt](sources/prompt.txt) uses a relative path to the unchanged [brief](sources/source.md).
-
-- [PowerPoint](exports/ppt169_ds_10_garden_ink.pptx) includes 3 editable Excel chart(s) and 1 native PowerPoint table(s).
-- [Source SVGs](svg_output/) and [standalone gallery previews](svg_final/) share the same slide order.
-
-[Image prompts](images/image_prompts.json) · [Speaker notes](notes/total.md) · [Animations](animations.json)
+- `exports/ppt169_ds_10_garden_ink.pptx`
