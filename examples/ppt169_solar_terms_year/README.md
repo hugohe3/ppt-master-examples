@@ -1,19 +1,9 @@
-# ppt169_solar_terms_year
+# 二十四节气·全年手账 (`ppt169_solar_terms_year`)
 
-- Canvas format: ppt169
-- Created: 20261213
+- **Slides**: 31 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 《二十四节气·全年手账》（31 页，PPT Master 最新无彩条精修版）。完整保留统一工笔淡彩宣纸水彩原画、24 枚透明风物标本切片、四瓣海棠四季封面（studio:285）、20 连确定性黄道进度环 Morph、P28 冬至松烟夜蓝转场、香港天文台太阳高度原生 Excel 折线图、全年速查原生总表与 10 族 OFL 字体嵌入，并将全套 52 处 4px 装饰色条收细为 1px 半透明发丝线，通篇纸墨观感更克制通透（0 阻断）。
 
-## Directories
+## Exports
 
-- `svg_output/`: raw SVG output
-- `svg_final/`: self-contained SVG visual preview; may be inserted manually as an SVG image, but PowerPoint Convert to Shape is unsupported
-- `images/`: runtime image pool; converter assets keep their original short filenames when possible
-- `icons/`: project icon set — selected library icons copied in (via icon_sync.py) plus any custom icons you add; embedded from here at export
-- `notes/`: speaker notes
-- `templates/`: project templates
-- `live_preview/`: browser preview runtime files and history (lock.json, server.log, edits.jsonl, annotations.jsonl)
-- `sources/`: source materials and normalized markdown
-- `analysis/`: machine-extracted intermediate analysis (PPTX intake, image_analysis.csv) — the pipeline's canonical must-read source/asset facts
-- `validation/`: cold workflow audit log, SVG quality reports, and PPTX postflight audit reports
-- `exports/`: final native DrawingML pptx deliverables only (timestamped); `_native_charts_tables.pptx` name with `--native-charts-and-tables`, `_narrated.pptx` name when narration audio is embedded
-- `backup/<timestamp>/`: svg_output/ archive (always written in default-flow mode; safe to delete old timestamps)
+- `exports/ppt169_solar_terms_year.pptx`

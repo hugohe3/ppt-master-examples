@@ -10,54 +10,88 @@
     }
   },
   "slides": {
-    "02_context_dual_hooks": {
-      "groups": {
-        "p02-physics-col": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.1 },
-        "p02-physics-formula": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.2 },
-        "p02-geometry-col": { "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.45, "delay": 0.15 },
-        "p02-geometry-formula": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.1 },
-        "p02-driving-question": { "effect": "entrance_fly", "effect_options": { "direction": "up" }, "trigger": "after-previous", "duration": 0.5, "delay": 0.15 }
-      }
-    },
-    "03_derivative_definition": {
-      "groups": {
-        "p03-def-stage": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.1 },
-        "p03-def-formula": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.2 },
-        "p03-step1-arrow": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "trigger": "after-previous", "duration": 0.4, "delay": 0.1 },
-        "p03-step2-arrow": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "trigger": "after-previous", "duration": 0.4, "delay": 0.1 },
-        "p03-step3-arrow": { "effect": "entrance_wipe", "effect_options": { "direction": "left" }, "trigger": "after-previous", "duration": 0.4, "delay": 0.1 },
-        "p03-steps-labels": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.1 },
-        "p03-caution": { "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.45, "delay": 0.15 }
-      }
-    },
-    "06_geometry_tangent_morph": {
+    "06_morph_state2_rotate": {
       "transition": {
         "effect": "morph",
-        "effect_options": { "morph_by": "object" },
+        "effect_options": {
+          "morph_by": "object"
+        },
         "duration": 0.85
       },
       "morph": {
-        "from": "05_geometry_secant_state1",
+        "from": "05_morph_state1_secant",
         "pairs": {
-          "plot-axes": { "from": "morph-plot-axes", "to": "morph-plot-axes" },
-          "parabola": { "from": "morph-parabola", "to": "morph-parabola" },
-          "secant-to-tangent": { "from": "morph-secant-line", "to": "morph-secant-line" },
-          "point-p": { "from": "morph-point-p", "to": "morph-point-p" },
-          "moving-point": { "from": "morph-moving-pt", "to": "morph-moving-pt" }
+          "secant-line": {
+            "from": "morph-secant-line",
+            "to": "morph-secant-line"
+          },
+          "moving-point": {
+            "from": "morph-moving-point",
+            "to": "morph-moving-point"
+          },
+          "progress-dot": {
+            "from": "morph-progress-dot",
+            "to": "morph-progress-dot"
+          }
         }
-      },
-      "groups": {
-        "p06-ghost-secants": { "effect": "entrance_fade", "trigger": "after-previous", "duration": 0.4, "delay": 0.1 },
-        "p06-right-conclusion": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.15 },
-        "p06-tangent-formula": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.25 }
       }
     },
-    "11_classroom_quick_quiz": {
+    "07_morph_state3_tangent": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.9
+      },
+      "morph": {
+        "from": "06_morph_state2_rotate",
+        "pairs": {
+          "secant-line": {
+            "from": "morph-secant-line",
+            "to": "morph-secant-line"
+          },
+          "moving-point": {
+            "from": "morph-moving-point",
+            "to": "morph-moving-point"
+          },
+          "progress-dot": {
+            "from": "morph-progress-dot",
+            "to": "morph-progress-dot"
+          }
+        }
+      }
+    },
+    "11_quick_quiz": {
       "groups": {
-        "p11-q1-answer": { "effect": "entrance_fade", "trigger": "on-click", "duration": 0.45, "delay": 0.0 },
-        "p11-q1-ans-formula": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.1 },
-        "p11-q2-answer": { "effect": "entrance_fade", "trigger": "on-click", "duration": 0.45, "delay": 0.0 },
-        "p11-q2-ans-formula": { "effect": "entrance_fade", "trigger": "with-previous", "duration": 0.45, "delay": 0.1 }
+        "quiz1-answer": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "duration": 0.45,
+          "trigger": "on-click",
+          "trigger_shape": "quiz1-trigger"
+        },
+        "quiz1-answer-formula": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "duration": 0.45,
+          "trigger": "on-click",
+          "trigger_shape": "quiz1-trigger"
+        },
+        "quiz2-answer": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "duration": 0.45,
+          "trigger": "on-click",
+          "trigger_shape": "quiz2-trigger"
+        },
+        "quiz2-answer-formula": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "duration": 0.45,
+          "trigger": "on-click",
+          "trigger_shape": "quiz2-trigger"
+        }
       }
     }
   }

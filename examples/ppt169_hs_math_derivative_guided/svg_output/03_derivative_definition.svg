@@ -1,64 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
-  <rect id="p03-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FAF8F3"/>
-  <image id="p03-bg-img" data-pptx-role="background" href="../images/bg_content_paper.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+  <rect id="bg-rect" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FAF7F0"/>
+  <image id="bg-paper" data-pptx-role="background" href="../images/bg_content_paper.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice" opacity="0.52"/>
 
-  <g id="p03-header" data-pptx-bounds="56 34 1168 78">
-    <rect x="56" y="40" width="184" height="30" rx="4" fill="#14283D"/>
-    <text x="148" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#FAF8F3">环节二 · 5–11 分钟</text>
-    <text x="256" y="64" font-family="Source Serif 4, Noto Serif SC" font-size="34" font-weight="bold" fill="#14283D">概念建构：函数在 x = x₀ 处的导数定义与三步求导法</text>
-    <line x1="56" y1="88" x2="1224" y2="88" stroke="#14283D" stroke-width="2"/>
-    <rect x="56" y="86" width="180" height="4" fill="#1B66A8"/>
+  <g id="stage-kicker" data-pptx-role="header" data-pptx-bounds="64 28 1152 30">
+    <text x="64" y="48" font-size="17" font-weight="bold" fill="#1D4E89" letter-spacing="0.8">环节二 · 概念建构与运算通法</text>
+    <use data-icon="tabler-outline/clock" x="1090" y="31" width="20" height="20" fill="#4B5968"/>
+    <text x="1216" y="48" text-anchor="end" font-size="17" fill="#4B5968">5–15 分钟</text>
   </g>
 
-  <g id="p03-def-stage" data-pptx-bounds="56 114 1168 206">
-    <rect x="56" y="114" width="1168" height="206" rx="10" fill="#14283D"/>
-    <rect x="56" y="114" width="8" height="206" rx="4" fill="#C7821D"/>
-    <text x="88" y="148" font-size="18" font-weight="bold" fill="#F0B563">严格数学定义（人教 A 版 P64）</text>
-    <text x="88" y="182" font-size="20" fill="#E6EEF5">若当 Δx → 0 时，平均变化率 Δy/Δx 无限趋近于一个确定的值，则称 y = f(x) 在 x = x₀ 处可导，<tspan x="88" dy="30">并把这个确定的值叫做 y = f(x) 在 x = x₀ 处的导数，记作 f′(x₀) 或 y′|ₓ₌ₓ₀：</tspan></text>
+  <g id="slide-title" data-pptx-bounds="64 60 1152 60">
+    <text x="64" y="100" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="36" font-weight="bold" fill="#162230">导数的极限定义与“三步求导法”</text>
+    <line x1="64" y1="116" x2="1216" y2="116" stroke="#CBD5E1" stroke-width="1.2"/>
   </g>
 
-  <g id="p03-def-formula" data-pptx-replace-with="formula" data-pptx-x="88" data-pptx-y="224" data-pptx-width="1104" data-pptx-height="86" data-pptx-bounds="88 224 1104 86">
-    <metadata type="application/json">{"latex":"f'(x_0) = \\lim_{\\Delta x \\to 0} \\frac{\\Delta y}{\\Delta x} = \\lim_{\\Delta x \\to 0} \\frac{f(x_0 + \\Delta x) - f(x_0)}{\\Delta x}","display":"block","font_size":30,"color":"#FAF8F3","align":"center"}</metadata>
-    <text x="640" y="280" text-anchor="middle" font-family="Source Serif 4, Noto Serif SC" font-size="30" fill="#FAF8F3">f′(x₀) = lim (Δx→0) (Δy / Δx) = lim (Δx→0) [ f(x₀ + Δx) − f(x₀) ] / Δx</text>
+  <g id="theorem-plate" data-pptx-bounds="64 132 1152 242">
+    <rect x="64" y="132" width="1152" height="242" fill="#F2ECE1"/>
+    <rect x="64" y="132" width="1152" height="4" fill="#1D4E89"/>
+    <text x="92" y="168" font-size="24" font-weight="bold" fill="#1D4E89">严格定义 · y = f(x) 在 x = x₀ 处的导数</text>
+    <use data-icon="tabler-outline/alert-circle" x="640" y="146" width="24" height="24" fill="#B83227"/>
+    <text x="1188" y="168" text-anchor="end" font-size="24" font-weight="bold" fill="#B83227">本质警示：Δx → 0 是逼近，绝非令 Δx = 0</text>
+    <text x="92" y="210" font-size="24" fill="#162230">当 Δx → 0 时，若平均变化率 Δy/Δx 无限趋近于确定值，则称 y = f(x)<tspan x="92" dy="34">在 x = x₀ 处可导，并把这个确定值叫作函数在该点的导数：</tspan></text>
   </g>
 
-  <g id="p03-steps-title" data-pptx-bounds="56 346 420 34">
-    <text x="56" y="372" font-size="22" font-weight="bold" fill="#14283D">定义求导规范“三步法”</text>
+  <g id="definition-formula" data-pptx-replace-with="formula" data-pptx-x="92" data-pptx-y="256" data-pptx-width="1096" data-pptx-height="108" data-pptx-bounds="92 256 1096 108">
+    <metadata type="application/json"><![CDATA[{"latex":"f'(x_0) = y'\\big|_{x=x_0} = \\lim_{\\Delta x \\to 0}\\frac{\\Delta y}{\\Delta x} = \\lim_{\\Delta x \\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}","display":"block","font_size":34,"color":"#162230","align":"center"}]]></metadata>
+    <text x="640" y="320" text-anchor="middle" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="24" font-style="italic" font-weight="bold" fill="#162230">f′(x₀) = y′|x=x₀ = lim(Δx→0) Δy/Δx = lim(Δx→0) [f(x₀+Δx)−f(x₀)]/Δx</text>
   </g>
 
-  <g id="p03-step1-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="56 392 384 68" data-pptx-av-adj="val 16000" fill="#1B66A8" stroke="none">
-  <path d="M 56 392 L 429.12 392 L 440 426 L 429.12 460 L 56 460 Z"/>
-  </g>
-  <g id="p03-step2-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="448 392 384 68" data-pptx-av-adj="val 16000" fill="#18728F" stroke="none">
-  <path d="M 448 392 L 821.12 392 L 832 426 L 821.12 460 L 448 460 L 458.88 426 Z"/>
-  </g>
-  <g id="p03-step3-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="840 392 384 68" data-pptx-av-adj="val 16000" fill="#1A7F64" stroke="none">
-  <path d="M 840 392 L 1213.12 392 L 1224 426 L 1213.12 460 L 840 460 L 850.88 426 Z"/>
+  <g id="method-heading" data-pptx-bounds="64 384 1152 38">
+    <use data-icon="tabler-outline/math-xy" x="64" y="388" width="24" height="24" fill="#1D4E89"/>
+    <text x="96" y="408" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="25" font-weight="bold" fill="#162230">定义求导三步法</text>
+    <text x="1216" y="408" text-anchor="end" font-size="24" fill="#4B5968">算例演练：求 f(x) = x² 在 x₀ = 1 处的导数 f′(1)</text>
   </g>
 
-  <g id="p03-steps-labels" data-pptx-bounds="56 392 1168 156">
-    <text x="234" y="434" text-anchor="middle" font-size="22" font-weight="bold" fill="#FAF8F3">第一步 · 求增量 Δy</text>
-    <text x="644" y="434" text-anchor="middle" font-size="22" font-weight="bold" fill="#FAF8F3">第二步 · 算比值 Δy / Δx</text>
-    <text x="1036" y="434" text-anchor="middle" font-size="22" font-weight="bold" fill="#FAF8F3">第三步 · 取极限 Δx → 0</text>
-
-    <rect x="56" y="472" width="368" height="84" rx="6" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="1.2"/>
-    <text x="76" y="504" font-size="19" font-weight="bold" fill="#1B66A8">Δy = f(x₀ + Δx) − f(x₀)</text>
-    <text x="76" y="536" font-size="18" fill="#46586B">写出自变量改变量引发的函数改变量</text>
-
-    <rect x="456" y="472" width="368" height="84" rx="6" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="1.2"/>
-    <text x="476" y="504" font-size="19" font-weight="bold" fill="#18728F">构造平均变化率并约去分母 Δx</text>
-    <text x="476" y="536" font-size="18" fill="#46586B">化简分式是消除“0/0”不定式的关键</text>
-
-    <rect x="856" y="472" width="368" height="84" rx="6" fill="#FFFFFF" stroke="#D6D0C4" stroke-width="1.2"/>
-    <text x="876" y="504" font-size="19" font-weight="bold" fill="#1A7F64">令 Δx 无限趋近 0 求定值</text>
-    <text x="876" y="536" font-size="18" fill="#46586B">极限存在且唯一即为该点导数 f′(x₀)</text>
+  <g id="step1-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="64 422 368 54" data-pptx-av-adj="val 42000" fill="#1D4E89" stroke="none">
+  <path d="M 64 422 L 409.32 422 L 432 449 L 409.32 476 L 64 476 Z"/>
+  </g>
+  <g id="step2-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="446 422 378 54" data-pptx-av-adj="val 42000" fill="#2B6CB0" stroke="none">
+  <path d="M 446 422 L 801.32 422 L 824 449 L 801.32 476 L 446 476 L 468.68 449 Z"/>
+  </g>
+  <g id="step3-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="838 422 378 54" data-pptx-av-adj="val 42000" fill="#B83227" stroke="none">
+  <path d="M 838 422 L 1193.32 422 L 1216 449 L 1193.32 476 L 838 476 L 860.68 449 Z"/>
   </g>
 
-  <g id="p03-caution" data-pptx-bounds="56 582 1168 92">
-    <rect x="56" y="582" width="1168" height="92" rx="8" fill="#FDF2EE" stroke="#E4B5A7" stroke-width="1.5"/>
-    <rect x="56" y="582" width="8" height="92" rx="4" fill="#B53D24"/>
-    <use data-icon="tabler-outline/alert-circle" x="84" y="612" width="30" height="30" fill="#B53D24"/>
-    <text x="128" y="618" font-size="19" font-weight="bold" fill="#B53D24">概念核心辨析：Δx → 0 绝不是简单令 Δx = 0！</text>
-    <text x="128" y="652" font-size="19" fill="#1B2735">Δx 可以取正也可以取负，但始终保持 Δx ≠ 0（否则分母无意义）；必须先化简比值，再考察无限逼近的极限值。</text>
+  <g id="step1-label" data-pptx-bounds="82 430 310 38">
+    <text x="234" y="458" text-anchor="middle" font-size="24" font-weight="bold" fill="#FAF7F0">① 求增量 Δy</text>
+  </g>
+  <g id="step2-label" data-pptx-bounds="474 430 318 38">
+    <text x="636" y="458" text-anchor="middle" font-size="24" font-weight="bold" fill="#FAF7F0">② 算比值 Δy / Δx</text>
+  </g>
+  <g id="step3-label" data-pptx-bounds="866 430 318 38">
+    <text x="1028" y="458" text-anchor="middle" font-size="24" font-weight="bold" fill="#FAF7F0">③ 取极限 Δx → 0</text>
+  </g>
+
+  <g id="step1-formula" data-pptx-replace-with="formula" data-pptx-x="68" data-pptx-y="486" data-pptx-width="362" data-pptx-height="62" data-pptx-bounds="68 486 362 62">
+    <metadata type="application/json"><![CDATA[{"latex":"\\Delta y = f(x_0+\\Delta x)-f(x_0)","display":"block","font_size":22,"color":"#1D4E89","align":"left"}]]></metadata>
+    <text x="68" y="524" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="24" font-style="italic" fill="#1D4E89">Δy = f(x₀+Δx) − f(x₀)</text>
+  </g>
+  <g id="step1-example" data-pptx-bounds="68 552 364 92">
+    <text x="68" y="582" font-size="24" fill="#4B5968">Δy = (1 + Δx)² − 1<tspan x="68" dy="34" fill="#162230">   = 2Δx + (Δx)²</tspan></text>
+  </g>
+
+  <line id="step-vdiv-1" data-pptx-role="decoration" x1="440" y1="494" x2="440" y2="636" stroke="#CBD5E1" stroke-width="1"/>
+
+  <g id="step2-formula" data-pptx-replace-with="formula" data-pptx-x="458" data-pptx-y="486" data-pptx-width="366" data-pptx-height="66" data-pptx-bounds="458 486 366 66">
+    <metadata type="application/json"><![CDATA[{"latex":"\\frac{\\Delta y}{\\Delta x} = \\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}","display":"block","font_size":22,"color":"#2B6CB0","align":"left"}]]></metadata>
+    <text x="458" y="524" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="22" font-style="italic" fill="#2B6CB0">Δy/Δx = [f(x₀+Δx)−f(x₀)]/Δx</text>
+  </g>
+  <g id="step2-example" data-pptx-bounds="458 552 366 92">
+    <text x="458" y="582" font-size="24" fill="#4B5968">约去 Δx (Δx ≠ 0)<tspan x="458" dy="34" fill="#162230">Δy / Δx = 2 + Δx</tspan></text>
+  </g>
+
+  <line id="step-vdiv-2" data-pptx-role="decoration" x1="834" y1="494" x2="834" y2="636" stroke="#CBD5E1" stroke-width="1"/>
+
+  <g id="step3-formula" data-pptx-replace-with="formula" data-pptx-x="854" data-pptx-y="486" data-pptx-width="362" data-pptx-height="66" data-pptx-bounds="854 486 362 66">
+    <metadata type="application/json"><![CDATA[{"latex":"f'(x_0) = \\lim_{\\Delta x \\to 0}\\frac{\\Delta y}{\\Delta x}","display":"block","font_size":22,"color":"#B83227","align":"left"}]]></metadata>
+    <text x="854" y="524" font-family="'Source Serif 4', 'Noto Serif SC'" font-size="24" font-style="italic" fill="#B83227">f′(x₀) = lim(Δx→0) Δy/Δx</text>
+  </g>
+  <g id="step3-example" data-pptx-bounds="854 552 362 92">
+    <text x="854" y="582" font-size="24" fill="#4B5968">Δx → 0 时 2 + Δx → 2<tspan x="854" dy="34" font-weight="bold" fill="#B83227">得 f′(1) = 2</tspan></text>
+  </g>
+
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 654 1152 36">
+    <line x1="64" y1="658" x2="1216" y2="658" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="64" y="684" font-size="16" fill="#4B5968">人教 A 版 · 选择性必修第二册 · 5.1.2 导数的概念及其几何意义</text>
+    <text x="1216" y="684" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#4B5968">03 / 13</text>
   </g>
 </svg>
