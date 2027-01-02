@@ -1,0 +1,1 @@
+在展开技术细节之前，先看清我们为什么必须重构 Python 工具链。长期以来，Python 打包与环境管理给开发者的是一种低信心体验：项目常常要同时拼接 pip、pip-tools、pipx、poetry、pyenv、twine 与 virtualenv 七套工具，跨版本冲突和漫长的持续集成等待成为常态。Astral 在推出极速代码检查器 Ruff 之后，携手 Armin Ronacher 接手了 Rye 项目，并将 uv 演进为统一的继承者，致力于交付 Python 界的 Cargo。接下来我们将沿五个核心议题推进：工具链归一替代矩阵、官方冷热性能基准、全生命周期开发流、Rust 底层引擎与安全演进，以及零配置平滑迁移路径。

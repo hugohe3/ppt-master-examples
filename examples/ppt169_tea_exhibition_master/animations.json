@@ -3,136 +3,171 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.45
+      "duration": 0.5
     },
     "animation": {
-      "trigger": "with-previous",
-      "duration": 0.5
+      "effect": "entrance_fade",
+      "duration": 0.5,
+      "trigger": "with-previous"
     }
   },
   "slides": {
     "01_cover": {
+      "transition": { "effect": "fade", "duration": 0.6 },
       "groups": {
-        "cover-title": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.55 },
-        "cover-subtitle": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.5 },
-        "cover-hero-spectrum": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.4, "duration": 0.7 },
-        "spectrum-bar": { "effect": "entrance_fade", "order": 4, "delay": 0.75, "duration": 0.45 }
+        "hero-spectrum-gallery": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.6 },
+        "cover-title-block": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.55 },
+        "cover-seal": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.4 },
+        "cover-meta": { "effect": "entrance_fade", "order": 4, "delay": 0.35, "duration": 0.45 },
+        "cover-spectrum-axis": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "delay": 0.5, "duration": 0.65 }
       }
     },
-    "02_origin_taxonomy": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": {
-        "from": "01_cover",
-        "pairs": {
-          "tea-spectrum-bar": { "from": "spectrum-bar", "to": "spectrum-bar" }
-        }
-      },
+    "02_exhibition_toc": {
       "groups": {
-        "p02-title": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
-        "origin-terrace": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
-        "origin-highland": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.55 },
-        "p02-thesis": { "effect": "entrance_fade", "order": 4, "delay": 0.45, "duration": 0.45 },
-        "p02-pillar-standard": { "effect": "entrance_rise_up", "order": 5, "delay": 0.65, "duration": 0.45 },
-        "p02-pillar-mechanism": { "effect": "entrance_rise_up", "order": 6, "delay": 0.85, "duration": 0.45 }
+        "toc-title-intro": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.45 },
+        "toc-header-badge": { "effect": "entrance_fade", "order": 2, "delay": 0.05, "duration": 0.45 },
+        "arc-green-tea": { "effect": "entrance_fade", "order": 3, "delay": 0.12, "duration": 0.4 },
+        "arc-white-tea": { "effect": "entrance_fade", "order": 4, "delay": 0.20, "duration": 0.4 },
+        "arc-yellow-tea": { "effect": "entrance_fade", "order": 5, "delay": 0.28, "duration": 0.4 },
+        "arc-oolong-tea": { "effect": "entrance_fade", "order": 6, "delay": 0.36, "duration": 0.4 },
+        "arc-black-tea": { "effect": "entrance_fade", "order": 7, "delay": 0.44, "duration": 0.4 },
+        "arc-dark-tea": { "effect": "entrance_fade", "order": 8, "delay": 0.52, "duration": 0.4 },
+        "toc-unit-01": { "effect": "entrance_rise_up", "order": 9, "delay": 0.35, "duration": 0.45 },
+        "toc-unit-02": { "effect": "entrance_rise_up", "order": 10, "delay": 0.45, "duration": 0.45 },
+        "toc-unit-03": { "effect": "entrance_rise_up", "order": 11, "delay": 0.55, "duration": 0.45 },
+        "toc-unit-04": { "effect": "entrance_rise_up", "order": 12, "delay": 0.65, "duration": 0.45 }
       }
     },
-    "03_fermentation_spectrum": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
-      "morph": {
-        "from": "02_origin_taxonomy",
-        "pairs": {
-          "tea-spectrum-bar": { "from": "spectrum-bar", "to": "spectrum-bar" }
-        }
-      },
+    "03_section_origins": {
       "groups": {
-        "tier-01-green": { "effect": "entrance_rise_up", "order": 1, "delay": 0.05, "duration": 0.45 },
-        "tier-02-white": { "effect": "entrance_rise_up", "order": 2, "delay": 0.25, "duration": 0.45 },
-        "tier-03-yellow": { "effect": "entrance_rise_up", "order": 3, "delay": 0.45, "duration": 0.45 },
-        "tier-04-oolong": { "effect": "entrance_rise_up", "order": 4, "delay": 0.65, "duration": 0.45 },
-        "tier-05-black": { "effect": "entrance_rise_up", "order": 5, "delay": 0.85, "duration": 0.45 },
-        "tier-06-dark": { "effect": "entrance_rise_up", "order": 6, "delay": 1.05, "duration": 0.45 }
+        "terrace-brush-panorama": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "delay": 0.0, "duration": 0.7 },
+        "act1-header": { "effect": "entrance_rise_up", "order": 2, "delay": 0.18, "duration": 0.55 },
+        "act1-thesis": { "effect": "entrance_fade", "order": 3, "delay": 0.42, "duration": 0.5 }
       }
     },
-    "04_section_craft": {
-      "transition": { "effect": "fade", "duration": 0.55 },
+    "04_taxonomy_spectrum": {
       "groups": {
-        "p04-chapter-title": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.55 },
-        "craft-workshop-hero": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.65 },
-        "p04-chapter-lead": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.5 },
-        "p04-turning-points": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.7, "duration": 0.5 }
+        "p04-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p04-oxidation-spectrum": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.18, "duration": 0.7 },
+        "gb-taxonomy-table": { "effect": "entrance_fade", "order": 3, "delay": 0.48, "duration": 0.5 }
       }
     },
     "05_craft_pathways": {
       "groups": {
-        "craft-01-green": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "delay": 0.05, "duration": 0.45 },
-        "craft-02-white": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.25, "duration": 0.45 },
-        "craft-03-yellow": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.45, "duration": 0.45 },
-        "craft-04-oolong": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.65, "duration": 0.45 },
-        "craft-05-black": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "delay": 0.85, "duration": 0.45 },
-        "craft-06-dark": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "delay": 1.05, "duration": 0.45 }
+        "p05-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p05-origin-root": { "effect": "entrance_fade", "order": 2, "delay": 0.12, "duration": 0.45 },
+        "p05-lane-green": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.28, "duration": 0.5 },
+        "p05-lane-white": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.42, "duration": 0.5 },
+        "p05-lane-yellow": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 5, "delay": 0.56, "duration": 0.5 },
+        "p05-lane-oolong": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 6, "delay": 0.70, "duration": 0.5 },
+        "p05-lane-black": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 7, "delay": 0.84, "duration": 0.5 },
+        "p05-lane-dark": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 8, "delay": 0.98, "duration": 0.5 }
       }
     },
-    "06_fresh_three_teas": {
+    "06_section_six_realms": {
+      "transition": { "effect": "fade", "duration": 0.65 },
       "groups": {
-        "tea-photo-green": { "effect": "entrance_fade", "order": 1, "delay": 0.05, "duration": 0.5 },
-        "p06-col-green": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.45 },
-        "tea-photo-white": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.5 },
-        "p06-col-white": { "effect": "entrance_rise_up", "order": 4, "delay": 0.45, "duration": 0.45 },
-        "tea-photo-yellow": { "effect": "entrance_fade", "order": 5, "delay": 0.65, "duration": 0.5 },
-        "p06-col-yellow": { "effect": "entrance_rise_up", "order": 6, "delay": 0.75, "duration": 0.45 }
+        "act2-header": { "effect": "entrance_rise_up", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "rise-green": { "effect": "entrance_fade", "order": 2, "delay": 0.18, "duration": 0.45 },
+        "act2-step-01": { "effect": "entrance_fade", "order": 3, "delay": 0.18, "duration": 0.45 },
+        "rise-white": { "effect": "entrance_fade", "order": 4, "delay": 0.32, "duration": 0.45 },
+        "act2-step-02": { "effect": "entrance_fade", "order": 5, "delay": 0.32, "duration": 0.45 },
+        "rise-yellow": { "effect": "entrance_fade", "order": 6, "delay": 0.46, "duration": 0.45 },
+        "act2-step-03": { "effect": "entrance_fade", "order": 7, "delay": 0.46, "duration": 0.45 },
+        "rise-oolong": { "effect": "entrance_fade", "order": 8, "delay": 0.60, "duration": 0.45 },
+        "act2-step-04": { "effect": "entrance_fade", "order": 9, "delay": 0.60, "duration": 0.45 },
+        "rise-black": { "effect": "entrance_fade", "order": 10, "delay": 0.74, "duration": 0.45 },
+        "act2-step-05": { "effect": "entrance_fade", "order": 11, "delay": 0.74, "duration": 0.45 },
+        "rise-dark": { "effect": "entrance_fade", "order": 12, "delay": 0.88, "duration": 0.45 },
+        "act2-step-06": { "effect": "entrance_fade", "order": 13, "delay": 0.88, "duration": 0.45 }
       }
     },
-    "07_rich_three_teas": {
-      "groups": {
-        "tea-photo-oolong": { "effect": "entrance_fade", "order": 1, "delay": 0.05, "duration": 0.5 },
-        "p07-col-oolong": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.45 },
-        "tea-photo-black": { "effect": "entrance_fade", "order": 3, "delay": 0.35, "duration": 0.5 },
-        "p07-col-black": { "effect": "entrance_rise_up", "order": 4, "delay": 0.45, "duration": 0.45 },
-        "tea-photo-dark": { "effect": "entrance_fade", "order": 5, "delay": 0.65, "duration": 0.5 },
-        "p07-col-dark": { "effect": "entrance_rise_up", "order": 6, "delay": 0.75, "duration": 0.45 }
-      }
-    },
-    "08_section_brewing": {
-      "transition": { "effect": "fade", "duration": 0.55 },
-      "groups": {
-        "p08-gongfu-hero": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.65 },
-        "p08-chapter-title": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.5 },
-        "p08-thesis": { "effect": "entrance_fade", "order": 3, "delay": 0.4, "duration": 0.5 },
-        "p08-pillars": { "effect": "entrance_rise_up", "order": 4, "delay": 0.65, "duration": 0.5 }
-      }
-    },
-    "09_brewing_data": {
-      "groups": {
-        "p09-chart-label": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
-        "tea-brewing-temp-chart": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
-        "p09-gongfu-steep": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.5, "duration": 0.55 },
-        "p09-daily-rules": { "effect": "entrance_fade", "order": 4, "delay": 0.85, "duration": 0.45 }
-      }
-    },
-    "10_panorama_table": {
-      "groups": {
-        "tea-panorama-table": { "effect": "entrance_fade", "order": 1, "delay": 0.1, "duration": 0.55 }
-      }
-    },
-    "11_selection_guide": {
-      "groups": {
-        "p11-spring-summer": { "effect": "entrance_fade", "order": 1, "delay": 0.05, "duration": 0.55 },
-        "p11-autumn-winter": { "effect": "entrance_fade", "order": 2, "delay": 0.35, "duration": 0.55 },
-        "spectrum-ribbon": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.65, "duration": 0.6 },
-        "p11-aroma-axis": { "effect": "entrance_fade", "order": 4, "delay": 0.9, "duration": 0.4 }
-      }
-    },
-    "12_closing": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.85 },
+    "07_light_three_realms": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": { "morph_by": "object" },
+        "duration": 0.85
+      },
       "morph": {
-        "from": "11_selection_guide",
+        "from": "06_section_six_realms",
         "pairs": {
-          "tea-spectrum-ribbon": { "from": "spectrum-ribbon", "to": "spectrum-ribbon" }
+          "tea-realm-green": { "from": "rise-green", "to": "realm-green" },
+          "tea-realm-white": { "from": "rise-white", "to": "realm-white" },
+          "tea-realm-yellow": { "from": "rise-yellow", "to": "realm-yellow" }
         }
       },
       "groups": {
-        "p12-closing-statement": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.6 },
-        "p12-key-takeaway": { "effect": "entrance_rise_up", "order": 2, "delay": 0.5, "duration": 0.5 }
+        "p07-header": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.45 },
+        "realm-green": { "effect": "none" },
+        "realm-white": { "effect": "none" },
+        "realm-yellow": { "effect": "none" }
+      }
+    },
+    "08_deep_three_realms": {
+      "transition": {
+        "effect": "push",
+        "effect_options": { "direction": "left" },
+        "duration": 0.6
+      },
+      "groups": {
+        "p08-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "realm-oolong": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.5 },
+        "realm-black": { "effect": "entrance_rise_up", "order": 3, "delay": 0.35, "duration": 0.5 },
+        "realm-dark": { "effect": "entrance_rise_up", "order": 4, "delay": 0.55, "duration": 0.5 }
+      }
+    },
+    "09_oolong_deep_dive": {
+      "groups": {
+        "p09-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "oolong-botanical-specimen": { "effect": "entrance_fade", "order": 2, "delay": 0.12, "duration": 0.55 },
+        "oolong-craft-thesis": { "effect": "entrance_rise_up", "order": 3, "delay": 0.28, "duration": 0.5 },
+        "oolong-spectrum-ruler": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.52, "duration": 0.7 }
+      }
+    },
+    "10_terroir_map": {
+      "groups": {
+        "p10-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "china-tea-terroir-map": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
+        "terroir-provenance-index": { "effect": "entrance_rise_up", "order": 3, "delay": 0.38, "duration": 0.55 }
+      }
+    },
+    "11_section_brewing": {
+      "transition": { "effect": "fade", "duration": 0.65 },
+      "groups": {
+        "gongfu-scurve-photo": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.65 },
+        "act4-header": { "effect": "entrance_rise_up", "order": 2, "delay": 0.18, "duration": 0.5 },
+        "act4-thesis": { "effect": "entrance_fade", "order": 3, "delay": 0.42, "duration": 0.5 }
+      }
+    },
+    "12_brewing_temperature": {
+      "groups": {
+        "p12-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "tea-brewing-temp-dumbbell": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.18, "duration": 0.65 },
+        "p12-temp-principles": { "effect": "entrance_rise_up", "order": 3, "delay": 0.42, "duration": 0.55 }
+      }
+    },
+    "13_steeping_rhythm": {
+      "groups": {
+        "p13-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p13-chart-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.12, "duration": 0.4 },
+        "gongfu-steeping-curve": { "effect": "entrance_fade", "order": 3, "delay": 0.22, "duration": 0.55 },
+        "p13-table-heading": { "effect": "entrance_fade", "order": 4, "delay": 0.42, "duration": 0.4 },
+        "brewing-method-matrix": { "effect": "entrance_fade", "order": 5, "delay": 0.52, "duration": 0.55 }
+      }
+    },
+    "14_seasonal_tasting_guide": {
+      "groups": {
+        "p14-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "season-spring-summer": { "effect": "entrance_rise_up", "order": 2, "delay": 0.15, "duration": 0.55 },
+        "season-autumn-winter": { "effect": "entrance_rise_up", "order": 3, "delay": 0.35, "duration": 0.55 },
+        "sensory-evolution-spectrum": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.58, "duration": 0.7 }
+      }
+    },
+    "15_closing": {
+      "transition": { "effect": "fade", "duration": 0.65 },
+      "groups": {
+        "ending-statement": { "effect": "entrance_rise_up", "order": 1, "delay": 0.0, "duration": 0.6 },
+        "hero-spectrum-gallery": { "effect": "entrance_fade", "order": 2, "delay": 0.32, "duration": 0.7 }
       }
     }
   }

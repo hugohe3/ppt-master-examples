@@ -1,0 +1,1 @@
+在现代项目工程中，uv 把日常工作收敛成四个紧密咬合的步骤：init、add、lock 与 sync。右侧终端展示的是官方实测流程：uv init example 初始化项目，从零点一二版本起默认采用规范的 src 目录与 Astral 自研的 uv_build 构建后端；执行 uv add ruff 时，uv 自动建好隔离虚拟环境并在一毫秒内完成安装；随后 uv lock 在零点三三毫秒内生成人类可读且跨平台的 uv.lock 锁文件，适合直接提交进 Git 仓库；此后每次执行 uv run，uv 都会自动校验锁文件与环境一致性，无需手工激活虚拟环境，如需局部升级只需加上 upgrade-package 参数即可精准更新单包。

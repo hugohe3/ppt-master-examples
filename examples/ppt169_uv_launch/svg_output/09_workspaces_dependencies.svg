@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+  <defs>
+    <linearGradient id="p09-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140F2D"/>
+      <stop offset="100%" stop-color="#1C143D"/>
+    </linearGradient>
+  
+  <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#E5A00D" /></marker>
+  <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9D96BD" /></marker>
+</defs>
+
+  <!-- Native Slide Background (Mid-Deck Dark Pivot) -->
+  <rect id="p09-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#p09-bg-grad)"/>
+
+  <!-- Top Header -->
+  <g id="p09-header" data-pptx-bounds="64 40 1152 94">
+    <text x="64" y="62" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="700" fill="#E5A00D" letter-spacing="1.2">03 · WORKSPACES &amp; DEPENDENCY SOURCES</text>
+    <text x="64" y="108" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="32" font-weight="700" fill="#F7F6FA">Cargo 风格工作区与多源依赖：轻松驾驭大型 Monorepo</text>
+    <line x1="64" y1="128" x2="1216" y2="128" stroke="#352A63" stroke-width="1"/>
+  </g>
+
+  <!-- Left Deterministic Morph Terminal Window (Glides from Right on P08 to Left on P09!) -->
+  <g id="morph-terminal-shell" data-pptx-bounds="64 150 564 494">
+    <rect x="64" y="150" width="564" height="494" rx="10" fill="#1D1640" stroke="#E5A00D" stroke-width="1.5" stroke-opacity="0.75"/>
+    <rect x="64" y="150" width="564" height="40" rx="10" fill="#281E57"/>
+    <rect x="64" y="174" width="564" height="16" fill="#281E57"/>
+    <circle cx="90" cy="170" r="5" fill="#E5A00D"/>
+    <circle cx="110" cy="170" r="5" fill="#786EA6"/>
+    <circle cx="130" cy="170" r="5" fill="#4E4282"/>
+    <text x="154" y="176" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" font-weight="700" fill="#F4BC3E">pyproject.toml — Workspaces &amp; Sources</text>
+
+    <text x="88" y="222" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16.5" fill="#F7F6FA">
+      <tspan x="88" dy="0" fill="#E5A00D" font-weight="700">[project]</tspan>
+      <tspan x="88" dy="27">dependencies = ["torch", "httpx", "foo"]</tspan>
+      <tspan x="88" dy="34" fill="#E5A00D" font-weight="700">[dependency-groups] <tspan fill="#8D86B0" font-weight="400"># PEP 735</tspan></tspan>
+      <tspan x="88" dy="27">dev = [{include-group = "lint"}, "pytest"]</tspan>
+      <tspan x="88" dy="27">lint = ["ruff"]</tspan>
+      <tspan x="88" dy="34" fill="#E5A00D" font-weight="700">[tool.uv.sources]</tspan>
+      <tspan x="88" dy="27">foo = { workspace = true }</tspan>
+      <tspan x="88" dy="27">httpx = { git = ".../httpx", tag = "0.27" }</tspan>
+      <tspan x="88" dy="27">torch = [</tspan>
+      <tspan x="88" dy="27">  { index = "cpu", marker = "Darwin" },</tspan>
+      <tspan x="88" dy="27">  { index = "gpu", marker = "Linux" },</tspan>
+      <tspan x="88" dy="27">]</tspan>
+      <tspan x="88" dy="34" fill="#E5A00D" font-weight="700">[tool.uv.workspace]</tspan>
+      <tspan x="88" dy="27">members = ["packages/foo"]</tspan>
+    </text>
+  </g>
+
+  <!-- Right Top Solid-Massing Workspace Architecture (Office Presets + Bound Connectors) -->
+  <g id="p09-arch-diagram" data-pptx-bounds="660 150 556 236">
+    <g id="p09-ws-root" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="round2DiagRect" data-pptx-frame="664 214 196 112" fill="#261C4E" stroke="#E5A00D" stroke-width="2">
+    <path d="M 682.67 214 L 860 214 L 860 307.33 A 18.67 18.67 0 0 1 841.33 326 L 664 326 L 664 232.67 A 18.67 18.67 0 0 1 682.67 214 Z"/>
+    </g>
+    <use data-icon="tabler-outline/git-branch" x="748" y="232" width="28" height="28" fill="#E5A00D"/>
+    <text x="762" y="284" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="700" fill="#F7F6FA">Workspace Root</text>
+    <text x="762" y="308" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#F4BC3E">共享单份 uv.lock</text>
+
+    <g id="p09-src-ws" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="936 154 280 62" data-pptx-av-adj="val 24000" fill="#E5A00D" stroke="none">
+    <path d="M 936 154 L 1201.12 154 L 1216 185 L 1201.12 216 L 936 216 Z"/>
+    </g>
+    <text x="1068" y="191" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#140F2D">成员包默认 Editable</text>
+
+    <g id="p09-src-idx" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="936 239 280 62" data-pptx-av-adj="val 24000" fill="#2E2260" stroke="#59479C" stroke-width="1">
+    <path d="M 936 239 L 1201.12 239 L 1216 270 L 1201.12 301 L 936 301 Z"/>
+    </g>
+    <text x="1068" y="276" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#F7F6FA">PyTorch CPU / GPU 索引</text>
+
+    <g id="p09-src-git" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="homePlate" data-pptx-frame="936 324 280 62" data-pptx-av-adj="val 24000" fill="#2E2260" stroke="#59479C" stroke-width="1">
+    <path d="M 936 324 L 1201.12 324 L 1216 355 L 1201.12 386 L 936 386 Z"/>
+    </g>
+    <text x="1068" y="361" text-anchor="middle" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#F7F6FA">Git · LFS · URL · 本地路径</text>
+
+    <!-- Native Bound Connectors -->
+    <g id="p09-conn-1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="860 185 76 85" data-pptx-start-shape-id="p09-ws-root" data-pptx-start-site="0" data-pptx-end-shape-id="p09-src-ws" data-pptx-end-site="1" fill="none" stroke="#E5A00D" stroke-width="2" transform="matrix(1 0 0 -1 0 455)">
+    <path d="M 860 185 L 898 185 L 898 270 L 936 270" marker-end="url(#marker-1)"/>
+    </g>
+    <g id="p09-conn-2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="860 270 76 0" data-pptx-start-shape-id="p09-ws-root" data-pptx-start-site="0" data-pptx-end-shape-id="p09-src-idx" data-pptx-end-site="1" fill="none" stroke="#9D96BD" stroke-width="2">
+    <path d="M 860 270 L 936 270" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="p09-conn-3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="860 270 76 85" data-pptx-start-shape-id="p09-ws-root" data-pptx-start-site="0" data-pptx-end-shape-id="p09-src-git" data-pptx-end-site="1" fill="none" stroke="#9D96BD" stroke-width="2">
+    <path d="M 860 270 L 898 270 L 898 355 L 936 355" marker-end="url(#marker-2)"/>
+    </g>
+  </g>
+
+  <!-- Right Lower Unboxed Editorial Capabilities on Dark Field -->
+  <g id="p09-capabilities" data-pptx-bounds="664 404 552 252">
+    <line x1="664" y1="408" x2="1216" y2="408" stroke="#352A63" stroke-width="1"/>
+
+    <use data-icon="tabler-outline/package" x="664" y="424" width="22" height="22" fill="#E5A00D"/>
+    <text x="696" y="442" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="700" fill="#F7F6FA">PEP 735 依赖分组与嵌套复用</text>
+    <text x="696" y="472" font-size="18" fill="#C4BFE0">隔离 dev / lint 与发布依赖，支持 include-group 嵌套。</text>
+
+    <line x1="664" y1="494" x2="1216" y2="494" stroke="#352A63" stroke-width="1"/>
+    <use data-icon="tabler-outline/layers-linked" x="664" y="510" width="22" height="22" fill="#E5A00D"/>
+    <text x="696" y="528" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="700" fill="#F7F6FA">按平台与 Extra 动态分流索引源</text>
+    <text x="696" y="558" font-size="18" fill="#C4BFE0">通过 PEP 508 Marker 为不同系统精准绑定显式包索引。</text>
+
+    <line x1="664" y1="580" x2="1216" y2="580" stroke="#352A63" stroke-width="1"/>
+    <use data-icon="tabler-outline/shield" x="664" y="596" width="22" height="22" fill="#E5A00D"/>
+    <text x="696" y="614" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="19" font-weight="700" fill="#F7F6FA">纯净构建与依赖覆写逃生舱</text>
+    <text x="696" y="642" font-size="18" fill="#C4BFE0">发布用 --no-sources 隔离本地源，冲突用 -o 覆写。</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p09-footer" data-pptx-role="footer" data-pptx-bounds="64 666 1152 30" fill="#8D86B0" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14">
+    <text x="64" y="686">Source: Astral uv Docs (Managing dependencies · PEP 508 / 621 / 735)</text>
+    <text x="1216" y="686" text-anchor="end">09 / 12</text>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F9FC" />
+  <line id="top-rule" data-pptx-role="decoration" x1="64" y1="122" x2="1216" y2="122" stroke="#CBD6E4" stroke-width="1.2" />
+
+  <g id="header" data-pptx-bounds="64 26 1152 88">
+    <rect x="64" y="34" width="8" height="8" fill="#B45309" />
+    <text x="82" y="43" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#1C4E8E" letter-spacing="1.0">06 · TRAINING RECIPE &amp; MODEL SCALING (SECTION 5)</text>
+    <text x="64" y="80" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="bold" fill="#0F2342">Training Recipe: 8 P100 GPUs, Adam &amp; Warmup Schedule</text>
+    <text x="64" y="108" font-size="18" fill="#4D5E75">Linear 4,000-step warmup, inverse-square-root decay, dropout, and label smoothing stabilize training on a single 8-GPU node.</text>
+  </g>
+
+  
+  <g id="formula-noam" data-pptx-replace-with="formula" data-pptx-x="64" data-pptx-y="134" data-pptx-width="566" data-pptx-height="56" data-pptx-bounds="64 134 566 56">
+    <metadata type="application/json">{"latex":"\\text{lrate} = d_{\\text{model}}^{-0.5} \\cdot \\min\\left(\\text{step}^{-0.5},\\; \\text{step} \\cdot \\text{warmup}^{-1.5}\\right)","display":"block","font_size":18,"color":"#0F2342","align":"left"}</metadata>
+    <text x="64" y="168" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#0F2342">lrate = d_model<tspan baseline-shift="super" font-size="11">-0.5</tspan> · min(step<tspan baseline-shift="super" font-size="11">-0.5</tspan>, step·warmup<tspan baseline-shift="super" font-size="11">-1.5</tspan>)</text>
+  </g>
+
+  
+  <g id="noam-lr-chart" data-pptx-bounds="64 196 566 344" font-size="15" fill="#0F2342" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="chart" data-pptx-fallback-sha256="9a8dfe0283f9004c4da3d10903645e6c65ac1ef89addedf45ed70ed7a6364c80"><metadata type="application/json">{"x":64,"y":196,"width":566,"height":344,"style":{"colors":["#1C4E8E"],"font_family":"'Inter', sans-serif","axis_font_size":15,"axis_title_font_size":15,"legend_font_size":15,"grid_color":"#DCE5F0"},"categories":["0","2k","4k","8k","16k","32k","50k","75k","100k"],"axis_titles":{"value":"Learning Rate (×10⁻⁴, d_model=512)"},"plot_area":{"x":119.23,"y":238.0,"width":495.77,"height":268.25},"axes":{"category":{"label_position":"low","color":"#0F2342"},"value":{"minimum":0.0,"maximum":8.0,"major_unit":2.0,"number_format":"0","label_position":"low","major_gridlines":true,"color":"#4D5E75","cross_between":"between"}},"type":"line","series":[{"name":"Noam LR (warmup = 4,000 steps)","values":[0.0,3.49,6.99,4.94,3.49,2.47,1.98,1.61,1.4],"line_width":3,"data_labels":{"font_size":15,"number_format":"0.00","bold":true,"points":[{"idx":8,"position":"above","show_value":true,"color":"#1C4E8E"}]}}],"line_style":"lineMarker","marker_size":8,"name":"noam-lr-chart"}</metadata><g id="noam-lr-chart-chartArea"><g id="noam-lr-chart-value-axis"><text x="64" y="210.25" fill="#1C4E8E" font-weight="bold">Learning Rate (×10⁻⁴, d_model=512)</text><text x="109.48" y="510" text-anchor="end" fill="#4D5E75">0</text><line x1="119.23" x2="615" y1="506.25" y2="506.25" stroke="#4D5E75" stroke-width="1.35" /><text x="109.48" y="442.94" text-anchor="end" fill="#4D5E75">2</text><text x="109.48" y="375.88" text-anchor="end" fill="#4D5E75">4</text><text x="109.48" y="308.81" text-anchor="end" fill="#4D5E75">6</text><text x="109.48" y="241.75" text-anchor="end" fill="#4D5E75">8</text></g><g id="noam-lr-chart-grid" stroke="#DCE5F0"><line x1="119.23" x2="615" y1="439.19" y2="439.19" /><line x1="119.23" x2="615" y1="372.12" y2="372.12" /><line x1="119.23" x2="615" y1="305.06" y2="305.06" /><line x1="119.23" x2="615" y1="238" y2="238" /></g><g id="noam-lr-chart-categories" text-anchor="middle"><text x="146.77" y="530.25">0</text><text x="201.85" y="530.25">2k</text><text x="256.94" y="530.25">4k</text><text x="312.03" y="530.25">8k</text><text x="367.11" y="530.25">16k</text><text x="422.2" y="530.25">32k</text><text x="477.28" y="530.25">50k</text><text x="532.37" y="530.25">75k</text><text x="587.46" y="530.25">100k</text></g><g id="noam-lr-chart-lines"><path d="M 146.77 506.25 L 201.85 389.23 L 256.94 271.87 L 312.03 340.61 L 367.11 389.23 L 422.2 423.43 L 477.28 439.86 L 532.37 452.26 L 587.46 459.31" stroke="#1C4E8E" fill="none" stroke-width="3" stroke-linejoin="round" /><circle cx="146.77" cy="506.25" r="4" fill="#1C4E8E" /><circle cx="201.85" cy="389.23" r="4" fill="#1C4E8E" /><circle cx="256.94" cy="271.87" r="4" fill="#1C4E8E" /><circle cx="312.03" cy="340.61" r="4" fill="#1C4E8E" /><circle cx="367.11" cy="389.23" r="4" fill="#1C4E8E" /><circle cx="422.2" cy="423.43" r="4" fill="#1C4E8E" /><circle cx="477.28" cy="439.86" r="4" fill="#1C4E8E" /><circle cx="532.37" cy="452.26" r="4" fill="#1C4E8E" /><circle cx="587.46" cy="459.31" r="4" fill="#1C4E8E" /><text x="587.46" y="444.06" text-anchor="middle" fill="#1C4E8E" font-weight="bold">1.40</text></g><g id="noam-lr-chart-annotations"><circle cx="256.94" cy="271.87" r="4.2" fill="#B45309" stroke="#F7F9FC" stroke-width="1.5" /><text x="282.94" y="248.94" fill="#B45309" font-size="12.3" font-weight="bold">Peak 6.99 (4k)</text><line x1="256.94" y1="271.87" x2="278.94" y2="245.87" stroke="#B45309" stroke-width="1.4" /></g></g></g>
+
+  
+  <g id="optimizer-specs" data-pptx-bounds="64 556 566 114">
+    <line x1="64" y1="560" x2="630" y2="560" stroke="#CBD6E4" stroke-width="1" />
+    
+  <g transform="translate(64, 574) scale(0.916666666667)" fill="none" stroke="#B45309" stroke-width="2">
+    <path d="M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6 4v4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6 12v8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 16a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 4v10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 18v2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 4v1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 9v11" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="94" y="592" font-family="'Space Grotesk', sans-serif" font-size="19" font-weight="bold" fill="#0F2342">Optimizer &amp; Regularization</text>
+    <text x="64" y="622" font-size="17" fill="#0F2342"><tspan font-weight="bold">Adam:</tspan> β₁ = 0.9, β₂ = 0.98, ε = 10⁻⁹ · 4,000 warmup steps</text>
+    <text x="64" y="648" font-size="17" fill="#4D5E75"><tspan font-weight="bold" fill="#0F2342">Regularization:</tspan> Dropout 0.1 (0.3 Big EN–FR) · Label smoothing 0.1</text>
+  </g>
+
+  
+  <g id="model-config-table" data-pptx-bounds="658 140 558 330" font-size="16" fill="#0F2342" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" data-pptx-fallback-sha256="9577583d97fd281213a5be45152a4d6f0e9b73b5ef00677fc61364f78edc1878"><metadata type="application/json">{"x":658,"y":140,"width":558,"height":330,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[259.0714,149.4643,149.4643],"row_heights":[47.1429,47.1429,47.1429,47.1429,47.1429,47.1429,47.1429],"style":{"font_family":"'Inter', sans-serif","font_size":16,"band_row":false,"padding":{"top":6.4,"bottom":6.4,"left":12.8,"right":12.8}},"defaults":{"cell":{"fill":"#FFFFFF","color":"#0F2342","bold":false,"align":"l","borders":{"bottom":{"style":"solid","color":"#CBD6E4","width":1},"top":{"style":"solid","color":"#CBD6E4","width":1}}}},"cell_styles":{"cell-1":{"fill":"#F1F4F8","bold":true,"borders":{"bottom":{"style":"solid","color":"#1C4E8E","width":1.6}}},"cell-2":{"borders":{"bottom":{"style":"solid","color":"#CBD6E4","width":1},"top":{"style":"solid","color":"#1C4E8E","width":1.6}}},"cell-3":{"fill":"#E1E8F0","color":"#1C4E8E","bold":true}},"columns":[{"text":"Configuration","cell_style":"cell-1"},{"text":"Base","cell_style":"cell-1"},{"text":"Big","fill":"#1C4E8E","color":"#FFFFFF","bold":true,"borders":{"bottom":{"style":"solid","color":"#1C4E8E","width":1.6}}}],"rows":[[{"text":"Layers (N enc / dec)","cell_style":"cell-2"},{"text":"6 / 6","cell_style":"cell-2"},{"text":"6 / 6","fill":"#E1E8F0","color":"#1C4E8E","bold":true,"borders":{"bottom":{"style":"solid","color":"#CBD6E4","width":1},"top":{"style":"solid","color":"#1C4E8E","width":1.6}}}],[{"text":"d_model / d_ff","fill":"#F5F6F7"},{"text":"512 / 2048","fill":"#F5F6F7"},{"text":"1024 / 4096","cell_style":"cell-3"}],[{"text":"Attention Heads (h)"},{"text":"8 (d_k = 64)"},{"text":"16 (d_k = 64)","cell_style":"cell-3"}],[{"text":"Parameters","fill":"#F5F6F7"},{"text":"~65M","fill":"#F5F6F7"},{"text":"~213M","cell_style":"cell-3"}],[{"text":"Training Steps"},{"text":"100K (0.4 s)"},{"text":"300K (1.0 s)","cell_style":"cell-3"}],[{"text":"8× P100 Wall Time","fill":"#F5F6F7"},{"text":"~12 hours","fill":"#F5F6F7"},{"text":"~3.5 days","cell_style":"cell-3"}]],"name":"model-config-table"}</metadata><rect x="658" y="140" width="408.54" height="47.14" fill="#F1F4F8" /><rect x="1066.54" y="140" width="149.46" height="47.14" fill="#1C4E8E" /><rect x="658" y="187.14" width="408.54" height="47.14" fill="#FFFFFF" /><rect x="1066.54" y="187.14" width="149.46" height="47.14" fill="#E1E8F0" /><rect x="658" y="234.29" width="408.54" height="47.14" fill="#F5F6F7" /><rect x="1066.54" y="234.29" width="149.46" height="47.14" fill="#E1E8F0" /><rect x="658" y="281.43" width="408.54" height="47.14" fill="#FFFFFF" /><rect x="1066.54" y="281.43" width="149.46" height="47.14" fill="#E1E8F0" /><rect x="658" y="328.57" width="408.54" height="47.14" fill="#F5F6F7" /><rect x="1066.54" y="328.57" width="149.46" height="47.14" fill="#E1E8F0" /><rect x="658" y="375.71" width="408.54" height="47.14" fill="#FFFFFF" /><rect x="1066.54" y="375.71" width="149.46" height="47.14" fill="#E1E8F0" /><rect x="658" y="422.86" width="408.54" height="47.14" fill="#F5F6F7" /><rect x="1066.54" y="422.86" width="149.46" height="47.14" fill="#E1E8F0" /><line stroke="#1C4E8E" x1="658" x2="1216" y1="187.14" y2="187.14" stroke-width="1.6" /><line stroke="#CBD6E4" x1="658" x2="1216" y1="234.29" y2="234.29" /><line stroke="#CBD6E4" x1="658" x2="1216" y1="281.43" y2="281.43" /><line stroke="#CBD6E4" x1="658" x2="1216" y1="328.57" y2="328.57" /><line stroke="#CBD6E4" x1="658" x2="1216" y1="375.71" y2="375.71" /><line stroke="#CBD6E4" x1="658" x2="1216" y1="422.86" y2="422.86" /><line stroke="#CBD6E4" x1="658" x2="1216" y1="470" y2="470" /><text x="670.8" font-weight="bold" y="168.85">Configuration</text><text x="929.87" font-weight="bold" y="168.85">Base</text><text x="1079.34" fill="#FFFFFF" font-weight="bold" y="168.85">Big</text><text x="670.8" y="215.99">Layers (N enc / dec)</text><text x="929.87" y="215.99">6 / 6</text><text x="1079.34" fill="#1C4E8E" font-weight="bold" y="215.99">6 / 6</text><text x="670.8" y="263.14">d_model / d_ff</text><text x="929.87" y="263.14">512 / 2048</text><text x="1079.34" fill="#1C4E8E" font-weight="bold" y="263.14">1024 / 4096</text><text x="670.8" y="310.28">Attention Heads (h)</text><text x="929.87" y="310.28">8 (d_k = 64)</text><text x="1079.34" fill="#1C4E8E" font-weight="bold" y="310.28">16 (d_k = 64)</text><text x="670.8" y="357.42">Parameters</text><text x="929.87" y="357.42">~65M</text><text x="1079.34" fill="#1C4E8E" font-weight="bold" y="357.42">~213M</text><text x="670.8" y="404.57">Training Steps</text><text x="929.87" y="404.57">100K (0.4 s)</text><text x="1079.34" fill="#1C4E8E" font-weight="bold" y="404.57">300K (1.0 s)</text><text x="670.8" y="451.71">8× P100 Wall Time</text><text x="929.87" y="451.71">~12 hours</text><text x="1079.34" fill="#1C4E8E" font-weight="bold" y="451.71">~3.5 days</text></g>
+
+  
+  <g id="data-hardware" data-pptx-bounds="658 490 558 182">
+    <line x1="658" y1="494" x2="1216" y2="494" stroke="#CBD6E4" stroke-width="1" />
+    
+  <g transform="translate(658, 510) scale(0.916666666667)" fill="none" stroke="#1C4E8E" stroke-width="2">
+    <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 6v6a8 3 0 0 0 16 0v-6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 12v6a8 3 0 0 0 16 0v-6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="688" y="528" font-family="'Space Grotesk', sans-serif" font-size="19" font-weight="bold" fill="#0F2342">WMT 2014 Corpora &amp; Token Batching</text>
+    <text x="658" y="558" font-size="17" fill="#0F2342"><tspan font-weight="bold">EN–DE:</tspan> ~4.5M sentence pairs · ~37,000 shared BPE tokens</text>
+    <text x="658" y="586" font-size="17" fill="#0F2342"><tspan font-weight="bold">EN–FR:</tspan> 36M sentences · 32,000 word-piece vocabulary</text>
+
+    
+  <g transform="translate(658, 608) scale(0.916666666667)" fill="none" stroke="#B45309" stroke-width="2">
+    <path d="M5 6a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M9 9h6v6h-6l0 -6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 10h2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M3 14h2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 3v2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 3v2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M21 10h-2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M21 14h-2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 21v-2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M10 21v-2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text font-size="17" fill="#4D5E75" x="688" y="626"><tspan font-weight="bold" fill="#0F2342">Batching &amp; Node:</tspan> ~25K source + ~25K target tokens/batch</text><text font-size="17" fill="#4D5E75" x="688" y="650">trained on a single 8× NVIDIA P100 GPU machine.</text></g>
+
+  <text id="p10-footer" data-pptx-role="footer" x="64" y="698" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">Source: Vaswani et al. (2017), Section 5.1–5.4 &amp; Table 3</text>
+  <text id="p10-page-num" data-pptx-role="page-number" x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">10 / 15</text>
+</svg>

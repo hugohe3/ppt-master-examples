@@ -22,7 +22,7 @@ placeholders:
 
 # 中国电信 2026 — Design Specification
 
-> **Installed from**: `/tmp/track3_ct_workspace/china_telecom_2026_deck/` (explicit)
+> **Installed from**: `/root/ppt-master-examples/examples/china_telecom_2026_template/` (explicit)
 
 ## I. Template Overview
 

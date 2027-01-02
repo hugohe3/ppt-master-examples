@@ -1,3 +1,0 @@
-现在进入第一篇章：增长引擎换挡与全球版图重塑。接下来四页将依次用权威时间序列、全球出口走廊地图、均价拆解与车企成绩单，还原 2025 年中国汽车出海从燃油主导迈向新能源驱动、从单一市场依赖迈向多元区域布局的真实图景。
-
-Let us turn to Part One, examining how China's export growth engine shifted and how global corridors reordered. Over the next four slides, we trace the multi-year NEV step-change, map the top destination corridors, unpack average selling price compression, and benchmark the leading Chinese automakers.

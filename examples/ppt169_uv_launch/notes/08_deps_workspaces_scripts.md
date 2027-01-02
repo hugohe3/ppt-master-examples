@@ -1,1 +1,0 @@
-继续看同一块终端，当项目规模向两端延伸时，uv 的表现同样游刃有余。向上，它通过 tool.uv.sources 统一支持五类扩展依赖源：包括可按 macOS 与 Linux 环境标记自动分轨的显式 PyTorch CPU 与 GPU 索引、支持分支提交子目录与 LFS 的 Git 源、URL、本地路径，以及 Cargo 风格的默认可编辑多包工作区，并严格区分发布依赖、可选 Extras 与 PEP 735 本地开发依赖组。向下，面对随手写就的单文件脚本，只需 uv add --script 写入 PEP 723 内联元数据，uv run 就能在十二毫秒内拉起隔离环境执行；而临时跑一次工具或全局安装 ruff，uvx 与 uv tool install 分别只需毫秒级即可替代传统 pipx。

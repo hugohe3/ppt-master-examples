@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US"
+     data-pptx-page-role="content"
+     font-family="'Inter', sans-serif">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#1C4E8E"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F9FC"/>
+  <line id="top-rule" data-pptx-role="decoration" x1="64" y1="122" x2="1216" y2="122" stroke="#CBD6E4" stroke-width="1.2"/>
+
+  <g id="header" data-pptx-bounds="64 26 1152 88">
+    <rect x="64" y="34" width="8" height="8" fill="#B45309"/>
+    <text x="82" y="43" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#1C4E8E" letter-spacing="1.0">04 · MULTI-HEAD ATTENTION &amp; ROUTING ROLES (FIG. 2 RIGHT)</text>
+    <text x="64" y="80" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="bold" fill="#0F2342">Multi-Head Attention &amp; Three Ways It Operates</text>
+    <text x="64" y="108" font-size="18" fill="#4D5E75">Parallel subspace projections attend jointly to diverse syntactic and semantic relations at equal compute cost.</text>
+  </g>
+
+  <!-- LEFT TOP: MULTI-HEAD NATIVE FORMULAS -->
+  <g id="formula-mha" data-pptx-replace-with="formula"
+     data-pptx-x="64" data-pptx-y="138" data-pptx-width="656" data-pptx-height="50"
+     data-pptx-bounds="64 138 656 50">
+    <metadata type="application/json"><![CDATA[{"latex":"\\text{MultiHead}(Q,K,V) = \\text{Concat}(\\text{head}_1,\\dots,\\text{head}_h)W^O","display":"block","font_size":21,"color":"#0F2342","align":"left"}]]></metadata>
+    <text x="64" y="170" font-family="'IBM Plex Mono', monospace" font-size="19" font-weight="bold" fill="#0F2342">MultiHead(Q,K,V) = Concat(head₁,…,head<tspan baseline-shift="sub" font-size="13">h</tspan>) W<tspan baseline-shift="super" font-size="13">O</tspan></text>
+  </g>
+  <g id="formula-head" data-pptx-replace-with="formula"
+     data-pptx-x="64" data-pptx-y="192" data-pptx-width="656" data-pptx-height="46"
+     data-pptx-bounds="64 192 656 46">
+    <metadata type="application/json"><![CDATA[{"latex":"\\text{where }\\text{head}_i = \\text{Attention}(QW_i^Q,\\, KW_i^K,\\, VW_i^V)","display":"block","font_size":20,"color":"#1C4E8E","align":"left"}]]></metadata>
+    <text x="64" y="222" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#1C4E8E">where head<tspan baseline-shift="sub" font-size="12">i</tspan> = Attention(QW<tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">Q</tspan>, KW<tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">K</tspan>, VW<tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">V</tspan>)</text>
+  </g>
+
+  <!-- LEFT BOTTOM: PARALLEL 8-HEAD SUBSPACE DIAGRAM -->
+  <g id="mha-diagram" data-pptx-bounds="64 256 668 408">
+    <!-- Top Linear W^O -->
+    <g id="mha-wo" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="172 264 436 42" data-pptx-av-adj="val 18000" fill="#0F2342" stroke="none">
+    <path d="M 172 271.56 A 7.56 7.56 0 0 1 179.56 264 L 600.44 264 A 7.56 7.56 0 0 1 608 271.56 L 608 298.44 A 7.56 7.56 0 0 1 600.44 306 L 179.56 306 A 7.56 7.56 0 0 1 172 298.44 Z"/>
+    </g>
+    <text x="390" y="291" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Linear Projection W<tspan baseline-shift="super" font-size="12">O</tspan>  (d_model = 512)</text>
+
+    <!-- Concat -->
+    <g id="mha-concat" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="172 328 436 40" data-pptx-av-adj="val 18000" fill="#E6EFFA" stroke="#1C4E8E" stroke-width="1.4">
+    <path d="M 172 335.2 A 7.2 7.2 0 0 1 179.2 328 L 600.8 328 A 7.2 7.2 0 0 1 608 335.2 L 608 360.8 A 7.2 7.2 0 0 1 600.8 368 L 179.2 368 A 7.2 7.2 0 0 1 172 360.8 Z"/>
+    </g>
+    <text x="390" y="354" text-anchor="middle" font-size="17" font-weight="bold" fill="#0F2342">Concatenate 8 Heads  (8 × 64 = 512)</text>
+
+    <!-- Arrow Concat -> W^O -->
+    <line x1="390" y1="328" x2="390" y2="310" stroke="#1C4E8E" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+    <!-- Converging arrows from 4 shown head slots -> Concat -->
+    <path d="M138 416 L138 392 L260 392 L260 372" fill="none" stroke="#1C4E8E" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+    <path d="M306 416 L306 372" fill="none" stroke="#B45309" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+    <path d="M474 416 L474 372" fill="none" stroke="#1C4E8E" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+    <path d="M642 416 L642 392 L520 392 L520 372" fill="none" stroke="#1C4E8E" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+
+    <!-- Parallel Head Blocks -->
+    <g id="mha-h1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="68 416 140 86" data-pptx-av-adj="val 14000" fill="#1C4E8E" stroke="none">
+    <path d="M 68 428.04 A 12.04 12.04 0 0 1 80.04 416 L 195.96 416 A 12.04 12.04 0 0 1 208 428.04 L 208 489.96 A 12.04 12.04 0 0 1 195.96 502 L 80.04 502 A 12.04 12.04 0 0 1 68 489.96 Z"/>
+    </g>
+    <text x="138" y="452" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Head 1</text>
+    <text x="138" y="478" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#DCE8F8">d_k = 64</text>
+
+    <g id="mha-h2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="236 416 140 86" data-pptx-av-adj="val 14000" fill="#B45309" stroke="none">
+    <path d="M 236 428.04 A 12.04 12.04 0 0 1 248.04 416 L 363.96 416 A 12.04 12.04 0 0 1 376 428.04 L 376 489.96 A 12.04 12.04 0 0 1 363.96 502 L 248.04 502 A 12.04 12.04 0 0 1 236 489.96 Z"/>
+    </g>
+    <text x="306" y="452" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Head 2</text>
+    <text x="306" y="478" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#FEF3C7">d_k = 64</text>
+
+    <g id="mha-h3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="404 416 140 86" data-pptx-av-adj="val 14000" fill="#1C4E8E" stroke="none">
+    <path d="M 404 428.04 A 12.04 12.04 0 0 1 416.04 416 L 531.96 416 A 12.04 12.04 0 0 1 544 428.04 L 544 489.96 A 12.04 12.04 0 0 1 531.96 502 L 416.04 502 A 12.04 12.04 0 0 1 404 489.96 Z"/>
+    </g>
+    <text x="474" y="452" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Heads 3–7</text>
+    <text x="474" y="478" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#DCE8F8">5 × 64</text>
+
+    <g id="mha-h8" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="572 416 140 86" data-pptx-av-adj="val 14000" fill="#15325B" stroke="none">
+    <path d="M 572 428.04 A 12.04 12.04 0 0 1 584.04 416 L 699.96 416 A 12.04 12.04 0 0 1 712 428.04 L 712 489.96 A 12.04 12.04 0 0 1 699.96 502 L 584.04 502 A 12.04 12.04 0 0 1 572 489.96 Z"/>
+    </g>
+    <text x="642" y="452" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFFFFF">Head 8</text>
+    <text x="642" y="478" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#A5C7ED">d_k = 64</text>
+
+    <!-- Diverging arrows from Q,K,V input -> 4 head slots -->
+    <path d="M390 554 L390 532 L138 532 L138 506" fill="none" stroke="#1C4E8E" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+    <path d="M390 554 L390 532 L306 532 L306 506" fill="none" stroke="#B45309" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+    <path d="M390 554 L390 532 L474 532 L474 506" fill="none" stroke="#1C4E8E" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+    <path d="M390 554 L390 532 L642 532 L642 506" fill="none" stroke="#1C4E8E" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+
+    <!-- Shared input projections -->
+    <g id="mha-in" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="148 554 484 42" data-pptx-av-adj="val 18000" fill="#EDF2F8" stroke="#4D5E75" stroke-width="1.3">
+    <path d="M 148 561.56 A 7.56 7.56 0 0 1 155.56 554 L 624.44 554 A 7.56 7.56 0 0 1 632 561.56 L 632 588.44 A 7.56 7.56 0 0 1 624.44 596 L 155.56 596 A 7.56 7.56 0 0 1 148 588.44 Z"/>
+    </g>
+    <text x="390" y="581" text-anchor="middle" font-size="17" font-weight="bold" fill="#0F2342">Learned Linear Projections  (W<tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">Q</tspan>, W<tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">K</tspan>, W<tspan baseline-shift="sub" font-size="12">i</tspan><tspan baseline-shift="super" font-size="12">V</tspan>)</text>
+
+    <!-- Equal compute parity takeaway -->
+    <text x="64" y="630" font-size="18" fill="#0F2342"><tspan font-weight="bold">Compute parity:</tspan> Because each head operates in d_k = d_model / h = 64,<tspan x="64" dy="24">8-head cost matches single-head full-dimension attention.</tspan></text>
+  </g>
+
+  <line id="mid-div" data-pptx-role="decoration" x1="744" y1="142" x2="744" y2="656" stroke="#CBD6E4" stroke-width="1.2"/>
+
+  <!-- RIGHT: THREE ATTENTION ROLES (Editorial Hairline Ledger) -->
+  <g id="three-roles" data-pptx-bounds="774 140 442 518">
+    <text x="774" y="160" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#1C4E8E" letter-spacing="1.0">THREE ATTENTION ROLES</text>
+
+    <!-- Role 1 -->
+    <use data-icon="tabler-outline/network" x="774" y="186" width="26" height="26" fill="#1C4E8E"/>
+    <text x="812" y="206" font-family="'Space Grotesk', sans-serif" font-size="21" font-weight="bold" fill="#0F2342">1. Encoder Self-Attention</text>
+    <text x="774" y="238" font-size="18" fill="#4D5E75">Q, K, and V all come from the previous<tspan x="774" dy="25">encoder layer. Every source position attends</tspan><tspan x="774" dy="25">to all other positions simultaneously.</tspan></text>
+
+    <line x1="774" y1="316" x2="1216" y2="316" stroke="#CBD6E4" stroke-width="1"/>
+
+    <!-- Role 2 -->
+    <use data-icon="tabler-outline/filter" x="774" y="340" width="26" height="26" fill="#1C4E8E"/>
+    <text x="812" y="360" font-family="'Space Grotesk', sans-serif" font-size="21" font-weight="bold" fill="#0F2342">2. Masked Decoder Self-Attn</text>
+    <text x="774" y="392" font-size="18" fill="#4D5E75">Preserves auto-regressive generation by<tspan x="774" dy="25">masking future positions to −∞ before</tspan><tspan x="774" dy="25">softmax, blocking leftward information flow.</tspan></text>
+
+    <line x1="774" y1="470" x2="1216" y2="470" stroke="#CBD6E4" stroke-width="1"/>
+
+    <!-- Role 3 -->
+    <use data-icon="tabler-outline/arrows-split" x="774" y="494" width="26" height="26" fill="#B45309"/>
+    <text x="812" y="514" font-family="'Space Grotesk', sans-serif" font-size="21" font-weight="bold" fill="#9A4D00">3. Encoder–Decoder Attention</text>
+    <text x="774" y="546" font-size="18" fill="#0F2342">Queries Q come from the previous decoder<tspan x="774" dy="25">layer; memory Keys K and Values V come</tspan><tspan x="774" dy="25">from the encoder, mimicking seq2seq align.</tspan></text>
+  </g>
+
+  <text id="p07-footer" data-pptx-role="footer" x="64" y="698" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">Source: Vaswani et al. (2017), Sections 3.2.2 &amp; 3.2.3</text>
+  <text id="p07-page-num" data-pptx-role="page-number" x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">07 / 15</text>
+</svg>

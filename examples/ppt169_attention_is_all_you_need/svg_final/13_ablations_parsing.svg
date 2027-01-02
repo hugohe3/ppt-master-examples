@@ -1,57 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US" data-pptx-page-role="content" font-family="'Inter', sans-serif">
-  <rect id="p13-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F5EF" />
 
-  
-  <g id="p13-header" data-pptx-bounds="64 26 1152 80">
-    <text x="64" y="42" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">09 · ABLATIONS &amp; GENERALIZATION</text>
-    <text x="64" y="80" font-family="'Source Serif 4', serif" font-size="32" font-weight="bold" fill="#0E2540">Ablation Evidence &amp; Generalization to Constituency Parsing</text>
-    <line x1="64" y1="98" x2="1216" y2="98" stroke="#C9C3B4" stroke-width="1" />
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F9FC" />
+  <line id="top-rule" data-pptx-role="decoration" x1="64" y1="122" x2="1216" y2="122" stroke="#CBD6E4" stroke-width="1.2" />
+
+  <g id="header" data-pptx-bounds="64 26 1152 88">
+    <rect x="64" y="34" width="8" height="8" fill="#B45309" />
+    <text x="82" y="43" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#1C4E8E" letter-spacing="1.0">09 · ABLATIONS &amp; GENERALIZATION (SECTIONS 6.2–6.3)</text>
+    <text x="64" y="80" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="bold" fill="#0F2342">Ablations &amp; Beyond Translation: Constituency Parsing</text>
+    <text x="64" y="108" font-size="18" fill="#4D5E75">Systematic ablations isolate what drives quality, while WSJ parsing proves task-general sequence modeling.</text>
   </g>
 
   
-  <g id="p13-left-kicker" data-pptx-bounds="64 114 708 26">
-    <text x="64" y="134" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#0E2540">TABLE 3 ARCHITECTURE ABLATIONS (WMT14 EN–DE)</text>
-  </g>
-
-  
-  <g id="table3-ablations" data-pptx-bounds="64 146 708 424" font-size="17" fill="#132338" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" font-family="Inter" data-pptx-fallback-sha256="41d253f41e0d9267bf89aa3064a12dae3dcb40796c88684e9bd468fc75350075"><metadata type="application/json">{"x":64,"y":146,"width":708,"height":424,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[219.1429,488.8571],"row_heights":[50.8333,74.6333,74.6333,74.6333,74.6333,74.6333],"style":{"font_family":"Inter","font_size":17,"band_row":false,"padding":{"top":6.8,"bottom":6.8,"left":13.6,"right":13.6}},"defaults":{"cell":{"fill":"#E3E0D6","color":"#132338","bold":false,"align":"l","borders":{"bottom":{"style":"solid","color":"#C9C3B4","width":1},"top":{"style":"solid","color":"#C9C3B4","width":1}}}},"cell_styles":{"cell-1":{"fill":"#DFDCD4","bold":true,"borders":{"bottom":{"style":"solid","color":"#0E2540","width":1.6}}},"cell-2":{"fill":"#CFCFC9","color":"#0E2540","bold":true,"borders":{"bottom":{"style":"solid","color":"#C9C3B4","width":1},"top":{"style":"solid","color":"#0E2540","width":1.6}}}},"columns":[{"text":"Design Axis","cell_style":"cell-1"},{"text":"Empirical Ablation Finding","cell_style":"cell-1"}],"rows":[[{"text":"Attention Heads (h)","cell_style":"cell-2"},{"text":"Single-head attention (h = 1) drops 0.9 BLEU below the best multi-head setting.","cell_style":"cell-2"}],[{"text":"Key Dimension (d_k)"},{"text":"Reducing attention key size d_k degrades translation quality."}],[{"text":"Model Capacity","fill":"#ECE8DD"},{"text":"Bigger models consistently yield stronger translation BLEU.","fill":"#ECE8DD"}],[{"text":"Dropout (P_drop)"},{"text":"Residual dropout reliably helps guard against overfitting."}],[{"text":"Positional Encoding","fill":"#ECE8DD"},{"text":"Learned embeddings produce nearly identical BLEU to sinusoids.","fill":"#ECE8DD"}]],"name":"table3-ablations"}</metadata><rect x="64" y="146" width="708" height="50.83" fill="#DFDCD4" /><rect x="64" y="196.83" width="708" height="74.63" fill="#CFCFC9" /><rect x="64" y="271.47" width="708" height="74.63" fill="#E3E0D6" /><rect x="64" y="346.1" width="708" height="74.63" fill="#ECE8DD" /><rect x="64" y="420.73" width="708" height="74.63" fill="#E3E0D6" /><rect x="64" y="495.37" width="708" height="74.63" fill="#ECE8DD" /><line stroke="#0E2540" x1="64" x2="772" y1="196.83" y2="196.83" stroke-width="1.6" /><line stroke="#C9C3B4" x1="64" x2="772" y1="271.47" y2="271.47" /><line stroke="#C9C3B4" x1="64" x2="772" y1="346.1" y2="346.1" /><line stroke="#C9C3B4" x1="64" x2="772" y1="420.73" y2="420.73" /><line stroke="#C9C3B4" x1="64" x2="772" y1="495.37" y2="495.37" /><line stroke="#C9C3B4" x1="64" x2="772" y1="570" y2="570" /><text x="77.6" font-weight="bold" y="177.03">Design Axis</text><text x="296.74" font-weight="bold" y="177.03">Empirical Ablation Finding</text><text x="77.6" fill="#0E2540" font-weight="bold" y="239.76">Attention Heads (h)</text><text fill="#0E2540" font-weight="bold" x="296.74" y="227.86">Single-head attention (h = 1) drops 0.9 BLEU </text><text fill="#0E2540" font-weight="bold" x="296.74" y="251.66">below the best multi-head setting.</text><text x="77.6" y="314.39">Key Dimension (d_k)</text><text x="296.74" y="302.49">Reducing attention key size d_k degrades </text><text x="296.74" y="326.29">translation quality.</text><text x="77.6" y="389.03">Model Capacity</text><text x="296.74" y="377.13">Bigger models consistently yield stronger </text><text x="296.74" y="400.93">translation BLEU.</text><text x="77.6" y="463.66">Dropout (P_drop)</text><text x="296.74" y="451.76">Residual dropout reliably helps guard against </text><text x="296.74" y="475.56">overfitting.</text><text x="77.6" y="538.29">Positional Encoding</text><text x="296.74" y="526.39">Learned embeddings produce nearly identical </text><text x="296.74" y="550.19">BLEU to sinusoids.</text></g>
-
-  <g id="p13-left-note" data-pptx-bounds="64 588 708 70">
-    <line x1="64" y1="592" x2="772" y2="592" stroke="#D4CEC0" stroke-width="1" />
-    <text font-size="18" fill="#4B5A6E" x="64" y="622">
-      Every core design decision — parallel heads, key width, model scale, and
-      </text><text font-size="18" fill="#4B5A6E" x="64" y="647"><tspan>dropout — directly explains the Transformer's empirical edge.</tspan>
-    </text></g>
-
-  <line id="p13-vdiv" data-pptx-role="decoration" x1="798" y1="116" x2="798" y2="660" stroke="#C9C3B4" stroke-width="1" />
-
-  
-  <g id="p13-parsing" data-pptx-bounds="826 114 390 546">
-    <text x="826" y="134" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#8C4E07">GENERALIZATION · WSJ SECTION 23</text>
-    <text x="826" y="174" font-family="'Source Serif 4', serif" font-size="25" font-weight="bold" fill="#0E2540">English Constituency Parsing</text>
-    <text font-size="18" fill="#4B5A6E" x="826" y="204">
-      4-layer Transformer tested without
-      </text><text font-size="18" fill="#4B5A6E" x="826" y="228"><tspan>task-specific architecture changes.</tspan>
-    </text><text x="826" y="264" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#173659">WSJ-ONLY TRAINING</text>
-    <text x="1216" y="264" text-anchor="end" font-family="'Source Serif 4', serif" font-size="38" font-weight="bold" fill="#173659">91.3 <tspan font-family="'IBM Plex Mono', monospace" font-size="16" fill="#4B5A6E">F1</tspan></text>
-    <rect x="826" y="280" width="390" height="14" fill="#E3DFD3" />
-    <rect x="826" y="280" width="356" height="14" fill="#173659" />
+  <g id="ablation-ledger" data-pptx-bounds="64 140 716 520">
+    <text x="64" y="160" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#1C4E8E" letter-spacing="0.8">MODEL VARIATION ABLATIONS (TABLE 3)</text>
 
     
-    <text x="826" y="362" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#8C4E07">SEMI-SUPERVISED</text>
-    <text x="1216" y="362" text-anchor="end" font-family="'Source Serif 4', serif" font-size="42" font-weight="bold" fill="#C2781A">92.7 <tspan font-family="'IBM Plex Mono', monospace" font-size="16" fill="#8C4E07">F1</tspan></text>
-    <rect x="826" y="378" width="390" height="16" fill="#E3DFD3" />
-    <rect x="826" y="378" width="362" height="16" fill="#C2781A" />
+    
+  <g transform="translate(64, 182)" fill="none" stroke="#B45309" stroke-width="2">
+    <path d="M21 17h-8l-3.5 -5h-6.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M21 7h-8l-3.495 5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 10l3 -3l-3 -3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 20l3 -3l-3 -3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="102" y="201" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#0F2342">Single-Head Attention Loses 0.9 BLEU</text>
+    <text font-size="18" fill="#4D5E75" x="102" y="229">Using h = 1 drops 0.9 BLEU below the optimal 8-head configuration;</text><text font-size="18" fill="#4D5E75" x="102" y="253">too many tiny heads also degrades representation capacity.</text><line x1="64" y1="268" x2="776" y2="268" stroke="#CBD6E4" stroke-width="1" />
 
-    <text x="826" y="418" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#4B5A6E">0</text>
-    <text x="1021" y="418" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#4B5A6E">50</text>
-    <text x="1216" y="418" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#4B5A6E">100 F1</text>
+    
+    
+  <g transform="translate(64, 284)" fill="none" stroke="#1C4E8E" stroke-width="2">
+    <path d="M7 20l10 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6 6l6 -1l6 1" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 3l0 17" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="102" y="303" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#0F2342">Reducing Key Dimension d_k Hurts Quality</text>
+    <text font-size="18" fill="#4D5E75" x="102" y="331">Shrinking d_k lowers BLEU, showing that computing query–key</text><text font-size="18" fill="#4D5E75" x="102" y="355">compatibility requires sufficient projection dimensionality.</text><line x1="64" y1="370" x2="776" y2="370" stroke="#CBD6E4" stroke-width="1" />
 
-    <line x1="826" y1="450" x2="1216" y2="450" stroke="#D4CEC0" stroke-width="1" />
+    
+    
+  <g transform="translate(64, 386)" fill="none" stroke="#1C4E8E" stroke-width="2">
+    <path d="M16 16v2a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h2v-2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="102" y="405" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#0F2342">Bigger Models Consistently Score Higher</text>
+    <text font-size="18" fill="#4D5E75" x="102" y="433">Increasing d_model and d_ff yields steady gains, confirming the</text><text font-size="18" fill="#4D5E75" x="102" y="457">architecture scales smoothly with added parameters.</text><line x1="64" y1="472" x2="776" y2="472" stroke="#CBD6E4" stroke-width="1" />
 
-    <g id="p13-icon-tree">
-      
-  <g transform="translate(826, 472)" fill="none" stroke="#0E2540" stroke-width="2">
+    
+    
+  <g transform="translate(64, 488)" fill="none" stroke="#1C4E8E" stroke-width="2">
+    <path d="M4 4h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v7l-6 2v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="102" y="507" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#0F2342">Dropout Is Essential Against Overfitting</text>
+    <text x="102" y="535" font-size="18" fill="#4D5E75">Removing residual dropout materially hurts validation BLEU.</text>
+    <line x1="64" y1="556" x2="776" y2="556" stroke="#CBD6E4" stroke-width="1" />
+
+    
+    
+  <g transform="translate(64, 572)" fill="none" stroke="#B45309" stroke-width="2">
+    <path d="M21 12h-2c-.894 0 -1.662 -.857 -1.761 -2c-.296 -3.45 -.749 -6 -2.749 -6s-2.5 3.582 -2.5 8s-.5 8 -2.5 8s-2.452 -2.547 -2.749 -6c-.1 -1.147 -.867 -2 -1.763 -2h-2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="102" y="591" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#0F2342">Sinusoidal ≈ Learned Positional Embeddings</text>
+    <text font-size="18" fill="#4D5E75" x="102" y="619">Learned vectors achieve nearly identical BLEU with extra parameters,</text><text font-size="18" fill="#4D5E75" x="102" y="643">favoring parameter-free sinusoids for extrapolation.</text></g>
+
+  
+  <g id="wsj-parsing-panel" data-pptx-bounds="812 144 404 514">
+    <rect x="812" y="144" width="404" height="514" rx="4" fill="#0F2342" />
+    
+    <rect x="812" y="144" width="404" height="4" fill="#F2A93B" />
+
+    
+  <g transform="translate(844, 176) scale(1.16666666667)" fill="none" stroke="#F2A93B" stroke-width="2">
     <path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" stroke-linecap="round" stroke-linejoin="round" />
@@ -59,18 +77,22 @@
     <path d="M9 18h6a2 2 0 0 0 2 -2v-5" stroke-linecap="round" stroke-linejoin="round" />
     <path d="M14 14l3 -3l3 3" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    </g>
-    <text x="860" y="490" font-size="18" font-weight="bold" fill="#0E2540">Beyond Machine Translation</text>
-    <text font-size="18" fill="#132338" x="826" y="522">
-      Strong syntactic parsing with a compact
-      </text><text font-size="18" fill="#132338" x="826" y="548"><tspan>4-layer stack proved pure self-attention</tspan>
-      </text><text font-size="18" fill="#132338" x="826" y="574"><tspan>handles structural constraints and</tspan>
-      </text><text font-size="18" fill="#132338" x="826" y="600"><tspan>low-data regimes — not only MT.</tspan>
-    </text></g>
+    <text x="884" y="196" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#F2A93B" letter-spacing="1.0">GENERALIZATION PROOF</text>
 
-  
-  <g id="p13-footer" data-pptx-role="footer" data-pptx-bounds="64 682 1152 24" font-size="12" fill="#4B5A6E">
-    <text x="64" y="698">Source: Vaswani et al. (2017), §6.2 Table 3 (Ablations) &amp; §6.3 Table 4 (WSJ Section 23 Constituency Parsing)</text>
-    <text x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace">13 / 15</text>
-  </g>
+    <text font-family="'Space Grotesk', sans-serif" font-size="28" fill="#F8FAFC" font-weight="bold" x="844" y="242">English Constituency</text><text font-family="'Space Grotesk', sans-serif" font-size="28" fill="#F8FAFC" font-weight="bold" x="844" y="276">Parsing (WSJ Sec. 23)</text><line x1="844" y1="300" x2="1184" y2="300" stroke="#3E6BA3" stroke-width="1" />
+
+    
+    <text x="844" y="366" font-family="'Space Grotesk', sans-serif" font-size="56" font-weight="bold" fill="#8AB4E8">91.3</text>
+    <text x="974" y="346" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#F8FAFC">F1 · WSJ-ONLY</text>
+    <text font-size="16" fill="#B5D3F4" x="974" y="370">4-layer Transformer</text><text font-size="16" fill="#B5D3F4" x="974" y="392">trained on 40K trees</text><line x1="844" y1="414" x2="1184" y2="414" stroke="#3E6BA3" stroke-width="1" />
+
+    
+    <text x="844" y="482" font-family="'Space Grotesk', sans-serif" font-size="56" font-weight="bold" fill="#F2A93B">92.7</text>
+    <text x="974" y="462" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#F2A93B">F1 · SEMI-SUPERVISED</text>
+    <text font-size="16" fill="#DCE8F8" x="974" y="486">Matches top specialized</text><text font-size="16" fill="#DCE8F8" x="974" y="508">RNN syntax parsers</text><line x1="844" y1="534" x2="1184" y2="534" stroke="#3E6BA3" stroke-width="1" />
+
+    <text font-size="18" fill="#DCE8F8" x="844" y="568">Despite strict structural output</text><text font-size="18" fill="#DCE8F8" x="844" y="594">constraints and no task-specific</text><text font-size="18" fill="#DCE8F8" x="844" y="620">tuning, pure attention generalizes.</text></g>
+
+  <text id="p13-footer" data-pptx-role="footer" x="64" y="698" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">Source: Vaswani et al. (2017), Tables 3 &amp; 4</text>
+  <text id="p13-page-num" data-pptx-role="page-number" x="1216" y="698" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">13 / 15</text>
 </svg>

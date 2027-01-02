@@ -1,0 +1,1 @@
+面对企业级大型代码库和人工智能工程中的复杂依赖，uv 借鉴 Cargo 引入了原生工作区与多源依赖路由。左侧配置文件展示了真实写法：我们用 PEP 735 的 dependency-groups 清晰隔离本地测试与检查工具，并支持分组嵌套复用；在 tool.uv.sources 中，既可以通过 workspace 等于 true 以可编辑模式引用同仓成员包，共享唯一一份锁文件，也能按系统环境标记将 PyTorch 在 macOS 自动路由到 CPU 索引、在 Linux 自动切换到 GPU 索引，同时无缝支持 Git 标签、LFS 与本地路径。发布公开包时，执行带 no-sources 参数的构建命令即可隔离开发期本地源，遇到上游错误版本上限还可用 overrides 文件安全覆写。

@@ -1,3 +1,0 @@
-量增之外，贸易政策正在重塑全球准入规则。接下来进入第二篇章：欧美关税高墙与海外本地化破局。我们将依次量化欧盟反补贴税与美国 301 关税的税率结构，审慎界定 2026 年中欧价格承诺框架的适用边界，并逐一梳理四大海外整车工厂的产能与投资布局。
-
-Beyond raw shipment volume, trade policy is rewriting market access rules. Part Two turns to tariff walls and localized manufacturing, quantifying EU and US import duties, clarifying the exact boundaries of the 2026 EU-China price-undertaking framework, and benchmarking four flagship overseas plants.

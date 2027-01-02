@@ -1,0 +1,1 @@
+Now that the mathematical machinery is clear, Act Three turns from design to empirical proof. Next, we examine the exact training recipe on a single eight-GPU machine, compare WMT 2014 English-to-German and English-to-French BLEU scores against prior state-of-the-art ensembles, and plot accuracy directly against training FLOPs.

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="en-US"
+     data-pptx-page-role="content"
+     font-family="'Inter', sans-serif">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L9 5 L0 9 Z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F9FC"/>
+  <line id="top-rule" data-pptx-role="decoration" x1="64" y1="126" x2="1216" y2="126" stroke="#CBD6E4" stroke-width="1.2"/>
+
+  <g id="header" data-pptx-bounds="64 28 1152 90">
+    <rect x="64" y="36" width="8" height="8" fill="#B45309"/>
+    <text x="82" y="45" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="bold" fill="#1C4E8E" letter-spacing="1.0">01 · THE SEQUENTIAL BOTTLENECK</text>
+    <text x="64" y="82" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="bold" fill="#0F2342">Why Recurrence Hits a Sequential Wall</text>
+    <text x="64" y="110" font-size="18" fill="#4D5E75">Recurrent states compute token by token along n; self-attention links every token pair in O(1) parallel hops.</text>
+  </g>
+
+  <g id="rnn-topology" data-pptx-bounds="64 142 544 236">
+    <text x="64" y="166" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#475569">Recurrent Layer (RNN / LSTM)</text>
+    <text x="64" y="190" font-size="16" fill="#475569">O(n) sequential steps block GPU parallelization.</text>
+
+    <path d="M108 260 C172 224, 464 224, 526 260" fill="none" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow-slate)"/>
+    <text x="317" y="214" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="bold" fill="#475569">n − 1 hops (x₁ → x<tspan baseline-shift="sub" font-size="11">n</tspan>)</text>
+
+    <g id="rnn-h1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="72 268 76 46" data-pptx-av-adj="val 18000" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5">
+    <path d="M 72 276.28 A 8.28 8.28 0 0 1 80.28 268 L 139.72 268 A 8.28 8.28 0 0 1 148 276.28 L 148 305.72 A 8.28 8.28 0 0 1 139.72 314 L 80.28 314 A 8.28 8.28 0 0 1 72 305.72 Z"/>
+    </g>
+    <text x="110" y="297" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#0F2342">h₁</text>
+    <g id="rnn-arr1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="156 280 44 22" fill="#94A3B8" stroke="none">
+    <path d="M 156 285.5 L 189 285.5 L 189 280 L 200 291 L 189 302 L 189 296.5 L 156 296.5 Z"/>
+    </g>
+
+    <g id="rnn-h2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="208 268 76 46" data-pptx-av-adj="val 18000" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5">
+    <path d="M 208 276.28 A 8.28 8.28 0 0 1 216.28 268 L 275.72 268 A 8.28 8.28 0 0 1 284 276.28 L 284 305.72 A 8.28 8.28 0 0 1 275.72 314 L 216.28 314 A 8.28 8.28 0 0 1 208 305.72 Z"/>
+    </g>
+    <text x="246" y="297" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#0F2342">h₂</text>
+    <g id="rnn-arr2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="292 280 44 22" fill="#94A3B8" stroke="none">
+    <path d="M 292 285.5 L 325 285.5 L 325 280 L 336 291 L 325 302 L 325 296.5 L 292 296.5 Z"/>
+    </g>
+
+    <g id="rnn-h3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="344 268 76 46" data-pptx-av-adj="val 18000" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5">
+    <path d="M 344 276.28 A 8.28 8.28 0 0 1 352.28 268 L 411.72 268 A 8.28 8.28 0 0 1 420 276.28 L 420 305.72 A 8.28 8.28 0 0 1 411.72 314 L 352.28 314 A 8.28 8.28 0 0 1 344 305.72 Z"/>
+    </g>
+    <text x="382" y="297" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#0F2342">h₃</text>
+    <g id="rnn-arr3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="428 280 44 22" fill="#94A3B8" stroke="none">
+    <path d="M 428 285.5 L 461 285.5 L 461 280 L 472 291 L 461 302 L 461 296.5 L 428 296.5 Z"/>
+    </g>
+
+    <g id="rnn-h4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="480 268 76 46" data-pptx-av-adj="val 18000" fill="#CBD5E1" stroke="#475569" stroke-width="1.8">
+    <path d="M 480 276.28 A 8.28 8.28 0 0 1 488.28 268 L 547.72 268 A 8.28 8.28 0 0 1 556 276.28 L 556 305.72 A 8.28 8.28 0 0 1 547.72 314 L 488.28 314 A 8.28 8.28 0 0 1 480 305.72 Z"/>
+    </g>
+    <text x="518" y="297" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="18" font-weight="bold" fill="#0F2342">h<tspan baseline-shift="sub" font-size="13">n</tspan></text>
+
+    <text x="110" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#475569">x₁</text>
+    <text x="246" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#475569">x₂</text>
+    <text x="382" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" fill="#475569">x₃</text>
+    <text x="518" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0F2342">x<tspan baseline-shift="sub" font-size="12">n</tspan></text>
+  </g>
+
+  <line id="mid-divider" data-pptx-role="decoration" x1="636" y1="150" x2="636" y2="366" stroke="#CBD6E4" stroke-width="1.2"/>
+
+  <g id="attn-topology" data-pptx-bounds="668 142 548 236">
+    <text x="668" y="166" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="bold" fill="#0F2342">Self-Attention (Transformer)</text>
+    <text x="668" y="190" font-size="16" font-weight="bold" fill="#9A4D00">O(1) path length — all pairs attend in parallel.</text>
+
+    <line x1="726" y1="322" x2="726" y2="254" stroke="#8AB4E8" stroke-width="1.3" stroke-opacity="0.7"/>
+    <line x1="726" y1="322" x2="862" y2="254" stroke="#8AB4E8" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="726" y1="322" x2="1134" y2="254" stroke="#8AB4E8" stroke-width="1.1" stroke-opacity="0.45"/>
+    <line x1="862" y1="322" x2="726" y2="254" stroke="#8AB4E8" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="862" y1="322" x2="862" y2="254" stroke="#8AB4E8" stroke-width="1.3" stroke-opacity="0.7"/>
+    <line x1="862" y1="322" x2="1134" y2="254" stroke="#8AB4E8" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="998" y1="322" x2="726" y2="254" stroke="#8AB4E8" stroke-width="1.1" stroke-opacity="0.45"/>
+    <line x1="998" y1="322" x2="862" y2="254" stroke="#8AB4E8" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="998" y1="322" x2="1134" y2="254" stroke="#8AB4E8" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="1134" y1="322" x2="726" y2="254" stroke="#8AB4E8" stroke-width="1.1" stroke-opacity="0.45"/>
+    <line x1="1134" y1="322" x2="862" y2="254" stroke="#8AB4E8" stroke-width="1.1" stroke-opacity="0.45"/>
+    <line x1="1134" y1="322" x2="1134" y2="254" stroke="#8AB4E8" stroke-width="1.3" stroke-opacity="0.7"/>
+
+    <line x1="726" y1="322" x2="994" y2="254" stroke="#B45309" stroke-width="2.4" marker-end="url(#arrow-amber)"/>
+    <line x1="862" y1="322" x2="996" y2="254" stroke="#B45309" stroke-width="2.0" marker-end="url(#arrow-amber)"/>
+    <line x1="998" y1="322" x2="998" y2="254" stroke="#B45309" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+    <line x1="1134" y1="322" x2="1002" y2="254" stroke="#B45309" stroke-width="2.0" marker-end="url(#arrow-amber)"/>
+
+    <g id="sa-z1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="692 212 68 38" data-pptx-av-adj="val 20000" fill="#1C4E8E" stroke="none">
+    <path d="M 692 219.6 A 7.6 7.6 0 0 1 699.6 212 L 752.4 212 A 7.6 7.6 0 0 1 760 219.6 L 760 242.4 A 7.6 7.6 0 0 1 752.4 250 L 699.6 250 A 7.6 7.6 0 0 1 692 242.4 Z"/>
+    </g>
+    <text x="726" y="237" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="bold" fill="#FFFFFF">z₁</text>
+    <g id="sa-z2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="828 212 68 38" data-pptx-av-adj="val 20000" fill="#1C4E8E" stroke="none">
+    <path d="M 828 219.6 A 7.6 7.6 0 0 1 835.6 212 L 888.4 212 A 7.6 7.6 0 0 1 896 219.6 L 896 242.4 A 7.6 7.6 0 0 1 888.4 250 L 835.6 250 A 7.6 7.6 0 0 1 828 242.4 Z"/>
+    </g>
+    <text x="862" y="237" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="bold" fill="#FFFFFF">z₂</text>
+    <g id="sa-z3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="964 212 68 38" data-pptx-av-adj="val 20000" fill="#B45309" stroke="none">
+    <path d="M 964 219.6 A 7.6 7.6 0 0 1 971.6 212 L 1024.4 212 A 7.6 7.6 0 0 1 1032 219.6 L 1032 242.4 A 7.6 7.6 0 0 1 1024.4 250 L 971.6 250 A 7.6 7.6 0 0 1 964 242.4 Z"/>
+    </g>
+    <text x="998" y="237" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="bold" fill="#FFFFFF">z₃</text>
+    <g id="sa-z4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1100 212 68 38" data-pptx-av-adj="val 20000" fill="#1C4E8E" stroke="none">
+    <path d="M 1100 219.6 A 7.6 7.6 0 0 1 1107.6 212 L 1160.4 212 A 7.6 7.6 0 0 1 1168 219.6 L 1168 242.4 A 7.6 7.6 0 0 1 1160.4 250 L 1107.6 250 A 7.6 7.6 0 0 1 1100 242.4 Z"/>
+    </g>
+    <text x="1134" y="237" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="bold" fill="#FFFFFF">z<tspan baseline-shift="sub" font-size="12">n</tspan></text>
+
+    <g id="sa-x1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="692 322 68 36" data-pptx-av-adj="val 20000" fill="#E6EFFA" stroke="#1C4E8E" stroke-width="1.4">
+    <path d="M 692 329.2 A 7.2 7.2 0 0 1 699.2 322 L 752.8 322 A 7.2 7.2 0 0 1 760 329.2 L 760 350.8 A 7.2 7.2 0 0 1 752.8 358 L 699.2 358 A 7.2 7.2 0 0 1 692 350.8 Z"/>
+    </g>
+    <text x="726" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0F2342">x₁</text>
+    <g id="sa-x2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="828 322 68 36" data-pptx-av-adj="val 20000" fill="#E6EFFA" stroke="#1C4E8E" stroke-width="1.4">
+    <path d="M 828 329.2 A 7.2 7.2 0 0 1 835.2 322 L 888.8 322 A 7.2 7.2 0 0 1 896 329.2 L 896 350.8 A 7.2 7.2 0 0 1 888.8 358 L 835.2 358 A 7.2 7.2 0 0 1 828 350.8 Z"/>
+    </g>
+    <text x="862" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0F2342">x₂</text>
+    <g id="sa-x3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="964 322 68 36" data-pptx-av-adj="val 20000" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6">
+    <path d="M 964 329.2 A 7.2 7.2 0 0 1 971.2 322 L 1024.8 322 A 7.2 7.2 0 0 1 1032 329.2 L 1032 350.8 A 7.2 7.2 0 0 1 1024.8 358 L 971.2 358 A 7.2 7.2 0 0 1 964 350.8 Z"/>
+    </g>
+    <text x="998" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0F2342">x₃</text>
+    <g id="sa-x4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="1100 322 68 36" data-pptx-av-adj="val 20000" fill="#E6EFFA" stroke="#1C4E8E" stroke-width="1.4">
+    <path d="M 1100 329.2 A 7.2 7.2 0 0 1 1107.2 322 L 1160.8 322 A 7.2 7.2 0 0 1 1168 329.2 L 1168 350.8 A 7.2 7.2 0 0 1 1160.8 358 L 1107.2 358 A 7.2 7.2 0 0 1 1100 350.8 Z"/>
+    </g>
+    <text x="1134" y="346" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="bold" fill="#0F2342">x<tspan baseline-shift="sub" font-size="12">n</tspan></text>
+  </g>
+
+  <g id="complexity-table" data-pptx-bounds="64 388 1152 244" font-size="17" fill="#0F2342" text-anchor="start" font-weight="normal" font-style="normal" letter-spacing="0" stroke="none" stroke-width="1" fill-opacity="1" stroke-opacity="1" data-pptx-replace-with="table" data-pptx-fallback-sha256="e06c2ddbf3cc04303f31b712a4956cb277eceea4584f7f2fbd5f3b7466882e7a"><metadata type="application/json">{"x":64,"y":388,"width":1152,"height":244,"schema":"ppt-master.semantic-table.v2","header_rows":1,"strict_grid":true,"column_widths":[396.0,252.0,252.0,252.0],"row_heights":[48.8,48.8,48.8,48.8,48.8],"style":{"font_family":"'Inter', sans-serif","font_size":17,"band_row":false,"padding":{"top":6.8,"bottom":6.8,"left":13.6,"right":13.6}},"defaults":{"cell":{"fill":"#F5F6F7","color":"#0F2342","bold":true,"align":"l","borders":{"bottom":{"style":"solid","color":"#CBD6E4","width":1},"top":{"style":"solid","color":"#CBD6E4","width":1}}}},"cell_styles":{"cell-1":{"fill":"#F1F4F8","borders":{"bottom":{"style":"solid","color":"#1C4E8E","width":1.6}}},"cell-2":{"fill":"#E1E8F0","color":"#1C4E8E","borders":{"bottom":{"style":"solid","color":"#CBD6E4","width":1},"top":{"style":"solid","color":"#1C4E8E","width":1.6}}}},"columns":[{"text":"Layer Type","cell_style":"cell-1"},{"text":"Complexity per Layer","cell_style":"cell-1"},{"text":"Sequential Operations","cell_style":"cell-1"},{"text":"Maximum Path Length","cell_style":"cell-1"}],"rows":[[{"text":"Self-Attention (Transformer)","cell_style":"cell-2"},{"text":"O(n² · d)","cell_style":"cell-2"},{"text":"O(1)","cell_style":"cell-2"},{"text":"O(1)","cell_style":"cell-2"}],[{"text":"Recurrent (RNN / LSTM)"},{"text":"O(n · d²)","bold":false},{"text":"O(n)","bold":false},{"text":"O(n)","bold":false}],[{"text":"Convolutional (kernel width k)","fill":"#FFFFFF"},{"text":"O(k · n · d²)","fill":"#FFFFFF","bold":false},{"text":"O(1)","fill":"#FFFFFF","bold":false},{"text":"O(log_k n)","fill":"#FFFFFF","bold":false}],[{"text":"Self-Attention (restricted, window r)"},{"text":"O(r · n · d)","bold":false},{"text":"O(1)","bold":false},{"text":"O(n / r)","bold":false}]],"name":"complexity-table"}</metadata><rect x="64" y="388" width="1152" height="48.8" fill="#F1F4F8" /><rect x="64" y="436.8" width="1152" height="48.8" fill="#E1E8F0" /><rect x="64" y="485.6" width="1152" height="48.8" fill="#F5F6F7" /><rect x="64" y="534.4" width="1152" height="48.8" fill="#FFFFFF" /><rect x="64" y="583.2" width="1152" height="48.8" fill="#F5F6F7" /><line stroke="#1C4E8E" x1="64" x2="1216" y1="436.8" y2="436.8" stroke-width="1.6" /><line stroke="#CBD6E4" x1="64" x2="1216" y1="485.6" y2="485.6" /><line stroke="#CBD6E4" x1="64" x2="1216" y1="534.4" y2="534.4" /><line stroke="#CBD6E4" x1="64" x2="1216" y1="583.2" y2="583.2" /><line stroke="#CBD6E4" x1="64" x2="1216" y1="632" y2="632" /><text x="77.6" font-weight="bold" y="418.01">Layer Type</text><text x="473.6" font-weight="bold" y="418.01">Complexity per Layer</text><text x="725.6" font-weight="bold" y="418.01">Sequential Operations</text><text x="977.6" font-weight="bold" y="418.01">Maximum Path Length</text><text x="77.6" fill="#1C4E8E" font-weight="bold" y="466.81">Self-Attention (Transformer)</text><text x="473.6" fill="#1C4E8E" font-weight="bold" y="466.81">O(n² · d)</text><text x="725.6" fill="#1C4E8E" font-weight="bold" y="466.81">O(1)</text><text x="977.6" fill="#1C4E8E" font-weight="bold" y="466.81">O(1)</text><text x="77.6" font-weight="bold" y="515.61">Recurrent (RNN / LSTM)</text><text x="473.6" y="515.61">O(n · d²)</text><text x="725.6" y="515.61">O(n)</text><text x="977.6" y="515.61">O(n)</text><text x="77.6" font-weight="bold" y="564.41">Convolutional (kernel width k)</text><text x="473.6" y="564.41">O(k · n · d²)</text><text x="725.6" y="564.41">O(1)</text><text x="977.6" y="564.41">O(log_k n)</text><text x="77.6" font-weight="bold" y="613.21">Self-Attention (restricted, window r)</text><text x="473.6" y="613.21">O(r · n · d)</text><text x="725.6" y="613.21">O(1)</text><text x="977.6" y="613.21">O(n / r)</text></g>
+
+  <g id="speed-takeaway" data-pptx-bounds="64 646 1152 34">
+    <use data-icon="tabler-outline/bolt" x="64" y="650" width="22" height="22" fill="#B45309"/>
+    <text x="94" y="668" font-size="17" fill="#0F2342"><tspan font-weight="bold">Speed crossover:</tspan> Self-attention beats recurrence whenever <tspan font-family="'IBM Plex Mono', monospace" font-weight="bold">n &lt; d</tspan> — typical for BPE / word-piece translation.</text>
+  </g>
+
+  <text id="p03-footer" data-pptx-role="footer" x="64" y="702" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">Source: Vaswani et al. (2017), Table 1 &amp; Section 4</text>
+  <text id="p03-page-num" data-pptx-role="page-number" x="1216" y="702" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#64748B">03 / 15</text>
+</svg>
