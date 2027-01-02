@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="content"
+     font-family="'Inter', sans-serif">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <polygon points="0,1 10,5 0,9" fill="#4A74A8"/>
+    </marker>
+  
+  <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#14355E" /></marker>
+  <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4A74A8" /></marker>
+  <marker id="marker-3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D99326" /></marker>
+</defs>
+
+  <!-- Native promoted light technical paper background -->
+  <rect id="bg-paper" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F7F9FC"/>
+  <path id="draft-rules" data-pptx-role="decoration" d="M64 112 H1216 M64 672 H1216" stroke="#CBD5E1" stroke-width="1" fill="none"/>
+
+  <!-- Header -->
+  <g id="slide-header" data-pptx-bounds="64 28 1152 78">
+    <text x="64" y="48" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700"
+          fill="#4B5D73" letter-spacing="1.2">ACT 02 · MACRO ARCHITECTURE</text>
+    <text x="64" y="90" font-family="'Space Grotesk', sans-serif" font-size="34" font-weight="700"
+          fill="#14355E">Encoder–Decoder Blueprint: N = 6 Residual Stack</text>
+    <text x="1216" y="48" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="14"
+          fill="#4B5D73">FIG. 2.1 · TRANSFORMER STACK</text>
+  </g>
+
+  <!-- Left Blueprint Diagram: Encoder Tower & Decoder Tower with Cross-Attention Bridge -->
+  <g id="transformer-arch-diagram" data-pptx-bounds="64 124 756 534">
+    <!-- Encoder N=6 dashed enclosing blueprint zone -->
+    <rect x="64" y="170" width="320" height="412" rx="8" fill="#E8EFF7" stroke="#14355E" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="84" y="198" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">ENCODER · N = 6</text>
+
+    <!-- Decoder N=6 dashed enclosing blueprint zone -->
+    <rect x="460" y="170" width="360" height="412" rx="8" fill="#FFFFFF" stroke="#4A74A8" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="480" y="198" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#4A74A8">DECODER · N = 6</text>
+
+    <!-- Encoder Blocks (Office presets) -->
+    <g id="enc-norm2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="108 214 252 38" data-pptx-av-adj="val 16000" fill="#FFFFFF" stroke="#14355E" stroke-width="1.5">
+    <path d="M 108 220.08 A 6.08 6.08 0 0 1 114.08 214 L 353.92 214 A 6.08 6.08 0 0 1 360 220.08 L 360 245.92 A 6.08 6.08 0 0 1 353.92 252 L 114.08 252 A 6.08 6.08 0 0 1 108 245.92 Z"/>
+    </g>
+    <text x="234" y="239" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">Add &amp; Norm</text>
+
+    <g id="enc-ffn" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="108 272 252 54" data-pptx-av-adj="val 14000" fill="#4A74A8" stroke="none">
+    <path d="M 108 279.56 A 7.56 7.56 0 0 1 115.56 272 L 352.44 272 A 7.56 7.56 0 0 1 360 279.56 L 360 318.44 A 7.56 7.56 0 0 1 352.44 326 L 115.56 326 A 7.56 7.56 0 0 1 108 318.44 Z"/>
+    </g>
+    <text x="234" y="295" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Position-Wise FFN</text>
+    <text x="234" y="317" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#FFFFFF">d_ff = 2048 (ReLU)</text>
+
+    <g id="enc-norm1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="108 378 252 38" data-pptx-av-adj="val 16000" fill="#FFFFFF" stroke="#14355E" stroke-width="1.5">
+    <path d="M 108 384.08 A 6.08 6.08 0 0 1 114.08 378 L 353.92 378 A 6.08 6.08 0 0 1 360 384.08 L 360 409.92 A 6.08 6.08 0 0 1 353.92 416 L 114.08 416 A 6.08 6.08 0 0 1 108 409.92 Z"/>
+    </g>
+    <text x="234" y="403" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">Add &amp; Norm</text>
+
+    <g id="enc-mha" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="108 436 252 58" data-pptx-av-adj="val 14000" fill="#14355E" stroke="none">
+    <path d="M 108 444.12 A 8.12 8.12 0 0 1 116.12 436 L 351.88 436 A 8.12 8.12 0 0 1 360 444.12 L 360 485.88 A 8.12 8.12 0 0 1 351.88 494 L 116.12 494 A 8.12 8.12 0 0 1 108 485.88 Z"/>
+    </g>
+    <text x="234" y="461" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Multi-Head Self-Attn</text>
+    <text x="234" y="483" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#E8B252">h = 8 · d_k = 64</text>
+
+    <!-- Encoder Input Embedding + PE -->
+    <g id="enc-embed" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="86 604 296 46" data-pptx-av-adj="val 16000" fill="#FFFFFF" stroke="#14355E" stroke-width="1.5">
+    <path d="M 86 611.36 A 7.36 7.36 0 0 1 93.36 604 L 374.64 604 A 7.36 7.36 0 0 1 382 611.36 L 382 642.64 A 7.36 7.36 0 0 1 374.64 650 L 93.36 650 A 7.36 7.36 0 0 1 86 642.64 Z"/>
+    </g>
+    <text x="234" y="633" text-anchor="middle" font-size="16" font-weight="700" fill="#14355E">Input Embeddings + PE</text>
+
+    <!-- Encoder vertical connectors + residual bypass rails -->
+    <g id="enc-c1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="234 494 0 110" data-pptx-start-shape-id="enc-embed" data-pptx-start-site="0" data-pptx-end-shape-id="enc-mha" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 1098)">
+    <path d="M 234 494 L 234 604" marker-end="url(#marker-1)"/>
+    </g>
+    <g id="enc-c2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="234 416 0 20" data-pptx-start-shape-id="enc-mha" data-pptx-start-site="0" data-pptx-end-shape-id="enc-norm1" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 852)">
+    <path d="M 234 416 L 234 436" marker-end="url(#marker-1)"/>
+    </g>
+    <g id="enc-c3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="234 326 0 52" data-pptx-start-shape-id="enc-norm1" data-pptx-start-site="0" data-pptx-end-shape-id="enc-ffn" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 704)">
+    <path d="M 234 326 L 234 378" marker-end="url(#marker-1)"/>
+    </g>
+    <g id="enc-c4" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="234 252 0 20" data-pptx-start-shape-id="enc-ffn" data-pptx-start-site="0" data-pptx-end-shape-id="enc-norm2" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(1 0 0 -1 0 524)">
+    <path d="M 234 252 L 234 272" marker-end="url(#marker-1)"/>
+    </g>
+    <path d="M234 520 H84 V397 H106" stroke="#4A74A8" stroke-width="1.8" stroke-dasharray="4 3" fill="none" marker-end="url(#arrow-slate)"/>
+    <path d="M234 352 H84 V233 H106" stroke="#4A74A8" stroke-width="1.8" stroke-dasharray="4 3" fill="none" marker-end="url(#arrow-slate)"/>
+    <text x="84" y="562" font-size="15" fill="#4B5D73">Residual skip: +x</text>
+
+    <!-- Top Output Projection above Decoder -->
+    <g id="dec-out" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="498 124 300 36" data-pptx-av-adj="val 18000" fill="#14355E" stroke="none">
+    <path d="M 498 130.48 A 6.48 6.48 0 0 1 504.48 124 L 791.52 124 A 6.48 6.48 0 0 1 798 130.48 L 798 153.52 A 6.48 6.48 0 0 1 791.52 160 L 504.48 160 A 6.48 6.48 0 0 1 498 153.52 Z"/>
+    </g>
+    <text x="648" y="148" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Linear → Softmax Output</text>
+
+    <!-- Decoder Blocks -->
+    <g id="dec-norm3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="512 210 282 32" data-pptx-av-adj="val 16000" fill="#F7F9FC" stroke="#4A74A8" stroke-width="1.5">
+    <path d="M 512 215.12 A 5.12 5.12 0 0 1 517.12 210 L 788.88 210 A 5.12 5.12 0 0 1 794 215.12 L 794 236.88 A 5.12 5.12 0 0 1 788.88 242 L 517.12 242 A 5.12 5.12 0 0 1 512 236.88 Z"/>
+    </g>
+    <text x="653" y="231" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#14355E">Add &amp; Norm</text>
+
+    <g id="dec-ffn" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="512 252 282 44" data-pptx-av-adj="val 14000" fill="#4A74A8" stroke="none">
+    <path d="M 512 258.16 A 6.16 6.16 0 0 1 518.16 252 L 787.84 252 A 6.16 6.16 0 0 1 794 258.16 L 794 289.84 A 6.16 6.16 0 0 1 787.84 296 L 518.16 296 A 6.16 6.16 0 0 1 512 289.84 Z"/>
+    </g>
+    <text x="653" y="280" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Position-Wise FFN (2048)</text>
+
+    <g id="dec-norm2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="512 316 282 32" data-pptx-av-adj="val 16000" fill="#F7F9FC" stroke="#4A74A8" stroke-width="1.5">
+    <path d="M 512 321.12 A 5.12 5.12 0 0 1 517.12 316 L 788.88 316 A 5.12 5.12 0 0 1 794 321.12 L 794 342.88 A 5.12 5.12 0 0 1 788.88 348 L 517.12 348 A 5.12 5.12 0 0 1 512 342.88 Z"/>
+    </g>
+    <text x="653" y="337" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#14355E">Add &amp; Norm</text>
+
+    <!-- Cross-Attention highlighted in warm drafting gold -->
+    <g id="dec-cross" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="512 358 282 52" data-pptx-av-adj="val 14000" fill="#D99326" stroke="none">
+    <path d="M 512 365.28 A 7.28 7.28 0 0 1 519.28 358 L 786.72 358 A 7.28 7.28 0 0 1 794 365.28 L 794 402.72 A 7.28 7.28 0 0 1 786.72 410 L 519.28 410 A 7.28 7.28 0 0 1 512 402.72 Z"/>
+    </g>
+    <text x="653" y="381" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#0D223F">Encoder–Decoder Cross-Attn</text>
+    <text x="653" y="401" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#0D223F">Q ← Dec · K, V ← Enc</text>
+
+    <g id="dec-norm1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="512 432 282 32" data-pptx-av-adj="val 16000" fill="#F7F9FC" stroke="#4A74A8" stroke-width="1.5">
+    <path d="M 512 437.12 A 5.12 5.12 0 0 1 517.12 432 L 788.88 432 A 5.12 5.12 0 0 1 794 437.12 L 794 458.88 A 5.12 5.12 0 0 1 788.88 464 L 517.12 464 A 5.12 5.12 0 0 1 512 458.88 Z"/>
+    </g>
+    <text x="653" y="453" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#14355E">Add &amp; Norm</text>
+
+    <g id="dec-masked" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="512 474 282 50" data-pptx-av-adj="val 14000" fill="#14355E" stroke="none">
+    <path d="M 512 481 A 7 7 0 0 1 519 474 L 787 474 A 7 7 0 0 1 794 481 L 794 517 A 7 7 0 0 1 787 524 L 519 524 A 7 7 0 0 1 512 517 Z"/>
+    </g>
+    <text x="653" y="497" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Masked Self-Attention</text>
+    <text x="653" y="516" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#E8B252">Causal −∞ mask</text>
+
+    <!-- Decoder Input Embedding + PE -->
+    <g id="dec-embed" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="roundRect" data-pptx-frame="496 604 306 46" data-pptx-av-adj="val 16000" fill="#FFFFFF" stroke="#4A74A8" stroke-width="1.5">
+    <path d="M 496 611.36 A 7.36 7.36 0 0 1 503.36 604 L 794.64 604 A 7.36 7.36 0 0 1 802 611.36 L 802 642.64 A 7.36 7.36 0 0 1 794.64 650 L 503.36 650 A 7.36 7.36 0 0 1 496 642.64 Z"/>
+    </g>
+    <text x="649" y="633" text-anchor="middle" font-size="16" font-weight="700" fill="#14355E">Shifted Output Embed + PE</text>
+
+    <!-- Decoder vertical bound connectors -->
+    <g id="dec-c1" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="649 524 4 80" data-pptx-start-shape-id="dec-embed" data-pptx-start-site="0" data-pptx-end-shape-id="dec-masked" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 1128)">
+    <path d="M 649 524 L 653 604" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="dec-c2" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="653 464 0 10" data-pptx-start-shape-id="dec-masked" data-pptx-start-site="0" data-pptx-end-shape-id="dec-norm1" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 938)">
+    <path d="M 653 464 L 653 474" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="dec-c3" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="653 410 0 22" data-pptx-start-shape-id="dec-norm1" data-pptx-start-site="0" data-pptx-end-shape-id="dec-cross" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 842)">
+    <path d="M 653 410 L 653 432" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="dec-c4" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="653 348 0 10" data-pptx-start-shape-id="dec-cross" data-pptx-start-site="0" data-pptx-end-shape-id="dec-norm2" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 706)">
+    <path d="M 653 348 L 653 358" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="dec-c5" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="653 296 0 20" data-pptx-start-shape-id="dec-norm2" data-pptx-start-site="0" data-pptx-end-shape-id="dec-ffn" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 612)">
+    <path d="M 653 296 L 653 316" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="dec-c6" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="653 242 0 10" data-pptx-start-shape-id="dec-ffn" data-pptx-start-site="0" data-pptx-end-shape-id="dec-norm3" data-pptx-end-site="2" fill="none" stroke="#4A74A8" stroke-width="2" transform="matrix(1 0 0 -1 0 494)">
+    <path d="M 653 242 L 653 252" marker-end="url(#marker-2)"/>
+    </g>
+    <g id="dec-c7" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="straightConnector1" data-pptx-frame="648 160 5 50" data-pptx-start-shape-id="dec-norm3" data-pptx-start-site="0" data-pptx-end-shape-id="dec-out" data-pptx-end-site="2" fill="none" stroke="#14355E" stroke-width="2" transform="matrix(-1 0 0 -1 1301 370)">
+    <path d="M 648 160 L 653 210" marker-end="url(#marker-1)"/>
+    </g>
+
+    <!-- Residual skip rails on right edge inside decoder -->
+    <path d="M653 544 H808 V448 H796" stroke="#91B3DB" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+    <path d="M653 422 H808 V332 H796" stroke="#91B3DB" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+    <path d="M653 306 H808 V226 H796" stroke="#91B3DB" stroke-width="1.6" stroke-dasharray="4 3" fill="none"/>
+
+    <!-- Gold Cross-Attention Memory Conduit -->
+    <g id="bridge-kv" data-pptx-authoring="preset" data-pptx-object="connector" data-pptx-prst="bentConnector3" data-pptx-frame="360 233 152 151" data-pptx-start-shape-id="enc-norm2" data-pptx-start-site="3" data-pptx-end-shape-id="dec-cross" data-pptx-end-site="1" fill="none" stroke="#D99326" stroke-width="3">
+    <path d="M 360 233 L 436 233 L 436 384 L 512 384" marker-end="url(#marker-3)"/>
+    </g>
+    <rect x="392" y="294" width="60" height="44" rx="4" fill="#FDF4E3" stroke="#D99326" stroke-width="1.2"/>
+    <text x="422" y="313" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#14355E">K, V</text>
+    <text x="422" y="331" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="13" fill="#4B5D73">512d</text>
+
+    <text x="480" y="564" font-size="16" fill="#4B5D73">Width: d_model = 512</text>
+  </g>
+
+  <!-- Right Column Top: Morph Focus Anchor into Slide 06 -->
+  <g id="arch-attention-focus" data-pptx-bounds="846 124 370 86">
+    <rect x="846" y="124" width="370" height="86" rx="6" fill="#0D223F"/>
+    <rect x="846" y="124" width="6" height="86" rx="2" fill="#E8B252"/>
+    <!-- icon: tabler-outline/layers-linked -->
+  <g transform="translate(868, 142)" fill="none" stroke="#E8B252" stroke-width="2">
+    <path d="M19 8.268a2 2 0 0 1 1 1.732v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h3"  stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M5 15.734a2 2 0 0 1 -1 -1.734v-8a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-3"  stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+    <text x="902" y="156" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#E8B252" letter-spacing="0.8">CORE ENGINE · NEXT ZOOM</text>
+    <text x="902" y="182" font-family="'Space Grotesk', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Scaled Dot-Product Attention</text>
+    <text x="902" y="201" font-size="15" fill="#91B3DB">One shared primitive across all 3 sites</text>
+  </g>
+
+  <!-- Right Column Middle: Editable OMML Residual LayerNorm Formula -->
+  <g id="formula-layernorm-card" data-pptx-bounds="846 226 370 128">
+    <rect x="846" y="226" width="370" height="128" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="866" y="250" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#4B5D73">RESIDUAL INTERFACE</text>
+    <text x="866" y="338" font-size="16" fill="#4B5D73">d_model = 512 enables direct +x skips.</text>
+  </g>
+  <g id="formula-layernorm" data-pptx-replace-with="formula"
+     data-pptx-x="858" data-pptx-y="260" data-pptx-width="346" data-pptx-height="54"
+     data-pptx-bounds="858 260 346 54">
+    <metadata type="application/json"><![CDATA[
+      {"latex":"\\mathrm{LayerNorm}(x + \\mathrm{Sublayer}(x))","display":"block","font_size":22,"color":"#14355E","align":"center"}
+    ]]></metadata>
+    <text x="1031" y="294" text-anchor="middle" font-family="'Cambria', serif" font-size="22" font-weight="700" fill="#14355E">LayerNorm(x + Sublayer(x))</text>
+  </g>
+
+  <!-- Right Column Bottom: Base vs. Big Configuration Spec Ledger -->
+  <g id="arch-spec-ledger" data-pptx-bounds="846 370 370 284">
+    <rect x="846" y="370" width="370" height="284" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <rect x="846" y="370" width="370" height="38" rx="6" fill="#14355E"/>
+    <text x="866" y="395" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#FFFFFF">HYPERPARAMETER</text>
+    <text x="1090" y="395" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#E8EFF7">BASE</text>
+    <text x="1196" y="395" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#E8B252">BIG</text>
+
+    <text x="866" y="436" font-size="16" fill="#162231">Layers (N)</text>
+    <text x="1090" y="436" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">6</text>
+    <text x="1196" y="436" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">6</text>
+    <line x1="864" y1="448" x2="1198" y2="448" stroke="#EEF2F7" stroke-width="1.2"/>
+
+    <rect x="848" y="450" width="366" height="38" fill="#F7F9FC"/>
+    <text x="866" y="475" font-size="16" fill="#162231">Model Dim (d_model)</text>
+    <text x="1090" y="475" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">512</text>
+    <text x="1196" y="475" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">1,024</text>
+    <line x1="864" y1="488" x2="1198" y2="488" stroke="#EEF2F7" stroke-width="1.2"/>
+
+    <text x="866" y="514" font-size="16" fill="#162231">Heads (h)</text>
+    <text x="1090" y="514" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">8</text>
+    <text x="1196" y="514" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">16</text>
+    <line x1="864" y1="526" x2="1198" y2="526" stroke="#EEF2F7" stroke-width="1.2"/>
+
+    <rect x="848" y="528" width="366" height="38" fill="#F7F9FC"/>
+    <text x="866" y="553" font-size="16" fill="#162231">Head Dim (d_k, d_v)</text>
+    <text x="1090" y="553" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">64</text>
+    <text x="1196" y="553" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">64</text>
+    <line x1="864" y1="566" x2="1198" y2="566" stroke="#EEF2F7" stroke-width="1.2"/>
+
+    <text x="866" y="592" font-size="16" fill="#162231">FFN Width (d_ff)</text>
+    <text x="1090" y="592" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">2,048</text>
+    <text x="1196" y="592" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="16" font-weight="700" fill="#14355E">4,096</text>
+    <line x1="864" y1="604" x2="1198" y2="604" stroke="#CBD5E1" stroke-width="1.2"/>
+
+    <rect x="848" y="606" width="366" height="46" rx="4" fill="#FDF4E3"/>
+    <text x="866" y="635" font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#14355E">Parameters</text>
+    <text x="1090" y="635" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="700" fill="#14355E">~65M</text>
+    <text x="1196" y="635" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="17" font-weight="700" fill="#14355E">~213M</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="64 680 1152 24" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <text x="64" y="698" fill="#4B5D73">Source: Vaswani et al. (NeurIPS 2017) · Section 3.1 &amp; Table 3</text>
+    <text x="1216" y="698" text-anchor="end" font-weight="700" fill="#14355E">05 / 15</text>
+  </g>
+</svg>

@@ -1,32 +1,32 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# Heatline Seed Round Pitch - Design Spec
+# Heatline — Seed Round Pitch - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | Heatline — Seed Round |
+| Project Name | 339_neon_heatline_pitch_colorv2_20270102 |
 | Canvas Format | PPT 16:9 (1280×720) |
 | Outline Mode | planned |
+| Design Spec Depth | brief |
 | Page Count | 15 |
 | Primary Language | en-US |
-| Target Audience | European climate-tech and vertical SaaS seed-stage investors |
-| Communication Intent | Persuade seed investors to lead or participate in Heatline's €3.5M Seed Round by proving Europe's heat-pump inflection is constrained by installer capacity rather than demand, showing a defensible multi-month capacity-planning system, and presenting disciplined unit economics and capital deployment. |
-| Desired Audience Outcome | Advance to partner review and formal diligence with confidence in the verified European market/policy thesis, the product mechanism, and the transparent separation of public benchmarks from illustrative company metrics. |
-| Core Message / Ask / Action | Europe's 2025 heat-pump rebound (+11%, outselling gas boilers for the first time) collides with a structural installer bottleneck (750k EU shortfall; 41% staffing barrier at 6+ staff firms). Heatline turns multi-month crew, certification, and DNO/grant constraints into commissioned capacity — raising €3.5M Seed (illustrative) for 24 months of runway to reach €2.4M ARR across UK and DACH. |
-| Delivery Context | Hybrid — founder-led live investor pitch designed to read completely standalone when forwarded ahead of partner meetings. |
-| Artifact Afterlife | Forwarded pre-read, partner-meeting reference deck, and diligence packet spine. |
+| Target Audience | European climate-tech and B2B vertical-SaaS seed investors evaluating a £/€2–3M round |
+| Communication Intent | Persuade seed investors that Europe's legislated heat-pump transition is bottlenecked by installer workforce capacity rather than consumer demand, demonstrate Heatline's multi-week crew-and-certification scheduling engine with live-style product evidence, and earn a partner-meeting decision on a €2.5M Seed round |
+| Desired Audience Outcome | Investors recognize the 2024–2025 European market inflection and policy divergence, trust the honesty of Heatline's cited market evidence and illustrative pilot metrics, and request a diligence follow-up |
+| Core Message / Ask / Action | Europe legislated residential heat-pump demand through 2040, but installer capacity is the binding bottleneck; Heatline is raising €2.5M Seed (Illustrative) to become the capacity-planning operating system for European installation depots |
+| Delivery Context | Presenter-led seed partner pitch that will also be forwarded asynchronously as a standalone leave-behind on laptop screens |
+| Artifact Afterlife | Forwarded to investment committee and used as diligence reference alongside data room |
 | Reading Mode | balanced |
 | Image Usage | provided |
 | AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit |
-| Custom Animations | enabled — explicit |
+| Speaker Notes | enabled — user |
+| Custom Animations | enabled — user |
 | Narration Audio | disabled — default |
-| Template Application | Adopt the installed investor-pitch Style communication method, claim-first page titles, strict visual separation of actual/contracted/pipeline/projected figures, visible metric definitions and bottom-up arithmetic, honest category competition including where alternatives win, and candid risk disclosure; compose all 15 slides as flat free-design native SVGs using an architectural Swiss-grid system with dark Prussian sleeves (P01, P15) and warm paper-white interior spreads (P02–P14). |
+| Template Application | Apply the installed `investor-pitch` Style workspace (`templates/design_spec.style.investor-pitch.md`) in flat Slide-local mode for argument flow (Why Now → Why Europe → Problem → Solution → Product Evidence → Traction → Business Model → Market Sizing → Competition → Go-To-Market → Team & Risks → The Ask), claim-as-title discipline, strict visual distinction between achieved, contracted, pipeline, and projected figures, bottom-up market arithmetic, honest competitor concessions, and candid diligence risks. Retain full creative freedom over visual composition, typography, and material-derived palette. |
 | Template Reuse Scope | style |
-| PPTX Structure Mode | flat |
-| Required Coverage | Present both 2024 contraction and 2025 European rebound alongside EU/UK vs US policy divergence; frame Nesta's 345-installer survey honestly (41% demand overall vs 41% staffing among 6+ staff firms); mark every Heatline company, product, traction, pricing, team, financial, and round figure visibly Illustrative with zero internal Fact ID leakage. |
+| Required Coverage | Cover all external IEA, European Commission/EPBD, EHPA, Nesta, GOV.UK/Ofgem, MCS, IRS, and Jobber evidence with human-readable attributions and zero raw F0xx IDs; visibly mark every Heatline product, traction, pricing, team, and financial metric as Illustrative; present P02 EU 2022–2025 volume as a single-series column chart with point_colors and P08 as a precision native-SVG Bristol South capacity ledger. |
 
 ## II. Canvas Specification
 
@@ -35,298 +35,286 @@
 | Format | PPT 16:9 |
 | viewBox | `0 0 1280 720` |
 
-## III. Visual Theme
+## III. Visual Theme (Reference)
 
-### Theme Style
+### Theme Style (Reference)
 - **Mode**: narrative
 - **Visual style**: custom
-- **Visual Style Behavior**: Architectural Swiss-grid European climate-tech investor deck synthesizing `swiss-minimal` modular column precision and sharp zero-card geometry, `data-journalism` hairline datum rules, tabular numeric evidence and clean attribution footers, `editorial` assertive typographic hierarchy, and `photo-editorial` restrained full-bleed / architectural-panel documentary photography. Deep Prussian blue-black sleeves frame P01 and P15; warm architectural paper white carries P02–P14 with zero card spam. Semantic color stays strictly purposeful — Ember Orange marks bottlenecks, contraction, and the Seed Ask; Alpine Pine Green marks the 2025 rebound, policy tailwinds, and Heatline capacity gains.
-- **Visual Style References**: swiss-minimal, data-journalism, editorial, photo-editorial
+- **Visual Style Behavior**: Architectural European industrial precision synthesizing `swiss-minimal` modular grid restraint, `photo-editorial` real-material photographic scale, `data-journalism` evidence-first typography and hairline charts, and `dark-tech` high-contrast dark anchor pivots on the cover, narrative turn, and closing ask. Crisp cool lime-plaster and honed-concrete light grounds alternate intentionally with anodized cast-iron dark pivots; hairlines, tabular monospace codes, and unboxed editorial columns replace rounded card clutter.
+- **Visual Style References**: swiss-minimal, photo-editorial, data-journalism, dark-tech
 
-### Color Scheme
-
-| Role | HEX | Purpose |
-| --- | --- | --- |
-| Background | #F7F5F0 | Warm architectural paper-white interior canvas (P02–P14) |
-| Secondary background | #ECE8DF | Quiet warm stone structural bands, table headers, and ledger strips |
-| Primary | #0E1D2D | Deep Prussian blue-black sleeve canvas (P01, P15) and interior headline ink |
-| Accent | #C2411D | Ember Orange — workforce bottlenecks, 2024 slump, legacy gaps, Seed Ask |
-| Secondary accent | #19674D | Alpine Pine Green — 2025 rebound, policy tailwinds, Heatline capacity & ARR growth |
-| Body text | #1E2B37 | Primary interior copy and table body text |
-| Secondary text | #546474 | Captions, axis labels, source attributions, and illustrative tags |
-| Divider | #D4CEC2 | Crisp Swiss hairline datum rules and column dividers |
-
-### Supporting Palette (Reference)
+### Color Scheme (Reference)
+Derived directly from the four European heat-pump documentary photographs — anodized anthracite chassis, corrugated galvanized steel depot cladding, dark slate pitched roofs, lime-plaster walls, and gleaming burnished hydronic copper pipes. Strictly obeys RYB complementary 2-hue discipline (Cool Industrial Steel-Slate ↔ Warm Burnished Copper over achromatic plaster/charcoal neutrals) with zero third-hue emerald/green mixing and strict vivid-accent separation (vivid copper `#D45B27` stays on graphic marks, bar inflection points, callout rules, and dark grounds, while light-ground text stays crisp cast-iron charcoal `#1A1F25` / slate grey `#525C68` or high-contrast deep kiln rust `#A63E14` where bold copper emphasis sits on light).
 
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Dark sleeve text | #F4F1EA | Warm ivory titles and copy on Prussian sleeves (P01, P15) |
-| Dark sleeve secondary | #9DB0C2 | Muted architectural slate captions and metadata on P01, P15 |
-| Dark sleeve divider | #24384D | Hairline structural rules on dark sleeves |
-| Dark sleeve ember | #E86A3E | High-contrast Ember highlight on dark sleeves (P01, P15) |
-| Dark sleeve alpine | #4CC095 | High-contrast Alpine highlight on dark sleeves (P01, P15) |
-| Ember tint | #F6E5DE | Soft highlight wash for bottleneck callouts and alert bars |
-| Alpine tint | #E2EFEA | Soft highlight wash for Heatline row emphasis and recovered slots |
+| Background | #F5F6F7 | Crisp cool-neutral architectural plaster ground (light content slides); dark anchor slides P01, P06, P15 pivot to anodized cast-iron `#14181D` |
+| Secondary background | #E9ECEF | Honed concrete surface for subtle table headers, KPI bands, and structural strips (`#1D232B` on dark slides) |
+| Primary | #2B4257 | Galvanized steel-slate dominant structural hue (chart baselines, primary bars, headers, booked capacity blocks) |
+| Accent | #D45B27 | Vivid burnished hydronic copper (single complementary signal reserved for inflection `point_colors`, graphic markers, alert stripes, and dark-ground highlights `#E8723E`; high-contrast `#A63E14` if used for bold figures on light) |
+| Secondary accent | #5B7388 | Brushed zinc-slate tonal companion sharing exact primary steel hue for multi-tier charts and subtle hierarchy (`#A9B4BF` for receding historical bars) |
+| Body text | #1A1F25 | Cast-iron charcoal primary ink on light grounds (15.4:1 contrast; `#F5F6F7` on dark grounds) |
+| Secondary text | #525C68 | Weathered slate grey captions, axes, and citations on light grounds (6.3:1 contrast; `#A8B3BF` on dark grounds) |
+| Divider | #CFD5DC | Clean architectural hairline rules and subtle gridlines (`#2E3742` on dark grounds) |
 
 ### AI Image Strategy (Reference)
-- **Image Rendering**: corporate-photo
-- No AI-generated images are commissioned (`Image Usage: provided`); all four slides with photography rely exclusively on supplied real-world documentary photos.
+- **Image Rendering**: corporate-photo (applied strictly to supplied documentary photography framing and restraint; zero AI images generated under `Image Usage: provided`)
 
-## IV. Typography System
+## IV. Typography System (Reference)
 
-- **Title stack**: `'Space Grotesk', sans-serif`
-- **Body stack**: `'Inter', sans-serif`
+Curated OFL-1.1 faces auto-embedded as EOT v2.1 subsets; all multi-word font names single-quoted in SVG attributes.
+
+- **Title stack**: `'Space Grotesk', 'Inter'`
+- **Body stack**: `'Inter'`
+- **Data stack**: `'IBM Plex Mono'`
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 20 |
-| Title | 34 |
-| Subtitle | 22 |
 | Display | 56 |
-| Data | 28 |
-| Annotation | 14 |
-| Footer | 12 |
+| Title | 30 |
+| Subtitle | 18 |
+| Body | 18 |
+| Data | 16 |
+| Annotation | 13 |
 
-### Font Pairing Notes (Reference)
-- Use `'IBM Plex Mono', monospace` for tabular KPI figures, week numbers, ledger coordinates, financial arithmetic columns, and slide folios (`01 / 15` .. `15 / 15`), always single-quoted in CSS `font-family`.
+## V. Layout Principles (Reference)
 
-## V. Layout Principles
+- Fix a consistent top editorial claim-title zone (`x=64`, `y=48..108`) across light content slides so forwarded readers scan the argument linearly without a presenter; reserve headerless edge-bleed framing for P01 Cover, P06 Turn, and P15 Closing Ask.
+- Maintain a disciplined 12-column architectural grid (`margin_x=64`, `gutter=20`) with hairline dividers (`#CFD5DC`) and open concrete/plaster negative space instead of wrapping every text block in rounded bordered cards.
+- Preserve intact aspect ratios and clear subject focus on all documentary photographs; adopt recalled studies (`B524`, `C022`, `C018`, `C063`) via `svg_slide.py` `s.study()` where architectural geometry amplifies the argument.
+- Keep `ILLUSTRATIVE` badges and human-readable source citations visibly placed at consistent quiet footer positions (`y=684..696`), never crowding primary data or visuals.
 
-- **Sleeve polarity (binding)**: Use deep Prussian blue-black (`#0E1D2D`) sleeves on Slide 01 and Slide 15 and warm architectural paper white (`#F7F5F0`) on Slides 02–14.
-- **Zero card spam (binding)**: Organize interior content with crisp hairline datum rules, typographic scale, column alignment, and subtle tonal bands — never wrap every paragraph or bullet group in bordered rounded cards.
-- **Claim-first header rail (binding)**: Fix a consistent top header rail on Slides 02–14 with monospaced section kicker + single action-claim title (`'Space Grotesk'`) and subtle bottom hairline rule so forwarded readers can scan the full thesis in seconds.
-- **Attribution and illustrative tagging (binding)**: Place human-readable external source attributions (organization and year/report) and explicit `Illustrative` badges/footnotes directly on every relevant slide; never expose internal `F0xx` Fact IDs anywhere.
-
-### Spatial Rhythm & Composition Notes (Reference)
-- Keep generous outer margins (`64px` left/right, `44px` top, `40px` bottom footer baseline) on interior slides; let photography bleed cleanly to edges on study-backed photographic spreads (`P01`, `P03`, `P08`, `P12`).
-- Use one dominant visual carrier per page (recalled study photo, native Excel chart, native editable table, or bespoke native capacity ledger) paired with quiet interpretive synthesis.
-
-## VI. Icon Usage Specification
+## VI. Icon Usage Specification (Reference)
 
 - **Primary bundled library**: tabler-outline
 - **Stroke Width**: 2
 
 | Icon Path | Meaning |
 | --- | --- |
-| `tabler-outline/calendar` | Multi-month scheduling horizon and capacity ledger |
-| `tabler-outline/users` | Installation crews, workforce staffing, and hiring |
-| `tabler-outline/certificate` | MCS, F-Gas, and unvented cylinder certifications |
-| `tabler-outline/bolt` | DNO grid approval and electrical load capacity |
-| `tabler-outline/building` | Residential building stock and multi-depot firms |
-| `tabler-outline/chart-bar` | Utilization metrics and cohort performance |
-| `tabler-outline/shield` | Regulatory compliance, policy floor, and risk mitigation |
-| `tabler-outline/map-2` | Regional UK and DACH geographic cluster expansion |
-| `tabler-outline/clock` | Lead-time compression and commissioning duration |
-| `tabler-outline/check` | Gate clearance, verified completion, and milestone readiness |
-| `tabler-outline/alert-triangle` | Bottleneck conflict, rescheduling risk, and policy repeal |
-| `tabler-outline/target` | Reachable market focus and Series A milestone targets |
-| `tabler-outline/trending-up` | Market inflection, rebound, and ARR trajectory |
-| `tabler-outline/layers-linked` | Integrated operational software layer and OEM/wholesale co-sell |
-| `tabler-outline/tool` | Field installation craft and hydronic commissioning |
-| `tabler-outline/file-text` | Grant voucher workflow, data room, and diligence records |
+| tabler-outline/flame | Thermal heating / gas boiler displacement |
+| tabler-outline/thermometer | Heat-loss survey and hydronic sizing |
+| tabler-outline/calendar-cog | Multi-week capacity planning engine |
+| tabler-outline/clock | Crew utilization hours and lead time |
+| tabler-outline/users-group | Installer crews and European workforce |
+| tabler-outline/users-plus | Hiring, reskilling, and apprentice pairing |
+| tabler-outline/truck | Depot vans and field dispatch operations |
+| tabler-outline/settings-bolt | Commissioning and technical engineering |
+| tabler-outline/shield | Policy mandates, MCS certification, and risk controls |
+| tabler-outline/alert-circle | Bottleneck constraint flag and operational risk |
+| tabler-outline/check | Verified milestone, grant redemption, or certified status |
+| tabler-outline/building-cog | Installation depots and OEM/wholesaler partners |
+| tabler-outline/map-2 | Regional UK and DACH expansion footprint |
+| tabler-outline/target-arrow | 18-month Series A milestones and Seed Ask |
+| tabler-outline/coins | Subsidies, SaaS pricing, and unit economics |
+| tabler-outline/clipboard | Site survey checklists and grant filing |
 
-## VII. Visualization Reference List
+## VII. Visualization Reference List (Reference)
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P02 | chart | `chart/column_chart` | EU annual heat-pump installations 2022–2025 highlighting 2024 contraction vs 2025 rebound |
-| P04 | table | `table/comparison_matrix` | EU EPBD vs UK BUS/MCS vs US IRS Sec. 25C policy divergence matrix |
-| P07 | chart | `chart/column_chart` | Illustrative quarterly ARR progression across UK pilot cohort |
-| P09 | table | `table/record_table` | Bottom-up European installer SaaS market sizing derivation separating published inputs and illustrative assumptions |
-| P10 | table | `table/metric_table` | Heatline crew-tiered SaaS plans (illustrative) benchmarked against Jobber published list tiers |
-| P11 | table | `table/comparison_matrix` | Honest category competition across six operational buying axes including where alternatives win |
-| P14 | chart | `chart/column_chart` | Illustrative 24-month quarterly ARR plan separating pilot actuals from projected ramp |
+| Slide 02 | chart | chart/column_chart | Single-series EU 2022–2025 heat pump installation volume (M units) with `point_colors` highlighting 2025 inflection |
+| Slide 03 | table | table/comparison_matrix | Geographic policy split across EU EPBD, UK Boiler Upgrade Scheme, and US Section 25C |
+| Slide 05 | chart | chart/column_chart | UK qualified heat pump engineers needed (3,000 → 27,000 → 62,000, `thousands: true`) |
+| Slide 05 | chart | chart/horizontal_bar_chart | European industry workforce today vs 2030 EHPA minimum and EC installer need (`thousands: true`) |
+| Slide 09 | chart | chart/line_chart | Monthly completed installs across pilot depots separating achieved pilot actuals from contracted rollout (`Illustrative`, `thousands: true`) |
+| Slide 10 | table | table/record_table | Heatline per-depot capacity pricing tiers vs published Jobber field-service list price benchmark |
+| Slide 11 | chart | chart/horizontal_bar_chart | Bottom-up European market sizing from UK/DACH beachhead SOM to EU+UK SAM and 2030 TAM (`Illustrative`) |
+| Slide 12 | table | table/comparison_matrix | Honest capability and pricing comparison across Spreadsheets, Generic FSM, Enterprise FSM, and Heatline |
+| Slide 15 | chart | chart/donut_chart | €2.5M Seed round capital allocation across Engineering, UK/DACH GTM, and Onboarding Ops (`Illustrative`) |
 
 ## VIII. Image Resource List
 
 | Filename | Content | Crop Policy | Acquire Via | Status |
 | --- | --- | --- | --- | --- |
-| cover_heatpump_dawn.jpg | Dark residential heat-pump unit with copper piping against warm dawn-lit brick wall | adaptive | user | Existing |
-| problem_installer_yard.jpg | Heat-pump pallets stacked outside a British installer depot beside two parked service vans | adaptive | user | Existing |
-| solution_site_survey.jpg | Heating engineer adjusting a brass hydronic manifold and copper pipework beside a white buffer cylinder | adaptive | user | Existing |
-| gtm_regional_crews.jpg | Elevated aerial view of dense European brick terraced rowhouses in golden light | adaptive | user | Existing |
+| cover_heatpump_dawn.jpg | Anthracite residential heat pump chassis and burnished copper pipework against sunlit brick wall at dawn | adaptive | user | Existing |
+| problem_installer_yard.jpg | European installer depot yard with corrugated steel cladding, stacked heat-pump pallets, copper coils, and parked white service vans | adaptive | user | Existing |
+| solution_site_survey.jpg | Field engineer in dark workwear calibrating a brass and copper hydronic manifold beside a domestic hot-water cylinder | adaptive | user | Existing |
+| gtm_regional_crews.jpg | Aerial view of Northern European terraced brick neighborhoods with pitched charcoal slate roofs | adaptive | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: Macro Inflection & The Bottleneck
+### Part 1: Market Inflection & Legislated Demand
 
-#### Slide 01 - Cover: Heatline Seed Round
+#### Slide 01 - Heatline Seed Round Cover
 
-- **Audience move**: Anchor immediate credibility with an industrial-grade architectural presence and state the single-sentence thesis before opening the evidence.
-- **Relationships**: Title thesis paired with macro hook and seed round envelope (`link`).
+- **Audience move**: Anchor immediate category clarity and industrial seriousness — real European field hardware at dawn, not abstract climate SaaS vapor.
+- **Relationships**: none
 - **Rhythm**: anchor
-- **Composition**: Full-bleed edge-to-edge `cover_heatpump_dawn.jpg` on `#0E1D2D` dark Prussian canvas with a smooth left directional scrim preserving the shadowed brick copy field on the left and the crisp dawn-lit heat pump and copper lines on the right. Monumental `'Space Grotesk'` title, horizontal Ember datum rule, and compact monospaced seed metadata strip lock cleanly along the left grid margin. (Recalled cover studies `B450`, `B506`, `studio:205`, `B485`, `C022`, `C044`, `studio:414`, `C030` rejected for subject fidelity: curved or multi-window apertures would distort rectangular industrial equipment and fight the photograph's natural full-bleed dark-left composition.)
-- **Cover impact**: Real dawn heat-pump hardware bathed in ember light beside monumental Swiss typography stating the €3.5M Seed operating-system thesis.
-- **Title**: Heatline
-- **Core message**: Capacity operating system turning Europe's heat-pump installer bottleneck into commissioned deployments.
-- **Content**: Subtitle: Capacity Operating System for European Heat-Pump Installers. Metadata strip: Seed Round · €3.5M Target (Illustrative) · UK & DACH Wedge · Europe 2025 rebound +11% YoY. Bottom disclosure: Market & policy statistics cited from public sources; all Heatline company, traction, and financial figures are illustrative. Fact IDs: F006. Data class: scenario.
-- **Motion suggestion**: Persistent Ember datum bar (`datum-rule`) morphs into Slide 02 header datum rule.
+- **Cover impact**: Full-bleed `cover_heatpump_dawn.jpg` with the sunlit anthracite heat pump and horizontal copper pipe runs anchoring bottom-right while a restrained left-edge dark scrim (`#14181D`, max 0.78 opacity) carves a clean architectural slab over the shadowed brick wall for monumental `'Space Grotesk'` display type and a razor-thin burnished copper datum rule.
+- **Composition**: Headerless full-bleed photographic cover on `#14181D` cast-iron ground; left shadow third carries stacked brand wordmark, crisp thesis claim, and Seed Round metadata bar; right two-thirds leave the heat pump and glowing copper runs unobstructed.
+- **Title**: HEATLINE
+- **Core message**: Capacity-planning software for Europe's residential heat-pump bottleneck.
+- **Content**: Brand: Heatline. Tagline: Capacity-planning & reskilling software for European residential heat-pump installers. Round: Seed Round · €2.5M (Illustrative). Date/context: Europe & UK · Confidential Investor Deck. Data class: scenario (round figure).
+- **Motion suggestion**: Subtle entrance of headline stack and copper datum rule (`horizon-bar`) which Morph-carries into P02's top structural rule.
 
-#### Slide 02 - Why Now: Europe's 2025 Inflection
+#### Slide 02 - Why Now: Europe's 2025 Inflection After the 2024 Trough
 
-- **Audience move**: Replace vague climate optimism with intellectual honesty — acknowledge 2024's historic slump and prove why 2025 marks the real structural turn in Europe.
-- **Relationships**: 2022–2025 EU annual volume sequence (`order`) contrasted against 2024 slump vs 2025 rebound and long-term headroom (`contrast`).
+- **Audience move**: Establish honest market credibility by putting both the brutal 2024 downturn and the 2025 European rebound on the same screen.
+- **Relationships**: 2022–2025 EU annual volume sequence (`order`) contrasted against global/US divergence (`contrast`).
 - **Rhythm**: dense
-- **Composition**: Asymmetric 62/38 data-journalism spread on warm paper white. Left column holds the native Excel column chart of EU annual installations (2022–2025) with 2024 colored Ember Orange and 2025 colored Alpine Green; right column separates two crisp rule-divided comparative blocks (2024 Shock vs 2025 Rebound) above a quiet long-term headroom strip.
-- **Title**: Europe's 2025 rebound crossed the boiler threshold — reversing 2024's record slump
-- **Core message**: Both years matter: Europe suffered a historic 21% drop in 2024, then rebounded +11% in 2025 to outsell gas boilers for the first time while global headroom stays under 15%.
-- **Content**: EU installations (prelim. 13 Member States): 2.80M (2022), 2.70M (2023), 2.11M (2024), 2.34M (2025). 2024 contraction: global -1%, Europe -21% (largest decline ever recorded; Germany nearly -50%, France -25%), while US rose +15% and outsold natural-gas furnaces by 30%. 2025 inflection: global -2%, Europe +11% (first growth since 2022), Germany H1 +55%, first year heat pumps outsold gas boilers in Europe. Structural headroom: <15% of global building heating demand met; Europe >20% of global capacity sales and stock projected to nearly double by 2035 (IEA Current Policies); building gas demand fell 12% (2019–2024); Germany ~900 MW district-heating heat pumps planned/under construction. Fact IDs: F001, F002, F003, F004, F005, F006, F007, F008, F009, F010, F011, F019, F021, F035.
-- **Native-ready**: p02-eu-installs-chart=yes
-- **Motion suggestion**: Incoming Morph on `datum-rule` from Slide 01.
+- **Composition**: Data-journalism 62/35 asymmetric split on `#F5F6F7` plaster ground: left hosts the single-series native Excel `column_chart` (`eu-installations`, 2022–2025) where muted steel grays carry 2022–2024 and burnished copper `#D45B27` isolates the 2025 `+11%` inflection; right column stacks three hairline-ruled factual callouts explaining the 2024/2025 regional reversal and 2035 headroom.
+- **Title**: Europe's heat-pump market fell 21% in 2024, then turned +11% in 2025 to outsell gas boilers
+- **Core message**: The European inflection is underway with massive secular headroom—heat pumps still meet <15% of global building heat demand and European stock is projected to nearly double by 2035.
+- **Content**: EU installations (preliminary 13 Member States): 2.80M (2022), 2.70M (2023), 2.11M (2024), 2.34M (2025) (Fact IDs: F021). 2024 trough: Europe down 21% (largest drop on record; Germany nearly -50%, France -25%), global -1%, while US rose +15% outselling gas furnaces by 30% (Fact IDs: F001, F002, F003, F004). 2025 turn: Europe +11% (first growth since 2022, Germany H1 +55%, first year outselling gas boilers in Europe) even as global dipped ~2% (Fact IDs: F005, F006, F007, F008). Headroom: <15% of global building heating demand; Europe >20% of global capacity, stock nearly doubles by 2035 on current policies; EU building gas demand already fell 12% from 2019–2024 (Fact IDs: F009, F010, F011, F019). Sources: IEA Global Energy Review 2025 & 2026, IEA Heat Pump Monitor 2026, European Commission.
+- **Native-ready**: eu-installations=yes
+- **Motion suggestion**: Top copper datum rule Morphs from P01; chart frame and right evidence ledger step in cleanly.
 
-#### Slide 03 - Problem: The Installer Capacity Bottleneck
+#### Slide 03 - Why Europe: Legislated Demand Floor vs US Credit Sunset
 
-- **Audience move**: Prove that for growth-stage installers who already have demand, skilled crew capacity — not leads — is the binding constraint capping installations.
-- **Relationships**: Physical depot bottleneck evidence linked to Nesta 345-installer honest breakdown and four continental workforce gaps (`link`, `contrast`).
+- **Audience move**: Convince investors that Heatline's European-first geographic focus is dictated by binding 2025–2040 law rather than founder convenience.
+- **Relationships**: Three regulatory regimes (`EU EPBD`, `UK BUS`, `US §25C`) compared across incentive status, legal mandate, and market impact (`contrast`).
 - **Rhythm**: dense
-- **Composition**: Adopted recalled study `C116` (`grouped-evidence`) via `s.study("C116")` with `problem_installer_yard.jpg` framed cleanly on the left so all stacked heat-pump pallets and both idle service vans remain completely visible and uncropped in spirit; right column presents the honest Nesta survey contrast (41% demand overall vs 30% staffing overall, jumping to 41% staffing barrier and 81% hiring intent for 6+ staff firms) above a bottom four-cell architectural metric datum strip.
-- **Title**: For scaling installers, crew capacity — not consumer demand — caps annual output
-- **Core message**: Equipment waits in the yard while Europe faces a 500k–750k installer deficit; among UK firms with 6+ staff, staffing matches demand at 41% and 81% plan to hire within 12 months.
-- **Content**: Nesta survey of 345 UK installers (Oct–Nov 2023): lack of customer demand cited by 41% overall vs 30% citing finding suitable additional staff; among firms with 6+ staff, finding staff rises to 41% and 81% are likely/very likely to hire within 12 months. European Commission: 750,000 more installers needed and >=50% of existing installers must be reskilled. EHPA: >=500,000 skilled FTE needed by 2030 vs ~117,000 currently employed (~37% in manufacturing across >170 sites, €14.5B turnover, Jan 2023). UK Nesta trajectory: ~3,000 engineers (Jul 2022) to >=27,000 needed by 2028 and ~62,000 by 2035 (5,000–7,000 trained/yr from 2025–2035). Global workforce ~800,000 (+30% CPS / +60% STEPS / +140% NZE by 2035). Fact IDs: F020, F022, F023, F025, F026, F027, F028, F029, F030, F031, F032.
+- **Composition**: Editorial data spread on `#F5F6F7`: top-right architectural KPI band anchors verified UK Boiler Upgrade Scheme execution (`£661.3M` paid, `93,364` vouchers redeemed of `151,136` applications, `250,000+` MCS milestone); below spans a crisp full-width native Excel `comparison_matrix` (`policy-split-table`) contrasting EU, UK, and US policy trajectories with subtle slate header and copper emphasis on Europe's legislated floor.
+- **Title**: Policy now forces European demand through 2040 while US retail tax credits ended
+- **Core message**: Europe removed subsidies for fossil-fuel boilers and funded direct grants, creating a durable regulatory demand floor where software must win.
+- **Content**: EU EPBD Art. 17(15) discontinued financial incentives for new stand-alone fossil boilers from 1 Jan 2025; national renovation plans must target full fossil boiler phase-out by 2040 (Fact IDs: F013, F014). UK Boiler Upgrade Scheme pays £7,500 for ASHP/GSHP (£5,000 biomass) plus £1,500 off-gas-grid bonus through Mar 2027; to 31 Jul 2026: 151,136 applications, 101,029 issued, 93,364 redeemed, £661.3M paid; UK surpassed 250,000 MCS-certified installations in Feb 2026 after a record 2025 (+34% YoY, 43% BUS-funded) (Fact IDs: F015, F016, F017, F034). US Section 25C home improvement credit is disallowed for property placed in service after 31 Dec 2025 even though >20% of US homes already heat primarily with heat pumps (Fact IDs: F012, F018). Sources: European Commission, GOV.UK, Ofgem, MCS, IRS, IEA.
+- **Native-ready**: policy-split-table=yes
 
-#### Slide 04 - Policy Floor: Why Europe & UK First
+### Part 2: The Installer Capacity Bottleneck
 
-- **Audience move**: Show why Heatline deliberately locates in Europe and the UK rather than chasing the US market — policy now splits sharply across the Atlantic.
-- **Relationships**: Three jurisdictions compared across statutory signal, direct grant, realized volume, and strategic implication (`contrast`).
+#### Slide 04 - The Problem: Busy Depots Are Bottlenecked by People, Not Hardware
+
+- **Audience move**: Shift the investor's mental model from "climate demand risk" to "depot workforce and scheduling paralysis" grounded in real installer yard photography and honest survey nuance.
+- **Relationships**: Three root operational constraints (`certified labor`, `reskilling drag`, `multi-week sequencing`) converging on stacked depot hardware (`membership`).
 - **Rhythm**: dense
-- **Composition**: Editorial policy datum strip across the top (four crisp monospaced policy anchors: `Jan 2025` EU boiler subsidy ban, `2040` EU phase-out mandate, `£7,500 + £1,500` UK BUS grants, `Dec 31, 2025` US Sec. 25C termination) above a wide, borderless native editable comparison matrix (`p04-policy-matrix`) with Alpine Green accents on EU/UK demand floors and Ember Orange callout on US repeal.
-- **Title**: Legislated EU and UK demand floors outlast US incentive repeal — anchoring our wedge
-- **Core message**: Europe locked in a statutory demand floor through 2040 and the UK paid £661.3M in grants, while US federal Sec. 25C credits ended on 31 December 2025.
-- **Content**: EU Recast EPBD: Art. 17(15) discontinued financial incentives for new stand-alone fossil-fuel boilers from 1 Jan 2025; national renovation plans require complete phase-out by 2040. UK Boiler Upgrade Scheme (BUS): £7,500 for ASHP/GSHP (£5,000 biomass) + £1,500 off-gas-grid oil/LPG uplift until March 2027; through 31 Jul 2026: 151,136 applications, 101,029 vouchers issued, 93,364 redeemed, £661.3M (£661,303,000) paid; UK passed 250,000 MCS-certified installs in Feb 2026 (2025 up 34% YoY, BUS funded 43%). United States: >20% of households use a heat pump as primary heating, but IRS Sec. 25C home-improvement credit is not allowed for property placed in service after 31 Dec 2025 (Public Law 119-21). Fact IDs: F012, F013, F014, F015, F016, F017, F018, F034.
-- **Native-ready**: p04-policy-matrix=yes
+- **Composition**: Adopted recalled study `B524` (`screen-layers`) rendered via `svg_slide.py`: right layered architectural plinth frames `problem_installer_yard.jpg` unclipped (stacked grey units, copper coils, parked vans); left stack presents three numbered diagnostic findings with `tabler-outline` icons and a transparent footnote preserving Nesta's honest n=345 caveat (41% overall demand vs 41% staffing barrier among 6+-staff firms).
+- **Title**: Installer capacity—not homeowner demand—bottlenecks firms that already have work
+- **Core message**: For multi-crew depots (6+ staff) with full order books, finding and scheduling certified engineers is the binding ceiling on revenue.
+- **Content**: European Commission estimates 750,000 additional installers needed and ≥50% of existing heating engineers must be reskilled for heat pumps (Fact IDs: F020). Nesta UK installer survey (n=345, Oct–Nov 2023): 30% overall named finding suitable staff as biggest barrier, rising to 41% among firms with 6+ staff, and 81% of 6+ staff firms expect to hire within 12 months; honestly note that across all respondents (including solo traders), lack of customer demand was cited by 41%—making busy multi-crew depots our exact buyer segment (Fact IDs: F030, F031). EHPA confirms skilled installer/planner shortage is a primary deployment bottleneck (Fact IDs: F032). Sources: European Commission, Nesta, EHPA.
 
-### Part 2: Solution, Live Product & Pilot Traction
+#### Slide 05 - Problem Quantified: A 4× to 20× European Skilled Workforce Deficit
 
-#### Slide 05 - Solution: Multi-Month Capacity Operating System
+- **Audience move**: Prove with unassailable public numbers that hiring alone cannot close the gap—depots must extract far higher throughput from every certified lead and reskilling apprentice.
+- **Relationships**: UK engineer trajectory (`order`: 2022 → 2028 → 2035) paired with European FTE deficit (`contrast`: current vs 2030/EC target).
+- **Rhythm**: dense
+- **Composition**: Twin-chart data-journalism spread on `#F5F6F7`: left half holds native Excel `column_chart` (`uk-engineer-gap`, `thousands: true`, 3,000 → 27,000 → 62,000 engineers) with `point_colors` spotlighting the 2035 requirement in burnished copper; right half holds native Excel `horizontal_bar_chart` (`eu-workforce-gap`, `thousands: true`, 117,000 current EU industry staff [~37% manufacturing] vs 500,000 EHPA 2030 FTE minimum and 750,000 EC additional need); bottom hairline strip cites global 800,000 workforce (+30% / +60% / +140% by 2035) and EHPA 7M annual unit target.
+- **Title**: Europe needs 4–20× more qualified engineers than the trade can train on current schedules
+- **Core message**: Because the UK must train 5,000–7,000 installers per year and Europe must scale from ~117k total staff to 500k+ FTEs, every qualified crew hour is a scarce asset.
+- **Content**: UK baseline ~3,000 heat-pump engineers (Nesta, Jul 2022) vs ≥27,000 needed by 2028 and ~62,000 by 2035, requiring 5,000–7,000 trained annually 2025–2035 (Fact IDs: F027, F028, F029). Europe: ~117,000 total industry workers (~37% in manufacturing across 170+ plants, €14.5B turnover, Jan 2023) vs 500,000 minimum skilled FTEs needed by 2030 to reach 7M annual installs (up from ~2M in 2021) and EC estimate of 750,000 additional installers (Fact IDs: F020, F022, F023, F024). Global baseline: ~800,000 workers projected +30% (CPS), +60% (STEPS), or +140% (NZE) by 2035 (Fact IDs: F025, F026). Sources: Nesta, EHPA, European Commission, IEA.
+- **Native-ready**: uk-engineer-gap=yes, eu-workforce-gap=yes
 
-- **Audience move**: Connect the human installation reality on site directly to Heatline's three-layer planning engine without generic SaaS buzzwords.
-- **Relationships**: Three interconnected operational modules resolving crew, skill, and gate constraints (`order`, `link`).
+### Part 3: The Heatline Engine & Product Evidence
+
+#### Slide 06 - The Turn: From Day-Of Van Dispatch to Multi-Month Capacity Planning
+
+- **Audience move**: Deliver an unmistakable narrative breath and category reframe before entering the product slides—separating Heatline from generic plumbing dispatch apps.
+- **Relationships**: Yard backlog (`problem_installer_yard.jpg`) contrasted against precision hydronic installation (`solution_site_survey.jpg`) (`contrast`).
 - **Rhythm**: breathing
-- **Composition**: Adopted recalled study `C018` (`grouped-evidence`) via `s.study("C018")` anchoring the square `solution_site_survey.jpg` cleanly on the left (engineer and brass hydronic manifold fully intact, zero decorative clipping), paired on the top-right with three sharp monospaced pilot delta benchmarks (Illustrative) and below with three hairline-divided product mechanisms keyed by `tabler-outline` icons.
-- **Title**: Heatline replaces day-to-day dispatch with multi-month crew and skill capacity planning
-- **Core message**: Instead of reactive van routing, Heatline schedules lead engineers, reskilling apprentices, and 12-week DNO/grant gates on one shared capacity model.
-- **Content**: Pilot outcome benchmarks (Illustrative, UK pilot cohort): +26% commissioned installs per crew/month; -41% mid-week rescheduling rework; 18 wks to 9 wks median quote-to-commission lead time. Three core mechanisms (Illustrative): 01 Capacity-First Quote Intake — binds every survey quote to real crew-week availability 12–16 weeks ahead; 02 Certification & Apprentice Pairing — enforces MCS, F-Gas, and unvented cylinder ratios while ramping newly trained installers; 03 Grant & DNO Gate Sync — holds installation slots automatically until BUS voucher issuance and DNO electrical sign-off clear. Data class: scenario.
-- **Motion suggestion**: Product status bar (`ledger-anchor`) morphs into Slide 06 Bristol South Capacity Ledger header strip.
+- **Composition**: Dark cast-iron pivot (`#14181D`) adopting recalled study `C022` (`staggered-slanted-pair`) via `svg_slide.py`: top-left slanted panel displays `problem_installer_yard.jpg` beside the "Status Quo: Day-of dispatch" note; bottom-right slanted panel displays `solution_site_survey.jpg` beside the burnished-copper "Heatline: 16-week capacity OS" thesis and two crisp paired contrast metrics.
+- **Title**: Dispatch tools book Tuesday's van; Heatline plans the next 16 weeks of crews, certifications, and parts
+- **Core message**: Residential heat pumps are multi-day, grant-gated, certification-constrained projects—not two-hour emergency boiler swaps.
+- **Content**: Left beat (Status quo): Generic FSM tools optimize single-day ticket routing while spreadsheets fail to track MCS/F-Gas certs, apprentice supervision ratios, and 6-week grant windows. Right beat (Heatline reframe): Continuous 16-week capacity planning pairing certified leads with reskilling technicians, synchronized to site surveys, hardware deliveries, and subsidy milestones. Data class: scenario (product horizon & positioning framing).
+- **Motion suggestion**: `solution_site_survey.jpg` sits in bottom-right panel here and Morphs smoothly into the large left-hand focal square on P07.
 
-#### Slide 06 - Product Evidence: Bristol South Capacity Ledger
+#### Slide 07 - Product Architecture: Three Synchronized Planning Loops
 
-- **Audience move**: Prove Heatline is concrete, buildable operations software — let the investor inspect an exact depot capacity schedule rather than a marketing diagram.
-- **Relationships**: Four field crews plotted across Weeks 14–21 with survey, DNO, BUS voucher, and commissioning dependencies (`order`, `membership`).
+- **Audience move**: Show concretely how Heatline works in the field so investors understand why it is an operational system of record rather than a prettier calendar.
+- **Relationships**: Three connected capability loops (`Survey & Cert Intake` → `Crew & Apprentice Pairing` → `Grant & Depot Stock Sync`) anchored to field installation (`order` + `link`).
 - **Rhythm**: dense
-- **Composition**: Full-width bespoke native architectural product artifact — the **Bristol South Capacity Ledger (Weeks 14–21, Illustrative Product View)** — composed on warm paper with a deep Prussian dark header ribbon, crisp monospaced week columns (`W14`–`W21`), four named crew rows with Lead/Trainee certification badges (`MCS`, `F-Gas`, `G3`), solid color-coded job phase bars, an Ember Orange Week-17 DNO bottleneck conflict alert auto-resolved into an Alpine Green recovered installation slot (+2 installs unlocked), and a right-aligned live depot telemetry summary (`84% → 94% utilization`).
-- **Title**: Inside the Bristol South Capacity Ledger: balancing lead engineers, trainees, and DNO gates
-- **Core message**: One live depot ledger surfaces electrical-grid conflicts three weeks early, pairs apprentices under certified leads, and unlocks two additional installs per depot per month.
-- **Content**: Illustrative Product View — Bristol South Depot (4 crews, 11 staff, Weeks 14–21). Crew A (Lead MCS + 1 Trainee): 12 kW ASHP Retrofits — W14 Survey, W15–W16 DNO Hold, W17–W18 Install. Crew B (Lead MCS + F-Gas): W17 DNO grid delay flagged in Ember Orange; Heatline auto-swaps ready BUS-cleared job from backlog, eliminating 3 idle crew-days. Crew C (2 Reskilling Plumbers + Lead Sign-off): Paired commissioning sequence under supervision rule. Crew D (Hydronics + Electrical): Buffer & commissioning flex. Depot KPIs (Illustrative): 94% scheduled crew utilization (+10 pts vs spreadsheet baseline), 0 uncertified pairings, +2 installs recovered in W17–W18. Data class: scenario.
-- **Motion suggestion**: Incoming Morph on `ledger-anchor` from Slide 05.
+- **Composition**: Light plaster spread adopting recalled study `C018` (`grouped-evidence`) via `svg_slide.py`: left square frames `solution_site_survey.jpg` unclipped (copper manifold & engineer); top-right shoulder hosts 4 crisp slate/copper capability tiles (`Illustrative`); lower-right column stacks the 3 numbered system loops with `tabler-outline` icons and concise operational mechanics.
+- **Title**: One capacity engine links site surveys, crew certifications, apprentice pairing, and grant milestones
+- **Core message**: Every booked installation automatically checks lead certification, reskilling supervision ratio, stock allocation, and subsidy voucher expiry before locking the slot.
+- **Content**: Four illustrative operational targets: 16-wk rolling capacity horizon, 1:1 lead-to-reskiller pairing rule, <15 min survey-to-slot booking, 100% MCS/BUS milestone validation (Illustrative). Three engine loops: (1) Heat-loss & compliance intake validates MCS/F-Gas requirements and emitter upgrades; (2) Multi-week crew & reskilling solver pairs scarce certified leads with reskilling gas engineers (addressing EC's ≥50% reskilling need); (3) Grant & warehouse sync locks BUS voucher deadlines and heat-pump unit reservations before dispatch. Data class: scenario (product targets); Fact IDs: F020 (reskilling need).
+- **Motion suggestion**: `solution_site_survey.jpg` Morph-arrives from P06 into the left anchor; top metric tiles and 3 engine loops step in cleanly.
 
-#### Slide 07 - Traction: UK Pilot Cohort Evidence
+#### Slide 08 - Product Evidence: Bristol South Live Capacity & Reskilling Ledger
 
-- **Audience move**: Establish credible seed-stage commercial momentum while rigorously separating contracted revenue from signed onboarding and early DACH pipeline.
-- **Relationships**: Four-quarter pilot ARR ramp (`order`) paired with explicit achieved vs onboarding vs pipeline breakdown (`contrast`).
+- **Audience move**: Provide unmistakable proof of product craft and domain depth via a crisp, laptop-legible operational interface artifact rather than vague feature bullets.
+- **Relationships**: Five Bristol South crews mapped across three weekly operating columns (`Weeks 14–16`) with utilization bars and active operational constraints (`membership` + `order`).
 - **Rhythm**: dense
-- **Composition**: 58/42 architectural data split. Left holds the native Excel column chart (`p07-traction-arr-chart`) tracking quarterly Contracted Live ARR from Q1 to Q4 (Illustrative, unbroken zero baseline, explicit definition on chart); right holds a clean hairline-divided cohort scorecard separating **Achieved / Contracted** (Alpine Green markers) from **Onboarding & Pipeline** (neutral slate markers) with exact definitions and measurement period.
-- **Title**: Early UK pilot firms validate paid retention and measurable crew-utilization lift
-- **Core message**: Fourteen paying UK installer firms reached €168k Contracted Live ARR in four quarters (Illustrative) with 114% net crew expansion and zero paid logo churn to date.
-- **Content**: Illustrative Seed Pilot Metrics (trailing 4 quarters, UK cohort; ARR defined as annualized monthly subscription value of live billed accounts). Quarterly Live ARR: Q1 €18k (2 firms), Q2 €46k (4 firms), Q3 €94k (8 firms), Q4 €168k (14 firms). Achieved / Contracted (Illustrative): 14 paying UK firms · 118 active field crews (avg 8.4 crews/firm) · €12.0k blended ACV · 114% net crew expansion · 4 weeks median onboarding · 0 paid churn in cohort. Signed Onboarding & Pipeline — excluded from ARR (Illustrative): +€24k signed onboarding (2 UK firms going live next month) · 9 DACH installer LOIs (unpaid discovery pipeline). Data class: scenario.
-- **Native-ready**: p07-traction-arr-chart=yes
+- **Composition**: Full-width bespoke native SVG product screen on `#F5F6F7` framed inside a razor-sharp slate-charcoal architectural console header (`Bristol South Depot · W14–W16 Capacity Ledger · ILLUSTRATIVE`): left crew roster column lists 5 real-style pairs (Lead MCS + Reskilling Tech), central 3-week grid renders crisp horizontal job blocks in Steel-Slate `#2B4257` (Confirmed Install), subtle neutral limestone `#ECEFF2` (Open Survey Slot), and tightly restrained Burnished Copper `#D45B27` strictly for two live constraints (1 MCS supervision bottleneck + 1 BUS voucher expiry warning); bottom rail summarizes depot utilization (`86% booked`, `+3.5 crew-days unlocked`, `Illustrative`).
+- **Title**: Bristol South live ledger turns multi-week crew and certification constraints into bookable slots
+- **Core message**: Operations managers see crew utilization, apprentice pairing rules, and grant deadlines on one screen—recovering idle hours before slots slip.
+- **Content**: Illustrative Bristol South Depot dispatch view (Weeks 14–16): 5 crews (A. Patel MCS + T. Owen Reskill; M. Kowalski MCS + S. Reid App; D. Brooks MCS + L. Chen Reskill; R. Ahmed MCS Senior; J. Mercer Survey/Comm), booked multi-day ASHP installs (3–4 days each), open survey/commissioning windows, and two surfaced alerts (Crew 3 reskill ratio hold resolved by pairing swap; BS8 BUS voucher deadline in 9 days). Legend clearly separates Confirmed Install, Open Capacity, and Constraint Alert. Data class: scenario (entire Bristol South screen visibly marked Illustrative).
 
-### Part 3: Market Scale, Economics & Competitive Moat
+### Part 4: Traction, Economics & Reachable Market
 
-#### Slide 08 - Architectural Pivot: The 2030 Deployment Step-Change
+#### Slide 09 - Pilot Traction: Operational Lift and Honest Pipeline Separation
 
-- **Audience move**: Create a deliberate breathing pause that resets scale from one Bristol depot to Europe's continental 2030 deployment gap before entering market sizing and financials.
-- **Relationships**: Current 2025 EU volume and workforce contrasted against 2030 continental targets (`contrast`).
-- **Rhythm**: breathing
-- **Composition**: Adopted recalled study `studio:145` (`aligned-slanted-panels`) via `s.study("studio:145")` binding `gtm_regional_crews.jpg` with `panorama=True` across six parallel architectural slanted panels on the right, framing dense European brick terraced roofs; left column pairs monumental `'Space Grotesk'` / `'IBM Plex Mono'` scaling ratios (`2.34M → 7.0M/yr` annual installs and `~117k → 500k–750k` workers) with clean Alpine/Ember semantic contrast and generous architectural whitespace.
-- **Title**: Scaling from 2.34M to 7M annual European installs requires a new operating layer
-- **Core message**: Europe must triple annual installations and quadruple its skilled workforce by 2030 — manual whiteboards cannot absorb a 3× throughput shift.
-- **Content**: Annual EU installations: 2.34M in 2025 (prelim., 13 Member States) vs 7.0M/yr needed by 2030 (EHPA, up from ~2M in 2021). European workforce: ~117,000 employed across the industry (~37% in manufacturing, leaving ~74,000 non-manufacturing/field) vs 500,000 minimum skilled FTE by 2030 (EHPA) and 750,000 additional installers estimated by the European Commission. Fact IDs: F020, F021, F022, F023, F024.
-
-#### Slide 09 - Market Opportunity: Bottom-Up Derivation
-
-- **Audience move**: Earn investor trust in market sizing by showing transparent bottom-up arithmetic anchored in published European workforce data and real list-price software comparables — never nested TAM circles.
-- **Relationships**: Published public inputs feeding step-by-step bottom-up SAM and SOM arithmetic (`order`, `parent`).
+- **Audience move**: Demonstrate tangible commercial pull while earning deep investor trust by strictly separating achieved pilot results from contracted rollout and open pipeline.
+- **Relationships**: 12-month completed install trajectory (`order`: achieved Q2–Q4 2025 actuals vs Q1 2026 contracted ramp) paired with commercial funnel states (`contrast`: Achieved / Contracted / Pipeline).
 - **Rhythm**: dense
-- **Composition**: Clean two-zone editorial finance spread. Top architectural summary band states the three exact bottom-up outputs (`€420M–€680M` European SAM · `€138M` UK+DACH Beachhead SOM · `1.7%` Year-2 capture needed for €2.4M ARR — all marked Illustrative); lower main field displays the native editable derivation ledger (`p09-tam-derivation`) explicitly tagging every row as **Published Input** vs **Illustrative Step**.
-- **Title**: Bottom-up sizing puts Europe's core installer software opportunity at €420M–€680M ARR
-- **Core message**: Grounded in EC/EHPA workforce targets and published trade-software list prices, just 1.7% penetration of our UK and DACH multi-crew beachhead delivers €2.4M ARR.
-- **Content**: Published inputs: EC 750k additional installers needed & EHPA >=500k skilled FTE by 2030; UK Nesta 3,000 engineers growing to 27,000 (2028) and 62,000 (2035); published SMB FSM price anchor — Jobber Core $49/mo (1 user), Connect $139/mo (1 user), Grow $199/mo (5 users), Plus $499/mo (5 users), +$29/mo additional user. Illustrative bottom-up arithmetic: ~42,000 target European scaling installer firms (6+ staff segment, derived from 500k–750k installer workforce at ~12–18 field staff/firm) × €10k–€16k illustrative annual capacity-OS ACV = €420M–€680M European SAM (€504M midpoint at €12k ACV); UK + DACH initial beachhead ~11,500 target firms × €12k ACV = €138M SOM; Year-2 target €2.4M ARR (185 firms) = 1.6%–1.7% of UK+DACH beachhead. Fact IDs: F020, F022, F027, F028, F033. Data class: scenario.
-- **Native-ready**: p09-tam-derivation=yes
+- **Composition**: Data-journalism 62/34 split on `#F5F6F7`: left carries a native Excel `line_chart` (`pilot-jobs-trend`, `thousands: true`, unbroken zero-based axis, 12 monthly data points showing achieved pilot monthly installs in Steel-Slate `#2B4257` transitioning cleanly to contracted depot onboarding in Burnished Copper `#D45B27` with dashed vertical milestone line & callout); right column holds a strict three-tier commercial ledger visually differentiating Achieved (solid slate bar), Contracted (mid-slate outline), and Pipeline (hairline dashed stone), all tagged `Illustrative`.
+- **Title**: Early pilot depots cut idle crew hours 28% and expanded monthly installs 2.4× in six months
+- **Core message**: Pilot deployments prove scheduling throughput lift before full commercial rollout, with clear separation between live usage, signed contracts, and pipeline.
+- **Content**: Illustrative pilot cohort metrics (Apr 2025–Mar 2026): Achieved (14 active UK pilot depots, 1,180 cumulative jobs scheduled, 185 jobs/mo in Dec 2025 up from 76 in Jun 2025, -28% idle crew hours, 0% pilot logo churn); Contracted (9 signed multi-depot rollouts going live Q1–Q2 2026, ramping to 260–310 jobs/mo); Pipeline (38 qualified 6+-crew UK/DACH depots in technical evaluation, not counted as revenue). Metric definitions stated inline on slide. Data class: scenario (all Heatline metrics visibly labelled Illustrative).
+- **Native-ready**: pilot-jobs-trend=yes
 
-#### Slide 10 - Business Model & Unit Economics
+#### Slide 10 - Business Model: Depot-Capacity Pricing Anchored to Published FSM Benchmarks
 
-- **Audience move**: Show how Heatline captures expanding crew value without penalizing firms for hiring apprentices, backed by transparent unit-economics arithmetic.
-- **Relationships**: Crew-tiered subscription plans benchmarked against per-seat pricing (`contrast`) alongside unit-economics driver arithmetic (`link`).
+- **Audience move**: Prove that Heatline's unit economics work at venture scale by pricing on depot crew capacity rather than low-ARPU single-van seats, transparently benchmarked against public Jobber prices.
+- **Relationships**: Three Heatline pricing tiers compared beside published Jobber list pricing (`contrast`) paired with bottom-up unit economics arithmetic (`link`).
 - **Rhythm**: dense
-- **Composition**: 56/44 Swiss financial spread. Left column carries the native editable pricing & benchmark table (`p10-pricing-tiers`) contrasting Heatline's three crew-banded tiers (Illustrative) with Jobber's published per-seat list prices; right column presents a crisp rule-separated **Unit Economics Ledger (Illustrative)** showing exact equations (`CAC Payback = €7,400 / (€1,000 × 82%) = 9.0 mo`, `LTV/CAC = 6.4×`) with every underlying assumption printed visibly below.
-- **Title**: Crew-tiered SaaS pricing aligns revenue with hiring — not punitive per-seat friction
-- **Core message**: Banded crew pricing encourages installers to add trainees and office coordinators freely while generating 82% gross margin and 9-month CAC payback (Illustrative).
-- **Content**: Heatline Crew Tiers (Illustrative): Regional (5–12 crews) €690/mo (€8,280/yr), unlimited office/trainee views; Multi-Depot (13–30 crews) €1,490/mo (€17,880/yr), DNO/grant automation + multi-depot balancing; Enterprise / Utility Partner (31+ crews) custom from €3,200/mo, ERP & OEM API integration. Published benchmark: Jobber Core $49/mo (1 user), Connect $139/mo (1 user), Grow $199/mo (5 users), Plus $499/mo (5 users), +$29/mo per additional user. Unit Economics (Illustrative, steady-state Year-1 target): €12,000 blended ACV (€1,000 MRR) · 82% software gross margin · €7,400 blended CAC · 9.0-month CAC payback · 92% annual gross retention · 6.4× LTV/CAC (conservative 4.8-yr capped lifetime). Fact IDs: F033. Data class: scenario.
-- **Native-ready**: p10-pricing-tiers=yes
+- **Composition**: Two-zone financial spread on `#F5F6F7`: left 63% holds a crisp native Excel `record_table` (`pricing-tiers-table`) contrasting Heatline's Depot Core / Growth / Multi-Depot tiers (`Illustrative`) against published Jobber plans (`$49 / $139 / $199 / $499/mo + $29/extra user`); right 33% presents a clean concrete-tinted vertical arithmetic ledger showing blended ACV (`€14,400/yr`), gross margin (`82%`), CAC (`€4,200`), and payback (`4.3 months`) with explicit formula lines (`Illustrative`).
+- **Title**: Per-depot capacity pricing captures 4× the value of generic per-seat dispatch tools
+- **Core message**: Charging per active installation crew and depot ties Heatline's expansion directly to each installer's hiring growth while keeping payback under five months.
+- **Content**: Published external price anchor: Jobber lists Core $49/mo (1 user), Connect $139/mo (1 user), Grow $199/mo (5 users), Plus $499/mo (5 users), +$29/mo per extra user (Fact IDs: F033). Heatline illustrative pricing: Depot Core €590/mo (up to 4 crews), Growth €1,190/mo (up to 10 crews + reskilling solver), Regional Multi-Depot €2,200/mo (unlimited depots + OEM/grant API). Illustrative unit economics: €14,400 blended ACV, 82% software gross margin, €4,200 blended CAC, 4.3-month payback, 124% target net dollar retention as crews scale. Sources: Jobber public pricing (benchmark); Heatline tiers & unit economics marked Illustrative. Data class: scenario (Heatline figures).
+- **Native-ready**: pricing-tiers-table=yes
 
-#### Slide 11 - Competition & Structural Fit
+#### Slide 11 - Market Opportunity: Bottom-Up European Derivation
 
-- **Audience move**: Win diligence credibility by treating incumbents honestly — state plainly where spreadsheets, SMB FSM, and enterprise suites win, and why multi-month heat-pump capacity creates a distinct wedge.
-- **Relationships**: Four category alternatives evaluated across six operational buying criteria (`contrast`).
+- **Audience move**: Satisfy diligence scrutiny immediately with transparent bottom-up multiplication from verified workforce counts—never top-down TAM bubbles.
+- **Relationships**: Three bottom-up market layers (`UK & DACH 6+-Crew Beachhead SOM` → `EU+UK Active Installer SAM` → `2030 EHPA Workforce Expansion TAM`) derived explicitly via arithmetic steps (`parent` + `order`).
 - **Rhythm**: dense
-- **Composition**: Full-width borderless native editable comparison matrix (`p11-competition-matrix`) structured with warm stone headers, subtle Alpine tint column highlight on Heatline, crisp typographic hierarchy, and a dedicated final row ("Where This Category Wins") that speaks with investor-grade candor, paired with one crisp bottom architectural takeaway line.
-- **Title**: General field-service tools optimize daily dispatch; heat pumps break over 12-week horizons
-- **Core message**: Per-seat dispatch tools excel at single-visit plumbing calls, but heat-pump installation is a multi-month capacity, certification, and grid-dependency problem.
-- **Content**: Four categories compared across six axes: 1) Spreadsheets & Whiteboards — free and infinitely flexible for <5-crew shops, but break on live DNO/grant dependencies and apprentice ratios; 2) SMB Per-Seat FSM (e.g., Jobber, published $49–$499/mo + $29/user) — wins on rapid invoicing and daily single-visit dispatch for reactive trades, but lacks multi-month crew-capacity balancing and certification pairing; 3) Enterprise Field Service Suites — wins for 200+ technician utility fleets with heavy ERP budgets, but carries 6–12 month IT deployments unsuitable for 6–40 crew regional installers; 4) Heatline (Illustrative) — purpose-built for 6–40 crew European heat-pump installers needing 12–16 week capacity ledgers, MCS/F-Gas pairing, and BUS/DNO gate synchronization, onboarding in 4 weeks. Fact IDs: F020, F026, F029, F033. Data class: scenario.
-- **Native-ready**: p11-competition-matrix=yes
+- **Composition**: Clean two-tier architectural spread on `#F5F6F7`: top row uses 3 solid-massing native Office chevron presets (`data-pptx-preset="chevron"` in progressive Slate → Deep Slate → Copper tones) walking step-by-step through the exact bottom-up equation (`Workforce Pool ÷ Avg Crew Size × Annual Capacity SaaS ACV`); bottom zone pairs a native Excel `horizontal_bar_chart` (`market-sizing-bars`, `thousands: true`, €M scale) on left with a transparent assumption-and-source box on right distinguishing cited public inputs from illustrative ACV assumptions.
+- **Title**: Bottom-up sizing reaches €1.4B European SAM today, expanding with 500,000 mandated workers
+- **Core message**: Even before 2030 workforce expansion, multi-crew European heating installers represent a deep vertical software market driven by binding decarbonization volume.
+- **Content**: Public market-sizing inputs: EU 2.34M installs in 2025 heading toward EHPA's 7M/yr 2030 target; ~117k current EU industry staff (~63% non-manufacturing) scaling to 500k minimum FTEs by 2030 and EC's +750k installer need; UK scaling from ~3k to 27k (2028) and 62k (2035); Jobber list pricing ($49–$499/mo + $29/seat) as floor benchmark (Fact IDs: F020, F021, F022, F023, F024, F027, F028, F033). Illustrative bottom-up arithmetic (explicitly marked Illustrative): Beachhead SOM €115M (8,000 UK & DACH 6+-crew firms × €14.4k ACV); Current EU+UK SAM €1.40B (~97,000 multi-van HVAC/heat-pump firms transitioning × €14.4k ACV); 2030 Expanded TAM €3.10B (500k+ FTEs / ~125k regional depots + OEM workflow modules). Sources: EC, EHPA, Nesta, Jobber; derived spend/ACV marked Illustrative. Data class: scenario (ACV & derived € totals).
+- **Native-ready**: market-sizing-bars=yes
 
-### Part 4: Execution, Team, Plan & The Ask
+#### Slide 12 - Competition: Honest Comparison Against Status Quo and Generic FSM
 
-#### Slide 12 - Go-to-Market: Regional Cluster Wedge
-
-- **Audience move**: Show how Heatline acquires installers repeatably by targeting dense regional retrofit clusters rather than scattering paid ads across fragmented Europe.
-- **Relationships**: Visual European residential cluster paired with UK → DACH expansion thesis and three repeatable acquisition channels (`link`, `order`).
+- **Audience move**: Neutralize investor skepticism ("why wouldn't Jobber or ServiceTitan just add a field?") by naming exactly where incumbents win and why Heatline's planning horizon is structurally different.
+- **Relationships**: Four category alternatives (`Spreadsheets & Whiteboards`, `Small-Trade Generic FSM`, `Enterprise Field Service`, `Heatline`) evaluated across five buyer-deciding axes (`contrast`).
 - **Rhythm**: dense
-- **Composition**: Adopted recalled study `B449` (`grouped-evidence`) via `s.study("B449")` placing `gtm_regional_crews.jpg` as a full-height left architectural portrait column (`454×720`, framing the repeating European brick terraced street grid), paired on the right with the 24-month UK → DACH geographic thesis above and three sharp rule-separated channel columns below (Direct Regional Outbound, Wholesaler & OEM Co-Sell, Training Academy Cohorts) carrying Illustrative CAC and conversion targets.
-- **Title**: Regional cluster expansion turns UK proof into a repeatable DACH rollout
-- **Core message**: Concentrating on 6–40 crew certified installers in high-density UK and German regions keeps blended CAC near €7.4k while wholesale partners multiply reach (Illustrative).
-- **Content**: Why UK first, DACH second: UK passed 250,000 MCS-certified installs in Feb 2026 (+34% in 2025, 43% BUS-funded); Germany drove Europe's 2025 rebound at +55% H1 with ~900 MW district heat pumps in planning. Three GTM channels (Illustrative targets): 01 Direct Regional Outbound — targeting 6–40 crew MCS/BDEW certified firms via capacity-audit workshops (~55% of Year-1 logos, €8.5k CAC); 02 Wholesaler & OEM Co-Sell — bundled onboarding with regional heat-pump distributors who lose hardware sales when installer yards back up (~30% of logos, €5.8k CAC); 03 Training Academy Cohorts — capturing growing firms hiring newly trained engineers (~15% of logos, €6.2k CAC). Fact IDs: F007, F030, F031, F034, F035. Data class: scenario.
+- **Composition**: Editorial comparison spread on `#F5F6F7`: main body features a clean, generously spaced native Excel `comparison_matrix` (`competition-matrix`, `highlight_column: 4`) comparing all four categories on Planning Horizon, Certification & Reskilling Rules, Subsidy/MCS Workflow, Deployment Speed, and Where Alternative Wins; bottom hairline moat strip articulates Heatline's structural defensibility (multi-month constraint graph + local European compliance data).
+- **Title**: Generic field-service tools optimize day-of dispatch; none schedule multi-month crew reskilling
+- **Core message**: Small-trade FSM wins solo boiler repair vans on price; enterprise FSM wins 200-tech utilities—neither is built for 6–50 crew European heat-pump depots scaling apprentices under grant deadlines.
+- **Content**: Category evidence: (1) Spreadsheets & magnetic boards — free & flexible, wins sub-3-crew shops, breaks past 5 crews and multi-day handoffs; (2) Small-trade FSM (e.g., Jobber at $49–$499/mo + $29/seat) — wins 1–5 van reactive dispatch, invoicing, and low upfront price, lacks multi-month reskilling & MCS/EPBD workflows (Fact IDs: F033); (3) Enterprise FSM — wins large utility fleets with custom IT budgets, slow 6–12 mo rollouts and unsuited to mid-sized regional installers; (4) Heatline — purpose-built 16-week crew/reskilling/grant capacity OS deploying in <14 days (`Illustrative`). Sources: Jobber public pricing; category positioning aligned to EC/EHPA/Nesta workforce findings (Fact IDs: F020, F029). Data class: scenario (Heatline deployment timing).
+- **Native-ready**: competition-matrix=yes
 
-#### Slide 13 - Team & Earned Operational Insight
+### Part 5: Go-To-Market, Team, Risks & Seed Ask
 
-- **Audience move**: Establish why these specific operators understand depot scheduling, grid compliance, and trade-software adoption — and disclose the key commercial hire this round funds.
-- **Relationships**: Three complementary founder domains plus explicit Seed hiring gap (`membership`, `link`).
-- **Rhythm**: breathing
-- **Composition**: Open Swiss-editorial three-column architectural roster on warm paper white — no decorative cards, anchored by bold top datum rules, monospaced domain tags, crisp leadership biographies with concrete earned insights (Illustrative), and a quiet full-width bottom bar listing two domain advisors and the explicit priority hire (`VP Sales DACH — Q2 Y1`).
-- **Title**: Founders combine European grid operations, field-service software, and MCS installation scale
-- **Core message**: The founding team has lived depot scheduling delays, BDEW/MCS compliance bottlenecks, and vertical B2B SaaS engineering — with DACH sales leadership as our first Seed hire (Illustrative).
-- **Content**: Illustrative Founding Team Profiles (all names, backgrounds, and bios are illustrative): 1) Clara Lindholm — Co-Founder & CEO: Former COO at a 35-crew UK residential heat-pump installer (Bristol); scaled MCS commissioning volume 3× and lived the spreadsheet breakdown between BUS vouchers and DNO approvals; 2) Lukas Brenner — Co-Founder & CTO: Former Staff Engineer at a European energy-flexibility & grid-dispatch platform (Munich); built constraint-based scheduling engines for distributed residential energy assets; 3) Hannah Meyer — Co-Founder & Head of Product: Former Product Lead at a DACH HVAC wholesale digital portal (Stuttgart); owned trade ordering workflows across 400+ heating contractors. Priority Seed Hire & Advisors (Illustrative): Open key hire — VP Sales DACH (Q2 Y1); Advisors — Former UK Distribution Network Operations lead & Former European Vertical SaaS CFO. Data class: scenario.
+#### Slide 13 - Go-To-Market: Repeatable Regional Land-and-Expand Across UK and DACH
 
-#### Slide 14 - 24-Month Financial Plan & Candid Risks
-
-- **Audience move**: Demonstrate driver-led financial discipline from pilot baseline to Series A readiness, while explicitly naming the two execution risks investors will test in diligence.
-- **Relationships**: Nine-quarter ARR ramp (`order`) tied to driver arithmetic and candid risk mitigations (`link`, `contrast`).
+- **Audience move**: Show a concrete, capital-efficient path from 14 UK pilot depots to 180 European paying accounts anchored in regions with verified subsidy and growth momentum.
+- **Relationships**: Three sequential regional and channel waves (`Phase 1: UK 6+-Crew Direct` → `Phase 2: OEM & Wholesaler Co-Sell` → `Phase 3: DACH Expansion`) anchored to European residential stock (`order`).
 - **Rhythm**: dense
-- **Composition**: 58/42 financial governance layout. Left column holds the native Excel column chart (`p14-financial-plan-chart`) plotting quarterly ARR from Q4 Y0 Actual (€0.17M, Alpine Green) across Q1 Y1–Q4 Y2 Projected (€0.28M → €2.40M, Prussian Blue-Slate — unmistakable visual distinction between Actual and Projected!); right column pairs a crisp **Driver Arithmetic** block (4 explicit inputs) above a candid **Key Risks & Mitigations** block (Ember Orange indicators).
-- **Title**: Reaching €2.4M ARR in 24 months rests on 185 active firms across UK and DACH
-- **Core message**: Achieving Series A scale requires adding ~21 net new firms per quarter at €13k blended ACV with disciplined €135k average monthly burn — while managing DACH localization and grant volatility (Illustrative).
-- **Content**: Illustrative 24-Month Plan (Actual vs Projected visually separated): Q4 Y0 Actual €0.17M (14 firms); Projected — Q1 Y1 €0.28M (23), Q2 Y1 €0.42M (35), Q3 Y1 €0.62M (51), Q4 Y1 €0.86M (70), Q1 Y2 €1.16M (93), Q2 Y2 €1.52M (120), Q3 Y2 €1.94M (152), Q4 Y2 €2.40M (185 firms, >=35% DACH mix). Key Drivers (Illustrative): Blended ACV €12.0k → €13.0k · Gross Margin 82% · Avg Monthly Net Burn €135k · 24-month runway on €3.5M Seed. Key Risks & Mitigations (Illustrative): 1) Regional Policy Shifts (e.g., UK BUS post-2027) — mitigate via multi-country DACH diversification anchored on EU 2040 EPBD law; 2) Field Onboarding Friction — mitigate via 4-week CSV/spreadsheet import templates and wholesaler co-onboarding. Data class: scenario.
-- **Native-ready**: p14-financial-plan-chart=yes
-- **Motion suggestion**: Series A milestone target strip (`ask-milestone-bar`) morphs into Slide 15 Seed Ask milestone band.
+- **Composition**: Adopted recalled study `C063` (`triple-slanted-panels`) rendered via `svg_slide.py` on `#F5F6F7`: three bold architectural slanted photography panels (`problem_installer_yard.jpg`, `solution_site_survey.jpg`, `gtm_regional_crews.jpg`) with calibrated dark bottom gradient scrims carry the 3 GTM motions, channel economics (`Illustrative`), and verified regional demand anchors (UK 250k MCS / +34% YoY; 81% hiring cohort; Germany H1 +55% & 900 MW district pipeline).
+- **Title**: Land 6+-crew UK depots first, then scale across DACH through OEM & wholesaler partners
+- **Core message**: Start where 81% of mid-sized UK firms are actively hiring under BUS grants, then ride manufacturer training academies and wholesalers into Germany's rebounding market.
+- **Content**: Panel 1 — UK Direct (Now–Q4 2026): Target 6+-staff MCS installers where 41% cite staffing limits and 81% are hiring; UK hit 250k MCS installs in Feb 2026 (+34% in 2025, 43% BUS-funded); Illustrative target: 65 depots, €3.8k CAC, 42% pilot-to-paid. Panel 2 — OEM & Wholesaler Channel (Q3 2026+): Bundle Heatline inside heat-pump manufacturer installer academies and merchant trade counters; Illustrative target: 45% of net-new ARR at €2.4k CAC. Panel 3 — DACH Expansion (2027): Ride Germany's H1 2025 +55% rebound, ~900 MW district-heating pipeline, and EPBD 2040 mandate across terraced and multi-family retrofits; Illustrative target: 180 total paying depots by Month 18. Fact IDs: F007, F014, F030, F031, F034, F035. Data class: scenario (target depot counts, CAC, conversion rates marked Illustrative).
 
-#### Slide 15 - The Ask & Diligence Closing
+#### Slide 14 - Team & Honest Diligence Risks
 
-- **Audience move**: Close on one unmistakable capital ask, exact use of funds, concrete Series A readiness milestones, and immediate data-room access.
-- **Relationships**: €3.5M Seed envelope allocated across three capital buckets driving three measurable 24-month milestones (`parent`, `order`).
+- **Audience move**: Prove founder-market fit through concrete operational credentials (no logo wall) while winning partner conviction by surfacing the exact three risks diligence will probe.
+- **Relationships**: Three founders with complementary domain authority (`membership`) paired with three explicit risk-and-mitigation pairs (`contrast`).
+- **Rhythm**: dense
+- **Composition**: Crisp two-tier editorial layout on `#F5F6F7`: upper 54% presents 3 cleanly proportioned founder columns with bold architectural monogram plates (`Space Grotesk` initials on `#2B4257` / `#1A1F25` / `#A63E14`), concrete operating credentials, and earned field insight (`Illustrative`); hairline horizontal divider separates lower 36% — a clean 3-column "Diligence Risks & Mitigations" ledger addressing Policy Swing Risk, SMB Trade Churn, and OEM Data Fragmentation.
+- **Title**: Built by field-dispatch engineers and hydronics operators—with eyes open on three core risks
+- **Core message**: Our founders have shipped multi-constraint routing software and managed UK/DACH heating fleets—and built Heatline to survive subsidy cycles and trade-software churn.
+- **Content**: Illustrative founding team: (1) Clara Lindholm, CEO — 8 yrs commercial ops at European HVAC manufacturer & regional installer network (220+ partner depots across UK/DE); (2) David Okafor, CTO — Staff optimization engineer (ex-logistics/field routing, built multi-constraint shift solvers for 18k technicians); (3) Tom Bennett, Head of Field Ops — Former operations director at a 35-engineer UK MCS heat-pump contractor (lived the Bristol scheduling bottleneck). Three candid risks & mitigations: (1) National subsidy volatility (as seen in 2024 EU -21% / US §25C sunset) → anchor in EU-wide EPBD 2040 law and diversify UK + DACH early; (2) Mid-market trade churn → embed into weekly grant/MCS compliance so switching breaks cash flow; (3) Wholesaler/OEM API fragmentation → CSV/EDI adapters first, native partner APIs by Tier 1 volume. Fact IDs: F002, F014, F018. Data class: scenario (founders & team credentials visibly marked Illustrative).
+
+#### Slide 15 - The Seed Ask: €2.5M to Reach 180 Paying European Depots
+
+- **Audience move**: Close with an unmistakable, diligence-ready investment ask connecting capital directly to 18-month Series A readiness milestones.
+- **Relationships**: €2.5M Seed round allocated across three functional buckets (`parent`) linked to three 18-month milestone gates (`order`).
 - **Rhythm**: anchor
-- **Composition**: Dark Prussian blue-black closing sleeve (`#0E1D2D`, echoing Slide 01) with monumental `'Space Grotesk'` **€3.5M Seed** hero datum at upper left, a clean native segmented horizontal **Use of Funds** architectural bar (52% Product & DNO/Grant Integrations · 30% UK & DACH Go-to-Market · 18% Implementation & G&A — zero decorative charts or pie clichés), three sharp hairline-divided 24-month Series A milestones, and a quiet bottom **Diligence Data Room** index strip with explicit illustrative round disclosure. (Recalled ending studies `B527`, `B485`, `C014`, `studio:205` rejected for aesthetic restraint: the closing ask page requires dark-sleeve Swiss stillness and instant scannability rather than a circular medallion or 8-photo wall.)
-- **Title**: Raising €3.5M Seed for 24 months of runway to scale UK leadership and enter DACH
-- **Core message**: €3.5M funds DNO/grant automation, UK category leadership, and DACH expansion to cross €2.4M ARR and 185+ active installer firms within 24 months (Illustrative).
-- **Content**: Illustrative Seed Round Terms: €3.5M Seed · 24 months runway · Targeting Q1 close. Use of Funds (Illustrative): 52% Product & Engineering (€1.82M — DNO/BDEW grid connectors, apprentice-ramp scheduler, wholesaler APIs); 30% UK & DACH Go-to-Market (€1.05M — VP Sales DACH, regional AE pod, distributor co-sell); 18% Customer Implementation & G&A (€0.63M — 4-week onboarding engineers & compliance). 24-Month Series A Milestones (Illustrative): 01 185+ active installer firms across UK & DACH · 02 €2.4M ARR (>=35% DACH mix, >=110% NRR) · 03 2+ national wholesale/OEM distribution agreements live. Data Room Ready: Source & Fact Methodology · UK Cohort Export (Illustrative) · DACH Pilot LOIs · Product Architecture Brief · founders@heatline.example (Illustrative contact). Data class: scenario.
-- **Motion suggestion**: Incoming Morph on `ask-milestone-bar` from Slide 14.
+- **Composition**: Dark anodized cast-iron closing spread (`#14181D`) echoing P01's industrial authority: left 46% displays monumental **`€2.5M`** (`Space Grotesk`, burnished copper `#E8723E` highlight, `18-month runway · Illustrative`) above a dark-themed native Excel `donut_chart` (`use-of-funds-donut`: 50% Engineering & Solver, 30% UK & DACH GTM, 20% Onboarding & Ops); right 48% stacks 3 crisp horizontal milestone rungs with burnished copper index numerals (`M06`, `M12`, `M18`) leading to Series A readiness (`€2.6M ARR`, `180 depots`, `DACH live`), finished with a clean contact & data-room footer strip.
+- **Title**: Raising €2.5M Seed to scale from 14 pilot depots to 180 paying European installers in 18 months
+- **Core message**: Every euro funds solver engineering and repeatable UK-to-DACH depot acquisition against concrete Series A proof points.
+- **Content**: Ask: €2.5M Seed round (18 months runway, Illustrative). Use of Funds: 50% (€1.25M) Core Scheduling Engine & OEM/Grant Integrations; 30% (€0.75M) UK Direct & DACH Partner GTM; 20% (€0.50M) Field Onboarding, MCS Compliance & Ops. 18-Month Milestones (Illustrative): Month 6 — 45 paying UK depots, €650k ARR, automated BUS/MCS filing live; Month 12 — 110 depots, €1.55M ARR, first 2 OEM academy channels live; Month 18 (Series A ready) — 180 paying depots across UK & DACH, €2.6M ARR, <5 mo CAC payback, >120% NDR. Contact: founders@heatline.example · Full diligence workbook & pilot audit available on request. Data class: scenario (all round, allocation, and milestone targets visibly marked Illustrative).
+- **Native-ready**: use-of-funds-donut=yes
 
 ## X. Speaker Notes Plan (Reference)
 
-- Author concise, natural founder-led English narration in `notes/total.md` covering all 15 slides (`# Slide 1` through `# Slide 15`, separated by `---`).
-- Voice: calm, analytical European climate-tech founder speaking directly to seed partners — conversational transitions bridging each slide, highlighting the honest 2024-vs-2025 nuance on P02, the Nesta 6+ staff distinction on P03, and the illustrative disclaimer on company slides without sounding defensive.
-- Never include raw internal Fact IDs (`F001`–`F036`) in speaker notes; cite human-readable source organizations (`IEA`, `European Commission`, `EHPA`, `Nesta`, `Ofgem`, `MCS`, `IRS`, `Jobber`).
+- **Tone**: Conversational, grounded European founder voice (`narrative` mode register) — zero hype adjectives, direct about 2024 market turbulence and Nesta's demand caveat, crisp bridges from slide to slide.
+- **Division of labor**: Slides carry the decisive claim, primary visual or native chart/table, and compact metric definitions; speaker notes carry the spoken narrative transition, field color (Bristol South depot vignette, UK vs DACH field dynamics), and expected investor Q&A framing.
+- **Length**: 75–120 words per slide in `notes/total.md` (`# Slide 1` through `# Slide 15`), matching natural 35–55 second partner-meeting delivery cadence (~10–12 min total).
 
 ## Forbidden
 
 - No AI-generated images (user)
-- No internal Fact ID strings such as F001–F036 on visible slides, tables, charts, or speaker notes (user)
+- No internal F0xx fact IDs on visible slides (user)
+- No navy-emerald-orange RGB color soup or warm parchment financial backgrounds (user)
+- No unlabelled Heatline company, traction, product, pricing, team, or financial metrics — mark all Heatline metrics Illustrative (user)

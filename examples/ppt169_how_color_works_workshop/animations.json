@@ -3,50 +3,139 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4,
-      "sound": null
+      "duration": 0.4
     },
     "animation": {
-      "effect": "none",
-      "duration": 0.48,
-      "stagger": 0.2,
-      "trigger": "after-previous"
+      "effect": "entrance_fade",
+      "duration": 0.45,
+      "trigger": "with-previous"
     }
   },
   "slides": {
     "01_cover": {
       "groups": {
-        "cover-kicker": {
+        "p01-prism-photo": {
+          "effect": "none"
+        },
+        "p01-kicker": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.1,
+          "duration": 0.4
         },
-        "cover-title": {
+        "p01-title-block": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.2
+          "delay": 0.25,
+          "duration": 0.55
         },
-        "spectrum-ribbon": {
+        "p01-act-index": {
           "effect": "entrance_wipe",
           "effect_options": {
             "direction": "right"
           },
-          "trigger": "with-previous",
           "order": 3,
-          "delay": 0.45,
+          "delay": 0.55,
           "duration": 0.55
-        },
-        "cover-program": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.65
         }
       }
     },
-    "02_roadmap_poll": {
+    "02_roadmap": {
+      "groups": {
+        "p02-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.4
+        },
+        "p02-act1": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.4
+        },
+        "p02-act2": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 3,
+          "delay": 0.38,
+          "duration": 0.4
+        },
+        "p02-act3": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "delay": 0.56,
+          "duration": 0.4
+        },
+        "p02-act4": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 5,
+          "delay": 0.74,
+          "duration": 0.4
+        },
+        "p02-outcomes": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "delay": 0.95,
+          "duration": 0.45
+        },
+        "p02-claim-legend": {
+          "effect": "entrance_fade",
+          "order": 7,
+          "delay": 1.2,
+          "duration": 0.45
+        }
+      }
+    },
+    "03_visible_spectrum": {
+      "groups": {
+        "p03-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.4
+        },
+        "p03-spectrometer": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.25,
+          "duration": 0.65
+        },
+        "p03-spectrum-ruler": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.55,
+          "duration": 0.45
+        },
+        "p03-physics-takeaways": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.8,
+          "duration": 0.45
+        },
+        "p03-simplification-note": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 1.05,
+          "duration": 0.45
+        }
+      }
+    },
+    "04_cone_photoreceptors": {
       "transition": {
         "effect": "morph",
         "effect_options": {
@@ -55,517 +144,489 @@
         "duration": 0.75
       },
       "morph": {
-        "from": "01_cover",
+        "from": "03_visible_spectrum",
         "pairs": {
-          "spectrum-ribbon": {
-            "from": "spectrum-ribbon",
-            "to": "spectrum-ribbon"
+          "spectrum-ruler": {
+            "from": "p03-spectrum-ruler",
+            "to": "p04-spectrum-ruler"
           }
         }
       },
       "groups": {
-        "page-header": {
+        "p04-spectrum-ruler": {
+          "effect": "none"
+        },
+        "p04-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.1,
+          "duration": 0.4
         },
-        "mod-01": {
+        "p04-eye-specimen": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.2
+          "delay": 0.3,
+          "duration": 0.5
         },
-        "mod-02": {
+        "p04-cone-peaks-chart": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 3,
-          "delay": 0.35
+          "delay": 0.55,
+          "duration": 0.5
         },
-        "mod-03": {
+        "p04-retina-stats": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 4,
-          "delay": 0.5
+          "delay": 0.8,
+          "duration": 0.45
         },
-        "mod-04": {
+        "p04-provenance": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 5,
-          "delay": 0.65
-        },
-        "roadmap-connectors": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 0.75
-        },
-        "learning-objective": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 7,
-          "delay": 0.95
-        },
-        "warmup-poll": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 8,
-          "delay": 1.15
+          "delay": 1.0,
+          "duration": 0.4
         }
       }
     },
-    "03_visible_spectrum": {
+    "05_additive_subtractive": {
+      "groups": {
+        "p05-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.4
+        },
+        "p05-additive-chamber": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "p05-subtractive-chamber": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.35,
+          "duration": 0.45
+        },
+        "p05-complement-bridge": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 4,
+          "delay": 0.6,
+          "duration": 0.45
+        },
+        "p05-mixing-matrix": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.85,
+          "duration": 0.5
+        }
+      }
+    },
+    "06_hsl_luminance": {
+      "groups": {
+        "p06-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.4
+        },
+        "p06-hsl-explainer": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "p06-formula-frame": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.45,
+          "duration": 0.45
+        },
+        "p06-luminance-formula": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.45,
+          "duration": 0.45
+        },
+        "p06-hsl50-luminance-chart": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.7,
+          "duration": 0.5
+        },
+        "p06-grayscale-strip": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 6,
+          "delay": 0.95,
+          "duration": 0.55
+        }
+      }
+    },
+    "07_simultaneous_contrast": {
       "transition": {
         "effect": "morph",
         "effect_options": {
           "morph_by": "object"
         },
-        "duration": 0.8
+        "duration": 0.75
       },
       "morph": {
-        "from": "02_roadmap_poll",
+        "from": "06_hsl_luminance",
         "pairs": {
-          "spectrum-ribbon": {
-            "from": "spectrum-ribbon",
-            "to": "spectrum-ribbon"
+          "luminance-reference": {
+            "from": "p06-grayscale-strip",
+            "to": "p07-luminance-ruler"
           }
         }
       },
       "groups": {
-        "page-header": {
+        "p07-luminance-ruler": {
+          "effect": "none"
+        },
+        "p07-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.1,
+          "duration": 0.4
         },
-        "spectrometer-plate": {
+        "p07-illusion-stage": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.15
+          "delay": 0.3,
+          "duration": 0.5
         },
-        "spectrum-ruler": {
+        "p07-reveal-btn": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 3,
-          "delay": 0.3
+          "delay": 0.65,
+          "duration": 0.4
         },
-        "cutoff-comparison": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.55
-        },
-        "claim-discipline": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.8
+        "p07-proof-bridge": {
+          "effects": [
+            {
+              "effect": "entrance_wipe",
+              "effect_options": {
+                "direction": "right"
+              },
+              "order": 1,
+              "duration": 0.6,
+              "trigger": "on-click",
+              "trigger_shape": "p07-reveal-btn"
+            }
+          ]
         }
       }
     },
-    "04_retinal_cones": {
+    "08_harmony_hokusai": {
       "groups": {
-        "page-header": {
+        "p08-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.0,
+          "duration": 0.4
         },
-        "eye-specimen": {
+        "p08-wheel-comparison": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.2
+          "delay": 0.2,
+          "duration": 0.5
         },
-        "photoreceptor-counts": {
+        "p08-history-notes": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45
-        },
-        "cone-chart-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.65
-        },
-        "cone-peaks-chart": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.7
-        },
-        "ml-overlap-insight": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 1.0
-        }
-      }
-    },
-    "05_rgb_cmyk_models": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0
-        },
-        "rgb-additive-chamber": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2
-        },
-        "cmyk-subtractive-chamber": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45
-        },
-        "complement-bridge": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.7
-        },
-        "color-models-table": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.95
-        }
-      }
-    },
-    "06_hsl_luminance_trap": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0
-        },
-        "hsl-chart-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2
-        },
-        "hsl-luminance-chart": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.25
-        },
-        "luminance-formula-card": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.55
-        },
-        "wcag-luminance-eq": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.55
-        },
-        "hsl-takeaways": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 0.85
-        }
-      }
-    },
-    "07_simultaneous_contrast": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0
-        },
-        "exp-a-luminance": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2
-        },
-        "exp-b-chromatic": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45
-        },
-        "studio-rule-banner": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.7
-        },
-        "contrast-proof-bridge": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "trigger": "on-click",
-          "order": 5,
-          "duration": 0.65
-        }
-      }
-    },
-    "08_hokusai_weight": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0
-        },
-        "hokusai-plate": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2
-        },
-        "hokusai-area-bar": {
-          "effect": "entrance_wipe",
-          "effect_options": {
-            "direction": "right"
-          },
-          "trigger": "with-previous",
           "order": 3,
           "delay": 0.45,
-          "duration": 0.6
+          "duration": 0.45
         },
-        "hokusai-swatch-ledger": {
+        "p08-hokusai-mount": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 4,
-          "delay": 0.75
+          "delay": 0.7,
+          "duration": 0.55
         },
-        "harmony-claim-discipline": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
+        "p08-role-scale": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 5,
-          "delay": 1.0
-        }
-      }
-    },
-    "09_studio_lab1_dashboard": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0
-        },
-        "lab1-task-strip": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2
-        },
-        "lab1-before-panel": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 3,
-          "delay": 0.45
-        },
-        "lab1-after-repair": {
-          "effect": "entrance_fade",
-          "trigger": "on-click",
-          "order": 4,
+          "delay": 1.0,
           "duration": 0.55
         }
       }
     },
-    "10_cvd_dual_coding": {
+    "09_lab1_palette_rescue": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "08_harmony_hokusai",
+        "pairs": {
+          "palette-role-scale": {
+            "from": "p08-role-scale",
+            "to": "p09-role-scale"
+          }
+        }
+      },
       "groups": {
-        "page-header": {
+        "p09-role-scale": {
+          "effect": "none"
+        },
+        "p09-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.1,
+          "duration": 0.4
         },
-        "cvd-headline-stats": {
+        "p09-broken-panel": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.2
+          "delay": 0.35,
+          "duration": 0.5
         },
-        "cvd-chart-header": {
+        "p09-reveal-btn": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 3,
-          "delay": 0.45
+          "delay": 0.6,
+          "duration": 0.4
         },
-        "cvd-prevalence-chart": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 4,
-          "delay": 0.5
-        },
-        "cvd-fail-sim": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 5,
-          "delay": 0.75
-        },
-        "cvd-pass-sim": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 1.0
+        "p09-repaired-panel": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "order": 1,
+              "duration": 0.5,
+              "trigger": "on-click",
+              "trigger_shape": "p09-reveal-btn"
+            }
+          ]
         }
       }
     },
-    "11_wcag_contrast": {
+    "10_cvd_prevalence": {
       "groups": {
-        "page-header": {
+        "p10-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.0,
+          "duration": 0.4
         },
-        "wcag-formula-plate": {
+        "p10-epidemiology-strip": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.2
+          "delay": 0.2,
+          "duration": 0.45
         },
-        "wcag-contrast-eq": {
+        "p10-cvd-prevalence-chart": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 3,
-          "delay": 0.2
+          "delay": 0.45,
+          "duration": 0.5
         },
-        "wcag-live-specimens": {
+        "p10-cvd-simulation": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 4,
-          "delay": 0.5
+          "delay": 0.7,
+          "duration": 0.45
         },
-        "wcag-table-header": {
+        "p10-redundant-fix": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 5,
-          "delay": 0.75
-        },
-        "wcag-thresholds-table": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 6,
-          "delay": 0.75
+          "delay": 0.95,
+          "duration": 0.45
         }
       }
     },
-    "12_studio_lab2_billing": {
+    "11_wcag_reference_card": {
       "groups": {
-        "page-header": {
+        "p11-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.0,
+          "duration": 0.4
         },
-        "lab2-before-panel": {
+        "p11-formula-card": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.25
+          "delay": 0.2,
+          "duration": 0.45
         },
-        "lab2-after-repair": {
+        "p11-contrast-formula": {
           "effect": "entrance_fade",
-          "trigger": "on-click",
           "order": 3,
+          "delay": 0.2,
+          "duration": 0.45
+        },
+        "p11-threshold-badge": {
+          "effect": "entrance_fade",
+          "order": 4,
+          "delay": 0.45,
+          "duration": 0.45
+        },
+        "p11-wcag-table": {
+          "effect": "entrance_fade",
+          "order": 5,
+          "delay": 0.7,
+          "duration": 0.5
+        },
+        "p11-accent-rule": {
+          "effect": "entrance_fade",
+          "order": 6,
+          "delay": 0.95,
+          "duration": 0.45
+        }
+      }
+    },
+    "12_lab2_ui_audit": {
+      "transition": {
+        "effect": "morph",
+        "effect_options": {
+          "morph_by": "object"
+        },
+        "duration": 0.75
+      },
+      "morph": {
+        "from": "11_wcag_reference_card",
+        "pairs": {
+          "wcag-threshold-ruler": {
+            "from": "p11-threshold-badge",
+            "to": "p12-threshold-badge"
+          }
+        }
+      },
+      "groups": {
+        "p12-threshold-badge": {
+          "effect": "none"
+        },
+        "p12-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.1,
+          "duration": 0.4
+        },
+        "p12-broken-card": {
+          "effect": "entrance_fade",
+          "order": 2,
+          "delay": 0.35,
+          "duration": 0.5
+        },
+        "p12-reveal-btn": {
+          "effect": "entrance_fade",
+          "order": 3,
+          "delay": 0.6,
+          "duration": 0.4
+        },
+        "p12-repaired-card": {
+          "effects": [
+            {
+              "effect": "entrance_fade",
+              "order": 1,
+              "duration": 0.5,
+              "trigger": "on-click",
+              "trigger_shape": "p12-reveal-btn"
+            }
+          ]
+        }
+      }
+    },
+    "13_rainbow_vs_scientific": {
+      "groups": {
+        "p13-title": {
+          "effect": "entrance_fade",
+          "order": 1,
+          "delay": 0.0,
+          "duration": 0.4
+        },
+        "p13-rainbow-bench": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
+          "order": 2,
+          "delay": 0.25,
           "duration": 0.55
-        }
-      }
-    },
-    "13_production_rules": {
-      "groups": {
-        "page-header": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 1,
-          "delay": 0.0
         },
-        "spatial-60-30-10": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
-          "order": 2,
-          "delay": 0.2
-        },
-        "scientific-ramps": {
-          "effect": "entrance_fade",
-          "trigger": "with-previous",
+        "p13-scientific-bench": {
+          "effect": "entrance_wipe",
+          "effect_options": {
+            "direction": "right"
+          },
           "order": 3,
-          "delay": 0.45
+          "delay": 0.55,
+          "duration": 0.55
         },
-        "preship-checks": {
+        "p13-scale-taxonomy": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 4,
-          "delay": 0.75
+          "delay": 0.9,
+          "duration": 0.45
         }
       }
     },
     "14_closing_toolkit": {
       "groups": {
-        "page-header": {
+        "p14-title": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 1,
-          "delay": 0.0
+          "delay": 0.0,
+          "duration": 0.4
         },
-        "three-daily-habits": {
+        "p14-medallion-specimen": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 2,
-          "delay": 0.2
+          "delay": 0.2,
+          "duration": 0.5
         },
-        "studio-deck-plate": {
+        "p14-workshop-recap": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 3,
-          "delay": 0.45
+          "delay": 0.4,
+          "duration": 0.45
         },
-        "tool-webaim": {
+        "p14-tool-webaim": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 4,
-          "delay": 0.65
+          "delay": 0.55,
+          "duration": 0.4
         },
-        "tool-wcag22": {
+        "p14-tool-wcag": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 5,
-          "delay": 0.75
+          "delay": 0.65,
+          "duration": 0.4
         },
-        "tool-coblis": {
+        "p14-tool-coblis": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 6,
-          "delay": 0.85
+          "delay": 0.75,
+          "duration": 0.4
         },
-        "tool-colorbrewer": {
+        "p14-tool-colorbrewer": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 7,
-          "delay": 0.95
+          "delay": 0.85,
+          "duration": 0.4
         },
-        "tool-adobe-color": {
+        "p14-tool-adobe": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 8,
-          "delay": 1.05
+          "delay": 0.95,
+          "duration": 0.4
         },
-        "tool-ucl-cvrl": {
+        "p14-tool-cvrl": {
           "effect": "entrance_fade",
-          "trigger": "with-previous",
           "order": 9,
-          "delay": 1.15
+          "delay": 1.05,
+          "duration": 0.4
         }
       }
     }

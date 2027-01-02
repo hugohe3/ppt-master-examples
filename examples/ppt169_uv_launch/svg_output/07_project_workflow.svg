@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+  <defs>
+    <linearGradient id="p07-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0A1C"/>
+      <stop offset="100%" stop-color="#150E29"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Native background promotion -->
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="url(#p07-bg-grad)"/>
+  <line id="dec-top-rule" data-pptx-role="decoration" x1="64" y1="142" x2="1216" y2="142" stroke="#2E2448" stroke-width="1"/>
+  <line id="dec-bot-rule" data-pptx-role="decoration" x1="64" y1="648" x2="1216" y2="648" stroke="#2E2448" stroke-width="1"/>
+
+  <!-- Page Header -->
+  <g id="p07-header" data-pptx-bounds="64 34 1152 102">
+    <text x="64" y="54" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="700" fill="#A78BFA">ACT 02 · MODERN PROJECT WORKFLOW  ·  ZERO-DRIFT LOOP</text>
+    <text x="64" y="96" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="34" font-weight="700" fill="#F8FAFC">现代项目工作流：从 uv init 到 uv run 的零漂移闭环</text>
+    <text x="64" y="128" font-size="18" fill="#CBD5E1">每次 uv run 自动验证锁文件与虚拟环境同步状态，彻底告别手动激活与环境漂移</text>
+  </g>
+
+  <!-- Left: Hero Terminal Window (Deterministic Morph Source -> P08 hero-terminal) -->
+  <g id="hero-terminal" data-pptx-bounds="64 158 616 472">
+    <rect x="64" y="158" width="616" height="472" rx="12" fill="#130D24" stroke="#6D28D9" stroke-width="1.6"/>
+    <rect x="64" y="158" width="616" height="38" rx="12" fill="#1D1438"/>
+    <rect x="64" y="182" width="616" height="14" fill="#1D1438"/>
+    <line x1="64" y1="196" x2="680" y2="196" stroke="#2E2448" stroke-width="1"/>
+    <circle cx="88" cy="177" r="5" fill="#94A3B8"/>
+    <circle cx="106" cy="177" r="5" fill="#6D28D9"/>
+    <circle cx="124" cy="177" r="5" fill="#F59E0B"/>
+    <text x="372" y="182" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#A1A1AA">zsh — ~/hello-world (uv 0.12.10)</text>
+
+    <!-- Authentic CLI lines from uv.md & Working_on_projects_uv.md -->
+    <text x="88" y="228" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#A78BFA"># 0.12.0+ 默认生成 uv_build 与 src/ 标准包布局</text>
+    <text x="88" y="256" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#F8FAFC">
+      <tspan x="88" dy="0"><tspan fill="#F59E0B" font-weight="700">$ </tspan>uv init hello-world &amp;&amp; cd hello-world</tspan>
+      <tspan x="88" dy="28"><tspan fill="#F59E0B" font-weight="700">$ </tspan>uv add ruff</tspan>
+    </text>
+    <text x="106" y="314" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#CBD5E1">
+      <tspan x="106" dy="0">Creating virtual environment at: .venv</tspan>
+      <tspan x="106" dy="25">Resolved 2 packages in <tspan fill="#A78BFA" font-weight="700">170ms</tspan></tspan>
+      <tspan x="106" dy="25">Installed 2 packages in <tspan fill="#F59E0B" font-weight="700">1ms</tspan></tspan>
+    </text>
+
+    <text x="88" y="400" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#F8FAFC">
+      <tspan x="88" dy="0"><tspan fill="#F59E0B" font-weight="700">$ </tspan>uv lock   <tspan fill="#94A3B8"># Resolved in </tspan><tspan fill="#F59E0B" font-weight="700">0.33ms</tspan></tspan>
+      <tspan x="88" dy="28"><tspan fill="#F59E0B" font-weight="700">$ </tspan>uv sync   <tspan fill="#94A3B8"># Checked in </tspan><tspan fill="#F59E0B" font-weight="700">0.02ms</tspan></tspan>
+      <tspan x="88" dy="28"><tspan fill="#F59E0B" font-weight="700">$ </tspan>uv run ruff check</tspan>
+    </text>
+    <text x="106" y="484" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="700" fill="#A78BFA">All checks passed!</text>
+
+    <text x="88" y="520" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#F8FAFC">
+      <tspan x="88" dy="0"><tspan fill="#F59E0B" font-weight="700">$ </tspan>uv build</tspan>
+    </text>
+    <text x="106" y="548" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#CBD5E1">
+      <tspan x="106" dy="0">dist/hello_world-0.1.0-py3-none-any.whl</tspan>
+      <tspan x="106" dy="24">dist/hello_world-0.1.0.tar.gz</tspan>
+    </text>
+
+    <line x1="64" y1="590" x2="680" y2="590" stroke="#2E2448" stroke-width="1"/>
+    <text x="88" y="617" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#A1A1AA">免手动激活 .venv · 支持 uv version --output-format json</text>
+  </g>
+
+  <!-- Right: Project Anatomy Tree & Zero-Drift Invariant -->
+  <g id="p07-anatomy" data-pptx-bounds="708 158 508 472">
+    <text x="708" y="182" font-size="19" font-weight="700" fill="#F8FAFC">标准项目骨架剖析（uv init 自动生成）</text>
+    <line x1="708" y1="196" x2="1216" y2="196" stroke="#6D28D9" stroke-width="1.5"/>
+
+    <!-- File 1: pyproject.toml -->
+    <text x="708" y="232" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#F59E0B">pyproject.toml</text>
+    <text x="708" y="258" font-size="17" fill="#CBD5E1">PEP 621 元数据、uv_build 后端与宽泛依赖范围</text>
+    <line x1="708" y1="274" x2="1216" y2="274" stroke="#2E2448" stroke-width="1"/>
+
+    <!-- File 2: .python-version -->
+    <text x="708" y="306" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#A78BFA">.python-version</text>
+    <text x="708" y="332" font-size="17" fill="#CBD5E1">声明默认 Python 解释器版本，建环境时自动匹配</text>
+    <line x1="708" y1="348" x2="1216" y2="348" stroke="#2E2448" stroke-width="1"/>
+
+    <!-- File 3: uv.lock -->
+    <text x="708" y="380" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#F59E0B">uv.lock</text>
+    <text x="708" y="406" font-size="17" fill="#CBD5E1">跨平台可读 TOML 精确锁文件，提交 Git 保证复现</text>
+    <line x1="708" y1="422" x2="1216" y2="422" stroke="#2E2448" stroke-width="1"/>
+
+    <!-- File 4: .venv/ & src/ -->
+    <text x="708" y="454" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="17" font-weight="700" fill="#A78BFA">.venv/  &amp;  src/hello_world/</text>
+    <text x="708" y="480" font-size="17" fill="#CBD5E1">自动隔离环境与可导入包源码（旧布局用 --no-package）</text>
+
+    <!-- Solid-Spine Invariant Callout -->
+    <rect x="708" y="508" width="508" height="122" rx="10" fill="#1A1130" stroke="#4C1D95" stroke-width="1.2"/>
+    <rect x="708" y="508" width="6" height="122" rx="3" fill="#F59E0B"/>
+    <use data-icon="phosphor-duotone/shield-check" x="732" y="526" width="28" height="28" fill="#F59E0B"/>
+    <text x="772" y="546" font-size="18" font-weight="700" fill="#F8FAFC">uv run 零漂移保证机制</text>
+    <text x="732" y="578" font-size="17" fill="#CBD5E1">
+      <tspan x="732" dy="0">每次执行前自动校验 pyproject.toml → uv.lock → .venv</tspan>
+      <tspan x="732" dy="26">三者同步，成员拉取代码后零配置一键运行。</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p07-footer" data-pptx-bounds="64 660 1152 34" font-size="14">
+    <a href="https://docs.astral.sh/uv/guides/projects/">
+      <g>
+        <text x="64" y="682" fill="#A1A1AA">来源：docs.astral.sh/uv/guides/projects/ &amp; docs.astral.sh/uv/ →</text>
+      </g>
+    </a>
+    <text id="p07-page-num" data-pptx-role="page-number" x="1216" y="682" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" fill="#94A3B8">07 / 12</text>
+  </g>
+</svg>

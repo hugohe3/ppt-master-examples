@@ -1,78 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
-  <rect id="page-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#070E1A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+  <defs>
+    <radialGradient id="map-glow" cx="76%" cy="46%" r="32%">
+      <stop offset="0%" stop-color="#F5B73B" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#3B82F6" stop-opacity="0.06"/>
+      <stop offset="85%" stop-color="#091426" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#091426" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
 
-  <!-- Header -->
-  <g id="s07-header" data-pptx-bounds="64 28 1152 84" font-weight="bold">
-    <text x="64" y="48" font-family="IBM Plex Mono, Noto Sans SC" font-size="14" fill="#38BDF8" letter-spacing="1.8">ACT 01 · 空间服务版图与分层架构</text>
-    <text x="64" y="92" font-family="Space Grotesk, Noto Sans SC" font-size="31" fill="#F8FAFC">一张星座、双层服务：全球普惠之上叠加中国及周边增强</text>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#091426"/>
+
+  <g id="map-header" data-pptx-bounds="64 32 1152 88">
+    <text x="64" y="54" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#9EB3CC" letter-spacing="1.4">ACT 01 · DUAL-TIER COVERAGE · GLOBAL &amp; ASIA-PACIFIC</text>
+    <text x="64" y="102" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="bold" fill="#F1F5FA">一张星座、双层服务：全球普惠与区域增强</text>
+    <line x1="64" y1="118" x2="1216" y2="118" stroke="#264063" stroke-width="1"/>
   </g>
 
-  <!-- World Cartographic Map + Exact Robinson-Projected Overlays -->
-  <g id="s07-world-map" data-pptx-bounds="60 126 1160 430">
-    <image href="../images/world_beidou_dark.png" x="60" y="126" width="1160" height="430" preserveAspectRatio="xMidYMid meet"/>
-
-    <!-- Exact Robinson-projected Regional Service Zone: E75-135, N10-55 (F017) -->
-    <polygon points="814.7,196.6 884.5,196.6 954.4,196.6 998.2,266.3 1014.8,337.4 931.5,337.4 848.2,337.4 839.0,266.3"
-             fill="#F59E0B" fill-opacity="0.18" stroke="#FBBF24" stroke-width="2" stroke-dasharray="6,4"/>
-
-    <!-- Subtle coverage arcs from 3 GEO equatorial sub-satellite positions into Asia-Pacific -->
-    <path d="M 863.1 368.9 Q 842 294 884.5 236" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="4,3"/>
-    <path d="M 948.2 368.9 Q 942 298 924 238" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="4,3"/>
-    <path d="M 1030.5 368.9 Q 1004 294 964 238" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="4,3"/>
-
-    <!-- 3 GEO Equatorial Pins: 80E, 110.5E, 140E (F009) -->
-    <polygon points="863.1,361.9 870.1,368.9 863.1,375.9 856.1,368.9" fill="#FBBF24" stroke="#070E1A" stroke-width="1.2"/>
-    <polygon points="948.2,361.9 955.2,368.9 948.2,375.9 941.2,368.9" fill="#FBBF24" stroke="#070E1A" stroke-width="1.2"/>
-    <polygon points="1030.5,361.9 1037.5,368.9 1030.5,375.9 1023.5,368.9" fill="#FBBF24" stroke="#070E1A" stroke-width="1.2"/>
-
-    <text x="863" y="398" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#FDE68A" text-anchor="middle">80°E</text>
-    <text x="948" y="398" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#FDE68A" text-anchor="middle">110.5°E</text>
-    <text x="1038" y="398" font-family="IBM Plex Mono, Noto Sans SC" font-size="15" font-weight="bold" fill="#FDE68A" text-anchor="middle">140°E</text>
-    <text x="948" y="424" font-size="16" fill="#FBBF24" text-anchor="middle">3 颗 GEO 赤道定点位置</text>
-
-    <!-- Xichang & Beijing reference pins -->
-    <circle cx="914.5" cy="279.8" r="4.5" fill="#38BDF8" stroke="#070E1A" stroke-width="1.2"/>
-    <circle cx="939.4" cy="243.0" r="4.5" fill="#F8FAFC" stroke="#070E1A" stroke-width="1.2"/>
-    <line x1="939.4" y1="243.0" x2="1034" y2="208" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="1040" y="213" font-size="16" font-weight="bold" fill="#F8FAFC">北京 · 开通仪式</text>
-    <line x1="914.5" y1="279.8" x2="1034" y2="279.8" stroke="#38BDF8" stroke-width="1"/>
-    <text x="1040" y="285" font-size="16" font-weight="bold" fill="#BAE6FD">西昌 · 发射母港</text>
-
-    <!-- Regional Service Zone Callout (leader touches box/text edge cleanly) -->
-    <line x1="744" y1="224" x2="824" y2="224" stroke="#FBBF24" stroke-width="1.4"/>
-    <circle cx="824" cy="224" r="3" fill="#FBBF24"/>
-    <rect x="460" y="180" width="286" height="88" fill="#0B192C" fill-opacity="0.90" stroke="#F59E0B" stroke-width="1.2" rx="4"/>
-    <text x="476" y="212" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#FBBF24">中国及周边增强服务区</text>
-    <text x="476" y="244" font-family="IBM Plex Mono, Noto Sans SC" font-size="16" fill="#E2E8F0">东经 75°–135° · 北纬 10°–55°</text>
-
-    <!-- Global Coverage Label over Western Ocean -->
-    <rect x="86" y="394" width="366" height="92" fill="#0B192C" fill-opacity="0.88" stroke="#38BDF8" stroke-width="1.2" rx="4"/>
-    <text x="104" y="428" font-family="Space Grotesk, Noto Sans SC" font-size="18" font-weight="bold" fill="#38BDF8">全球覆盖 · 24 MEO + 星间链路</text>
-    <text x="104" y="460" font-size="17" fill="#CBD5E1">全天候免费提供无源定位、导航与授时</text>
+  <g id="world-basemap" data-pptx-bounds="80 130 1120 415">
+    <rect x="80" y="130" width="1120" height="415" fill="url(#map-glow)"/>
+    <image href="../images/world_beidou_dark.png" x="80" y="130" width="1120" height="415" preserveAspectRatio="xMidYMid meet"/>
+    <path d="M 140 310 Q 380 218 640 310 T 1140 310" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-dasharray="6 6" stroke-opacity="0.65"/>
+    <path d="M 140 398 Q 380 482 640 398 T 1140 398" fill="none" stroke="#3B82F6" stroke-width="1.8" stroke-dasharray="6 6" stroke-opacity="0.55"/>
+    <text x="116" y="166" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#3B82F6">GLOBAL LAYER · 24 MEO + ISL</text>
   </g>
 
-  <!-- Bottom Two-Tier Service Comparison Strip -->
-  <line id="s07-bottom-rule" data-pptx-role="decoration" x1="64" y1="564" x2="1216" y2="564" stroke="#1E293B" stroke-width="1.2"/>
+  <g id="regional-zone-overlay" data-pptx-bounds="750 156 446 270">
+    <polygon points="808.6,198.1 943.4,198.1 1001.7,334.0 841.0,334.0" fill="#F5B73B" fill-opacity="0.22" stroke="#F5B73B" stroke-width="2.4"/>
+    <circle cx="928.9" cy="242.9" r="4.5" fill="#F1F5FA"/>
+    <text x="939" y="248" font-size="16" font-weight="bold" fill="#F1F5FA">北京</text>
+    <circle cx="905.8" cy="279.5" r="4.5" fill="#F5B73B"/>
+    <text x="916" y="285" font-size="16" font-weight="bold" fill="#F5B73B">西昌</text>
 
-  <g id="s07-global-tier" data-pptx-bounds="64 574 556 96">
-    <rect x="64" y="578" width="4" height="84" fill="#38BDF8"/>
-    <use data-icon="tabler-outline/world" x="82" y="582" width="28" height="28" fill="#38BDF8"/>
-    <text x="120" y="604" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#38BDF8">全球服务（3 项基础能力）</text>
-    <text x="82" y="640" font-size="18" fill="#E2E8F0">
-      <tspan x="82" dy="0">定位导航授时（无源免费） · 全球短报文 · 国际搜救</tspan>
-    </text>
+    <line x1="820" y1="364.5" x2="1052" y2="364.5" stroke="#F5B73B" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+    <circle cx="855.4" cy="364.5" r="7" fill="#F5B73B"/>
+    <circle cx="937.5" cy="364.5" r="7" fill="#F5B73B"/>
+    <circle cx="1016.9" cy="364.5" r="7" fill="#F5B73B"/>
+
+    <text x="855" y="394" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#F5B73B">80°E</text>
+    <text x="937" y="394" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#F5B73B">110.5°E</text>
+    <text x="1017" y="394" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#F5B73B">140°E</text>
+    <text x="937" y="420" text-anchor="middle" font-size="16" fill="#CBD5E1">3 颗赤道定点 GEO</text>
+
+    <text x="954" y="182" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" font-weight="bold" fill="#F5B73B">75°E–135°E · 10°N–55°N</text>
+    <text x="1014" y="294" font-size="18" font-weight="bold" fill="#F5B73B">中国及周边服务区</text>
   </g>
 
-  <line id="s07-vdiv" data-pptx-role="decoration" x1="640" y1="578" x2="640" y2="664" stroke="#1E293B" stroke-width="1"/>
+  <line id="map-bottom-rule" data-pptx-role="decoration" x1="64" y1="548" x2="1216" y2="548" stroke="#264063" stroke-width="1"/>
+  <line id="map-mid-vrule" data-pptx-role="decoration" x1="636" y1="564" x2="636" y2="668" stroke="#264063" stroke-width="1"/>
 
-  <g id="s07-regional-tier" data-pptx-bounds="660 574 556 96">
-    <rect x="660" y="578" width="4" height="84" fill="#F59E0B"/>
-    <use data-icon="tabler-outline/radar" x="678" y="582" width="28" height="28" fill="#FBBF24"/>
-    <text x="716" y="604" font-family="Space Grotesk, Noto Sans SC" font-size="20" font-weight="bold" fill="#FBBF24">中国及周边叠加服务（4 项增强能力）</text>
-    <text x="678" y="640" font-size="18" fill="#E2E8F0">
-      <tspan x="678" dy="0">星基增强 · 地基增强 · 精密单点定位 · 区域短报文</tspan>
-    </text>
+  <g id="global-services" data-pptx-bounds="64 562 552 110">
+    <rect x="64" y="572" width="14" height="14" fill="#3B82F6"/>
+    <text x="90" y="588" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="24" font-weight="bold" fill="#F1F5FA">全球 3 项基础服务</text>
+    <text x="326" y="588" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#3B82F6">24 MEO + 星间链路</text>
+    <text x="64" y="632" font-size="22" fill="#CBD5E1">免费无源定位导航授时  ·  全球短报文  ·  国际搜救</text>
   </g>
 
-  <text id="s07-source" data-pptx-role="footer" x="64" y="694" font-size="13" fill="#94A3B8">底图：Natural Earth 110m 公共领域数据（Robinson 投影） · 指标来源：《BDS-OS-PS-3.0》§6.2/§7.2 与北斗官网</text>
+  <g id="regional-services" data-pptx-bounds="660 562 560 110">
+    <rect x="660" y="572" width="14" height="14" fill="#F5B73B"/>
+    <text x="686" y="588" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="24" font-weight="bold" fill="#F5B73B">中国及周边 4 项增强服务</text>
+    <text x="992" y="588" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="16" fill="#CBD5E1">叠加 3 GEO + 3 IGSO</text>
+    <text x="660" y="632" font-size="22" fill="#F1F5FA">星基增强  ·  地基增强  ·  精密单点定位  ·  区域短报文</text>
+  </g>
+
+  <text id="map-source" data-pptx-role="footer" x="64" y="694" font-size="14" fill="#9EB3CC">来源：《北斗卫星导航系统公开服务性能规范（3.0版）》§6.2 / §7.2 · 北斗官网</text>
 </svg>

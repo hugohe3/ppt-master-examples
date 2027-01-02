@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
+
+  <!-- Native background promotion (Light Engineering Paper) -->
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F6F8FB"/>
+  <rect id="top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#1D6FA5"/>
+  <line id="hdr-rule" data-pptx-role="decoration" x1="56" y1="98" x2="1224" y2="98" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="v-split" data-pptx-role="decoration" x1="642" y1="112" x2="642" y2="666" stroke="#CBD5E1" stroke-width="1"/>
+  <line id="ftr-rule" data-pptx-role="decoration" x1="56" y1="680" x2="1224" y2="680" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Page Header -->
+  <g id="page-header" data-pptx-bounds="56 22 1168 74">
+    <text x="56" y="40" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#0C4A7A" letter-spacing="1.0">
+      PART 03 · PRODUCTION ENGINEERING // §7 LOG COMPACTION &amp; §8 CLIENT SEMANTICS
+    </text>
+    <text x="1224" y="40" text-anchor="end" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#4A5A6D">
+      FIGURE 12–13 · LINEARIZABILITY
+    </text>
+    <text x="56" y="82" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="31" font-weight="bold" fill="#141B24">
+      §7 独立 CoW 日志快照与 §8 线性一致客户端语义
+    </text>
+  </g>
+
+  <!-- Left Zone: §7 Log Compaction & Snapshots (Fig. 12-13) -->
+  <g id="snapshot-section-hdr" data-pptx-bounds="56 112 568 26">
+    <use data-icon="tabler-outline/database" x="56" y="113" width="22" height="22" fill="#0C4A7A" stroke-width="2"/>
+    <text x="86" y="130" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#0C4A7A">
+      §7 独立写时复制快照（FIGURE 12–13）
+    </text>
+  </g>
+
+  <!-- Figure 12 Compaction Diagram + iso_snapshot_fit.png -->
+  <g id="snapshot-compaction-diagram" data-pptx-bounds="56 146 568 320">
+    <!-- Uncompacted Log Row -->
+    <rect x="56" y="148" width="568" height="94" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="74" y="172" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#4A5A6D">
+      压缩前复制日志（已提交前缀 1–5 即将丢弃）
+    </text>
+    <!-- Entries 1-5 -->
+    <rect x="74" y="184" width="66" height="44" rx="3" fill="#1D6FA5"/><text x="107" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#FFFFFF">1:x←3</text>
+    <rect x="146" y="184" width="66" height="44" rx="3" fill="#1D6FA5"/><text x="179" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#FFFFFF">2:y←1</text>
+    <rect x="218" y="184" width="66" height="44" rx="3" fill="#1D6FA5"/><text x="251" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#FFFFFF">3:y←9</text>
+    <rect x="290" y="184" width="66" height="44" rx="3" fill="#175D8C"/><text x="323" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#FFFFFF">4:x←2</text>
+    <rect x="362" y="184" width="66" height="44" rx="3" fill="#0C4A7A"/><text x="395" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#FFFFFF">5:x←0</text>
+    <!-- Entries 6-7 (Retained tail) -->
+    <rect x="444" y="184" width="76" height="44" rx="3" fill="#EDF2F7" stroke="#0C4A7A" stroke-width="1.5"/><text x="482" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#0C4A7A">6:y←7</text>
+    <rect x="528" y="184" width="76" height="44" rx="3" fill="#EDF2F7" stroke="#0C4A7A" stroke-width="1.5"/><text x="566" y="211" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#0C4A7A">7:x←5</text>
+
+    <!-- Solid Down Arrow -->
+    <g id="arr-compact-down" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="228 248 34 46" fill="#D97706" stroke="none">
+    <path d="M 228 277 L 236.5 277 L 236.5 248 L 253.5 248 L 253.5 277 L 262 277 L 245 294 Z"/>
+    </g>
+    <text x="276" y="276" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#B45309">
+      达字节阈值 → Linux fork() CoW 异步落盘
+    </text>
+
+    <!-- Compacted Blueprint Dark Showcase Card with iso_snapshot_fit.png -->
+    <rect x="56" y="302" width="568" height="162" rx="5" fill="#0B1524"/>
+    <image href="../images/iso_snapshot_fit.png" x="72" y="314" width="106" height="138" preserveAspectRatio="xMidYMid meet"/>
+    <line x1="194" y1="322" x2="194" y2="444" stroke="#283C54" stroke-width="1"/>
+
+    <text x="212" y="334" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" font-weight="bold" fill="#F59E0B">
+      SNAPSHOT PLATE // 压缩后状态
+    </text>
+    <text x="212" y="362" font-size="16" font-weight="bold" fill="#F1F5F9">
+      状态机快照：x=0, y=9 + 最新配置
+    </text>
+    <text x="212" y="388" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" fill="#38BDF8">
+      lastIncludedIndex = 5 · Term = 3
+    </text>
+    <!-- Live retained tail inside card -->
+    <text x="212" y="424" font-size="14" fill="#94A3B8">保留活跃尾部：</text>
+    <rect x="330" y="404" width="84" height="36" rx="3" fill="#122840" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="372" y="427" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#F1F5F9">6 · y←7</text>
+    <rect x="424" y="404" width="84" height="36" rx="3" fill="#122840" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="466" y="427" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#F1F5F9">7 · x←5</text>
+  </g>
+
+  <!-- Lower Left: InstallSnapshot & CoW Engineering Mechanics -->
+  <g id="snapshot-install-notes" data-pptx-bounds="56 480 568 186">
+    <rect x="56" y="480" width="568" height="186" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="56" y="480" width="5" height="186" fill="#1D6FA5"/>
+    <text x="76" y="510" font-size="17.5" font-weight="bold" fill="#141B24">
+      各节点独立触发 + InstallSnapshot 分块追赶
+    </text>
+    <text x="76" y="542" font-size="16" fill="#4A5A6D">
+      · 独立决策：每机按日志字节阈值各自建快照，无需跨机协调，
+      <tspan x="76" dy="25">  借助操作系统写时复制（CoW）后台写盘，绝不阻塞前台请求。</tspan>
+      <tspan x="76" dy="29">· 极慢 / 新节点追赶：所需前驱日志已被 Leader 截断时，改发</tspan>
+      <tspan x="76" dy="25">  InstallSnapshot 按 offset 分块传输，每块重置 Follower 计时器。</tspan>
+    </text>
+  </g>
+
+  <!-- Right Zone: §8 Client Interaction & Linearizable Semantics -->
+  <g id="client-section-hdr" data-pptx-bounds="660 112 564 26">
+    <use data-icon="tabler-outline/lock" x="660" y="113" width="22" height="22" fill="#B45309" stroke-width="2"/>
+    <text x="690" y="130" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="14" font-weight="bold" fill="#B45309">
+      §8 客户端三项线性一致保障（LINEARIZABILITY）
+    </text>
+  </g>
+
+  <!-- Client Tier 1: Routing & Redirect -->
+  <g id="client-routing" data-pptx-bounds="660 148 564 158">
+    <rect x="660" y="148" width="564" height="158" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="660" y="148" width="5" height="158" fill="#1D6FA5"/>
+    <text x="680" y="176" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#0C4A7A">
+      GUARANTEE 01 // LEADER ROUTING
+    </text>
+    <text x="680" y="206" font-size="18.5" font-weight="bold" fill="#141B24">① 透明路由与主节点重定向</text>
+    <text x="680" y="236" font-size="16" fill="#4A5A6D">
+      客户端随机挑选节点发起请求；若命中 Follower，对方直接返回
+      <tspan x="680" dy="25">最近心跳携带的 leaderId 引导直连；遇主节点崩溃超时则自动</tspan>
+      <tspan x="680" dy="25">切换并重新探测新主。</tspan>
+    </text>
+  </g>
+
+  <!-- Client Tier 2: Idempotent Exactly-Once Writes -->
+  <g id="client-idempotency" data-pptx-bounds="660 322 564 158">
+    <rect x="660" y="322" width="564" height="158" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="660" y="322" width="5" height="158" fill="#0C4A7A"/>
+    <text x="680" y="350" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#0C4A7A">
+      GUARANTEE 02 // EXACTLY-ONCE WRITES
+    </text>
+    <text x="680" y="380" font-size="18.5" font-weight="bold" fill="#141B24">② 唯一序列号幂等防双写</text>
+    <text x="680" y="410" font-size="16" fill="#4A5A6D">
+      为防止 Leader 提交后响应前宕机导致客户端重试双写，每条写
+      <tspan x="680" dy="25">指令附带全局唯一客户端序号；状态机按客户端缓存最近已执</tspan>
+      <tspan x="680" dy="25">行序号与结果，重复请求直接返回缓存响应。</tspan>
+    </text>
+  </g>
+
+  <!-- Client Tier 3: Clockless Linearizable Reads -->
+  <g id="client-linearizable-read" data-pptx-bounds="660 496 564 170">
+    <rect x="660" y="496" width="564" height="170" rx="5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <rect x="660" y="496" width="5" height="170" fill="#D97706"/>
+    <text x="680" y="524" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#B45309">
+      GUARANTEE 03 // CLOCKLESS LINEARIZABLE READS
+    </text>
+    <text x="680" y="554" font-size="18.5" font-weight="bold" fill="#141B24">③ 无日志线性一致读（零物理时钟依赖）</text>
+    <text x="680" y="584" font-size="16" fill="#4A5A6D">
+      只读请求不写入日志，经两步防旧主脑裂脏读：① 新主任期初
+      <tspan x="680" dy="25">立即提交空 no-op 条目确立最新 commitIndex；② 读前先与多</tspan>
+      <tspan x="680" dy="25">数派交换一轮心跳确认主权仍在，彻底摆脱时钟同步假设。</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="56 686 1168 24" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12">
+    <text x="56" y="704" fill="#4A5A6D">
+      SOURCE: ONGARO &amp; OUSTERHOUT, USENIX ATC ’14, §7 LOG COMPACTION &amp; §8 CLIENT INTERACTION
+    </text>
+    <text x="1224" y="704" text-anchor="end" font-weight="bold" fill="#0C4A7A">
+      11 / 14
+    </text>
+  </g>
+</svg>

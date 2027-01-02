@@ -1,6 +1,9 @@
-# ppt169_heatline_seed_pitch
+# Heatline — Seed Round (`ppt169_heatline_seed_pitch`)
 
-- Canvas format: `ppt169` (1280×720, 15 slides, English `en-US`)
-- Rebuilt: 2027-01-02 (PPT Master latest `ba3497bf`, Guided Mode + bundled `investor-pitch` Style workspace + `Gemini Neon (XHigh)`)
-- Sources: Verified external public records (`sources/heatline_pitch_research.md` + `.facts.json`) + 4 provided architectural/field photos; all Heatline company metrics explicitly labeled `Illustrative`.
-- Highlights: 4 materialized `s.study()` photo spreads (`C116`, `C018`, `studio:145`, `B449`) with `data-pptx-studies` provenance; 3 native Excel charts + 4 native semantic tables (100% reconciled); bespoke P06 Bristol South Capacity Ledger; 3 OFL-1.1 font families EOT subset-embedded (189 KiB, 0 blockers/warnings).
+- **Slides**: 15 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: Heatline 种子轮融资路演（15 页英文，最新 PPT Master investor-pitch 风格模板 + RYB 镀锌钢板灰蓝/锻造亮铜双色互补重制，Gemini 4 Neon XHigh）。0% 三色杂烩与 0% 等明度冲突，含 4 处中性灰阶分角色召回构图（B524/C022/C018/C063）、6 张原生 Excel 图表（含 point_colors 与千分位）、3 张原生表、Bristol South 原生排班台账、跨页 Morph、15 页创始人讲稿与 3 族 OFL 字体子集嵌入。
+
+## Exports
+
+- `exports/ppt169_heatline_seed_pitch.pptx`

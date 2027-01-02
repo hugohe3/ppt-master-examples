@@ -1,107 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" lang="zh-CN" data-pptx-page-role="content" font-family="Inter, Noto Sans SC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Inter', 'Noto Sans SC'">
   <defs>
-    <pattern id="pattern-1" data-pptx-pattern="smGrid" patternUnits="userSpaceOnUse" width="12" height="12">
-      <rect width="12" height="12" fill="#FFFFFF" fill-opacity="0" />
-      <path fill="none" stroke="#CBD5E1" stroke-width="0.5" stroke-opacity="0.22" d="M3 0V12 M9 0V12 M0 3H12 M0 9H12" />
-    </pattern>
-    <marker id="marker-1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1D4ED8" />
+    <marker id="arr-cyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <polygon points="0,1 12,6 0,11" fill="#38BDF8" />
     </marker>
-    <marker id="marker-2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto-start-reverse" markerUnits="strokeWidth">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0D9488" />
+    <marker id="arr-amber" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <polygon points="0,1 12,6 0,11" fill="#F59E0B" />
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <polygon points="0,1 12,6 0,11" fill="#64748B" />
     </marker>
   </defs>
-  <rect width="1280" height="720" fill="#F8FAFC" />
-  <g id="blueprint-grid" data-pptx-role="background" data-pptx-bounds="0 0 1280 720">
-    <rect x="0" y="0" width="1280" height="720" fill="url(#pattern-1)" stroke="none" />
+
+  
+  <rect id="bg-canvas" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#0B1524" />
+  <rect id="top-bar" data-pptx-role="decoration" x="0" y="0" width="1280" height="4" fill="#F59E0B" />
+  <line id="hdr-rule" data-pptx-role="decoration" x1="56" y1="98" x2="1224" y2="98" stroke="#283C54" stroke-width="1" />
+  <line id="v-split" data-pptx-role="decoration" x1="826" y1="114" x2="826" y2="664" stroke="#283C54" stroke-width="1" />
+  <line id="ftr-rule" data-pptx-role="decoration" x1="56" y1="680" x2="1224" y2="680" stroke="#283C54" stroke-width="1" />
+
+  
+  <g id="page-header" data-pptx-bounds="56 22 840 74" font-weight="bold">
+    <text x="56" y="40" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13" fill="#F59E0B" letter-spacing="1.0">
+      PART 02 · LEADER ELECTION // §5.2 · 5-NODE TRACE
+    </text>
+    <text x="56" y="82" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="30" fill="#F1F5F9">
+      §5.2 领导者选举：RequestVote 与随机超时破局
+    </text>
   </g>
-  <g id="p06-header" data-pptx-bounds="55.25 26 1169.5 72.75">
-    <text x="56" y="38.75" font-size="15" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">PART 02 · §5.2 领导者选举</text>
-    <text x="56" y="76.9" font-size="34" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A" font-family="Space Grotesk, Noto Sans SC">领导者选举：RequestVote 与随机超时破局</text>
-    <line x1="56" y1="98" x2="1224" y2="98" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-opacity="1" />
+
+  
+  <g id="term-state-hud" data-pptx-bounds="916 22 308 64">
+    <rect x="916" y="22" width="308" height="64" rx="4" fill="#122033" stroke="#F59E0B" stroke-width="1.5" />
+    <rect x="1022" y="80" width="96" height="4" rx="2" fill="#F59E0B" />
+    <text x="932" y="44" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12" font-weight="bold" fill="#F59E0B" letter-spacing="0.6">
+      STATE HUD · STEP 2/3 · ELECTION
+    </text>
+    <text x="932" y="70" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="16.5" font-weight="bold" fill="#F1F5F9">
+      TERM 2 · S1 ELECTED (3/5)
+    </text>
   </g>
-  <g id="p06-election-race" data-pptx-bounds="55.3 114 724.36 535">
-    <text x="56" y="130.15" font-size="19" text-anchor="start" font-weight="bold" font-style="normal" fill="#1E40AF">五节点并发选举实景（Term 1 → Term 2）</text>
-    <line x1="132" y1="168" x2="132" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
-    <text x="132" y="156.75" font-size="15" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">0 ms</text>
-    <line x1="296" y1="168" x2="296" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
-    <text x="296" y="156.75" font-size="15" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">168 ms (S1)</text>
-    <line x1="516" y1="168" x2="516" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
-    <text x="516" y="156.75" font-size="15" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">3/5 多数派</text>
-    <line x1="748" y1="168" x2="748" y2="648" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="1" />
-    <text x="748" y="156.75" font-size="15" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">心跳稳态</text>
-    <line x1="516" y1="168" x2="516" y2="648" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="1" />
-    <rect x="56" y="184" width="62" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.4" />
-    <text x="87" y="213.3" font-size="18" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">S1</text>
-    <text x="87" y="239.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Leader</text>
-    <rect x="56" y="276" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
-    <text x="87" y="305.3" font-size="18" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S2</text>
-    <text x="87" y="331.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">235ms</text>
-    <rect x="56" y="368" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
-    <text x="87" y="397.3" font-size="18" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S3</text>
-    <text x="87" y="423.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">从节点</text>
-    <rect x="56" y="460" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
-    <text x="87" y="489.3" font-size="18" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S4</text>
-    <text x="87" y="515.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">延迟</text>
-    <rect x="56" y="552" width="62" height="74" fill="#F1F5F9" stroke="#475569" stroke-width="1.4" />
-    <text x="87" y="581.3" font-size="18" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="bold" font-style="normal" fill="#475569">S5</text>
-    <text x="87" y="607.9" font-size="14" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">284ms</text>
-    <rect x="132" y="184" width="156" height="74" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6" />
-    <text x="210" y="212.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#92400E">168 ms 率先超时</text>
-    <text x="210" y="237.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">Term 1 → 2 · 自投</text>
-    <rect x="306" y="184" width="198" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.8" />
-    <text x="405" y="212.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">并行发 RequestVote</text>
-    <text x="405" y="237.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F172A">收集 S1+S2+S3 选票</text>
-    <rect x="526" y="184" width="246" height="74" fill="#F0FDFA" stroke="#0D9488" stroke-width="2" />
-    <text x="649" y="213.3" font-size="18" text-anchor="middle" font-weight="bold" font-style="normal" fill="#0F766E">3/5 当选 Leader</text>
-    <text x="649" y="237.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F172A">立即广播空 AppendEntries</text>
-    <rect x="132" y="276" width="156" height="74" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <text x="210" y="321.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">倒计时中 (235 ms)</text>
-    <rect x="306" y="276" width="198" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6" />
-    <text x="405" y="304.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">授票 S1（先到先得）</text>
-    <text x="405" y="329.6" font-size="16" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">落盘 votedFor = S1</text>
-    <rect x="526" y="276" width="246" height="74" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4" />
-    <text x="649" y="318.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F766E">收到心跳 · 重置选举计时器</text>
-    <rect x="132" y="368" width="156" height="74" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
-    <text x="210" y="413.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">倒计时等待中</text>
-    <rect x="306" y="368" width="198" height="74" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6" />
-    <text x="405" y="396.45" font-size="17" text-anchor="middle" font-weight="bold" font-style="normal" fill="#1D4ED8">授票 S1（达 3/5）</text>
-    <text x="405" y="421.6" font-size="16" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">校验日志新旧通过</text>
-    <rect x="526" y="368" width="246" height="74" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4" />
-    <text x="649" y="410.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#0F766E">收到心跳 · 确认 S1 主权</text>
-    <rect x="132" y="460" width="640" height="74" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 4" />
-    <text x="452" y="500.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">S4 网络高延迟：响应滞后，但 S1 达成 3/5 多数派后无须等待即刻当选</text>
-    <rect x="132" y="552" width="640" height="74" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="4 4" />
-    <text x="452" y="592.45" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#475569">S5 超时较晚（284 ms）或暂时离线：少数派故障不影响集群快速选主</text>
-    <line x1="356" y1="258" x2="356" y2="274" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
-    <line x1="456" y1="276" x2="456" y2="260" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-2)" />
-    <line x1="356" y1="350" x2="356" y2="366" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-opacity="1" marker-end="url(#marker-1)" />
+
+  
+  <g id="election-trace-label" data-pptx-bounds="56 108 740 24">
+    <text x="56" y="126" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#38BDF8">
+      5-NODE ELECTION TRACE · S1 率先于 168 ms 超时并发起 TERM 2 拉票
+    </text>
   </g>
-  <line x1="796" y1="114" x2="796" y2="650" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" id="rule-1" data-pptx-role="decoration" />
-  <g id="p06-principles" data-pptx-bounds="821.4 116 403.2 534.6">
+
+  
+  <g id="election-s1" data-pptx-bounds="56 244 228 214">
+    <rect x="56" y="244" width="228" height="214" rx="6" fill="#231E18" stroke="#F59E0B" stroke-width="2.5" />
+    <rect x="72" y="260" width="146" height="26" rx="3" fill="#F59E0B" />
+    <text x="145" y="278" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12.5" font-weight="bold" fill="#0B1524">
+      S1 · CANDIDATE
+    </text>
     
-  <g transform="translate(822, 118) scale(1.375)" fill="#0D9488">
-    <path d="M 4.35009 13.3929 C 2.24773 11.8912 1 9.46667 1 6.88306 L 1 3 L 8 0 L 15 3 L 15 6.88306 C 15 9.46667 13.7523 11.8912 11.6499 13.3929 L 8 16 L 4.35009 13.3929 Z M 10.7929 4.29289 L 7 8.08579 L 5.20711 6.29289 L 3.79289 7.70711 L 7 10.9142 L 12.2071 5.70711 L 10.7929 4.29289 Z" />
+  <g transform="translate(240, 260) scale(1.08333333333)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 7v5l3 3" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="854" y="133" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">选举安全性机制</text>
-    <text x="840" y="171.3" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F766E">每任期先到先得至多 1 票</text>
-    <text font-weight="normal" fill="#475569" font-size="18" text-anchor="start" font-style="normal" x="840" y="198.9">各节点回复投票前必将 votedFor 持久化落</text><text font-weight="normal" fill="#475569" font-size="18" text-anchor="start" font-style="normal" x="840" y="225">盘，确保同一任期绝不重复授票。</text><rect x="822" y="156" width="4" height="70.8" fill="#0D9488" stroke="none" />
-    <text x="840" y="264.6" font-size="18" text-anchor="start" font-weight="bold" font-style="normal" fill="#1D4ED8">多数派交集锁死唯一主</text>
-    <text font-weight="normal" fill="#475569" font-size="18" text-anchor="start" font-style="normal" x="840" y="292.2">任意两个过半多数派必存在至少 1 个公共节</text><text font-weight="normal" fill="#475569" font-size="18" text-anchor="start" font-style="normal" x="840" y="318.3">点，从数学上杜绝同任期出现双主。</text><rect x="822" y="249.3" width="4" height="70.8" fill="#1D4ED8" stroke="none" />
-    <line x1="822" y1="346.6" x2="1224" y2="346.6" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
+    <text x="72" y="330" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="38" font-weight="bold" fill="#F59E0B">
+      168<tspan font-size="18" fill="#CBD5E1"> ms</tspan>
+    </text>
+    <text x="72" y="362" font-size="16.5" font-weight="bold" fill="#F1F5F9">率先超时 · Term 1→2</text>
+    <text fill="#CBD5E1" font-size="16" x="72" y="390">
+      votedFor = S1（自投）
+      </text><text fill="#CBD5E1" font-size="16" x="72" y="414"><tspan>并行广播 RequestVote</tspan>
+      </text><text fill="#CBD5E1" font-size="16" x="72" y="438"><tspan fill="#38BDF8">当选后立即广播空心跳</tspan>
+    </text></g>
+
+  
+  <g id="election-peers" data-pptx-bounds="560 144 248 512">
     
-  <g transform="translate(822, 364.6) scale(1.375)" fill="#D97706">
-    <path d="M3.95706 1.45712L1.45706 3.95712L0.0428467 2.54291L2.54285 0.0429077L3.95706 1.45712Z" />
-    <path d="M 13.453 12.0389 L 15.707 14.2929 L 14.2928 15.7071 L 12.1163 13.5307 C 10.9954 14.449 9.56199 15 7.99986 15 C 6.43776 15 5.00436 14.449 3.88344 13.5307 L 1.70701 15.7071 L 0.2928 14.2929 L 2.54678 12.0389 C 1.88457 11.0206 1.49986 9.80525 1.49986 8.50003 C 1.49986 4.91018 4.41001 2.00003 7.99986 2.00003 C 11.5897 2.00003 14.4999 4.91018 14.4999 8.50003 C 14.4999 9.80523 14.1152 11.0206 13.453 12.0389 Z M 6.99995 9.41421 L 9.29285 11.7071 L 10.7071 10.2929 L 8.99995 8.58579 L 8.99995 5 L 6.99995 5 L 6.99995 9.41421 Z" />
-    <path d="M14.5428 3.95714L12.0428 1.45714L13.457 0.0429222L15.957 2.54292L14.5428 3.95714Z" />
+    <rect x="560" y="144" width="248" height="110" rx="5" fill="#0D2C4A" stroke="#0EA5E9" stroke-width="2" />
+    
+  <g transform="translate(768, 158)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" stroke-linecap="round" stroke-linejoin="round" />
   </g>
-    <text x="854" y="379.6" font-size="20" text-anchor="start" font-weight="bold" font-style="normal" fill="#0F172A">为何放弃固定排名改用随机化？</text>
-    <text font-weight="normal" fill="#0F172A" font-size="18" text-anchor="start" font-style="normal" x="822" y="415.9">作者曾尝试为候选人设定固定优先级排名，</text><text font-weight="normal" fill="#0F172A" font-size="18" text-anchor="start" font-style="normal" x="822" y="442.9">却持续暴露出难以穷尽的微妙可用性死角；</text><text font-weight="normal" fill="#0F172A" font-size="18" text-anchor="start" font-style="normal" x="822" y="469.9">最终改用 150–300 ms 随机选举超时，</text><text font-weight="normal" fill="#0F172A" font-size="18" text-anchor="start" font-style="normal" x="822" y="496.9">以极简机制迅速打破对称选票瓜分。</text><rect x="822" y="560" width="402" height="90" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2" />
-    <rect x="822" y="560" width="5" height="90" fill="#0D9488" stroke="none" />
-    <text font-weight="bold" fill="#0F766E" font-size="18" text-anchor="start" font-style="normal" x="840" y="589.3">当选后立刻广播空 AppendEntries 心跳，</text><text font-weight="bold" fill="#0F766E" font-size="18" text-anchor="start" font-style="normal" x="840" y="614.86">重置全员超时计时器并阻止新一轮并</text><text font-weight="bold" fill="#0F766E" font-size="18" text-anchor="start" font-style="normal" x="840" y="640.42">发拉票。</text></g>
-  <g id="slide-footer" data-pptx-role="footer" data-pptx-bounds="55.5 675.5 1169 25.3">
-    <line x1="56" y1="676" x2="1224" y2="676" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="1" />
-    <text x="56" y="695.9" font-size="14" text-anchor="start" font-weight="normal" font-style="normal" fill="#475569">Raft 共识算法深度解析 · USENIX ATC'14 | §5.2 领导者选举与随机超时破局</text>
-    <text x="1224" y="695.9" font-size="14" font-family="IBM Plex Mono, Noto Sans SC" text-anchor="end" font-weight="bold" font-style="normal" fill="#1E40AF">06 / 14</text>
+    <text x="578" y="174" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#F1F5F9">S2 · Follower</text>
+    <text x="578" y="202" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#38BDF8">超时 235 ms（未到期）</text>
+    <text x="578" y="232" font-size="16" font-weight="bold" fill="#F1F5F9">授予选票 · 累计 2/5</text>
+
+    
+    <rect x="560" y="274" width="248" height="110" rx="5" fill="#0D2C4A" stroke="#0EA5E9" stroke-width="2" />
+    
+  <g transform="translate(768, 288)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="578" y="304" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#F1F5F9">S3 · Follower</text>
+    <text x="578" y="332" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#38BDF8">日志匹配 · 未投票</text>
+    <text x="578" y="362" font-size="16" font-weight="bold" fill="#F1F5F9">授予选票 · 达成 3/5 ✓</text>
+
+    
+    <rect x="560" y="404" width="248" height="110" rx="5" fill="#122033" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="578" y="434" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#CBD5E1">S4 · 网络延迟</text>
+    <text x="578" y="462" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#94A3B8">RPC 在途 / 响应慢</text>
+    <text x="578" y="492" font-size="16" fill="#94A3B8">无须等待 · 不拖累选主</text>
+
+    
+    <rect x="560" y="534" width="248" height="110" rx="5" fill="#122033" stroke="#64748B" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="578" y="564" font-family="'Space Grotesk', 'Noto Sans SC'" font-size="18" font-weight="bold" fill="#CBD5E1">S5 · 节点离线</text>
+    <text x="578" y="592" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="15" fill="#94A3B8">超时 284 ms · 不可达</text>
+    <text x="578" y="622" font-size="16" fill="#94A3B8">过半存活即正常收敛</text>
+  </g>
+
+  
+  <g id="rpc-request-vote" data-pptx-bounds="286 164 272 440">
+    
+    <path d="M292 292 L552 194" fill="none" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arr-cyan)" />
+    <rect x="334" y="180" width="184" height="32" rx="4" fill="#122840" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="426" y="201" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#F1F5F9">
+      RequestVote(T2) → ✓
+    </text>
+
+    
+    <path d="M292 340 L552 329" fill="none" stroke="#38BDF8" stroke-width="2.5" marker-end="url(#arr-cyan)" />
+    <rect x="334" y="314" width="184" height="32" rx="4" fill="#122840" stroke="#38BDF8" stroke-width="1.2" />
+    <text x="426" y="335" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#F1F5F9">
+      RequestVote(T2) → ✓
+    </text>
+
+    
+    <path d="M292 384 L552 456" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr-slate)" />
+    <text x="426" y="446" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" fill="#94A3B8">
+      慢链在途（略过）
+    </text>
+
+    
+    <path d="M292 426 L552 586" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr-slate)" />
+    <text x="506" y="516" text-anchor="middle" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" fill="#94A3B8">
+      离线丢包
+    </text>
+  </g>
+
+  
+  <g id="quorum-confirm" data-pptx-bounds="56 492 384 156">
+    <rect x="56" y="492" width="384" height="156" rx="5" fill="#0D2C4A" stroke="#0EA5E9" stroke-width="2" />
+    <rect x="56" y="492" width="6" height="156" fill="#38BDF8" />
+    <text x="76" y="522" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#38BDF8">
+      QUORUM CONFIRMED // 3/5 多数派
+    </text>
+    <text x="76" y="556" font-size="18" font-weight="bold" fill="#F1F5F9">
+      S1+S2+S3 过半 → S1 晋升主节点
+    </text>
+    <text fill="#CBD5E1" font-size="16" x="76" y="586">
+      即刻广播空 AppendEntries 心跳包，
+      </text><text fill="#CBD5E1" font-size="16" x="76" y="611"><tspan>重置全员计时器并锁定 Term 2 主权。</tspan>
+    </text></g>
+
+  
+  <g id="election-safety-proof" data-pptx-bounds="848 122 376 254">
+    <rect x="848" y="124" width="376" height="250" rx="5" fill="#122033" stroke="#283C54" stroke-width="1" />
+    <rect x="848" y="124" width="376" height="4" fill="#0EA5E9" />
+    
+  <g transform="translate(868, 148)" fill="none" stroke="#38BDF8" stroke-width="2">
+    <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M8 11v-4a4 4 0 1 1 8 0v4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="900" y="166" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#38BDF8">
+      ELECTION SAFETY // 选举安全性
+    </text>
+    <text x="868" y="204" font-size="19" font-weight="bold" fill="#F1F5F9">
+      同一任期绝不出现双 Leader
+    </text>
+    <text fill="#CBD5E1" font-size="16.5" x="868" y="236">
+      · 每节点每任期先到先得最多投 1 票
+      </text><text fill="#CBD5E1" font-size="16.5" x="868" y="262"><tspan>  且回复前必须将 votedFor 落盘</tspan>
+      </text><text fill="#CBD5E1" font-size="16.5" x="868" y="292"><tspan>· 任意两过半多数派必存在公共交集</tspan>
+      </text><text fill="#CBD5E1" font-size="16.5" x="868" y="318"><tspan>  故单任期内最多只有一位胜选者</tspan>
+    </text></g>
+
+  <g id="election-randomization" data-pptx-bounds="848 394 376 254">
+    <rect x="848" y="396" width="376" height="250" rx="5" fill="#122033" stroke="#283C54" stroke-width="1" />
+    <rect x="848" y="396" width="376" height="4" fill="#F59E0B" />
+    
+  <g transform="translate(868, 420)" fill="none" stroke="#F59E0B" stroke-width="2">
+    <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="900" y="438" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="13.5" font-weight="bold" fill="#F59E0B">
+      DESIGN TRADE-OFF // 随机化取舍
+    </text>
+    <text x="868" y="476" font-size="19" font-weight="bold" fill="#F1F5F9">
+      150–300 ms 随机超时取代排名制
+    </text>
+    <text fill="#CBD5E1" font-size="16.5" x="868" y="508">
+      · 曾尝试固定候选人排名机制，却不断
+      </text><text fill="#CBD5E1" font-size="16.5" x="868" y="534"><tspan>  涌现微妙的可用性死角与额外规则</tspan>
+      </text><text fill="#CBD5E1" font-size="16.5" x="868" y="564"><tspan>· 改为 150–300 ms 独立随机采样，</tspan>
+      </text><text fill="#CBD5E1" font-size="16.5" x="868" y="590"><tspan>  极简且能在一轮内迅速打破僵局</tspan>
+    </text></g>
+
+  
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="56 686 1168 24" font-family="'IBM Plex Mono', 'Noto Sans SC'" font-size="12">
+    <text x="56" y="704" fill="#94A3B8">
+      SOURCE: ONGARO &amp; OUSTERHOUT, USENIX ATC ’14, §5.2 LEADER ELECTION
+    </text>
+    <text x="1224" y="704" text-anchor="end" font-weight="bold" fill="#F59E0B">
+      06 / 14
+    </text>
   </g>
 </svg>

@@ -1,0 +1,1 @@
+在深入性能基准之前，我们先回到每个 Python 开发者都深有体会的痛点。长期以来，搭建和维护一个规范的 Python 工程需要拼装七套独立工具：装包靠 pip，锁版本靠 pip-tools，建环境靠 virtualenv，跑命令行工具靠 pipx，切解释器靠 pyenv，做项目管理靠 poetry，打包发布又得切到 twine。更麻烦的是，它们大多强绑定本机已有的 Python 解释器，动辄因为 pip 与 pip3 错配或环境漂移报出晦涩错误。uv 的使命，就是为 Python 生态带来类似 Rust Cargo 的高确定性体验。早在 2024 年 2 月首发时，Astral 便与 Rye 作者 Armin Ronacher 携手接管 Rye，明确避免生态分裂，共同将 uv 演进为统一的 Python 版 Cargo。

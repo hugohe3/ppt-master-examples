@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="p07-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Running Header Chrome -->
+  <g id="p07-header-chrome" data-pptx-role="header" data-pptx-bounds="48 20 1184 36" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <text x="48" y="38" font-weight="700" fill="#B92B27">06 · ROOT CAUSE II — EDGE PROXY LAYER</text>
+    <text x="352" y="38" fill="#4A5568">|  200-FEATURE PREALLOCATION LIMIT &amp; FL2 VS. FL DIVERGENCE</text>
+    <text x="1232" y="38" text-anchor="end" font-weight="700" fill="#18222D">ALL TIMESTAMPS UTC</text>
+    <line x1="48" y1="52" x2="1232" y2="52" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="48" y="50" width="112" height="4" fill="#B92B27"/>
+  </g>
+
+  <!-- Title & Lead -->
+  <g id="p07-title-group" data-pptx-bounds="48 64 1184 64">
+    <text x="48" y="92" font-size="27" font-weight="700" fill="#18222D">Preallocated 200-Feature Cap Triggered Unhandled FL2 Panic and Legacy Score=0</text>
+    <text x="48" y="118" font-size="16" fill="#4A5568">Cloudflare was mid-migration from FL to Rust-based FL2; the identical oversized file produced two distinct failure modes.</text>
+  </g>
+
+  <!-- Morph Pair P06 -> P07: Oversized Feature File Payload Arriving at Edge -->
+  <g id="morph-feature-payload" data-pptx-bounds="48 148 256 276">
+    <rect x="48" y="148" width="256" height="276" fill="#18222D"/>
+    
+    <use data-icon="tabler-outline/database-x" x="68" y="182" width="24" height="24" fill="#EF4444" stroke-width="2"/>
+    <text x="100" y="199" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F87171">EDGE INPUT FILE</text>
+
+    <text x="68" y="264" font-size="48" font-weight="700" fill="#EF4444">&gt;200</text>
+    <text x="68" y="292" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F8FAFC">FEATURE ROWS LOADED</text>
+
+    <line x1="68" y1="312" x2="284" y2="312" stroke="#334155" stroke-width="1"/>
+
+    <text x="68" y="340" font-size="16" fill="#CBD5E1">
+      <tspan x="68" dy="0">• Prealloc hard cap: 200</tspan>
+      <tspan x="68" dy="26">• Baseline usage: ~60</tspan>
+      <tspan x="68" dy="26">• Distributed globally</tspan>
+    </text>
+  </g>
+
+  <!-- Lower Left: Edge Request Path Context -->
+  <g id="p07-request-path" data-pptx-bounds="48 442 256 104">
+    <rect x="48" y="442" width="256" height="104" fill="#F6F7F9"/>
+    <line x1="48" y1="442" x2="304" y2="442" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="64" y="466" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#4A5568">EDGE REQUEST PIPELINE</text>
+    <text x="64" y="494" font-size="16" font-weight="700" fill="#18222D">HTTP/TLS → Core Proxy</text>
+    <text x="64" y="518" font-size="16" fill="#4A5568">→ Bot Mgmt → Pingora</text>
+  </g>
+
+  <!-- Directional Causal Flow Arrows (Targeted by path_right Animation) -->
+  <g id="p07-arrow-fl2-wrap" data-pptx-bounds="318 238 60 36">
+    <g id="p07-arrow-fl2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="318 238 60 36" data-pptx-av-adj1="val 44000" data-pptx-av-adj2="val 48000" fill="#B92B27" stroke="none">
+    <path d="M 318 248.08 L 360.72 248.08 L 360.72 238 L 378 256 L 360.72 274 L 360.72 263.92 L 318 263.92 Z"/>
+    </g>
+  </g>
+
+  <g id="p07-arrow-fl-wrap" data-pptx-bounds="318 448 60 36">
+    <g id="p07-arrow-fl" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="318 448 60 36" data-pptx-av-adj1="val 44000" data-pptx-av-adj2="val 48000" fill="#B45309" stroke="none">
+    <path d="M 318 458.08 L 360.72 458.08 L 360.72 448 L 378 466 L 360.72 484 L 360.72 473.92 L 318 473.92 Z"/>
+    </g>
+  </g>
+
+  <!-- Upper Lane: NEW FL2 RUST PROXY (Critical Fail-Crash) -->
+  <g id="p07-fl2-lane" data-pptx-bounds="392 148 840 218">
+    <rect x="392" y="148" width="840" height="218" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <line x1="392" y1="148" x2="1232" y2="148" stroke="#B92B27" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/alert-triangle" x="416" y="164" width="22" height="22" fill="#B92B27" stroke-width="2"/>
+    <text x="448" y="180" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#B92B27">NEW CORE PROXY · FL2 (RUST)  —  CRITICAL FAIL-CRASH</text>
+
+    <!-- Verbatim Rust Panic Trace Box -->
+    <rect x="416" y="196" width="792" height="44" fill="#18222D"/>
+    <rect x="416" y="196" width="4" height="44" fill="#EF4444"/>
+    <text x="434" y="223" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#F87171">thread fl2_worker_thread panicked: <tspan fill="#F8FAFC">called Result::unwrap() on an Err value</tspan></text>
+
+    <!-- Two-Column FL2 Outcomes (17px Body) -->
+    <text x="416" y="270" font-size="17" fill="#18222D">
+      <tspan x="416" dy="0" font-weight="700">Primary failure — Global HTTP 5xx:</tspan>
+      <tspan x="416" dy="24" fill="#4A5568">Core proxy returned 5xx pages for all customer</tspan>
+      <tspan x="416" dy="24" fill="#4A5568">traffic, KV, and Access using Bot Management.</tspan>
+    </text>
+
+    <line x1="812" y1="256" x2="812" y2="348" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="832" y="270" font-size="17" fill="#18222D">
+      <tspan x="832" dy="0" font-weight="700">Secondary spike — CDN Latency:</tspan>
+      <tspan x="832" dy="24" fill="#4A5568">Observability auto-enriched uncaught panics</tspan>
+      <tspan x="832" dy="24" fill="#4A5568">with debug info, saturating edge CPU.</tspan>
+    </text>
+  </g>
+
+  <!-- Lower Lane: LEGACY FL PROXY (Silent Degradation — Targeted by after_effect: dim) -->
+  <g id="p07-fl-lane" data-pptx-bounds="392 384 840 162">
+    <rect x="392" y="384" width="840" height="162" fill="#F6F7F9"/>
+    <line x1="392" y1="384" x2="1232" y2="384" stroke="#CBD5E1" stroke-width="1"/>
+    <use data-icon="tabler-outline/alert-circle" x="416" y="402" width="22" height="22" fill="#B45309" stroke-width="2"/>
+    <text x="448" y="418" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#92400E">LEGACY CORE PROXY · FL  —  DEGRADED SILENT FAILURE (NO 5XX)</text>
+
+    <text x="416" y="454" font-size="17" fill="#18222D">
+      <tspan x="416" dy="0" font-weight="700">Bot score collapsed to zero:</tspan>
+      <tspan x="416" dy="24" fill="#4A5568">FL avoided 5xx crashes, but failed score</tspan>
+      <tspan x="416" dy="24" fill="#4A5568">generation assigned <tspan font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#18222D">bot_score = 0</tspan> globally.</tspan>
+    </text>
+
+    <line x1="812" y1="440" x2="812" y2="526" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="832" y="454" font-size="17" fill="#18222D">
+      <tspan x="832" dy="0" font-weight="700">Rule-dependent false positives:</tspan>
+      <tspan x="832" dy="24" fill="#4A5568">Customers with bot-score rules saw mass</tspan>
+      <tspan x="832" dy="24" fill="#4A5568">false positives; others stayed unaffected.</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Preallocation Capacity Bar (Visualizing ~60 vs 200 Cap vs >200 Breach) -->
+  <g id="p07-cap-scale" data-pptx-bounds="48 564 1184 98">
+    <line x1="48" y1="566" x2="1232" y2="566" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="48" y="588" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#18222D">RUNTIME MEMORY PREALLOCATION SCALE (ML FEATURES PER CONFIG FILE)</text>
+
+    <!-- Track Background (0..260 conceptual scale across 1184px; 200 cap at x=959) -->
+    <rect x="48" y="612" width="1184" height="24" fill="#E2E8F0"/>
+    <!-- Normal ~60 features (60/260 * 1184 = 273px) -->
+    <rect x="48" y="612" width="273" height="24" fill="#4A5568"/>
+    <!-- Oversized >200 breach (from 200=959px to 1232px) -->
+    <rect x="959" y="612" width="273" height="24" fill="#B92B27"/>
+    <!-- Hard 200 Cap Marker -->
+    <line x1="959" y1="604" x2="959" y2="642" stroke="#18222D" stroke-width="3"/>
+
+    <text x="60" y="629" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">~60 NORMAL</text>
+    <text x="338" y="629" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#4A5568">Preallocated headroom (60 → 200)</text>
+    <text x="972" y="629" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#FFFFFF">&gt;200 BREACH → PANIC</text>
+    <text x="959" y="657" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#18222D">HARD CAP: 200 FEATURES</text>
+  </g>
+
+  <!-- Zero-Collision path_right Causal Breach Marker (starts x=639, glides +320px to exact x=959 200-cap line) -->
+  <g id="p07-breach-marker" data-pptx-bounds="639 598 20 8">
+    <rect x="639" y="598" width="20" height="8" fill="#B92B27"/>
+  </g>
+
+  <!-- Footer -->
+  <g id="p07-footer" data-pptx-role="footer" data-pptx-bounds="48 674 1184 28" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <line x1="48" y1="674" x2="1232" y2="674" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="48" y="694" fill="#4A5568">SOURCE: CLOUDFLARE BLOG — "MEMORY PREALLOCATION" &amp; CORE PROXY SECTION (NOV 18, 2025)</text>
+    <text x="1232" y="694" text-anchor="end" font-weight="700" fill="#18222D">07 / 12</text>
+  </g>
+</svg>

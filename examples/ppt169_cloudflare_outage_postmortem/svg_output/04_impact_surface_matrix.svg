@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="p04-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Running Header Chrome -->
+  <g id="p04-header-chrome" data-pptx-role="header" data-pptx-bounds="48 20 1184 36" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <text x="48" y="38" font-weight="700" fill="#B92B27">03 · IMPACT ASSESSMENT</text>
+    <text x="242" y="38" fill="#4A5568">|  SIX PUBLISHED CLOUDFLARE PRODUCT SURFACES  ·  NOV 18, 2025</text>
+    <text x="1232" y="38" text-anchor="end" font-weight="700" fill="#18222D">ALL TIMESTAMPS UTC</text>
+    <line x1="48" y1="52" x2="1232" y2="52" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="48" y="50" width="112" height="4" fill="#B92B27"/>
+  </g>
+
+  <!-- Title & Lead -->
+  <g id="p04-title-group" data-pptx-bounds="48 64 1184 64">
+    <text x="48" y="92" font-size="27" font-weight="700" fill="#18222D">Six Product Surfaces Impacted Across Core Proxy, Auth, and Control Plane</text>
+    <text x="48" y="118" font-size="16" fill="#4A5568">FL2 proxy failures cascaded into Turnstile, Workers KV, Access, and Dashboard logins; email delivery stayed intact.</text>
+  </g>
+
+  <!-- Native Table #1: Impacted Product Surfaces Matrix (Explicit per-cell fills, band_row=false, 14px table font) -->
+  <g id="p04-impact-table" data-pptx-replace-with="table" data-pptx-bounds="48 140 1184 374" data-pptx-fallback-sha256="c5bbd1e7dee8d977b912eac2276dfe0d39175fbc1559d9164de8265cd641b016">
+    <metadata type="application/json">{
+      "schema": "ppt-master.semantic-table.v2",
+      "name": "p04-impact-table",
+      "x": 48,
+      "y": 140,
+      "width": 1184,
+      "height": 374,
+      "header_rows": 1,
+      "column_widths": [216, 134, 604, 230],
+      "row_heights": [38, 60, 52, 54, 60, 56, 54],
+      "style": {
+        "font_family": "Inter",
+        "font_size": 14,
+        "header_font_size": 14,
+        "header_fill": "#18222D",
+        "header_text": "#FFFFFF",
+        "body_fill": "#FFFFFF",
+        "band_row": false,
+        "body_text": "#18222D",
+        "valign": "middle",
+        "padding": 7
+      },
+      "defaults": {
+        "cell": {
+          "borders": {
+            "top": {"style": "none"},
+            "left": {"style": "none"},
+            "right": {"style": "none"},
+            "bottom": {"style": "solid", "color": "#CBD5E1", "width": 1}
+          }
+        }
+      },
+      "cell_styles": {
+        "sev-critical": {"fill": "#FDF2F2", "color": "#B92B27", "bold": true, "align": "ctr"},
+        "sev-degraded": {"fill": "#FEF3C7", "color": "#92400E", "bold": true, "align": "ctr"},
+        "sev-partial": {"fill": "#E2E8F0", "color": "#334155", "bold": true, "align": "ctr"},
+        "svc-white": {"fill": "#FFFFFF", "bold": true, "color": "#18222D", "align": "l"},
+        "svc-band": {"fill": "#F6F7F9", "bold": true, "color": "#18222D", "align": "l"},
+        "cell-white": {"fill": "#FFFFFF", "color": "#18222D", "align": "l"},
+        "cell-band": {"fill": "#F6F7F9", "color": "#18222D", "align": "l"},
+        "rec-white": {"fill": "#FFFFFF", "color": "#4A5568", "align": "l"},
+        "rec-band": {"fill": "#F6F7F9", "color": "#4A5568", "align": "l"}
+      },
+      "columns": [
+        {"text": "Product Surface", "align": "l", "bold": true},
+        {"text": "Severity Tier", "align": "ctr", "bold": true},
+        {"text": "Observed Failure Mode (Primary Record)", "align": "l", "bold": true},
+        {"text": "Recovery Window (UTC)", "align": "l", "bold": true}
+      ],
+      "rows": [
+        [
+          {"text": "Core CDN &amp; Security", "cell_style": "svc-white"},
+          {"text": "CRITICAL", "cell_style": "sev-critical"},
+          {"text": "FL2 returned HTTP 5xx + elevated CDN latency;\nlegacy FL set bot_score = 0 causing false positives.", "cell_style": "cell-white"},
+          {"text": "Core restored 14:30\nFull recovery 17:06", "cell_style": "rec-white"}
+        ],
+        [
+          {"text": "Turnstile", "cell_style": "svc-band"},
+          {"text": "CRITICAL", "cell_style": "sev-critical"},
+          {"text": "Turnstile widget failed to load across impact windows,\nblocking unauthenticated Dashboard logins.", "cell_style": "cell-band"},
+          {"text": "Mitigated 13:05 / 14:30\nFull recovery 17:06", "cell_style": "rec-band"}
+        ],
+        [
+          {"text": "Workers KV", "cell_style": "svc-white"},
+          {"text": "CRITICAL", "cell_style": "sev-critical"},
+          {"text": "Elevated HTTP 5xx errors because KV front-end gateway\ndepended on the failing FL2 core proxy.", "cell_style": "cell-white"},
+          {"text": "Proxy bypass 13:04–13:05\nCore restored 14:30", "cell_style": "rec-white"}
+        ],
+        [
+          {"text": "Cloudflare Access", "cell_style": "svc-band"},
+          {"text": "CRITICAL", "cell_style": "sev-critical"},
+          {"text": "Widespread auth failures until 13:05 bypass; existing\nsessions stayed intact &amp; failed logins blocked safely.", "cell_style": "cell-band"},
+          {"text": "Bypass/rollback 13:05\nConfigs recovered", "cell_style": "rec-band"}
+        ],
+        [
+          {"text": "Cloudflare Dashboard", "cell_style": "svc-white"},
+          {"text": "DEGRADED", "cell_style": "sev-degraded"},
+          {"text": "Mostly operational, but logins failed in two windows:\nKV/Turnstile outage, then post-restore retry backlog.", "cell_style": "cell-white"},
+          {"text": "Dip 1: 11:30–13:10\nDip 2: 14:40–15:30", "cell_style": "rec-white"}
+        ],
+        [
+          {"text": "Email Security", "cell_style": "svc-band"},
+          {"text": "PARTIAL", "cell_style": "sev-partial"},
+          {"text": "Delivery unaffected; temporary IP reputation loss reduced\nspam accuracy; Auto Move failures remediated.", "cell_style": "cell-band"},
+          {"text": "No critical impact\nMessages reviewed", "cell_style": "rec-band"}
+        ]
+      ]
+    }</metadata>
+
+    <!-- Header Row Band -->
+    <rect x="48" y="140" width="1184" height="38" fill="#18222D"/>
+    <text x="60" y="164" font-size="14" font-weight="700" fill="#FFFFFF">Product Surface</text>
+    <text x="331" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Severity Tier</text>
+    <text x="410" y="164" font-size="14" font-weight="700" fill="#FFFFFF">Observed Failure Mode (Primary Record)</text>
+    <text x="1014" y="164" font-size="14" font-weight="700" fill="#FFFFFF">Recovery Window (UTC)</text>
+
+    <!-- Row 0 (y=178..238, h=60) -->
+    <rect x="48" y="178" width="216" height="60" fill="#FFFFFF"/>
+    <rect x="264" y="178" width="134" height="60" fill="#FDF2F2"/>
+    <rect x="398" y="178" width="604" height="60" fill="#FFFFFF"/>
+    <rect x="1002" y="178" width="230" height="60" fill="#FFFFFF"/>
+    <text x="60" y="213" font-size="14" font-weight="700" fill="#18222D">Core CDN &amp; Security</text>
+    <text x="331" y="213" text-anchor="middle" font-size="14" font-weight="700" fill="#B92B27">CRITICAL</text>
+    <text x="410" y="203" font-size="14" fill="#18222D">
+      <tspan x="410" dy="0">FL2 returned HTTP 5xx + elevated CDN latency;</tspan>
+      <tspan x="410" dy="19">legacy FL set bot_score = 0 causing false positives.</tspan>
+    </text>
+    <text x="1014" y="203" font-size="14" fill="#4A5568">
+      <tspan x="1014" dy="0">Core restored 14:30</tspan>
+      <tspan x="1014" dy="19">Full recovery 17:06</tspan>
+    </text>
+    <line x1="48" y1="238" x2="1232" y2="238" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Row 1 (y=238..290, h=52) -->
+    <rect x="48" y="238" width="216" height="52" fill="#F6F7F9"/>
+    <rect x="264" y="238" width="134" height="52" fill="#FDF2F2"/>
+    <rect x="398" y="238" width="604" height="52" fill="#F6F7F9"/>
+    <rect x="1002" y="238" width="230" height="52" fill="#F6F7F9"/>
+    <text x="60" y="269" font-size="14" font-weight="700" fill="#18222D">Turnstile</text>
+    <text x="331" y="269" text-anchor="middle" font-size="14" font-weight="700" fill="#B92B27">CRITICAL</text>
+    <text x="410" y="259" font-size="14" fill="#18222D">
+      <tspan x="410" dy="0">Turnstile widget failed to load across impact windows,</tspan>
+      <tspan x="410" dy="18">blocking unauthenticated Dashboard logins.</tspan>
+    </text>
+    <text x="1014" y="259" font-size="14" fill="#4A5568">
+      <tspan x="1014" dy="0">Mitigated 13:05 / 14:30</tspan>
+      <tspan x="1014" dy="18">Full recovery 17:06</tspan>
+    </text>
+    <line x1="48" y1="290" x2="1232" y2="290" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Row 2 (y=290..344, h=54) -->
+    <rect x="48" y="290" width="216" height="54" fill="#FFFFFF"/>
+    <rect x="264" y="290" width="134" height="54" fill="#FDF2F2"/>
+    <rect x="398" y="290" width="604" height="54" fill="#FFFFFF"/>
+    <rect x="1002" y="290" width="230" height="54" fill="#FFFFFF"/>
+    <text x="60" y="322" font-size="14" font-weight="700" fill="#18222D">Workers KV</text>
+    <text x="331" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#B92B27">CRITICAL</text>
+    <text x="410" y="312" font-size="14" fill="#18222D">
+      <tspan x="410" dy="0">Elevated HTTP 5xx errors because KV front-end gateway</tspan>
+      <tspan x="410" dy="18">depended on the failing FL2 core proxy.</tspan>
+    </text>
+    <text x="1014" y="312" font-size="14" fill="#4A5568">
+      <tspan x="1014" dy="0">Proxy bypass 13:04–13:05</tspan>
+      <tspan x="1014" dy="18">Core restored 14:30</tspan>
+    </text>
+    <line x1="48" y1="344" x2="1232" y2="344" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Row 3 (y=344..404, h=60) -->
+    <rect x="48" y="344" width="216" height="60" fill="#F6F7F9"/>
+    <rect x="264" y="344" width="134" height="60" fill="#FDF2F2"/>
+    <rect x="398" y="344" width="604" height="60" fill="#F6F7F9"/>
+    <rect x="1002" y="344" width="230" height="60" fill="#F6F7F9"/>
+    <text x="60" y="379" font-size="14" font-weight="700" fill="#18222D">Cloudflare Access</text>
+    <text x="331" y="379" text-anchor="middle" font-size="14" font-weight="700" fill="#B92B27">CRITICAL</text>
+    <text x="410" y="369" font-size="14" fill="#18222D">
+      <tspan x="410" dy="0">Widespread auth failures until 13:05 bypass; existing</tspan>
+      <tspan x="410" dy="19">sessions stayed intact &amp; failed logins blocked safely.</tspan>
+    </text>
+    <text x="1014" y="369" font-size="14" fill="#4A5568">
+      <tspan x="1014" dy="0">Bypass/rollback 13:05</tspan>
+      <tspan x="1014" dy="19">Configs recovered</tspan>
+    </text>
+    <line x1="48" y1="404" x2="1232" y2="404" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Row 4 (y=404..460, h=56) -->
+    <rect x="48" y="404" width="216" height="56" fill="#FFFFFF"/>
+    <rect x="264" y="404" width="134" height="56" fill="#FEF3C7"/>
+    <rect x="398" y="404" width="604" height="56" fill="#FFFFFF"/>
+    <rect x="1002" y="404" width="230" height="56" fill="#FFFFFF"/>
+    <text x="60" y="437" font-size="14" font-weight="700" fill="#18222D">Cloudflare Dashboard</text>
+    <text x="331" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">DEGRADED</text>
+    <text x="410" y="427" font-size="14" fill="#18222D">
+      <tspan x="410" dy="0">Mostly operational, but logins failed in two windows:</tspan>
+      <tspan x="410" dy="18">KV/Turnstile outage, then post-restore retry backlog.</tspan>
+    </text>
+    <text x="1014" y="427" font-size="14" fill="#4A5568">
+      <tspan x="1014" dy="0">Dip 1: 11:30–13:10</tspan>
+      <tspan x="1014" dy="18">Dip 2: 14:40–15:30</tspan>
+    </text>
+    <line x1="48" y1="460" x2="1232" y2="460" stroke="#CBD5E1" stroke-width="1"/>
+
+    <!-- Row 5 (y=460..514, h=54) -->
+    <rect x="48" y="460" width="216" height="54" fill="#F6F7F9"/>
+    <rect x="264" y="460" width="134" height="54" fill="#E2E8F0"/>
+    <rect x="398" y="460" width="604" height="54" fill="#F6F7F9"/>
+    <rect x="1002" y="460" width="230" height="54" fill="#F6F7F9"/>
+    <text x="60" y="492" font-size="14" font-weight="700" fill="#18222D">Email Security</text>
+    <text x="331" y="492" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">PARTIAL</text>
+    <text x="410" y="482" font-size="14" fill="#18222D">
+      <tspan x="410" dy="0">Delivery unaffected; temporary IP reputation loss reduced</tspan>
+      <tspan x="410" dy="18">spam accuracy; Auto Move failures remediated.</tspan>
+    </text>
+    <text x="1014" y="482" font-size="14" fill="#4A5568">
+      <tspan x="1014" dy="0">No critical impact</tspan>
+      <tspan x="1014" dy="18">Messages reviewed</tspan>
+    </text>
+    <line x1="48" y1="514" x2="1232" y2="514" stroke="#CBD5E1" stroke-width="1"/>
+  </g>
+
+  <!-- Bottom Secondary-Impact Forensic Callouts (17px Body, Balanced Padding, Targeted by after_effect: dim) -->
+  <g id="p04-callout-dashboard" data-pptx-bounds="48 536 576 112">
+    <rect x="48" y="536" width="576" height="112" fill="#F6F7F9"/>
+    <line x1="48" y1="536" x2="624" y2="536" stroke="#CBD5E1" stroke-width="1"/>
+    <use data-icon="tabler-outline/clock" x="66" y="556" width="18" height="18" fill="#B45309" stroke-width="2"/>
+    <text x="92" y="570" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#92400E">DUAL DASHBOARD LOGIN DIPS (150 MIN TOTAL)</text>
+    <text x="66" y="600" font-size="17" fill="#18222D">
+      <tspan x="66" dy="0"><tspan font-weight="700">11:30–13:10 (100m):</tspan> KV + Turnstile blocked logins.</tspan>
+      <tspan x="66" dy="25"><tspan font-weight="700">14:40–15:30 (50m):</tspan> Retry backlog cleared via scaling.</tspan>
+    </text>
+  </g>
+
+  <g id="p04-callout-latency" data-pptx-bounds="656 536 576 112">
+    <rect x="656" y="536" width="576" height="112" fill="#F6F7F9"/>
+    <line x1="656" y1="536" x2="1232" y2="536" stroke="#B92B27" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/cpu" x="674" y="556" width="18" height="18" fill="#B92B27" stroke-width="2"/>
+    <text x="700" y="570" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#B92B27">CDN LATENCY AMPLIFICATION (OBSERVABILITY CPU)</text>
+    <text x="674" y="600" font-size="17" fill="#18222D">
+      <tspan x="674" dy="0">Debugging systems auto-enriched uncaught FL2</tspan>
+      <tspan x="674" dy="25">panics, burning heavy CPU and spiking latency.</tspan>
+    </text>
+  </g>
+
+  <!-- Footer -->
+  <g id="p04-footer" data-pptx-role="footer" data-pptx-bounds="48 674 1184 28" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <line x1="48" y1="674" x2="1232" y2="674" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="48" y="694" fill="#4A5568">SOURCE: CLOUDFLARE BLOG IMPACT TABLE &amp; CONTROL-PLANE SECTION (NOV 18, 2025) · ALL TIMES UTC</text>
+    <text x="1232" y="694" text-anchor="end" font-weight="700" fill="#18222D">04 / 12</text>
+  </g>
+</svg>

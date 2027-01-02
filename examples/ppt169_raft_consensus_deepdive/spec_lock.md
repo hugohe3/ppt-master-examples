@@ -7,42 +7,29 @@
 
 ## communication
 - primary_language: zh-CN
-- audience: Distributed systems engineers, computer science graduate students, and technical architects studying Raft
-- objective: Explain the Raft consensus algorithm (USENIX ATC'14 §1–§11) systematically with engineering rigor, native tables/charts/equations, and interactive safety proofs / Understand why Raft decomposes Paxos into leader election, log replication, and safety, verify core invariants and Fig. 8/Fig. 10 failure traps, and apply production extensions and timing parameters
-- core_message: Understandability is a first-class systems goal: strong leadership, orthogonal decomposition, and state-space reduction deliver Paxos-equivalent safety in a directly implementable protocol
+- audience: Distributed-systems engineers, graduate systems researchers, and infrastructure architects
+- objective: Explain the complete Raft consensus algorithm (USENIX ATC '14) from first principles through state transitions, safety proofs, practical engineering extensions, and controlled empirical evidence / Understand Raft's orthogonal decomposition, exact Figure 2 RPC/state contract, Figure 8 subtle commit pitfall, Figure 3 safety invariants, joint consensus, CoW snapshots, and empirical evaluation
+- core_message: Understandability is a first-class systems-design goal: strong leadership, unidirectional log flow, and state-space reduction yield a consensus protocol as fast and safe as Paxos yet demonstrably easier to learn, verify, and implement
 - consumption_mode: balanced
 
 ## project
 - outline_mode: planned
 - page_count: 14
 
-## mode
-- mode: instructional
-
-## visual_style
-- visual_style: custom
-- visual_style_behavior: Academic distributed-systems engineering blueprint marrying deep navy bookend cover/closing canvases (`#0B192C` / `#0F223D`) with crisp pale-blueprint and paper-white inner slides (`#F8FAFC` / `#FFFFFF`), sharp Swiss-grid alignment, single-weight schematic rules, clean monospace protocol identifiers, generous negative space, and transparent 3D isometric assets floating cleanly without dark backing boxes or nested card bloat.
-- visual_style_references: blueprint, swiss-minimal
-
 ## colors
-- bg: #F8FAFC
-- secondary_bg: #0B192C
-- primary: #1D4ED8
-- accent: #0D9488
-- secondary_accent: #D97706
-- text: #0F172A
-- secondary_text: #475569
+- bg: #0B1524
+- secondary_bg: #F6F8FB
+- primary: #1D6FA5
+- accent: #D97706
+- secondary_accent: #0EA5E9
+- text: #141B24
+- secondary_text: #4A5A6D
 - divider: #CBD5E1
 
-## typography
-- title_family: Microsoft YaHei, Segoe UI
-- body_family: Microsoft YaHei, Segoe UI
-- code_family: Consolas, Microsoft YaHei
-- body: 18
-- title: 36
-- subtitle: 20
-- annotation: 15
-- font_family: Space Grotesk, Noto Sans SC / Inter, Noto Sans SC
+## icons
+- library: tabler-outline
+- inventory: tabler-outline/server, tabler-outline/cpu, tabler-outline/network, tabler-outline/shield, tabler-outline/clock, tabler-outline/database, tabler-outline/code, tabler-outline/check, tabler-outline/alert-circle, tabler-outline/lock, tabler-outline/users-group, tabler-outline/layers-linked, tabler-outline/git-branch, tabler-outline/refresh, tabler-outline/file-text, tabler-outline/chart-bar
+- stroke_width: 2
 
 ## images
 - image_01: images/cover_iso_fit.jpg | source=user | crop=adaptive
@@ -54,9 +41,9 @@
 ## page_rhythm
 - P01: anchor
 - P02: dense
-- P03: breathing
+- P03: anchor
 - P04: dense
-- P05: breathing
+- P05: dense
 - P06: dense
 - P07: dense
 - P08: dense
@@ -67,12 +54,18 @@
 - P13: dense
 - P14: anchor
 
+## page_visualizations
+- P04: table/record_table
+- P09: table/comparison_matrix
+- P12: chart/grouped_bar_chart
+- P13: chart/line_chart
+
 ## pptx_structure
 - mode: flat
 
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- Do not generate or fetch any new external images; reuse only the 5 pre-staged isometric assets (user)
-- Do not place dark backdrop boxes behind transparent RGBA isometric slices (user)
-- Do not use tiny 10pt body text or high-risk missing-glyph Unicode symbols such as ↗ ↘ ▸ ➔ (user)
+- No AI-generated images (user)
+- No 4-color neon cyan+emerald+amber+red traffic-light rainbow palette (user)
+- No gratuitous every-box entrance animations on static tables, charts, or reference slides (user)

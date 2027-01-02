@@ -1,77 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
-     data-pptx-page-role="cover" font-family="'Inter', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="cover" font-family="'Inter', sans-serif">
   <defs>
-    <linearGradient id="cover-left-scrim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B1622" stop-opacity="0.95"/>
-      <stop offset="30%" stop-color="#0B1622" stop-opacity="0.90"/>
-      <stop offset="48%" stop-color="#0B1622" stop-opacity="0.74"/>
-      <stop offset="62%" stop-color="#0B1622" stop-opacity="0.38"/>
-      <stop offset="76%" stop-color="#0B1622" stop-opacity="0.12"/>
-      <stop offset="90%" stop-color="#0B1622" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#0B1622" stop-opacity="0.00"/>
+    <linearGradient id="cover-scrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14181D" stop-opacity="0.86"/>
+      <stop offset="44%" stop-color="#14181D" stop-opacity="0.72"/>
+      <stop offset="66%" stop-color="#14181D" stop-opacity="0.22"/>
+      <stop offset="86%" stop-color="#14181D" stop-opacity="0.0"/>
     </linearGradient>
-    <linearGradient id="cover-bottom-scrim" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0B1622" stop-opacity="0.00"/>
-      <stop offset="66%" stop-color="#0B1622" stop-opacity="0.00"/>
-      <stop offset="84%" stop-color="#0B1622" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#0B1622" stop-opacity="0.90"/>
+    <linearGradient id="bottom-scrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14181D" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#14181D" stop-opacity="0.62"/>
     </linearGradient>
   </defs>
 
-  <!-- Native background promotion -->
-  <rect id="cover-bg" x="0" y="0" width="1280" height="720" fill="#0E1D2D"/>
+  <rect id="slide-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#14181D"/>
+  <image id="cover-hero-photo" data-pptx-role="background" href="../images/cover_heatpump_dawn.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect id="cover-left-scrim" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#cover-scrim)"/>
+  <rect id="cover-foot-scrim" data-pptx-role="decoration" x="0" y="576" width="1280" height="144" fill="url(#bottom-scrim)"/>
 
-  <!-- Full-bleed documentary dawn photograph -->
-  <image id="cover-photo" data-pptx-role="background" href="../images/cover_heatpump_dawn.jpg"
-         x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
-
-  <!-- Directional translucent architectural scrims -->
-  <rect id="cover-scrim-left" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#cover-left-scrim)"/>
-  <rect id="cover-scrim-bottom" data-pptx-role="decoration" x="0" y="0" width="1280" height="720" fill="url(#cover-bottom-scrim)"/>
-
-  <!-- Top architectural coordinate bar (kept inside dark left scrim for high contrast) -->
-  <g id="cover-kicker" data-pptx-bounds="72 56 620 32" font-family="'IBM Plex Mono', monospace">
-    <text x="72" y="76" font-size="15" font-weight="700" letter-spacing="1.4" fill="#F07B51">SEED ROUND  ·  UK &amp; DACH  ·  2026</text>
+  <g id="cover-eyebrow" data-pptx-bounds="72 52 580 28" fill="#E8723E">
+    <rect x="72" y="56" width="3" height="20"/>
+    <text x="86" y="72" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" letter-spacing="1.4">SEED ROUND · EUROPEAN CLIMATE INFRASTRUCTURE</text>
   </g>
 
-  <!-- Persistent Morph datum rule (morphs to Slide 02 header rule) -->
-  <g id="datum-rule" data-pptx-bounds="72 122 84 6">
-    <rect x="72" y="122" width="84" height="5" fill="#E86A3E"/>
+  <g id="cover-wordmark" data-pptx-bounds="72 200 580 120">
+    <text x="72" y="286" font-family="'Space Grotesk', sans-serif" font-size="78" font-weight="700" fill="#F5F6F7" letter-spacing="-1.5">HEATLINE</text>
   </g>
 
-  <!-- Monumental Cover Title & Thesis -->
-  <g id="cover-title" data-pptx-bounds="72 146 612 316">
-    <text x="72" y="220" font-family="'Space Grotesk', sans-serif" font-size="76" font-weight="700"
-          letter-spacing="-1.5" fill="#F4F1EA">Heatline</text>
-    <text x="72" y="282" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="400"
-          fill="#F0F4F8">Capacity Operating System for<tspan x="72" dy="38">European Heat-Pump Installers</tspan></text>
-    <text x="72" y="384" font-size="20" fill="#DCE6F0">Turning multi-month crew, certification, and grid<tspan x="72" dy="29">constraints into scheduled commissioning output.</tspan></text>
+  <g id="horizon-bar" data-pptx-bounds="72 324 124 4">
+    <rect x="72" y="324" width="124" height="4" fill="#E8723E"/>
   </g>
 
-  <!-- Architectural Seed Metadata Strip -->
-  <g id="cover-meta" data-pptx-bounds="72 496 600 132">
-    <line x1="72" y1="500" x2="664" y2="500" stroke="#364E66" stroke-width="1"/>
-    <!-- Col 1 -->
-    <text x="72" y="528" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#C4D4E4">ROUND TARGET</text>
-    <text x="72" y="566" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="700" fill="#F4F1EA">€3.5M Seed</text>
-    <text x="72" y="596" font-size="18" fill="#F07B51">Illustrative</text>
-    <!-- Divider 1 -->
-    <line x1="264" y1="518" x2="264" y2="606" stroke="#2D4359" stroke-width="1"/>
-    <!-- Col 2 -->
-    <text x="284" y="528" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#C4D4E4">2025 REBOUND</text>
-    <text x="284" y="566" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="700" fill="#4CC095">+11% YoY</text>
-    <text x="284" y="596" font-size="18" fill="#DCE6F0">Outsold boilers</text>
-    <!-- Divider 2 -->
-    <line x1="484" y1="518" x2="484" y2="606" stroke="#2D4359" stroke-width="1"/>
-    <!-- Col 3 -->
-    <text x="504" y="528" font-family="'IBM Plex Mono', monospace" font-size="15" fill="#C4D4E4">INITIAL WEDGE</text>
-    <text x="504" y="566" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="700" fill="#F4F1EA">UK → DACH</text>
-    <text x="504" y="596" font-size="18" fill="#DCE6F0">6+ crew firms</text>
+  <g id="cover-thesis" data-pptx-bounds="72 350 612 196">
+    <text x="72" y="384" font-family="'Space Grotesk', sans-serif" font-size="29" font-weight="700" fill="#F5F6F7">Capacity-planning software for Europe's<tspan x="72" dy="40">residential heat-pump bottleneck</tspan></text>
+    <text x="72" y="472" font-size="19" fill="#C4CDD6">Scheduling certified crews, apprentice reskilling,<tspan x="72" dy="28">and grant milestones across multi-week installs.</tspan></text>
   </g>
 
-  <!-- Quiet bottom attribution disclosure -->
-  <g id="cover-footer" data-pptx-role="footer" data-pptx-bounds="72 660 1136 32" fill="#D5E0EB" font-size="13">
-    <text x="72" y="682">Public market &amp; policy data attributed throughout; all Heatline company, product, traction, and round figures are illustrative.</text>
-    <text x="1208" y="682" font-family="'IBM Plex Mono', monospace" text-anchor="end">01 / 15</text>
+  <g id="cover-meta" data-pptx-bounds="72 604 652 72" data-pptx-role="footer">
+    <line x1="72" y1="608" x2="648" y2="608" stroke="#48535E" stroke-width="1"/>
+    <text x="72" y="638" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#F5F6F7">€2.5M SEED ROUND (ILLUSTRATIVE)</text>
+    <text x="72" y="664" font-family="'IBM Plex Mono', monospace" font-size="14" fill="#B0BCC7">UK &amp; DACH · ALL HEATLINE METRICS LABELLED ILLUSTRATIVE</text>
   </g>
 </svg>

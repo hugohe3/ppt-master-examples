@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="'Inter', sans-serif">
+  <rect id="p06-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+
+  
+  <g id="p06-header-chrome" data-pptx-role="header" data-pptx-bounds="48 20 1184 36" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <text x="48" y="38" font-weight="700" fill="#B92B27">05 · ROOT CAUSE I — DATABASE LAYER</text>
+    <text x="342" y="38" fill="#4A5568">|  CLICKHOUSE PERMISSIONS CHANGE &amp; UNFILTERED METADATA QUERY</text>
+    <text x="1232" y="38" text-anchor="end" font-weight="700" fill="#18222D">ALL TIMESTAMPS UTC</text>
+    <line x1="48" y1="52" x2="1232" y2="52" stroke="#CBD5E1" stroke-width="1" />
+    <rect x="48" y="50" width="112" height="4" fill="#B92B27" />
+  </g>
+
+  
+  <g id="p06-title-group" data-pptx-bounds="48 64 1184 64">
+    <text x="48" y="92" font-size="27" font-weight="700" fill="#18222D">Explicit r0 Grants Exposed an Unfiltered system.columns Metadata Query</text>
+    <text x="48" y="118" font-size="16" fill="#4A5568">A security-motivated ClickHouse grant at 11:05 UTC returned duplicate r0 shard columns, doubling the feature file past 200 rows.</text>
+  </g>
+
+  
+  <g id="p06-sql-panel" data-pptx-bounds="48 144 560 508">
+    <rect x="48" y="144" width="560" height="508" fill="#18222D" />
+    <rect x="48" y="144" width="560" height="44" fill="#22303F" />
+    
+  <g transform="translate(68, 156) scale(0.833333333333)" fill="none" stroke="#F87171" stroke-width="2">
+    <path d="M5 7l5 5l-5 5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M12 19l7 0" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="98" y="171" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F8FAFC">VERBATIM BOT MGMT FEATURE QUERY</text>
+
+    
+    <rect x="64" y="344" width="528" height="32" fill="#3B1D24" />
+    <rect x="64" y="344" width="4" height="32" fill="#EF4444" />
+
+    
+    <text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="226">
+      <tspan>01</tspan>
+      </text><text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="254"><tspan>02</tspan>
+      </text><text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="282"><tspan>03</tspan>
+      </text><text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="310"><tspan>04</tspan>
+      </text><text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="338"><tspan>05</tspan>
+      </text><text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="366"><tspan>06</tspan>
+      </text><text fill="#94A3B8" font-family="'IBM Plex Mono', monospace" font-size="16" x="72" y="394"><tspan>07</tspan>
+    </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="112" y="226">
+      <tspan font-weight="700" fill="#CBD5E1">SELECT</tspan>
+      </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="132" y="254"><tspan>name,</tspan>
+      </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="132" y="282"><tspan>type</tspan>
+      </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="112" y="310"><tspan font-weight="700" fill="#CBD5E1">FROM <tspan font-weight="400" fill="#F8FAFC">system.columns</tspan></tspan>
+      </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="112" y="338"><tspan font-weight="700" fill="#CBD5E1">WHERE</tspan>
+      </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="132" y="366"><tspan>table = 'http_requests_features'</tspan>
+      </text><text fill="#F8FAFC" font-family="'IBM Plex Mono', monospace" font-size="16" x="112" y="394"><tspan font-weight="700" fill="#CBD5E1">ORDER BY <tspan font-weight="400" fill="#F8FAFC">name;</tspan></tspan>
+    </text><rect x="68" y="454" width="520" height="174" fill="#22303F" />
+    
+    <text x="86" y="484" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F87171">UNVALIDATED ASSUMPTION (NO DATABASE FILTER)</text>
+    <text fill="#F8FAFC" font-size="17" x="86" y="516">
+      <tspan>The query omitted <tspan font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="700" fill="#F87171">AND database = 'default'</tspan>.</tspan>
+      </text><text fill="#F8FAFC" font-size="17" x="86" y="545"><tspan fill="#CBD5E1">Before 11:05 UTC, ClickHouse distributed subqueries</tspan>
+      </text><text fill="#F8FAFC" font-size="17" x="86" y="571"><tspan fill="#CBD5E1">used a shared account so metadata showed only</tspan>
+      </text><text fill="#F8FAFC" font-size="17" x="86" y="597"><tspan fill="#CBD5E1"><tspan font-family="'IBM Plex Mono', monospace" font-size="15" fill="#F8FAFC">default</tspan>. Explicit <tspan font-family="'IBM Plex Mono', monospace" font-size="15" fill="#F8FAFC">r0</tspan> grants exposed shard rows too.</tspan>
+    </text></g>
+
+  
+  <g id="p06-before-lane" data-pptx-bounds="632 144 600 202">
+    <rect x="632" y="144" width="600" height="202" fill="#F6F7F9" />
+    <line x1="632" y1="144" x2="1232" y2="144" stroke="#CBD5E1" stroke-width="1" />
+    <text x="652" y="174" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#4A5568">BEFORE 11:05 UTC · IMPLICIT ACCESS ONLY (BASELINE)</text>
+
+    
+    <rect x="652" y="196" width="166" height="122" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    
+  <g transform="translate(668, 210) scale(0.833333333333)" fill="none" stroke="#4A5568" stroke-width="2">
+    <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 6v6a8 3 0 0 0 16 0v-6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 12v6a8 3 0 0 0 16 0v-6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="696" y="226" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#18222D">default DB</text>
+    <text fill="#4A5568" font-size="16" x="668" y="256">
+      <tspan>Distributed table</tspan>
+      </text><text fill="#4A5568" font-size="16" x="668" y="278"><tspan>only visible in</tspan>
+      </text><text fill="#4A5568" font-size="16" x="668" y="300"><tspan>system.columns</tspan>
+    </text><g id="p06-arrow-before" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="834 242 66 32" data-pptx-av-adj1="val 44000" data-pptx-av-adj2="val 48000" fill="#4A5568" stroke="none">
+    <path d="M 834 250.96 L 884.64 250.96 L 884.64 242 L 900 258 L 884.64 274 L 884.64 265.04 L 834 265.04 Z" />
+    </g>
+
+    
+    <rect x="916" y="196" width="296" height="122" fill="#FFFFFF" stroke="#18222D" stroke-width="1.5" />
+    
+  <g transform="translate(934, 210) scale(0.833333333333)" fill="none" stroke="#18222D" stroke-width="2">
+    <path d="M5 12l5 5l10 -10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="962" y="226" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#18222D">VALID FEATURE FILE</text>
+    <text x="934" y="266" font-size="30" font-weight="700" fill="#18222D">~60 <tspan font-size="16" font-weight="400" fill="#4A5568">unique features</tspan></text>
+    <text x="934" y="298" font-size="16" fill="#4A5568">Well below 200-feature proxy cap</text>
+  </g>
+
+  
+  <g id="p06-after-sources" data-pptx-bounds="632 368 258 284">
+    <rect x="632" y="368" width="258" height="284" fill="#FDF2F2" />
+    <line x1="632" y1="368" x2="890" y2="368" stroke="#B92B27" stroke-width="1.5" />
+    <text x="648" y="396" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#B92B27">AFTER 11:05 UTC · DUPLICATED</text>
+
+    <rect x="648" y="414" width="226" height="92" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="664" y="440" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#18222D">1. default DB</text>
+    <text fill="#4A5568" font-size="16" x="664" y="468">
+      <tspan>Original distributed</tspan>
+      </text><text fill="#4A5568" font-size="16" x="664" y="490"><tspan>table columns (~60)</tspan>
+    </text><rect x="648" y="522" width="226" height="110" fill="#FFFFFF" stroke="#B92B27" stroke-width="1.5" />
+    <text x="664" y="548" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#B92B27">2. + r0 SHARD DB</text>
+    <text fill="#18222D" font-size="16" x="664" y="576">
+      <tspan>Explicit grants expose</tspan>
+      </text><text fill="#18222D" font-size="16" x="664" y="598"><tspan>underlying shard rows</tspan>
+      </text><text fill="#18222D" font-size="16" x="664" y="620"><tspan font-weight="700" fill="#B92B27">(duplicate entries)</tspan>
+    </text></g>
+
+  
+  <g id="p06-flow-arrow" data-pptx-bounds="900 492 54 36">
+    <g id="p06-arrow-after" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="900 492 54 36" data-pptx-av-adj1="val 44000" data-pptx-av-adj2="val 50000" fill="#B92B27" stroke="none">
+    <path d="M 900 502.08 L 936 502.08 L 936 492 L 954 510 L 936 528 L 936 517.92 L 900 517.92 Z" />
+    </g>
+  </g>
+
+  
+  <g id="morph-feature-payload" data-pptx-bounds="964 368 268 284">
+    <rect x="964" y="368" width="268" height="284" fill="#18222D" />
+    
+    
+  <g transform="translate(984, 404)" fill="none" stroke="#EF4444" stroke-width="2">
+    <path d="M4 6c0 1.657 3.582 3 8 3s8 -1.343 8 -3s-3.582 -3 -8 -3s-8 1.343 -8 3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 6v6c0 1.657 3.582 3 8 3c.537 0 1.062 -.02 1.57 -.058" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M20 13.5v-7.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M4 12v6c0 1.657 3.582 3 8 3c.384 0 .762 -.01 1.132 -.03" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M22 22l-5 -5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M17 22l5 -5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+    <text x="1016" y="421" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F87171">OVERSIZED PAYLOAD</text>
+
+    <text x="984" y="488" font-size="48" font-weight="700" fill="#EF4444">&gt;200</text>
+    <text x="984" y="516" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F8FAFC">FEATURE ROWS OUTPUT</text>
+
+    <line x1="984" y1="536" x2="1212" y2="536" stroke="#334155" stroke-width="1" />
+
+    <text fill="#CBD5E1" font-size="16" x="984" y="566">
+      <tspan>• More than 2× file size</tspan>
+      </text><text fill="#CBD5E1" font-size="16" x="984" y="592"><tspan>• Exceeds 200 runtime cap</tspan>
+      </text><text fill="#CBD5E1" font-size="16" x="984" y="618"><tspan>• Pushed globally every 5m</tspan>
+    </text></g>
+
+  
+  <g id="p06-footer" data-pptx-role="footer" data-pptx-bounds="48 674 1184 28" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <line x1="48" y1="674" x2="1232" y2="674" stroke="#CBD5E1" stroke-width="1" />
+    <text x="48" y="694" fill="#4A5568">SOURCE: CLOUDFLARE BLOG — "THE QUERY BEHAVIOUR CHANGE" (NOV 18, 2025) · ALL TIMES UTC</text>
+    <text x="1232" y="694" text-anchor="end" font-weight="700" fill="#18222D">06 / 12</text>
+  </g>
+</svg>

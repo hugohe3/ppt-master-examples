@@ -1,17 +1,10 @@
-# ppt169_solar_cheapest_power
+# 光伏为什么最便宜，以及它开始变贵 (`ppt169_solar_cheapest_power`)
 
-- Canvas format: ppt169 (1280×720, 14 slides, Simplified Chinese `zh-CN`, `data`)
-- Updated: 2026-12-10
-- Sources: 90 verified external facts from Lazard LCOE+ 2026, IRENA, NREL, IEA, BloombergNEF, Berkeley Lab, Ember, Our World in Data, and Pexapark, archived in `sources/`
-- Workflow: Default 3-stage pipeline; zero AI image generation (100% pure native DrawingML vectors, charts, and semantic table)
-- Visual style: Swiss Minimal Energy Economics (pure `#FFFFFF` canvas, `#111111` structural ink, `#C8102E` crimson reversal highlights, `#9A5D0A` solar ochre, `#4B5966` institutional slate)
-- Native craft:
-  - 7 native PowerPoint charts (preserving the explicit 2022 missing-edition gap on Lazard LCOE & LCOS charts) + 1 native 4-methodology comparison table (`P13`)
-  - 11 Office preset shapes, 20 synced vector icons, and 8 clickable primary-source hyperlinks (`P14`)
-  - Full-spectrum native PowerPoint motion (`animations.json`): 6 transition types, 5 deterministic Morph transitions, 8 entrance types, 4 emphasis types, 3 zero-collision motion paths (`path_right` ×2, `path_up` ×1), 2 exits, 3 dims, and a Slide 13 interactive `trigger_shape` firming-cost quote reveal
-  - Complete 14-slide Simplified Chinese speaker notes
+- **Slides**: 14 (`1280×720`, PPT 16:9)
+- **Updated**: 2027-01-02
+- **Summary**: 《光伏为什么成了最便宜的电》（14 页纯矢量能源经济数据研报，最新 PPT Master Guided Mode + RYB 硅晶靛蓝/光伏琥珀金 + 开放发丝线 + 纯页面切换重制，Gemini 4 Neon XHigh）。严格核验 Lazard LCOE+ 2026、IRENA、IEA、NREL 等 90 条一手证据并诚实保留 2022 缺失年份断口，含 9 张原生 Excel 图表（109/109 点零误差）、1 张原生对比表、12 条可点击一手文献链接与 5 族 OFL 字体子集嵌入。
 
 ## Exports
 
-- `exports/ppt169_solar_cheapest_power.pptx` — shape-based native DrawingML export
-- `exports/ppt169_solar_cheapest_power_native_charts_tables.pptx` — editable native PowerPoint charts and table export
+- `exports/ppt169_solar_cheapest_power.pptx`
+- `exports/ppt169_solar_cheapest_power_native_charts_tables.pptx`

@@ -5,23 +5,26 @@
 
 | Item | Value |
 | --- | --- |
-| Project Name | Attention Is All You Need |
+| Project Name | 343_neon_attention_is_all_you_need_20270102 |
 | Canvas Format | PPT 16:9 (1280×720) |
 | Outline Mode | planned |
 | Page Count | 15 |
 | Primary Language | en-US |
-| Target Audience | Machine learning engineers, AI researchers, and technical practitioners seeking a rigorous architectural walkthrough of the 2017 Transformer paper |
-| Communication Intent | Explain the problem the Transformer solved, its encoder-decoder architecture, scaled dot-product and multi-head equations, Table 1 complexity bounds, WMT 2014 empirical benchmarks, training recipe, ablations, and long-term impact |
-| Desired Audience Outcome | Understand why pure self-attention eliminates sequential bottlenecks, trace Q/K/V and positional encoding math, verify BLEU and FLOPs dominance, and connect the 2017 paper to modern foundation models |
-| Core Message / Ask / Action | Dispensing with recurrence and convolutions entirely via multi-head self-attention achieves O(1) sequential operations and path length while setting new WMT 2014 state of the art (28.4 EN-DE, 41.8 EN-FR BLEU) in 3.5 days on 8×P100 GPUs |
+| Target Audience | Machine learning engineers, researchers, and technical practitioners seeking a rigorous architectural breakdown of the original 2017 Transformer paper |
+| Communication Intent | Explain the Transformer architecture, mathematical mechanisms, computational complexity proof, training recipe, WMT 2014 empirical benchmarks, ablations, and post-2017 lineage |
+| Desired Audience Outcome | Understand why dispensing with recurrence and convolutions unlocked O(1) parallel training and constant-length dependency routing, and retain exact dimensions, formulas, and empirical evidence |
+| Core Message / Ask / Action | Self-attention replaces sequential recurrence with constant-depth parallel routing—delivering 28.4 BLEU on WMT 2014 EN–DE and 41.8 BLEU on EN–FR at a fraction of prior compute while establishing the architectural blueprint for modern AI |
+| Delivery Context | Technical lecture presentation with complete spoken commentary, also serving as a navigable post-session reference deck with clickable roadmap jumps and arXiv link |
+| Artifact Afterlife | Technical study reference, lecture deck, and reusable architectural benchmark artifact |
+| Content Divergence | stay close |
 | Reading Mode | balanced |
 | Image Usage | provided |
 | AI Image Acquisition Path | none |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — user request |
-| Custom Animations | enabled — user request |
+| Speaker Notes | enabled — explicit user requirement |
+| Custom Animations | enabled — explicit user requirement |
 | Narration Audio | disabled — default |
-| Required Coverage | All 8 Google authors & arXiv:1706.03762 (NeurIPS 2017); N=6 Base (65M) & Big (213M) architecture with native OMML equations; Paper Table 1 complexity bounds; WMT 2014 EN-DE/EN-FR BLEU & FLOPs; 8×P100 Noam training recipe, ablations & WSJ 92.7 F1 parsing; 2017–2026 legacy (250,000+ citations) |
+| Required Coverage | Complete Transformer architecture and hyperparameters (Base 65M & Big 213M), exact Table 1 complexity matrix, five editable OMML equation groups (LayerNorm residual, Scaled Dot-Product + variance proof, Multi-Head, FFN + Sinusoidal PE, Noam LR), calibrated WMT 2014 EN–DE/EN–FR, FLOPs Pareto, Noam warmup, and ablation/parsing results, plus 2018–2024 post-Transformer lineage grounded exclusively in sources |
 
 ## II. Canvas Specification
 
@@ -32,39 +35,58 @@
 
 ## III. Visual Theme
 
-### Theme Style
-- **Mode**: custom
-- **Mode References**: instructional
-- **Mode Behavior**: Rigorous academic paper architectural walkthrough combining first-principles mechanism explanation, native OMML equations, quantitative empirical benchmarks, and reproducible training specifications across all 15 sheets.
+### Theme Style (Reference)
+- **Mode**: instructional
 - **Visual style**: custom
-- **Visual Style References**: blueprint
-- **Visual Style Behavior**: Unified Prussian-Navy academic cyanotype drafting-sheet identity across all 15 slides (`#0B1F3A` deep navy ground, subtle transparent blueprint drafting grid, crisp thin hairline frames, coordinate registration ticks, open schematic breathing room, elevated `#15325A` formula/table bays, and restrained `#F5A623` amber-gold focal highlights).
+- **Visual Style References**: blueprint, swiss-minimal, data-journalism, editorial
+- **Visual Style Behavior**: Crisp architectural engineering blueprint on light technical drafting paper (#F7F9FC) bookended and punctuated by deep Prussian blueprint dark spreads (#0D223F), anchored by strict Swiss modular alignment, editorial typographic rules, calibrated data-journalism evidence panels, solid native schematic blocks, and monospace engineering coordinates—zero cluttered boxes or decorative noise.
 
 ### Color Scheme
 | Role | HEX | Purpose |
 | --- | --- | --- |
-| Background | #0B1F3A | Deep Prussian-Navy cyanotype drafting sheet ground across ALL 15 slides (P01–P15) |
-| Secondary background | #10284A | Secondary band and recessed blueprint panel (paired with #15325A elevated schematic plates, formula bays, and table headers) |
-| Primary | #7FB3D5 | Cyanotype structural ink for blueprint outlines, connectors, and schematic geometry |
-| Accent | #F5A623 | Warm amber-gold focal highlight reserved for key formulas, Transformer SOTA breakthroughs, and O(1) paths |
-| Secondary accent | #38BDF8 | Electric cyan secondary accent for Q/K/V routing paths and secondary data series |
-| Body text | #E8F1FA | High-contrast ice-white primary prose on dark Prussian navy |
-| Secondary text | #B4CBE0 | Readable slate-ice captions, coordinates, and axis labels (WCAG AA >= 4.5:1 on #0B1F3A and #15325A) |
-| Divider | #3C5A80 | Precision blueprint hairline rules and coordinate ticks (paired with #1D3E6B subtle grid, #4ADE80 positive, #F87171 negative/bottleneck) |
+| Background | #F7F9FC | Crisp technical drafting paper for light analytical and architectural spreads |
+| Secondary background | #FFFFFF | Pure white figure plates, formula mounts, and data panels |
+| Primary | #14355E | Dominant Prussian blueprint navy for structural headings, primary architecture mass, and Transformer Base series |
+| Accent | #D99326 | Warm RYB-complementary drafting gold for attention weights, focal highlights, Transformer Big SOTA series, and dark-ground emphasis (graphics/fills/dark grounds only; never light-ground body text) |
+| Secondary accent | #4A74A8 | Lighter tonal step of Prussian blueprint navy for secondary diagram layers, comparative structure, and Decoder tonal differentiation |
+| Body text | #162231 | High-contrast cool drafting ink on light paper grounds |
+| Secondary text | #4B5D73 | Measured slate ink for technical captions, axis labels, and source lines |
+| Divider | #CBD5E1 | Crisp architectural hairlines, table rules, and subtle drafting grid ticks |
 
-## IV. Typography System
+### Supporting Palette (Reference)
+| Role | HEX | Purpose |
+| --- | --- | --- |
+| Dark ground | #0D223F | Deep Prussian blueprint paper for cover, Part IV dramatic pivot, and clipped aperture fills (matched to cover_transformer_blueprint.jpg) |
+| Dark-ground linework | #91B3DB | Ice-blue schematic linework and secondary text on #0D223F |
+| Dark-ground bright gold | #E8B252 | Luminous warm gold kickers, numerals, and active attention paths on #0D223F |
+| Light navy wash | #E8EFF7 | Quiet blueprint surface wash for formula plates, Table 1 highlight band, and subtle zone grouping |
+| Light gold wash | #FDF4E3 | Pale drafting-amber tint behind high-contrast dark ink for spotlight callouts |
+| Baseline neutral gray | #94A3B8 | Achromatic steel gray for prior RNN/CNN benchmark baselines so Prussian Navy and Drafting Gold takeaways dominate in color and grayscale |
+| Muted slate | #64748B | Secondary baseline slate for dimmed bottlenecks and negative ablation delta bars |
 
-- **Title stack**: Cambria, serif
-- **Body stack**: Segoe UI, sans-serif
-- **Code stack**: Consolas, monospace
+### AI Image Strategy (Reference)
+- **Image Rendering**: blueprint
+
+## IV. Typography System (Reference)
+
+- **Title stack**: 'Space Grotesk', 'Arial', sans-serif
+- **Body stack**: 'Inter', 'Arial', sans-serif
+- **Mono stack**: 'IBM Plex Mono', 'Consolas', monospace
 
 | Purpose | Anchor Size (px) |
 | --- | ---: |
-| Body | 20 |
-| Title | 38 |
-| Subtitle | 26 |
-| Annotation | 15 |
-| Code | 16 |
+| Display | 52 |
+| Title | 34 |
+| Subtitle | 20 |
+| Body | 18 |
+| Annotation | 14 |
+
+## V. Layout Principles (Reference)
+
+- Maintain a clean 12-column Swiss drafting grid (margin_x = 64 px, top header band y = 36..114 px, content field y = 126..664 px, quiet footer attribution at y = 688 px).
+- Vary spatial compositions across adjacent slides—alternating dark full-bleed blueprint cover, recalled-study D-arch roadmap, horizontal bottleneck comparison, full-width semantic Table 1, dual-tower Encoder–Decoder schematic, equation-anchored focal diagrams, interactive causal mask matrix, dual-panel charts, scatter Pareto frontier, stepped-aperture dark legacy pivot, and quarter-circle closing synthesis.
+- Pair crisp solid-mass native Office presets (`roundRect`, `snip1Rect`, `homePlate`, `rightArrow`, `downArrow`, `chevron`, `trapezoid`) with bound native connectors (`data-pptx-connect`) so diagrams hold physical presence without degenerate thin-line wireframes or boxed-card spam.
+- Never place rectangular top accent bands onto top-chamfered shapes (`snip1Rect` / `snip2SameRect`).
 
 ## VI. Icon Usage Specification
 
@@ -73,228 +95,231 @@
 
 | Icon Path | Meaning |
 | --- | --- |
-| tabler-outline/cpu | Compute hardware and GPU throughput |
-| tabler-outline/stack-3 | Layered encoder-decoder architecture stack |
-| tabler-outline/network | Multi-head attention graph and routing |
-| tabler-outline/math | Mathematical formulation and scaling |
-| tabler-outline/chart-bar | Empirical translation benchmarks and metrics |
-| tabler-outline/clock | Training time and sequential latency |
-| tabler-outline/bolt | Parallel execution and efficiency speedup |
-| tabler-outline/eye | Attention inspection and causal masking |
-| tabler-outline/book-2 | Primary paper publication and archive |
-| tabler-outline/compass | Blueprint navigation and architectural roadmap |
-| tabler-outline/adjustments | Hyperparameters, ablations, and regularization |
-| tabler-outline/git-branch | Residual paths and architectural lineage |
-| tabler-outline/table | Complexity comparison matrix |
+| tabler-outline/adjustments | Hyperparameters, tuning, and ablation knobs |
+| tabler-outline/bolt | Constant-time O(1) parallel speed and efficiency |
+| tabler-outline/book-2 | Original NeurIPS 2017 publication and citations |
+| tabler-outline/chart-bar | WMT 2014 empirical translation benchmarks |
+| tabler-outline/clock | Sequential O(n) latency and GPU training duration |
+| tabler-outline/compass | Roadmap navigation and return-to-index control |
+| tabler-outline/cpu | NVIDIA P100 GPU compute and training FLOPs |
+| tabler-outline/eye | Attention focus and interactive causal mask inspection |
+| tabler-outline/filter | Residual connections, layer norm, and dropout regularization |
+| tabler-outline/git-branch | Multi-head subspace splitting and concatenation |
+| tabler-outline/layers-linked | N=6 stacked encoder and decoder layers |
+| tabler-outline/link | Clickable slide jumps and external arXiv reference |
+| tabler-outline/lock | Autoregressive causal masking blocking leftward flow |
+| tabler-outline/math | Mathematical formulations and variance scaling proof |
+| tabler-outline/network | All-to-all token routing in self-attention |
+| tabler-outline/rocket | Post-2017 Transformer lineage and foundation models |
+| tabler-outline/table | Paper Table 1 complexity comparison matrix |
+| tabler-outline/target | State-of-the-art BLEU and WSJ F1 targets |
 | tabler-outline/wave-sine | Sinusoidal positional encoding wavelengths |
-| tabler-outline/lock | Causal leftward masking constraint |
-| tabler-outline/alert-triangle | Sequential bottleneck and gradient saturation |
-| tabler-outline/external-link | External arXiv archive link |
-| tabler-outline/route | Maximum signal path length across tokens |
 
-## VII. Visualization Reference List
+## VII. Visualization Reference List (Reference)
 
 | Page | Family | Template | Usage |
 | --- | --- | --- | --- |
-| P09 | table | comparison_matrix | Paper Table 1 complexity bounds across 4 layer types |
-| P10 | chart | horizontal_bar_chart | WMT 2014 EN-DE and EN-FR BLEU comparison against prior SOTA and ensembles |
-| P11 | chart | scatter_chart | WMT 2014 EN-DE BLEU vs log10 Training FLOPs Pareto efficiency frontier |
-| P12 | chart | line_chart | Deterministic Noam learning rate warmup and inverse-square-root decay curve |
-| P13 | chart | column_chart | Source-verified ablation sensitivity and model scale impact deltas |
+| Slide 04 | table | table/comparison_matrix | Paper Table 1 per-layer complexity, sequential ops, and maximum path length matrix |
+| Slide 10 | chart | chart/line_chart | Calibrated Noam learning-rate warmup (4,000 steps) and inverse-square-root decay curve |
+| Slide 11 | chart | chart/horizontal_bar_chart | Calibrated WMT 2014 EN–DE and EN–FR BLEU benchmark comparisons |
+| Slide 12 | chart | chart/scatter_chart | Training FLOPs vs. WMT 2014 EN–DE BLEU Pareto efficiency frontier |
+| Slide 13 | chart | chart/horizontal_bar_chart | Verified paper ablation and scaling score deltas (Δ BLEU) |
 
 ## VIII. Image Resource List
 
 | Filename | Content | Crop Policy | Acquire Via | Status |
 | --- | --- | --- | --- | --- |
-| cover_transformer_blueprint.jpg | Prussian navy technical blueprint showing isometric 6-layer Transformer stack and 8-node bipartite attention graph | adaptive | user | Existing |
+| cover_transformer_blueprint.jpg | Dark Prussian navy engineering blueprint showing an isometric 6-layer Transformer stack alongside an all-to-all bipartite attention graph highlighted in warm gold | adaptive | user | Existing |
 
 ## IX. Content Outline
 
-### Part 1: Problem & Architecture
+### Part 1: Opening, Roadmap & Complexity Foundation
 
-#### Slide 01 - Cover: Attention Is All You Need
+#### Slide 01 - Attention Is All You Need
 
-- **Audience move**: Anchor the paper's bibliographic identity and headline breakthrough immediately in an engineering blueprint frame.
+- **Audience move**: Anchor the audience in the 2017 paradigm shift—dispensing with recurrence and convolutions entirely via a single self-attention blueprint.
 - **Relationships**: none
 - **Rhythm**: anchor
+- **Cover impact**: Full-bleed dark Prussian engineering blueprint (`cover_transformer_blueprint.jpg`, `#P1-01`) preserving the intact right-hand isometric 6-layer stack and gold attention rays while setting architectural display typography inside the open left drafting field.
+- **Composition**: Full-bleed `#P1-01` engineering plate on `#0D223F`; crisp left-aligned title stack, NeurIPS 2017 bibliographic tag, and three inline blueprint metric anchors occupy the quiet left half without encroaching on the isometric stack; right half showcases the intact 6-layer stack and warm gold attention paths.
 - **Title**: Attention Is All You Need
-- **Core message**: Pure attention architecture replacing recurrence and convolutions, achieving 28.4 EN-DE and 41.8 EN-FR BLEU in 3.5 days on 8×P100 GPUs.
-- **Cover impact**: Full-bleed Prussian blueprint hero featuring the 6-layer isometric stack and attention graph, paired with the three headline proof metrics (28.4 EN-DE, 41.8 EN-FR, 3.5d on 8×P100) and all eight Google authors.
-- **Images (binding)**: `cover_transformer_blueprint.jpg`
-- **Content**: NeurIPS 2017 · arXiv:1706.03762 (submitted June 12, 2017; v7 August 2, 2023). Authors: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin (Google). Headline metrics: 28.4 EN-DE BLEU, 41.8 EN-FR BLEU, 3.5 days on 8× NVIDIA P100 GPUs. Title nods to the Beatles' "All You Need Is Love." Fact IDs: F001, F002, F003, F012, F014, F020.
-- **Composition**: Full-bleed `cover_transformer_blueprint.jpg` with subtle left Prussian scrim so left-half title sits cleanly between the artwork's horizontal dimension brackets while the right isometric blueprint remains unobstructed; bottom KPI strip on left zone.
-- **Motion suggestion**: Morph anchor rail and sheet badge to Slide 02.
+- **Core message**: Vaswani et al. (Google, NeurIPS 2017) introduced the Transformer—a sequence transduction architecture built solely on attention, setting new WMT 2014 SOTA without recurrence or convolutions.
+- **Content**: arXiv 1706.03762 (submitted June 12, 2017; v7 August 2, 2023), 31st NeurIPS (December 2017); all 8 Google authors (Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin); headline WMT 2014 metrics: 28.4 BLEU EN–DE, 41.8 BLEU EN–FR, 3.5 days on 8× P100 GPUs. Fact IDs: F001, F002, F003, F012, F014.
+- **Motion suggestion**: Preserve full blueprint image in a dedicated direct-root group `cover-blueprint-art` as the Morph departure anchor into Slide 02's D-arch aperture; clean title fade-in.
 
-#### Slide 02 - Blueprint Index: Four-Part Technical Roadmap
+#### Slide 02 - Architectural Blueprint: Four-Act Technical Roadmap
 
-- **Audience move**: Orient technical readers across the four architectural parts and enable direct slide jumps.
-- **Relationships**: order (4 sequential roadmap parts); link (each part maps to its exact chapter entry slide)
+- **Audience move**: Orient the reader across the four technical acts of the paper and give instant clickable navigation to any chapter.
+- **Relationships**: order across four sequential lecture acts (Bottleneck & Complexity → Core Architecture → Training & Benchmarks → Ablations & Legacy)
 - **Rhythm**: anchor
-- **Title**: Blueprint Index: Four-Part Technical Roadmap
-- **Core message**: Follow the paper from the sequential RNN bottleneck through attention mechanics, complexity and WMT benchmarks, to training and legacy.
-- **Hyperlinks**: Part I card → `#slide-3`; Part II card → `#slide-5`; Part III card → `#slide-9`; Part IV card → `#slide-12`.
-- **Content**: Part I (Slides 03–04): Problem & Architecture — breaking O(n) recurrence and the N=6 Encoder–Decoder blueprint. Part II (Slides 05–08): Core Attention Mechanics — Scaled Dot-Product, Multi-Head h=8, Three Attention Uses, FFN & Sinusoidal PE. Part III (Slides 09–11): Complexity & Benchmarks — Table 1 bounds, WMT 2014 EN-DE/EN-FR BLEU, and FLOPs dominance. Part IV (Slides 12–15): Training, Ablations & Legacy — 8×P100 Noam schedule, ablations & WSJ parsing, and 250,000+ citation lineage. Fact IDs: F003, F004, F009, F012, F014, F018.
-- **Composition**: Unified Prussian-Navy cyanotype drafting-sheet index with four clean hairline blueprint plates arranged in a 2×2 architectural grid with coordinate indices and explicit `#slide-N` jump badges.
-- **Motion suggestion**: Morph rail and sheet badge from Slide 01.
+- **Composition**: Adopted recalled study `B506` (`horizontal-d-arch`) on crisp `#F7F9FC` paper: the left horizontal D-arch aperture frames the right-hand isometric stack and gold attention rays of `cover_transformer_blueprint.jpg`; the right column presents four aligned interactive chapter jump rows with crisp Prussian index numerals and subtle directional markers.
+- **Title**: Paper Roadmap: Four Architectural Acts
+- **Core message**: The paper progresses cleanly from why sequential models stall, through the modular attention stack, to compute-efficient SOTA benchmarks and enduring AI lineage.
+- **Content**: Four navigable acts: 01 The Bottleneck & Complexity (Slides 03–04: O(n) sequential barrier & Table 1 proof); 02 Inside the Transformer (Slides 05–09: N=6 stack, scaled dot-product, multi-head, causal masking, FFN & sinusoidal PE); 03 Training & WMT 2014 SOTA (Slides 10–12: Noam schedule, EN–DE/EN–FR BLEU, FLOPs Pareto); 04 Ablations & Modern Legacy (Slides 13–15: ablation deltas, WSJ parsing, 250k+ citations & 2018–2024 lineage). Fact IDs: F003, F009, F010, F018, F019.
+- **Hyperlinks**: Act 01 row → `#slide-3`; Act 02 row → `#slide-5`; Act 03 row → `#slide-10`; Act 04 row → `#slide-13`.
+- **Motion suggestion**: Deterministic Morph transition from `01_cover` (`cover-blueprint-art` → `roadmap-blueprint-art`); staggered subtle wipe entrance of the four roadmap tracks.
 
-#### Slide 03 - Why Replace Recurrence? Breaking the O(n) Sequential Wall
+#### Slide 03 - Why Recurrence Hits a Wall: Sequential O(n) vs. Parallel O(1)
 
-- **Audience move**: Expose why sequential hidden states throttle parallel GPU hardware and long-range credit assignment, motivating pure self-attention.
-- **Relationships**: contrast (Recurrent O(n) sequential chain vs Self-Attention O(1) parallel all-to-all mesh)
-- **Rhythm**: breathing
-- **Title**: Why Replace Recurrence? Breaking the O(n) Sequential Wall
-- **Core message**: Self-attention collapses both sequential operations and maximum token-to-token path length from O(n) to O(1), unlocking parallel training.
-- **Content**: Recurrent networks compute h_t from h_{t-1}, imposing O(n) sequential operations that block parallelization across positions and O(n) maximum path length that impedes long-range dependency learning. Self-attention connects every token pair in O(1) sequential steps and O(1) path length, and runs faster per layer than recurrence whenever sequence length n < d (typical for BPE/word-piece translation sentences). Fact IDs: F003, F009, F030.
-- **Composition**: Split schematic blueprint comparing a constrained coral-highlighted RNN serial chain (left, with `after_effect: dim` target) against a clean Prussian/cyan/gold parallel all-to-all attention mesh (right) and a compact bottom path-length & n<d regime bar with zero overflow.
-- **Motion suggestion**: Apply `after_effect: dim` on the RNN sequential bottleneck group after emphasis; Morph the parallel attention block into Slide 04.
-
-#### Slide 04 - Transformer Architecture: N=6 Encoder–Decoder Blueprint
-
-- **Audience move**: Map the complete end-to-end Transformer block topology, residual LayerNorm wrappers, and Base vs Big scale parameters.
-- **Relationships**: parent (Encoder N=6 and Decoder N=6 stacks containing wrapped sub-layers); link (Encoder output feeds Decoder cross-attention)
+- **Audience move**: Feel the structural constraint of recurrent models—why waiting step-by-step for hidden states caps parallelism and stretches long-range dependencies.
+- **Relationships**: contrast between sequential recurrent chain (h_1 → h_2 → … → h_t, O(n) sequential dependency) and parallel self-attention all-to-all routing (O(1) constant path length)
 - **Rhythm**: dense
-- **Title**: Transformer Architecture: N=6 Encoder–Decoder Blueprint
-- **Core message**: Identical N=6 encoder and decoder stacks wrap attention and feed-forward sub-layers in uniform d_model residual normalization blocks.
+- **Composition**: Split architectural comparison across two full-width horizontal tracks on `#F7F9FC`: top muted track renders a sequential RNN token chain locked in step-by-step dependencies via bound connectors (dimmed after entrance via `after_effect: dim`); bottom active track elevates the Transformer's parallel self-attention layer in Prussian Navy with luminous gold all-to-all routing arcs and a crisp right-side structural payoff ledger.
+- **Title**: Why Recurrence Stalls: Sequential O(n) vs. Parallel O(1)
+- **Core message**: Recurrent networks compute hidden states h_t strictly from h_{t−1}, precluding parallelization within training examples; self-attention links any two tokens in one parallel hop.
+- **Content**: Recurrent bottleneck: sequential O(n) operations block within-example GPU parallelization and require O(n) path steps across distant tokens; Convolutional alternative still requires O(log_k n) stacked layers for distant tokens; Transformer dispenses with recurrence and convolutions entirely, achieving O(1) sequential operations and O(1) path length for global dependencies. Fact IDs: F003, F009, F030.
+- **Motion suggestion**: Enter top RNN chain first, then apply `after_effect: {"type": "dim", "color": "#94A3B8"}` as the bottom parallel Transformer lattice wipes in with gold routing emphasis.
+
+#### Slide 04 - Paper Table 1: Computational Complexity by Layer Type
+
+- **Audience move**: Verify mathematically why self-attention dominates both path length and wall-clock speed for machine translation sentence lengths.
+- **Relationships**: contrast across four layer types (Self-Attention, Recurrent, Convolutional, Self-Attention restricted) evaluated on three quantitative criteria
+- **Rhythm**: dense
+- **Composition**: Full-width borderless publication table (`data_visual_svg.py` `comparison_matrix`) anchored across the upper-middle drafting canvas with Self-Attention highlighted in soft `#FDF4E3` gold tint, paired below with a crisp three-part engineering synthesis bar explaining the `n < d` BPE regime (`d = 512` vs typical sentence length `n`) and restricted window `r` trade-off.
+- **Title**: Table 1: Self-Attention Complexity Advantage
+- **Core message**: Self-attention achieves O(1) sequential operations and O(1) maximum path length—and runs faster per layer than recurrence whenever sequence length n < representation dimension d.
+- **Content**: Exact Table 1 values—Self-Attention: O(n²·d), O(1), O(1); Recurrent: O(n·d²), O(n), O(n); Convolutional: O(k·n·d²), O(1), O(log_k n); Self-Attention (restricted, window r): O(r·n·d), O(1), O(n/r). Insight: for word-piece/BPE MT sentences, n < d (d=512), making self-attention faster per layer than RNNs while connecting every token pair in one step. Fact IDs: F009, F030.
+- **Native-ready**: `table-one-complexity=yes`
+
+### Part 2: Inside the Transformer Architecture
+
+#### Slide 05 - Encoder–Decoder Blueprint & Residual Stack
+
+- **Audience move**: Grasp the complete macro architecture—how six identical encoder and decoder layers connect through uniform d_model = 512 residual rails.
+- **Relationships**: parent-child decomposition of the Transformer into Encoder stack (N=6) and Decoder stack (N=6) with cross-attention bridge and residual LayerNorm wrapping every sub-layer
+- **Rhythm**: dense
+- **Composition**: Left two-thirds features a clean blueprint architectural diagram built from solid Office presets and bound connectors (`data-pptx-connect`) contrasting the 2-sublayer Encoder tower (`#14355E`) and 3-sublayer Decoder tower (`#4A74A8`) joined by a warm gold cross-attention conduit; right column mounts the editable LayerNorm OMML block formula plus a clean Base (65M) vs. Big (213M) specification ledger and a gold attention focus badge prepared to Morph into Slide 06.
+- **Title**: Encoder–Decoder Blueprint: N = 6 Residual Stack
+- **Core message**: Six identical encoder and decoder layers share a fixed d_model = 512 interface, wrapping every sub-layer in residual addition and layer normalization.
+- **Content**: Encoder (N=6): multi-head self-attention + position-wise FFN; Decoder (N=6): masked multi-head self-attention + encoder–decoder cross-attention + FFN; residual wrapper LayerNorm(x + Sublayer(x)) outputs d_model = 512 throughout; Base config (N=6, d_model=512, h=8, d_k=d_v=64, d_ff=2048, ~65M params) vs Big config (N=6, d_model=1024, h=16, d_ff=4096, ~213M params). Fact IDs: F004, F005, F024, F028.
 - **Mathematical content**: \mathrm{LayerNorm}(x + \mathrm{Sublayer}(x))
-- **Content**: Encoder (N=6 layers): Multi-Head Self-Attention + Position-Wise FFN, each wrapped in LayerNorm(x + Sublayer(x)) with all sub-layers outputting d_model=512. Decoder (N=6 layers): Masked Multi-Head Self-Attention + Encoder–Decoder Cross-Attention + Position-Wise FFN, feeding Linear + Softmax output probabilities. Base model: N=6, d_model=512, h=8, d_k=d_v=64, d_ff=2048 (~65M params). Big model: N=6, d_model=1024, h=16, d_ff=4096 (~213M params). Fact IDs: F003, F004, F005, F024, F028.
-- **Composition**: Left 65% native preset-and-connector schematic of the N=6 Encoder stack feeding the N=6 Decoder stack; right 35% specification title block with native OMML residual formula and Base vs Big parameter specs.
-- **Motion suggestion**: Morph attention core from Slide 03; Morph the Scaled Dot-Product sub-layer callout into Slide 05.
+- **Motion suggestion**: Author dedicated gold focus group `arch-attention-focus` on the attention sub-layer callout as Morph departure anchor into Slide 06.
 
-### Part 2: Core Attention Mechanics
+#### Slide 06 - Scaled Dot-Product Attention & the 1/√d_k Proof
 
-#### Slide 05 - Scaled Dot-Product Attention: Stabilizing Gradients with 1/√d_k
-
-- **Audience move**: Trace the exact Q, K, V matrix flow, understand why 1/√d_k prevents softmax saturation, and inspect optional causal masking interactively.
-- **Relationships**: order (MatMul QK^T → Scale 1/√d_k → Mask optional → Softmax → MatMul V)
+- **Audience move**: Understand the exact attention equation and why dividing by √d_k prevents softmax gradient collapse at large dimensions.
+- **Relationships**: order of operations (Q, K MatMul → Scale by 1/√d_k → optional Mask → Softmax → V MatMul) linked to the variance stabilization proof
 - **Rhythm**: dense
-- **Title**: Scaled Dot-Product Attention: Stabilizing Gradients with 1/√d_k
-- **Core message**: Dividing raw dot products by √d_k keeps variance at unity so softmax avoids vanishing-gradient saturation for large d_k.
-- **Mathematical content**: \mathrm{Attention}(Q, K, V) = \mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V ; \mathrm{Var}(q \cdot k) = d_k \;\Rightarrow\; \mathrm{Var}\!\left(\frac{q \cdot k}{\sqrt{d_k}}\right) = 1
-- **Content**: Inputs Q (queries), K (keys), V (values) flow through MatMul(Q, K^T), Scale (1/√d_k), optional Mask (setting illegal future connections to −∞ before softmax), Softmax normalization, and MatMul with V. Without scaling, dot products grow in magnitude with d_k, pushing softmax into flat, tiny-gradient regions. Includes interactive click-to-inspect causal mask matrix showing allowed lower-triangular cells vs −∞ masked future positions. Fact IDs: F006, F022, F024.
-- **Composition**: Left vertical native flow pipeline (presets + bound connectors) from Q/K/V inputs to weighted output; right upper native OMML equation plate; right lower variance diagnostic + interactive `trigger_shape` click button revealing the causal mask overlay panel.
-- **Motion suggestion**: Morph from Slide 04 attention node; interactive `trigger_shape` click reveals causal mask detail panel; Morph attention unit into Slide 06.
+- **Composition**: Left half traces the vertical Q–K–V computation flow with solid Office preset blocks and bound connectors highlighted in gold at the Scale step; right half pairs two crisp editable OMML formula plates—the canonical Attention(Q,K,V) equation above and the variance proof showing Var(q·k) = d_k → Var(q·k / √d_k) = 1 below—anchored by a subtle visual softmax saturation comparison.
+- **Title**: Scaled Dot-Product Attention & 1/√d_k Scaling
+- **Core message**: Dividing query–key dot products by √d_k restores unit variance, keeping softmax out of flat small-gradient regions when d_k is large.
+- **Content**: Inputs Q, K (dimension d_k) and V (dimension d_v); Attention(Q,K,V) = softmax(QKᵀ / √d_k) V; for independent unit-variance components, dot products grow in magnitude with d_k and push softmax into vanishing-gradient saturation; scaling by 1/√d_k counteracts variance growth. Fact IDs: F006, F022.
+- **Mathematical content**: \mathrm{Attention}(Q, K, V) = \mathrm{softmax}\!\left(\frac{Q K^{\top}}{\sqrt{d_k}}\right) V ; \mathrm{Var}(q \cdot k) = d_k \;\Rightarrow\; \mathrm{Var}\!\left(\frac{q \cdot k}{\sqrt{d_k}}\right) = 1
+- **Motion suggestion**: Deterministic Morph transition from `05_architecture_overview` (`arch-attention-focus` → `sdp-attention-focus`); preserve `sdp-head-core` group to Morph into Slide 07's multi-head projection.
 
-#### Slide 06 - Multi-Head Attention: Parallel Subspace Projections
+#### Slide 07 - Multi-Head Attention: Parallel Subspace Projections
 
-- **Audience move**: Show how splitting d_model=512 across h=8 parallel heads captures diverse dependencies at the same compute cost as a single full-width head.
-- **Relationships**: parent (MultiHead splits into h=8 parallel projected attention heads then concatenates through W^O)
+- **Audience move**: See why splitting d_model = 512 into h = 8 parallel 64-dim heads enriches representation at the same compute budget as one full-dim head.
+- **Relationships**: parent-child fan-out from Q, K, V through h=8 learned projections (W_i^Q, W_i^K, W_i^V) into parallel attention heads, then fan-in via Concat and W^O
 - **Rhythm**: dense
-- **Title**: Multi-Head Attention: Parallel Subspace Projections
-- **Core message**: Eight parallel d_k=d_v=64 heads jointly attend to different representation subspaces at nearly the same total cost as single-head full-dimension attention.
-- **Mathematical content**: \mathrm{MultiHead}(Q, K, V) = \mathrm{Concat}(\mathrm{head}_1, \dots, \mathrm{head}_h) W^O ; \mathrm{head}_i = \mathrm{Attention}(Q W_i^Q, K W_i^K, V W_i^V)
-- **Content**: Linear projections W_i^Q, W_i^K, W_i^V map d_model=512 into h=8 parallel subspaces of d_k = d_v = d_model / h = 64 (Big: h=16, d_model=1024). Outputs from all h heads are concatenated back to d_model and linearly mixed by W^O. Because each head operates in reduced dimension d_k=64, total FLOPs stay comparable to single-head attention at full d_model=512. Fact IDs: F004, F005, F007, F023.
-- **Composition**: Wide bottom-to-top engineering schematic showing parallel projected heads converging into Concat + Linear W^O, paired with top-right OMML equation plate and dimension-budget readout (8 × 64 = 512).
-- **Motion suggestion**: Morph single-head attention unit from Slide 05; Morph Q/K/V projection bus into Slide 07.
+- **Composition**: Center-left engineering schematic rendered with solid preset blocks and bound connectors fanning Q, K, V into parallel subspaces (h=8 heads, d_k=d_v=64, one active head illuminated in gold) converging into Concat and linear W^O; right column pairs both editable OMML Multi-Head formulas with a crisp compute-parity breakdown showing 8 × 64 = 512 preserves total FLOPs.
+- **Title**: Multi-Head Attention: Parallel Representation Subspaces
+- **Core message**: Running h = 8 attention heads in reduced dimension d_k = d_v = 64 lets the model jointly attend to different positions and subspaces at nearly identical cost to a single 512-dim head.
+- **Content**: MultiHead(Q,K,V) = Concat(head_1, …, head_h) W^O where head_i = Attention(Q W_i^Q, K W_i^K, V W_i^V); Base uses h=8, d_k=d_v=d_model/h=64 (Big uses h=16, d_k=64); reduced head dimensionality keeps total compute similar to single-head full-dimensionality attention while enabling diverse syntactic and positional relations. Fact IDs: F004, F005, F007, F023.
+- **Mathematical content**: \mathrm{MultiHead}(Q, K, V) = \mathrm{Concat}(\mathrm{head}_1, \dots, \mathrm{head}_h) W^{O} ; \mathrm{head}_i = \mathrm{Attention}(Q W_i^{Q}, K W_i^{K}, V W_i^{V})
+- **Motion suggestion**: Deterministic Morph transition from `06_scaled_dot_product` (`sdp-head-core` → `mha-head-core`); sequential reveal of parallel heads, Concat block, and OMML equations.
 
-#### Slide 07 - Three Attention Uses: Routing Q, K, and V Across the Stack
+#### Slide 08 - Three Attention Modes & Interactive Causal Masking
 
-- **Audience move**: Distinguish all three attention sites inside the Transformer by where Q, K, and V originate and which positions remain visible.
-- **Relationships**: contrast (3 distinct Q/K/V routing topologies: Encoder Self-Attention, Masked Decoder Self-Attention, Encoder–Decoder Cross-Attention)
-- **Rhythm**: breathing
-- **Title**: Three Attention Uses: Routing Q, K, and V Across the Stack
-- **Core message**: One attention primitive serves bidirectional encoding, causal auto-regressive decoding, and source-to-target alignment purely by routing Q, K, and V.
-- **Content**: (1) Encoder Self-Attention: Q, K, V all come from the previous encoder layer; every position attends to every position in the source sequence. (2) Masked Decoder Self-Attention: Q, K, V come from the previous decoder layer; upper-triangular masking blocks leftward information flow to preserve auto-regressive generation. (3) Encoder–Decoder Cross-Attention: Q comes from the previous decoder layer while K and V come from the top encoder output, aligning every target token with all source positions. Fact IDs: F024.
-- **Composition**: Three clean architectural blueprint lanes side-by-side, each containing a miniature bipartite routing diagram with color-coded Q (gold) and K/V (cyan) bound connectors plus causal lock callout on lane 2.
-- **Motion suggestion**: Morph Q/K/V bus from Slide 06; staggered entrance across the three routing lanes.
-
-#### Slide 08 - Position-Wise FFN & Sinusoidal Positional Encoding
-
-- **Audience move**: Complete the Transformer layer mechanics with its per-token nonlinear capacity (FFN) and recurrence-free order injection (sinusoids).
-- **Relationships**: membership (two complementary non-attention components inside every layer/input boundary)
+- **Audience move**: Distinguish all three ways attention operates inside the Transformer and inspect exactly how −∞ masking enforces autoregressive decoding.
+- **Relationships**: membership of three distinct attention deployments (Encoder Self-Attention, Masked Decoder Self-Attention, Encoder–Decoder Cross-Attention) plus causal masking structure
 - **Rhythm**: dense
+- **Composition**: Upper band sets three crisp parallel architectural blueprints (Encoder bidirectional all-to-all, Decoder masked lower-triangular, Cross-Attention decoder Q querying encoder K/V) using solid preset nodes and directional connectors; lower zone pairs an interactive click control (`inspect-mask-btn`, zero hyperlinks) on the left with a dedicated reveal panel (`causal-mask-overlay`) displaying the 5×5 upper-triangular −∞ causal mask matrix blocking leftward information flow.
+- **Title**: Three Attention Modes & Autoregressive Causal Masking
+- **Core message**: Encoder self-attention is fully bidirectional, encoder–decoder attention bridges decoder queries to encoder memory, and masked decoder self-attention blocks leftward flow via −∞ logits.
+- **Content**: (1) Encoder self-attention: Q, K, V all from previous encoder layer—every position attends to all positions; (2) Masked decoder self-attention: masks illegal future connections to −∞ before softmax to prevent leftward information flow and preserve auto-regressive generation; (3) Encoder–decoder attention: queries from previous decoder layer, keys and values from encoder output. Fact IDs: F024.
+- **Motion suggestion**: Enter the three attention columns smoothly; bind `causal-mask-overlay` entrance (`entrance_wipe` / `entrance_fade`, `trigger: "on-click"`) to clicking the dedicated `inspect-mask-btn` control group via `trigger_shape`.
+
+#### Slide 09 - Position-Wise FFN & Sinusoidal Positional Encoding
+
+- **Audience move**: Complete the layer anatomy by pairing per-token nonlinear capacity (FFN) with geometry-based order injection (sinusoidal waves).
+- **Relationships**: contrast and complementarity of two core modules—Position-Wise FFN (identical nonlinear projection per token) and Sinusoidal Positional Encoding (geometric multi-frequency position signals)
+- **Rhythm**: dense
+- **Composition**: Asymmetric two-column drafting spread divided by a crisp vertical hairline rule: Left column (42% width) presents the 512 → 2048 → 512 bottleneck-expansion diagram, editable FFN OMML formula, and role note; Right column (54% width) mounts both editable Sinusoidal PE OMML equations above a crisp precision-plotted SVG multi-frequency sinusoid wave diagram (geometric wavelengths from 2π to 10000·2π) and the linear-offset relative-position insight.
 - **Title**: Position-Wise FFN & Sinusoidal Positional Encoding
-- **Core message**: Every layer pairs a two-layer d_ff=2048 ReLU feed-forward expansion with multi-frequency sinusoidal waves that let fixed offsets act as linear transforms.
-- **Mathematical content**: \mathrm{FFN}(x) = \max(0, x W_1 + b_1) W_2 + b_2 ; \mathrm{PE}_{(pos,\, 2i)} = \sin\!\left(\frac{pos}{10000^{2i / d_{\mathrm{model}}}}\right) ; \mathrm{PE}_{(pos,\, 2i+1)} = \cos\!\left(\frac{pos}{10000^{2i / d_{\mathrm{model}}}}\right)
-- **Content**: Position-wise FFN applies two linear transforms with ReLU independently to each token: 512 → 2048 → 512 (Big: 1024 → 4096 → 1024). Sinusoidal Positional Encoding injects order without recurrence via geometric-progression wavelengths from 2π to 10000·2π. Learned positional embeddings yielded nearly identical quality, but sinusoids were chosen because PE(pos+k) is a linear function of PE(pos) for any fixed offset k, aiding relative-position learning and sequence-length extrapolation. Fact IDs: F004, F005, F008, F016, F025, F026, F029.
-- **Composition**: Asymmetric two-zone engineering spread: left column houses Position-Wise FFN bottleneck/expansion diagram + OMML formula; right column houses the two sinusoidal OMML formulas + deterministic multi-wavelength sine/cosine harmonic wave diagram spanning 2π to 10000·2π.
-- **Motion suggestion**: Staggered reveal of FFN expansion followed by sinusoidal wavelength spectrum.
+- **Core message**: A two-layer ReLU FFN adds per-position capacity (d_ff = 2048), while geometric sinusoids inject token order so any fixed offset k is a linear transformation of PE(pos).
+- **Content**: Position-wise FFN(x) = max(0, xW_1 + b_1)W_2 + b_2 applied identically to every position (d_ff = 2048 in Base, 4096 in Big); Sinusoidal PE(pos, 2i) = sin(pos / 10000^(2i/d_model)) and PE(pos, 2i+1) = cos(pos / 10000^(2i/d_model)); wavelengths form a geometric progression from 2π to 10000·2π; PE(pos+k) is a linear function of PE(pos) aiding relative-position learning and extrapolation; learned positional embeddings performed nearly identically. Fact IDs: F004, F005, F008, F016, F025, F026, F029.
+- **Mathematical content**: \mathrm{FFN}(x) = \max(0, x W_1 + b_1) W_2 + b_2 ; \mathrm{PE}_{(pos, 2i)} = \sin\!\left(\frac{pos}{10000^{2i/d_{\mathrm{model}}}}\right) ; \mathrm{PE}_{(pos, 2i+1)} = \cos\!\left(\frac{pos}{10000^{2i/d_{\mathrm{model}}}}\right)
 
-### Part 3: Complexity & Benchmarks
+### Part 3: Training Recipe & WMT 2014 Empirical Proof
 
-#### Slide 09 - Paper Table 1: Layer Complexity & Path-Length Bounds
+#### Slide 10 - Training Recipe & Noam Warmup Schedule
 
-- **Audience move**: Compare all four sequence-layer families rigorously across compute complexity, sequential bottlenecks, and long-range path length.
-- **Relationships**: contrast (4 layer types compared across 3 asymptotic criteria)
+- **Audience move**: Connect the optimization mathematics, regularization safeguards, and modest 8-GPU hardware budget that trained both models cleanly.
+- **Relationships**: order of learning-rate phases (4,000-step linear warmup → inverse-square-root decay) paired with structured hardware, corpus, optimizer, and regularization parameters
 - **Rhythm**: dense
-- **Title**: Paper Table 1: Layer Complexity & Path-Length Bounds
-- **Core message**: Self-attention is the only layer achieving simultaneous O(1) sequential operations and O(1) maximum path length while beating recurrence whenever n < d.
-- **Native-ready**: `p09-complexity-table=yes`
-- **Content**: Native Table 1 comparing Layer Type (Self-Attention, Recurrent, Convolutional, Self-Attention restricted window r) across Complexity per Layer (O(n²·d), O(n·d²), O(k·n·d²), O(r·n·d)), Sequential Operations (O(1), O(n), O(1), O(1)), and Maximum Path Length (O(1), O(n), O(log_k n), O(n/r)). Key regime callout: self-attention is faster per layer than recurrence whenever sequence length n < d, which holds for typical BPE/word-piece machine translation sentences. Fact IDs: F009, F030.
-- **Composition**: Authoritative full-width native semantic Table 1 occupying upper two-thirds with highlighted Self-Attention row and semantic status cells, paired with a clean 3-column bottom asymptotic takeaway strip (Compute Regime n < d, Parallelism O(1), Long-Range Path O(1)).
-
-#### Slide 10 - WMT 2014 Translation Benchmarks: New Single-Model SOTA
-
-- **Audience move**: Quantify Transformer's accuracy jump over prior recurrent, convolutional, and multi-model ensemble systems on both WMT 2014 tasks.
-- **Relationships**: contrast (Transformer Base & Big vs prior single models and ensembles across EN-DE and EN-FR BLEU)
-- **Rhythm**: dense
-- **Title**: WMT 2014 Translation Benchmarks: New Single-Model SOTA
-- **Core message**: Transformer Big achieves 28.4 BLEU on EN-DE (+2.04 over the best prior ensemble) and 41.8 BLEU on EN-FR as a single model.
-- **Native-ready**: `p10-ende-bleu-chart=yes; p10-enfr-bleu-chart=yes`
-- **Content**: WMT 2014 EN-DE (newstest2014 BLEU): ByteNet 23.75, GNMT+RL 24.6, ConvS2S 25.16, MoE 26.03, GNMT+RL Ensemble 26.30, ConvS2S Ensemble 26.36, Transformer Base 27.3, Transformer Big 28.4. WMT 2014 EN-FR (BLEU): Transformer Base 38.1, Deep-Att+PosUnk 39.2, GNMT+RL 39.92, Deep-Att Ensemble 40.4, ConvS2S 40.46, MoE 40.56, GNMT+RL Ensemble 41.16, ConvS2S Ensemble 41.29, Transformer Big 41.8. Headline: single Transformer Big beats every prior ensemble on both benchmarks. Fact IDs: F010, F011, F012.
-- **Composition**: Top KPI header badges (28.4 EN-DE, 41.8 EN-FR) paired with two side-by-side native horizontal bar charts (left: WMT14 EN-DE, right: WMT14 EN-FR) highlighting Transformer Big in drafting gold and Transformer Base in signal cyan.
-- **Motion suggestion**: Morph the 28.4 BLEU Transformer Big badge directly into Slide 11.
-
-#### Slide 11 - Compute Efficiency: Orders-of-Magnitude FLOPs Dominance
-
-- **Audience move**: Prove that Transformer's accuracy gains did not come from brute-force compute, but from dramatically higher efficiency per FLOP.
-- **Relationships**: contrast (Pareto frontier of BLEU vs log10 Training FLOPs across EN-DE architectures)
-- **Rhythm**: dense
-- **Title**: Compute Efficiency: Orders-of-Magnitude FLOPs Dominance
-- **Core message**: Transformer Base surpasses prior ensembles at 55× fewer FLOPs than GNMT+RL Ensemble, while Transformer Big sets EN-FR SOTA at 52× lower compute than ConvS2S Ensemble.
-- **Native-ready**: `p11-flops-pareto-chart=yes`
-- **Content**: WMT 2014 EN-DE Pareto pairs (Training FLOPs, BLEU): Transformer Base 3.3×10^18 (27.3), ConvS2S 9.6×10^18 (25.16), MoE 2.0×10^19 (26.03), GNMT+RL 2.3×10^19 (24.6), Transformer Big 2.3×10^19 (28.4), ConvS2S Ensemble 7.7×10^19 (26.36), GNMT+RL Ensemble 1.8×10^20 (26.30). EN-FR training FLOPs context: Deep-Att+PosUnk 1.0×10^20 to ConvS2S Ensemble 1.2×10^21 vs Transformer Big 2.3×10^19 (~52× lower compute for higher BLEU). Fact IDs: F010, F011, F012.
-- **Composition**: Left 64% native scatter chart plotting log10(Training FLOPs) vs EN-DE BLEU exposing the upper-left Pareto frontier; right 36% compute-ratio blueprint ledger comparing Base/Big against ensembles on both EN-DE and EN-FR.
-- **Motion suggestion**: Morph Transformer Big highlight badge from Slide 10.
-
-### Part 4: Training, Ablations & Legacy
-
-#### Slide 12 - Training Recipe & Noam Learning-Rate Schedule
-
-- **Audience move**: Deliver the exact reproducible training setup — data, batching, hardware, Adam hyperparameters, regularization, and Noam LR schedule.
-- **Relationships**: order (4,000-step linear warmup followed by inverse-square-root decay across 100k/300k training steps)
-- **Rhythm**: dense
+- **Composition**: Left two-thirds pairs a calibrated native `line_chart` (`data_visual_svg.py`, `thousands: true`, gold warmup peak callout at step 4,000) directly above the editable Noam LR OMML formula plate; right third organizes the crisp engineering spec ledger (Corpora & BPE/WordPiece vocab, 8× NVIDIA P100 duration for Base 12h vs Big 3.5d, Adam β₁/β₂/ε, dropout & label smoothing).
 - **Title**: Training Recipe & Noam Learning-Rate Schedule
-- **Core message**: Trained on a single 8×P100 machine in 12 hours (Base) or 3.5 days (Big) using Adam, 4,000-step linear warmup, and label smoothing.
-- **Mathematical content**: \mathrm{lrate} = d_{\mathrm{model}}^{-0.5} \cdot \min\!\left(\mathrm{step}^{-0.5},\; \mathrm{step} \cdot \mathrm{warmup}^{-1.5}\right)
-- **Native-ready**: `p12-noam-lr-chart=yes`
-- **Content**: Hardware & wall time: single machine with 8× NVIDIA P100 GPUs; Base 0.4 s/step × 100,000 steps ≈ 12 hours; Big 1.0 s/step × 300,000 steps ≈ 3.5 days. Data & batching: EN-DE ~4.5M sentence pairs (shared ~37k BPE vocab); EN-FR 36M sentences (32k word-piece vocab); ~25k source + ~25k target tokens per batch. Optimizer & regularization: Adam (β₁=0.9, β₂=0.98, ε=10⁻⁹), warmup=4,000 steps, residual dropout P_drop=0.1 (0.3 for Big EN-FR), label smoothing ε_ls=0.1. Fact IDs: F013, F014, F015, F027.
-- **Composition**: Left 56% native line chart plotting exact deterministic Noam LR curves for d_model=512 (Base) and d_model=1024 (Big) with native OMML equation plate above; right 44% structured 3-block engineering specification ledger (Hardware/Time, Corpora/Batching, Adam/Regularization).
+- **Core message**: A 4,000-step linear warmup followed by inverse-square-root decay trained Transformer Base in 12 hours and Transformer Big in 3.5 days on a single 8× P100 node.
+- **Content**: Data: WMT 2014 EN–DE ~4.5M sentence pairs (~37,000 shared BPE tokens), EN–FR 36M sentences (32,000 word-piece tokens), batches ~25,000 source + ~25,000 target tokens; Hardware: 1 node × 8 NVIDIA P100 GPUs (Base 0.4 s/step, 100k steps ≈ 12 h; Big 1.0 s/step, 300k steps ≈ 3.5 d); Optimizer: Adam (β₁=0.9, β₂=0.98, ε=10⁻⁹), lrate = d_model⁻⁰·⁵ · min(step⁻⁰·⁵, step · warmup⁻¹·⁵) with 4,000 warmup steps (peak ≈ 6.99×10⁻⁴ at d_model=512); Regularization: residual dropout P_drop=0.1 (0.3 for Big EN–FR), label smoothing ε_ls=0.1. Fact IDs: F013, F014, F015, F027.
+- **Mathematical content**: \mathrm{lrate} = d_{\mathrm{model}}^{-0.5} \cdot \min\!\left(\mathrm{step}^{-0.5},\; \mathrm{step} \cdot \mathrm{warmup\_steps}^{-1.5}\right)
+- **Native-ready**: `noam-lr-schedule=yes`
 
-#### Slide 13 - Ablations & Generalization: Constituency Parsing
+#### Slide 11 - WMT 2014 Translation SOTA: EN–DE & EN–FR Benchmarks
 
-- **Audience move**: Show which architectural choices matter most under ablation and prove the Transformer transfers beyond machine translation.
-- **Relationships**: contrast (Ablation/scaling Δ BLEU impacts alongside WSJ Section 23 constituency parsing generalization)
+- **Audience move**: See unmistakable empirical dominance across both standard WMT 2014 translation suites—including beating massive prior ensembles with a single model.
+- **Relationships**: contrast of BLEU quality across prior RNN/CNN single models, prior ensembles, Transformer Base, and Transformer Big on EN–DE and EN–FR
 - **Rhythm**: dense
-- **Title**: Ablations & Generalization: Constituency Parsing
-- **Core message**: Multi-head diversity, adequate key width, model scale, and dropout each drive translation quality, while a 4-layer Transformer generalizes to 92.7 F1 on WSJ parsing.
-- **Native-ready**: `p13-ablation-scale-chart=yes`
-- **Content**: Key ablation findings: single-head attention (h=1) loses 0.9 BLEU vs the optimal multi-head setting; reducing key dimension d_k hurts compatibility quality; bigger models (Base 65M → Big 213M) improve BLEU by +1.1 (EN-DE) and +3.7 (EN-FR); dropout helps significantly; learned vs sinusoidal positional embeddings produce nearly identical results. Generalization to English Constituency Parsing (WSJ Section 23 F1): 4-layer Transformer reaches 91.3 F1 trained on WSJ only and 92.7 F1 semi-supervised (+1.4 F1). Fact IDs: F004, F005, F010, F011, F016, F017.
-- **Composition**: Left 54% native column chart displaying source-verified translation deltas (h=1 vs optimal −0.9 BLEU, Big vs Base EN-DE +1.1, Big vs Base EN-FR +3.7) paired with compact ablation sensitivity checklist below; right 46% English Constituency Parsing (WSJ-23) blueprint panel highlighting 91.3 → 92.7 F1 with precision progress bar indicators.
+- **Composition**: Twin side-by-side publication panels on `#F7F9FC`: Left panel mounts the calibrated native `horizontal_bar_chart` for WMT 2014 EN–DE (`23.75` to `28.4` BLEU); Right panel mounts the calibrated native `horizontal_bar_chart` for WMT 2014 EN–FR (`38.1` to `41.8` BLEU). Both charts encode all prior baselines in neutral steel gray (`#94A3B8` / `#64748B`), Transformer Base in Prussian Navy (`#14355E`), and Transformer Big SOTA in warm Drafting Gold (`#D99326`), crowned by crisp top KPI callout strips (`28.4 BLEU · +2.04 over best ensemble` and `41.8 BLEU · single-model SOTA`).
+- **Title**: WMT 2014 SOTA: Single Models Beat Prior Ensembles
+- **Core message**: Transformer Big reaches 28.4 BLEU on EN–DE (+2.04 above the best prior ensemble) and 41.8 BLEU on EN–FR as a single model trained in 3.5 days.
+- **Content**: WMT 2014 EN–DE (newstest2014): ByteNet 23.75, GNMT+RL 24.6, ConvS2S 25.16, MoE 26.03, GNMT+RL Ensemble 26.30, ConvS2S Ensemble 26.36, Transformer Base 27.3, Transformer Big 28.4. WMT 2014 EN–FR: Transformer Base 38.1, Deep-Att+PosUnk 39.2, GNMT+RL 39.92, Deep-Att Ensemble 40.4, ConvS2S 40.46, MoE 40.56, GNMT+RL Ensemble 41.16, ConvS2S Ensemble 41.29, Transformer Big 41.8. Fact IDs: F010, F011, F012.
+- **Native-ready**: `wmt-ende-bleu=yes; wmt-enfr-bleu=yes`
 
-#### Slide 14 - Architectural Lineage & Legacy (2017–2026)
+#### Slide 12 - Compute Efficiency: The Training FLOPs Pareto Frontier
 
-- **Audience move**: Connect the 2017 translation architecture to the multimodal foundation-model era and its historic research impact.
-- **Relationships**: order (chronological 2017→2024+ milestone lineage across language, vision, image, and video models)
+- **Audience move**: Appreciate that the Transformer did not merely score higher—it shifted the accuracy-versus-compute Pareto frontier by more than an order of magnitude.
+- **Relationships**: contrast of accuracy (WMT 2014 EN–DE BLEU) against log10 training compute (FLOPs) separating prior single models, prior ensembles, and the Transformer frontier
+- **Rhythm**: dense
+- **Composition**: Left 66% displays a calibrated native `scatter_chart` (`data_visual_svg.py`) plotting `log₁₀(Training FLOPs)` on X against `EN–DE BLEU` on Y with two clean series—Prior Baselines & Ensembles (`#64748B`) vs Transformer Models (`#D99326` / `#14355E`)—annotated with exact FLOPs labels and a quiet reference highlight on the upper-left Pareto corner; Right 30% provides the numeric compute-reduction proof (54× fewer FLOPs than GNMT+RL Ensemble, 23× fewer than ConvS2S Ensemble) plus verified EN–FR ensemble compute magnitudes (`8.0×10²⁰` to `1.2×10²¹` FLOPs).
+- **Title**: Compute Frontier: Higher BLEU at 10×–54× Fewer FLOPs
+- **Core message**: Transformer Base (3.3×10¹⁸ FLOPs, 27.3 BLEU) outperforms every prior EN–DE ensemble while consuming 23× fewer FLOPs than ConvS2S Ensemble and 54× fewer than GNMT+RL Ensemble.
+- **Content**: EN–DE FLOPs & BLEU pairs: Transformer Base 3.3×10¹⁸ (log10=18.52, 27.3 BLEU), ConvS2S 9.6×10¹⁸ (18.98, 25.16), MoE 2.0×10¹⁹ (19.30, 26.03), GNMT+RL 2.3×10¹⁹ (19.36, 24.60), Transformer Big 2.3×10¹⁹ (19.36, 28.40), ConvS2S Ensemble 7.7×10¹⁹ (19.89, 26.36), GNMT+RL Ensemble 1.8×10²⁰ (20.26, 26.30). EN–FR prior training costs spanned 1.0×10²⁰–1.5×10²⁰ (single) and 8.0×10²⁰–1.2×10²¹ (ensembles). Fact IDs: F010, F011, F012.
+- **Native-ready**: `flops-pareto-ende=yes`
+
+### Part 4: Ablations, Legacy & Synthesis
+
+#### Slide 13 - Ablations & Generalization Beyond Translation
+
+- **Audience move**: Validate which architectural decisions truly drive quality—and confirm the Transformer generalizes beyond machine translation to syntactic parsing.
+- **Relationships**: contrast of verified BLEU deltas from paper ablations and model scaling paired with qualitative ablation verdicts and WSJ Section 23 constituency parsing generalization
+- **Rhythm**: dense
+- **Composition**: Left 56% mounts a calibrated native `horizontal_bar_chart` (`data_visual_svg.py`, signed zero-axis) of exact source-verified score deltas (`h=1` single head `−0.9`, Base→Big EN–DE `+1.1`, Big vs Prior Best Ensemble EN–DE `+2.04`, Base→Big EN–FR `+3.7`) using muted slate `#64748B` for the negative regression and Prussian Navy / Drafting Gold for positive scaling gains (zero red/green soup); Right 40% stacks a clean 3-row qualitative ablation ledger (`d_k` compatibility, dropout benefit, sinusoidal ≈ learned PE) above a dedicated WSJ Section 23 Parsing F1 evidence plate (`91.3` WSJ-only → `92.7` semi-supervised, 4-layer Transformer).
+- **Title**: Ablations & Constituency Parsing Generalization
+- **Core message**: Multi-head diversity, adequate key dimensionality, dropout, and scale drive quality—and a 4-layer Transformer transfers cleanly to English constituency parsing (92.7 F1).
+- **Content**: Verified deltas: single-head attention (h=1) drops −0.9 BLEU vs best setting; scaling Base (65M) to Big (213M) adds +1.1 BLEU on EN–DE (27.3→28.4) and +3.7 BLEU on EN–FR (38.1→41.8); Big improves +2.04 BLEU over best prior EN–DE ensemble (26.36→28.4). Qualitative ablations: reducing d_k hurts quality; bigger models perform better; dropout helps; learned and sinusoidal positional encodings give nearly identical results. Generalization: English constituency parsing (WSJ Section 23 F1) reaches 91.3 trained on WSJ only and 92.7 semi-supervised using a 4-layer Transformer. Fact IDs: F010, F011, F016, F017.
+- **Native-ready**: `ablation-scale-deltas=yes`
+
+#### Slide 14 - From 2017 Blueprint to Modern AI Foundation
+
+- **Audience move**: Step back from equations to appreciate the historic cultural and scientific inflection—how one 2017 MT paper became the universal backbone across language, vision, and video.
+- **Relationships**: order along a 2018–2024 post-Transformer lineage connecting language, multimodal, image, and video milestones
 - **Rhythm**: breathing
-- **Title**: Architectural Lineage & Legacy (2017–2026)
-- **Core message**: With over 250,000 citations by 2026, the Transformer became the shared backbone across language, vision, image synthesis, and video generation.
-- **Content**: Impact scale: >250,000 citations as of 2026, placing it among the top ten most-cited papers of the 21st century; all eight authors subsequently left Google to lead AI organizations or found startups. Chronological lineage built on the Transformer: 2017 Transformer (NeurIPS), 2018 BERT (encoder lineage) & GPT series (decoder lineage), 2021 Vision Transformer / ViT & DALL-E (visual & multimodal leap), 2024 Stable Diffusion 3 & Sora (diffusion-transformer image and video generation). Fact IDs: F018, F019, F021.
-- **Composition**: Crisp horizontal architectural timeline spanning 2017 → 2024+ using native bound connectors and milestone nodes, crowned by an impactful top-right `250,000+` citation architectural callout and author-legacy note along the lower rail.
+- **Composition**: Dramatic dark Prussian blueprint pivot (`#0D223F`) using adopted recalled study `studio:380` (`stepped-openings`): four tall architectural stepped apertures on the right slice continuously through `cover_transformer_blueprint.jpg` (`panorama=True`), while the open left column anchors a monumental warm gold `250,000+` citation figure (`Top 10 most-cited papers of the 21st century`) above a crisp horizontal/stepped 2018–2024 milestone rail (`BERT 2018 · GPT 2018+ · ViT 2021 · DALL-E 2021 · SD3 & Sora 2024`) and author diaspora note.
+- **Title**: From 2017 Blueprint to Universal AI Backbone
+- **Core message**: Cited over 250,000 times by 2026, the Transformer architecture expanded from machine translation to power language, vision, image synthesis, and video generation.
+- **Content**: Citation milestone: >250,000 citations as of 2026—among the top ten most-cited papers of the 21st century; Post-2017 Transformer lineage: BERT (2018), GPT series (from 2018), Vision Transformer / ViT (2021), DALL-E (2021), Stable Diffusion 3 (2024), Sora (2024); People impact: all eight Google authors later departed to lead major research efforts or found AI startups. Fact IDs: F018, F019, F021.
+- **Hyperlinks**: Quiet corner navigation badge → `#slide-2`.
+- **Motion suggestion**: Calm reveal of the monumental `250,000+` numeral, followed by stepped directional wipe across the 2018–2024 lineage milestones while the stepped blueprint panorama frames the scene.
 
-#### Slide 15 - Closing Synthesis & Primary Archive
+#### Slide 15 - Architectural Synthesis & Primary Reference
 
-- **Audience move**: Consolidate the three durable engineering principles of the paper and give readers one-click access to the primary arXiv publication.
-- **Relationships**: membership (3 core architectural takeaways converging on the primary paper archive)
+- **Audience move**: Close with three durable engineering lessons and immediate clickable access to the primary arXiv paper and deck roadmap.
+- **Relationships**: membership of three enduring architectural principles distilled from the paper, anchored to full bibliographic provenance
 - **Rhythm**: anchor
-- **Title**: Attention Is All You Need — Architectural Takeaways
-- **Core message**: Replacing recurrence with parallel multi-head self-attention unified O(1) signal paths, orders-of-magnitude training efficiency, and cross-modal scalability.
-- **Images (binding)**: `cover_transformer_blueprint.jpg`
-- **Hyperlinks**: Primary Archive button (`arXiv:1706.03762`) → `https://arxiv.org/abs/1706.03762`.
-- **Content**: Takeaway 1 (Parallelism): O(1) sequential operations and O(1) max path length remove the recurrent bottleneck. Takeaway 2 (Efficiency): Multi-head scaled dot-product attention reaches 28.4 EN-DE / 41.8 EN-FR BLEU in 3.5 days on 8×P100 GPUs at 50×+ lower FLOPs than ensembles. Takeaway 3 (Generality): One uniform residual architecture transfers from translation and WSJ parsing (92.7 F1) to modern language, vision, and video foundation models. Primary source CTA: Vaswani et al., NeurIPS 2017 · Read full paper at https://arxiv.org/abs/1706.03762. Fact IDs: F001, F002, F009, F012, F014, F017, F018, F019.
-- **Composition**: Deep Prussian blueprint finale mirroring P01's visual DNA with subtle right-framed `cover_transformer_blueprint.jpg` under a wide Prussian scrim, three crisp gold-accented architectural takeaway plates, and an unmistakable clickable arXiv archive button.
+- **Composition**: Adopted recalled study `C003` (`quarter-circle-corner`) on crisp `#F7F9FC` technical paper: a sleek quarter-circle blueprint aperture fills the lower-right corner with the gold-accented Transformer stack of `cover_transformer_blueprint.jpg`, leaving an asymmetric architectural field across the top and left for the three distilled principles, complete 8-author NeurIPS 2017 bibliographic block, clickable `arXiv:1706.03762` external link button, and quiet `#slide-2` Roadmap return badge.
+- **Title**: Why Attention Was All We Needed
+- **Core message**: Replacing recurrence with parallel, constant-path self-attention turned compute scalability into the defining architectural lever of modern AI.
+- **Content**: Three distilled principles: (1) Parallelism over Recurrence—O(1) sequential depth unlocks modern GPU scaling; (2) Constant-Path Routing—every token reaches every other token in O(1) hops across multi-head subspaces; (3) Simple, Transferable Inductive Bias—uniform residual blocks generalize across translation, parsing, vision, and generative media. Full citation: Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin (Google, NeurIPS 2017; arXiv 1706.03762, v1 Jun 12, 2017 / v7 Aug 2, 2023). Fact IDs: F001, F002, F003, F018, F019.
+- **Hyperlinks**: Primary arXiv button → `https://arxiv.org/abs/1706.03762`; Return to Roadmap badge → `#slide-2`.
+- **Motion suggestion**: Calm fade-in of the closing thesis, staggered entry of the three principles, and subtle emphasis on the primary arXiv reference action.
+
+## X. Speaker Notes Plan (Reference)
+
+- Write 15 complete, conversational, technically rigorous lecture scripts in `notes/total.md` (`# 01_cover` … `# 15_closing_synthesis`), matching `instructional` mode register: explain intuition before notation, walk through why each equation works, cite exact WMT 2014 figures and FLOPs naturally without reciting every table cell, weave the Beatles title trivia ("All You Need Is Love") organically into Slide 01/03, and bridge smoothly across all four acts. Never vocalize `F0xx` IDs, coordinates, colors, or group names.
 
 ## Forbidden
 
-- Never print internal Fact IDs (F001–F099) or source filenames in any slide SVG or speaker note (user)
-- Never use literal `!!` inside any SVG `id` attribute (user)
-- No AI-generated images — reuse only the supplied cover blueprint and pure native vector/chart/table/math elements (user)
+- No AI-generated images (user)
+- No 3-way RGB color soup — stay within dominant Prussian blueprint navy plus warm complementary drafting gold over technical neutrals (user)
+- Never leak internal F0xx fact IDs into visible slides or speaker notes (user)

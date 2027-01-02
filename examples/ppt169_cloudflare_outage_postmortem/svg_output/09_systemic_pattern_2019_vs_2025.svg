@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720"
+     data-pptx-page-role="section" font-family="'Inter', sans-serif">
+  <!-- Full Dark-Charcoal Architectural Pivot Background -->
+  <rect id="p09-bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#18222D"/>
+
+  <!-- Running Header Chrome (Dark Ground) -->
+  <g id="p09-header-chrome" data-pptx-role="header" data-pptx-bounds="48 20 1184 36" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <text x="48" y="38" font-weight="700" fill="#F87171">08 · SYSTEMIC PATTERN PIVOT</text>
+    <text x="276" y="38" fill="#CBD5E1">|  HISTORICAL COMPARISON: JULY 2, 2019 VS. NOVEMBER 18, 2025</text>
+    <text x="1232" y="38" text-anchor="end" font-weight="700" fill="#F8FAFC">ALL TIMESTAMPS UTC</text>
+    <line x1="48" y1="52" x2="1232" y2="52" stroke="#334155" stroke-width="1"/>
+    <rect x="48" y="50" width="112" height="4" fill="#EF4444"/>
+  </g>
+
+  <!-- Title & Lead -->
+  <g id="p09-title-group" data-pptx-bounds="48 64 1184 64">
+    <text x="48" y="92" font-size="27" font-weight="700" fill="#F8FAFC">Six Years Apart, Same Structural Class: Global Config Push Without Guardrails</text>
+    <text x="48" y="118" font-size="16" fill="#CBD5E1">Both outages stemmed from fast-path internal configuration deploying unvalidated payloads directly to global edge proxies.</text>
+  </g>
+
+  <!-- Left Column: JULY 2, 2019 -->
+  <g id="p09-col-2019" data-pptx-bounds="48 144 568 334">
+    <text x="48" y="166" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#CBD5E1">JULY 2, 2019 · WAF MANAGED RULES OUTAGE</text>
+    <text x="48" y="218" font-size="44" font-weight="700" fill="#F8FAFC">27 min <tspan font-size="18" font-weight="400" fill="#94A3B8">core · 70m full</tspan></text>
+    <line x1="48" y1="236" x2="616" y2="236" stroke="#334155" stroke-width="1.5"/>
+
+    <text x="48" y="268" font-size="17" fill="#F8FAFC">
+      <tspan x="48" dy="0"><tspan font-weight="700" fill="#CBD5E1">Trigger:</tspan> Single XSS regex <tspan font-family="'IBM Plex Mono', monospace" font-size="15">.*(?:.*=.*)</tspan> in simulate mode</tspan>
+      <tspan x="48" dy="25" fill="#CBD5E1">deployed at 13:42 UTC (CPU guard refactored out earlier).</tspan>
+
+      <tspan x="48" dy="36"><tspan font-weight="700" fill="#CBD5E1">Fast push:</tspan> Quicksilver KV replicated globally in <tspan font-weight="700">2.29s p99</tspan></tspan>
+      <tspan x="48" dy="25" fill="#CBD5E1">across 180+ cities, bypassing DOG/PIG/Canary staging.</tspan>
+
+      <tspan x="48" dy="36"><tspan font-weight="700" fill="#CBD5E1">Failure:</tspan> Lua PCRE backtracking hit ~100% CPU → HTTP 502</tspan>
+      <tspan x="48" dy="25" fill="#CBD5E1">&amp; 80% traffic loss; <tspan font-weight="700" fill="#F8FAFC">Global WAF Terminate</tspan> healed at 14:09.</tspan>
+    </text>
+  </g>
+
+  <!-- Center Vertical Spine -->
+  <line id="p09-center-spine" data-pptx-role="decoration" x1="640" y1="146" x2="640" y2="472" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Right Column: NOVEMBER 18, 2025 -->
+  <g id="p09-col-2025" data-pptx-bounds="664 144 568 334">
+    <text x="664" y="166" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F87171">NOVEMBER 18, 2025 · BOT MANAGEMENT OUTAGE</text>
+    <text x="664" y="218" font-size="44" font-weight="700" fill="#EF4444">182 min <tspan font-size="18" font-weight="400" fill="#CBD5E1">core · 338m full</tspan></text>
+    <line x1="664" y1="236" x2="1232" y2="236" stroke="#EF4444" stroke-width="1.5"/>
+
+    <text x="664" y="268" font-size="17" fill="#F8FAFC">
+      <tspan x="664" dy="0"><tspan font-weight="700" fill="#F87171">Trigger:</tspan> ClickHouse <tspan font-family="'IBM Plex Mono', monospace" font-size="15">r0</tspan> explicit grant at 11:05 UTC broke</tspan>
+      <tspan x="664" dy="25" fill="#CBD5E1">unfiltered <tspan font-family="'IBM Plex Mono', monospace" font-size="15">system.columns</tspan> query (&gt;200 feature rows).</tspan>
+
+      <tspan x="664" dy="36"><tspan font-weight="700" fill="#F87171">Fast push:</tspan> Feature file regenerated and pushed globally</tspan>
+      <tspan x="664" dy="25" fill="#CBD5E1"><tspan font-weight="700" fill="#F8FAFC">every 5 minutes</tspan> without progressive canary validation.</tspan>
+
+      <tspan x="664" dy="36"><tspan font-weight="700" fill="#F87171">Failure:</tspan> FL2 Rust <tspan font-family="'IBM Plex Mono', monospace" font-size="15">unwrap()</tspan> panic on 200 cap → 5xx;</tspan>
+      <tspan x="664" dy="25" fill="#CBD5E1">no Bot Mgmt kill switch — pipeline halt + restart at 14:30.</tspan>
+    </text>
+  </g>
+
+  <!-- Morph Pair P09 -> P10: 6.7x Quantitative Delta Stamp -->
+  <g id="morph-comparison-tag" data-pptx-bounds="996 178 236 42">
+    <rect x="996" y="178" width="236" height="42" fill="#3B1D24"/>
+    <rect x="996" y="178" width="4" height="42" fill="#EF4444"/>
+    <text x="1014" y="204" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#F8FAFC">6.7× LONGER CORE OUTAGE</text>
+  </g>
+
+  <!-- Bottom Full-Width Shared Systemic Conditions Strip -->
+  <g id="p09-four-conditions" data-pptx-bounds="48 494 1184 158">
+    <rect x="48" y="494" width="1184" height="158" fill="#22303F"/>
+    <rect x="48" y="494" width="1184" height="4" fill="#EF4444"/>
+    <text x="68" y="524" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#F87171">FOUR SHARED SYSTEMIC CONDITIONS (2019 → 2025)</text>
+
+    <line x1="344" y1="538" x2="344" y2="636" stroke="#334155" stroke-width="1"/>
+    <line x1="640" y1="538" x2="640" y2="636" stroke="#334155" stroke-width="1"/>
+    <line x1="936" y1="538" x2="936" y2="636" stroke="#334155" stroke-width="1"/>
+
+    <text x="68" y="556" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#F8FAFC">01 · BYPASSED STAGING</text>
+    <text x="68" y="584" font-size="16" fill="#CBD5E1">
+      <tspan x="68" dy="0">Global config pushes skipped</tspan>
+      <tspan x="68" dy="23">DOG / PIG / Canary rollouts.</tspan>
+    </text>
+
+    <text x="364" y="556" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#F8FAFC">02 · UNVALIDATED INPUT</text>
+    <text x="364" y="584" font-size="16" fill="#CBD5E1">
+      <tspan x="364" dy="0">Internal rules/files trusted</tspan>
+      <tspan x="364" dy="23">without bounds or CPU checks.</tspan>
+    </text>
+
+    <text x="660" y="556" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#F8FAFC">03 · SELF-DEPENDENCY</text>
+    <text x="660" y="584" font-size="16" fill="#CBD5E1">
+      <tspan x="660" dy="0">Access &amp; control plane degraded</tspan>
+      <tspan x="660" dy="23">when edge proxies went down.</tspan>
+    </text>
+
+    <text x="956" y="556" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#F8FAFC">04 · KILL-SWITCH GAP</text>
+    <text x="956" y="584" font-size="16" fill="#CBD5E1">
+      <tspan x="956" dy="0">Rapid disable had bypass friction</tspan>
+      <tspan x="956" dy="23">(2019) or was absent (2025).</tspan>
+    </text>
+  </g>
+
+  <!-- Footer (Dark Ground) -->
+  <g id="p09-footer" data-pptx-role="footer" data-pptx-bounds="48 674 1184 28" font-family="'IBM Plex Mono', monospace" font-size="12">
+    <line x1="48" y1="674" x2="1232" y2="674" stroke="#334155" stroke-width="1"/>
+    <text x="48" y="694" fill="#94A3B8">SOURCES: CLOUDFLARE POSTMORTEMS — JUL 12, 2019 (J. GRAHAM-CUMMING) &amp; NOV 18, 2025 (M. PRINCE)</text>
+    <text x="1232" y="694" text-anchor="end" font-weight="700" fill="#F8FAFC">09 / 12</text>
+  </g>
+</svg>

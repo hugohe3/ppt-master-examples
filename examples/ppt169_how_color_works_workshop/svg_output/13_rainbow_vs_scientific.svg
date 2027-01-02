@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="'Inter', sans-serif" data-pptx-page-role="content">
+  <rect id="p13-bg" x="0" y="0" width="1280" height="720" fill="#FAF8F4" data-pptx-role="background"/>
+
+  <!-- Top kicker & Claim Tag -->
+  <text id="p13-kicker" x="64" y="44" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#525860" letter-spacing="1.2" data-pptx-role="header">ACT 04 · DATA MAPS &amp; TOOLKIT  (70–90 MIN)</text>
+  <g id="p13-claim-tag" data-pptx-bounds="1012 24 204 28" data-pptx-role="header">
+    <rect x="1012" y="24" width="204" height="28" rx="4" fill="#F0EDE6" stroke="#D8D2C5" stroke-width="1"/>
+    <text x="1114" y="42" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#1D2024" letter-spacing="0.6">RESEARCH EVIDENCE</text>
+  </g>
+
+  <!-- Title & core message -->
+  <g id="p13-title" data-pptx-bounds="64 54 1152 82">
+    <text x="64" y="92" font-family="'Space Grotesk', sans-serif" font-size="34" font-weight="700" fill="#1D2024">Why Rainbow Colormaps Distort Ordered Data</text>
+    <text x="64" y="124" font-size="18" fill="#525860">Rainbow palettes inject erratic luminance jumps and break under CVD — use perceptually uniform ramps instead.</text>
+  </g>
+  <line id="p13-header-rule" x1="64" y1="144" x2="1216" y2="144" stroke="#D8D2C5" stroke-width="1" data-pptx-role="decoration"/>
+
+  <!-- LEFT TEST BENCH: Classic Rainbow / Jet Scale (3 perceptual failure rows) -->
+  <g id="p13-rainbow-bench" data-pptx-bounds="64 162 558 366">
+    <rect x="64" y="162" width="558" height="366" rx="6" fill="#FFFFFF" stroke="#D8D2C5" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/alert-triangle" x="84" y="178" width="22" height="22" fill="#1D2024" stroke-width="2"/>
+    <text x="114" y="194" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#1D2024">AVOID · RAINBOW / JET SCALE (ORDERED DATA)</text>
+
+    <!-- Data stop header (0..100 across 6 tiles of 68w + 4 gap = 72 pitch, x=174..602) -->
+    <text x="208" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">0</text>
+    <text x="280" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">20</text>
+    <text x="352" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">40</text>
+    <text x="424" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">60</text>
+    <text x="496" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">80</text>
+    <text x="568" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">100</text>
+
+    <!-- Row 1: Full Color -->
+    <text x="84" y="256" font-size="15" font-weight="700" fill="#1D2024">Full Color</text>
+    <rect x="174" y="232" width="68" height="38" rx="3" fill="#1D4ED8"/>
+    <rect x="246" y="232" width="68" height="38" rx="3" fill="#06B6D4"/>
+    <rect x="318" y="232" width="68" height="38" rx="3" fill="#22C55E"/>
+    <rect x="390" y="232" width="68" height="38" rx="3" fill="#FACC15"/>
+    <rect x="462" y="232" width="68" height="38" rx="3" fill="#F97316"/>
+    <rect x="534" y="232" width="68" height="38" rx="3" fill="#DC2626"/>
+
+    <!-- Row 2: Exact Grayscale Luminance Projection (non-monotonic spike at 60!) -->
+    <text x="84" y="312" font-size="15" font-weight="700" fill="#1D2024">Grayscale</text>
+    <rect x="174" y="286" width="68" height="38" rx="3" fill="#5C5C5C"/>
+    <text x="208" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#FFFFFF">.11</text>
+    <rect x="246" y="286" width="68" height="38" rx="3" fill="#A6A6A6"/>
+    <text x="280" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1D2024">.38</text>
+    <rect x="318" y="286" width="68" height="38" rx="3" fill="#ACACAC"/>
+    <text x="352" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1D2024">.41</text>
+    <rect x="390" y="286" width="68" height="38" rx="3" fill="#D1D1D1" stroke="#1D2024" stroke-width="1.5"/>
+    <text x="424" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#1D2024">.64 ↑</text>
+    <rect x="462" y="286" width="68" height="38" rx="3" fill="#9A9A9A"/>
+    <text x="496" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1D2024">.33 ↓</text>
+    <rect x="534" y="286" width="68" height="38" rx="3" fill="#727272"/>
+    <text x="568" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#FFFFFF">.17 ↓</text>
+
+    <!-- Row 3: Simulated Deuteranopia -->
+    <text x="84" y="366" font-size="15" font-weight="700" fill="#525860">CVD View</text>
+    <rect x="174" y="340" width="68" height="38" rx="3" fill="#2A5CB8"/>
+    <rect x="246" y="340" width="68" height="38" rx="3" fill="#83A8BE"/>
+    <rect x="318" y="340" width="68" height="38" rx="3" fill="#B4A346"/>
+    <rect x="390" y="340" width="68" height="38" rx="3" fill="#E2CE2F"/>
+    <rect x="462" y="340" width="68" height="38" rx="3" fill="#BC9430"/>
+    <rect x="534" y="340" width="68" height="38" rx="3" fill="#8C742C"/>
+
+    <!-- Research verdict -->
+    <line x1="84" y1="398" x2="602" y2="398" stroke="#D8D2C5" stroke-width="1"/>
+    <text x="84" y="426" font-size="17" fill="#1D2024"><tspan font-weight="700">Borland &amp; Taylor (2007, IEEE CG&amp;A):</tspan><tspan x="84" dy="26" fill="#525860">• No natural perceptual order across hues.</tspan><tspan x="84" dy="25" fill="#525860">• Luminance peaks at 60 then drops at 100.</tspan><tspan x="84" dy="25" fill="#525860">• False yellow bands obscure real trends.</tspan></text>
+  </g>
+
+  <!-- RIGHT TEST BENCH: Perceptually Uniform Scientific Scale (Viridis-class) -->
+  <g id="p13-scientific-bench" data-pptx-bounds="658 162 558 366">
+    <rect x="658" y="162" width="558" height="366" rx="6" fill="#FFFFFF" stroke="#1D2024" stroke-width="1.5"/>
+    <use data-icon="tabler-outline/check" x="678" y="178" width="22" height="22" fill="#1D2024" stroke-width="2"/>
+    <text x="708" y="194" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="700" fill="#1D2024">USE · PERCEPTUALLY UNIFORM SCIENTIFIC RAMP</text>
+
+    <!-- Data stop header (0..100 across x=768..1196) -->
+    <text x="802" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">0</text>
+    <text x="874" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">20</text>
+    <text x="946" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">40</text>
+    <text x="1018" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">60</text>
+    <text x="1090" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">80</text>
+    <text x="1162" y="222" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860">100</text>
+
+    <!-- Row 1: Full Color (Viridis-class) -->
+    <text x="678" y="256" font-size="15" font-weight="700" fill="#1D2024">Full Color</text>
+    <rect x="768" y="232" width="68" height="38" rx="3" fill="#26185F"/>
+    <rect x="840" y="232" width="68" height="38" rx="3" fill="#2D4A7A"/>
+    <rect x="912" y="232" width="68" height="38" rx="3" fill="#247683"/>
+    <rect x="984" y="232" width="68" height="38" rx="3" fill="#3BA175"/>
+    <rect x="1056" y="232" width="68" height="38" rx="3" fill="#94C852"/>
+    <rect x="1128" y="232" width="68" height="38" rx="3" fill="#F3E55D"/>
+
+    <!-- Row 2: Exact Grayscale Luminance Projection (clean monotonic climb 0.02 -> 0.76!) -->
+    <text x="678" y="312" font-size="15" font-weight="700" fill="#1D2024">Grayscale</text>
+    <rect x="768" y="286" width="68" height="38" rx="3" fill="#252525"/>
+    <text x="802" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#FFFFFF">.02</text>
+    <rect x="840" y="286" width="68" height="38" rx="3" fill="#4A4A4A"/>
+    <text x="874" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#FFFFFF">.07</text>
+    <rect x="912" y="286" width="68" height="38" rx="3" fill="#6C6C6C"/>
+    <text x="946" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#FFFFFF">.15</text>
+    <rect x="984" y="286" width="68" height="38" rx="3" fill="#909090"/>
+    <text x="1018" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1D2024">.28</text>
+    <rect x="1056" y="286" width="68" height="38" rx="3" fill="#B8B8B8"/>
+    <text x="1090" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#1D2024">.48</text>
+    <rect x="1128" y="286" width="68" height="38" rx="3" fill="#E2E2E2"/>
+    <text x="1162" y="310" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700" fill="#1D2024">.76 ↑</text>
+
+    <!-- Row 3: Simulated Deuteranopia (remains strictly ordered!) -->
+    <text x="678" y="366" font-size="15" font-weight="700" fill="#525860">CVD View</text>
+    <rect x="768" y="340" width="68" height="38" rx="3" fill="#232B66"/>
+    <rect x="840" y="340" width="68" height="38" rx="3" fill="#394C7E"/>
+    <rect x="912" y="340" width="68" height="38" rx="3" fill="#526E84"/>
+    <rect x="984" y="340" width="68" height="38" rx="3" fill="#7A8E7A"/>
+    <rect x="1056" y="340" width="68" height="38" rx="3" fill="#B8B654"/>
+    <rect x="1128" y="340" width="68" height="38" rx="3" fill="#EBE05C"/>
+
+    <!-- Research verdict -->
+    <line x1="678" y1="398" x2="1196" y2="398" stroke="#D8D2C5" stroke-width="1"/>
+    <text x="678" y="426" font-size="17" fill="#1D2024"><tspan font-weight="700">Crameri et al. (2020, Nature Comms):</tspan><tspan x="678" dy="26" fill="#525860">• Equal data steps match perceptual steps.</tspan><tspan x="678" dy="25" fill="#525860">• Smooth monotonic luminance (0.02 → 0.76).</tspan><tspan x="678" dy="25" fill="#525860">• Stays legible in print grayscale and CVD.</tspan></text>
+  </g>
+
+  <!-- Bottom 3-Column Data-Scale Selection Guide -->
+  <g id="p13-scale-taxonomy" data-pptx-bounds="64 544 1152 114">
+    <rect x="64" y="544" width="1152" height="112" rx="6" fill="#F0EDE6" stroke="#D8D2C5" stroke-width="1"/>
+
+    <use data-icon="tabler-outline/chart-bar" x="86" y="562" width="22" height="22" fill="#1D2024" stroke-width="2"/>
+    <text x="116" y="579" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1D2024">1. Sequential</text>
+    <text x="86" y="608" font-size="16" fill="#525860">Ordered magnitude (low → high):<tspan x="86" dy="22">single-direction luminance ramp.</tspan></text>
+
+    <line x1="448" y1="560" x2="448" y2="640" stroke="#D8D2C5" stroke-width="1"/>
+    <use data-icon="tabler-outline/layers-union" x="470" y="562" width="22" height="22" fill="#1D2024" stroke-width="2"/>
+    <text x="500" y="579" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1D2024">2. Diverging</text>
+    <text x="470" y="608" font-size="16" fill="#525860">Meaningful zero or target midpoint:<tspan x="470" dy="22">two hue arms meeting at neutral.</tspan></text>
+
+    <line x1="832" y1="560" x2="832" y2="640" stroke="#D8D2C5" stroke-width="1"/>
+    <use data-icon="tabler-outline/palette" x="854" y="562" width="22" height="22" fill="#1D2024" stroke-width="2"/>
+    <text x="884" y="579" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1D2024">3. Qualitative</text>
+    <text x="854" y="608" font-size="16" fill="#525860">Unordered discrete categories:<tspan x="854" dy="22">small distinct set + direct labels.</tspan></text>
+  </g>
+
+  <text id="p13-footer" x="64" y="692" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860" data-pptx-role="footer">SOURCES: BORLAND &amp; TAYLOR (2007), IEEE CG&amp;A 27(2) · CRAMERI, SHEPHARD &amp; HERON (2020), NATURE COMMUNICATIONS 11:5444</text>
+  <text id="p13-page-num" x="1216" y="692" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="12" fill="#525860" data-pptx-role="page-number">13 / 14</text>
+</svg>
