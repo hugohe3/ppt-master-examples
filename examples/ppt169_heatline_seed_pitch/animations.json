@@ -3,201 +3,162 @@
   "defaults": {
     "transition": {
       "effect": "fade",
-      "duration": 0.4
+      "duration": 0.45
     },
     "animation": {
-      "effect": "entrance_fade",
-      "duration": 0.45,
       "trigger": "with-previous",
-      "stagger": 0.2
+      "duration": 0.45
     }
   },
   "slides": {
     "01_cover": {
       "transition": { "effect": "fade", "duration": 0.5 },
       "groups": {
-        "p01-eyebrow": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
-        "p01-hero-title": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.55 },
-        "p01-meta-band": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 3, "delay": 0.45, "duration": 0.5 }
+        "cover-kicker": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "datum-rule": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.1, "duration": 0.4 },
+        "cover-title": { "effect": "entrance_rise_up", "order": 3, "delay": 0.2, "duration": 0.55 },
+        "cover-meta": { "effect": "entrance_fade", "order": 4, "delay": 0.5, "duration": 0.5 }
       }
     },
     "02_why_now": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
+      "morph": {
+        "from": "01_cover",
+        "pairs": {
+          "datum-rule": { "from": "datum-rule", "to": "datum-rule" }
+        }
+      },
       "groups": {
-        "p02-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "p02-col-rule": { "effect": "none" },
-        "p02-chart-title": { "effect": "entrance_fade", "order": 1, "delay": 0.05, "duration": 0.4 },
-        "market-rebound-chart": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 2, "delay": 0.2, "duration": 0.55 },
-        "p02-chart-note": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.4 },
-        "morph_demand_anchor": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45 },
-        "p02-us-contrast": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.45 }
+        "datum-rule": { "effect": "none" },
+        "p02-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p02-chart-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "p02-eu-installs-chart": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 3, "delay": 0.25, "duration": 0.55 },
+        "p02-slump-block": { "effect": "entrance_fade", "order": 4, "delay": 0.5, "duration": 0.45 },
+        "p02-rebound-block": { "effect": "entrance_fade", "order": 5, "delay": 0.75, "duration": 0.45 },
+        "p02-headroom-block": { "effect": "entrance_fade", "order": 6, "delay": 1.0, "duration": 0.45 }
       }
     },
     "03_problem": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
+      "groups": {
+        "p03-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p03-yard-photo": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.5 },
+        "p03-photo-caption": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.4 },
+        "p03-nesta-survey": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.45, "duration": 0.55 },
+        "p03-workforce-strip": { "effect": "entrance_rise_up", "order": 5, "delay": 0.75, "duration": 0.5 }
+      }
+    },
+    "04_policy_floor": {
+      "groups": {
+        "p04-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p04-policy-strip": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.2, "duration": 0.5 },
+        "p04-policy-matrix": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.5 }
+      }
+    },
+    "05_solution": {
+      "groups": {
+        "p05-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p05-survey-photo": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.5 },
+        "p05-photo-caption": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.4 },
+        "ledger-anchor": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.4, "duration": 0.5 },
+        "p05-workflow-pillars": { "effect": "entrance_rise_up", "order": 5, "delay": 0.7, "duration": 0.5 }
+      }
+    },
+    "06_product_ledger": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
       "morph": {
-        "from": "02_why_now",
+        "from": "05_solution",
         "pairs": {
-          "section-bar": { "from": "morph_section_rule", "to": "morph_section_rule" },
-          "demand-to-supply": { "from": "morph_demand_anchor", "to": "morph_demand_anchor" }
+          "ledger-anchor": { "from": "ledger-anchor", "to": "ledger-anchor" }
         }
       },
       "groups": {
-        "p03-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "morph_demand_anchor": { "effect": "none" },
-        "morph_photo_frame": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.5 },
-        "p03-eu-macro": { "effect": "entrance_fade", "order": 2, "delay": 0.4, "duration": 0.45 },
-        "p03-nesta-icp": { "effect": "entrance_fade", "order": 3, "delay": 0.65, "duration": 0.5 }
+        "ledger-anchor": { "effect": "none" },
+        "p06-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p06-ledger-grid": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.25, "duration": 0.6 },
+        "p06-takeaway": { "effect": "entrance_fade", "order": 3, "delay": 0.65, "duration": 0.45 }
       }
     },
-    "04_solution": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
+    "07_traction": {
+      "groups": {
+        "p07-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p07-chart-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "p07-traction-arr-chart": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 3, "delay": 0.25, "duration": 0.55 },
+        "p07-achieved": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45 },
+        "p07-pipeline": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.45 }
+      }
+    },
+    "08_pivot_scale": {
+      "transition": { "effect": "fade", "duration": 0.55 },
+      "groups": {
+        "p08-thesis": { "effect": "entrance_rise_up", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "p08-roof-panels": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.6 },
+        "p08-ratios": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.55, "duration": 0.55 }
+      }
+    },
+    "09_market_sizing": {
+      "groups": {
+        "p09-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p09-table-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "p09-tam-derivation": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.5 },
+        "p09-stepdown": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.6, "duration": 0.55 }
+      }
+    },
+    "10_business_model": {
+      "groups": {
+        "p10-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p10-table-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "p10-pricing-tiers": { "effect": "entrance_fade", "order": 3, "delay": 0.3, "duration": 0.5 },
+        "p10-pricing-note": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.4 },
+        "p10-unit-econ": { "effect": "entrance_rise_up", "order": 5, "delay": 0.7, "duration": 0.5 }
+      }
+    },
+    "11_competition": {
+      "groups": {
+        "p11-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p11-competition-matrix": { "effect": "entrance_fade", "order": 2, "delay": 0.2, "duration": 0.55 },
+        "p11-takeaway": { "effect": "entrance_fade", "order": 3, "delay": 0.6, "duration": 0.45 }
+      }
+    },
+    "12_go_to_market": {
+      "groups": {
+        "p12-cluster-photo": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.55 },
+        "p12-header": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "p12-geo-sequence": { "effect": "entrance_rise_up", "order": 3, "delay": 0.35, "duration": 0.5 },
+        "p12-channels": { "effect": "entrance_fade", "order": 4, "delay": 0.65, "duration": 0.5 }
+      }
+    },
+    "13_team": {
+      "groups": {
+        "p13-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p13-founder-1": { "effect": "entrance_rise_up", "order": 2, "delay": 0.2, "duration": 0.45 },
+        "p13-founder-2": { "effect": "entrance_rise_up", "order": 3, "delay": 0.4, "duration": 0.45 },
+        "p13-founder-3": { "effect": "entrance_rise_up", "order": 4, "delay": 0.6, "duration": 0.45 },
+        "p13-hiring-advisors": { "effect": "entrance_fade", "order": 5, "delay": 0.85, "duration": 0.45 }
+      }
+    },
+    "14_financial_plan": {
+      "groups": {
+        "p14-header": { "effect": "entrance_fade", "order": 1, "delay": 0.0, "duration": 0.4 },
+        "p14-chart-heading": { "effect": "entrance_fade", "order": 2, "delay": 0.15, "duration": 0.4 },
+        "p14-financial-plan-chart": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 3, "delay": 0.25, "duration": 0.55 },
+        "ask-milestone-bar": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 4, "delay": 0.5, "duration": 0.45 },
+        "p14-drivers": { "effect": "entrance_fade", "order": 5, "delay": 0.7, "duration": 0.45 },
+        "p14-risks": { "effect": "entrance_fade", "order": 6, "delay": 0.9, "duration": 0.45 }
+      }
+    },
+    "15_the_ask": {
+      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.8 },
       "morph": {
-        "from": "03_problem",
+        "from": "14_financial_plan",
         "pairs": {
-          "section-bar": { "from": "morph_section_rule", "to": "morph_section_rule" },
-          "field-photo": { "from": "morph_photo_frame", "to": "morph_photo_frame" }
+          "ask-milestone-bar": { "from": "ask-milestone-bar", "to": "ask-milestone-bar" }
         }
       },
       "groups": {
-        "p04-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "morph_photo_frame": { "effect": "none" },
-        "morph_gate_strip": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "delay": 0.15, "duration": 0.55 },
-        "p04-modules": { "effect": "entrance_fade", "order": 2, "delay": 0.45, "duration": 0.5 },
-        "p04-reframe-strip": { "effect": "entrance_fade", "order": 3, "delay": 0.75, "duration": 0.45 }
-      }
-    },
-    "05_product_ledger": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
-      "morph": {
-        "from": "04_solution",
-        "pairs": {
-          "section-bar": { "from": "morph_section_rule", "to": "morph_section_rule" },
-          "gate-pipeline": { "from": "morph_gate_strip", "to": "morph_gate_strip" }
-        }
-      },
-      "groups": {
-        "p05-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "morph_gate_strip": { "effect": "none" },
-        "p05-ledger-grid": { "effect": "entrance_fade", "order": 1, "delay": 0.2, "duration": 0.55 },
-        "p05-bottom-strip": { "effect": "entrance_fade", "order": 2, "delay": 0.55, "duration": 0.45 }
-      }
-    },
-    "06_traction": {
-      "groups": {
-        "p06-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "p06-col-rule": { "effect": "none" },
-        "p06-chart-title": { "effect": "entrance_fade", "order": 1, "delay": 0.05, "duration": 0.4 },
-        "quarterly-arr-chart": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.2, "duration": 0.6 },
-        "p06-definition": { "effect": "entrance_fade", "order": 3, "delay": 0.45, "duration": 0.4 },
-        "morph_arr_anchor": { "effect": "entrance_fade", "order": 4, "delay": 0.55, "duration": 0.45 },
-        "p06-non-arr": { "effect": "entrance_fade", "order": 5, "delay": 0.8, "duration": 0.45 }
-      }
-    },
-    "07_unit_economics": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
-      "morph": {
-        "from": "06_traction",
-        "pairs": {
-          "section-bar": { "from": "morph_section_rule", "to": "morph_section_rule" },
-          "arr-to-unit-econ": { "from": "morph_arr_anchor", "to": "morph_arr_anchor" }
-        }
-      },
-      "groups": {
-        "p07-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "morph_arr_anchor": { "effect": "none" },
-        "p07-col-rule": { "effect": "none" },
-        "p07-chart-title": { "effect": "entrance_fade", "order": 1, "delay": 0.1, "duration": 0.4 },
-        "unit-economics-waterfall": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.25, "duration": 0.55 },
-        "p07-formula-panel": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.45 },
-        "p07-payback-eq": { "effect": "entrance_fade", "order": 4, "delay": 0.5, "duration": 0.45 },
-        "p07-drivers": { "effect": "entrance_fade", "order": 5, "delay": 0.7, "duration": 0.45 },
-        "p07-price-anchor": { "effect": "entrance_fade", "order": 6, "delay": 0.85, "duration": 0.4 }
-      }
-    },
-    "08_market_sizing": {
-      "groups": {
-        "p08-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "p08-col-rule": { "effect": "none" },
-        "p08-market-funnel": { "effect": "entrance_wipe", "effect_options": { "direction": "down" }, "order": 1, "delay": 0.15, "duration": 0.6 },
-        "p08-audit-panel": { "effect": "entrance_fade", "order": 2, "delay": 0.5, "duration": 0.5 }
-      }
-    },
-    "09_competition": {
-      "groups": {
-        "p09-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "competition-matrix": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.5 },
-        "p09-takeaway": { "effect": "entrance_fade", "order": 2, "delay": 0.5, "duration": 0.45 }
-      }
-    },
-    "10_go_to_market": {
-      "groups": {
-        "p10-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "p10-channels": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "delay": 0.15, "duration": 0.55 },
-        "p10-photo-col": { "effect": "entrance_fade", "order": 2, "delay": 0.4, "duration": 0.5 },
-        "p10-blended-bar": { "effect": "entrance_fade", "order": 3, "delay": 0.65, "duration": 0.45 }
-      }
-    },
-    "11_team": {
-      "groups": {
-        "p11-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "p11-founders": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.5 },
-        "p11-footprint": { "effect": "entrance_fade", "order": 2, "delay": 0.5, "duration": 0.45 }
-      }
-    },
-    "12_financials_risks": {
-      "groups": {
-        "p12-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "p12-col-rule": { "effect": "none" },
-        "p12-chart-title": { "effect": "entrance_fade", "order": 1, "delay": 0.05, "duration": 0.4 },
-        "arr-cohort-chart": { "effect": "entrance_wipe", "effect_options": { "direction": "up" }, "order": 2, "delay": 0.2, "duration": 0.6 },
-        "morph_target_badge": { "effect": "entrance_fade", "order": 3, "delay": 0.5, "duration": 0.45 },
-        "p12-risks": { "effect": "entrance_fade", "order": 4, "delay": 0.7, "duration": 0.5 }
-      }
-    },
-    "13_the_ask": {
-      "transition": { "effect": "morph", "effect_options": { "morph_by": "object" }, "duration": 0.75 },
-      "morph": {
-        "from": "12_financials_risks",
-        "pairs": {
-          "section-bar": { "from": "morph_section_rule", "to": "morph_section_rule" },
-          "seed-target": { "from": "morph_target_badge", "to": "morph_target_badge" }
-        }
-      },
-      "groups": {
-        "p13-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "morph_target_badge": { "effect": "none" },
-        "seed-allocation-chart": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.5 },
-        "p13-allocation-cards": { "effect": "entrance_fade", "order": 2, "delay": 0.4, "duration": 0.45 },
-        "p13-milestones": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 3, "delay": 0.65, "duration": 0.55 }
-      }
-    },
-    "14_appendix_evidence": {
-      "groups": {
-        "p14-header": { "effect": "none" },
-        "morph_section_rule": { "effect": "none" },
-        "public-evidence-ledger": { "effect": "entrance_fade", "order": 1, "delay": 0.15, "duration": 0.5 },
-        "p14-boundary": { "effect": "entrance_fade", "order": 2, "delay": 0.5, "duration": 0.4 }
-      }
-    },
-    "15_appendix_gates": {
-      "transition": { "effect": "fade", "duration": 0.5 },
-      "groups": {
-        "p15-header": { "effect": "none" },
-        "p15-rule": { "effect": "none" },
-        "p15-hiring-gates": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 1, "delay": 0.15, "duration": 0.55 },
-        "p15-metric-defs": { "effect": "entrance_fade", "order": 2, "delay": 0.5, "duration": 0.5 }
+        "ask-milestone-bar": { "effect": "none" },
+        "p15-hero": { "effect": "entrance_rise_up", "order": 1, "delay": 0.0, "duration": 0.5 },
+        "p15-use-of-funds": { "effect": "entrance_wipe", "effect_options": { "direction": "right" }, "order": 2, "delay": 0.3, "duration": 0.55 },
+        "p15-dataroom": { "effect": "entrance_fade", "order": 3, "delay": 0.7, "duration": 0.45 }
       }
     }
   }

@@ -7,9 +7,9 @@
 
 ## communication
 - primary_language: en-US
-- audience: Seed-stage climate-tech and B2B SaaS investors in Europe
-- objective: Persuade seed investors that Europe's residential heat-pump rollout is constrained by installer capacity rather than demand, prove Heatline's multi-month capacity OS wedge (illustrative company), and advance diligence toward a £4.2M seed round / Investors verify Europe's policy and workforce bottleneck from cited public sources, clearly distinguish illustrative Heatline metrics from verified public evidence, and engage on the £4.2M seed round
-- core_message: Raising £4.2M Seed for a 24-month UK & DACH plan to scale Heatline's capacity operating system to £3.2M ARR across 180 installer branches (all Heatline figures explicitly illustrative; all external market, policy, and workforce facts verified from public sources)
+- audience: European climate-tech and vertical SaaS seed-stage investors
+- objective: Persuade seed investors to lead or participate in Heatline's €3.5M Seed Round by proving Europe's heat-pump inflection is constrained by installer capacity rather than demand, showing a defensible multi-month capacity-planning system, and presenting disciplined unit economics and capital deployment. / Advance to partner review and formal diligence with confidence in the verified European market/policy thesis, the product mechanism, and the transparent separation of public benchmarks from illustrative company metrics.
+- core_message: Europe's 2025 heat-pump rebound (+11%, outselling gas boilers for the first time) collides with a structural installer bottleneck (750k EU shortfall; 41% staffing barrier at 6+ staff firms). Heatline turns multi-month crew, certification, and DNO/grant constraints into commissioned capacity — raising €3.5M Seed (illustrative) for 24 months of runway to reach €2.4M ARR across UK and DACH.
 - consumption_mode: balanced
 
 ## project
@@ -21,31 +21,34 @@
 
 ## visual_style
 - visual_style: custom
-- visual_style_behavior: Architectural investor-pitch visual system combining Swiss-minimal modular grid precision with publication-grade data-journalism discipline. Deep Prussian-ink slate bookends (`P01` cover and `P15` closing appendix) frame crisp warm architectural paper interior spreads (`P02`–`P14`) structured by thin hairline rules, tabular lining figures, generous margins, and restrained semantic color punctuation — ember orange reserved for gaps, bottlenecks, and decisive asks, alpine green reserved for rebounds, positive growth, and Heatline advantage — with zero ornamental clutter or repeated card dumps.
-- visual_style_references: swiss-minimal, data-journalism
+- visual_style_behavior: Architectural Swiss-grid European climate-tech investor deck synthesizing `swiss-minimal` modular column precision and sharp zero-card geometry, `data-journalism` hairline datum rules, tabular numeric evidence and clean attribution footers, `editorial` assertive typographic hierarchy, and `photo-editorial` restrained full-bleed / architectural-panel documentary photography. Deep Prussian blue-black sleeves frame P01 and P15; warm architectural paper white carries P02–P14 with zero card spam. Semantic color stays strictly purposeful — Ember Orange marks bottlenecks, contraction, and the Seed Ask; Alpine Pine Green marks the 2025 rebound, policy tailwinds, and Heatline capacity gains.
+- visual_style_references: swiss-minimal, data-journalism, editorial, photo-editorial
 
 ## colors
-- bg: #FAF8F4
-- secondary_bg: #F2EFE8
-- primary: #132234
-- accent: #D9622B
-- secondary_accent: #2C6E58
-- text: #152538
-- secondary_text: #5B6875
-- divider: #D8D3C8
+- bg: #F7F5F0
+- secondary_bg: #ECE8DF
+- primary: #0E1D2D
+- accent: #C2411D
+- secondary_accent: #19674D
+- text: #1E2B37
+- secondary_text: #546474
+- divider: #D4CEC2
 
 ## typography
-- title_family: Arial
-- body_family: Calibri
+- title_family: 'Space Grotesk', sans-serif
+- body_family: 'Inter', sans-serif
 - body: 20
-- title: 38
-- subtitle: 24
-- annotation: 15
-- font_family: Space Grotesk / Inter
+- title: 34
+- subtitle: 22
+- display: 56
+- data: 28
+- annotation: 14
+- footer: 12
+- font_family: 'Inter', sans-serif
 
 ## icons
 - library: tabler-outline
-- inventory: tabler-outline/flame, tabler-outline/thermometer, tabler-outline/home, tabler-outline/building, tabler-outline/users, tabler-outline/user-plus, tabler-outline/tool, tabler-outline/calendar, tabler-outline/clock, tabler-outline/shield-check, tabler-outline/checklist, tabler-outline/chart-bar, tabler-outline/trending-up, tabler-outline/coin, tabler-outline/school, tabler-outline/truck, tabler-outline/map-pin, tabler-outline/target, tabler-outline/alert-triangle, tabler-outline/database, tabler-outline/scale, tabler-outline/file-check, tabler-outline/award, tabler-outline/flag
+- inventory: tabler-outline/calendar, tabler-outline/users, tabler-outline/certificate, tabler-outline/bolt, tabler-outline/building, tabler-outline/chart-bar, tabler-outline/shield, tabler-outline/map-2, tabler-outline/clock, tabler-outline/check, tabler-outline/alert-triangle, tabler-outline/target, tabler-outline/trending-up, tabler-outline/layers-linked, tabler-outline/tool, tabler-outline/file-text
 - stroke_width: 2
 
 ## images
@@ -58,37 +61,34 @@
 - P01: anchor
 - P02: dense
 - P03: dense
-- P04: breathing
-- P05: dense
+- P04: dense
+- P05: breathing
 - P06: dense
 - P07: dense
-- P08: dense
+- P08: breathing
 - P09: dense
-- P10: breathing
-- P11: breathing
+- P10: dense
+- P11: dense
 - P12: dense
-- P13: anchor
+- P13: breathing
 - P14: dense
 - P15: anchor
 
 ## page_visualizations
 - P02: chart/column_chart
-- P06: chart/line_chart
-- P07: chart/waterfall_chart
-- P09: table/comparison_matrix
-- P12: chart/stacked_bar_chart
-- P13: chart/donut_chart
-- P14: table/record_table
+- P04: table/comparison_matrix
+- P07: chart/column_chart
+- P09: table/record_table
+- P10: table/metric_table
+- P11: table/comparison_matrix
+- P14: chart/column_chart
 
 ## pptx_structure
-- template_reuse_scope: style
 - mode: flat
+- template_reuse_scope: style
 
 ## forbidden
 - `mask`, `<style>`, `class`, external CSS, `<foreignObject>`, `textPath`, `@font-face`, `<animate*>`, `<set>`, `<script>` / event attributes, `<iframe>`
 - HTML named entities in text; write typography as raw Unicode and escape XML reserved characters
-- Printing internal fact IDs (`F001`–`F099`) or source filenames in any slide SVG, table cell, or speaker note (user)
-- Presenting illustrative Heatline company, product, team, traction, or financial metrics without explicit Illustrative labeling or mixing contracted Live ARR with pilots, pipeline, or projections (user)
-- Presenting UK installer staffing shortage as the top barrier for all installers without preserving the 41% overall customer-demand nuance from Nesta's 345-firm survey (user)
-- Generating new AI images or editing files outside `/root/ppt-master/projects/18_rebuild_heatline_seed_pitch_20261225` (user)
-- Exceeding 2 full-width native tables across the 15-slide deck (user)
+- No AI-generated images (user)
+- No internal Fact ID strings such as F001–F036 on visible slides, tables, charts, or speaker notes (user)
